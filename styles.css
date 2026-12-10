@@ -85,20 +85,21 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
 .dir { padding-bottom: 120px; }
 .tools { position: sticky; top: 0; z-index: 3; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .tools__in { display: flex; align-items: center; gap: 12px; max-width: 1240px; margin: 0 auto; padding: 12px var(--pad); }
-.tools .search { flex: 0 1 320px; height: 42px; border-radius: 14px; }
-.clear { flex: none; height: 30px; padding: 0 10px; border: 0; border-radius: 10px; background: var(--paper); font-size: 13px; cursor: pointer; }
+.tools .search { flex: 0 1 320px; height: 42px; padding: 0 6px 0 16px; border-radius: 14px; }
+.clear { flex: none; height: 30px; padding: 0 12px; border: 0; border-radius: 10px; background: var(--paper); font-size: 13px; cursor: pointer; }
 .clear:hover { background: var(--ink); color: var(--white); }
-.chips { flex: 1; min-width: 0; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.chips { flex: 1; min-width: 0; display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding-right: 28px; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 36px), transparent); }
 .chips::-webkit-scrollbar { display: none; }
-.chip { flex: none; display: inline-flex; align-items: center; gap: 7px; height: 42px; padding: 0 14px; border: 0; border-radius: 14px; background: none; font-size: 14px; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color 0.2s; }
-.chip::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--bg, var(--ink)); }
+.chip { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 42px; padding: 0 16px; border: 0; border-radius: 14px; background: none; font-size: 14px; font-weight: 500; white-space: nowrap; cursor: pointer; transition: background-color 0.2s; }
+.chip::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--bg); }
+.chip[data-cat=""]::before { content: none; }
 .chip:hover { background: var(--white); }
 .chip { transition: background-color 0.5s var(--expo), transform 0.5s var(--spring); }
 .chip:hover { transform: scale(1.04); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--white); }
 .chip:disabled { opacity: 0.35; cursor: default; background: none; }
-.chip sup { font-size: 11px; font-weight: 400; opacity: 0.7; }
-.sort select { height: 42px; padding: 0 12px; border: 0; border-radius: 14px; background: var(--white); font-size: 14px; font-weight: 500; cursor: pointer; }
+.chip sup { position: static; font-size: 11px; line-height: 1; font-weight: 400; opacity: 0.7; vertical-align: baseline; margin-left: -2px; }
+.sort select { height: 42px; padding: 0 40px 0 18px; border: 0; border-radius: 14px; -webkit-appearance: none; appearance: none; background: var(--white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%23241F21' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 1.5 4.5 4.5 4.5-4.5'/%3E%3C/svg%3E") no-repeat right 16px center / 11px; font-size: 14px; font-weight: 500; cursor: pointer; }
 .count { margin: 28px 0 8px; font-size: 14px; color: var(--muted); }
 .rows { list-style: none; margin: 0; padding: 0; }
 .row { display: grid; grid-template-columns: 72px minmax(0, 1fr) minmax(0, 460px); gap: 8px 28px; align-items: start; padding: 28px 0; border-top: 1px solid var(--line); }
