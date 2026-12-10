@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=17">
+<link rel="stylesheet" href="styles.css?v=18">
 </head>
 <body>
 <header class="top">
@@ -59,7 +59,11 @@
         <input id="q2" type="search" autocomplete="off" spellcheck="false" placeholder="搜索 skill">
         <button type="button" class="clear" id="clear" hidden data-i18n="clear">清除</button>
       </form>
-      <div class="chips" id="chips"></div>
+      <div class="chipbar" id="chipbar">
+        <button type="button" class="chipnav chipnav--prev" id="chips-prev" hidden><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3 5 8l5 5"/></svg></button>
+        <div class="chips" id="chips"></div>
+        <button type="button" class="chipnav chipnav--next" id="chips-next" hidden><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg></button>
+      </div>
       <label class="sort"><span class="visually-hidden" data-i18n="sort">排序</span><select id="sort">
         <option value="stars" data-i18n="sortStars">star 最多</option>
         <option value="active" data-i18n="sortActive">最近活跃</option>
@@ -111,6 +115,6 @@
 <button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
 <svg class="visually-hidden" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=19" defer></script>
+<script src="app.js?v=20" defer></script>
 </body>
 </html>

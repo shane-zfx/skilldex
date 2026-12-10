@@ -2,6 +2,8 @@
 (() => {
   // ---- constants: every size, limit and duration used below is named here ----
   const PAGE_SIZE = 60;                 // rows added per "show more"
+  const CHIP_PAGE = 0.7;                // share of the category row an arrow click scrolls
+  const CHIP_EDGE_PX = 2;               // closer than this to an end counts as being at it
   const SEARCH_DEBOUNCE_MS = 100;       // wait after the last keystroke before filtering
   const COPIED_LABEL_MS = 1600;         // how long a button reads "copied"
   const TOAST_MS = 2200;                // how long the copy toast stays
@@ -68,7 +70,7 @@
       errorTitle: '数据没有加载出来', errorA: '可能是网络问题，', errorRetry: '刷新重试', errorB: '，或直接查看仓库里的 data/skills.json。',
       rulesTitle: '收录规则', linksTitle: '参与',
       rules: (min) => `每周搜索一次 GitHub，收录 star 不低于 ${min}、并且仓库里确实有 SKILL.md 或插件市场清单的项目。作者也可以自己提交，不受 star 门槛限制。`,
-      updated: (d) => `最近更新 ${d}`, toTop: '回到顶部',
+      updated: (d) => `最近更新 ${d}`, toTop: '回到顶部', chipsPrev: '向左查看分类', chipsNext: '向右查看分类',
       heroAgent: '也可以在 agent 里输入 /skilldex 来查',
       agentTitle: '在 agent 里直接查', agentInstall: '先安装一次：', agentTry: '然后在 agent 里输入：',
       agentLead: 'Skilldex 本身也是一个 skill。装上之后，在 agent 里输入 /skilldex 就能搜索这份图鉴：每条结果带作用说明、star 数和地址，列出后由你挑选，只安装你选中的。',
@@ -93,7 +95,7 @@
       errorTitle: 'The data did not load', errorA: 'This may be a network problem. ', errorRetry: 'Reload', errorB: ', or read data/skills.json in the repository.',
       rulesTitle: 'What gets listed', linksTitle: 'Take part',
       rules: (min) => `GitHub is searched once a week. A repository is listed when it has ${min} stars or more and really contains a SKILL.md or a plugin marketplace manifest. Authors can also submit their own skill, with no star minimum.`,
-      updated: (d) => `Last updated ${d}`, toTop: 'Back to top',
+      updated: (d) => `Last updated ${d}`, toTop: 'Back to top', chipsPrev: 'Earlier categories', chipsNext: 'More categories',
       heroAgent: 'Or type /skilldex inside your agent',
       agentTitle: 'Ask from inside your agent', agentInstall: 'Install it once:', agentTry: 'Then type in your agent:',
       agentLead: 'Skilldex is a skill too. Install it, then type /skilldex in your agent to search this guide. Every result comes with what it does, its stars and its address. You pick from the list, and only what you pick is installed.',
@@ -282,6 +284,8 @@
     $('rules').textContent = T.rules(nf.format(minStars));
     $('updated').textContent = updatedAt ? T.updated(updatedAt) : '';
     $('totop').setAttribute('aria-label', T.toTop);
+    $('chips-prev').setAttribute('aria-label', T.chipsPrev);
+    $('chips-next').setAttribute('aria-label', T.chipsNext);
     $('totop').title = T.toTop;
     // The nav's white shapes live in a separate, filtered layer so they can melt into each other.
     $('goo').replaceChildren(...[...document.querySelectorAll('.meta__row a')].map((l) => el('span', { class: 'label', text: l.textContent })));
@@ -291,6 +295,20 @@
   const showError = () => notice(T.errorTitle, T.errorA, el('a', { href: '', text: T.errorRetry }), T.errorB);
 
   /** Filter, sort and draw the first page. One pass over the data. */
+  // The category row: show an arrow at each end that has more, and keep the chosen category in view.
+  let chipFor = null;
+  function chipEnds() {
+    const c = $('chips'), prev = c.scrollLeft > CHIP_EDGE_PX, next = c.scrollLeft < c.scrollWidth - c.clientWidth - CHIP_EDGE_PX;
+    $('chipbar').classList.toggle('has-prev', prev);
+    $('chipbar').classList.toggle('has-next', next);
+    $('chips-prev').hidden = !prev;
+    $('chips-next').hidden = !next;
+  }
+  function revealChip() {
+    const c = $('chips'), on = c.querySelector('[aria-pressed="true"]');
+    if (on) c.scrollTo({ left: on.offsetLeft - (c.clientWidth - on.offsetWidth) / 2, behavior: still ? 'auto' : 'smooth' });
+  }
+
   function render(keepPages) {
     if (failed) return showError();
     const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -308,6 +326,8 @@
     $('clear').hidden = !state.q;
     $('chips').replaceChildren(...[['', T.all, base.length], ...Object.entries(T.cats).map(([k, v]) => [k, v, count[k] || 0])]
       .map(([k, v, c]) => el('button', { type: 'button', class: 'chip', 'aria-pressed': String(state.cat === k), 'data-cat': k, style: k ? tint(k) : null, disabled: !c && state.cat !== k }, v, el('sup', { text: c }))));
+    if (chipFor !== `${lang}:${state.cat}`) { chipFor = `${lang}:${state.cat}`; revealChip(); }
+    chipEnds();
     if (list.length) rows.replaceChildren(...list.slice(0, view.shown).map(row));
     else notice(T.emptyTitle(state.q), T.emptyHint);
     $('more').hidden = list.length <= view.shown;
@@ -373,6 +393,11 @@
   $('find').addEventListener('submit', (ev) => { ev.preventDefault(); clearTimeout(typing); update({ q: $('q').value.trim() }); toDirectory(); });
   $('find2').addEventListener('submit', (ev) => { ev.preventDefault(); clearTimeout(typing); update({ q: $('q2').value.trim() }); });
   $('clear').addEventListener('click', () => { for (const i of inputs) i.value = ''; update({ q: '' }); $('q2').focus(); });
+  $('chips').addEventListener('scroll', chipEnds, { passive: true });
+  new ResizeObserver(chipEnds).observe($('chips'));
+  for (const [id, dir] of [['chips-prev', -1], ['chips-next', 1]]) {
+    $(id).addEventListener('click', () => { const c = $('chips'); c.scrollBy({ left: dir * c.clientWidth * CHIP_PAGE, behavior: still ? 'auto' : 'smooth' }); });
+  }
   $('chips').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) update({ cat: b.dataset.cat }); });
   $('catlist').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) { update({ cat: b.dataset.cat }); toDirectory(); } });
   $('scatter').addEventListener('click', (ev) => { const t = ev.target.closest('[data-q]'); if (t) { update({ q: t.dataset.q, cat: '' }); toDirectory(); } });
