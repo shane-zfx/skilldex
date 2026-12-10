@@ -164,6 +164,7 @@ export function categoryFor(repoData, kind) {
 export function stats(repoData) {
   return {
     stars: repoData.stargazers_count,
+    avatar: repoData.owner?.avatar_url || '',
     topics: repoData.topics || [],
     language: repoData.language || '',
     license: repoData.license?.spdx_id && repoData.license.spdx_id !== 'NOASSERTION' ? repoData.license.spdx_id : '',

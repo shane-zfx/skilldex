@@ -1,49 +1,63 @@
 // Skilldex: loads data/skills.json and renders the index, in Chinese or English.
 (() => {
-  const PAGE = 80;
+  const PAGE = 60;
   const I18N = {
     zh: {
       htmlLang: 'zh-CN', title: 'Skilldex：高 star 的 agent skill 索引', switchTo: 'EN', switchLabel: 'Switch to English',
-      lede: (n, min) => `GitHub 上 ★ ${min} 以上的 agent skill，共 ${n} 个，每周更新。找到要用的，点一下命令就复制。`,
-      footnote: 'star 数为每周采集时的数值，数据来自 GitHub 公开接口。',
-      searchLabel: '关键词搜索', placeholder: '找一个 skill', clear: '清除', hot: '试试', catsLabel: '分类',
-      submit: '提交你的 skill', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: '再显示 80 个',
+      heroTitle: '好用的 agent skill，一行命令装上。', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
+      heroIdle: (n, min) => `收录 ${n} 个，全部 ★ ${min} 以上，每周更新`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
+      navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
+      searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: '再显示 60 个',
       all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
       copy: '复制', copied: '已复制', toast: '已复制到剪贴板', copyAria: (name, cmd) => `复制 ${name} 的安装命令：${cmd}`,
       listOnly: '清单类仓库，无需安装', open: '打开', noDesc: '作者没有填写说明。', skills: (n) => `${n} 个 skill`, submitted: '作者提交',
       emptyTitle: (q) => (q ? `没有找到“${q}”` : '这个分类下还没有内容'), emptyHint: '换个关键词试试，英文关键词通常命中更多；也可以把它提交进来。',
       errorTitle: '数据没有加载出来', errorA: '可能是网络问题，', errorRetry: '刷新重试', errorB: '，或直接查看仓库里的 data/skills.json。',
+      rulesTitle: '收录规则', linksTitle: '参与',
+      rules: (min) => `每周搜索一次 GitHub，收录 star 不低于 ${min}、并且仓库里确实有 SKILL.md 或插件市场清单的项目。作者也可以自己提交，不受 star 门槛限制。`,
+      footnote: 'star 数为每周采集时的数值，数据来自 GitHub 公开接口。',
       cats: { dev: '开发工程', design: '设计前端', automation: '自动化', data: '数据研究', writing: '写作营销', docs: '文档知识', security: '安全', collection: '合集清单', other: '其他' },
       kinds: { skill: '单个 skill', collection: '技能集', list: '清单' },
-      via: { npx: '通用，适用于各种 agent', claude: 'Claude Code 插件市场', git: '直接克隆到 skills 目录', author: '作者提供的命令' }, viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: '作者' },
+      via: { npx: '通用，适用于各种 agent', claude: 'Claude Code 插件市场', git: '直接克隆到 skills 目录', author: '作者提供的命令' },
+      viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: '作者' },
     },
     en: {
       htmlLang: 'en', title: 'Skilldex: an index of highly starred agent skills', switchTo: '中文', switchLabel: '切换到中文',
-      lede: (n, min) => `${n} agent skills on GitHub with ★ ${min} or more, updated weekly. Find the one you need and click its command to copy it.`,
-      footnote: 'Star counts are as of the last weekly update, from the public GitHub API.',
-      searchLabel: 'Keyword search', placeholder: 'Find a skill', clear: 'Clear', hot: 'Try', catsLabel: 'Categories',
-      submit: 'Submit your skill', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: 'Show 80 more',
+      heroTitle: 'Agent skills worth installing, one command away.', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
+      heroIdle: (n, min) => `${n} skills, all with ★ ${min} or more, updated weekly`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
+      navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
+      searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: 'Show 60 more',
       all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
       copy: 'Copy', copied: 'Copied', toast: 'Copied to clipboard', copyAria: (name, cmd) => `Copy the install command for ${name}: ${cmd}`,
       listOnly: 'A list, nothing to install', open: 'Open', noDesc: 'No description provided.', skills: (n) => `${n} skills`, submitted: 'Author submitted',
       emptyTitle: (q) => (q ? `Nothing found for “${q}”` : 'Nothing in this category yet'), emptyHint: 'Try another keyword, or submit the skill you were looking for.',
       errorTitle: 'The data did not load', errorA: 'This may be a network problem. ', errorRetry: 'Reload', errorB: ', or read data/skills.json in the repository.',
-      cats: { dev: 'Engineering', design: 'Design & frontend', automation: 'Automation', data: 'Data & research', writing: 'Writing & marketing', docs: 'Docs & knowledge', security: 'Security', collection: 'Collections', other: 'Other' },
+      rulesTitle: 'What gets listed', linksTitle: 'Take part',
+      rules: (min) => `GitHub is searched once a week. A repository is listed when it has ${min} stars or more and really contains a SKILL.md or a plugin marketplace manifest. Authors can also submit their own skill, with no star minimum.`,
+      footnote: 'Star counts are as of the last weekly update, from the public GitHub API.',
+      cats: { dev: 'Engineering', design: 'Design', automation: 'Automation', data: 'Research', writing: 'Writing', docs: 'Knowledge', security: 'Security', collection: 'Collections', other: 'Other' },
       kinds: { skill: 'Single skill', collection: 'Skill pack', list: 'List' },
-      via: { npx: 'Universal, works with any agent', claude: 'Claude Code plugin marketplace', git: 'Clone into the skills folder', author: 'Command provided by the author' }, viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: 'Author' },
+      via: { npx: 'Universal, works with any agent', claude: 'Claude Code plugin marketplace', git: 'Clone into the skills folder', author: 'Command provided by the author' },
+      viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: 'Author' },
     },
   };
-  // Topics too generic to be useful as suggested keywords.
-  const DULL = /^(python|typescript|javascript|rust|golang|go|developer-tools|productivity|automation|ai|llm|agents?|skills?|claude|codex|cursor|gemini|openai|anthropic|awesome|mcp|opencode|openclaw|antigravity|copilot|.*(skills?|agents?|claude|code|codex|cli|ai|list|plugin|plugins)$|ai-.*|agentic.*)$/;
+  // Where the hero tiles sit: x%, y%, size px, parallax depth, opacity. Big and
+  // sharp at the edges, small and faint toward the middle.
+  const SLOTS = [
+    [6, 24, 118, 26, 1], [14, 60, 96, 34, 1], [26, 31, 72, 18, 0.9], [35, 25, 56, 14, 0.8], [46, 21, 44, 10, 0.55], [58, 15, 58, 16, 0.9],
+    [63, 28, 40, 8, 0.5], [79, 36, 84, 22, 0.9], [84, 82, 104, 30, 1], [73, 72, 48, 12, 0.7], [58, 88, 64, 18, 0.9], [50, 80, 34, 8, 0.6],
+    [33, 90, 78, 22, 1], [41, 81, 36, 8, 0.5], [62, 77, 30, 6, 0.45], [44, 3, 90, 20, 1], [66, 5, 100, 24, 1], [93, 56, 70, 18, 0.9],
+    [21, 84, 54, 14, 0.8], [3, 90, 64, 16, 0.9], [94, 25, 48, 12, 0.7], [19, 12, 40, 10, 0.6],
+  ];
   const $ = (id) => document.getElementById(id);
   const nf = new Intl.NumberFormat('en-US');
-  const rows = $('rows'), input = $('q');
-  let all = [], shown = PAGE, hot = [], failed = false, minStars = 0;
+  const rows = $('rows'), inputs = [$('q'), $('q2')];
+  let all = [], shown = PAGE, failed = false, minStars = 0;
 
   const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
   const repo = host.endsWith('.github.io') && first ? `${host.split('.')[0]}/${first}` : document.documentElement.dataset.repo;
-  $('repo').href = `https://github.com/${repo}`;
-  $('submit').href = `https://github.com/${repo}/issues/new?template=submit-skill.yml`;
+  for (const id of ['repo', 'repo2']) $(id).href = `https://github.com/${repo}`;
+  for (const id of ['submit', 'submit2']) $(id).href = `https://github.com/${repo}/issues/new?template=submit-skill.yml`;
 
   // Search, category, sort and language live in the URL so a view can be shared.
   const params = new URLSearchParams(location.search);
@@ -53,7 +67,6 @@
   let lang = [params.get('lang'), stored, auto].find((l) => l === 'zh' || l === 'en');
   let explicit = Boolean(params.get('lang'));
   let T = I18N[lang];
-  input.value = state.q;
   $('sort').value = state.sort;
   if (!$('sort').value) $('sort').value = state.sort = 'stars';
 
@@ -67,9 +80,19 @@
     return n;
   }
 
+  /** The owner's avatar, or their initial on the category colour if it fails to load. */
+  function face(e, px) {
+    const letter = el('span', { text: e._owner[0].toUpperCase() });
+    if (!e.avatar) return letter;
+    const img = el('img', { src: `${e.avatar}${e.avatar.includes('?') ? '&' : '?'}s=${px}`, alt: '', loading: 'lazy', decoding: 'async', width: px, height: px });
+    img.addEventListener('error', () => img.replaceWith(letter), { once: true });
+    return img;
+  }
+
   const terms = () => state.q.toLowerCase().split(/\s+/).filter(Boolean);
   // Each language shows its own description first and falls back to the other.
   const desc = (e) => (lang === 'zh' ? e.descriptionZh || e.description : e.description || e.descriptionZh) || T.noDesc;
+  const tint = (cat) => `--bg:var(--c-${cat in T.cats ? cat : 'other'})`;
 
   /** Text with the search terms wrapped in <mark>. */
   function lit(text, words) {
@@ -81,51 +104,59 @@
   function search(ignoreCat) {
     const words = terms();
     const list = all.filter((e) => (ignoreCat || !state.cat || e.category === state.cat) && words.every((w) => e._text.includes(w)));
-    const by = {
+    // Strictly by the chosen order (stars, high to low, by default), with or without a query.
+    return list.sort({
       stars: (a, b) => b.stars - a.stars,
       active: (a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || ''),
       new: (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || b.stars - a.stars,
-    }[state.sort];
-    // Strictly by the chosen order (stars, high to low, by default), with or without a query.
-    return list.sort(by);
+    }[state.sort]);
   }
 
   function row(e, i, words) {
     const get = e._installs.length
-      ? e._installs.map((i) => el('button', { type: 'button', class: 'cmd', 'data-copy': i.cmd, title: `${T.via[i.via] ? T.via[i.via] + ': ' : ''}${i.cmd}`, 'aria-label': T.copyAria(e.name, i.cmd) },
-          T.viaName[i.via] && el('i', { text: T.viaName[i.via] }), el('code', { text: i.cmd }), el('span', { text: T.copy })))
+      ? e._installs.map((c) => el('button', { type: 'button', class: 'cmd', 'data-copy': c.cmd, title: `${T.via[c.via] ? T.via[c.via] + ': ' : ''}${c.cmd}`, 'aria-label': T.copyAria(e.name, c.cmd) },
+          T.viaName[c.via] && el('i', { text: T.viaName[c.via] }), el('code', { text: c.cmd }), el('span', { text: T.copy })))
       : el('a', { class: 'cmd cmd--link', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: T.listOnly }), el('span', { text: T.open }));
     return el('li', { class: 'row' },
-      el('div', { class: 'head' },
-        el('span', { class: 'k', text: String(i + 1) }),
-        el('h2', { class: 'n' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, lit(e.name, words))),
-        el('span', { class: 'o' }, lit(e._owner, words)),
-        el('span', { class: 'lead', 'aria-hidden': 'true' }),
-        el('span', { class: 's', text: '★ ' + nf.format(e.stars) })),
-      el('div', { class: 'body' },
+      el('div', { class: 'av', style: tint(e.category) }, face(e, 144)),
+      el('div', {},
+        el('h3', { class: 'n' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, lit(e.name, words)), el('span', { class: 'o' }, lit(e._owner, words))),
         el('p', { class: 'd' }, lit(desc(e), words)),
-        el('ul', { class: 'm' }, el('li', { text: T.cats[e.category] || e.category }), el('li', { text: T.kinds[e.kind] || e.kind }),
+        el('ul', { class: 'm' }, el('li', { class: 'tag', style: tint(e.category), text: T.cats[e.category] || e.category }), el('li', { text: T.kinds[e.kind] || e.kind }),
           e.skillCount > 1 && el('li', { text: T.skills(nf.format(e.skillCount)) }), e.source === 'submitted' && el('li', { text: T.submitted }),
-          e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license })),
-        el('div', { class: 'cmds' }, get)));
+          e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license }))),
+      el('div', { class: 'get' }, el('p', { class: 's' }, '★ ' + nf.format(e.stars), el('small', { text: `#${i + 1}` })), get));
   }
 
   function chrome() {
     document.documentElement.lang = T.htmlLang;
     document.title = T.title;
     for (const n of document.querySelectorAll('[data-i18n]')) n.textContent = T[n.dataset.i18n];
-    if (all.length) $('lede').textContent = T.lede(nf.format(all.length), nf.format(minStars));
-    input.placeholder = T.placeholder;
+    for (const i of inputs) i.placeholder = T.placeholder;
     $('lang').textContent = T.switchTo;
     $('lang').setAttribute('aria-label', T.switchLabel);
-    $('hot').setAttribute('aria-label', T.hot);
-    $('cats').setAttribute('aria-label', T.catsLabel);
-    $('hot').replaceChildren(...(hot.length ? [T.hot, ...hot.map((t) => el('button', { type: 'button', 'data-q': t, text: t }))] : []));
+    $('rules').textContent = T.rules(nf.format(minStars));
   }
 
   function showError() {
     rows.replaceChildren(el('li', { class: 'none' }, el('strong', { text: T.errorTitle }),
       el('span', {}, T.errorA, el('a', { href: '', text: T.errorRetry }), T.errorB)));
+  }
+
+  /** The big category list: name, one maker's avatar set into the line, and the count. */
+  function categories() {
+    const lines = Object.entries(T.cats).map(([k, label]) => {
+      const inCat = all.filter((e) => e.category === k);
+      if (!inCat.length) return null;
+      const top = inCat.reduce((a, b) => (b.stars > a.stars ? b : a));
+      const pic = face(top, 240);
+      if (pic.tagName === 'SPAN') pic.replaceWith(el('i'));
+      const thumb = pic.tagName === 'IMG' ? pic : el('i');
+      thumb.setAttribute('style', tint(k));
+      const name = el('span', { text: label }), n = el('small', { text: `(${inCat.length})` });
+      return [k, [[thumb, name, n], [name, thumb, n], [name, n, thumb]]];
+    }).filter(Boolean);
+    $('catlist').replaceChildren(...lines.map(([k, orders], i) => el('li', {}, el('button', { type: 'button', class: 'cat', 'data-cat': k }, orders[i % 3]))));
   }
 
   function render() {
@@ -134,12 +165,12 @@
     const words = terms(), list = search(false), base = search(true);
     const count = {};
     for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
-    $('lede').textContent = T.lede(nf.format(all.length), nf.format(minStars));
+    for (const i of inputs) if (document.activeElement !== i) i.value = state.q;
+    $('hint').textContent = state.q ? T.heroHint(list.length) : T.heroIdle(nf.format(all.length), nf.format(minStars));
     $('count').textContent = state.q || state.cat ? T.matched(list.length, all.length) : T.total(all.length);
     $('clear').hidden = !state.q;
-    $('hint').hidden = Boolean(state.q);
-    $('cats').replaceChildren(...[['', T.all, base.length], ...Object.entries(T.cats).map(([k, v]) => [k, v, count[k] || 0])]
-      .map(([k, v, c]) => el('button', { type: 'button', 'aria-pressed': String(state.cat === k), 'data-cat': k, disabled: !c && state.cat !== k }, v, el('sup', { text: c }))));
+    $('chips').replaceChildren(...[['', T.all, base.length], ...Object.entries(T.cats).map(([k, v]) => [k, v, count[k] || 0])]
+      .map(([k, v, c]) => el('button', { type: 'button', class: 'chip', 'aria-pressed': String(state.cat === k), 'data-cat': k, style: k ? tint(k) : null, disabled: !c && state.cat !== k }, v, el('sup', { text: c }))));
     rows.replaceChildren(...list.slice(0, shown).map((e, i) => row(e, i, words)));
     if (!list.length) rows.replaceChildren(el('li', { class: 'none' }, el('strong', { text: T.emptyTitle(state.q) }), el('span', { text: T.emptyHint })));
     $('more').hidden = list.length <= shown;
@@ -148,7 +179,7 @@
     if (state.cat) p.set('cat', state.cat);
     if (state.sort !== 'stars') p.set('sort', state.sort);
     if (explicit) p.set('lang', lang);
-    history.replaceState(null, '', p.toString() ? `?${p}` : location.pathname);
+    history.replaceState(null, '', (p.toString() ? `?${p}` : location.pathname) + location.hash);
   }
 
   function update(patch) {
@@ -156,6 +187,7 @@
     shown = PAGE;
     render();
   }
+  const toDirectory = () => $('directory').scrollIntoView({ block: 'start' });
 
   let toastTimer;
   async function copy(btn) {
@@ -182,17 +214,22 @@
   }
 
   let typing;
-  input.addEventListener('input', () => {
-    clearTimeout(typing);
-    typing = setTimeout(() => update({ q: input.value.trim() }), 100);
+  for (const input of inputs) {
+    input.addEventListener('input', () => {
+      clearTimeout(typing);
+      typing = setTimeout(() => update({ q: input.value.trim() }), 100);
+    });
+    input.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && input.value) { input.value = ''; update({ q: '' }); } });
+  }
+  $('find').addEventListener('submit', (ev) => { ev.preventDefault(); clearTimeout(typing); update({ q: $('q').value.trim() }); toDirectory(); });
+  $('find2').addEventListener('submit', (ev) => { ev.preventDefault(); clearTimeout(typing); update({ q: $('q2').value.trim() }); });
+  $('clear').addEventListener('click', () => { for (const i of inputs) i.value = ''; update({ q: '' }); $('q2').focus(); });
+  $('chips').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) update({ cat: b.dataset.cat }); });
+  $('catlist').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) { update({ cat: b.dataset.cat }); toDirectory(); } });
+  $('scatter').addEventListener('click', (ev) => {
+    const t = ev.target.closest('[data-q]');
+    if (t) { update({ q: t.dataset.q, cat: '' }); toDirectory(); }
   });
-  $('find').addEventListener('submit', (ev) => { ev.preventDefault(); update({ q: input.value.trim() }); });
-  $('clear').addEventListener('click', () => { input.value = ''; update({ q: '' }); input.focus(); });
-  $('hot').addEventListener('click', (ev) => {
-    const b = ev.target.closest('button');
-    if (b) { input.value = b.dataset.q; update({ q: b.dataset.q }); }
-  });
-  $('cats').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) update({ cat: b.dataset.cat }); });
   $('sort').addEventListener('change', (ev) => update({ sort: ev.target.value }));
   $('more').addEventListener('click', () => { shown += PAGE; render(); });
   $('lang').addEventListener('click', () => {
@@ -200,17 +237,44 @@
     T = I18N[lang];
     explicit = true;
     try { localStorage.setItem('skilldex-lang', lang); } catch { /* private mode */ }
+    if (!failed) categories();
     render();
   });
   rows.addEventListener('click', (ev) => { const b = ev.target.closest('[data-copy]'); if (b) copy(b); });
   addEventListener('keydown', (ev) => {
-    if (ev.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) { ev.preventDefault(); input.focus(); input.select(); }
-    if (ev.key === 'Escape' && document.activeElement === input && input.value) { input.value = ''; update({ q: '' }); }
+    if (ev.key !== '/' || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) return;
+    ev.preventDefault();
+    const input = scrollY > $('hero').offsetHeight * 0.6 ? $('q2') : $('q');
+    input.focus();
+    input.select();
   });
 
-  // The search shrinks once it sticks to the top, so the list keeps the screen.
-  new IntersectionObserver(([entry]) => $('finder').classList.toggle('stuck', !entry.isIntersecting && entry.boundingClientRect.top < 0))
-    .observe($('sentinel'));
+  /** Hero: the makers of the most starred skills, scattered around the sentence. */
+  function scatter() {
+    const box = $('scatter'), seen = new Set(), picks = [];
+    for (const e of [...all].sort((a, b) => b.stars - a.stars)) {
+      if (!e.avatar || seen.has(e._owner)) continue;
+      seen.add(e._owner);
+      picks.push(e);
+      if (picks.length === SLOTS.length) break;
+    }
+    const scale = Math.max(0.55, Math.min(1, innerWidth / 1280));
+    const narrow = innerWidth < 760;
+    box.replaceChildren(...picks.map((e, i) => {
+      const [x, y, s, d, o] = SLOTS[i];
+      if (narrow && (y < 14 || (y > 26 && y < 78))) return null; // keep the header and the sentence clear on small screens
+      return el('button', { type: 'button', class: 'tile', tabindex: '-1', title: e.repo, 'data-q': e.name,
+        style: `--x:${x}%;--y:${y}%;--s:${Math.round(s * scale)}px;--d:${d};--o:${o};--t:${i * 35}ms;${tint(e.category)}` }, face(e, 240));
+    }).filter(Boolean));
+    requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add('in')));
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !matchMedia('(pointer: fine)').matches) return;
+    setTimeout(() => box.classList.add('live'), 1800);
+    $('hero').addEventListener('pointermove', (ev) => {
+      const r = box.getBoundingClientRect();
+      box.style.setProperty('--mx', ((ev.clientX - r.left) / r.width - 0.5) * -2);
+      box.style.setProperty('--my', ((ev.clientY - r.top) / r.height - 0.5) * -2);
+    });
+  }
 
   async function load() {
     chrome();
@@ -221,19 +285,16 @@
         fetch('config.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
       ]);
       minStars = config.minStars || 0;
-      const topics = {};
-      all = skills.map((e) => {
-        for (const t of e.topics || []) if (!DULL.test(t)) topics[t] = (topics[t] || 0) + 1;
-        const owner = e.repo.split('/')[0];
-        return {
-          ...e, _owner: owner, _installs: e.installs || (e.install ? [{ via: '', cmd: e.install }] : []),
-          // Searchable in either language, whichever one is on screen.
-          _text: [e.repo, e.name, e.path, e.description, e.descriptionZh, I18N.zh.cats[e.category], I18N.en.cats[e.category], I18N.zh.kinds[e.kind], I18N.en.kinds[e.kind],
-            e.language, (e.installs || []).map((i) => i.cmd).join(' '), (e.topics || []).join(' ')].filter(Boolean).join(' ').toLowerCase(),
-        };
-      });
-      hot = Object.entries(topics).sort((a, b) => b[1] - a[1]).slice(0, 8).map(([t]) => t);
+      all = skills.map((e) => ({
+        ...e, _owner: e.repo.split('/')[0], _installs: e.installs || (e.install ? [{ via: '', cmd: e.install }] : []),
+        // Searchable in either language, whichever one is on screen.
+        _text: [e.repo, e.name, e.path, e.description, e.descriptionZh, I18N.zh.cats[e.category], I18N.en.cats[e.category], I18N.zh.kinds[e.kind], I18N.en.kinds[e.kind],
+          e.language, (e.installs || []).map((i) => i.cmd).join(' '), (e.topics || []).join(' ')].filter(Boolean).join(' ').toLowerCase(),
+      }));
+      scatter();
+      categories();
       render();
+      if (location.hash === '#directory' || state.q || state.cat) toDirectory();
     } catch (err) {
       console.error(err);
       failed = true;

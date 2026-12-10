@@ -7,51 +7,85 @@
 <meta name="description" content="GitHub 上高 star 的 agent skill 索引 / An index of highly starred agent skills on GitHub: one-line summaries, one-click install commands, keyword search, updated weekly.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans+Condensed:wght@600;800&family=Sofia+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=4">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
-<header class="slab">
-  <div class="wrap bar">
-    <a class="logo" href="./">Skilldex</a>
-    <nav class="nav">
-      <a id="repo" href="#" rel="noopener">GitHub</a>
-      <button type="button" class="lang" id="lang" aria-label="Switch to English">EN</button>
-      <a class="add" id="submit" href="#" rel="noopener" data-i18n="submit">提交你的 skill</a>
-    </nav>
-  </div>
-  <div class="wrap intro">
-    <p class="lede" id="lede"></p>
-    <p class="hot" id="hot"></p>
-  </div>
+<header class="top">
+  <a class="logo" href="./">Skilldex</a>
+  <nav class="nav">
+    <a class="pill" href="#directory" data-i18n="navDirectory">目录</a>
+    <a class="pill" href="#categories" data-i18n="navCategories">分类</a>
+    <a class="pill" id="submit" href="#" rel="noopener" data-i18n="submit">提交 skill</a>
+    <a class="pill" id="repo" href="#" rel="noopener">GitHub</a>
+    <button type="button" class="lang" id="lang" aria-label="Switch to English">EN</button>
+  </nav>
 </header>
-<div id="sentinel"></div>
-<div class="finder" id="finder">
-  <div class="wrap">
-    <form class="find" id="find" role="search">
+
+<section class="hero" id="hero">
+  <div class="scatter" id="scatter" aria-hidden="true"></div>
+  <div class="hero__in">
+    <h1 id="title" data-i18n="heroTitle">好用的 agent skill，一行命令装上。</h1>
+    <form class="search search--hero" id="find" role="search">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6.2"/><path d="m13.8 13.8 4 4"/></svg>
       <label class="visually-hidden" for="q" data-i18n="searchLabel">关键词搜索</label>
-      <input id="q" name="q" type="search" placeholder="找一个 skill" autocomplete="off" spellcheck="false">
-      <kbd id="hint">/</kbd>
-      <button type="button" class="clear" id="clear" hidden data-i18n="clear">清除</button>
+      <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="搜索 skill">
+      <button type="submit" class="go" data-i18n="heroGo">查看</button>
     </form>
-    <div class="tabs" id="cats"></div>
+    <p class="hero__hint" id="hint" role="status" aria-live="polite"></p>
   </div>
-</div>
-<main class="wrap">
-  <div class="status">
-    <span id="count" role="status" aria-live="polite"></span>
-    <label><span data-i18n="sort">排序</span> <select id="sort">
-      <option value="stars" data-i18n="sortStars">star 最多</option>
-      <option value="active" data-i18n="sortActive">最近活跃</option>
-      <option value="new" data-i18n="sortNew">最新收录</option>
-    </select></label>
+</section>
+
+<section class="cats" id="categories" aria-labelledby="cats-title">
+  <h2 id="cats-title" data-i18n="catsTitle">分类</h2>
+  <ul id="catlist"></ul>
+</section>
+
+<section class="dir" id="directory" aria-labelledby="dir-title">
+  <h2 class="visually-hidden" id="dir-title" data-i18n="navDirectory">目录</h2>
+  <div class="tools" id="tools">
+    <div class="tools__in">
+      <form class="search" id="find2" role="search">
+        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6.2"/><path d="m13.8 13.8 4 4"/></svg>
+        <label class="visually-hidden" for="q2" data-i18n="searchLabel">关键词搜索</label>
+        <input id="q2" type="search" autocomplete="off" spellcheck="false" placeholder="搜索 skill">
+        <button type="button" class="clear" id="clear" hidden data-i18n="clear">清除</button>
+      </form>
+      <div class="chips" id="chips"></div>
+      <label class="sort"><span class="visually-hidden" data-i18n="sort">排序</span><select id="sort">
+        <option value="stars" data-i18n="sortStars">star 最多</option>
+        <option value="active" data-i18n="sortActive">最近活跃</option>
+        <option value="new" data-i18n="sortNew">最新收录</option>
+      </select></label>
+    </div>
   </div>
-  <ol class="rows" id="rows"></ol>
-  <button class="more" id="more" type="button" hidden data-i18n="more">再显示 80 个</button>
-  <noscript><p class="none">这个索引需要 JavaScript。This index needs JavaScript. <a href="data/skills.json">data/skills.json</a></p></noscript>
-</main>
-<footer class="wrap foot"><p data-i18n="footnote">star 数为每周采集时的数值，数据来自 GitHub 公开接口。</p></footer>
+  <div class="wrap">
+    <p class="count" id="count" role="status" aria-live="polite"></p>
+    <ol class="rows" id="rows"></ol>
+    <button class="pill more" id="more" type="button" hidden data-i18n="more">再显示 60 个</button>
+    <noscript><p class="none">这个索引需要 JavaScript。This index needs JavaScript. <a href="data/skills.json">data/skills.json</a></p></noscript>
+  </div>
+</section>
+
+<footer class="foot">
+  <p class="foot__mark" aria-hidden="true">Skilldex</p>
+  <div class="foot__cols">
+    <div>
+      <h2 data-i18n="rulesTitle">收录规则</h2>
+      <p id="rules"></p>
+    </div>
+    <div>
+      <h2 data-i18n="linksTitle">参与</h2>
+      <ul>
+        <li><a id="submit2" href="#" rel="noopener" data-i18n="submit">提交 skill</a></li>
+        <li><a id="repo2" href="#" rel="noopener" data-i18n="source">源码与数据</a></li>
+        <li><a href="data/skills.json" data-i18n="rawData">原始数据 JSON</a></li>
+      </ul>
+    </div>
+    <p class="foot__note" data-i18n="footnote">star 数为每周采集时的数值，数据来自 GitHub 公开接口。</p>
+  </div>
+</footer>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=4" defer></script>
+<script src="app.js?v=5" defer></script>
 </body>
 </html>
