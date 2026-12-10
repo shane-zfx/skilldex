@@ -69,6 +69,10 @@
       rulesTitle: '收录规则', linksTitle: '参与',
       rules: (min) => `每周搜索一次 GitHub，收录 star 不低于 ${min}、并且仓库里确实有 SKILL.md 或插件市场清单的项目。作者也可以自己提交，不受 star 门槛限制。`,
       updated: (d) => `最近更新 ${d}`, toTop: '回到顶部',
+      heroAgent: '也可以在 agent 里输入 /skilldex 来查',
+      agentTitle: '在 agent 里直接查', agentInstall: '先安装一次：', agentTry: '然后在 agent 里输入：',
+      agentLead: 'Skilldex 本身也是一个 skill。装上之后，在 agent 里输入 /skilldex 就能搜索这份图鉴：每条结果带作用说明、star 数和地址，列出后由你挑选，只安装你选中的。',
+      examples: [['/skilldex pdf', '搜索 “pdf”，列出最匹配的几个'], ['/skilldex --top 5', '列出 star 最多的 5 个'], ['/skilldex 设计 --top 3 --sort new', '最新收录的 3 个设计相关条目'], ['有没有做代码评审的 skill？', '直接提问也可以']],
       cats: { dev: '开发工程', design: '设计前端', automation: '自动化', data: '数据研究', writing: '写作营销', docs: '文档知识', security: '安全', collection: '合集清单', other: '其他' },
       kinds: { skill: '单个 skill', collection: '技能集', list: '清单' },
       via: { npx: '通用，适用于各种 agent', claude: 'Claude Code 插件市场', git: '直接克隆到 skills 目录', author: '作者提供的命令' },
@@ -90,6 +94,10 @@
       rulesTitle: 'What gets listed', linksTitle: 'Take part',
       rules: (min) => `GitHub is searched once a week. A repository is listed when it has ${min} stars or more and really contains a SKILL.md or a plugin marketplace manifest. Authors can also submit their own skill, with no star minimum.`,
       updated: (d) => `Last updated ${d}`, toTop: 'Back to top',
+      heroAgent: 'Or type /skilldex inside your agent',
+      agentTitle: 'Ask from inside your agent', agentInstall: 'Install it once:', agentTry: 'Then type in your agent:',
+      agentLead: 'Skilldex is a skill too. Install it, then type /skilldex in your agent to search this guide. Every result comes with what it does, its stars and its address. You pick from the list, and only what you pick is installed.',
+      examples: [['/skilldex pdf', 'Search for "pdf" and list the best matches'], ['/skilldex --top 5', 'The five most starred skills'], ['/skilldex design --top 3 --sort new', 'The three newest design entries'], ['is there a skill for code review?', 'A plain question works too']],
       cats: { dev: 'Engineering', design: 'Design', automation: 'Automation', data: 'Research', writing: 'Writing', docs: 'Knowledge', security: 'Security', collection: 'Collections', other: 'Other' },
       kinds: { skill: 'Single skill', collection: 'Skill pack', list: 'List' },
       via: { npx: 'Universal, works with any agent', claude: 'Claude Code plugin marketplace', git: 'Clone into the skills folder', author: 'Command provided by the author' },
@@ -262,6 +270,13 @@
     // the submission form comes in both languages too
     for (const id of ['submit', 'submit2']) $(id).href = `https://github.com/${repo}/issues/new?template=${T.submitForm}`;
     $('more').textContent = T.more(PAGE_SIZE);
+    // the "use it from your agent" block
+    const install = `npx skills add ${repo}`, agentCmd = $('agent-cmd');
+    agentCmd.dataset.copy = install;
+    agentCmd.setAttribute('aria-label', T.copyAria('Skilldex', install));
+    agentCmd.firstElementChild.textContent = install;
+    agentCmd.lastElementChild.textContent = T.copy;
+    $('egs').replaceChildren(...T.examples.map(([cmd, what]) => el('li', {}, el('code', { text: cmd }), el('span', { text: what }))));
     $('lang').textContent = T.switchTo;
     $('lang').setAttribute('aria-label', T.switchLabel);
     $('rules').textContent = T.rules(nf.format(minStars));
@@ -379,10 +394,10 @@
     if (!failed) nebulaLabels();
     render(true);
   });
+  document.addEventListener('click', (ev) => { const b = ev.target.closest('[data-copy]'); if (b) copy(b); });
   rows.addEventListener('click', (ev) => {
     const b = ev.target.closest('button');
-    if (!b) return;
-    if (b.dataset.copy) return copy(b);
+    if (!b || b.dataset.copy) return;
     const kind = b.dataset.pack ? 'pack' : b.dataset.ways ? 'ways' : '';
     if (!kind) return;
     const id = b.dataset[kind], set = kind === 'pack' ? openPacks : openWays, y = b.getBoundingClientRect().top;

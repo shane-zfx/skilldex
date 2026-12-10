@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=16">
+<link rel="stylesheet" href="styles.css?v=17">
 </head>
 <body>
 <header class="top">
@@ -20,6 +20,7 @@
       <div class="meta__row">
         <a class="label" href="#directory" data-i18n="navDirectory">目录</a>
         <a class="label" href="#categories" data-i18n="navCategories">分类</a>
+        <a class="label" href="#agent">/skilldex</a>
         <a class="label" id="submit" href="#" rel="noopener" data-i18n="submit">提交 skill</a>
         <a class="label" id="repo" href="#" rel="noopener">GitHub</a>
       </div>
@@ -39,6 +40,7 @@
       <button type="submit" class="go label" data-i18n="heroGo">查看</button>
     </form>
     <p class="hero__hint" id="hint" role="status" aria-live="polite"></p>
+    <p class="hero__also"><a class="link" href="#agent" data-i18n="heroAgent">也可以在 agent 里输入 /skilldex 来查</a></p>
   </div>
 </section>
 
@@ -73,6 +75,21 @@
   </div>
 </section>
 
+<section class="agent" id="agent" aria-labelledby="agent-title">
+  <div class="wrap agent__in">
+    <div>
+      <h2 id="agent-title" data-i18n="agentTitle">在 agent 里直接查</h2>
+      <p class="agent__lead" data-i18n="agentLead"></p>
+      <p class="agent__step" data-i18n="agentInstall">先安装一次：</p>
+      <button type="button" class="cmd" id="agent-cmd"><code></code><span class="chipbtn label"></span></button>
+    </div>
+    <div>
+      <p class="agent__step" data-i18n="agentTry">然后在 agent 里输入：</p>
+      <ul class="egs" id="egs"></ul>
+    </div>
+  </div>
+</section>
+
 <footer class="foot">
   <p class="foot__mark" aria-hidden="true">Skilldex</p>
   <div class="foot__cols">
@@ -94,6 +111,6 @@
 <button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
 <svg class="visually-hidden" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=18" defer></script>
+<script src="app.js?v=19" defer></script>
 </body>
 </html>
