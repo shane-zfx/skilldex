@@ -51,6 +51,7 @@ GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采�
 - 第三方库放在 `vendor/` 下（连同许可证文件），不走 CDN；只用宽松许可证（MIT、BSD、Apache）的库。
 - 库只在用到它的区域快进入视野时才加载，不拖慢首屏。
 - 库的外观按本站的变量重新定样式，颜色、字号仍然不写死。
+- `mock/` 下是给所有者看效果用的原型页，不从网站任何地方链接；`mock/galaxy.html` 是三维星图的原型，用 `vendor/three/`（three.js 0.187，MIT）。原型定稿并入正式页面或被否决后，连同只有它用到的库一起删掉。
 - 目前用到的：`vendor/force-graph.min.js`（force-graph 1.52.1，MIT，基于 d3-force），负责分类关系图的布局、拖动、平移、缩放和悬停。
 
 ## 代码规范（提交前必须通过 `node scripts/check-style.mjs`）

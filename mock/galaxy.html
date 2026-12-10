@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="zh-CN" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Skilldex · 星图原型</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  /* Prototype only. Everything comes from the site's own tokens; the few sizes it adds are declared here. */
+  :root { --w-card: 22rem; --fs-big: var(--fs-name); --h-foot: 5.5rem; }
+  html, body { height: 100%; }
+  body { overflow: hidden; }
+  #sky { position: fixed; inset: var(--h-top) 0 var(--h-foot); width: 100%; height: calc(100% - var(--h-top) - var(--h-foot)); cursor: grab; touch-action: none; }
+  #sky:active { cursor: grabbing; }
+  #sky.is-over { cursor: pointer; }
+  .back { display: inline-flex; align-items: center; height: var(--top-ctl); padding: 0 var(--sp-24); border-radius: var(--r-xl); background: var(--white); text-decoration: none; transition: transform var(--t-quick) var(--spring); }
+  .back:hover { transform: scale(var(--grow-sm)); }
+  .now { position: fixed; left: var(--pad); top: calc(var(--h-top) + var(--sp-24)); z-index: var(--z-raised); pointer-events: none; }
+  .now b { display: block; font-size: var(--fs-big); font-weight: var(--fw-regular); line-height: var(--lh-snug); letter-spacing: var(--ls-display); }
+  .now span { font-size: var(--fs-md); color: var(--muted); }
+  .foot-bar { position: fixed; inset: auto 0 0; z-index: var(--z-raised); display: grid; justify-items: center; gap: var(--sp-8); padding: var(--sp-12) var(--pad) var(--sp-16); pointer-events: none; }
+  .legend { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-4); pointer-events: auto; }
+  .legend .chip.is-on { background: var(--white); }
+  .tip { margin: 0; font-size: var(--fs-sm); color: var(--muted); text-align: center; }
+  .card { position: fixed; left: 0; top: 0; z-index: var(--z-float); max-width: var(--w-card); padding: var(--sp-12) var(--sp-16); border-radius: var(--r-md); background: var(--white); box-shadow: var(--shadow-float); pointer-events: none; }
+  .card b { display: block; font-weight: var(--fw-medium); }
+  .card i { font-style: normal; font-size: var(--fs-sm); color: var(--muted); }
+  .card p { margin: var(--sp-6) 0 0; font-size: var(--fs-sm); line-height: var(--lh-body); color: var(--ink-soft); }
+  @media (max-width: 640px) { .legend .chip sup { display: none; } }
+</style>
+<script type="importmap">{ "imports": { "three": "../vendor/three/three.module.js" } }</script>
+</head>
+<body>
+<header class="top"><a class="logo" href="../">Skilldex</a><a class="back label" id="back" href="../"></a></header>
+<canvas id="sky" aria-label="Skilldex"></canvas>
+<div class="now" aria-live="polite"><b id="now-name"></b><span id="now-note"></span></div>
+<div class="foot-bar"><nav class="legend" id="legend"></nav><p class="tip" id="tip"></p></div>
+<div class="card" id="card" hidden><b></b><i></i><p></p></div>
+
+<script type="module">
+import * as THREE from 'three';
+import { OrbitControls } from '../vendor/three/OrbitControls.js';
+
+// ---- constants ----
+const FILES = { skills: '../data/skills.json', words: '../data/descriptions.json' };
+const SKY = {
+  seed: 11, golden: Math.PI * (3 - Math.sqrt(5)),
+  radius: 100,                        // the outer shell of faint stars
+  clusterAt: 0.56,                    // how far out the categories sit, as a share of the radius
+  spreadBase: 4, spreadGain: 1.2, spreadClip: 1.9,    // a cluster's size: base + gain * sqrt(skills in it)
+  flatten: 0.55,                      // clusters are a little flat toward the centre, like patches on a globe
+  neighbours: 3,                      // threads from each star to its nearest neighbours
+  dust: 1800, dustSize: [1.6, 3.6], dustAlpha: 0.34,
+  starSize: 4.2, starGain: 5.2, starMax: 20,
+  line: { idle: 0.16, lit: 0.42, dim: 0.04 }, star: { plain: 0.2 }, farAlpha: 0.35,   // far-side stars are fainter, as in the hero
+  spin: 0.55, spinResumeMs: 1800, damping: 0.14,     // auto-rotation speed, and how long after a drag it picks up again
+  camera: { fov: 42, distance: 300, lift: 0.35, min: 140, max: 640 },
+  pick: 2.4, cardGap: 14, maxPixelRatio: 2, tapPx: 5, fitNarrow: 1.75, narrowPx: 640,
+};
+const I18N = {
+  zh: { title: 'agent skill 图鉴', note: (n, c) => `${n} 个 skill，${c} 个分类`, inCat: (n) => `${n} 个 skill · 点击查看`, tip: '拖动旋转 · 滚轮缩放 · 悬停看详情 · 点击打开对应条目', back: '返回目录',
+    cats: { dev: '开发工程', design: '设计前端', automation: '自动化', data: '数据研究', writing: '写作营销', docs: '文档知识', security: '安全', collection: '合集清单', other: '其他' } },
+  en: { back: 'Back to the directory', title: 'A field guide to agent skills', note: (n, c) => `${n} skills in ${c} categories`, inCat: (n) => `${n} skills · click to open`, tip: 'Drag to turn · wheel to zoom · hover for details · click to open',
+    cats: { dev: 'Engineering', design: 'Design', automation: 'Automation', data: 'Research', writing: 'Writing', docs: 'Knowledge', security: 'Security', collection: 'Collections', other: 'Other' } },
+};
+
+THREE.ColorManagement.enabled = false; // the site's colours are used exactly as written
+
+// ---- helpers ----
+const $ = (id) => document.getElementById(id);
+const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+const seeded = (seed) => () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+const params = new URLSearchParams(location.search);
+const stored = (() => { try { return localStorage.getItem('skilldex-lang'); } catch { return null; } })();
+const lang = [params.get('lang'), stored, /^zh\b/i.test(navigator.language || '') ? 'zh' : 'en'].find((l) => l in I18N);
+const T = I18N[lang], nf = new Intl.NumberFormat(lang);
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+$('back').textContent = T.back;
+$('back').href = `../?lang=${lang}`;
+$('tip').textContent = T.tip;
+
+const [skills, words] = await Promise.all([fetch(FILES.skills).then((r) => r.json()), fetch(FILES.words).then((r) => r.json()).catch(() => ({}))]);
+const rand = seeded(SKY.seed), gauss = () => Math.max(-SKY.spreadClip, Math.min(SKY.spreadClip, Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(2 * Math.PI * rand())));
+const onSphere = (i, n, r) => { const y = 1 - (2 * (i + 0.5)) / n, s = Math.sqrt(1 - y * y), a = i * SKY.golden; return new THREE.Vector3(Math.cos(a) * s * r, y * r, Math.sin(a) * s * r); };
+
+// ---- the sky: one cluster per category, spread over an inner sphere, inside a shell of faint stars ----
+const groups = Object.keys(T.cats).map((k) => ({ k, list: skills.filter((e) => e.category === k) })).filter((g) => g.list.length);
+const stars = [];
+groups.forEach((g, i) => {
+  g.colour = new THREE.Color(cssVar(`--c-${g.k}`));
+  g.centre = onSphere(i, groups.length, SKY.radius * SKY.clusterAt);
+  const out = g.centre.clone().normalize(), spread = SKY.spreadBase + SKY.spreadGain * Math.sqrt(g.list.length);
+  g.from = stars.length;
+  for (const e of g.list) {
+    const p = new THREE.Vector3(gauss(), gauss(), gauss()).multiplyScalar(spread);
+    p.addScaledVector(out, -p.dot(out) * (1 - SKY.flatten)).add(g.centre);
+    stars.push({ e, g, p, size: Math.min(SKY.starMax, SKY.starSize + Math.max(0, Math.log10(e.stars) - 3) * SKY.starGain) });
+  }
+  g.to = stars.length;
+});
+const ink = new THREE.Color(cssVar('--ink')), plain = new THREE.Color(cssVar('--muted'));
+
+const canvas = $('sky');
+const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio || 1, SKY.maxPixelRatio));
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(SKY.camera.fov, 1, 1, SKY.camera.max * 3);
+const world = new THREE.Group();
+scene.add(world);
+
+// Stars are plain round dots with a soft edge; the ones on the far side of the ball are fainter.
+const starMaterial = () => new THREE.ShaderMaterial({
+  uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: SKY.farAlpha } },
+  vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
+  fragmentShader: 'varying vec4 vTint; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); gl_FragColor = vec4(vTint.rgb * a, a); }',
+  depthWrite: false, transparent: true, premultipliedAlpha: true,
+});
+function points(list) {
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.Float32BufferAttribute(list.flatMap((s) => [s.p.x, s.p.y, s.p.z]), 3));
+  geo.setAttribute('size', new THREE.Float32BufferAttribute(list.map((s) => s.size), 1));
+  geo.setAttribute('tint', new THREE.Float32BufferAttribute(new Float32Array(list.length * 4), 4));
+  const mesh = new THREE.Points(geo, starMaterial());
+  world.add(mesh);
+  return mesh;
+}
+const dust = Array.from({ length: SKY.dust }, (_, i) => ({ p: onSphere(i, SKY.dust, SKY.radius * (0.94 + rand() * 0.12)).applyAxisAngle(new THREE.Vector3(0, 1, 0), rand()), size: SKY.dustSize[0] + rand() * (SKY.dustSize[1] - SKY.dustSize[0]), a: SKY.dustAlpha * (0.4 + rand() * 0.6) }));
+const dustMesh = points(dust);
+dust.forEach((d, i) => dustMesh.geometry.attributes.tint.setXYZW(i, plain.r, plain.g, plain.b, d.a));
+const starMesh = points(stars);
+
+// threads: every star to its nearest neighbours inside the same category
+const pairs = [];
+for (const g of groups) {
+  const seen = new Set();
+  for (let i = g.from; i < g.to; i++) {
+    const near = [];
+    for (let j = g.from; j < g.to; j++) if (j !== i) near.push([stars[i].p.distanceToSquared(stars[j].p), j]);
+    near.sort((a, b) => a[0] - b[0]);
+    for (const [, j] of near.slice(0, SKY.neighbours)) { const key = i < j ? `${i}-${j}` : `${j}-${i}`; if (!seen.has(key)) { seen.add(key); pairs.push([i, j]); } }
+  }
+}
+const lineGeo = new THREE.BufferGeometry();
+lineGeo.setAttribute('position', new THREE.Float32BufferAttribute(pairs.flatMap(([a, b]) => [...stars[a].p.toArray(), ...stars[b].p.toArray()]), 3));
+lineGeo.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(pairs.length * 8), 4));
+world.add(new THREE.LineSegments(lineGeo, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false })));
+
+// ---- highlighting: with nothing chosen every cluster keeps its colour; choosing one turns the rest plain grey ----
+let lit = null, over = null, dirty = true;
+function tint() {
+  const t = starMesh.geometry.attributes.tint, c = lineGeo.attributes.color;
+  stars.forEach((s, i) => {
+    const on = !lit || s.g === lit, col = on ? s.g.colour : plain;
+    t.setXYZW(i, col.r, col.g, col.b, on ? 1 : SKY.star.plain);
+  });
+  pairs.forEach(([a], i) => {
+    const g = stars[a].g, alpha = !lit ? SKY.line.idle : g === lit ? SKY.line.lit : SKY.line.dim;
+    c.setXYZW(i * 2, ink.r, ink.g, ink.b, alpha);
+    c.setXYZW(i * 2 + 1, ink.r, ink.g, ink.b, alpha);
+  });
+  t.needsUpdate = c.needsUpdate = true;
+  for (const b of $('legend').children) b.classList.toggle('is-on', lit && b.dataset.cat === lit.k);
+  $('now-name').textContent = lit ? T.cats[lit.k] : T.title;
+  $('now-note').textContent = lit ? T.inCat(nf.format(lit.list.length)) : T.note(nf.format(skills.length), groups.length);
+  dirty = true;
+}
+$('legend').replaceChildren(...groups.map((g) => {
+  const b = Object.assign(document.createElement('button'), { type: 'button', className: 'chip', textContent: T.cats[g.k] });
+  b.dataset.cat = g.k;
+  b.style.setProperty('--bg', `var(--c-${g.k})`);
+  b.append(Object.assign(document.createElement('sup'), { textContent: nf.format(g.list.length) }));
+  return b;
+}));
+const byKey = (k) => groups.find((g) => g.k === k) || null;
+let pinned = null; // a category kept lit from the legend while the pointer is elsewhere
+const light = (g) => { if (g !== lit) { lit = g; tint(); } };
+$('legend').addEventListener('pointerover', (ev) => { const b = ev.target.closest('button'); if (b) light(byKey(b.dataset.cat)); });
+$('legend').addEventListener('pointerleave', () => light(pinned));
+$('legend').addEventListener('focusin', (ev) => light(byKey(ev.target.dataset.cat)));
+$('legend').addEventListener('focusout', () => light(pinned));
+$('legend').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) location.href = `../?cat=${b.dataset.cat}&lang=${lang}#directory`; });
+tint();
+
+// ---- camera: drag to turn, wheel to zoom, and it keeps turning slowly by itself ----
+const controls = new OrbitControls(camera, canvas);
+Object.assign(controls, { enableDamping: true, dampingFactor: SKY.damping, enablePan: false, minDistance: SKY.camera.min, maxDistance: SKY.camera.max, autoRotate: !still, autoRotateSpeed: SKY.spin });
+let resume = 0;
+controls.addEventListener('start', () => { clearTimeout(resume); controls.autoRotate = false; });
+controls.addEventListener('end', () => { resume = setTimeout(() => { controls.autoRotate = !still && !over; }, SKY.spinResumeMs); });
+controls.addEventListener('change', () => { dirty = true; });
+camera.position.set(0, SKY.radius * SKY.camera.lift, SKY.camera.distance);
+function resize() {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  renderer.setSize(w, h, false);
+  camera.aspect = w / h;
+  camera.position.setLength(SKY.camera.distance * (w < SKY.narrowPx ? SKY.fitNarrow : 1));
+  camera.updateProjectionMatrix();
+  for (const m of [starMesh.material, dustMesh.material]) {
+    m.uniforms.scale.value = h * renderer.getPixelRatio() * 0.5;
+    m.uniforms.near.value = camera.position.length() - SKY.radius;
+    m.uniforms.far.value = camera.position.length() + SKY.radius;
+  }
+  dirty = true;
+}
+addEventListener('resize', resize);
+resize();
+
+// ---- pointing at a star ----
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(), card = $('card');
+ray.params.Points.threshold = SKY.pick;
+function pick(ev) {
+  const box = canvas.getBoundingClientRect();
+  mouse.set(((ev.clientX - box.left) / box.width) * 2 - 1, -((ev.clientY - box.top) / box.height) * 2 + 1);
+  ray.setFromCamera(mouse, camera);
+  const hit = ray.intersectObject(starMesh)[0];
+  return hit ? stars[hit.index] : null;
+}
+let down = null;
+canvas.addEventListener('pointerdown', (ev) => { down = { x: ev.clientX, y: ev.clientY }; });
+canvas.addEventListener('pointermove', (ev) => {
+  if (ev.buttons) return;
+  const s = pick(ev);
+  if (s !== over) {
+    over = s;
+    canvas.classList.toggle('is-over', Boolean(s));
+    card.hidden = !s;
+    controls.autoRotate = !still && !s;   // the sky holds still while a star is being read
+    if (s) {
+      const w = words[s.e.id];
+      card.children[0].textContent = s.e.name;
+      card.children[1].textContent = `★ ${nf.format(s.e.stars)} · ${T.cats[s.g.k]} · ${s.e.repo}`;
+      card.children[2].textContent = (w && w[lang]) || s.e.description || '';
+    }
+    light(s ? s.g : pinned);
+  }
+  if (s) {
+    const r = card.getBoundingClientRect(), x = Math.min(innerWidth - r.width - SKY.cardGap, ev.clientX + SKY.cardGap), y = Math.min(innerHeight - r.height - SKY.cardGap, ev.clientY + SKY.cardGap);
+    card.style.transform = `translate(${x}px, ${y}px)`;
+  }
+});
+canvas.addEventListener('pointerleave', () => { over = null; card.hidden = true; canvas.classList.remove('is-over'); controls.autoRotate = !still; light(pinned); });
+canvas.addEventListener('pointerup', (ev) => {
+  if (!down || Math.hypot(ev.clientX - down.x, ev.clientY - down.y) > SKY.tapPx) return;
+  const s = pick(ev);
+  if (s) location.href = `../?q=${encodeURIComponent(s.e.name)}&lang=${lang}#directory`;
+});
+
+// ---- drawing: only while something is moving, and never in a background tab ----
+renderer.setAnimationLoop(() => {
+  if (document.hidden) return;
+  if (controls.update() || dirty) { dirty = false; renderer.render(scene, camera); }
+});
+
+</script>
+</body>
+</html>
