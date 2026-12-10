@@ -32,21 +32,21 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
 
 /* header */
 .top { position: absolute; inset: 0 0 auto 0; z-index: 4; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 24px var(--pad); }
-.logo { font-size: 30px; font-weight: 500; letter-spacing: -0.05em; text-decoration: none; }
+.logo { font-size: 34px; font-weight: 500; letter-spacing: -0.05em; text-decoration: none; }
 .nav { display: flex; align-items: center; gap: 4px; }
 /* Navigation: neighbouring shapes are fused; the one under the pointer pulls free with a little spring. */
 .meta { display: grid; }
 .meta__goo, .meta__row { grid-area: 1 / 1; display: flex; }
 .meta__goo { filter: url(#gooey); pointer-events: none; }
 .meta__row { position: relative; z-index: 1; }
-.meta__goo span, .meta__row a { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; font-size: 13px; font-weight: 500; letter-spacing: -0.02em; text-transform: uppercase; white-space: nowrap; transition: margin 0.5s var(--spring); }
-.meta__goo span { border-radius: 14px; background: var(--white); color: transparent; }
+.meta__goo span, .meta__row a { display: inline-flex; align-items: center; height: 50px; padding: 0 26px; font-size: 15px; font-weight: 500; letter-spacing: -0.02em; text-transform: uppercase; white-space: nowrap; transition: margin 0.5s var(--spring); }
+.meta__goo span { border-radius: 17px; background: var(--white); color: transparent; }
 .meta__row a { text-decoration: none; }
-.meta__goo .on, .meta__row .on { margin: 0 9px; }
+.meta__goo .on, .meta__row .on { margin: 0 11px; }
 .meta__goo span:first-child.on, .meta__row a:first-child.on { margin-left: 0; }
 .meta__goo span:last-child.on, .meta__row a:last-child.on { margin-right: 0; }
 .defs { position: absolute; }
-.lang { height: 40px; margin-left: 14px; padding: 0 2px; border: 0; font-size: 13px; font-weight: 500; text-transform: uppercase; cursor: pointer; }
+.lang { height: 50px; margin-left: 18px; padding: 0 2px; border: 0; font-size: 15px; font-weight: 500; text-transform: uppercase; cursor: pointer; }
 
 /* hero: the makers' avatars drift around the one sentence and the search */
 .hero { position: relative; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: 120px var(--pad) 96px; overflow: hidden; }
@@ -180,6 +180,9 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
   :root { --pad: 16px; }
   .top { padding-top: 16px; }
   .meta__goo span:not(:nth-child(3)), .meta__row a:not(#submit) { display: none; }
+  .meta__goo span, .meta__row a { height: 44px; padding: 0 20px; font-size: 14px; }
+  .lang { height: 44px; margin-left: 12px; font-size: 14px; }
+  .logo { font-size: 30px; }
   .hero { padding-top: 96px; }
   .neb { min-height: 760px; }
   .cat { font-size: 1.45rem; }

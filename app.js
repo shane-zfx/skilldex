@@ -398,7 +398,7 @@
       const [x, y, size, depth, o] = SLOTS[i], dx = (x - 50) / 50, dy = (y - 50) / 50;
       const r = Math.max(0.7, Math.hypot(dx, dy));
       const node = el('button', { type: 'button', class: 'tile', tabindex: '-1', title: e.repo, 'data-q': e.name, style: tint(e.category) }, face(e, 240));
-      return { node, r, a: Math.atan2(dy, dx), w: 0.034 / Math.pow(r, 1.5), size, depth, o, born: 0.15 + i * 0.045 };
+      return { node, r, a: Math.atan2(dy, dx), w: 0.034 / Math.pow(r, 1.5), size, o, born: 0.15 + i * 0.045, phase: (rand() * 2 - 1) * 2.2 };
     });
     box.append(...tiles.map((t) => t.node));
     const ink = cssVar('--ink');
@@ -407,22 +407,20 @@
       const r = 0.2 + Math.pow(rand(), 0.8) * 1.15; // two loose spiral arms
       return { r, a: (i % 2) * 3.1416 + r * 2.6 + (rand() - 0.5) * 1.5, w: 0.034 / Math.pow(Math.max(r, 0.35), 1.5), size: 0.6 + rand() * 1.9, color: palette[Math.floor(rand() * palette.length)], o: 0.25 + rand() * 0.5 };
     });
-    let mx = 0, my = 0;
-    if (!still && matchMedia('(pointer: fine)').matches) {
-      hero.addEventListener('pointermove', (ev) => {
-        const r = hero.getBoundingClientRect();
-        mx = ((ev.clientX - r.left) / r.width - 0.5) * -2;
-        my = ((ev.clientY - r.top) / r.height - 0.5) * -2;
-      });
-    }
-    let px = 0, py = 0;
+    // Moving the mouse over the hero holds the orbits still; three seconds after it stops they turn again.
+    let lastMove = -Infinity;
+    if (!still) hero.addEventListener('pointermove', (ev) => { if (ev.pointerType === 'mouse') lastMove = performance.now(); });
+    let orbit = 0, speed = 1, prev = 0;
     animate(hero, (t) => {
       const [g, W, H] = fit(canvas), scale = Math.max(0.55, Math.min(1, W / 1280));
       const hr = hero.getBoundingClientRect(), tr = text.getBoundingClientRect(), sr = sun.getBoundingClientRect();
       // Everything revolves around the search box, the way planets go round a star.
       const cx = sr.left - hr.left + sr.width / 2, cy = sr.top - hr.top + sr.height / 2;
       const box0 = { l: tr.left - hr.left - 24, r: tr.right - hr.left + 24, t: tr.top - hr.top - 20, b: tr.bottom - hr.top + 12 };
-      px += (mx - px) * 0.06; py += (my - py) * 0.06;
+      const dt = Math.max(0, t - prev), held = performance.now() - lastMove < 3000;
+      prev = t;
+      speed += ((held ? 0 : 1) - speed) * Math.min(1, dt * (held ? 8 : 1.6)); // stops quickly, picks up gently
+      orbit += dt * speed;
       // How far a point sits outside the sentence and search, 0 (inside) to 1.
       const clear = (x, y, half) => Math.max(0, Math.min(1, (Math.max(box0.l - x, x - box0.r, box0.t - y, y - box0.b) - half) / 40 + 1));
       // the orbits themselves, drawn faintly
@@ -431,25 +429,29 @@
       for (const r of [0.62, 0.82, 1.04, 1.28]) {
         g.globalAlpha = 0.07;
         g.beginPath();
-        g.ellipse(cx + px * 6, cy + py * 6, r * W * 0.5, r * H * 0.5, 0, 0, 6.283);
+        g.ellipse(cx, cy, r * W * 0.5, r * H * 0.5, 0, 0, 6.283);
         g.stroke();
       }
       for (const d of dust) {
-        const ang = d.a + t * d.w, x = cx + Math.cos(ang) * d.r * W * 0.5, y = cy + Math.sin(ang) * d.r * H * 0.5;
+        const ang = d.a + orbit * d.w, x = cx + Math.cos(ang) * d.r * W * 0.5, y = cy + Math.sin(ang) * d.r * H * 0.5;
         g.globalAlpha = d.o * (0.25 + 0.75 * clear(x, y, 0));
         g.fillStyle = d.color;
         g.beginPath();
-        g.arc(x + px * 6, y + py * 6, d.size, 0, 6.283);
+        g.arc(x, y, d.size, 0, 6.283);
         g.fill();
       }
       g.globalAlpha = 1;
       for (const tile of tiles) {
-        const ang = tile.a + t * tile.w, s = Math.round(tile.size * scale);
+        const turned = orbit * tile.w, ang = tile.a + turned, s = Math.round(tile.size * scale);
         const x = cx + Math.cos(ang) * tile.r * W * 0.5, y = cy + Math.sin(ang) * tile.r * H * 0.5;
         const k = still ? 1 : Math.max(0, Math.min(1, (t - tile.born) / 0.9)), grow = 1 - Math.pow(1 - k, 3); // arrival, once
+        // Along its orbit each avatar slowly comes into view, holds, then fades away, twice a lap.
+        const wave = still ? 1 : Math.max(0, Math.min(1, (Math.cos(turned * 2 + tile.phase) + 0.45) / 0.9)), shown = wave * wave * (3 - 2 * wave);
+        const opacity = tile.o * grow * shown * (0.05 + 0.95 * clear(x, y, s * 0.5 + 40));
         tile.node.style.width = tile.node.style.height = `${s}px`;
-        tile.node.style.opacity = (tile.o * grow * (0.05 + 0.95 * clear(x, y, s * 0.5 + 40))).toFixed(3);
-        tile.node.style.transform = `translate(${(x - s / 2 + px * tile.depth).toFixed(1)}px, ${(y - s / 2 + py * tile.depth).toFixed(1)}px) scale(${(0.6 + 0.4 * grow).toFixed(3)})`;
+        tile.node.style.opacity = opacity.toFixed(3);
+        tile.node.style.pointerEvents = opacity < 0.2 ? 'none' : '';
+        tile.node.style.transform = `translate(${Math.round(x - s / 2)}px, ${Math.round(y - s / 2)}px) scale(${((0.6 + 0.4 * grow) * (0.82 + 0.18 * shown)).toFixed(3)})`;
       }
     });
   }

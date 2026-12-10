@@ -1,54 +1,54 @@
 # Skilldex
 
-收录 GitHub 上高 star agent skill 的索引站：仓库地址、简要说明、安装命令，可直接跳到具体仓库和目录。
+English | [中文](README.zh-CN.md)
 
-An index of highly starred agent skills on GitHub: repository links, one-line summaries and copyable install commands. The site is bilingual (中文 / English) and updated weekly. To add your own skill, [open a submission](../../issues/new?template=submit-skill.yml).
+An index of highly starred agent skills on GitHub. Each entry has a link to the repository, a one-line summary and install commands you can copy with one click. The site is available in English and Chinese and is updated weekly.
 
-- 网站：GitHub Pages，纯静态，无构建步骤
-- 数据：[`data/skills.json`](data/skills.json)
-- 每周采集：Claude 定时任务运行 [`scripts/collect.mjs`](scripts/collect.mjs) ，并逐条复核新条目
-- 作者提交：[填写表单](../../issues/new?template=submit-skill.yml)，自动检查后生成合并请求
+- Site: GitHub Pages, plain static files, no build step
+- Data: [`data/skills.json`](data/skills.json)
+- Weekly update: a scheduled task runs [`scripts/collect.mjs`](scripts/collect.mjs) and reviews every new entry
+- Submissions: [fill in the form](../../issues/new?template=submit-skill.yml); a pull request is opened once the automatic check passes
 
-## 收录规则
+## What gets listed
 
-自动收录的仓库要同时满足：
+A repository is listed automatically when all of these hold:
 
-1. star 数不低于 `config.json` 里的 `minStars`（默认 1000），不是 fork，没有归档；
-2. 用话题（如 `agent-skills`、`claude-skills`）或名称、简介表明自己是 skill；
-3. 仓库里确实有 `SKILL.md` 或 `.claude-plugin/marketplace.json`，或者是一份 skill 清单。
+1. It has at least `minStars` stars (set in `config.json`, 1000 by default), is not a fork and is not archived.
+2. It presents itself as a skill, through topics such as `agent-skills` or `claude-skills`, or through its name and description.
+3. It really contains a `SKILL.md` or a `.claude-plugin/marketplace.json`, or it is a list of skills.
 
-作者自己提交的 skill 不受 star 门槛限制（`submissionMinStars`，默认 0），在网站上标注“作者提交”，由维护者合并前确认。
+Skills submitted by their authors are not held to the star minimum (`submissionMinStars`, 0 by default). They are marked "Author submitted" on the site and a maintainer confirms them before merging.
 
-不想收录的仓库写进 [`data/blocklist.json`](data/blocklist.json)：`[{ "repo": "owner/name", "reason": "原因" }]`。
+To keep a repository out, add it to [`data/blocklist.json`](data/blocklist.json): `[{ "repo": "owner/name", "reason": "why" }]`.
 
-## 提交你的 skill
+## Submit your skill
 
-1. 打开[提交表单](../../issues/new?template=submit-skill.yml)，填仓库地址、说明和分类；
-2. 机器人检查仓库是否公开、是否有 `SKILL.md`，结果会回复在 issue 里；
-3. 检查通过后自动生成合并请求，维护者合并即上线。
+1. Open the [submission form](../../issues/new?template=submit-skill.yml) and enter the repository URL, a short description and a category.
+2. A bot checks that the repository is public and contains a `SKILL.md`, then replies on the issue with the result.
+3. When the check passes, a pull request is opened. The entry goes live once a maintainer merges it.
 
-要修改已收录的条目，直接改 `data/skills.json` 提合并请求。
+To change an existing entry, edit `data/skills.json` in a pull request.
 
-## 数据格式
+## Data format
 
-`data/skills.json` 是一个数组，每条：
+`data/skills.json` is an array. Each entry has:
 
-| 字段 | 说明 |
+| Field | Meaning |
 | --- | --- |
-| `id` | 唯一标识，`owner/repo` 或 `owner/repo/目录` |
-| `name` `repo` `path` `url` | 名称、仓库、skill 所在目录、跳转地址 |
-| `description` `descriptionZh` | 原始简介（英文界面显示）和中文说明（中文界面显示），缺哪个就回退到另一个 |
-| `installs` | 安装命令数组，每项 `{ via, cmd }`：`npx` 通用命令、`claude` 插件市场、`git` 直接克隆、`author` 作者提供；清单类为空 |
-| `kind` | `skill` 单个、`collection` 技能集、`list` 清单 |
+| `id` | Unique key: `owner/repo`, or `owner/repo/folder` |
+| `name` `repo` `path` `url` | Name, repository, the skill's folder, and the link target |
+| `description` `descriptionZh` | The original description (shown in English) and a Chinese summary (shown in Chinese); each falls back to the other |
+| `installs` | Install commands, each `{ via, cmd }`: `npx` (universal), `claude` (plugin marketplace), `git` (plain clone), `author` (provided by the author). Empty for lists |
+| `kind` | `skill` (single skill), `collection` (skill pack), `list` |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
-| `source` | `auto` 自动收录，`submitted` 作者提交 |
-| `stars` `topics` `language` `license` `pushedAt` `skillCount` | 采集器每周刷新 |
+| `source` | `auto` (collected) or `submitted` (by the author) |
+| `stars` `avatar` `topics` `language` `license` `pushedAt` `skillCount` | Refreshed by the collector every week |
 
-技能集内部的 skill 列表单独放在 `data/packs.json`：`{ "owner/repo": { pushedAt, total, skills: [目录, …] } }`，每个技能集最多列 60 个，由采集器维护，不要手工改。页面用它生成每个 skill 的 `npx skills add owner/repo --skill 名称` 命令。
+The skills inside each pack are kept in `data/packs.json`: `{ "owner/repo": { pushedAt, total, skills: [folder, …] } }`, at most 60 per pack. The collector maintains this file; do not edit it by hand. The site uses it to offer `npx skills add owner/repo --skill name` for each skill.
 
-采集器只刷新最后一行的统计字段，其余字段一经写入就不再覆盖，可以放心手工修改。
+The collector only refreshes the fields in the last row of the table. Everything else is left alone once written, so hand edits are safe.
 
-## 本地运行
+## Run it locally
 
 ```bash
 python3 -m http.server 8000
@@ -58,10 +58,10 @@ python3 -m http.server 8000
 node scripts/collect.mjs --dry-run
 ```
 
-采集器需要 Node 22 和 git。设置了 `GITHUB_TOKEN` 时搜索更快；没有也能跑。
+The collector needs Node 22 and git. Searches are faster with `GITHUB_TOKEN` set, but it runs without one.
 
-## 部署
+## Deploy
 
-仓库 Settings → Pages → Source 选 “Deploy from a branch”，分支 `main`，目录 `/ (root)`。
+In the repository, go to Settings → Pages → Source, choose "Deploy from a branch", branch `main`, folder `/ (root)`.
 
-作者提交流程还需要：Settings → Actions → General → Workflow permissions 里勾选 “Allow GitHub Actions to create and approve pull requests”。
+The submission flow also needs Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests".
