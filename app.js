@@ -1,154 +1,96 @@
-// SKILL 宇宙: loads data/skills.json and renders the catalogue.
+// Skilldex: loads data/skills.json and renders the index.
 (() => {
-  const PAGE = 60;
-  const BASE = document.documentElement.dataset.base || '';
-  const CATEGORIES = [
-    ['', '全部'],
-    ['dev', '开发工程'],
-    ['design', '设计与前端'],
-    ['automation', '自动化与工具'],
-    ['data', '数据与研究'],
-    ['writing', '写作与营销'],
-    ['docs', '文档与知识'],
-    ['security', '安全'],
-    ['collection', '合集与清单'],
-    ['other', '其他'],
-  ];
+  const PAGE = 80;
+  const CATS = { dev: '开发工程', design: '设计前端', automation: '自动化', data: '数据研究', writing: '写作营销', docs: '文档知识', security: '安全', collection: '合集清单', other: '其他' };
   const KINDS = { skill: '单个 skill', collection: '技能集', list: '清单' };
+  // Topics too generic to be useful as suggested keywords.
+  const DULL = /^(python|typescript|javascript|rust|golang|go|developer-tools|productivity|automation|ai|llm|agents?|skills?|claude|codex|cursor|gemini|openai|anthropic|awesome|mcp|opencode|openclaw|antigravity|copilot|.*(skills?|agents?|claude|code|codex|cli|ai|list|plugin|plugins)$|ai-.*|agentic.*)$/;
   const $ = (id) => document.getElementById(id);
-  const els = {
-    rows: $('rows'), tabs: $('tabs'), status: $('status'), empty: $('empty'), error: $('error'),
-    more: $('more'), q: $('q'), kind: $('kind'), sort: $('sort'), readouts: $('readouts'),
-  };
-  const fmt = new Intl.NumberFormat('en-US');
-  let all = [];
-  let minStars = 1000;
-  let shown = PAGE;
+  const nf = new Intl.NumberFormat('en-US');
+  const rows = $('rows'), input = $('q');
+  let all = [], shown = PAGE;
 
-  // Links follow the repository the site is served from.
-  const repo = (() => {
-    const host = location.hostname;
-    const first = location.pathname.split('/').filter(Boolean)[0];
-    if (host.endsWith('.github.io') && first) return `${host.split('.')[0]}/${first}`;
-    return document.documentElement.dataset.repo;
-  })();
-  for (const a of document.querySelectorAll('[data-repo-link]')) a.href = `https://github.com/${repo}`;
-  for (const a of document.querySelectorAll('[data-submit-link]')) {
-    a.href = `https://github.com/${repo}/issues/new?template=submit-skill.yml`;
-  }
+  const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
+  const repo = host.endsWith('.github.io') && first ? `${host.split('.')[0]}/${first}` : document.documentElement.dataset.repo;
+  $('repo').href = `https://github.com/${repo}`;
+  $('submit').href = `https://github.com/${repo}/issues/new?template=submit-skill.yml`;
 
-  // Filters live in the URL so a view can be shared.
+  // Search, category and sort live in the URL so a view can be shared.
   const params = new URLSearchParams(location.search);
-  const state = {
-    q: params.get('q') || '',
-    cat: params.get('cat') || '',
-    kind: params.get('kind') || '',
-    sort: params.get('sort') || 'stars',
-  };
-  els.q.value = state.q;
-  els.kind.value = state.kind;
-  els.sort.value = state.sort;
-  if (!els.sort.value) els.sort.value = state.sort = 'stars';
+  const state = { q: params.get('q') || '', cat: params.get('cat') || '', sort: params.get('sort') || 'stars' };
+  input.value = state.q;
+  $('sort').value = state.sort;
+  if (!$('sort').value) $('sort').value = state.sort = 'stars';
 
-  function syncUrl() {
-    const p = new URLSearchParams();
-    if (state.q) p.set('q', state.q);
-    if (state.cat) p.set('cat', state.cat);
-    if (state.kind) p.set('kind', state.kind);
-    if (state.sort !== 'stars') p.set('sort', state.sort);
-    const s = p.toString();
-    history.replaceState(null, '', s ? `?${s}` : location.pathname);
-  }
-
-  function el(tag, attrs = {}, ...children) {
-    const node = document.createElement(tag);
+  function el(tag, attrs = {}, ...kids) {
+    const n = document.createElement(tag);
     for (const [k, v] of Object.entries(attrs)) {
-      if (v === false || v == null) continue;
-      if (k === 'class') node.className = v;
-      else if (k === 'text') node.textContent = v;
-      else node.setAttribute(k, v === true ? '' : v);
+      if (v == null || v === false) continue;
+      if (k === 'text') n.textContent = v; else if (k === 'class') n.className = v; else n.setAttribute(k, v === true ? '' : v);
     }
-    for (const c of children) if (c) node.append(c);
-    return node;
+    for (const c of kids.flat()) if (c) n.append(c);
+    return n;
   }
 
-  function matches(e, terms) {
-    if (state.kind && e.kind !== state.kind) return false;
-    if (!terms.length) return true;
-    return terms.every((t) => e._text.includes(t));
+  const terms = () => state.q.toLowerCase().split(/\s+/).filter(Boolean);
+
+  /** Text with the search terms wrapped in <mark>. */
+  function lit(text, words) {
+    if (!words.length) return [text];
+    const re = new RegExp(`(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'ig');
+    return text.split(re).map((part, i) => (i % 2 ? el('mark', { text: part }) : part));
   }
 
-  function filtered(ignoreCategory) {
-    const terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-    const list = all.filter((e) => matches(e, terms) && (ignoreCategory || !state.cat || e.category === state.cat));
+  function search(ignoreCat) {
+    const words = terms();
+    const list = all.filter((e) => (ignoreCat || !state.cat || e.category === state.cat) && words.every((w) => e._text.includes(w)));
     const by = {
       stars: (a, b) => b.stars - a.stars,
-      new: (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || b.stars - a.stars,
       active: (a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || ''),
-      name: (a, b) => a.name.localeCompare(b.name),
-    };
-    return list.sort(by[state.sort] || by.stars);
+      new: (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || b.stars - a.stars,
+    }[state.sort];
+    // With a query, a hit in the name outranks a hit in the description.
+    const hit = (e) => (words.length && words.every((w) => e._name.includes(w)) ? 1 : 0);
+    return list.sort((a, b) => hit(b) - hit(a) || by(a, b));
   }
 
-  function renderTabs() {
-    const counts = {};
-    const base = filtered(true);
-    for (const e of base) counts[e.category] = (counts[e.category] || 0) + 1;
-    els.tabs.replaceChildren(
-      ...CATEGORIES.filter(([key]) => !key || counts[key] || key === state.cat).map(([key, label]) =>
-        el('button', { type: 'button', class: 'tab', role: 'tab', 'aria-selected': String(state.cat === key), 'data-cat': key },
-          el('span', { text: label }),
-          el('span', { class: 'tab__n', text: fmt.format(key ? counts[key] || 0 : base.length) })),
-      ),
-    );
-  }
-
-  function row(e, i, maxLog) {
-    const [owner, name] = e.repo.split('/');
-    const title = e.name || name;
-    const meta = el('ul', { class: 'row__meta' },
-      el('li', { class: 'tag', text: KINDS[e.kind] || e.kind }),
-      e.source === 'submitted' && el('li', { class: 'tag', text: '作者提交' }),
-      e.kind === 'collection' && e.skillCount > 1 && el('li', { text: `${fmt.format(e.skillCount)} 个 skill` }),
-      e.language && el('li', { text: e.language }),
-      e.license && el('li', { text: e.license }),
-      e.addedAt && el('li', { text: `${e.addedAt} 收录` }));
-    const width = Math.max(4, Math.round((Math.log10(Math.max(e.stars, 1)) / maxLog) * 100));
-    const install = e.install
-      ? el('div', { class: 'cmd' },
-          el('code', { text: e.install, tabindex: '0', 'aria-label': `安装命令：${e.install}` }),
-          el('button', { type: 'button', class: 'copy', 'data-copy': e.install, 'aria-label': `复制 ${title} 的安装命令`, text: '复制' }))
-      : el('a', { class: 'row__open', href: e.url, target: '_blank', rel: 'noopener', text: '清单类仓库，打开查看' });
+  function row(e, i, words) {
+    const get = e.install
+      ? el('button', { type: 'button', class: 'cmd', 'data-copy': e.install, title: e.install, 'aria-label': `复制 ${e.name} 的安装命令：${e.install}` },
+          el('code', { text: e.install }), el('span', { text: '复制' }))
+      : el('a', { class: 'cmd cmd--link', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: '清单类仓库，无需安装' }), el('span', { text: '打开' }));
     return el('li', { class: 'row' },
-      el('span', { class: 'row__rank', text: String(i + 1).padStart(2, '0') }),
-      el('div', { class: 'row__main' },
-        el('h3', { class: 'row__name' },
-          el('a', { href: e.url, target: '_blank', rel: 'noopener' },
-            el('span', { class: 'row__owner', text: `${owner} / ` }),
-            el('span', { text: title }))),
-        el('p', { class: 'row__desc', text: e.descriptionZh || e.description || '作者没有填写说明。' }),
-        meta),
-      el('div', { class: 'row__stars' },
-        el('span', { class: 'row__count', text: fmt.format(e.stars), title: `${fmt.format(e.stars)} star` }),
-        el('span', { class: 'row__bar', 'aria-hidden': 'true' }, el('i', { style: `width:${width}%` }))),
-      el('div', { class: 'row__install' }, install));
+      el('span', { class: 'k', text: String(i + 1).padStart(3, '0') }),
+      el('div', {},
+        el('h2', { class: 'n' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, lit(e.name, words)), el('small', {}, lit(e._owner, words))),
+        el('p', { class: 'd' }, lit(e._desc, words)),
+        el('ul', { class: 'm' }, el('li', { text: CATS[e.category] || e.category }), el('li', { text: KINDS[e.kind] || e.kind }),
+          e.skillCount > 1 && el('li', { text: `${nf.format(e.skillCount)} 个 skill` }), e.source === 'submitted' && el('li', { text: '作者提交' }),
+          e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license }))),
+      el('div', { class: 'get' }, el('span', { class: 's', text: '★ ' + nf.format(e.stars) }), get));
   }
 
   function render() {
-    renderTabs();
-    const list = filtered(false);
-    const maxLog = Math.log10(Math.max(...all.map((e) => e.stars), 10));
-    const page = list.slice(0, shown);
-    els.rows.replaceChildren(...page.map((e, i) => row(e, i, maxLog)));
-    els.rows.setAttribute('aria-busy', 'false');
-    els.rows.hidden = list.length === 0;
-    els.empty.hidden = list.length !== 0;
-    els.error.hidden = true;
-    els.more.hidden = list.length <= shown;
-    els.status.textContent = list.length
-      ? `共 ${fmt.format(list.length)} 条，当前显示 ${fmt.format(page.length)} 条`
-      : '';
-    syncUrl();
+    const words = terms(), list = search(false), base = search(true);
+    const count = {};
+    for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
+    $('big').textContent = nf.format(list.length);
+    $('count').textContent = state.q || state.cat ? `匹配 ${list.length} / 共 ${all.length}` : `共 ${all.length} 个`;
+    $('clear').hidden = !state.q;
+    $('hint').hidden = Boolean(state.q);
+    $('cats').replaceChildren(...[['', '全部', base.length], ...Object.entries(CATS).map(([k, v]) => [k, v, count[k] || 0])]
+      .map(([k, v, c]) => el('button', { type: 'button', 'aria-pressed': String(state.cat === k), 'data-cat': k, disabled: !c && state.cat !== k }, v, el('sup', { text: c }))));
+    rows.replaceChildren(...list.slice(0, shown).map((e, i) => row(e, i, words)));
+    if (!list.length) {
+      rows.replaceChildren(el('li', { class: 'none' }, el('strong', { text: `没有找到“${state.q}”` }),
+        el('span', { text: '换个关键词试试，英文关键词通常命中更多；也可以把它提交进来。' })));
+    }
+    $('more').hidden = list.length <= shown;
+    const p = new URLSearchParams();
+    if (state.q) p.set('q', state.q);
+    if (state.cat) p.set('cat', state.cat);
+    if (state.sort !== 'stars') p.set('sort', state.sort);
+    history.replaceState(null, '', p.toString() ? `?${p}` : location.pathname);
   }
 
   function update(patch) {
@@ -157,81 +99,76 @@
     render();
   }
 
-  let typing;
-  els.q.addEventListener('input', () => {
-    clearTimeout(typing);
-    typing = setTimeout(() => update({ q: els.q.value.trim() }), 120);
-  });
-  $('tools').addEventListener('submit', (ev) => ev.preventDefault());
-  els.kind.addEventListener('change', () => update({ kind: els.kind.value }));
-  els.sort.addEventListener('change', () => update({ sort: els.sort.value }));
-  els.tabs.addEventListener('click', (ev) => {
-    const tab = ev.target.closest('.tab');
-    if (tab) update({ cat: tab.dataset.cat });
-  });
-  $('reset').addEventListener('click', () => {
-    els.q.value = '';
-    els.kind.value = '';
-    update({ q: '', cat: '', kind: '' });
-    els.q.focus();
-  });
-  $('more-btn').addEventListener('click', () => {
-    shown += PAGE;
-    render();
-  });
-  $('retry').addEventListener('click', load);
-
-  els.rows.addEventListener('click', async (ev) => {
-    const btn = ev.target.closest('.copy');
-    if (!btn) return;
+  let toastTimer;
+  async function copy(btn) {
     const text = btn.dataset.copy;
     try {
       await navigator.clipboard.writeText(text);
     } catch {
-      const area = el('textarea', { class: 'visually-hidden' });
-      area.value = text;
-      document.body.append(area);
-      area.select();
+      const t = el('textarea', { class: 'visually-hidden' });
+      t.value = text;
+      document.body.append(t);
+      t.select();
       document.execCommand('copy');
-      area.remove();
+      t.remove();
     }
-    btn.textContent = '已复制';
+    const label = btn.querySelector('span');
+    label.textContent = '已复制';
     btn.dataset.done = '';
-    setTimeout(() => {
-      btn.textContent = '复制';
-      delete btn.dataset.done;
-    }, 1600);
+    setTimeout(() => { label.textContent = '复制'; delete btn.dataset.done; }, 1600);
+    const toast = $('toast');
+    toast.replaceChildren('已复制到剪贴板', el('code', { text: text }));
+    toast.hidden = false;
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+  }
+
+  let typing;
+  input.addEventListener('input', () => {
+    clearTimeout(typing);
+    typing = setTimeout(() => update({ q: input.value.trim() }), 100);
+  });
+  $('find').addEventListener('submit', (ev) => { ev.preventDefault(); update({ q: input.value.trim() }); });
+  $('clear').addEventListener('click', () => { input.value = ''; update({ q: '' }); input.focus(); });
+  $('hot').addEventListener('click', (ev) => {
+    const b = ev.target.closest('button');
+    if (b) { input.value = b.dataset.q; update({ q: b.dataset.q }); }
+  });
+  $('cats').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) update({ cat: b.dataset.cat }); });
+  $('sort').addEventListener('change', (ev) => update({ sort: ev.target.value }));
+  $('more').addEventListener('click', () => { shown += PAGE; render(); });
+  rows.addEventListener('click', (ev) => { const b = ev.target.closest('[data-copy]'); if (b) copy(b); });
+  addEventListener('keydown', (ev) => {
+    if (ev.key === '/' && !/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) { ev.preventDefault(); input.focus(); input.select(); }
+    if (ev.key === 'Escape' && document.activeElement === input && input.value) { input.value = ''; update({ q: '' }); }
   });
 
   async function load() {
-    els.error.hidden = true;
-    els.rows.hidden = false;
+    rows.replaceChildren(...Array.from({ length: 6 }, () => el('li', { class: 'skel' })));
     try {
       const [skills, config] = await Promise.all([
-        fetch(BASE + 'data/skills.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
-        fetch(BASE + 'config.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+        fetch('data/skills.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
+        fetch('config.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
       ]);
-      minStars = config.minStars || minStars;
-      all = skills.map((e) => ({
-        ...e,
-        _text: [e.repo, e.path, e.name, e.description, e.descriptionZh, e.category, e.language, (e.topics || []).join(' ')]
-          .filter(Boolean).join(' ').toLowerCase(),
-      }));
-      $('r-count').textContent = `${fmt.format(all.length)} 个`;
-      $('r-min').textContent = `≥ ${fmt.format(minStars)}`;
-      $('r-date').textContent = all.reduce((d, e) => ((e.addedAt || '') > d ? e.addedAt : d), '') || '-';
-      els.readouts.hidden = false;
+      $('min').textContent = nf.format(config.minStars || 0);
+      const topics = {};
+      all = skills.map((e) => {
+        for (const t of e.topics || []) if (!DULL.test(t)) topics[t] = (topics[t] || 0) + 1;
+        const owner = e.repo.split('/')[0];
+        return {
+          ...e, _owner: owner, _name: `${e.name} ${owner}`.toLowerCase(), _desc: e.descriptionZh || e.description || '作者没有填写说明。',
+          _text: [e.repo, e.name, e.path, e.description, e.descriptionZh, CATS[e.category], KINDS[e.kind], e.language, e.install, (e.topics || []).join(' ')]
+            .filter(Boolean).join(' ').toLowerCase(),
+        };
+      });
+      $('hot').replaceChildren('热门', ...Object.entries(topics).sort((a, b) => b[1] - a[1]).slice(0, 8)
+        .map(([t]) => el('button', { type: 'button', 'data-q': t, text: t })));
       render();
-      document.dispatchEvent(new CustomEvent('skills:loaded', { detail: all }));
     } catch (err) {
       console.error(err);
-      els.rows.replaceChildren();
-      els.rows.hidden = true;
-      els.more.hidden = true;
-      els.status.textContent = '';
-      els.error.hidden = false;
+      rows.replaceChildren(el('li', { class: 'none' }, el('strong', { text: '数据没有加载出来' }),
+        el('span', {}, '可能是网络问题，', el('a', { href: '', text: '刷新重试' }), '，或直接查看仓库里的 data/skills.json。')));
     }
   }
-
   load();
 })();

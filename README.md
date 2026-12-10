@@ -1,6 +1,6 @@
-# SKILL 宇宙
+# Skilldex
 
-收录 GitHub 上 star 过千的 agent skill 的目录站：仓库地址、简要说明、安装命令，可直接跳到具体仓库和目录。
+收录 GitHub 上高 star agent skill 的索引站：仓库地址、简要说明、安装命令，可直接跳到具体仓库和目录。
 
 - 网站：GitHub Pages，纯静态，无构建步骤
 - 数据：[`data/skills.json`](data/skills.json)

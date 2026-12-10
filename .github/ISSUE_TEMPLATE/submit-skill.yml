@@ -1,5 +1,5 @@
 name: 提交 skill
-description: 把你写的 skill 加进 SKILL 宇宙。检查通过后会自动生成合并请求。
+description: 把你写的 skill 加进 Skilldex。检查通过后会自动生成合并请求。
 title: "[提交] "
 labels: ["submission"]
 body:

@@ -37,7 +37,7 @@ export async function gh(url, { retries = 3 } = {}) {
     const headers = {
       Accept: 'application/vnd.github+json',
       'X-GitHub-Api-Version': '2022-11-28',
-      'User-Agent': 'skill-universe-collector',
+      'User-Agent': 'skilldex-collector',
     };
     if (tokenOk) headers.Authorization = `Bearer ${TOKEN}`;
     const res = await fetch(full, { headers });
@@ -67,7 +67,7 @@ export async function gh(url, { retries = 3 } = {}) {
  * blob-less clone, so it needs only git and spends no API quota.
  */
 async function listFiles(repo) {
-  const dir = await mkdtemp(path.join(tmpdir(), 'skill-universe-'));
+  const dir = await mkdtemp(path.join(tmpdir(), 'skilldex-'));
   try {
     const env = { ...process.env, GIT_TERMINAL_PROMPT: '0' };
     await run('git', ['clone', '--quiet', '--depth', '1', '--filter=blob:none', '--no-checkout',
