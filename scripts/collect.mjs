@@ -5,11 +5,11 @@
 //   node scripts/collect.mjs            update data/skills.json
 //   node scripts/collect.mjs --dry-run  print what would change
 //
-// Existing entries keep their hand-edited fields (name, description, install,
+// Existing entries keep their hand-edited fields (name, description, installs,
 // kind, category); only the stats are refreshed.
 import path from 'node:path';
 import {
-  ROOT, DATA, BLOCKLIST, readJson, writeJson, gh, probe, lookup, installFor, kindFor,
+  ROOT, DATA, BLOCKLIST, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
   categoryFor, stats, today, sortEntries, pool,
 } from './lib.mjs';
 
@@ -100,7 +100,7 @@ await pool(candidates, 6, async (item) => {
     url: kind === 'skill' && result.skillPaths[0] ? `${item.html_url}/tree/HEAD/${result.skillPaths[0]}` : item.html_url,
     description: (item.description || '').trim(),
     descriptionZh: '',
-    install: kind === 'list' ? '' : installFor(repo, '', result),
+    installs: kind === 'list' ? [] : installsFor(repo, '', result),
     kind,
     category: categoryFor(item, kind),
     skillCount: result.skillPaths.length,

@@ -115,14 +115,24 @@ export async function lookup(repos) {
   return out;
 }
 
-export function installFor(repo, subPath, found) {
-  const repoName = repo.split('/')[1];
-  if (subPath) return `npx skills add https://github.com/${repo} --skill ${subPath.split('/').filter(Boolean).pop()}`;
-  if (found.marketplace) return `/plugin marketplace add ${repo}`;
-  if (found.skillPaths.length === 1 && found.skillPaths[0] === '') {
-    return `git clone https://github.com/${repo} ~/.claude/skills/${repoName}`;
+/**
+ * Every way to install a repository, most portable first:
+ *   npx     the `skills` CLI, which installs into any supported agent
+ *   claude  Claude Code's plugin marketplace, when the repository is one
+ *   git     a plain clone, for a repository that is itself a single skill
+ */
+export function installsFor(repo, subPath, found) {
+  const out = [];
+  if (subPath) {
+    out.push({ via: 'npx', cmd: `npx skills add ${repo} --skill ${subPath.split('/').filter(Boolean).pop()}` });
+    return out;
   }
-  return `npx skills add ${repo}`;
+  if (found.skillPaths.length) out.push({ via: 'npx', cmd: `npx skills add ${repo}` });
+  if (found.marketplace) out.push({ via: 'claude', cmd: `/plugin marketplace add ${repo}` });
+  if (found.skillPaths.length === 1 && found.skillPaths[0] === '') {
+    out.push({ via: 'git', cmd: `git clone https://github.com/${repo} ~/.claude/skills/${repo.split('/')[1]}` });
+  }
+  return out;
 }
 
 export function kindFor(repoData, found) {

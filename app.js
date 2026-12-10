@@ -2,6 +2,8 @@
 (() => {
   const PAGE = 80;
   const CATS = { dev: '开发工程', design: '设计前端', automation: '自动化', data: '数据研究', writing: '写作营销', docs: '文档知识', security: '安全', collection: '合集清单', other: '其他' };
+  // How a command installs: short tag, and what it means.
+  const VIA = { npx: ['npx', '通用，适用于各种 agent'], claude: ['claude', 'Claude Code 插件市场'], git: ['git', '直接克隆到 skills 目录'], author: ['作者', '作者提供的命令'] };
   const KINDS = { skill: '单个 skill', collection: '技能集', list: '清单' };
   // Topics too generic to be useful as suggested keywords.
   const DULL = /^(python|typescript|javascript|rust|golang|go|developer-tools|productivity|automation|ai|llm|agents?|skills?|claude|codex|cursor|gemini|openai|anthropic|awesome|mcp|opencode|openclaw|antigravity|copilot|.*(skills?|agents?|claude|code|codex|cli|ai|list|plugin|plugins)$|ai-.*|agentic.*)$/;
@@ -55,9 +57,9 @@
   }
 
   function row(e, i, words) {
-    const get = e.install
-      ? el('button', { type: 'button', class: 'cmd', 'data-copy': e.install, title: e.install, 'aria-label': `复制 ${e.name} 的安装命令：${e.install}` },
-          el('code', { text: e.install }), el('span', { text: '复制' }))
+    const get = e._installs.length
+      ? e._installs.map((i) => el('button', { type: 'button', class: 'cmd', 'data-copy': i.cmd, title: `${VIA[i.via] ? VIA[i.via][1] + '：' : ''}${i.cmd}`, 'aria-label': `复制 ${e.name} 的安装命令：${i.cmd}` },
+          VIA[i.via] && el('i', { text: VIA[i.via][0] }), el('code', { text: i.cmd }), el('span', { text: '复制' })))
       : el('a', { class: 'cmd cmd--link', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: '清单类仓库，无需安装' }), el('span', { text: '打开' }));
     return el('li', { class: 'row' },
       el('span', { class: 'k', text: String(i + 1).padStart(3, '0') }),
@@ -67,7 +69,7 @@
         el('ul', { class: 'm' }, el('li', { text: CATS[e.category] || e.category }), el('li', { text: KINDS[e.kind] || e.kind }),
           e.skillCount > 1 && el('li', { text: `${nf.format(e.skillCount)} 个 skill` }), e.source === 'submitted' && el('li', { text: '作者提交' }),
           e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license }))),
-      el('div', { class: 'get' }, el('span', { class: 's', text: '★ ' + nf.format(e.stars) }), get));
+      el('div', { class: 'get' }, el('span', { class: 's', text: '★ ' + nf.format(e.stars) }), el('div', { class: 'cmds' }, get)));
   }
 
   function render() {
@@ -156,8 +158,8 @@
         for (const t of e.topics || []) if (!DULL.test(t)) topics[t] = (topics[t] || 0) + 1;
         const owner = e.repo.split('/')[0];
         return {
-          ...e, _owner: owner, _name: `${e.name} ${owner}`.toLowerCase(), _desc: e.descriptionZh || e.description || '作者没有填写说明。',
-          _text: [e.repo, e.name, e.path, e.description, e.descriptionZh, CATS[e.category], KINDS[e.kind], e.language, e.install, (e.topics || []).join(' ')]
+          ...e, _owner: owner, _installs: e.installs || (e.install ? [{ via: '', cmd: e.install }] : []), _name: `${e.name} ${owner}`.toLowerCase(), _desc: e.descriptionZh || e.description || '作者没有填写说明。',
+          _text: [e.repo, e.name, e.path, e.description, e.descriptionZh, CATS[e.category], KINDS[e.kind], e.language, (e.installs || []).map((i) => i.cmd).join(' '), (e.topics || []).join(' ')]
             .filter(Boolean).join(' ').toLowerCase(),
         };
       });

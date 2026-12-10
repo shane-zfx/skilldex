@@ -8,7 +8,7 @@
 2. 逐条复核 `added`：读一下对方的 README（`https://raw.githubusercontent.com/<repo>/HEAD/README.md`），确认它真的是 skill、技能集或 skill 清单，而不是顺带放了一个 SKILL.md 的普通应用。不是的，从 `data/skills.json` 删掉，并写进 `data/blocklist.json`（带原因），以后不会再被采进来。
 3. 对留下的新条目：
    - 写 `descriptionZh`：一句中文说明，60 字以内，说清楚它做什么，不要营销腔；
-   - 核对 `install`：以对方 README 写的安装方式为准，README 没写才保留自动推断的命令；
+   - 核对 `installs`：通用的 `npx skills add` 命令排第一；对方 README 写了别的安装方式就补上或改正，不适用的自动推断命令删掉；
    - 核对 `category` 和 `kind`。
 4. 另外给最多 80 条还没有 `descriptionZh` 的旧条目补上中文说明（按 star 从高到低）。
 5. `notFound` 里的仓库是改名、转私有或删除了：能确认新地址就更新 `repo`、`id`、`url`，确认不了就删除该条。

@@ -36,7 +36,7 @@
 | `id` | 唯一标识，`owner/repo` 或 `owner/repo/目录` |
 | `name` `repo` `path` `url` | 名称、仓库、skill 所在目录、跳转地址 |
 | `description` `descriptionZh` | 原始简介和中文说明，网站优先显示中文 |
-| `install` | 安装命令，清单类为空 |
+| `installs` | 安装命令数组，每项 `{ via, cmd }`：`npx` 通用命令、`claude` 插件市场、`git` 直接克隆、`author` 作者提供；清单类为空 |
 | `kind` | `skill` 单个、`collection` 技能集、`list` 清单 |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
 | `source` | `auto` 自动收录，`submitted` 作者提交 |

@@ -8,7 +8,7 @@
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
-  ROOT, DATA, BLOCKLIST, readJson, writeJson, probe, lookup, installFor, kindFor,
+  ROOT, DATA, BLOCKLIST, readJson, writeJson, probe, lookup, installsFor, kindFor,
   stats, today, sortEntries,
 } from './lib.mjs';
 
@@ -76,9 +76,10 @@ let install = (fields['安装命令'] || '').trim();
 if (install) {
   if (install.includes('\n') || install.length > 200) await reject('安装命令须为单行，200 字符以内。');
   if (!install.toLowerCase().includes(repo.toLowerCase())) await reject(`安装命令里需要包含仓库名 ${repo}。`);
-} else {
-  install = installFor(repo, subPath, result);
 }
+// The author's own command comes first; the inferred ones follow.
+const installs = installsFor(repo, subPath, result).filter((i) => i.cmd !== install);
+if (install) installs.unshift({ via: /^npx\b/.test(install) ? 'npx' : /^\/plugin\b/.test(install) ? 'claude' : 'author', cmd: install });
 
 const kind = subPath ? 'skill' : kindFor(found, result);
 const name = (fields['名称'] || '').replace(/\s+/g, ' ').trim().slice(0, 60)
@@ -94,7 +95,7 @@ entries.push({
   url: skillPath ? `${found.html_url}/tree/HEAD/${skillPath}` : found.html_url,
   description,
   descriptionZh: /[一-鿿]/.test(description) ? description : '',
-  install,
+  installs,
   kind,
   category: CATEGORY[fields['分类']] || 'other',
   skillCount: subPath ? 1 : result.skillPaths.length,
@@ -108,6 +109,6 @@ await writeJson(DATA, sortEntries(entries));
 await finish(true, [
   `检查通过，已为 **${id}** 生成合并请求，维护者合并后就会出现在网站上。`,
   '',
-  `- 安装命令：\`${install.replace(/`/g, '')}\``,
+  ...installs.map((i) => `- 安装命令：\`${i.cmd.replace(/`/g, '')}\``),
   `- 提交者 @${author} ${verifiedAuthor ? '是仓库所有者。' : '不是仓库所有者，维护者会人工确认作者身份。'}`,
 ].join('\n'));
