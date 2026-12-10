@@ -5,7 +5,7 @@
     zh: {
       htmlLang: 'zh-CN', title: 'Skilldex：高 star 的 agent skill 索引', switchTo: 'EN', switchLabel: 'Switch to English',
       heroTitle: '好用的 agent skill，一行命令装上。', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
-      heroIdle: (n, min) => `收录 ${n} 个，全部 ★ ${min} 以上，每周更新`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
+      heroIdle: (n, min, d) => `收录 ${n} 个，全部 ★ ${min} 以上，最近更新 ${d}`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
       navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
       searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: '再显示 60 个',
       all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
@@ -17,7 +17,7 @@
       errorTitle: '数据没有加载出来', errorA: '可能是网络问题，', errorRetry: '刷新重试', errorB: '，或直接查看仓库里的 data/skills.json。',
       rulesTitle: '收录规则', linksTitle: '参与',
       rules: (min) => `每周搜索一次 GitHub，收录 star 不低于 ${min}、并且仓库里确实有 SKILL.md 或插件市场清单的项目。作者也可以自己提交，不受 star 门槛限制。`,
-      footnote: 'star 数为每周采集时的数值，数据来自 GitHub 公开接口。',
+      updated: (d) => `最近更新 ${d}`, toTop: '回到顶部',
       cats: { dev: '开发工程', design: '设计前端', automation: '自动化', data: '数据研究', writing: '写作营销', docs: '文档知识', security: '安全', collection: '合集清单', other: '其他' },
       kinds: { skill: '单个 skill', collection: '技能集', list: '清单' },
       via: { npx: '通用，适用于各种 agent', claude: 'Claude Code 插件市场', git: '直接克隆到 skills 目录', author: '作者提供的命令' },
@@ -26,7 +26,7 @@
     en: {
       htmlLang: 'en', title: 'Skilldex: an index of highly starred agent skills', switchTo: '中文', switchLabel: '切换到中文',
       heroTitle: 'Agent skills worth installing, one command away.', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
-      heroIdle: (n, min) => `${n} skills, all with ★ ${min} or more, updated weekly`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
+      heroIdle: (n, min, d) => `${n} skills, all with ★ ${min} or more, last updated ${d}`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
       navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
       searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: 'Show 60 more',
       all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
@@ -38,7 +38,7 @@
       errorTitle: 'The data did not load', errorA: 'This may be a network problem. ', errorRetry: 'Reload', errorB: ', or read data/skills.json in the repository.',
       rulesTitle: 'What gets listed', linksTitle: 'Take part',
       rules: (min) => `GitHub is searched once a week. A repository is listed when it has ${min} stars or more and really contains a SKILL.md or a plugin marketplace manifest. Authors can also submit their own skill, with no star minimum.`,
-      footnote: 'Star counts are as of the last weekly update, from the public GitHub API.',
+      updated: (d) => `Last updated ${d}`, toTop: 'Back to top',
       cats: { dev: 'Engineering', design: 'Design', automation: 'Automation', data: 'Research', writing: 'Writing', docs: 'Knowledge', security: 'Security', collection: 'Collections', other: 'Other' },
       kinds: { skill: 'Single skill', collection: 'Skill pack', list: 'List' },
       via: { npx: 'Universal, works with any agent', claude: 'Claude Code plugin marketplace', git: 'Clone into the skills folder', author: 'Command provided by the author' },
@@ -56,7 +56,7 @@
   const $ = (id) => document.getElementById(id);
   const nf = new Intl.NumberFormat('en-US');
   const rows = $('rows'), inputs = [$('q'), $('q2')];
-  let all = [], shown = PAGE, failed = false, minStars = 0;
+  let all = [], shown = PAGE, failed = false, minStars = 0, updatedAt = '';
   const openPacks = new Set(), openWays = new Set(); // rows the reader has expanded
 
   const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
@@ -96,7 +96,7 @@
 
   const terms = () => state.q.toLowerCase().split(/\s+/).filter(Boolean);
   // Each language shows its own description first and falls back to the other.
-  const desc = (e) => (lang === 'zh' ? e.descriptionZh || e.description : e.description || e.descriptionZh) || T.noDesc;
+  const desc = (e) => (lang === 'zh' ? e._zh || e.description : e._en || e.description) || T.noDesc;
   const tint = (cat) => `--bg:var(--c-${cat in T.cats ? cat : 'other'})`;
 
   /** Text with the search terms wrapped in <mark>. */
@@ -165,6 +165,9 @@
     $('lang').textContent = T.switchTo;
     $('lang').setAttribute('aria-label', T.switchLabel);
     $('rules').textContent = T.rules(nf.format(minStars));
+    $('updated').textContent = updatedAt ? T.updated(updatedAt) : '';
+    $('totop').setAttribute('aria-label', T.toTop);
+    $('totop').title = T.toTop;
     // The nav's white shapes live in a separate, filtered layer so they can melt into each other.
     const links = [...document.querySelectorAll('.meta__row a')];
     $('goo').replaceChildren(...links.map((l) => el('span', { text: l.textContent })));
@@ -279,7 +282,7 @@
     const count = {};
     for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
     for (const i of inputs) if (document.activeElement !== i) i.value = state.q;
-    $('hint').textContent = state.q ? T.heroHint(list.length) : T.heroIdle(nf.format(all.length), nf.format(minStars));
+    $('hint').textContent = state.q ? T.heroHint(list.length) : T.heroIdle(nf.format(all.length), nf.format(minStars), updatedAt);
     $('count').textContent = state.q || state.cat ? T.matched(list.length, all.length) : T.total(all.length);
     $('clear').hidden = !state.q;
     $('chips').replaceChildren(...[['', T.all, base.length], ...Object.entries(T.cats).map(([k, v]) => [k, v, count[k] || 0])]
@@ -460,19 +463,29 @@
     });
   }
 
+  // A way back up: shown once the first screen is behind you.
+  const totop = $('totop');
+  totop.addEventListener('click', () => { scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' }); $('q').focus({ preventScroll: true }); });
+  addEventListener('scroll', () => { totop.hidden = scrollY < innerHeight * 0.9; }, { passive: true });
+
   async function load() {
     chrome();
     rows.replaceChildren(...Array.from({ length: 4 }, () => el('li', { class: 'skel' })));
     try {
-      const [skills, config] = await Promise.all([
+      const [skills, config, words, meta] = await Promise.all([
         fetch('data/skills.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
         fetch('config.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+        // translated descriptions; the page still works without them
+        fetch('data/descriptions.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+        fetch('data/meta.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
       ]);
+      // when the collector last ran; older data falls back to the newest entry's date
+      updatedAt = meta.updatedAt || skills.reduce((d, e) => ((e.addedAt || '') > d ? e.addedAt : d), '');
       minStars = config.minStars || 0;
       all = skills.map((e) => ({
-        ...e, _owner: e.repo.split('/')[0], _installs: e.installs || (e.install ? [{ via: '', cmd: e.install }] : []),
+        ...e, _zh: words[e.id]?.zh || e.descriptionZh || '', _en: words[e.id]?.en || '', _owner: e.repo.split('/')[0], _installs: e.installs || (e.install ? [{ via: '', cmd: e.install }] : []),
         // Searchable in either language, whichever one is on screen.
-        _text: [e.repo, e.name, e.path, e.description, e.descriptionZh, I18N.zh.cats[e.category], I18N.en.cats[e.category], I18N.zh.kinds[e.kind], I18N.en.kinds[e.kind],
+        _text: [e.repo, e.name, e.path, e.description, e.descriptionZh, words[e.id]?.zh, words[e.id]?.en, I18N.zh.cats[e.category], I18N.en.cats[e.category], I18N.zh.kinds[e.kind], I18N.en.kinds[e.kind],
           e.language, (e.installs || []).map((i) => i.cmd).join(' '), (e.topics || []).join(' ')].filter(Boolean).join(' ').toLowerCase(),
       }));
       scatter();

@@ -37,7 +37,7 @@
 | --- | --- |
 | `id` | 唯一标识，`owner/repo` 或 `owner/repo/目录` |
 | `name` `repo` `path` `url` | 名称、仓库、skill 所在目录、跳转地址 |
-| `description` `descriptionZh` | 原始简介（英文界面显示）和中文说明（中文界面显示），缺哪个就回退到另一个 |
+| `description` | 仓库自己的简介；译文放在 `data/descriptions.json`（见下） |
 | `installs` | 安装命令数组，每项 `{ via, cmd }`：`npx` 通用命令、`claude` 插件市场、`git` 直接克隆、`author` 作者提供；清单类为空 |
 | `kind` | `skill` 单个、`collection` 技能集、`list` 清单 |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
@@ -46,7 +46,9 @@
 
 技能集内部的 skill 列表单独放在 `data/packs.json`：`{ "owner/repo": { pushedAt, total, skills: [目录, …] } }`，每个技能集最多列 60 个，由采集器维护，不要手工改。页面用它生成每个 skill 的 `npx skills add owner/repo --skill 名称` 命令。
 
-采集器只刷新最后一行的统计字段，其余字段一经写入就不再覆盖，可以放心手工修改。
+说明的译文集中放在 `data/descriptions.json`：`{ "<id>": { source, zh, en } }`。中文界面显示 `zh`；`en` 只有原文是中文的条目才有，英文界面显示它。`source` 记着译自哪段原文，对方改了简介就会重新进入待翻译列表。这个文件用 `scripts/translate.mjs` 维护（`pending`、`apply <文件>`、`check`）。`data/meta.json` 记录网站上显示的最近更新日期。
+
+采集器只刷新最后一行的统计字段（以及自动收录条目的简介），其余字段一经写入就不再覆盖，可以放心手工修改。
 
 ## 本地运行
 

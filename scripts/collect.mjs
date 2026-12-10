@@ -36,14 +36,22 @@ for (const query of config.queries) {
   console.error(`search "${query}": ${found.size} repositories so far`);
 }
 
-// 2. Refresh the stats of everything already listed.
+// 2. Refresh the stats of everything already listed. A collected entry that
+// stands for a whole repository also follows the repository's own description,
+// so its translation in data/descriptions.json can be redone when that changes.
+function refresh(entry, item) {
+  Object.assign(entry, stats(item));
+  const now = (item.description || '').trim();
+  if (entry.source === 'auto' && !entry.path && now && now !== entry.description) entry.description = now;
+}
+
 let refreshed = 0;
 const missing = [];
 const unresolved = [];
 for (const [key, list] of byRepo) {
   const item = found.get(key);
   if (item) {
-    for (const e of list) Object.assign(e, stats(item));
+    for (const e of list) refresh(e, item);
     refreshed += list.length;
   } else {
     missing.push(key);
@@ -59,7 +67,7 @@ for (const key of missing) {
     continue;
   }
   for (const e of byRepo.get(key)) {
-    Object.assign(e, stats(item));
+    refresh(e, item);
     if (item.archived) e.archived = true;
   }
   refreshed += byRepo.get(key).length;
@@ -141,4 +149,5 @@ console.log(JSON.stringify(report, null, 2));
 if (!dryRun) {
   await writeJson(DATA, next);
   await writeJson(PACKS, nextPacks);
+  await writeJson(path.join(ROOT, 'data', 'meta.json'), { updatedAt: today() }); // shown on the site as "last updated"
 }

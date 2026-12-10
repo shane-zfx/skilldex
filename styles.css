@@ -156,12 +156,16 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
 .foot li { margin-bottom: 4px; }
 .foot a { text-decoration: none; padding-bottom: 2px; }
 .foot__note { grid-column: 1 / -1; padding-top: 20px; border-top: 1px solid var(--ink); font-size: 14px; }
+.totop { position: fixed; right: 24px; bottom: 24px; z-index: 8; display: grid; place-items: center; width: 52px; height: 52px; border: 0; border-radius: 18px; background: var(--white); cursor: pointer; box-shadow: 0 14px 40px -18px rgba(36, 31, 33, 0.45); transition: transform 0.5s var(--spring), background-color 0.8s var(--expo); }
+.totop:hover { transform: scale(1.08); background: var(--yellow); }
+.totop svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; transition: transform 0.5s var(--spring); }
+.totop:hover svg { transform: translateY(-2px); }
 .toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); z-index: 9; max-width: min(92vw, 44rem); background: var(--ink); color: var(--white); border-radius: 16px; padding: 13px 20px; font-size: 14px; font-weight: 500; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .toast code { font: 400 13px var(--mono); margin-left: 10px; opacity: 0.8; }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .pill::before, .go, .go::before, .cmd span, .sk button span, .chip, .meta__goo span, .meta__row a, .link, .lang, .foot a, .cat::after { transition: none; }
+  .totop, .totop svg, .pill::before, .go, .go::before, .cmd span, .sk button span, .chip, .meta__goo span, .meta__row a, .link, .lang, .foot a, .cat::after { transition: none; }
   .skel { animation: none; }
 }
 @media (max-width: 980px) {

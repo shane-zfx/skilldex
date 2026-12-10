@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=12">
+<link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body>
 <header class="top">
@@ -89,10 +89,11 @@
         <li><a href="data/skills.json" data-i18n="rawData">原始数据 JSON</a></li>
       </ul>
     </div>
-    <p class="foot__note" data-i18n="footnote">star 数为每周采集时的数值，数据来自 GitHub 公开接口。</p>
+    <p class="foot__note" id="updated"></p>
   </div>
 </footer>
+<button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=12" defer></script>
+<script src="app.js?v=13" defer></script>
 </body>
 </html>

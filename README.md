@@ -37,7 +37,7 @@ To change an existing entry, edit `data/skills.json` in a pull request.
 | --- | --- |
 | `id` | Unique key: `owner/repo`, or `owner/repo/folder` |
 | `name` `repo` `path` `url` | Name, repository, the skill's folder, and the link target |
-| `description` `descriptionZh` | The original description (shown in English) and a Chinese summary (shown in Chinese); each falls back to the other |
+| `description` | The repository's own description. Its translations live in `data/descriptions.json` (see below) |
 | `installs` | Install commands, each `{ via, cmd }`: `npx` (universal), `claude` (plugin marketplace), `git` (plain clone), `author` (provided by the author). Empty for lists |
 | `kind` | `skill` (single skill), `collection` (skill pack), `list` |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
@@ -46,7 +46,9 @@ To change an existing entry, edit `data/skills.json` in a pull request.
 
 The skills inside each pack are kept in `data/packs.json`: `{ "owner/repo": { pushedAt, total, skills: [folder, …] } }`, at most 60 per pack. The collector maintains this file; do not edit it by hand. The site uses it to offer `npx skills add owner/repo --skill name` for each skill.
 
-The collector only refreshes the fields in the last row of the table. Everything else is left alone once written, so hand edits are safe.
+Translated descriptions are kept in `data/descriptions.json`: `{ "<id>": { source, zh, en } }`. `zh` is shown in the Chinese interface; `en` exists only where the original is Chinese and is shown in the English interface. `source` is the text the translation was made from, so a changed description is picked up again. The file is maintained with `scripts/translate.mjs` (`pending`, `apply <file>`, `check`). `data/meta.json` holds the date of the last update shown on the site.
+
+The collector only refreshes the fields in the last row of the table (and the description of collected entries). Everything else is left alone once written, so hand edits are safe.
 
 ## Run it locally
 
