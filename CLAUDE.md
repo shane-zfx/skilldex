@@ -28,6 +28,10 @@
 - 不改统计字段以外的人工字段，除非是在修正错误。
 - 只动 `data/` 下的文件；要改采集规则或网站，单独说明原因，不要混在每周采集的提交里。
 
+## /skilldex skill
+
+`skills/skilldex/` 是把这个索引做成的 skill：`SKILL.md` 是给 agent 的说明（解析请求、查询、展示、让用户选择后再安装），`scripts/search.mjs` 是查询脚本，从线上的 `data/` 读数据，只读不装。改了数据文件的结构（`skills.json`、`descriptions.json`、`packs.json`、`meta.json` 的字段）要同步改这个脚本。脚本里的数值同样写成顶部的常量。
+
 ## 提交
 
 - 提交信息里不要出现 Claude 的署名：不加 `Co-Authored-By`、会话链接或任何 AI 生成标记。

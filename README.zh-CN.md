@@ -9,6 +9,25 @@
 - 每周采集：定时任务运行 [`scripts/collect.mjs`](scripts/collect.mjs)，并逐条复核新条目
 - 辅助收录：[填写表单](../../issues/new?template=submit-skill.zh.yml)，自动检查后生成合并请求
 
+## 在 agent 里使用
+
+Skilldex 本身也是一个 skill。安装一次，之后在 agent 里输入 `/skilldex` 就能查找 skill：
+
+```bash
+npx skills add shane-zfx/skilldex
+```
+
+| 你输入 | 结果 |
+| --- | --- |
+| `/skilldex pdf` | 在索引里搜索 “pdf”，列出最匹配的几个 |
+| `/skilldex --top 5` | 列出 star 最多的 5 个 skill |
+| `/skilldex 设计 --top 3 --sort new` | 最新收录的 3 个设计相关条目 |
+| “有没有做代码评审的 skill？” | 直接提问，效果相同 |
+
+每条结果都带作用说明、star 数、地址和安装命令。列出之后 agent 会问你要装哪几个，只安装你选中的。技能集里的 skill 可以单独挑。可用参数：`--top N`（默认 10）、`--sort stars|active|new`、`--category`、`--kind skill|collection|list`、`--lang en|zh`。
+
+这个 skill 放在 [`skills/skilldex`](skills/skilldex)。里面的查询脚本也可以单独运行：`node skills/skilldex/scripts/search.mjs pdf --top 5`。
+
 ## 收录规则
 
 自动收录的仓库要同时满足：

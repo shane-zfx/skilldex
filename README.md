@@ -9,6 +9,25 @@ An index of highly starred agent skills on GitHub. Each entry has a link to the 
 - Weekly update: a scheduled task runs [`scripts/collect.mjs`](scripts/collect.mjs) and reviews every new entry
 - Assisted listing: [fill in the form](../../issues/new?template=submit-skill.yml); a pull request is opened once the automatic check passes
 
+## Use it from your agent
+
+Skilldex is also a skill. Install it once, then ask your agent for skills by typing `/skilldex`:
+
+```bash
+npx skills add shane-zfx/skilldex
+```
+
+| You type | What happens |
+| --- | --- |
+| `/skilldex pdf` | Searches the index for "pdf" and shows the best matches |
+| `/skilldex --top 5` | Lists the five most starred skills |
+| `/skilldex design --top 3 --sort new` | The three newest design-related entries |
+| "is there a skill for code review?" | The same search, from a plain question |
+
+Each result comes with what it does, its star count, its address and its install command. The agent then asks which ones you want and installs only those. Skills inside a pack can be picked one at a time. Options: `--top N` (default 10), `--sort stars|active|new`, `--category`, `--kind skill|collection|list`, `--lang en|zh`.
+
+The skill lives in [`skills/skilldex`](skills/skilldex). Its query script also runs on its own: `node skills/skilldex/scripts/search.mjs pdf --top 5`.
+
 ## What gets listed
 
 A repository is listed automatically when all of these hold:
