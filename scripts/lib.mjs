@@ -1,0 +1,184 @@
+// Shared helpers for the collector and the submission handler.
+import { readFile, writeFile, mkdtemp, rm } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
+import { tmpdir } from 'node:os';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+
+const run = promisify(execFile);
+
+export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+export const DATA = path.join(ROOT, 'data', 'skills.json');
+export const BLOCKLIST = path.join(ROOT, 'data', 'blocklist.json');
+
+const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
+let tokenOk = Boolean(TOKEN);
+
+export async function readJson(file, fallback) {
+  try {
+    return JSON.parse(await readFile(file, 'utf8'));
+  } catch (err) {
+    if (err.code === 'ENOENT' && fallback !== undefined) return fallback;
+    throw err;
+  }
+}
+
+export async function writeJson(file, value) {
+  await writeFile(file, JSON.stringify(value, null, 2) + '\n');
+}
+
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** GitHub REST call. Falls back to anonymous access when the token is rejected. */
+export async function gh(url, { retries = 3 } = {}) {
+  const full = url.startsWith('http') ? url : `https://api.github.com${url}`;
+  for (let attempt = 0; ; attempt++) {
+    const headers = {
+      Accept: 'application/vnd.github+json',
+      'X-GitHub-Api-Version': '2022-11-28',
+      'User-Agent': 'skill-universe-collector',
+    };
+    if (tokenOk) headers.Authorization = `Bearer ${TOKEN}`;
+    const res = await fetch(full, { headers });
+    if (res.status === 401 && tokenOk) {
+      tokenOk = false; // bad token: anonymous access still works for public data
+      continue;
+    }
+    if ((res.status === 403 || res.status === 429) && attempt < retries) {
+      const reset = Number(res.headers.get('x-ratelimit-reset')) * 1000;
+      const retryAfter = Number(res.headers.get('retry-after')) * 1000;
+      const wait = Math.min(Math.max(retryAfter || reset - Date.now() || 0, 5000), 65000);
+      console.error(`  rate limited on ${full.slice(0, 80)}; waiting ${Math.round(wait / 1000)}s`);
+      await sleep(wait);
+      continue;
+    }
+    if (!res.ok) {
+      const err = new Error(`GitHub ${res.status} for ${full}`);
+      err.status = res.status;
+      throw err;
+    }
+    return res.json();
+  }
+}
+
+/**
+ * List every file path on a repository's default branch. Uses a shallow,
+ * blob-less clone, so it needs only git and spends no API quota.
+ */
+async function listFiles(repo) {
+  const dir = await mkdtemp(path.join(tmpdir(), 'skill-universe-'));
+  try {
+    const env = { ...process.env, GIT_TERMINAL_PROMPT: '0' };
+    await run('git', ['clone', '--quiet', '--depth', '1', '--filter=blob:none', '--no-checkout',
+      `https://github.com/${repo}.git`, dir], { env, timeout: 120000 });
+    const { stdout } = await run('git', ['-C', dir, '-c', 'core.quotePath=false', 'ls-tree', '-r', '--name-only', 'HEAD'],
+      { env, maxBuffer: 256 * 1024 * 1024 });
+    return stdout.split('\n').filter(Boolean);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+}
+
+/**
+ * Look inside a repository: where its SKILL.md files are and whether it is a
+ * Claude Code plugin marketplace. `subPath` narrows the look to one folder.
+ * Returns null when the repository cannot be read.
+ */
+export async function probe(repo, subPath = '') {
+  const base = subPath ? subPath.replace(/^\/+|\/+$/g, '') + '/' : '';
+  let paths;
+  try {
+    paths = await listFiles(repo);
+  } catch (err) {
+    console.error(`  could not read ${repo}: ${String(err.message).split('\n')[0]}`);
+    return null;
+  }
+  const skillPaths = paths
+    .filter((p) => /(^|\/)SKILL\.md$/i.test(p) && p.startsWith(base))
+    .map((p) => p.replace(/\/?SKILL\.md$/i, ''));
+  return { marketplace: !base && paths.includes('.claude-plugin/marketplace.json'), skillPaths };
+}
+
+/** Fetch repository records by name through the search API, five at a time. */
+export async function lookup(repos) {
+  const out = new Map();
+  for (let i = 0; i < repos.length; i += 5) {
+    const q = repos.slice(i, i + 5).map((r) => `repo:${r}`).join(' ') + ' fork:true';
+    try {
+      const res = await gh(`/search/repositories?q=${encodeURIComponent(q)}&per_page=10`);
+      for (const item of res.items) out.set(item.full_name.toLowerCase(), item);
+    } catch (err) {
+      if (err.status !== 422) throw err; // 422: none of these repositories is visible any more
+    }
+  }
+  return out;
+}
+
+export function installFor(repo, subPath, found) {
+  const repoName = repo.split('/')[1];
+  if (subPath) return `npx skills add https://github.com/${repo} --skill ${subPath.split('/').filter(Boolean).pop()}`;
+  if (found.marketplace) return `/plugin marketplace add ${repo}`;
+  if (found.skillPaths.length === 1 && found.skillPaths[0] === '') {
+    return `git clone https://github.com/${repo} ~/.claude/skills/${repoName}`;
+  }
+  return `npx skills add ${repo}`;
+}
+
+export function kindFor(repoData, found) {
+  const name = repoData.name.toLowerCase();
+  const topics = repoData.topics || [];
+  if (name.startsWith('awesome') || topics.includes('awesome') || topics.includes('awesome-list')) return 'list';
+  if (found.skillPaths.length === 1) return 'skill';
+  return 'collection';
+}
+
+const CATEGORY_RULES = [
+  ['design', /\b(design|ui|ux|frontend|front-end|css|figma|tailwind|animation|slides?|ppt|poster|diagram)\b/],
+  ['security', /\b(security|pentest|ctf|vulnerab|audit|red[- ]team|osint)\b/],
+  ['data', /\b(data|research|science|scientific|analytics|sql|finance|trading|bioinformatics|paper|academic)\b/],
+  ['docs', /\b(docx?|pdf|xlsx|excel|word|office|document|spreadsheet|obsidian|notion|markdown)\b/],
+  ['writing', /\b(writing|write|copywriting|blog|seo|marketing|content|humaniz|novel|translation)\b/],
+  ['automation', /\b(automation|workflow|browser|scrap|productivity|memory|mcp|orchestrat|multi-agent|subagent)\b/],
+  ['dev', /\b(code|coding|developer|development|engineering|test|tdd|debug|git|devops|kubernetes|docker|terraform|rust|python|typescript|react|ios|swift|android|api|backend)\b/],
+];
+
+export function categoryFor(repoData, kind) {
+  if (kind === 'list') return 'collection';
+  const text = `${repoData.name} ${repoData.description || ''} ${(repoData.topics || []).join(' ')}`.toLowerCase();
+  for (const [category, re] of CATEGORY_RULES) if (re.test(text)) return category;
+  return kind === 'collection' ? 'collection' : 'other';
+}
+
+/** Fields the collector refreshes on every run. Everything else is left to people. */
+export function stats(repoData) {
+  return {
+    stars: repoData.stargazers_count,
+    topics: repoData.topics || [],
+    language: repoData.language || '',
+    license: repoData.license?.spdx_id && repoData.license.spdx_id !== 'NOASSERTION' ? repoData.license.spdx_id : '',
+    pushedAt: repoData.pushed_at,
+  };
+}
+
+export function today() {
+  return new Date().toISOString().slice(0, 10);
+}
+
+export function sortEntries(entries) {
+  return entries.sort((a, b) => b.stars - a.stars || a.id.localeCompare(b.id));
+}
+
+export async function pool(items, size, fn) {
+  const out = new Array(items.length);
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(size, items.length) }, async () => {
+      while (next < items.length) {
+        const i = next++;
+        out[i] = await fn(items[i], i);
+      }
+    }),
+  );
+  return out;
+}

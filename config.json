@@ -1,0 +1,27 @@
+{
+  "minStars": 1000,
+  "submissionMinStars": 0,
+  "queries": [
+    "topic:claude-skills",
+    "topic:claude-code-skills",
+    "topic:claude-skill",
+    "topic:agent-skills",
+    "topic:agent-skill",
+    "topic:skill-md",
+    "topic:codex-skills",
+    "topic:ai-skills",
+    "\"claude skills\" in:name,description",
+    "\"claude code skills\" in:name,description",
+    "\"agent skills\" in:name,description",
+    "\"SKILL.md\" in:name,description"
+  ],
+  "strongTopics": [
+    "claude-skills",
+    "claude-code-skills",
+    "claude-skill",
+    "agent-skills",
+    "agent-skill",
+    "skill-md",
+    "codex-skills"
+  ]
+}

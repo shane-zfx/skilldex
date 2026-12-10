@@ -1,0 +1,66 @@
+name: 处理 skill 提交
+
+on:
+  issues:
+    types: [opened, edited, reopened]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+concurrency:
+  group: submission-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  submission:
+    if: contains(github.event.issue.labels.*.name, 'submission') || startsWith(github.event.issue.title, '[提交]')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: 检查并写入条目
+        id: check
+        continue-on-error: true
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          GITHUB_TOKEN: ${{ github.token }}
+          RESULT_FILE: ${{ runner.temp }}/result.md
+        run: node scripts/add-submission.mjs
+
+      - name: 生成合并请求
+        if: steps.check.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          RESULT_FILE: ${{ runner.temp }}/result.md
+        run: |
+          branch="submission/issue-$NUMBER"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B "$branch"
+          git add data/skills.json
+          git commit -m "收录提交：issue #$NUMBER"
+          git push --force origin "$branch"
+          if ! gh pr view "$branch" --json number >/dev/null 2>&1; then
+            gh pr create --head "$branch" --base "${{ github.event.repository.default_branch }}" \
+              --title "收录提交：issue #$NUMBER" \
+              --body "来自 #$NUMBER 的作者提交，自动检查已通过。合并前请确认说明和安装命令。
+
+          Closes #$NUMBER"
+          fi
+
+      - name: 回复检查结果
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          NUMBER: ${{ github.event.issue.number }}
+          RESULT_FILE: ${{ runner.temp }}/result.md
+        run: |
+          [ -s "$RESULT_FILE" ] || echo "检查时出了点问题，维护者会来看一下。" > "$RESULT_FILE"
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RESULT_FILE"

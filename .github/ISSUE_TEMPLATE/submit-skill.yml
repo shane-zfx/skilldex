@@ -1,0 +1,70 @@
+name: 提交 skill
+description: 把你写的 skill 加进 SKILL 宇宙。检查通过后会自动生成合并请求。
+title: "[提交] "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        填完提交后，机器人会检查仓库是否公开、里面是否有 `SKILL.md`，然后自动生成一个合并请求，维护者合并后上线。
+        想修改已收录的条目，直接改 `data/skills.json` 提合并请求即可。
+  - type: input
+    id: repo
+    attributes:
+      label: 仓库地址
+      description: 公开的 GitHub 仓库，例如 https://github.com/owner/repo
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: skill 所在目录
+      description: 只收录仓库里某一个 skill 时填写，例如 skills/pdf。整个仓库都收录就留空。
+    validations:
+      required: false
+  - type: input
+    id: name
+    attributes:
+      label: 名称
+      description: 留空则使用仓库名或目录名。
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: 简要说明
+      description: 一两句话说明它做什么，200 字以内。
+    validations:
+      required: true
+  - type: input
+    id: install
+    attributes:
+      label: 安装命令
+      description: 单行命令，须包含你的仓库名。留空则按仓库结构自动生成。
+      placeholder: npx skills add owner/repo
+    validations:
+      required: false
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      options:
+        - 开发工程
+        - 设计与前端
+        - 自动化与工具
+        - 数据与研究
+        - 写作与营销
+        - 文档与知识
+        - 安全
+        - 合集与清单
+        - 其他
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我是这个 skill 的作者或维护者
+          required: true
