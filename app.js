@@ -4,31 +4,33 @@
   const I18N = {
     zh: {
       htmlLang: 'zh-CN', title: 'Skilldex：高 star 的 agent skill 索引', switchTo: 'EN', switchLabel: 'Switch to English',
-      subA: '个 agent skill，全部 ', subPlus: ' 以上', subB: '。每周更新，命令点一下就复制。',
-      searchLabel: '关键词搜索', placeholder: '搜关键词：pdf、设计、测试…', clear: '清除', hot: '热门', catsLabel: '分类',
-      submit: '提交你的 skill', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: '继续往下',
-      all: '全部', total: (n) => `共 ${n} 个`, matched: (n, all) => `匹配 ${n} / 共 ${all}`,
+      lede: (n, min) => `GitHub 上 ★ ${min} 以上的 agent skill，共 ${n} 个，每周更新。找到要用的，点一下命令就复制。`,
+      footnote: 'star 数为每周采集时的数值，数据来自 GitHub 公开接口。',
+      searchLabel: '关键词搜索', placeholder: '找一个 skill', clear: '清除', hot: '试试', catsLabel: '分类',
+      submit: '提交你的 skill', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: '再显示 80 个',
+      all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
       copy: '复制', copied: '已复制', toast: '已复制到剪贴板', copyAria: (name, cmd) => `复制 ${name} 的安装命令：${cmd}`,
       listOnly: '清单类仓库，无需安装', open: '打开', noDesc: '作者没有填写说明。', skills: (n) => `${n} 个 skill`, submitted: '作者提交',
       emptyTitle: (q) => (q ? `没有找到“${q}”` : '这个分类下还没有内容'), emptyHint: '换个关键词试试，英文关键词通常命中更多；也可以把它提交进来。',
       errorTitle: '数据没有加载出来', errorA: '可能是网络问题，', errorRetry: '刷新重试', errorB: '，或直接查看仓库里的 data/skills.json。',
       cats: { dev: '开发工程', design: '设计前端', automation: '自动化', data: '数据研究', writing: '写作营销', docs: '文档知识', security: '安全', collection: '合集清单', other: '其他' },
       kinds: { skill: '单个 skill', collection: '技能集', list: '清单' },
-      via: { npx: '通用，适用于各种 agent', claude: 'Claude Code 插件市场', git: '直接克隆到 skills 目录', author: '作者提供的命令' }, viaAuthor: '作者',
+      via: { npx: '通用，适用于各种 agent', claude: 'Claude Code 插件市场', git: '直接克隆到 skills 目录', author: '作者提供的命令' }, viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: '作者' },
     },
     en: {
       htmlLang: 'en', title: 'Skilldex: an index of highly starred agent skills', switchTo: '中文', switchLabel: '切换到中文',
-      subA: 'agent skills, all with ', subPlus: '+ stars', subB: '. Updated weekly. Click any command to copy it.',
-      searchLabel: 'Keyword search', placeholder: 'Search: pdf, design, testing…', clear: 'Clear', hot: 'Popular', catsLabel: 'Categories',
-      submit: 'Submit your skill', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: 'Show more',
-      all: 'All', total: (n) => `${n} in total`, matched: (n, all) => `${n} of ${all} match`,
+      lede: (n, min) => `${n} agent skills on GitHub with ★ ${min} or more, updated weekly. Find the one you need and click its command to copy it.`,
+      footnote: 'Star counts are as of the last weekly update, from the public GitHub API.',
+      searchLabel: 'Keyword search', placeholder: 'Find a skill', clear: 'Clear', hot: 'Try', catsLabel: 'Categories',
+      submit: 'Submit your skill', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: 'Show 80 more',
+      all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
       copy: 'Copy', copied: 'Copied', toast: 'Copied to clipboard', copyAria: (name, cmd) => `Copy the install command for ${name}: ${cmd}`,
       listOnly: 'A list, nothing to install', open: 'Open', noDesc: 'No description provided.', skills: (n) => `${n} skills`, submitted: 'Author submitted',
       emptyTitle: (q) => (q ? `Nothing found for “${q}”` : 'Nothing in this category yet'), emptyHint: 'Try another keyword, or submit the skill you were looking for.',
       errorTitle: 'The data did not load', errorA: 'This may be a network problem. ', errorRetry: 'Reload', errorB: ', or read data/skills.json in the repository.',
       cats: { dev: 'Engineering', design: 'Design & frontend', automation: 'Automation', data: 'Data & research', writing: 'Writing & marketing', docs: 'Docs & knowledge', security: 'Security', collection: 'Collections', other: 'Other' },
       kinds: { skill: 'Single skill', collection: 'Skill pack', list: 'List' },
-      via: { npx: 'Universal, works with any agent', claude: 'Claude Code plugin marketplace', git: 'Clone into the skills folder', author: 'Command provided by the author' }, viaAuthor: 'author',
+      via: { npx: 'Universal, works with any agent', claude: 'Claude Code plugin marketplace', git: 'Clone into the skills folder', author: 'Command provided by the author' }, viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: 'Author' },
     },
   };
   // Topics too generic to be useful as suggested keywords.
@@ -36,7 +38,7 @@
   const $ = (id) => document.getElementById(id);
   const nf = new Intl.NumberFormat('en-US');
   const rows = $('rows'), input = $('q');
-  let all = [], shown = PAGE, hot = [], failed = false;
+  let all = [], shown = PAGE, hot = [], failed = false, minStars = 0;
 
   const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
   const repo = host.endsWith('.github.io') && first ? `${host.split('.')[0]}/${first}` : document.documentElement.dataset.repo;
@@ -91,23 +93,28 @@
   function row(e, i, words) {
     const get = e._installs.length
       ? e._installs.map((i) => el('button', { type: 'button', class: 'cmd', 'data-copy': i.cmd, title: `${T.via[i.via] ? T.via[i.via] + ': ' : ''}${i.cmd}`, 'aria-label': T.copyAria(e.name, i.cmd) },
-          T.via[i.via] && el('i', { text: i.via === 'author' ? T.viaAuthor : i.via }), el('code', { text: i.cmd }), el('span', { text: T.copy })))
+          T.viaName[i.via] && el('i', { text: T.viaName[i.via] }), el('code', { text: i.cmd }), el('span', { text: T.copy })))
       : el('a', { class: 'cmd cmd--link', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: T.listOnly }), el('span', { text: T.open }));
     return el('li', { class: 'row' },
-      el('span', { class: 'k', text: String(i + 1).padStart(3, '0') }),
-      el('div', {},
-        el('h2', { class: 'n' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, lit(e.name, words)), el('small', {}, lit(e._owner, words))),
+      el('div', { class: 'head' },
+        el('span', { class: 'k', text: String(i + 1) }),
+        el('h2', { class: 'n' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, lit(e.name, words))),
+        el('span', { class: 'o' }, lit(e._owner, words)),
+        el('span', { class: 'lead', 'aria-hidden': 'true' }),
+        el('span', { class: 's', text: '★ ' + nf.format(e.stars) })),
+      el('div', { class: 'body' },
         el('p', { class: 'd' }, lit(desc(e), words)),
         el('ul', { class: 'm' }, el('li', { text: T.cats[e.category] || e.category }), el('li', { text: T.kinds[e.kind] || e.kind }),
           e.skillCount > 1 && el('li', { text: T.skills(nf.format(e.skillCount)) }), e.source === 'submitted' && el('li', { text: T.submitted }),
-          e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license }))),
-      el('div', { class: 'get' }, el('span', { class: 's', text: '★ ' + nf.format(e.stars) }), el('div', { class: 'cmds' }, get)));
+          e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license })),
+        el('div', { class: 'cmds' }, get)));
   }
 
   function chrome() {
     document.documentElement.lang = T.htmlLang;
     document.title = T.title;
     for (const n of document.querySelectorAll('[data-i18n]')) n.textContent = T[n.dataset.i18n];
+    if (all.length) $('lede').textContent = T.lede(nf.format(all.length), nf.format(minStars));
     input.placeholder = T.placeholder;
     $('lang').textContent = T.switchTo;
     $('lang').setAttribute('aria-label', T.switchLabel);
@@ -127,7 +134,7 @@
     const words = terms(), list = search(false), base = search(true);
     const count = {};
     for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
-    $('big').textContent = nf.format(list.length);
+    $('lede').textContent = T.lede(nf.format(all.length), nf.format(minStars));
     $('count').textContent = state.q || state.cat ? T.matched(list.length, all.length) : T.total(all.length);
     $('clear').hidden = !state.q;
     $('hint').hidden = Boolean(state.q);
@@ -201,15 +208,19 @@
     if (ev.key === 'Escape' && document.activeElement === input && input.value) { input.value = ''; update({ q: '' }); }
   });
 
+  // The search shrinks once it sticks to the top, so the list keeps the screen.
+  new IntersectionObserver(([entry]) => $('finder').classList.toggle('stuck', !entry.isIntersecting && entry.boundingClientRect.top < 0))
+    .observe($('sentinel'));
+
   async function load() {
     chrome();
-    rows.replaceChildren(...Array.from({ length: 6 }, () => el('li', { class: 'skel' })));
+    rows.replaceChildren(...Array.from({ length: 4 }, () => el('li', { class: 'skel' })));
     try {
       const [skills, config] = await Promise.all([
         fetch('data/skills.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
         fetch('config.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
       ]);
-      $('min').textContent = nf.format(config.minStars || 0);
+      minStars = config.minStars || 0;
       const topics = {};
       all = skills.map((e) => {
         for (const t of e.topics || []) if (!DULL.test(t)) topics[t] = (topics[t] || 0) + 1;

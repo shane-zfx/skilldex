@@ -7,46 +7,51 @@
 <meta name="description" content="GitHub 上高 star 的 agent skill 索引 / An index of highly starred agent skills on GitHub: one-line summaries, one-click install commands, keyword search, updated weekly.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&family=Sofia+Sans+Condensed:wght@600;800&family=Sofia+Sans:wght@400;500;700&family=JetBrains+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
-<div class="page">
-  <aside class="side">
-    <div class="top">
-      <a class="logo" href="./">Skilldex<i>.</i></a>
+<header class="slab">
+  <div class="wrap bar">
+    <a class="logo" href="./">Skilldex</a>
+    <nav class="nav">
+      <a id="repo" href="#" rel="noopener">GitHub</a>
       <button type="button" class="lang" id="lang" aria-label="Switch to English">EN</button>
-    </div>
-    <p class="big" id="big" aria-hidden="true">–</p>
-    <p class="sub"><span data-i18n="subA">个 agent skill，全部 </span><b>★ <span id="min">–</span><span data-i18n="subPlus"> 以上</span></b><span data-i18n="subB">。每周更新，命令点一下就复制。</span></p>
+      <a class="add" id="submit" href="#" rel="noopener" data-i18n="submit">提交你的 skill</a>
+    </nav>
+  </div>
+  <div class="wrap intro">
+    <p class="lede" id="lede"></p>
+    <p class="hot" id="hot"></p>
+  </div>
+</header>
+<div id="sentinel"></div>
+<div class="finder" id="finder">
+  <div class="wrap">
     <form class="find" id="find" role="search">
       <label class="visually-hidden" for="q" data-i18n="searchLabel">关键词搜索</label>
-      <input id="q" name="q" type="search" placeholder="搜关键词：pdf、设计、测试…" autocomplete="off" spellcheck="false">
+      <input id="q" name="q" type="search" placeholder="找一个 skill" autocomplete="off" spellcheck="false">
       <kbd id="hint">/</kbd>
       <button type="button" class="clear" id="clear" hidden data-i18n="clear">清除</button>
     </form>
-    <div class="hot" id="hot"></div>
-    <div class="cats" id="cats"></div>
-    <div class="foot">
-      <a class="cta" id="submit" href="#" rel="noopener" data-i18n="submit">提交你的 skill</a>
-      <a id="repo" href="#" rel="noopener">GitHub</a>
-    </div>
-  </aside>
-  <main>
-    <div class="bar">
-      <span id="count" role="status" aria-live="polite"></span>
-      <label><span data-i18n="sort">排序</span> <select id="sort">
-        <option value="stars" data-i18n="sortStars">star 最多</option>
-        <option value="active" data-i18n="sortActive">最近活跃</option>
-        <option value="new" data-i18n="sortNew">最新收录</option>
-      </select></label>
-    </div>
-    <ol class="rows" id="rows"></ol>
-    <button class="more" id="more" type="button" hidden data-i18n="more">继续往下</button>
-    <noscript><p class="none">这个索引需要 JavaScript。This index needs JavaScript. <a href="data/skills.json">data/skills.json</a></p></noscript>
-  </main>
+    <div class="tabs" id="cats"></div>
+  </div>
 </div>
+<main class="wrap">
+  <div class="status">
+    <span id="count" role="status" aria-live="polite"></span>
+    <label><span data-i18n="sort">排序</span> <select id="sort">
+      <option value="stars" data-i18n="sortStars">star 最多</option>
+      <option value="active" data-i18n="sortActive">最近活跃</option>
+      <option value="new" data-i18n="sortNew">最新收录</option>
+    </select></label>
+  </div>
+  <ol class="rows" id="rows"></ol>
+  <button class="more" id="more" type="button" hidden data-i18n="more">再显示 80 个</button>
+  <noscript><p class="none">这个索引需要 JavaScript。This index needs JavaScript. <a href="data/skills.json">data/skills.json</a></p></noscript>
+</main>
+<footer class="wrap foot"><p data-i18n="footnote">star 数为每周采集时的数值，数据来自 GitHub 公开接口。</p></footer>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=3" defer></script>
+<script src="app.js?v=4" defer></script>
 </body>
 </html>
