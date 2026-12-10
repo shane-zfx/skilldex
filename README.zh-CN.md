@@ -7,7 +7,7 @@
 - 网站：GitHub Pages，纯静态，无构建步骤
 - 数据：[`data/skills.json`](data/skills.json)
 - 每周采集：定时任务运行 [`scripts/collect.mjs`](scripts/collect.mjs)，并逐条复核新条目
-- 作者提交：[填写表单](../../issues/new?template=submit-skill.yml)，自动检查后生成合并请求
+- 作者提交：[填写表单](../../issues/new?template=submit-skill.zh.yml)，自动检查后生成合并请求
 
 ## 收录规则
 
@@ -23,7 +23,7 @@
 
 ## 提交你的 skill
 
-1. 打开[提交表单](../../issues/new?template=submit-skill.yml)，填仓库地址、说明和分类；
+1. 打开[提交表单](../../issues/new?template=submit-skill.zh.yml)，填仓库地址、说明和分类；
 2. 机器人检查仓库是否公开、是否有 `SKILL.md`，结果会回复在 issue 里；
 3. 检查通过后自动生成合并请求，维护者合并即上线。
 

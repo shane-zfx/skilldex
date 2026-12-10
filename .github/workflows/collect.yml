@@ -1,5 +1,5 @@
-# 备用：手动触发一次采集。日常的每周采集由 Claude 定时任务完成。
-name: 手动采集
+# Backup: run the collector by hand. The regular weekly update is done by a scheduled task.
+name: Collect (manual)
 
 on:
   workflow_dispatch:
@@ -16,22 +16,22 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: 采集
+      - name: Collect
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/collect.mjs > "$RUNNER_TEMP/report.json"
-      - name: 生成合并请求
+      - name: Open a pull request
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if git diff --quiet data/skills.json; then echo "没有变化"; exit 0; fi
+          if git diff --quiet data; then echo "Nothing changed"; exit 0; fi
           branch="collect/$(date +%Y-%m-%d)"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
-          git add data/skills.json
-          git commit -m "采集更新 $(date +%Y-%m-%d)"
+          git add data
+          git commit -m "Collector update $(date +%Y-%m-%d)"
           git push --force origin "$branch"
           gh pr view "$branch" >/dev/null 2>&1 || gh pr create --head "$branch" \
             --base "${{ github.event.repository.default_branch }}" \
-            --title "采集更新 $(date +%Y-%m-%d)" --body "手动触发的采集结果。"
+            --title "Collector update $(date +%Y-%m-%d)" --body "Result of a manually triggered collector run."

@@ -1,4 +1,4 @@
-name: 处理 skill 提交
+name: Handle skill submissions
 
 on:
   issues:
@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   submission:
-    if: contains(github.event.issue.labels.*.name, 'submission') || startsWith(github.event.issue.title, '[提交]')
+    if: contains(github.event.issue.labels.*.name, 'submission') || startsWith(github.event.issue.title, '[Submit]') || startsWith(github.event.issue.title, '[提交]')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,7 +23,7 @@ jobs:
         with:
           node-version: 22
 
-      - name: 检查并写入条目
+      - name: Check the submission and write the entry
         id: check
         continue-on-error: true
         env:
@@ -34,7 +34,7 @@ jobs:
           RESULT_FILE: ${{ runner.temp }}/result.md
         run: node scripts/add-submission.mjs
 
-      - name: 生成合并请求
+      - name: Open a pull request
         if: steps.check.outcome == 'success'
         env:
           GH_TOKEN: ${{ github.token }}
@@ -46,22 +46,24 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
           git add data/skills.json data/submissions.json
-          git commit -m "收录提交：issue #$NUMBER"
+          git commit -m "Add submission from issue #$NUMBER"
           git push --force origin "$branch"
           if ! gh pr view "$branch" --json number >/dev/null 2>&1; then
             gh pr create --head "$branch" --base "${{ github.event.repository.default_branch }}" \
-              --title "收录提交：issue #$NUMBER" \
-              --body "来自 #$NUMBER 的作者提交，自动检查已通过。合并前请确认说明和安装命令。
+              --title "Add submission from issue #$NUMBER" \
+              --body "Author submission from #$NUMBER; the automatic check passed. Please confirm the description and install command before merging.
+
+          来自 #$NUMBER 的作者提交，自动检查已通过。合并前请确认说明和安装命令。
 
           Closes #$NUMBER"
           fi
 
-      - name: 回复检查结果
+      - name: Reply on the issue
         if: always()
         env:
           GH_TOKEN: ${{ github.token }}
           NUMBER: ${{ github.event.issue.number }}
           RESULT_FILE: ${{ runner.temp }}/result.md
         run: |
-          [ -s "$RESULT_FILE" ] || echo "检查时出了点问题，维护者会来看一下。" > "$RESULT_FILE"
+          [ -s "$RESULT_FILE" ] || echo "Something went wrong during the check; a maintainer will take a look. / 检查时出了点问题，维护者会来看一下。" > "$RESULT_FILE"
           gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file "$RESULT_FILE"

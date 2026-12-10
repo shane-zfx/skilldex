@@ -54,7 +54,7 @@
 
   const I18N = {
     zh: {
-      htmlLang: 'zh-CN', title: 'Skilldex：agent skill 图鉴', switchTo: 'EN', switchLabel: 'Switch to English',
+      htmlLang: 'zh-CN', submitForm: 'submit-skill.zh.yml', title: 'Skilldex：agent skill 图鉴', switchTo: 'EN', switchLabel: 'Switch to English',
       heroTitle: 'agent skill 图鉴', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
       heroIdle: (n, min, d) => `收录 ${n} 个，全部 ★ ${min} 以上，最近更新 ${d}`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
       navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
@@ -75,7 +75,7 @@
       viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: '作者' },
     },
     en: {
-      htmlLang: 'en', title: 'Skilldex: a field guide to agent skills', switchTo: '中文', switchLabel: '切换到中文',
+      htmlLang: 'en', submitForm: 'submit-skill.yml', title: 'Skilldex: a field guide to agent skills', switchTo: '中文', switchLabel: '切换到中文',
       heroTitle: 'A field guide to agent skills', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
       heroIdle: (n, min, d) => `${n} skills, all with ★ ${min} or more, last updated ${d}`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
       navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
@@ -181,7 +181,6 @@
   const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
   const repo = host.endsWith('.github.io') && first ? `${host.split('.')[0]}/${first}` : document.documentElement.dataset.repo;
   for (const id of ['repo', 'repo2']) $(id).href = `https://github.com/${repo}`;
-  for (const id of ['submit', 'submit2']) $(id).href = `https://github.com/${repo}/issues/new?template=submit-skill.yml`;
 
   // Search, category, sort and language live in the URL so a view can be shared.
   const params = new URLSearchParams(location.search);
@@ -260,6 +259,8 @@
     document.title = T.title;
     for (const n of document.querySelectorAll('[data-i18n]')) n.textContent = T[n.dataset.i18n];
     for (const i of inputs) i.placeholder = T.placeholder;
+    // the submission form comes in both languages too
+    for (const id of ['submit', 'submit2']) $(id).href = `https://github.com/${repo}/issues/new?template=${T.submitForm}`;
     $('more').textContent = T.more(PAGE_SIZE);
     $('lang').textContent = T.switchTo;
     $('lang').setAttribute('aria-label', T.switchLabel);
