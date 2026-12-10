@@ -20,6 +20,13 @@
 - 不改统计字段以外的人工字段，除非是在修正错误。
 - 只动 `data/` 下的文件；要改采集规则或网站，单独说明原因，不要混在每周采集的提交里。
 
+## 提交
+
+- 提交信息里不要出现 Claude 的署名：不加 `Co-Authored-By`、会话链接或任何 AI 生成标记。
+- 提交身份用 `shane-zfx <shane-zfx@users.noreply.github.com>`（`git -c user.name=shane-zfx -c user.email=shane-zfx@users.noreply.github.com commit ...`）。
+
 ## 设计
 
 页面是暖白底、近黑字、单一橙色强调的大字索引。颜色和字体只通过 `styles.css` 顶部 `:root` 里的变量使用；橙色只用于强调、主按钮和焦点。门槛数字从 `config.json` 读取，不要写死在页面里。
+
+网站是中英双语：界面文案都在 `app.js` 顶部的 `I18N` 里，新增文案必须两种语言都写。条目的 `description` 给英文界面用，`descriptionZh` 给中文界面用；原始简介是中文的仓库，补一句英文写进 `description`，中文原文放 `descriptionZh`。

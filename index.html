@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skilldex：高 star 的 agent skill 索引</title>
-<meta name="description" content="GitHub 上高 star 的 agent skill 索引：一句话说明、一键复制安装命令、关键词搜索，每周更新。">
+<meta name="description" content="GitHub 上高 star 的 agent skill 索引 / An index of highly starred agent skills on GitHub: one-line summaries, one-click install commands, keyword search, updated weekly.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Geist+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;800&display=swap" rel="stylesheet">
@@ -13,34 +13,37 @@
 <body>
 <div class="page">
   <aside class="side">
-    <a class="logo" href="./">Skilldex<i>.</i></a>
+    <div class="top">
+      <a class="logo" href="./">Skilldex<i>.</i></a>
+      <button type="button" class="lang" id="lang" aria-label="Switch to English">EN</button>
+    </div>
     <p class="big" id="big" aria-hidden="true">–</p>
-    <p class="sub" id="sub">个 agent skill，全部 <b>★ <span id="min">–</span> 以上</b>。每周更新，命令点一下就复制。</p>
+    <p class="sub"><span data-i18n="subA">个 agent skill，全部 </span><b>★ <span id="min">–</span><span data-i18n="subPlus"> 以上</span></b><span data-i18n="subB">。每周更新，命令点一下就复制。</span></p>
     <form class="find" id="find" role="search">
-      <label class="visually-hidden" for="q">关键词搜索</label>
+      <label class="visually-hidden" for="q" data-i18n="searchLabel">关键词搜索</label>
       <input id="q" name="q" type="search" placeholder="搜关键词：pdf、设计、测试…" autocomplete="off" spellcheck="false">
       <kbd id="hint">/</kbd>
-      <button type="button" class="clear" id="clear" hidden aria-label="清除搜索">清除</button>
+      <button type="button" class="clear" id="clear" hidden data-i18n="clear">清除</button>
     </form>
-    <div class="hot" id="hot" aria-label="热门关键词"></div>
-    <div class="cats" id="cats" aria-label="分类"></div>
+    <div class="hot" id="hot"></div>
+    <div class="cats" id="cats"></div>
     <div class="foot">
-      <a class="cta" id="submit" href="#" rel="noopener">提交你的 skill</a>
+      <a class="cta" id="submit" href="#" rel="noopener" data-i18n="submit">提交你的 skill</a>
       <a id="repo" href="#" rel="noopener">GitHub</a>
     </div>
   </aside>
   <main>
     <div class="bar">
       <span id="count" role="status" aria-live="polite"></span>
-      <label>排序 <select id="sort">
-        <option value="stars">star 最多</option>
-        <option value="active">最近活跃</option>
-        <option value="new">最新收录</option>
+      <label><span data-i18n="sort">排序</span> <select id="sort">
+        <option value="stars" data-i18n="sortStars">star 最多</option>
+        <option value="active" data-i18n="sortActive">最近活跃</option>
+        <option value="new" data-i18n="sortNew">最新收录</option>
       </select></label>
     </div>
     <ol class="rows" id="rows"></ol>
-    <button class="more" id="more" type="button" hidden>继续往下</button>
-    <noscript><p class="none">这个索引需要 JavaScript。完整数据在 <a href="data/skills.json">data/skills.json</a>。</p></noscript>
+    <button class="more" id="more" type="button" hidden data-i18n="more">继续往下</button>
+    <noscript><p class="none">这个索引需要 JavaScript。This index needs JavaScript. <a href="data/skills.json">data/skills.json</a></p></noscript>
   </main>
 </div>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>

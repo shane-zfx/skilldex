@@ -23,7 +23,7 @@ async function finish(ok, message) {
   console.log(message);
   process.exit(ok ? 0 : 1);
 }
-const reject = (reason) => finish(false, `没有通过检查：${reason}\n\n修改这个 issue 的内容后会自动重新检查。`);
+const reject = (reason) => finish(false, `没有通过检查：${reason}\n\n修改这个 issue 的内容后会自动重新检查。\n\n_This submission did not pass the automatic check (reason above). Edit the issue and it will be checked again._`);
 
 // Issue forms render as "### Label\n\nvalue" blocks.
 function parse(body) {
@@ -31,7 +31,8 @@ function parse(body) {
   for (const block of body.replace(/\r/g, '').split(/^### /m).slice(1)) {
     const [label, ...rest] = block.split('\n');
     const value = rest.join('\n').trim();
-    fields[label.trim()] = value === '_No response_' ? '' : value;
+    // Labels are bilingual ("仓库地址 / Repository URL"); the Chinese part is the key.
+    fields[label.split(' / ')[0].trim()] = value === '_No response_' ? '' : value;
   }
   return fields;
 }
@@ -97,7 +98,7 @@ entries.push({
   descriptionZh: /[一-鿿]/.test(description) ? description : '',
   installs,
   kind,
-  category: CATEGORY[fields['分类']] || 'other',
+  category: CATEGORY[(fields['分类'] || '').split(' / ')[0]] || 'other',
   skillCount: subPath ? 1 : result.skillPaths.length,
   source: 'submitted',
   submittedBy: author,
@@ -108,6 +109,8 @@ await writeJson(DATA, sortEntries(entries));
 
 await finish(true, [
   `检查通过，已为 **${id}** 生成合并请求，维护者合并后就会出现在网站上。`,
+  '',
+  `_Checks passed. A pull request for **${id}** is open; the entry goes live once a maintainer merges it._`,
   '',
   ...installs.map((i) => `- 安装命令：\`${i.cmd.replace(/`/g, '')}\``),
   `- 提交者 @${author} ${verifiedAuthor ? '是仓库所有者。' : '不是仓库所有者，维护者会人工确认作者身份。'}`,

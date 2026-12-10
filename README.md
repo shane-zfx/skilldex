@@ -2,6 +2,8 @@
 
 收录 GitHub 上高 star agent skill 的索引站：仓库地址、简要说明、安装命令，可直接跳到具体仓库和目录。
 
+An index of highly starred agent skills on GitHub: repository links, one-line summaries and copyable install commands. The site is bilingual (中文 / English) and updated weekly. To add your own skill, [open a submission](../../issues/new?template=submit-skill.yml).
+
 - 网站：GitHub Pages，纯静态，无构建步骤
 - 数据：[`data/skills.json`](data/skills.json)
 - 每周采集：Claude 定时任务运行 [`scripts/collect.mjs`](scripts/collect.mjs) ，并逐条复核新条目
@@ -35,7 +37,7 @@
 | --- | --- |
 | `id` | 唯一标识，`owner/repo` 或 `owner/repo/目录` |
 | `name` `repo` `path` `url` | 名称、仓库、skill 所在目录、跳转地址 |
-| `description` `descriptionZh` | 原始简介和中文说明，网站优先显示中文 |
+| `description` `descriptionZh` | 原始简介（英文界面显示）和中文说明（中文界面显示），缺哪个就回退到另一个 |
 | `installs` | 安装命令数组，每项 `{ via, cmd }`：`npx` 通用命令、`claude` 插件市场、`git` 直接克隆、`author` 作者提供；清单类为空 |
 | `kind` | `skill` 单个、`collection` 技能集、`list` 清单 |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
