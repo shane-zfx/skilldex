@@ -29,4 +29,6 @@
 
 页面是暖白底、近黑字、单一橙色强调的大字索引。颜色和字体只通过 `styles.css` 顶部 `:root` 里的变量使用；橙色只用于强调、主按钮和焦点。门槛数字从 `config.json` 读取，不要写死在页面里。
 
+改了 `app.js` 或 `styles.css` 后，把 `index.html` 里两处 `?v=` 的数字加一，否则访客的浏览器会继续用缓存里的旧文件。
+
 网站是中英双语：界面文案都在 `app.js` 顶部的 `I18N` 里，新增文案必须两种语言都写。条目的 `description` 给英文界面用，`descriptionZh` 给中文界面用；原始简介是中文的仓库，补一句英文写进 `description`，中文原文放 `descriptionZh`。
