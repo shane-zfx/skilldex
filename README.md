@@ -61,7 +61,7 @@ To change an existing entry, edit `data/skills.json` in a pull request.
 | `kind` | `skill` (single skill), `collection` (skill pack), `list` |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
 | `source` | `auto` (collected) or `submitted` (assisted listing) |
-| `stars` `avatar` `topics` `language` `license` `pushedAt` `skillCount` | Refreshed by the collector every week |
+| `repoId` `stars` `avatar` `topics` `language` `license` `pushedAt` `skillCount` | Refreshed by the collector every week |
 
 The skills inside each pack are kept in `data/packs.json`: `{ "owner/repo": { pushedAt, total, skills: [folder, …] } }`, at most 60 per pack. The collector maintains this file; do not edit it by hand. The site uses it to offer `npx skills add owner/repo --skill name` for each skill.
 

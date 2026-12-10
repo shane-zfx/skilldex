@@ -61,7 +61,7 @@ npx skills add shane-zfx/skilldex
 | `kind` | `skill` 单个、`collection` 技能集、`list` 清单 |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
 | `source` | `auto` 自动收录，`submitted` 辅助收录 |
-| `stars` `topics` `language` `license` `pushedAt` `skillCount` | 采集器每周刷新 |
+| `repoId` `stars` `avatar` `topics` `language` `license` `pushedAt` `skillCount` | 采集器每周刷新 |
 
 技能集内部的 skill 列表单独放在 `data/packs.json`：`{ "owner/repo": { pushedAt, total, skills: [目录, …] } }`，每个技能集最多列 60 个，由采集器维护，不要手工改。页面用它生成每个 skill 的 `npx skills add owner/repo --skill 名称` 命令。
 

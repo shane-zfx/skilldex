@@ -35,6 +35,7 @@ const TEXT = {
     fewStars: (need, has) => `assisted listings need at least ${need} stars; this repository has ${has}.`,
     blocked: 'this repository is on the do-not-list. Leave a comment here if you think that is a mistake.',
     listed: (id) => `${id} is already listed. To change it, edit data/skills.json in a pull request.`,
+    inPack: (id) => `${id} is already listed as a whole, and its entry lets each skill inside be installed on its own, so this skill is covered.`,
     unreadable: 'the repository could not be read. Edit the issue later to try again.',
     noSkillIn: (dir) => `no SKILL.md was found under ${dir}/.`,
     noSkill: 'the repository has no SKILL.md and no .claude-plugin/marketplace.json.',
@@ -56,6 +57,7 @@ const TEXT = {
     fewStars: (need, has) => `辅助收录需要至少 ${need} 个 star，这个仓库目前有 ${has} 个。`,
     blocked: '这个仓库在不收录名单里，如有疑问请在这里留言。',
     listed: (id) => `${id} 已经收录了。要修改它，请直接改 data/skills.json 提合并请求。`,
+    inPack: (id) => `${id} 已经整体收录，它的条目里可以单独安装其中每个 skill，所以这个 skill 已包含在内。`,
     unreadable: '读取不到仓库内容，请稍后修改 issue 重试。',
     noSkillIn: (dir) => `在 ${dir}/ 下没有找到 SKILL.md。`,
     noSkill: '仓库里没有找到 SKILL.md，也没有 .claude-plugin/marketplace.json。',
@@ -118,6 +120,9 @@ const id = subPath ? `${repo}/${subPath}` : repo;
 if (entries.some((e) => e.id.toLowerCase() === id.toLowerCase())) {
   await reject(T.listed(id));
 }
+// A skill inside a repository that is already listed as a whole is covered by that entry.
+const whole = entries.find((e) => !e.path && e.repo.toLowerCase() === repo.toLowerCase());
+if (whole && subPath) await reject(T.inPack(whole.id));
 
 const result = await probe(repo, subPath);
 if (!result) await reject(T.unreadable);

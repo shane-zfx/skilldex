@@ -172,6 +172,17 @@ export async function probe(repo, subPath = '') {
   return { marketplace: !base && paths.includes('.claude-plugin/marketplace.json'), skillPaths };
 }
 
+/** The commit a repository's default branch points at, or '' when it cannot be read. */
+export async function headOf(repo) {
+  try {
+    const { stdout } = await run('git', ['ls-remote', `https://github.com/${repo}.git`, 'HEAD'],
+      { env: { ...process.env, GIT_TERMINAL_PROMPT: '0' }, timeout: TIMING.gitCloneMs });
+    return stdout.split(/\s/)[0] || '';
+  } catch {
+    return '';
+  }
+}
+
 /** Fetch repository records by name through the search API, five at a time. */
 export async function lookup(repos) {
   const out = new Map();
@@ -235,6 +246,7 @@ export function categoryFor(repoData, kind) {
 /** Fields the collector refreshes on every run. Everything else is left to people. */
 export function stats(repoData) {
   return {
+    repoId: repoData.id,              // GitHub's own number for the repository; it survives a rename
     stars: repoData.stargazers_count,
     avatar: repoData.owner?.avatar_url || '',
     topics: repoData.topics || [],

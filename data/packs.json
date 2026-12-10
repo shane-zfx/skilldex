@@ -2403,7 +2403,7 @@
     ]
   },
   "code-yeongyu/oh-my-openagent": {
-    "pushedAt": "2026-12-10T15:38:37Z",
+    "pushedAt": "2026-12-10T15:49:28Z",
     "total": 61,
     "skills": [
       ".agents/skills/codex-qa",
@@ -3295,7 +3295,7 @@
     ]
   },
   "dotnet/skills": {
-    "pushedAt": "2026-12-10T15:27:54Z",
+    "pushedAt": "2026-12-10T15:51:45Z",
     "total": 117,
     "skills": [
       ".agents/skills/authoring-github-workflows",
@@ -3705,7 +3705,7 @@
     ]
   },
   "emilkowalski/skills": {
-    "pushedAt": "2026-12-10T11:29:38Z",
+    "pushedAt": "2026-12-10T15:45:16Z",
     "total": 22,
     "skills": [
       "skills/animate",
@@ -4560,7 +4560,7 @@
     ]
   },
   "Gentleman-Programming/gentle-shell": {
-    "pushedAt": "2026-12-10T15:38:55Z",
+    "pushedAt": "2026-12-10T15:41:55Z",
     "total": 16,
     "skills": [
       "skills/branch-pr",
@@ -5001,7 +5001,7 @@
     ]
   },
   "heygen-com/hyperframes": {
-    "pushedAt": "2026-12-10T15:39:06Z",
+    "pushedAt": "2026-12-10T15:52:05Z",
     "total": 29,
     "skills": [
       "skills/figma",
@@ -5974,7 +5974,7 @@
     ]
   },
   "jeremylongshore/tons-of-skills-marketplace": {
-    "pushedAt": "2026-12-10T15:30:29Z",
+    "pushedAt": "2026-12-10T15:42:29Z",
     "total": 5743,
     "skills": [
       ".agents/skills/beads",
@@ -7373,7 +7373,7 @@
     ]
   },
   "metalbear-co/mirrord": {
-    "pushedAt": "2026-12-10T15:29:37Z",
+    "pushedAt": "2026-12-10T15:49:19Z",
     "total": 14,
     "skills": [
       "skills/skills/mirrord-beyond",
@@ -7393,7 +7393,7 @@
     ]
   },
   "michael-denyer/pstack-claude": {
-    "pushedAt": "2026-12-10T15:23:53Z",
+    "pushedAt": "2026-12-10T15:47:00Z",
     "total": 70,
     "skills": [
       "plugins/pstack/skills/architect",
@@ -7793,7 +7793,7 @@
     ]
   },
   "morluto/rea": {
-    "pushedAt": "2026-12-10T15:40:06Z",
+    "pushedAt": "2026-12-10T15:47:16Z",
     "total": 8,
     "skills": [
       ".agents/skills/rea-analysis-optimization",
@@ -7911,7 +7911,7 @@
     ]
   },
   "mvschwarz/openrig": {
-    "pushedAt": "2026-12-10T15:38:23Z",
+    "pushedAt": "2026-12-10T15:45:34Z",
     "total": 100,
     "skills": [
       "skills/rigs",
@@ -8303,7 +8303,7 @@
     ]
   },
   "nexu-io/opengame": {
-    "pushedAt": "2026-12-10T15:38:00Z",
+    "pushedAt": "2026-12-10T15:52:40Z",
     "total": 458,
     "skills": [
       ".codex-plugin/onboarding",
@@ -8687,7 +8687,7 @@
     ]
   },
   "oil-oil/oil-ui": {
-    "pushedAt": "2026-12-10T15:08:36Z",
+    "pushedAt": "2026-12-10T15:45:34Z",
     "total": 1,
     "skills": [
       "skills/oil-motion-effect"
@@ -9104,7 +9104,7 @@
     ]
   },
   "paperclipai/paperclip": {
-    "pushedAt": "2026-12-10T15:28:12Z",
+    "pushedAt": "2026-12-10T15:53:08Z",
     "total": 86,
     "skills": [
       "skills/agentmail",
@@ -9271,7 +9271,7 @@
     ]
   },
   "pascalorg/editor": {
-    "pushedAt": "2026-12-10T02:51:31Z",
+    "pushedAt": "2026-12-10T15:43:24Z",
     "total": 4,
     "skills": [
       "skills/architect",
@@ -10733,7 +10733,7 @@
     ]
   },
   "software-mansion/argent": {
-    "pushedAt": "2026-12-10T15:38:04Z",
+    "pushedAt": "2026-12-10T15:40:45Z",
     "total": 6,
     "skills": [
       "packages/skills/skills/argent-create-e2e",

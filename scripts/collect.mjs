@@ -9,7 +9,7 @@
 // kind, category); only the stats are refreshed.
 import path from 'node:path';
 import {
-  ROOT, DATA, BLOCKLIST, queueReview, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
+  ROOT, DATA, BLOCKLIST, REVIEW, SUBMISSIONS, headOf, queueReview, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
   categoryFor, stats, today, sortEntries, pool, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
@@ -73,6 +73,42 @@ for (const key of missing) {
   refreshed += byRepo.get(key).length;
 }
 
+// 2b. A listed repository that can no longer be found by name may have been
+// renamed or moved to another owner. Its new name turns up in the search as
+// if it were new: match it by GitHub's repository number, or, for entries
+// recorded before that number was kept, by the commit its default branch is
+// at. The entry then follows the repository instead of being listed twice.
+const renamed = [];
+const moved = new Map(); // old id -> new id
+if (unresolved.length) {
+  const unlisted = [...found.values()].filter((item) => !byRepo.has(item.full_name.toLowerCase()) && !blocked.has(item.full_name.toLowerCase()));
+  const heads = new Map();
+  const head = (repo) => heads.get(repo) ?? heads.set(repo, headOf(repo)).get(repo);
+  for (const key of [...unresolved]) {
+    const list = byRepo.get(key);
+    const repoId = list.find((e) => e.repoId)?.repoId;
+    let item = repoId && unlisted.find((c) => c.id === repoId);
+    if (!item && !repoId) {
+      const was = await head(list[0].repo);
+      if (was) for (const c of unlisted) if (!byRepo.has(c.full_name.toLowerCase()) && (await head(c.full_name)) === was) { item = c; break; }
+    }
+    if (!item) continue;
+    const from = list[0].repo, to = item.full_name;
+    const swap = (text) => text.split(from).join(to);
+    for (const e of list) {
+      moved.set(e.id, swap(e.id));
+      Object.assign(e, { id: swap(e.id), repo: to, url: swap(e.url), installs: e.installs.map((i) => ({ ...i, cmd: swap(i.cmd) })) });
+      refresh(e, item);
+    }
+    byRepo.delete(key);
+    byRepo.set(to.toLowerCase(), list);
+    unresolved.splice(unresolved.indexOf(key), 1);
+    refreshed += list.length;
+    renamed.push({ from, to });
+    console.error(`  renamed: ${from} -> ${to}`);
+  }
+}
+
 // 3. Vet the new candidates.
 const candidates = [...found.values()].filter(
   (item) => !byRepo.has(item.full_name.toLowerCase()) && !blocked.has(item.full_name.toLowerCase()),
@@ -123,6 +159,7 @@ const next = sortEntries([...entries, ...added]);
 // own. A pack is only read again when it has been pushed to since last time.
 const PACKS = path.join(ROOT, 'data', 'packs.json');
 const packs = await readJson(PACKS, {});
+for (const { from, to } of renamed) if (packs[from]) { packs[to] = packs[from]; delete packs[from]; }
 const stale = next.filter((e) => e.kind === 'collection' && !e.path && packs[e.repo]?.pushedAt !== e.pushedAt);
 await pool(stale, LIMITS.pool, async (e) => {
   const result = await probe(e.repo);
@@ -139,6 +176,7 @@ console.error(`skill packs read: ${stale.length}`);
 console.error(`\nrefreshed ${refreshed}, added ${added.length}, skipped ${skipped.length}, unreadable ${unreadable.length}, not found ${unresolved.length}`);
 const report = {
   added: added.map((e) => ({ id: e.id, stars: e.stars, kind: e.kind, description: e.description })),
+  renamed,
   notFound: unresolved,
   unreadable: unreadable.sort(),
   skipped: skipped.sort(),
@@ -149,10 +187,19 @@ if (added.length > LIMITS.maxAdded) {
   process.exit(1);
 }
 if (!dryRun) {
+  // Records kept by id follow a renamed repository.
+  const descriptions = await readJson(DESCRIPTIONS, {});
+  if (moved.size) {
+    for (const [from, to] of moved) if (descriptions[from]) { descriptions[to] = descriptions[from]; delete descriptions[from]; }
+    await writeJson(DESCRIPTIONS, Object.fromEntries(Object.entries(descriptions).sort(([x], [y]) => x.localeCompare(y))));
+    for (const file of [REVIEW, SUBMISSIONS]) {
+      await writeJson(file, (await readJson(file, [])).map((r) => (moved.has(r.id) ? { ...r, id: moved.get(r.id) } : r)));
+    }
+  }
   // New entries wait in the review queue until the weekly task has checked them.
   await queueReview(next, added.map((e) => ({ id: e.id, by: 'action' })));
   await writeJson(DATA, next);
   await writeJson(PACKS, nextPacks);
-  await syncSubmissions(next, await readJson(DESCRIPTIONS, {})); // index of author submissions, for the translation step
+  await syncSubmissions(next, descriptions); // index of author submissions, for the translation step
   await writeJson(path.join(ROOT, 'data', 'meta.json'), { updatedAt: today() }); // shown on the site as "last updated"
 }
