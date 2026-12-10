@@ -11,7 +11,7 @@
   --spring: cubic-bezier(0.175, 0.885, 0.32, 1.275); --expo: cubic-bezier(0.19, 1, 0.22, 1);
 }
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; scroll-padding-top: 16px; }
+html { scroll-behavior: smooth; }
 html, body { overflow-x: clip; }
 body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.5 var(--sans); -webkit-font-smoothing: antialiased; }
 a { color: inherit; }
@@ -72,9 +72,9 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
 .hero__hint { min-height: 1.5em; margin: 14px 0 0; font-size: 15px; color: var(--muted); }
 
 /* categories: a slowly turning nebula, one cloud of skills per category */
-.cats { padding: 96px 0 72px; text-align: center; border-top: 1px solid var(--line); }
+.cats { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; padding: 64px 0 24px; text-align: center; border-top: 1px solid var(--line); }
 .cats h2 { font-size: 14px; }
-.neb { position: relative; height: clamp(600px, 88vh, 920px); margin-top: 16px; overflow: hidden; }
+.neb { position: relative; flex: 1; min-height: 480px; margin-top: 8px; overflow: hidden; }
 .neb canvas { position: absolute; inset: 0; width: 100%; height: 100%; -webkit-mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent); mask-image: linear-gradient(transparent, #000 14%, #000 86%, transparent); }
 .cat { position: absolute; left: 0; top: 0; display: inline-flex; align-items: flex-start; gap: 0.18em; padding: 0.1em 0.2em; border: 0; background: none; font-size: clamp(1.5rem, 2.9vw, 3rem); line-height: 1.1; letter-spacing: -0.045em; white-space: nowrap; cursor: pointer; transition: opacity 0.5s var(--expo); }
 .cat small { font-size: 0.36em; letter-spacing: 0; padding-top: 0.5em; color: var(--muted); }
@@ -82,7 +82,7 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
 .cat:hover::after, .cat:focus-visible::after { transform: scaleX(1); }
 
 /* directory */
-.dir { padding-bottom: 120px; }
+.dir { min-height: 100vh; min-height: 100svh; padding-bottom: 120px; }
 .tools { position: sticky; top: 0; z-index: 3; background: color-mix(in srgb, var(--paper) 88%, transparent); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
 .tools__in { display: flex; align-items: center; gap: 12px; max-width: 1240px; margin: 0 auto; padding: 12px var(--pad); }
 .tools .search { flex: 0 1 320px; height: 42px; padding: 0 6px 0 16px; border-radius: 14px; }
@@ -117,7 +117,7 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
 .s { justify-self: end; margin-bottom: 4px; font-size: 20px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .s small { margin-left: 8px; font-size: 13px; letter-spacing: 0; color: var(--muted); }
 .cmd { display: flex; align-items: center; gap: 10px; width: 100%; min-width: 0; height: 46px; padding: 0 5px 0 16px; border: 0; border-radius: 15px; background: var(--white); text-align: left; text-decoration: none; cursor: pointer; }
-.cmd i { flex: none; font-size: 12px; font-weight: 600; font-style: normal; color: var(--muted); min-width: 6.4em; }
+.cmd i { flex: none; display: inline-flex; align-items: center; height: 24px; padding: 0 8px; margin-left: -6px; border-radius: 8px; background: var(--paper); font-size: 12px; font-weight: 500; font-style: normal; color: var(--muted); white-space: nowrap; }
 .cmd code { flex: 1; min-width: 0; font: 400 13px var(--mono); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .cmd { transition: padding 0.5s var(--spring); }
 .cmd span { flex: none; display: inline-flex; align-items: center; height: 36px; padding: 0 14px; border-radius: 11px; background: var(--yellow); font-size: 12px; font-weight: 500; letter-spacing: -0.02em; text-transform: uppercase; transition: transform 0.5s var(--spring), background-color 0.8s var(--expo), color 0.8s var(--expo); }
@@ -181,13 +181,12 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
   .top { padding-top: 16px; }
   .meta__goo span:not(:nth-child(3)), .meta__row a:not(#submit) { display: none; }
   .hero { padding-top: 96px; }
-  .neb { height: 760px; }
+  .neb { min-height: 760px; }
   .cat { font-size: 1.45rem; }
   .row { grid-template-columns: minmax(0, 1fr); padding: 22px 0; }
   .av { width: 48px; height: 48px; }
   .get { grid-column: 1; }
   .pack { grid-column: 1; padding: 14px; }
   .o { display: block; margin: 4px 0 0; }
-  .cmd i { min-width: 0; }
   .foot__cols { grid-template-columns: minmax(0, 1fr); }
 }
