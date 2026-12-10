@@ -42,16 +42,20 @@
     slots: [[6, 24, 112], [14, 60, 103], [26, 31, 93], [35, 25, 82], [46, 21, 82], [58, 15, 87], [63, 28, 82], [79, 36, 98], [84, 82, 106], [73, 72, 82], [58, 88, 89],
       [50, 80, 82], [33, 90, 95], [41, 81, 82], [62, 77, 82], [44, 3, 100], [66, 5, 104], [93, 56, 92], [21, 84, 82], [3, 90, 89], [94, 25, 82], [19, 12, 82]],
   };
-  // The categories: a graph that spreads out from Skilldex to each category and on to every skill (drawn by the force-graph library).
-  const GRAPH = {
-    lib: 'vendor/force-graph.min.js', preloadPx: 600, golden: 2.39996,
-    hubLink: 200, leafLink: 20, leafGain: 8.5,                           // link lengths; a category's skills reach leafLink + leafGain * sqrt(count)
-    radius: { hub: 13, cat: 5, catGain: 0.5, leaf: 1.7, leafGain: 2.1 },
-    charge: { big: -140, leaf: -16 }, chargeReach: 260, pull: { hub: 0.7, leaf: 0.45 },
-    alphaDecay: 0.03, velocityDecay: 0.45, cooldownMs: 12000, settleTicks: 260,
-    line: { hub: 0.32, leaf: 0.13, lit: 0.34, dim: 0.05 }, dot: { dim: 0.22, rim: 0.5 }, labelDim: 0.3,
-    font: { hub: 22, cat: 17, count: 11, weight: 500, light: 400 }, labelGap: 5, halo: 4, ring: 1.5, grab: 6,   // pixels on screen
-    fitPad: 46, fitMs: 500, zoom: [0.3, 6],
+  // The categories: a slowly turning ball of skills, one cluster per category (drawn with three.js).
+  const SKY = {
+    controls: './vendor/three/OrbitControls.js', preloadPx: 600, seed: 11, golden: Math.PI * (3 - Math.sqrt(5)),
+    radius: 100, shell: [0.94, 1.06],                    // the outer shell of faint specks
+    clusterAt: 0.56,                                     // how far out the categories sit, as a share of the radius
+    spreadBase: 4, spreadGain: 1.2, spreadClip: 1.9,     // a cluster's size: base + gain * sqrt(skills in it)
+    flatten: 0.55,                                       // clusters are a little flat toward the centre, like patches on a globe
+    neighbours: 3,                                       // threads from each skill to its nearest neighbours
+    dust: 1800, dustSize: [1.6, 3.6], dustAlpha: 0.34, dustFaint: 0.4,
+    starSize: 4.2, starGain: 5.2, starMax: 20,
+    line: { idle: 0.16, lit: 0.42, dim: 0.04 }, plainAlpha: 0.2, farAlpha: 0.35,
+    spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
+    camera: { fov: 42, distance: 300, lift: 0.35, min: 140, max: 640, squareAt: 0.85 },
+    pick: 2.4, cardGap: 14, tapPx: 5,
   };
 
   const I18N = {
@@ -70,7 +74,7 @@
       errorTitle: '数据没有加载出来', errorA: '可能是网络问题，', errorRetry: '刷新重试', errorB: '，或直接查看仓库里的 data/skills.json。',
       rulesTitle: '收录规则', linksTitle: '参与',
       rules: (min) => `每周搜索一次 GitHub，收录 star 不低于 ${min}、并且仓库里确实有 SKILL.md 或插件市场清单的项目。作者也可以自己提交，不受 star 门槛限制。`,
-      updated: (d) => `最近更新 ${d}`, toTop: '回到顶部', graphHint: '拖动节点或空白处来移动，点击节点查看对应的 skill', graphHintTouch: '双指移动或缩放，点一下节点查看对应的 skill', chipsPrev: '向左查看分类', chipsNext: '向右查看分类',
+      updated: (d) => `最近更新 ${d}`, toTop: '回到顶部', chipsPrev: '向左查看分类', chipsNext: '向右查看分类',
       heroAgent: '也可以在 agent 里输入 /skilldex 来查',
       agentTitle: '在 agent 里直接查', agentInstall: '先安装一次：', agentTry: '然后在 agent 里输入：',
       agentLead: 'Skilldex 本身也是一个 skill。装上之后，在 agent 里输入 /skilldex 就能搜索这份图鉴：每条结果带作用说明、star 数和地址，列出后由你挑选，只安装你选中的。',
@@ -95,7 +99,7 @@
       errorTitle: 'The data did not load', errorA: 'This may be a network problem. ', errorRetry: 'Reload', errorB: ', or read data/skills.json in the repository.',
       rulesTitle: 'What gets listed', linksTitle: 'Take part',
       rules: (min) => `GitHub is searched once a week. A repository is listed when it has ${min} stars or more and really contains a SKILL.md or a plugin marketplace manifest. Authors can also submit their own skill, with no star minimum.`,
-      updated: (d) => `Last updated ${d}`, toTop: 'Back to top', graphHint: 'Drag a node or the background to move things; click a node to see its skills', graphHintTouch: 'Use two fingers to move or zoom; tap a node to see its skills', chipsPrev: 'Earlier categories', chipsNext: 'More categories',
+      updated: (d) => `Last updated ${d}`, toTop: 'Back to top',  chipsPrev: 'Earlier categories', chipsNext: 'More categories',
       heroAgent: 'Or type /skilldex inside your agent',
       agentTitle: 'Ask from inside your agent', agentInstall: 'Install it once:', agentTry: 'Then type in your agent:',
       agentLead: 'Skilldex is a skill too. Install it, then type /skilldex in your agent to search this guide. Every result comes with what it does, its stars and its address. You pick from the list, and only what you pick is installed.',
@@ -445,133 +449,161 @@
   // ---- the category nebula ----
   let nebulaLabels = () => {};
   function categories() {
-    const N = GRAPH, box = $('neb'), labels = $('catlist'), mount = $('nebula');
-    const ink = cssVar('--ink'), paper = cssVar('--paper'), muted = cssVar('--muted'), sans = cssVar('--sans');
-    const HUB = 0, CAT = 1, LEAF = 2;
-    const hub = { id: 'hub', kind: HUB, x: 0, y: 0, r: N.radius.hub };
-    const nodes = [hub], links = [];
-    const groups = Object.keys(I18N.zh.cats).map((k) => ({ k, list: all.filter((e) => e.category === k) })).filter((c) => c.list.length);
-    groups.forEach((c, i) => {
-      const ang = (i / groups.length) * TAU - TAU / 4, n = c.list.length, reach = N.leafLink + N.leafGain * Math.sqrt(n), len = N.hubLink + reach;
-      Object.assign(c, { id: `cat:${c.k}`, kind: CAT, group: c, colour: cssVar(`--c-${c.k}`), x: Math.cos(ang) * len, y: Math.sin(ang) * len, r: N.radius.cat + N.radius.catGain * Math.sqrt(n) });
-      nodes.push(c);
-      links.push({ source: hub, target: c, len, hubLink: true });
-      c.list.forEach((e, j) => {
-        const d = N.leafLink + reach * Math.sqrt((j + 0.5) / n), turn = j * N.golden;
-        const leaf = { id: e.id, kind: LEAF, group: c, e, x: c.x + Math.cos(turn) * d, y: c.y + Math.sin(turn) * d, r: N.radius.leaf + Math.max(0, Math.log10(e.stars) - 3) * N.radius.leafGain };
-        nodes.push(leaf);
-        links.push({ source: c, target: leaf, len: d, group: c });
-      });
-    });
-
-    // The names stay in the page as real buttons for keyboard and screen-reader use; the drawing is done by the graph.
-    let hover = null, graph = null;
-    const refresh = () => { if (graph) graph.nodeCanvasObject(graph.nodeCanvasObject()); };
-    const setHover = (p) => { if (p !== hover) { hover = p; refresh(); } };
-    nebulaLabels = () => {
-      labels.replaceChildren(
-        el('button', { type: 'button', class: 'cat', 'data-cat': '', 'data-i': -1 }, 'Skilldex'),
-        ...groups.map((c, i) => el('button', { type: 'button', class: 'cat', 'data-cat': c.k, 'data-i': i }, T.cats[c.k], el('small', { text: nf.format(c.list.length) }))));
-      refresh();
-    };
+    const N = SKY, box = $('neb'), labels = $('catlist'), canvas = $('nebula'), card = $('neb-tip');
+    const groups = Object.keys(I18N.zh.cats).map((k) => ({ k, list: all.filter((e) => e.category === k) })).filter((g) => g.list.length);
+    // The category names stay in the page as real buttons for the keyboard; they only show when focused.
+    let light = () => {};
+    nebulaLabels = () => labels.replaceChildren(...groups.map((g, i) => el('button', { type: 'button', class: 'cat', 'data-cat': g.k, 'data-i': i }, T.cats[g.k], el('small', { text: nf.format(g.list.length) }))));
     nebulaLabels();
-    labels.addEventListener('focusin', (ev) => { const b = ev.target.closest('.cat'); if (b) setHover(Number(b.dataset.i) < 0 ? hub : groups[Number(b.dataset.i)]); });
-    labels.addEventListener('focusout', () => setHover(null));
+    labels.addEventListener('focusin', (ev) => { const b = ev.target.closest('.cat'); if (b) light(groups[Number(b.dataset.i)]); });
+    labels.addEventListener('focusout', () => light(null));
 
-    const text = (g, label, x, y, px, weight, colour, k) => {
-      g.font = `${weight} ${px / k}px ${sans}`;
-      g.lineWidth = N.halo / k;
-      g.strokeStyle = paper;
-      g.strokeText(label, x, y);
-      g.fillStyle = colour;
-      g.fillText(label, x, y);
-      return g.measureText(label).width;
-    };
-    function drawNode(p, g, k) {
-      const lit = hover && hover.group, dim = lit && p.group !== lit;
-      g.globalAlpha = dim ? N.dot.dim : 1;
-      g.fillStyle = p.kind === HUB ? ink : p.group.colour;
-      g.beginPath();
-      g.arc(p.x, p.y, p.r, 0, TAU);
-      g.fill();
-      if (p.kind === LEAF && p !== hover) { g.globalAlpha = 1; return; }
-      g.lineWidth = (p === hover ? N.ring : 1) / k;
-      g.strokeStyle = ink;
-      g.globalAlpha = dim ? N.dot.dim : p === hover ? 1 : N.dot.rim;
-      g.stroke();
-      g.globalAlpha = 1;
-    }
-    function drawNames(g, k) {
-      const lit = hover && hover.group;
-      for (const p of [...groups, hub]) {
-        g.globalAlpha = lit && p.group !== lit ? N.labelDim : 1;
-        g.textAlign = 'center';
-        g.textBaseline = 'top';
-        g.lineJoin = 'round';
-        const y = p.y + p.r + N.labelGap / k, name = p.kind === HUB ? 'Skilldex' : T.cats[p.k];
-        const w = text(g, name, p.x, y, p.kind === HUB ? N.font.hub : N.font.cat, N.font.weight, ink, k);
-        if (p.kind === CAT) { g.textAlign = 'left'; text(g, nf.format(p.list.length), p.x + w / 2 + N.labelGap / k, y, N.font.count, N.font.light, muted, k); }
+    function build(THREE, OrbitControls) {
+      THREE.ColorManagement.enabled = false; // the page's colours are used exactly as written
+      const rand = seeded(N.seed), gauss = () => Math.max(-N.spreadClip, Math.min(N.spreadClip, Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(TAU * rand())));
+      const onSphere = (i, n, r) => { const y = 1 - (2 * (i + 0.5)) / n, s = Math.sqrt(1 - y * y), a = i * N.golden; return new THREE.Vector3(Math.cos(a) * s * r, y * r, Math.sin(a) * s * r); };
+      const ink = new THREE.Color(cssVar('--ink')), plain = new THREE.Color(cssVar('--muted'));
+      // One cluster per category, spread over an inner sphere, inside a shell of faint specks.
+      const stars = [];
+      groups.forEach((g, i) => {
+        g.colour = new THREE.Color(cssVar(`--c-${g.k}`));
+        const centre = onSphere(i, groups.length, N.radius * N.clusterAt), out = centre.clone().normalize(), spread = N.spreadBase + N.spreadGain * Math.sqrt(g.list.length);
+        g.from = stars.length;
+        for (const e of g.list) {
+          const p = new THREE.Vector3(gauss(), gauss(), gauss()).multiplyScalar(spread);
+          p.addScaledVector(out, -p.dot(out) * (1 - N.flatten)).add(centre);
+          stars.push({ e, g, p, size: Math.min(N.starMax, N.starSize + Math.max(0, Math.log10(e.stars) - 3) * N.starGain) });
+        }
+        g.to = stars.length;
+      });
+      const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(N.camera.fov, 1, 1, N.camera.max * 3);
+      // Round dots with a soft edge; the ones on the far side of the ball are fainter, as in the hero.
+      const material = () => new THREE.ShaderMaterial({
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha } },
+        vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
+        fragmentShader: 'varying vec4 vTint; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); gl_FragColor = vec4(vTint.rgb * a, a); }',
+        depthWrite: false, transparent: true, premultipliedAlpha: true,
+      });
+      const points = (list) => {
+        const geo = new THREE.BufferGeometry();
+        geo.setAttribute('position', new THREE.Float32BufferAttribute(list.flatMap((s) => [s.p.x, s.p.y, s.p.z]), 3));
+        geo.setAttribute('size', new THREE.Float32BufferAttribute(list.map((s) => s.size), 1));
+        geo.setAttribute('tint', new THREE.Float32BufferAttribute(new Float32Array(list.length * 4), 4));
+        const mesh = new THREE.Points(geo, material());
+        scene.add(mesh);
+        return mesh;
+      };
+      const dust = Array.from({ length: N.dust }, (_, i) => ({ p: onSphere(i, N.dust, N.radius * (N.shell[0] + rand() * (N.shell[1] - N.shell[0]))), size: N.dustSize[0] + rand() * (N.dustSize[1] - N.dustSize[0]), a: N.dustAlpha * (N.dustFaint + rand() * (1 - N.dustFaint)) }));
+      const dustMesh = points(dust), starMesh = points(stars);
+      dust.forEach((d, i) => dustMesh.geometry.attributes.tint.setXYZW(i, plain.r, plain.g, plain.b, d.a));
+      // Threads: every skill to its nearest neighbours in the same category.
+      const pairs = [];
+      for (const g of groups) {
+        const seen = new Set();
+        for (let i = g.from; i < g.to; i++) {
+          const near = [];
+          for (let j = g.from; j < g.to; j++) if (j !== i) near.push([stars[i].p.distanceToSquared(stars[j].p), j]);
+          near.sort((a, b) => a[0] - b[0]);
+          for (const [, j] of near.slice(0, N.neighbours)) { const key = i < j ? `${i}-${j}` : `${j}-${i}`; if (!seen.has(key)) { seen.add(key); pairs.push([i, j]); } }
+        }
       }
-      g.globalAlpha = 1;
-    }
-    const open = (p) => {
-      if (p.kind === LEAF) update({ q: p.e.name, cat: '' });
-      else update({ cat: p.kind === CAT ? p.k : '', q: '' });
-      toDirectory();
-    };
-    const escape = (s) => s.replace(/[&<>"]/g, (ch) => `&#${ch.charCodeAt(0)};`);
-    const line = { hub: fade(ink, N.line.hub), leaf: fade(ink, N.line.leaf), lit: fade(ink, N.line.lit), dim: fade(ink, N.line.dim) };
+      const lines = new THREE.BufferGeometry();
+      lines.setAttribute('position', new THREE.Float32BufferAttribute(pairs.flatMap(([a, b]) => [...stars[a].p.toArray(), ...stars[b].p.toArray()]), 3));
+      lines.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(pairs.length * 2 * 4), 4));
+      scene.add(new THREE.LineSegments(lines, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false })));
 
-    const coarse = matchMedia('(pointer: coarse)').matches, twoFingers = (ev) => !ev.touches || ev.touches.length > 1;
-    if (coarse) { const hint = $('graph-hint'); hint.dataset.i18n = 'graphHintTouch'; hint.textContent = T.graphHintTouch; }
-    function build() {
-      let framing = true; // until the reader moves or zooms it, keep the whole graph in view
-      const fitNow = (ms) => graph.zoomToFit(ms, N.fitPad);
-      graph = new ForceGraph(mount)
-        .backgroundColor('transparent')
-        .width(mount.clientWidth).height(mount.clientHeight)
-        .nodeCanvasObject(drawNode)
-        .onRenderFramePost(drawNames)
-        .nodePointerAreaPaint((p, colour, g, k) => { g.fillStyle = colour; g.beginPath(); g.arc(p.x, p.y, p.r + N.grab / k, 0, TAU); g.fill(); })
-        .nodeLabel((p) => (p.kind === LEAF ? `${escape(p.e.name)} · ★ ${nf.format(p.e.stars)}` : ''))
-        .linkColor((l) => { const lit = hover && hover.group; return lit ? (l.group === lit ? line.lit : line.dim) : l.hubLink ? line.hub : line.leaf; })
-        .linkWidth(1)
-        .minZoom(N.zoom[0]).maxZoom(N.zoom[1])
-        // A plain wheel scrolls the page; pinch, or the wheel with Ctrl or ⌘ held, zooms the graph.
-        // On a touch screen one finger scrolls the page and two fingers move or zoom the graph.
-        .enableZoomInteraction((ev) => (ev.type === 'wheel' ? ev.ctrlKey || ev.metaKey : ev.type !== 'dblclick' && twoFingers(ev)))
-        .enablePanInteraction(twoFingers)
-        .enableNodeDrag(!coarse)
-        .onNodeHover((p) => { setHover(p); box.classList.toggle('is-over', Boolean(p)); })
-        .onNodeClick(open)
-        .onNodeDrag(() => { framing = false; })
-        .onZoom((z) => { if (z && z.sourceEvent) framing = false; })
-        .onEngineTick(() => { if (framing) fitNow(0); })
-        .onEngineStop(() => { if (framing) fitNow(0); })
-        .d3AlphaDecay(N.alphaDecay).d3VelocityDecay(N.velocityDecay)
-        .warmupTicks(still ? N.settleTicks : 0).cooldownTicks(still ? 0 : Infinity).cooldownTime(N.cooldownMs);
-      mount.addEventListener('dblclick', () => { framing = true; fitNow(N.fitMs); }); // a double click brings the whole graph back into view
-      graph.d3Force('link').distance((l) => l.len).strength((l) => (l.hubLink ? N.pull.hub : N.pull.leaf));
-      graph.d3Force('charge').strength((p) => (p.kind === LEAF ? N.charge.leaf : N.charge.big)).distanceMax(N.chargeReach);
-      graph.d3Force('center', null);
-      hub.fx = 0; hub.fy = 0;
-      graph.graphData({ nodes, links });
-      fitNow(0);
-      new ResizeObserver(() => { graph.width(mount.clientWidth).height(mount.clientHeight); if (framing) fitNow(0); }).observe(mount);
-      // Nothing is computed or drawn while the section is off screen or the tab is in the background.
-      let seen = true;
-      const run = () => (seen && !document.hidden ? graph.resumeAnimation() : graph.pauseAnimation());
+      // With nothing chosen every cluster keeps its colour; choosing one turns the rest plain grey.
+      let lit = null, over = null, dirty = true;
+      const tint = () => {
+        const t = starMesh.geometry.attributes.tint, c = lines.attributes.color;
+        stars.forEach((s, i) => { const on = !lit || s.g === lit, col = on ? s.g.colour : plain; t.setXYZW(i, col.r, col.g, col.b, on ? 1 : N.plainAlpha); });
+        pairs.forEach(([a], i) => {
+          const alpha = !lit ? N.line.idle : stars[a].g === lit ? N.line.lit : N.line.dim;
+          c.setXYZW(i * 2, ink.r, ink.g, ink.b, alpha);
+          c.setXYZW(i * 2 + 1, ink.r, ink.g, ink.b, alpha);
+        });
+        t.needsUpdate = c.needsUpdate = dirty = true;
+      };
+      light = (g) => { if (g !== lit) { lit = g; tint(); } };
+      tint();
+
+      // Drag to turn; it keeps turning slowly by itself and holds still while a skill is being read.
+      const controls = new OrbitControls(camera, canvas);
+      Object.assign(controls, { enableDamping: true, dampingFactor: N.damping, enablePan: false, enableZoom: false, minDistance: N.camera.min, maxDistance: N.camera.max, autoRotate: !still, autoRotateSpeed: N.spin });
+      controls.touches = { ONE: null, TWO: THREE.TOUCH.DOLLY_ROTATE }; // one finger scrolls the page, two turn and zoom the ball
+      canvas.style.touchAction = 'pan-y';
+      // A plain wheel scrolls the page; with Ctrl or ⌘ held (or a pinch) it zooms.
+      box.addEventListener('wheel', (ev) => { controls.enableZoom = ev.ctrlKey || ev.metaKey; }, { capture: true, passive: true });
+      box.addEventListener('touchstart', () => { controls.enableZoom = true; }, { capture: true, passive: true });
+      let resume = 0;
+      controls.addEventListener('start', () => { clearTimeout(resume); controls.autoRotate = false; });
+      controls.addEventListener('end', () => { resume = setTimeout(() => { controls.autoRotate = !still && !over; }, N.spinResumeMs); });
+      controls.addEventListener('change', () => { dirty = true; });
+      camera.position.set(0, N.radius * N.camera.lift, N.camera.distance);
+      new ResizeObserver(() => {
+        const w = canvas.clientWidth, h = canvas.clientHeight;
+        if (!w || !h) return;
+        renderer.setPixelRatio(Math.min(devicePixelRatio || 1, MAX_PIXEL_RATIO));
+        renderer.setSize(w, h, false);
+        camera.aspect = w / h;
+        camera.position.setLength(N.camera.distance * Math.max(1, N.camera.squareAt / camera.aspect)); // step back when the box is narrow
+        camera.updateProjectionMatrix();
+        for (const m of [starMesh.material, dustMesh.material]) {
+          m.uniforms.scale.value = h * renderer.getPixelRatio() / 2;
+          m.uniforms.near.value = camera.position.length() - N.radius;
+          m.uniforms.far.value = camera.position.length() + N.radius;
+        }
+        dirty = true;
+      }).observe(canvas);
+
+      // Pointing at a skill.
+      const ray = new THREE.Raycaster(), mouse = new THREE.Vector2();
+      ray.params.Points.threshold = N.pick;
+      const pick = (ev) => {
+        const r = canvas.getBoundingClientRect();
+        mouse.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
+        ray.setFromCamera(mouse, camera);
+        const hit = ray.intersectObject(starMesh)[0];
+        return hit ? stars[hit.index] : null;
+      };
+      const leave = () => { over = null; card.hidden = true; box.classList.remove('is-over'); controls.autoRotate = !still; light(null); };
+      let down = null;
+      canvas.addEventListener('pointerdown', (ev) => { down = { x: ev.clientX, y: ev.clientY }; });
+      canvas.addEventListener('pointermove', (ev) => {
+        if (ev.buttons || ev.pointerType !== 'mouse') return;
+        const s = pick(ev);
+        if (s !== over) {
+          if (!s) { leave(); return; }
+          over = s;
+          box.classList.add('is-over');
+          controls.autoRotate = false;
+          card.replaceChildren(el('b', { text: s.e.name }), el('i', { text: `★ ${nf.format(s.e.stars)} · ${T.cats[s.g.k]} · ${s.e.repo}` }), el('p', { text: (lang === 'zh' ? s.e._zh : s.e._en) || s.e.description || '' }));
+          card.hidden = false;
+          light(s.g);
+        }
+        const r = box.getBoundingClientRect(), x = Math.min(r.width - card.offsetWidth - N.cardGap, ev.clientX - r.left + N.cardGap), y = Math.min(r.height - card.offsetHeight - N.cardGap, ev.clientY - r.top + N.cardGap);
+        card.style.transform = `translate(${Math.max(0, x).toFixed(0)}px, ${Math.max(0, y).toFixed(0)}px)`;
+      });
+      canvas.addEventListener('pointerleave', leave);
+      canvas.addEventListener('pointerup', (ev) => {
+        if (!down || Math.hypot(ev.clientX - down.x, ev.clientY - down.y) > N.tapPx) return;
+        const s = pick(ev);
+        if (s) { update({ q: s.e.name, cat: '' }); toDirectory(); }
+      });
+
+      // It is drawn only while something moves, and not at all off screen or in a background tab.
+      const frame = () => { if (controls.update() || dirty) { dirty = false; renderer.render(scene, camera); } };
+      let seen = false;
+      const run = () => renderer.setAnimationLoop(seen && !document.hidden ? frame : null);
       new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; run(); }).observe(box);
       document.addEventListener('visibilitychange', run);
     }
-    // The graph library is only fetched when the section is about to come into view.
+    // three.js is only fetched when the section is about to come into view; without it the categories are a plain list.
     new IntersectionObserver(([entry], watch) => {
       if (!entry.isIntersecting) return;
       watch.disconnect();
-      const script = el('script', { src: N.lib });
-      script.onload = build;
-      script.onerror = () => box.classList.add('is-plain'); // without it the categories are still there as a plain list
-      document.head.append(script);
+      Promise.all([import('three'), import(N.controls)]).then(([THREE, { OrbitControls }]) => build(THREE, OrbitControls)).catch(() => box.classList.add('is-plain'));
     }, { rootMargin: `${N.preloadPx}px` }).observe(box);
   }
 
