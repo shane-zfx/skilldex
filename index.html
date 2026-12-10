@@ -9,18 +9,19 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=21">
+<link rel="stylesheet" href="styles.css?v=22">
 <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
 </head>
 <body>
-<header class="top">
+<header class="top" id="top">
   <a class="logo" href="./">Skilldex</a>
   <nav class="nav">
     <div class="meta" id="meta">
       <div class="meta__goo" id="goo" aria-hidden="true"></div>
       <div class="meta__row">
-        <a class="label" href="#directory" data-i18n="navDirectory">目录</a>
+        <a class="label" id="nav-search" href="#hero" data-i18n="navSearch">搜索</a>
         <a class="label" href="#categories" data-i18n="navCategories">分类</a>
+        <a class="label" href="#directory" data-i18n="navDirectory">目录</a>
         <a class="label" href="#agent">/skilldex</a>
         <a class="label" id="submit" href="#" rel="noopener" data-i18n="submit">提交 skill</a>
         <a class="label" id="repo" href="#" rel="noopener">GitHub</a>
@@ -116,6 +117,6 @@
 <button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
 <svg class="visually-hidden" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=23" defer></script>
+<script src="app.js?v=24" defer></script>
 </body>
 </html>

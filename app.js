@@ -1,7 +1,10 @@
 // Skilldex: loads the data files and renders the index, in Chinese or English.
 (() => {
   // ---- constants: every size, limit and duration used below is named here ----
-  const PAGE_SIZE = 60;                 // rows added per "show more"
+  const FIRST_PAGE = 12;                // rows the directory opens with
+  const PAGE_SIZE = 24;                 // rows added per "show more"
+  const LAND_TOLERANCE_PX = 2;          // a jump from the header counts as landed within this distance
+  const LAND_FALLBACK_MS = 1500;        // where the browser cannot say that scrolling has ended
   const CHIP_PAGE = 0.7;                // share of the category row an arrow click scrolls
   const CHIP_EDGE_PX = 2;               // closer than this to an end counts as being at it
   const SEARCH_DEBOUNCE_MS = 100;       // wait after the last keystroke before filtering
@@ -63,7 +66,7 @@
       htmlLang: 'zh-CN', submitForm: 'submit-skill.zh.yml', title: 'Skilldex：agent skill 图鉴', switchTo: 'EN', switchLabel: 'Switch to English',
       heroTitle: 'agent skill 图鉴', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
       heroIdle: (n, min, d) => `收录 ${n} 个，全部 ★ ${min} 以上，最近更新 ${d}`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
-      navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
+      navSearch: '搜索', navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
       searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: (n) => `再显示 ${n} 个`,
       all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
       copy: '复制', copied: '已复制', toast: '已复制到剪贴板', copyAria: (name, cmd) => `复制 ${name} 的安装命令：${cmd}`,
@@ -88,7 +91,7 @@
       htmlLang: 'en', submitForm: 'submit-skill.yml', title: 'Skilldex: a field guide to agent skills', switchTo: '中文', switchLabel: '切换到中文',
       heroTitle: 'A field guide to agent skills', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
       heroIdle: (n, min, d) => `${n} skills, all with ★ ${min} or more, last updated ${d}`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
-      navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
+      navSearch: 'Search', navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
       searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: (n) => `Show ${n} more`,
       all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
       copy: 'Copy', copied: 'Copied', toast: 'Copied to clipboard', copyAria: (name, cmd) => `Copy the install command for ${name}: ${cmd}`,
@@ -321,7 +324,7 @@
     const count = {};
     for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
     view = {
-      list, words, shown: Math.min(keepPages ? Math.max(PAGE_SIZE, view.shown) : PAGE_SIZE, list.length), // a redraw for new data or language keeps the pages already opened
+      list, words, shown: Math.min(keepPages ? Math.max(FIRST_PAGE, view.shown) : FIRST_PAGE, list.length), // a redraw for new data or language keeps the pages already opened
       mark: words.length ? new RegExp(`(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'ig') : null,
     };
     for (const i of inputs) if (document.activeElement !== i) i.value = state.q;
@@ -394,6 +397,25 @@
     });
     input.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && input.value) { input.value = ''; update({ q: '' }); } });
   }
+  // A jump from the header can land short or long, because rows above the target take their real height only as they
+  // come into view. Once the scrolling has ended, the target is put exactly under the header.
+  function land(target) {
+    let done = false;
+    const settle = () => {
+      if (done) return;
+      done = true;
+      const off = target.getBoundingClientRect().top - (target.id === 'hero' ? 0 : $('top').offsetHeight);
+      if (Math.abs(off) > LAND_TOLERANCE_PX) target.scrollIntoView({ block: 'start', behavior: 'auto' });
+    };
+    if ('onscrollend' in window) addEventListener('scrollend', settle, { once: true });
+    setTimeout(settle, LAND_FALLBACK_MS);
+  }
+  document.addEventListener('click', (ev) => {
+    const link = ev.target.closest('a[href^="#"]'), target = link && link.hash.length > 1 && document.getElementById(link.hash.slice(1));
+    if (!target) return;
+    land(target);
+    if (link.id === 'nav-search') { ev.preventDefault(); target.scrollIntoView({ block: 'start' }); $('q').focus({ preventScroll: true }); }
+  });
   $('find').addEventListener('submit', (ev) => { ev.preventDefault(); clearTimeout(typing); update({ q: $('q').value.trim() }); toDirectory(); });
   $('find2').addEventListener('submit', (ev) => { ev.preventDefault(); clearTimeout(typing); update({ q: $('q2').value.trim() }); });
   $('clear').addEventListener('click', () => { for (const i of inputs) i.value = ''; update({ q: '' }); $('q2').focus(); });
