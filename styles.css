@@ -39,7 +39,7 @@
   /* shape */
   --r-xs: 4px; --r-sm: 8px; --r-md: 10px; --r-lg: 14px; --r-xl: 18px; --r-round: 50%;
   --hair: 1px; --ring: 2px; --stroke: 1.6;
-  --shadow-search: 0 24px 60px -30px var(--shade); --halo: 0 0 var(--sp-4) var(--paper), 0 0 var(--sp-4) var(--paper), 0 0 var(--sp-8) var(--paper); --shadow-float: 0 14px 40px -18px var(--shade);
+  --shadow-search: 0 24px 60px -30px var(--shade); --shadow-float: 0 14px 40px -18px var(--shade);
 
   /* layers */
   --z-under: -1; --z-base: 0; --z-raised: 1; --z-sticky: 3; --z-header: 4; --z-float: 8; --z-toast: 9;
@@ -104,7 +104,7 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 /* hero: the makers' avatars orbit the one sentence and the search */
 .hero { position: relative; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: var(--sp-120) var(--pad) var(--sp-96); overflow: hidden; }
 .scatter { position: absolute; inset: 0; z-index: var(--z-base); isolation: isolate; contain: strict; }
-.scatter canvas, .neb canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.scatter canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .tile { position: absolute; left: 0; top: 0; border: 0; padding: 0; opacity: 0; background: var(--bg); cursor: pointer; will-change: transform, opacity; }
 .tile img, .av img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .tile span, .av span { display: grid; place-items: center; width: 100%; height: 100%; font-size: var(--fs-3xl); font-weight: var(--fw-medium); }
@@ -127,14 +127,20 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 
 /* categories: a slowly turning nebula, one cloud of skills per category */
 .cats { scroll-margin-top: var(--h-top); min-height: calc(100vh - var(--h-top)); min-height: calc(100svh - var(--h-top)); display: flex; flex-direction: column; padding: 0 0 var(--sp-16); text-align: center; border-top: var(--hair) solid var(--line); }
-.neb { position: relative; flex: 1; min-height: var(--h-neb); overflow: hidden; contain: strict; cursor: grab; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
-.neb.is-over { cursor: pointer; }
-.neb.is-dragging { cursor: grabbing; }
-.neb__tip { position: absolute; left: 0; top: 0; z-index: var(--z-float); margin: 0; padding: var(--sp-4) var(--sp-10); border-radius: var(--r-md); background: var(--white); box-shadow: var(--shadow-float); font-size: var(--fs-sm); white-space: nowrap; pointer-events: none; }
+.neb { position: relative; flex: 1; min-height: var(--h-neb); overflow: hidden; -webkit-user-select: none; user-select: none; }
+.neb__graph { position: absolute; inset: 0; cursor: grab; }
+/* The library turns touch gestures off on its canvas; vertical swipes must still scroll the page. */
+.neb__graph canvas { touch-action: pan-y !important; }
+.neb.is-over .neb__graph { cursor: pointer; }
+.neb__graph:active { cursor: grabbing; }
 .neb__hint { margin: var(--sp-8) 0 0; font-size: var(--fs-sm); color: var(--muted); }
-.cat { position: absolute; left: 0; top: 0; z-index: var(--z-float); display: inline-flex; align-items: flex-start; gap: var(--sp-4); padding: var(--sp-4) var(--sp-8); border: 0; background: none; font-size: var(--fs-lg); font-weight: var(--fw-medium); line-height: var(--lh-snug); white-space: nowrap; cursor: inherit; text-shadow: var(--halo); transition: opacity var(--t-quick) var(--expo); will-change: transform; }
-.cat small { font-size: var(--fs-2xs); font-weight: var(--fw-regular); color: var(--muted); }
-.cat--hub { font-size: var(--fs-2xl); letter-spacing: var(--ls-display); }
+/* The graph library's own tooltip, restyled to match the page. */
+.neb .float-tooltip-kap { padding: var(--sp-4) var(--sp-10); border-radius: var(--r-md); background: var(--white); box-shadow: var(--shadow-float); font: var(--fw-regular) var(--fs-sm) var(--sans); color: var(--ink); white-space: nowrap; }
+/* The category names are real buttons for the keyboard, shown only when focused, or as a plain list if the graph cannot load. */
+.neb__names { position: absolute; inset: auto 0 var(--sp-12); z-index: var(--z-raised); display: flex; flex-wrap: wrap; justify-content: center; gap: var(--sp-8); pointer-events: none; }
+.cat { height: var(--ctl-md); padding: 0 var(--sp-14); border: 0; border-radius: var(--r-md); background: var(--white); font-size: var(--fs-md); cursor: pointer; opacity: 0; pointer-events: none; }
+.cat small { margin-left: var(--sp-6); font-size: var(--fs-2xs); color: var(--muted); }
+.cat:focus-visible, .neb.is-plain .cat { opacity: 1; pointer-events: auto; }
 
 /* directory */
 .dir { scroll-margin-top: var(--h-top); min-height: calc(100vh - var(--h-top)); min-height: calc(100svh - var(--h-top)); padding-bottom: var(--sp-120); }
