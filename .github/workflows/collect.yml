@@ -1,12 +1,17 @@
-# Backup: run the collector by hand. The regular weekly update is done by a scheduled task.
-name: Collect (manual)
+# Refreshes stars and picks up new repositories every three days. It only runs the
+# collector: new entries go into data/review.json, and the weekly scheduled task
+# checks them and writes the translations.
+name: Collect
 
 on:
+  schedule:
+    - cron: "17 20 */3 * *"
   workflow_dispatch:
 
 permissions:
   contents: write
-  pull-requests: write
+
+concurrency: collect
 
 jobs:
   collect:
@@ -20,18 +25,14 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: node scripts/collect.mjs > "$RUNNER_TEMP/report.json"
-      - name: Open a pull request
-        env:
-          GH_TOKEN: ${{ github.token }}
+      - name: Check the data files
+        run: for f in data/*.json; do node -e "JSON.parse(require('fs').readFileSync('$f'))"; done
+      - name: Commit to main
         run: |
-          if git diff --quiet data; then echo "Nothing changed"; exit 0; fi
-          branch="collect/$(date +%Y-%m-%d)"
+          if [ -z "$(git status --porcelain data)" ]; then echo "Nothing changed"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git checkout -B "$branch"
           git add data
           git commit -m "Collector update $(date +%Y-%m-%d)"
-          git push --force origin "$branch"
-          gh pr view "$branch" >/dev/null 2>&1 || gh pr create --head "$branch" \
-            --base "${{ github.event.repository.default_branch }}" \
-            --title "Collector update $(date +%Y-%m-%d)" --body "Result of a manually triggered collector run."
+          git pull --rebase origin "${{ github.event.repository.default_branch }}"
+          git push origin "HEAD:${{ github.event.repository.default_branch }}"

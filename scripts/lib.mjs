@@ -22,6 +22,7 @@ export const LIMITS = {
   zhChars: 300,               // a translated description
   enChars: 400,
   logUrlChars: 80,
+  maxAdded: 150,             // more new entries than this in one run is treated as a fault
 };
 export const TIMING = {
   gitCloneMs: 120000,         // give up on reading a repository after this long
@@ -36,6 +37,7 @@ export const DATA = path.join(ROOT, 'data', 'skills.json');
 export const BLOCKLIST = path.join(ROOT, 'data', 'blocklist.json');
 export const DESCRIPTIONS = path.join(ROOT, 'data', 'descriptions.json');
 export const SUBMISSIONS = path.join(ROOT, 'data', 'submissions.json');
+export const REVIEW = path.join(ROOT, 'data', 'review.json'); // ids added by the collector that nobody has checked yet
 
 export const hasChinese = (text) => /[\u3400-\u9fff]/.test(text || '');
 
