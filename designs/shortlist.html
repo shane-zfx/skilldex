@@ -2,8 +2,8 @@
 <html lang="zh-CN" data-repo="shane-zfx/skill-universe">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>1K+ Skills：按 star 排大小的 agent skill 墙</title>
-<meta name="description" content="GitHub 上 1,000 star 以上的 agent skill，方块越大 star 越多，每周更新。">
+<title>Shortlist：按 star 排大小的 agent skill 墙</title>
+<meta name="description" content="GitHub 上 star 数过线的 agent skill，方块越大 star 越多，每周更新。">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@400..700&family=Geist+Mono:wght@400;500&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
@@ -68,7 +68,7 @@ nav .cta { background: var(--ink); color: var(--bg); padding: 11px 18px; border-
 </style>
 </head>
 <body>
-<header><a class="logo" href="./onek.html">1K<sup>+</sup>skills</a>
+<header><a class="logo" href="./shortlist.html">Shortlist</a>
   <input id="q" type="search" placeholder="搜索 skill、作者或关键词" autocomplete="off" spellcheck="false" aria-label="搜索">
   <nav><a data-repo href="#">GitHub</a><a class="cta" data-submit href="#">提交 skill</a></nav></header>
 <div class="lede"><h1>方块越大，star 越多。</h1><p id="count"></p></div>
@@ -94,7 +94,7 @@ nav .cta { background: var(--ink); color: var(--bg); padding: 11px 18px; border-
   function draw() {
     const list = SU.filter(all, q, cat), base = SU.filter(all, q, '');
     const count = {}; for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
-    document.getElementById('count').textContent = `${list.length} 个仓库 / 门槛 ★1,000 / 每周更新`;
+    document.getElementById('count').textContent = `${list.length} 个仓库 / 门槛 ★${fmt(SU.min)} / 每周更新`;
     legend.replaceChildren(...[['', '全部', base.length], ...Object.entries(CATS).map(([k, v]) => [k, v, count[k] || 0])]
       .map(([k, v, c]) => el('button', { type: 'button', 'aria-pressed': String(cat === k), 'data-cat': k, style: k ? `--c:var(--${k})` : null }, v, el('i', { text: c }))));
     wall.replaceChildren(...list.slice(0, n).map((e, i) => el('button', { type: 'button', class: 't ' + size(i), 'data-id': e.id, 'aria-pressed': String(picked === e), style: `--c:var(--${e.category})` },

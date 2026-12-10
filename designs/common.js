@@ -11,7 +11,13 @@ window.SU = (() => {
     submitUrl: `https://github.com/${repo}/issues/new?template=submit-skill.yml`,
     repoUrl: `https://github.com/${repo}`,
     async load() {
-      const list = await fetch('../data/skills.json', { cache: 'no-cache' }).then((r) => r.json());
+      const [list, config] = await Promise.all([
+        fetch('../data/skills.json', { cache: 'no-cache' }).then((r) => r.json()),
+        fetch('../config.json', { cache: 'no-cache' }).then((r) => r.json()).catch(() => ({})),
+      ]);
+      // The entry bar is configuration, not branding: pages read it from here.
+      this.min = config.minStars || 0;
+      for (const n of document.querySelectorAll('[data-min]')) n.textContent = nf.format(this.min);
       for (const e of list) {
         e.owner = e.repo.split('/')[0];
         e.text = [e.repo, e.name, e.description, e.descriptionZh, (e.topics || []).join(' ')].join(' ').toLowerCase();
