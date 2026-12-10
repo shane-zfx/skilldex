@@ -147,7 +147,7 @@ mark { background: var(--yellow); color: inherit; border-radius: 4px; padding: 0
 @keyframes skel { to { background-position: -200% 0; } }
 
 /* closing block */
-.foot { background: var(--yellow); padding: 72px var(--pad) 40px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: end; }
+.foot { overflow: hidden; background: var(--yellow); padding: 72px var(--pad) 40px; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 48px; align-items: end; }
 .foot__mark { margin: 0; font-size: clamp(5rem, 15vw, 15rem); font-weight: 500; line-height: 0.82; letter-spacing: -0.06em; }
 .foot__cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; padding-top: 28px; border-top: 1px solid var(--ink); }
 .foot h2 { font-size: 22px; letter-spacing: -0.02em; margin-bottom: 10px; }
