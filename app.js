@@ -54,8 +54,8 @@
 
   const I18N = {
     zh: {
-      htmlLang: 'zh-CN', title: 'Skilldex：高 star 的 agent skill 索引', switchTo: 'EN', switchLabel: 'Switch to English',
-      heroTitle: '你的 agent，\n还差一个 skill。', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
+      htmlLang: 'zh-CN', title: 'Skilldex：agent skill 图鉴', switchTo: 'EN', switchLabel: 'Switch to English',
+      heroTitle: 'agent skill 图鉴', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
       heroIdle: (n, min, d) => `收录 ${n} 个，全部 ★ ${min} 以上，最近更新 ${d}`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
       navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
       searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: (n) => `再显示 ${n} 个`,
@@ -75,8 +75,8 @@
       viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: '作者' },
     },
     en: {
-      htmlLang: 'en', title: 'Skilldex: an index of highly starred agent skills', switchTo: '中文', switchLabel: '切换到中文',
-      heroTitle: 'Your agent is\none skill away.', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
+      htmlLang: 'en', title: 'Skilldex: a field guide to agent skills', switchTo: '中文', switchLabel: '切换到中文',
+      heroTitle: 'A field guide to agent skills', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
       heroIdle: (n, min, d) => `${n} skills, all with ★ ${min} or more, last updated ${d}`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
       navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
       searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: (n) => `Show ${n} more`,
