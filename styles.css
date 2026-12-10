@@ -34,12 +34,12 @@
   --icon: 18px; --dot: 10px; --chevron: 7px; --avatar-lg: 72px; --avatar-md: 56px; --avatar-sm: 48px; --avatar: var(--avatar-lg);
   --w-page: 1240px; --w-hero: 780px; --w-search: 520px; --w-find: 320px; --w-get: 460px; --w-skill: 230px;
   --w-text: 40em; --w-empty: 18em; --w-note: 36em; --w-toast: min(92vw, 44rem);
-  --fade-band: 14%; --h-neb: 480px; --h-neb-narrow: 760px; --h-skel: 132px; --h-row: 170px; --fade-edge: 56px; --fade-none: 0px;
+  --h-neb: 480px; --h-neb-narrow: 760px; --h-skel: 132px; --h-row: 170px; --fade-edge: 56px; --fade-none: 0px;
 
   /* shape */
   --r-xs: 4px; --r-sm: 8px; --r-md: 10px; --r-lg: 14px; --r-xl: 18px; --r-round: 50%;
   --hair: 1px; --ring: 2px; --stroke: 1.6;
-  --shadow-search: 0 24px 60px -30px var(--shade); --shadow-float: 0 14px 40px -18px var(--shade);
+  --shadow-search: 0 24px 60px -30px var(--shade); --halo: 0 0 var(--sp-4) var(--paper), 0 0 var(--sp-4) var(--paper), 0 0 var(--sp-8) var(--paper); --shadow-float: 0 14px 40px -18px var(--shade);
 
   /* layers */
   --z-under: -1; --z-base: 0; --z-raised: 1; --z-sticky: 3; --z-header: 4; --z-float: 8; --z-toast: 9;
@@ -126,16 +126,15 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 .hero__also .link { color: var(--muted); text-decoration: none; }
 
 /* categories: a slowly turning nebula, one cloud of skills per category */
-.cats { scroll-margin-top: var(--h-top); min-height: calc(100vh - var(--h-top)); min-height: calc(100svh - var(--h-top)); display: flex; flex-direction: column; padding: var(--sp-64) 0 var(--sp-24); text-align: center; border-top: var(--hair) solid var(--line); }
-.cats h2 { font-size: var(--fs-md); }
-.neb { position: relative; flex: 1; min-height: var(--h-neb); margin-top: var(--sp-8); overflow: hidden; contain: strict; }
-/* The clouds fade out toward the top and bottom under two still gradients, which costs nothing per frame (a mask on the canvas would). */
-.neb::before, .neb::after { content: ""; position: absolute; inset: 0 0 auto; z-index: var(--z-raised); height: var(--fade-band); background: linear-gradient(var(--paper), transparent); pointer-events: none; }
-.neb::after { inset: auto 0 0; background: linear-gradient(transparent, var(--paper)); }
-.cat { position: absolute; left: 0; top: 0; z-index: var(--z-float); display: inline-flex; align-items: flex-start; gap: var(--sp-6); padding: var(--sp-4) var(--sp-8); border: 0; background: none; font-size: var(--fs-cat); line-height: var(--lh-snug); letter-spacing: var(--ls-display); white-space: nowrap; cursor: pointer; transition: opacity var(--t-quick) var(--expo); will-change: transform; }
-.cat small { padding-top: var(--sp-8); font-size: var(--fs-md); letter-spacing: var(--ls-none); color: var(--muted); }
-.cat::after { content: ""; position: absolute; inset: auto var(--sp-8) 0; height: var(--hair); background: currentColor; transform: scaleX(0); transform-origin: 0 50%; transition: transform var(--t-line) var(--expo); }
-.cat:hover::after, .cat:focus-visible::after { transform: scaleX(1); }
+.cats { scroll-margin-top: var(--h-top); min-height: calc(100vh - var(--h-top)); min-height: calc(100svh - var(--h-top)); display: flex; flex-direction: column; padding: 0 0 var(--sp-16); text-align: center; border-top: var(--hair) solid var(--line); }
+.neb { position: relative; flex: 1; min-height: var(--h-neb); overflow: hidden; contain: strict; cursor: grab; touch-action: pan-y; -webkit-user-select: none; user-select: none; }
+.neb.is-over { cursor: pointer; }
+.neb.is-dragging { cursor: grabbing; }
+.neb__tip { position: absolute; left: 0; top: 0; z-index: var(--z-float); margin: 0; padding: var(--sp-4) var(--sp-10); border-radius: var(--r-md); background: var(--white); box-shadow: var(--shadow-float); font-size: var(--fs-sm); white-space: nowrap; pointer-events: none; }
+.neb__hint { margin: var(--sp-8) 0 0; font-size: var(--fs-sm); color: var(--muted); }
+.cat { position: absolute; left: 0; top: 0; z-index: var(--z-float); display: inline-flex; align-items: flex-start; gap: var(--sp-4); padding: var(--sp-4) var(--sp-8); border: 0; background: none; font-size: var(--fs-lg); font-weight: var(--fw-medium); line-height: var(--lh-snug); white-space: nowrap; cursor: inherit; text-shadow: var(--halo); transition: opacity var(--t-quick) var(--expo); will-change: transform; }
+.cat small { font-size: var(--fs-2xs); font-weight: var(--fw-regular); color: var(--muted); }
+.cat--hub { font-size: var(--fs-2xl); letter-spacing: var(--ls-display); }
 
 /* directory */
 .dir { scroll-margin-top: var(--h-top); min-height: calc(100vh - var(--h-top)); min-height: calc(100svh - var(--h-top)); padding-bottom: var(--sp-120); }

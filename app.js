@@ -15,7 +15,6 @@
   const AVATAR_PX = { row: 144, tile: 240 };
   const HIT_PREVIEW = 6;                // matching inner skills named under a pack
   const NARROW_HERO_PX = 700;           // below this the hero shows every other avatar
-  const WIDE_NEBULA_PX = 760;           // above this the category nebula turns as a ring
   const TOP_BUTTON_AFTER = 0.9;         // show "back to top" once this share of the hero is gone
   const DEFAULT_SORT = 'stars';
   const LANG_KEY = 'skilldex-lang';
@@ -43,15 +42,18 @@
     slots: [[6, 24, 112], [14, 60, 103], [26, 31, 93], [35, 25, 82], [46, 21, 82], [58, 15, 87], [63, 28, 82], [79, 36, 98], [84, 82, 106], [73, 72, 82], [58, 88, 89],
       [50, 80, 82], [33, 90, 95], [41, 81, 82], [62, 77, 82], [44, 3, 100], [66, 5, 104], [93, 56, 92], [21, 84, 82], [3, 90, 89], [94, 25, 82], [19, 12, 82]],
   };
-  // The categories: one cloud of specks per category, the whole field turning.
-  const NEBULA = {
-    seed: 7, turnSeconds: 360,
-    ringX: 0.37, ringXMaxPx: 560, ringY: 0.3, innerRing: 0.5,
-    narrowX: [0.34, 0.66],
-    spreadWide: 0.15, spreadNarrow: 0.15, spreadMin: 0.62, spreadGain: 0.38, spreadFull: 150, squash: 0.82,
-    cloudReach: 2.3, cloudAlpha: { idle: 0.5, hover: 0.75, dim: 0.12 }, cloudMid: 0.35,
-    dotMin: 1.4, dotGain: 1.9, dotMaxRadius: 2.3, dotSpin: [0.02, 0.07], brightShare: 0.22, brightSize: 0.55,
-    dotAlpha: { colour: 0.9, ink: 0.85, dim: 0.18 }, labelDim: 0.35,
+  // The categories: a graph that spreads out from Skilldex to each category and on to every skill, laid out by simple forces.
+  const GRAPH = {
+    seed: 7, golden: 2.39996, aspect: [0.55, 1.6], fit: 0.94, labelRoom: 28, frameEase: 0.2, frameDone: 0.002,
+    hubLink: 200, leafLink: 20, leafGain: 8.5, leafSlack: [0.9, 1.1],   // link lengths; a category's skills reach leafLink + leafGain * sqrt(count)
+    radius: { hub: 13, cat: 5, catGain: 0.5, leaf: 1.7, leafGain: 2.1 },
+    charge: { hub: 30, cat: 30, leaf: 1, onLeaf: 3 }, repel: 9, reach: 46, nearest: 30,
+    pull: { hub: 0.5, leaf: 0.55 }, share: { hub: 0.8, leaf: 0.97 },    // share: how much of a link's pull moves its outer end
+    anchor: 0.3, friction: 0.55,
+    alpha: { start: 0.5, drag: 0.4, min: 0.006, decay: 0.03 }, settleSteps: 260,
+    line: { hub: 0.32, leaf: 0.13, lit: 0.34, dim: 0.05 }, dot: { dim: 0.22, rim: 0.5 }, labelDim: 0.3,
+    ring: 1.5, tipGap: 8, grab: 6, slop: 4,                              // pixels
+    zoom: [0.6, 4], zoomStep: 0.006,
   };
 
   const I18N = {
@@ -70,7 +72,7 @@
       errorTitle: '数据没有加载出来', errorA: '可能是网络问题，', errorRetry: '刷新重试', errorB: '，或直接查看仓库里的 data/skills.json。',
       rulesTitle: '收录规则', linksTitle: '参与',
       rules: (min) => `每周搜索一次 GitHub，收录 star 不低于 ${min}、并且仓库里确实有 SKILL.md 或插件市场清单的项目。作者也可以自己提交，不受 star 门槛限制。`,
-      updated: (d) => `最近更新 ${d}`, toTop: '回到顶部', chipsPrev: '向左查看分类', chipsNext: '向右查看分类',
+      updated: (d) => `最近更新 ${d}`, toTop: '回到顶部', graphHint: '拖动节点或空白处来移动，点击节点查看对应的 skill', chipsPrev: '向左查看分类', chipsNext: '向右查看分类',
       heroAgent: '也可以在 agent 里输入 /skilldex 来查',
       agentTitle: '在 agent 里直接查', agentInstall: '先安装一次：', agentTry: '然后在 agent 里输入：',
       agentLead: 'Skilldex 本身也是一个 skill。装上之后，在 agent 里输入 /skilldex 就能搜索这份图鉴：每条结果带作用说明、star 数和地址，列出后由你挑选，只安装你选中的。',
@@ -95,7 +97,7 @@
       errorTitle: 'The data did not load', errorA: 'This may be a network problem. ', errorRetry: 'Reload', errorB: ', or read data/skills.json in the repository.',
       rulesTitle: 'What gets listed', linksTitle: 'Take part',
       rules: (min) => `GitHub is searched once a week. A repository is listed when it has ${min} stars or more and really contains a SKILL.md or a plugin marketplace manifest. Authors can also submit their own skill, with no star minimum.`,
-      updated: (d) => `Last updated ${d}`, toTop: 'Back to top', chipsPrev: 'Earlier categories', chipsNext: 'More categories',
+      updated: (d) => `Last updated ${d}`, toTop: 'Back to top', graphHint: 'Drag a node or the background to move things; click a node to see its skills', chipsPrev: 'Earlier categories', chipsNext: 'More categories',
       heroAgent: 'Or type /skilldex inside your agent',
       agentTitle: 'Ask from inside your agent', agentInstall: 'Install it once:', agentTry: 'Then type in your agent:',
       agentLead: 'Skilldex is a skill too. Install it, then type /skilldex in your agent to search this guide. Every result comes with what it does, its stars and its address. You pick from the list, and only what you pick is installed.',
@@ -445,84 +447,218 @@
   // ---- the category nebula ----
   let nebulaLabels = () => {};
   function categories() {
-    const N = NEBULA, box = $('neb'), labels = $('catlist'), rand = seeded(N.seed), ink = cssVar('--ink');
-    const gauss = () => Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(TAU * rand());
-    const clusters = Object.keys(I18N.zh.cats).map((k) => {
-      const inCat = all.filter((e) => e.category === k);
-      return inCat.length && {
-        k, n: inCat.length, colour: cssVar(`--c-${k}`), spread: N.spreadMin + N.spreadGain * Math.sqrt(inCat.length / N.spreadFull), dim: null,
-        dots: inCat.map((e) => {
-          const bright = rand() < N.brightShare, size = N.dotMin + Math.max(0, Math.log10(e.stars) - 3) * N.dotGain;
-          return { r: Math.min(N.dotMaxRadius, Math.abs(gauss())), a: rand() * TAU, w: (rand() < 0.5 ? -1 : 1) * (N.dotSpin[0] + rand() * (N.dotSpin[1] - N.dotSpin[0])), size: bright ? size * N.brightSize : size, bright };
-        }),
-      };
-    }).filter(Boolean);
-    let hover = -1, base = 0, wide = true;
-    // Each cloud is painted once onto its own small canvas and stamped every frame.
-    const paintClouds = ({ w, h, dpr }) => {
-      wide = w >= WIDE_NEBULA_PX;
-      base = wide ? Math.min(w, h) * N.spreadWide : w * N.spreadNarrow;
-      for (const c of clusters) {
-        const reach = base * c.spread * N.cloudReach, px = Math.max(2, Math.ceil(reach * 2 * dpr));
-        c.reach = reach;
-        c.cloud = Object.assign(document.createElement('canvas'), { width: px, height: px });
-        const cg = c.cloud.getContext('2d'), mid = px / 2, wash = cg.createRadialGradient(mid, mid, 0, mid, mid, mid);
-        wash.addColorStop(0, fade(c.colour, 1));
-        wash.addColorStop(0.5, fade(c.colour, N.cloudMid));
-        wash.addColorStop(1, fade(c.colour, 0));
-        cg.fillStyle = wash;
-        cg.fillRect(0, 0, px, px);
+    const N = GRAPH, box = $('neb'), labels = $('catlist'), tip = $('neb-tip'), rand = seeded(N.seed), ink = cssVar('--ink'), paper = cssVar('--paper');
+    const HUB = 0, CAT = 1, LEAF = 2;
+    const first = $('nebula'), aspect = Math.min(N.aspect[1], Math.max(N.aspect[0], first.clientHeight / Math.max(1, first.clientWidth)));
+    const ax = 1 / Math.sqrt(aspect), ay = Math.sqrt(aspect); // the ring of categories is stretched to the shape of the box
+    const hub = { kind: HUB, x: 0, y: 0, vx: 0, vy: 0, r: N.radius.hub, q: N.charge.hub };
+    const nodes = [hub], links = [];
+    const groups = Object.keys(I18N.zh.cats).map((k) => ({ k, list: all.filter((e) => e.category === k) })).filter((c) => c.list.length);
+    groups.forEach((c, i) => {
+      const ang = (i / groups.length) * TAU - TAU / 4, n = c.list.length, reach = N.leafLink + N.leafGain * Math.sqrt(n);
+      const len = (N.hubLink + reach) / Math.hypot(Math.cos(ang) / ax, Math.sin(ang) / ay);
+      Object.assign(c, { i, colour: cssVar(`--c-${k(c)}`), kind: CAT, x: Math.cos(ang) * len, y: Math.sin(ang) * len, vx: 0, vy: 0, r: N.radius.cat + N.radius.catGain * Math.sqrt(n), q: N.charge.cat, leaves: [], dim: null });
+      nodes.push(c);
+      links.push({ a: hub, b: c, len, pull: N.pull.hub, share: N.share.hub });
+      c.list.forEach((e, j) => {
+        const d = N.leafLink + reach * Math.sqrt((j + 0.5) / n), turn = j * N.golden;
+        const leaf = { kind: LEAF, c, e, x: c.x + Math.cos(turn) * d, y: c.y + Math.sin(turn) * d, vx: 0, vy: 0, r: N.radius.leaf + Math.max(0, Math.log10(e.stars) - 3) * N.radius.leafGain, q: N.charge.leaf };
+        c.leaves.push(leaf);
+        nodes.push(leaf);
+        links.push({ a: c, b: leaf, len: d * (N.leafSlack[0] + rand() * (N.leafSlack[1] - N.leafSlack[0])), pull: N.pull.leaf, share: N.share.leaf });
+      });
+    });
+    function k(c) { return c.k; }
+
+    // One step of the layout: nodes push each other apart, links hold them together, everything leans toward the middle.
+    let alpha = N.alpha.start, drag = null;
+    function step() {
+      alpha += ((drag && drag.node ? N.alpha.drag : 0) - alpha) * N.alpha.decay;
+      const count = nodes.length, reach2 = N.reach * N.reach;
+      for (let i = 0; i < count; i++) {
+        const a = nodes[i];
+        for (let j = i + 1; j < count; j++) {
+          const b = nodes[j], dx = b.x - a.x, dy = b.y - a.y, d2 = dx * dx + dy * dy;
+          if (d2 > reach2 && a.kind === LEAF && b.kind === LEAF) continue;
+          // A big node pushes a skill only gently, so each cluster stays gathered round its category.
+          const w = (N.repel * alpha) / Math.max(d2, N.nearest), mixed = (a.kind === LEAF) !== (b.kind === LEAF);
+          const onA = mixed && a.kind === LEAF ? N.charge.onLeaf : b.q, onB = mixed && b.kind === LEAF ? N.charge.onLeaf : a.q;
+          a.vx -= dx * w * onA; a.vy -= dy * w * onA;
+          b.vx += dx * w * onB; b.vy += dy * w * onB;
+        }
       }
-    };
-    const { g, size, clear } = surface($('nebula'), paintClouds);
+      for (const l of links) {
+        const dx = l.b.x - l.a.x, dy = l.b.y - l.a.y, d = Math.hypot(dx, dy) || 1, w = ((d - l.len) / d) * l.pull * alpha;
+        l.b.vx -= dx * w * l.share; l.b.vy -= dy * w * l.share;
+        l.a.vx += dx * w * (1 - l.share); l.a.vy += dy * w * (1 - l.share);
+      }
+      hub.vx -= hub.x * N.anchor * alpha; hub.vy -= hub.y * N.anchor * alpha;
+      for (const p of nodes) {
+        if (drag && drag.node === p) { p.vx = p.vy = 0; continue; }
+        p.vx *= N.friction; p.vy *= N.friction;
+        p.x += p.vx; p.y += p.vy;
+      }
+    }
+
+    // What is on screen: the layout is drawn at `fit * zoom`, moved by `pan`.
+    // Until the reader moves or zooms it, the view keeps the whole graph framed.
+    let fit = 0, zoom = 1, hover = null, dirty = true, framing = true;
+    const pan = { x: 0, y: 0 }, mid = { x: 0, y: 0 };
+    const { g, size, clear } = surface($('nebula'), () => { dirty = true; });
+    function reframe() {
+      let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+      for (const p of nodes) { x0 = Math.min(x0, p.x - p.r); x1 = Math.max(x1, p.x + p.r); y0 = Math.min(y0, p.y - p.r); y1 = Math.max(y1, p.y + p.r); }
+      const want = Math.min(size.w / (x1 - x0), (size.h - N.labelRoom) / (y1 - y0)) * N.fit, ease = fit ? N.frameEase : 1;
+      const moved = Math.abs(want - fit) / want + (Math.abs((x0 + x1) / 2 - mid.x) + Math.abs((y0 + y1) / 2 - mid.y)) * want / Math.max(1, size.w);
+      fit += (want - fit) * ease;
+      mid.x += ((x0 + x1) / 2 - mid.x) * ease;
+      mid.y += ((y0 + y1) / 2 - mid.y) * ease;
+      return moved > N.frameDone;
+    }
+    const scale = () => fit * zoom;
+    const sx = (x) => size.w / 2 + pan.x + (x - mid.x) * scale(), sy = (y) => size.h / 2 + pan.y + (y - mid.y) * scale();
+    const toWorld = (px, py) => ({ x: (px - size.w / 2 - pan.x) / scale() + mid.x, y: (py - size.h / 2 - pan.y) / scale() + mid.y });
+    const groupOf = (p) => (p ? (p.kind === LEAF ? p.c : p.kind === CAT ? p : null) : null);
+
     nebulaLabels = () => {
-      labels.replaceChildren(...clusters.map((c, i) => el('button', { type: 'button', class: 'cat', 'data-cat': c.k, 'data-i': i }, T.cats[c.k], el('small', { text: nf.format(c.n) }))));
-      clusters.forEach((c, i) => { c.node = labels.children[i]; c.dim = null; });
+      labels.replaceChildren(
+        el('button', { type: 'button', class: 'cat cat--hub', 'data-cat': '', 'data-i': -1 }, 'Skilldex'),
+        ...groups.map((c) => el('button', { type: 'button', class: 'cat', 'data-cat': c.k, 'data-i': c.i }, T.cats[c.k], el('small', { text: nf.format(c.list.length) }))));
+      hub.node = labels.children[0];
+      groups.forEach((c) => { c.node = labels.children[c.i + 1]; c.dim = null; });
+      dirty = true;
     };
     nebulaLabels();
-    const over = (ev) => { const b = ev.target.closest('.cat'); hover = b ? Number(b.dataset.i) : -1; };
-    labels.addEventListener('pointerover', over);
-    labels.addEventListener('pointerleave', () => { hover = -1; });
-    labels.addEventListener('focusin', over);
-    labels.addEventListener('focusout', () => { hover = -1; });
-    let turn = 0, prev = 0;
-    animate(box, (t) => {
-      const { w: W, h: H } = size, n = clusters.length;
+
+    function paint() {
+      const s = scale(), lit = groupOf(hover), hair = 1 / s;
       clear();
-      if (hover < 0) turn += (t - prev) * (TAU / N.turnSeconds); // holds still while a name is hovered
-      prev = t;
-      clusters.forEach((c, i) => {
-        let x, y;
-        if (wide) {
-          const ring = i % 2 ? N.innerRing : 1, ang = (i / n) * TAU + turn - TAU / 4;
-          x = W / 2 + Math.cos(ang) * Math.min(W * N.ringX, N.ringXMaxPx) * ring;
-          y = H / 2 + Math.sin(ang) * H * N.ringY * ring;
-        } else {
-          x = W * N.narrowX[i % 2];
-          y = ((i + 0.5) / n) * H;
-        }
-        const dim = hover >= 0 && hover !== i;
-        c.node.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+      g.translate(size.w / 2 + pan.x, size.h / 2 + pan.y);
+      g.scale(s, s);
+      g.translate(-mid.x, -mid.y);
+      g.lineWidth = hair;
+      g.strokeStyle = ink;
+      g.globalAlpha = lit ? N.line.dim : N.line.hub;
+      g.beginPath();
+      for (const c of groups) { g.moveTo(hub.x, hub.y); g.lineTo(c.x, c.y); }
+      g.stroke();
+      for (const c of groups) {
+        const dim = lit && lit !== c;
+        g.globalAlpha = dim ? N.line.dim : lit === c ? N.line.lit : N.line.leaf;
+        g.beginPath();
+        for (const p of c.leaves) { g.moveTo(c.x, c.y); g.lineTo(p.x, p.y); }
+        g.stroke();
+        g.globalAlpha = dim ? N.dot.dim : 1;
+        g.fillStyle = c.colour;
+        g.beginPath();
+        for (const p of c.leaves) { g.moveTo(p.x + p.r, p.y); g.arc(p.x, p.y, p.r, 0, TAU); }
+        g.moveTo(c.x + c.r, c.y);
+        g.arc(c.x, c.y, c.r, 0, TAU);
+        g.fill();
+        g.globalAlpha = dim ? N.dot.dim : N.dot.rim;
+        g.beginPath();
+        g.arc(c.x, c.y, c.r, 0, TAU);
+        g.stroke();
+        c.node.style.transform = `translate(-50%, 0) translate(${sx(c.x).toFixed(1)}px, ${sy(c.y + c.r).toFixed(1)}px)`;
         if (c.dim !== dim) { c.dim = dim; c.node.style.opacity = dim ? N.labelDim : 1; }
-        g.globalAlpha = dim ? N.cloudAlpha.dim : hover === i ? N.cloudAlpha.hover : N.cloudAlpha.idle;
-        g.drawImage(c.cloud, x - c.reach, y - c.reach, c.reach * 2, c.reach * 2);
-        // All of a cluster's specks of one kind go down in a single fill.
-        const scale = base * c.spread;
-        for (const bright of [false, true]) {
-          g.globalAlpha = (dim ? N.dotAlpha.dim : 1) * (bright ? N.dotAlpha.ink : N.dotAlpha.colour);
-          g.fillStyle = bright ? ink : c.colour;
-          g.beginPath();
-          for (const d of c.dots) {
-            if (d.bright !== bright) continue;
-            const ang = d.a + t * d.w, dx = x + Math.cos(ang) * d.r * scale, dy = y + Math.sin(ang) * d.r * scale * N.squash;
-            g.moveTo(dx + d.size, dy);
-            g.arc(dx, dy, d.size, 0, TAU);
-          }
-          g.fill();
-        }
-      });
+      }
       g.globalAlpha = 1;
+      g.fillStyle = ink;
+      g.beginPath();
+      g.arc(hub.x, hub.y, hub.r, 0, TAU);
+      g.fill();
+      hub.node.style.transform = `translate(-50%, 0) translate(${sx(hub.x).toFixed(1)}px, ${sy(hub.y + hub.r).toFixed(1)}px)`;
+      if (hover && hover.kind === LEAF) {
+        g.lineWidth = N.ring * hair;
+        g.beginPath();
+        g.arc(hover.x, hover.y, hover.r + N.ring * hair, 0, TAU);
+        g.stroke();
+        tip.style.transform = `translate(-50%, -100%) translate(${sx(hover.x).toFixed(1)}px, ${(sy(hover.y - hover.r) - N.tipGap).toFixed(1)}px)`;
+      }
+    }
+    const frame = () => {
+      if (alpha > N.alpha.min || (drag && drag.node)) { step(); dirty = true; }
+      if (framing && size.w && reframe()) dirty = true;
+      if (!dirty) return;
+      dirty = false;
+      paint();
+    };
+    if (still) for (let i = 0; i < N.settleSteps; i++) step();
+    animate(box, frame);
+    const redraw = () => { dirty = true; if (still) requestAnimationFrame(frame); };
+
+    // Pointer: drag a node to move it (its neighbours follow), drag the background to move the whole map.
+    const at = (ev) => { const r = box.getBoundingClientRect(); return { x: ev.clientX - r.left, y: ev.clientY - r.top }; };
+    const pick = (ev, pt) => {
+      const b = ev.target.closest && ev.target.closest('.cat');
+      if (b) return Number(b.dataset.i) < 0 ? hub : groups[Number(b.dataset.i)];
+      const w = toWorld(pt.x, pt.y), slack = N.grab / scale();
+      let best = null, bestD = Infinity;
+      for (const p of nodes) {
+        const d = Math.hypot(p.x - w.x, p.y - w.y) - p.r;
+        if (d < slack && d < bestD) { best = p; bestD = d; }
+      }
+      return best;
+    };
+    const setHover = (p) => {
+      if (p === hover) return;
+      hover = p;
+      const leaf = p && p.kind === LEAF;
+      tip.hidden = !leaf;
+      if (leaf) tip.textContent = `${p.e.name} · ★ ${nf.format(p.e.stars)}`;
+      box.classList.toggle('is-over', Boolean(p));
+      redraw();
+    };
+    const open = (p) => {
+      if (p.kind === LEAF) update({ q: p.e.name, cat: '' });
+      else update({ cat: p.kind === CAT ? p.k : '', q: '' });
+      toDirectory();
+    };
+    box.addEventListener('pointerdown', (ev) => {
+      if (ev.button) return;
+      const pt = at(ev);
+      drag = { node: pick(ev, pt), from: pt, last: pt, moved: false };
+      box.setPointerCapture(ev.pointerId);
+      box.classList.add('is-dragging');
     });
+    box.addEventListener('pointermove', (ev) => {
+      const pt = at(ev);
+      if (!drag) { if (ev.pointerType === 'mouse') setHover(pick(ev, pt)); return; }
+      if (!drag.moved && Math.hypot(pt.x - drag.from.x, pt.y - drag.from.y) < N.slop) return;
+      drag.moved = true;
+      framing = false;
+      if (drag.node) Object.assign(drag.node, toWorld(pt.x, pt.y));
+      else { pan.x += pt.x - drag.last.x; pan.y += pt.y - drag.last.y; }
+      drag.last = pt;
+      if (still && drag.node) step();
+      redraw();
+    });
+    const drop = (ev) => {
+      if (!drag) return;
+      const { node, moved } = drag;
+      drag = null;
+      box.classList.remove('is-dragging');
+      if (ev.type === 'pointerup' && node && !moved) open(node);
+    };
+    box.addEventListener('pointerup', drop);
+    box.addEventListener('pointercancel', drop);
+    box.addEventListener('pointerleave', () => { if (!drag) setHover(null); });
+    // A press is handled above; only a keyboard "click" on a name reaches the list's own handler.
+    box.addEventListener('click', (ev) => { if (ev.detail || ev.pointerType) ev.stopPropagation(); }, true);
+    labels.addEventListener('focusin', (ev) => { const b = ev.target.closest('.cat'); if (b) setHover(Number(b.dataset.i) < 0 ? hub : groups[Number(b.dataset.i)]); });
+    labels.addEventListener('focusout', () => setHover(null));
+    // Pinch, or the wheel with Ctrl or ⌘ held, zooms about the pointer; a plain wheel still scrolls the page.
+    box.addEventListener('wheel', (ev) => {
+      if (!ev.ctrlKey && !ev.metaKey) return;
+      ev.preventDefault();
+      framing = false;
+      const pt = at(ev), before = toWorld(pt.x, pt.y);
+      zoom = Math.min(N.zoom[1], Math.max(N.zoom[0], zoom * Math.exp(-ev.deltaY * N.zoomStep)));
+      pan.x = pt.x - size.w / 2 - (before.x - mid.x) * scale();
+      pan.y = pt.y - size.h / 2 - (before.y - mid.y) * scale();
+      redraw();
+    }, { passive: false });
+    box.addEventListener('dblclick', (ev) => { if (!pick(ev, at(ev))) { zoom = 1; pan.x = pan.y = 0; framing = true; redraw(); } });
   }
 
   // ---- the hero ----
