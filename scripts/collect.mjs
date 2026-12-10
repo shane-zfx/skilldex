@@ -10,7 +10,7 @@
 import path from 'node:path';
 import {
   ROOT, DATA, BLOCKLIST, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
-  categoryFor, stats, today, sortEntries, pool,
+  categoryFor, stats, today, sortEntries, pool, DESCRIPTIONS, syncSubmissions,
 } from './lib.mjs';
 
 const dryRun = process.argv.includes('--dry-run');
@@ -107,7 +107,6 @@ await pool(candidates, 6, async (item) => {
     path: kind === 'skill' ? result.skillPaths[0] : '',
     url: kind === 'skill' && result.skillPaths[0] ? `${item.html_url}/tree/HEAD/${result.skillPaths[0]}` : item.html_url,
     description: (item.description || '').trim(),
-    descriptionZh: '',
     installs: kind === 'list' ? [] : installsFor(repo, '', result),
     kind,
     category: categoryFor(item, kind),
@@ -149,5 +148,6 @@ console.log(JSON.stringify(report, null, 2));
 if (!dryRun) {
   await writeJson(DATA, next);
   await writeJson(PACKS, nextPacks);
+  await syncSubmissions(next, await readJson(DESCRIPTIONS, {})); // index of author submissions, for the translation step
   await writeJson(path.join(ROOT, 'data', 'meta.json'), { updatedAt: today() }); // shown on the site as "last updated"
 }

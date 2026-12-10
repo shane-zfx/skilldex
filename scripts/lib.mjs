@@ -11,6 +11,37 @@ const run = promisify(execFile);
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DATA = path.join(ROOT, 'data', 'skills.json');
 export const BLOCKLIST = path.join(ROOT, 'data', 'blocklist.json');
+export const DESCRIPTIONS = path.join(ROOT, 'data', 'descriptions.json');
+export const SUBMISSIONS = path.join(ROOT, 'data', 'submissions.json');
+
+export const hasChinese = (text) => /[\u3400-\u9fff]/.test(text || '');
+
+/**
+ * data/submissions.json is the index of skills their authors submitted by
+ * hand: who sent each one, from which issue, when, and whether its description
+ * has been translated yet. It is rebuilt from data/skills.json, so it cannot
+ * drift; details already recorded (issue number, translation date) are kept.
+ */
+export async function syncSubmissions(entries, records, extra = {}) {
+  const before = new Map((await readJson(SUBMISSIONS, [])).map((s) => [s.id, s]));
+  const index = entries.filter((e) => e.source === 'submitted').map((e) => {
+    const old = before.get(e.id) || {};
+    const source = (e.description || '').trim();
+    const record = records[e.id];
+    const done = Boolean(record && record.source === source && record.zh && record.en);
+    return {
+      id: e.id,
+      repo: e.repo,
+      submittedBy: e.submittedBy || old.submittedBy || '',
+      issue: extra[e.id]?.issue ?? old.issue ?? null,
+      addedAt: e.addedAt || old.addedAt || '',
+      translated: done,
+      translatedAt: done ? old.translatedAt || today() : null,
+    };
+  }).sort((a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || a.id.localeCompare(b.id));
+  await writeJson(SUBMISSIONS, index);
+  return index;
+}
 
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 let tokenOk = Boolean(TOKEN);

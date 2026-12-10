@@ -46,7 +46,9 @@ To change an existing entry, edit `data/skills.json` in a pull request.
 
 The skills inside each pack are kept in `data/packs.json`: `{ "owner/repo": { pushedAt, total, skills: [folder, …] } }`, at most 60 per pack. The collector maintains this file; do not edit it by hand. The site uses it to offer `npx skills add owner/repo --skill name` for each skill.
 
-Translated descriptions are kept in `data/descriptions.json`: `{ "<id>": { source, zh, en } }`. `zh` is shown in the Chinese interface; `en` exists only where the original is Chinese and is shown in the English interface. `source` is the text the translation was made from, so a changed description is picked up again. The file is maintained with `scripts/translate.mjs` (`pending`, `apply <file>`, `check`). `data/meta.json` holds the date of the last update shown on the site.
+Descriptions in both languages are kept in `data/descriptions.json`: `{ "<id>": { source, zh, en } }`. `zh` is shown in the Chinese interface and `en` in the English one. Whichever language the original lacks is translated during the weekly update: an English original gets a Chinese version, an original containing Chinese gets an English one. `source` is the text the record was made from, so a changed description is picked up again. The file is maintained with `scripts/translate.mjs` (`pending`, `apply <file>`, `check`). `data/meta.json` holds the date of the last update shown on the site.
+
+Skills submitted by their authors are indexed in `data/submissions.json` (who submitted each one, from which issue, when, and whether its description has been translated). Untranslated submissions are translated first at the next weekly update. The file is rebuilt automatically; do not edit it by hand.
 
 The collector only refreshes the fields in the last row of the table (and the description of collected entries). Everything else is left alone once written, so hand edits are safe.
 

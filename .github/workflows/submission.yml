@@ -29,6 +29,7 @@ jobs:
         env:
           ISSUE_BODY: ${{ github.event.issue.body }}
           ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
           GITHUB_TOKEN: ${{ github.token }}
           RESULT_FILE: ${{ runner.temp }}/result.md
         run: node scripts/add-submission.mjs
@@ -44,7 +45,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
-          git add data/skills.json
+          git add data/skills.json data/submissions.json
           git commit -m "收录提交：issue #$NUMBER"
           git push --force origin "$branch"
           if ! gh pr view "$branch" --json number >/dev/null 2>&1; then

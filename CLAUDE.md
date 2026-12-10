@@ -9,7 +9,7 @@
 3. 对留下的新条目：
    - 核对 `installs`：通用的 `npx skills add` 命令排第一；对方 README 写了别的安装方式就补上或改正，不适用的自动推断命令删掉；
    - 核对 `category` 和 `kind`。
-4. 翻译说明。运行 `node scripts/translate.mjs pending`，它列出所有需要翻译的条目（新条目，以及对方改过简介的旧条目），每条有 `id`、`source`（原文）和 `need`（要写的语言：总有 `zh`，原文是中文时还有 `en`）。全部翻译完，写成一个 JSON 文件 `{ "<id>": { "zh": "…", "en": "…" } }`，再运行 `node scripts/translate.mjs apply <文件>` 合并进 `data/descriptions.json`。最后 `node scripts/translate.mjs check` 应当报告全部已翻译。翻译要求：
+4. 翻译说明，缺哪种语言就补哪种。运行 `node scripts/translate.mjs pending`，它列出所有需要翻译的条目：本周新收录的、作者手动提交后还没翻译的（带 `submitted: true`，排在最前）、以及对方改过简介的旧条目。每条有 `id`、`source`（原文）和 `need`（要写的语言：原文是英文时只要 `zh`，英文部分直接用原文；原文里有中文时要 `zh` 和 `en` 两种）。全部翻译完，写成一个 JSON 文件 `{ "<id>": { "zh": "…", "en": "…" } }`，再运行 `node scripts/translate.mjs apply <文件>` 合并进 `data/descriptions.json`。最后 `node scripts/translate.mjs check` 应当报告全部已翻译。翻译要求：
    - 中文一句话（最多两句），说清楚它做什么，忠于原文，不添油加醋，一般 20–60 字，不超过 120 字；
    - 产品名和技术名词保留原文（Claude Code、Codex、MCP、PDF 等），agent 和 skill 不译；
    - 去掉表情符号、网址、社交链接和结尾的宣传口号，保留具体数字；
@@ -17,6 +17,8 @@
    - 只输出纯文本，不要 markdown 或 HTML。
 5. `notFound` 里的仓库是改名、转私有或删除了：能确认新地址就更新 `repo`、`id`、`url`，确认不了就删除该条。
 6. 用 `node -e "JSON.parse(require('fs').readFileSync('data/skills.json'))"` 确认 JSON 合法，然后提交并推送到 `main`，提交信息形如 `每周采集 2026-12-14：新增 N，移除 M`。
+
+`data/submissions.json` 是作者手动提交的条目的索引（谁提交的、来自哪个 issue、哪天收录、是否已翻译）。它在提交被处理时、每次采集时和每次 `translate.mjs apply` 之后自动重建，不要手工改；`translated` 为 `false` 的就是本周要翻译的手动提交。
 
 `data/packs.json`（技能集里有哪些 skill）和 `data/meta.json`（最近更新日期，显示在网站上）由采集器自动维护，不需要手工处理，和 `data/skills.json`、`data/descriptions.json` 一起提交即可。
 
@@ -37,4 +39,4 @@
 
 改了 `app.js` 或 `styles.css` 后，把 `index.html` 里两处 `?v=` 的数字加一，否则访客的浏览器会继续用缓存里的旧文件。
 
-网站是中英双语：界面文案都在 `app.js` 顶部的 `I18N` 里，新增文案必须两种语言都写。条目说明的译文集中放在 `data/descriptions.json`（每条记着译自哪段原文，原文变了会重新进入待翻译列表），由 `scripts/translate.mjs` 维护：中文界面显示 `zh`，英文界面显示 `en`（只有原文是中文的条目才有），没有译文时显示原文。不要再往 `data/skills.json` 里写 `descriptionZh`。
+网站是中英双语：界面文案都在 `app.js` 顶部的 `I18N` 里，新增文案必须两种语言都写。条目说明的中英两种文字集中放在 `data/descriptions.json`（每条有 `source` 原文、`zh`、`en`；原文变了会重新进入待翻译列表），由 `scripts/translate.mjs` 维护：中文界面显示 `zh`，英文界面显示 `en`，还没有记录时显示原文。不要再往 `data/skills.json` 里写 `descriptionZh`。

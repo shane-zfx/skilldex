@@ -9,7 +9,7 @@ import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
   ROOT, DATA, BLOCKLIST, readJson, writeJson, probe, lookup, installsFor, kindFor,
-  stats, today, sortEntries,
+  stats, today, sortEntries, DESCRIPTIONS, syncSubmissions,
 } from './lib.mjs';
 
 const CATEGORY = {
@@ -95,7 +95,6 @@ entries.push({
   path: skillPath,
   url: skillPath ? `${found.html_url}/tree/HEAD/${skillPath}` : found.html_url,
   description,
-  descriptionZh: /[一-鿿]/.test(description) ? description : '',
   installs,
   kind,
   category: CATEGORY[(fields['分类'] || '').split(' / ')[0]] || 'other',
@@ -106,6 +105,9 @@ entries.push({
   ...stats(found),
 });
 await writeJson(DATA, sortEntries(entries));
+// Index the submission; its description is translated at the next weekly update.
+const issue = Number(process.env.ISSUE_NUMBER) || null;
+await syncSubmissions(entries, await readJson(DESCRIPTIONS, {}), { [id]: { issue } });
 
 await finish(true, [
   `检查通过，已为 **${id}** 生成合并请求，维护者合并后就会出现在网站上。`,
