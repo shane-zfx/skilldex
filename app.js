@@ -1,6 +1,7 @@
 // SKILL 宇宙: loads data/skills.json and renders the catalogue.
 (() => {
   const PAGE = 60;
+  const BASE = document.documentElement.dataset.base || '';
   const CATEGORIES = [
     ['', '全部'],
     ['dev', '开发工程'],
@@ -207,8 +208,8 @@
     els.rows.hidden = false;
     try {
       const [skills, config] = await Promise.all([
-        fetch('data/skills.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
-        fetch('config.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
+        fetch(BASE + 'data/skills.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
+        fetch(BASE + 'config.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
       ]);
       minStars = config.minStars || minStars;
       all = skills.map((e) => ({
@@ -221,6 +222,7 @@
       $('r-date').textContent = all.reduce((d, e) => ((e.addedAt || '') > d ? e.addedAt : d), '') || '-';
       els.readouts.hidden = false;
       render();
+      document.dispatchEvent(new CustomEvent('skills:loaded', { detail: all }));
     } catch (err) {
       console.error(err);
       els.rows.replaceChildren();

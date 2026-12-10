@@ -1,0 +1,60 @@
+/* Repertoire 拾艺录: a gallery. White walls, light grotesque, cards on a grid. */
+:root {
+  color-scheme: light;
+  --color-paper: oklch(98.6% 0.003 95); --color-paper-2: oklch(96% 0.004 95); --color-paper-3: oklch(93% 0.005 95);
+  --color-ink: oklch(19% 0.006 95); --color-ink-2: oklch(36% 0.008 95); --color-muted: oklch(54% 0.008 95);
+  --color-rule: oklch(90% 0.005 95); --color-rule-2: oklch(80% 0.006 95);
+  --color-accent: oklch(19% 0.006 95); --color-accent-ink: oklch(98.6% 0.003 95); --color-focus: oklch(42% 0.1 155);
+  --color-mark: oklch(42% 0.1 155);
+  --font-display: "Inter Tight", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  --font-body: "Inter Tight", "Noto Sans SC", "PingFang SC", system-ui, sans-serif;
+  --radius-card: 14px; --container: 1360px; --tracking-display: -0.03em;
+}
+h1, h2, h3, .mark, .btn, label, .head { text-transform: none; }
+.bar { background: color-mix(in oklab, var(--color-paper) 86%, transparent); backdrop-filter: blur(14px); border-bottom: 0; }
+.bar__in { height: 72px; }
+.mark { font-size: var(--text-xl); font-weight: 400; letter-spacing: -0.03em; }
+.mark__zh { margin-left: var(--space-sm); font-size: var(--text-sm); font-weight: 400; letter-spacing: 0.24em; color: var(--color-muted); }
+.btn--primary:hover { background: var(--color-mark); }
+
+.intro { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); align-items: end; column-gap: var(--space-3xl); padding-block: var(--space-3xl) var(--space-2xl); }
+.intro h1 { grid-column: 1; font-weight: 300; font-size: clamp(2.6rem, 5.6vw, 5rem); line-height: 1.12; letter-spacing: -0.02em; }
+.intro__aside { grid-column: 2; }
+.intro .lead { font-size: var(--text-lg); line-height: 1.7; }
+.readouts { margin-top: var(--space-lg); padding-top: var(--space-lg); border-top: 1px solid var(--color-rule-2); justify-content: space-between; }
+.readouts dd { font-family: var(--font-display); font-weight: 300; font-size: var(--text-2xl); letter-spacing: -0.02em; }
+
+.catalogue { display: grid; grid-template-columns: 13rem minmax(0, 1fr); column-gap: var(--space-2xl); align-items: start; }
+.catalogue > * { grid-column: 2; }
+.tabs { grid-column: 1; grid-row: 1 / span 8; position: sticky; top: 96px; flex-direction: column; gap: 0; overflow: visible; padding: 0; }
+.tab { justify-content: space-between; min-height: 44px; padding: 0; border-radius: 0; box-shadow: none; border-bottom: 1px solid var(--color-rule); font-size: var(--text-md); color: var(--color-muted); }
+.tab:hover, .tab:active { background: transparent; color: var(--color-ink); }
+.tab[aria-selected="true"] { background: transparent; box-shadow: none; color: var(--color-ink); font-weight: 500; border-bottom-color: var(--color-ink); }
+.tools { border-top: 0; padding-top: 0; }
+.tools input, .tools select { background: var(--color-paper); border-color: var(--color-rule-2); border-radius: var(--radius-pill); padding-inline: var(--space-md); }
+.tools select { padding-right: var(--space-xl); }
+.head { display: none; }
+.rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(21rem, 1fr)); gap: var(--space-lg); }
+.row { grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: 1fr auto; row-gap: var(--space-lg); column-gap: var(--space-md); padding: var(--space-lg); background: oklch(100% 0 0); border: 1px solid var(--color-rule); border-radius: var(--radius-card); transition: border-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out); }
+.row:hover { border-color: var(--color-rule-2); box-shadow: 0 18px 40px -28px oklch(19% 0.006 95 / 0.35); }
+.row__rank, .row__bar { display: none; }
+.row__name { font-size: var(--text-lg); font-weight: 500; letter-spacing: -0.01em; }
+.row__owner { display: block; font-size: var(--text-sm); }
+.row__desc { -webkit-line-clamp: 3; }
+.row__count { font-family: var(--font-display); font-weight: 300; font-size: var(--text-xl); letter-spacing: -0.02em; }
+.row__stars::after { content: "star"; font-size: var(--text-xs); color: var(--color-muted); }
+.row__install { grid-column: 1 / -1; }
+.cmd { border-radius: var(--radius-pill); background: var(--color-paper-2); border-color: transparent; padding-left: var(--space-md); }
+.copy { background: var(--color-paper); }
+.copy[data-done] { color: var(--color-mark); box-shadow: inset 0 0 0 1px var(--color-mark); }
+.row__meta .tag { box-shadow: none; padding: 0; color: var(--color-mark); }
+.about { border-top-color: var(--color-rule-2); }
+.about h2 { font-weight: 300; font-size: var(--text-3xl); }
+@media (max-width: 60rem) {
+  .intro { grid-template-columns: minmax(0, 1fr); padding-block: var(--space-2xl) var(--space-xl); }
+  .intro__aside { grid-column: 1; margin-top: var(--space-lg); }
+  .catalogue { display: block; }
+  .tabs { position: static; flex-direction: row; gap: var(--space-lg); overflow-x: auto; padding-bottom: var(--space-md); }
+  .tab { flex: none; gap: var(--space-xs); border-bottom-width: 2px; border-bottom-color: transparent; }
+  .rows { border-top: 0; grid-template-columns: minmax(0, 1fr); }
+}
