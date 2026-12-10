@@ -165,6 +165,9 @@
     $('lang').textContent = T.switchTo;
     $('lang').setAttribute('aria-label', T.switchLabel);
     $('rules').textContent = T.rules(nf.format(minStars));
+    // The nav's white shapes live in a separate, filtered layer so they can melt into each other.
+    const links = [...document.querySelectorAll('.meta__row a')];
+    $('goo').replaceChildren(...links.map((l) => el('span', { text: l.textContent })));
   }
 
   function showError() {
@@ -172,20 +175,101 @@
       el('span', {}, T.errorA, el('a', { href: '', text: T.errorRetry }), T.errorB)));
   }
 
-  /** The big category list: name, one maker's avatar set into the line, and the count. */
+  // A small seeded generator, so the nebulae look the same on every visit.
+  const seeded = (seed) => () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const fade = (hex, alpha) => `rgba(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(', ')}, ${alpha})`;
+  /** Run `draw(seconds)` every frame while `target` is on screen; once, if motion is unwelcome. */
+  function animate(target, draw) {
+    let on = false, id = 0, clock = 0, last = 0;
+    const tick = (now) => { clock += Math.min(0.1, (now - last) / 1000); last = now; draw(clock); id = requestAnimationFrame(tick); };
+    const set = (want) => {
+      if (want === on) return;
+      on = want;
+      cancelAnimationFrame(id);
+      if (on) { last = performance.now(); id = requestAnimationFrame(tick); }
+    };
+    draw(0);
+    if (still) { addEventListener('resize', () => draw(0)); return; }
+    let seen = false;
+    new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; set(seen && !document.hidden); }).observe(target);
+    document.addEventListener('visibilitychange', () => set(seen && !document.hidden));
+  }
+  function fit(canvas) {
+    const dpr = Math.min(devicePixelRatio || 1, 2), w = canvas.clientWidth, h = canvas.clientHeight;
+    if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) { canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); }
+    const g = canvas.getContext('2d');
+    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    g.clearRect(0, 0, w, h);
+    return [g, w, h];
+  }
+
+  /**
+   * Categories as a nebula: every skill is a speck in its category's colour,
+   * gathered around the category's name; the whole field turns slowly.
+   */
+  let nebulaLabels = () => {};
   function categories() {
-    const lines = Object.entries(T.cats).map(([k, label]) => {
+    const box = $('neb'), canvas = $('nebula'), labels = $('catlist'), rand = seeded(7);
+    const gauss = () => Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(6.283 * rand());
+    const ink = cssVar('--ink');
+    const clusters = Object.keys(I18N.zh.cats).map((k) => {
       const inCat = all.filter((e) => e.category === k);
-      if (!inCat.length) return null;
-      const top = inCat.reduce((a, b) => (b.stars > a.stars ? b : a));
-      const pic = face(top, 240);
-      if (pic.tagName === 'SPAN') pic.replaceWith(el('i'));
-      const thumb = pic.tagName === 'IMG' ? pic : el('i');
-      thumb.setAttribute('style', tint(k));
-      const name = el('span', { text: label }), n = el('small', { text: `(${inCat.length})` });
-      return [k, [[thumb, name, n], [name, thumb, n], [name, n, thumb]]];
+      return inCat.length && { k, n: inCat.length, color: cssVar(`--c-${k}`), spread: 0.62 + 0.38 * Math.sqrt(inCat.length / 150),
+        dots: inCat.map((e) => ({ r: Math.min(2.3, Math.abs(gauss())), a: rand() * 6.283, w: (rand() < 0.5 ? -1 : 1) * (0.02 + rand() * 0.05), size: 1.4 + Math.max(0, Math.log10(e.stars) - 3) * 1.9, bright: rand() < 0.22 })) };
     }).filter(Boolean);
-    $('catlist').replaceChildren(...lines.map(([k, orders], i) => el('li', {}, el('button', { type: 'button', class: 'cat', 'data-cat': k }, orders[i % 3]))));
+    let hover = -1;
+    nebulaLabels = () => {
+      labels.replaceChildren(...clusters.map((c, i) => el('button', { type: 'button', class: 'cat', 'data-cat': c.k, 'data-i': i }, T.cats[c.k], el('small', { text: nf.format(c.n) }))));
+      clusters.forEach((c, i) => { c.node = labels.children[i]; });
+    };
+    nebulaLabels();
+    const over = (ev) => { const b = ev.target.closest('.cat'); hover = b ? Number(b.dataset.i) : -1; };
+    labels.addEventListener('pointerover', over);
+    labels.addEventListener('pointerleave', () => { hover = -1; });
+    labels.addEventListener('focusin', over);
+    labels.addEventListener('focusout', () => { hover = -1; });
+    let turn = 0, prev = 0;
+    animate(box, (t) => {
+      const [g, W, H] = fit(canvas), wide = W >= 760, n = clusters.length;
+      if (hover < 0) turn += (t - prev) * (6.283 / 360); // one turn in six minutes; holds still while a name is hovered
+      prev = t;
+      const base = wide ? Math.min(W, H) * 0.15 : W * 0.15;
+      clusters.forEach((c, i) => {
+        let x, y;
+        if (wide) {
+          const ring = i % 2 ? 0.5 : 1, ang = (i / n) * 6.283 + turn - 1.57;
+          x = W / 2 + Math.cos(ang) * Math.min(W * 0.37, 560) * ring;
+          y = H / 2 + Math.sin(ang) * H * 0.3 * ring;
+        } else {
+          x = W * (i % 2 ? 0.66 : 0.34);
+          y = ((i + 0.5) / n) * H;
+        }
+        c.node.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+        const dim = hover >= 0 && hover !== i;
+        c.node.style.opacity = dim ? 0.35 : 1;
+        // the cloud itself: a soft wash of the category's colour behind its specks
+        const reach = base * c.spread * 2.3, cloud = g.createRadialGradient(x, y, 0, x, y, reach);
+        cloud.addColorStop(0, fade(c.color, 1));
+        cloud.addColorStop(0.5, fade(c.color, 0.35));
+        cloud.addColorStop(1, fade(c.color, 0));
+        g.globalAlpha = dim ? 0.12 : hover === i ? 0.75 : 0.5;
+        g.fillStyle = cloud;
+        g.beginPath();
+        g.arc(x, y, reach, 0, 6.283);
+        g.fill();
+        for (const d of c.dots) {
+          const ang = d.a + (still ? 0 : t * d.w), rr = d.r * base * c.spread;
+          g.globalAlpha = (dim ? 0.18 : 1) * (d.bright ? 0.85 : 0.9);
+          g.fillStyle = d.bright ? ink : c.color;
+          g.beginPath();
+          g.arc(x + Math.cos(ang) * rr, y + Math.sin(ang) * rr * 0.82, d.bright ? d.size * 0.55 : d.size, 0, 6.283);
+          g.fill();
+        }
+      });
+      g.globalAlpha = 1;
+    });
   }
 
   function render() {
@@ -259,6 +343,13 @@
     const t = ev.target.closest('[data-q]');
     if (t) { update({ q: t.dataset.q, cat: '' }); toDirectory(); }
   });
+  // Hovering a nav item pulls its shape away from its neighbours.
+  const lift = (ev) => {
+    const links = [...document.querySelectorAll('.meta__row a')], at = links.indexOf(ev.target.closest('a'));
+    const on = ev.type === 'pointerover' || ev.type === 'focusin';
+    links.forEach((l, i) => { l.classList.toggle('on', on && i === at); $('goo').children[i]?.classList.toggle('on', on && i === at); });
+  };
+  for (const type of ['pointerover', 'pointerout', 'focusin', 'focusout']) $('meta').addEventListener(type, lift);
   $('sort').addEventListener('change', (ev) => update({ sort: ev.target.value }));
   $('more').addEventListener('click', () => { shown += PAGE; render(); });
   $('lang').addEventListener('click', () => {
@@ -266,7 +357,7 @@
     T = I18N[lang];
     explicit = true;
     try { localStorage.setItem('skilldex-lang', lang); } catch { /* private mode */ }
-    if (!failed) categories();
+    if (!failed) nebulaLabels();
     render();
   });
   rows.addEventListener('click', (ev) => {
@@ -290,30 +381,76 @@
     input.select();
   });
 
-  /** Hero: the makers of the most starred skills, scattered around the sentence. */
+  /**
+   * Hero: the makers of the most starred skills orbit the sentence like a slow
+   * nebula, inner rings a little faster than outer ones, with dust between.
+   */
   function scatter() {
-    const box = $('scatter'), seen = new Set(), picks = [];
+    const hero = $('hero'), box = $('scatter'), canvas = $('dust'), text = hero.querySelector('.hero__in'), sun = $('find');
+    const seen = new Set(), picks = [], rand = seeded(11);
     for (const e of [...all].sort((a, b) => b.stars - a.stars)) {
       if (!e.avatar || seen.has(e._owner)) continue;
       seen.add(e._owner);
       picks.push(e);
       if (picks.length === SLOTS.length) break;
     }
-    const scale = Math.max(0.55, Math.min(1, innerWidth / 1280));
-    const narrow = innerWidth < 760;
-    box.replaceChildren(...picks.map((e, i) => {
-      const [x, y, s, d, o] = SLOTS[i];
-      if (narrow && (y < 14 || (y > 26 && y < 78))) return null; // keep the header and the sentence clear on small screens
-      return el('button', { type: 'button', class: 'tile', tabindex: '-1', title: e.repo, 'data-q': e.name,
-        style: `--x:${x}%;--y:${y}%;--s:${Math.round(s * scale)}px;--d:${d};--o:${o};--t:${i * 35}ms;${tint(e.category)}` }, face(e, 240));
-    }).filter(Boolean));
-    requestAnimationFrame(() => requestAnimationFrame(() => box.classList.add('in')));
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches || !matchMedia('(pointer: fine)').matches) return;
-    setTimeout(() => box.classList.add('live'), 1800);
-    $('hero').addEventListener('pointermove', (ev) => {
-      const r = box.getBoundingClientRect();
-      box.style.setProperty('--mx', ((ev.clientX - r.left) / r.width - 0.5) * -2);
-      box.style.setProperty('--my', ((ev.clientY - r.top) / r.height - 0.5) * -2);
+    const tiles = picks.map((e, i) => {
+      const [x, y, size, depth, o] = SLOTS[i], dx = (x - 50) / 50, dy = (y - 50) / 50;
+      const r = Math.max(0.7, Math.hypot(dx, dy));
+      const node = el('button', { type: 'button', class: 'tile', tabindex: '-1', title: e.repo, 'data-q': e.name, style: tint(e.category) }, face(e, 240));
+      return { node, r, a: Math.atan2(dy, dx), w: 0.034 / Math.pow(r, 1.5), size, depth, o, born: 0.15 + i * 0.045 };
+    });
+    box.append(...tiles.map((t) => t.node));
+    const ink = cssVar('--ink');
+    const palette = ['--c-dev', '--c-design', '--c-automation', '--c-data', '--c-docs', '--c-writing', '--ink'].map(cssVar);
+    const dust = Array.from({ length: 260 }, (_, i) => {
+      const r = 0.2 + Math.pow(rand(), 0.8) * 1.15; // two loose spiral arms
+      return { r, a: (i % 2) * 3.1416 + r * 2.6 + (rand() - 0.5) * 1.5, w: 0.034 / Math.pow(Math.max(r, 0.35), 1.5), size: 0.6 + rand() * 1.9, color: palette[Math.floor(rand() * palette.length)], o: 0.25 + rand() * 0.5 };
+    });
+    let mx = 0, my = 0;
+    if (!still && matchMedia('(pointer: fine)').matches) {
+      hero.addEventListener('pointermove', (ev) => {
+        const r = hero.getBoundingClientRect();
+        mx = ((ev.clientX - r.left) / r.width - 0.5) * -2;
+        my = ((ev.clientY - r.top) / r.height - 0.5) * -2;
+      });
+    }
+    let px = 0, py = 0;
+    animate(hero, (t) => {
+      const [g, W, H] = fit(canvas), scale = Math.max(0.55, Math.min(1, W / 1280));
+      const hr = hero.getBoundingClientRect(), tr = text.getBoundingClientRect(), sr = sun.getBoundingClientRect();
+      // Everything revolves around the search box, the way planets go round a star.
+      const cx = sr.left - hr.left + sr.width / 2, cy = sr.top - hr.top + sr.height / 2;
+      const box0 = { l: tr.left - hr.left - 24, r: tr.right - hr.left + 24, t: tr.top - hr.top - 20, b: tr.bottom - hr.top + 12 };
+      px += (mx - px) * 0.06; py += (my - py) * 0.06;
+      // How far a point sits outside the sentence and search, 0 (inside) to 1.
+      const clear = (x, y, half) => Math.max(0, Math.min(1, (Math.max(box0.l - x, x - box0.r, box0.t - y, y - box0.b) - half) / 40 + 1));
+      // the orbits themselves, drawn faintly
+      g.strokeStyle = ink;
+      g.lineWidth = 1;
+      for (const r of [0.62, 0.82, 1.04, 1.28]) {
+        g.globalAlpha = 0.07;
+        g.beginPath();
+        g.ellipse(cx + px * 6, cy + py * 6, r * W * 0.5, r * H * 0.5, 0, 0, 6.283);
+        g.stroke();
+      }
+      for (const d of dust) {
+        const ang = d.a + t * d.w, x = cx + Math.cos(ang) * d.r * W * 0.5, y = cy + Math.sin(ang) * d.r * H * 0.5;
+        g.globalAlpha = d.o * (0.25 + 0.75 * clear(x, y, 0));
+        g.fillStyle = d.color;
+        g.beginPath();
+        g.arc(x + px * 6, y + py * 6, d.size, 0, 6.283);
+        g.fill();
+      }
+      g.globalAlpha = 1;
+      for (const tile of tiles) {
+        const ang = tile.a + t * tile.w, s = Math.round(tile.size * scale);
+        const x = cx + Math.cos(ang) * tile.r * W * 0.5, y = cy + Math.sin(ang) * tile.r * H * 0.5;
+        const k = still ? 1 : Math.max(0, Math.min(1, (t - tile.born) / 0.9)), grow = 1 - Math.pow(1 - k, 3); // arrival, once
+        tile.node.style.width = tile.node.style.height = `${s}px`;
+        tile.node.style.opacity = (tile.o * grow * (0.05 + 0.95 * clear(x, y, s * 0.5 + 40))).toFixed(3);
+        tile.node.style.transform = `translate(${(x - s / 2 + px * tile.depth).toFixed(1)}px, ${(y - s / 2 + py * tile.depth).toFixed(1)}px) scale(${(0.6 + 0.4 * grow).toFixed(3)})`;
+      }
     });
   }
 

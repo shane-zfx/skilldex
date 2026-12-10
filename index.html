@@ -1,29 +1,36 @@
 <!doctype html>
-<html lang="zh-CN" data-repo="shane-zfx/skilldex">
+<html lang="zh-CN" translate="no" data-repo="shane-zfx/skilldex">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google" content="notranslate">
 <title>Skilldex：高 star 的 agent skill 索引</title>
 <meta name="description" content="GitHub 上高 star 的 agent skill 索引 / An index of highly starred agent skills on GitHub: one-line summaries, one-click install commands, keyword search, updated weekly.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=6">
+<link rel="stylesheet" href="styles.css?v=7">
 </head>
 <body>
 <header class="top">
   <a class="logo" href="./">Skilldex</a>
   <nav class="nav">
-    <a class="pill" href="#directory" data-i18n="navDirectory">目录</a>
-    <a class="pill" href="#categories" data-i18n="navCategories">分类</a>
-    <a class="pill" id="submit" href="#" rel="noopener" data-i18n="submit">提交 skill</a>
-    <a class="pill" id="repo" href="#" rel="noopener">GitHub</a>
+    <div class="meta" id="meta">
+      <div class="meta__goo" id="goo" aria-hidden="true"></div>
+      <div class="meta__row">
+        <a href="#directory" data-i18n="navDirectory">目录</a>
+        <a href="#categories" data-i18n="navCategories">分类</a>
+        <a id="submit" href="#" rel="noopener" data-i18n="submit">提交 skill</a>
+        <a id="repo" href="#" rel="noopener">GitHub</a>
+      </div>
+    </div>
     <button type="button" class="lang" id="lang" aria-label="Switch to English">EN</button>
   </nav>
+  <svg class="defs" width="0" height="0" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="5"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 </header>
 
 <section class="hero" id="hero">
-  <div class="scatter" id="scatter" aria-hidden="true"></div>
+  <div class="scatter" id="scatter" aria-hidden="true"><canvas id="dust"></canvas></div>
   <div class="hero__in">
     <h1 id="title" data-i18n="heroTitle">好用的 agent skill，一行命令装上。</h1>
     <form class="search search--hero" id="find" role="search">
@@ -38,7 +45,7 @@
 
 <section class="cats" id="categories" aria-labelledby="cats-title">
   <h2 id="cats-title" data-i18n="catsTitle">分类</h2>
-  <ul id="catlist"></ul>
+  <div class="neb" id="neb"><canvas id="nebula" aria-hidden="true"></canvas><div id="catlist"></div></div>
 </section>
 
 <section class="dir" id="directory" aria-labelledby="dir-title">
@@ -86,6 +93,6 @@
   </div>
 </footer>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=6" defer></script>
+<script src="app.js?v=7" defer></script>
 </body>
 </html>
