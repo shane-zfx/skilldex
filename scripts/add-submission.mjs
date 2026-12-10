@@ -9,7 +9,7 @@ import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
   ROOT, DATA, BLOCKLIST, readJson, writeJson, probe, lookup, installsFor, kindFor,
-  stats, today, sortEntries, DESCRIPTIONS, syncSubmissions,
+  stats, today, sortEntries, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
 const CATEGORY = {
@@ -48,7 +48,7 @@ if (subPath && !/^[A-Za-z0-9._\-/ ]+$/.test(subPath) || subPath.includes('..')) 
 
 const description = (fields['简要说明'] || '').replace(/\s+/g, ' ').trim();
 if (!description) await reject('需要填写简要说明。');
-if (description.length > 200) await reject('简要说明请控制在 200 字以内。');
+if (description.length > LIMITS.descriptionChars) await reject(`简要说明请控制在 ${LIMITS.descriptionChars} 字以内。`);
 
 const found = (await lookup([`${match[1]}/${match[2]}`])).get(`${match[1]}/${match[2]}`.toLowerCase());
 if (!found) await reject('找不到这个仓库，请确认它是公开的。');
@@ -75,7 +75,7 @@ if (subPath ? result.skillPaths[0] !== subPath : !(result.marketplace || result.
 
 let install = (fields['安装命令'] || '').trim();
 if (install) {
-  if (install.includes('\n') || install.length > 200) await reject('安装命令须为单行，200 字符以内。');
+  if (install.includes('\n') || install.length > LIMITS.installChars) await reject(`安装命令须为单行，${LIMITS.installChars} 字符以内。`);
   if (!install.toLowerCase().includes(repo.toLowerCase())) await reject(`安装命令里需要包含仓库名 ${repo}。`);
 }
 // The author's own command comes first; the inferred ones follow.
@@ -83,7 +83,7 @@ const installs = installsFor(repo, subPath, result).filter((i) => i.cmd !== inst
 if (install) installs.unshift({ via: /^npx\b/.test(install) ? 'npx' : /^\/plugin\b/.test(install) ? 'claude' : 'author', cmd: install });
 
 const kind = subPath ? 'skill' : kindFor(found, result);
-const name = (fields['名称'] || '').replace(/\s+/g, ' ').trim().slice(0, 60)
+const name = (fields['名称'] || '').replace(/\s+/g, ' ').trim().slice(0, LIMITS.nameChars)
   || (subPath ? subPath.split('/').pop() : found.name);
 const skillPath = subPath || (kind === 'skill' ? result.skillPaths[0] : '');
 const verifiedAuthor = author.toLowerCase() === found.owner.login.toLowerCase();

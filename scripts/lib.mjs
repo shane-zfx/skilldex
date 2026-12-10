@@ -8,6 +8,29 @@ import path from 'node:path';
 
 const run = promisify(execFile);
 
+// Limits and timings shared by the maintenance scripts.
+export const LIMITS = {
+  searchPageSize: 100,        // results per search page (GitHub's maximum)
+  searchMaxPages: 10,         // GitHub serves at most 1000 results per query
+  lookupBatch: 5,             // repositories per by-name lookup
+  lookupPageSize: 10,
+  pool: 6,                    // repositories read at once
+  packSkills: 60,             // inner skills listed per pack
+  descriptionChars: 200,      // a submitted description
+  installChars: 200,          // a submitted install command
+  nameChars: 60,              // a submitted name
+  zhChars: 300,               // a translated description
+  enChars: 400,
+  logUrlChars: 80,
+};
+export const TIMING = {
+  gitCloneMs: 120000,         // give up on reading a repository after this long
+  rateLimitMinMs: 5000,       // shortest and longest wait when GitHub says slow down
+  rateLimitMaxMs: 65000,
+};
+const GIT_OUTPUT_BYTES = 256 * 1024 * 1024;
+const STATUS = { unauthorized: 401, forbidden: 403, tooMany: 429, unprocessable: 422 };
+
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DATA = path.join(ROOT, 'data', 'skills.json');
 export const BLOCKLIST = path.join(ROOT, 'data', 'blocklist.json');
@@ -72,15 +95,15 @@ export async function gh(url, { retries = 3 } = {}) {
     };
     if (tokenOk) headers.Authorization = `Bearer ${TOKEN}`;
     const res = await fetch(full, { headers });
-    if (res.status === 401 && tokenOk) {
+    if (res.status === STATUS.unauthorized && tokenOk) {
       tokenOk = false; // bad token: anonymous access still works for public data
       continue;
     }
-    if ((res.status === 403 || res.status === 429) && attempt < retries) {
+    if ((res.status === STATUS.forbidden || res.status === STATUS.tooMany) && attempt < retries) {
       const reset = Number(res.headers.get('x-ratelimit-reset')) * 1000;
       const retryAfter = Number(res.headers.get('retry-after')) * 1000;
-      const wait = Math.min(Math.max(retryAfter || reset - Date.now() || 0, 5000), 65000);
-      console.error(`  rate limited on ${full.slice(0, 80)}; waiting ${Math.round(wait / 1000)}s`);
+      const wait = Math.min(Math.max(retryAfter || reset - Date.now() || 0, TIMING.rateLimitMinMs), TIMING.rateLimitMaxMs);
+      console.error(`  rate limited on ${full.slice(0, LIMITS.logUrlChars)}; waiting ${Math.round(wait / 1000)}s`);
       await sleep(wait);
       continue;
     }
@@ -102,9 +125,9 @@ async function listFiles(repo) {
   try {
     const env = { ...process.env, GIT_TERMINAL_PROMPT: '0' };
     await run('git', ['clone', '--quiet', '--depth', '1', '--filter=blob:none', '--no-checkout',
-      `https://github.com/${repo}.git`, dir], { env, timeout: 120000 });
+      `https://github.com/${repo}.git`, dir], { env, timeout: TIMING.gitCloneMs });
     const { stdout } = await run('git', ['-C', dir, '-c', 'core.quotePath=false', 'ls-tree', '-r', '--name-only', 'HEAD'],
-      { env, maxBuffer: 256 * 1024 * 1024 });
+      { env, maxBuffer: GIT_OUTPUT_BYTES });
     return stdout.split('\n').filter(Boolean);
   } finally {
     await rm(dir, { recursive: true, force: true });
@@ -134,13 +157,13 @@ export async function probe(repo, subPath = '') {
 /** Fetch repository records by name through the search API, five at a time. */
 export async function lookup(repos) {
   const out = new Map();
-  for (let i = 0; i < repos.length; i += 5) {
-    const q = repos.slice(i, i + 5).map((r) => `repo:${r}`).join(' ') + ' fork:true';
+  for (let i = 0; i < repos.length; i += LIMITS.lookupBatch) {
+    const q = repos.slice(i, i + LIMITS.lookupBatch).map((r) => `repo:${r}`).join(' ') + ' fork:true';
     try {
-      const res = await gh(`/search/repositories?q=${encodeURIComponent(q)}&per_page=10`);
+      const res = await gh(`/search/repositories?q=${encodeURIComponent(q)}&per_page=${LIMITS.lookupPageSize}`);
       for (const item of res.items) out.set(item.full_name.toLowerCase(), item);
     } catch (err) {
-      if (err.status !== 422) throw err; // 422: none of these repositories is visible any more
+      if (err.status !== STATUS.unprocessable) throw err; // none of these repositories is visible any more
     }
   }
   return out;

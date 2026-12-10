@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=14">
+<link rel="stylesheet" href="styles.css?v=15">
 </head>
 <body>
 <header class="top">
@@ -18,26 +18,26 @@
     <div class="meta" id="meta">
       <div class="meta__goo" id="goo" aria-hidden="true"></div>
       <div class="meta__row">
-        <a href="#directory" data-i18n="navDirectory">目录</a>
-        <a href="#categories" data-i18n="navCategories">分类</a>
-        <a id="submit" href="#" rel="noopener" data-i18n="submit">提交 skill</a>
-        <a id="repo" href="#" rel="noopener">GitHub</a>
+        <a class="label" href="#directory" data-i18n="navDirectory">目录</a>
+        <a class="label" href="#categories" data-i18n="navCategories">分类</a>
+        <a class="label" id="submit" href="#" rel="noopener" data-i18n="submit">提交 skill</a>
+        <a class="label" id="repo" href="#" rel="noopener">GitHub</a>
       </div>
     </div>
-    <button type="button" class="lang" id="lang" aria-label="Switch to English">EN</button>
+    <button type="button" class="lang label" id="lang" aria-label="Switch to English">EN</button>
   </nav>
-  <svg class="defs" width="0" height="0" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 </header>
 
 <section class="hero" id="hero">
   <div class="scatter" id="scatter" aria-hidden="true"><canvas id="dust"></canvas></div>
   <div class="hero__in">
-    <h1 id="title" data-i18n="heroTitle">好用的 agent skill，一行命令装上。</h1>
+    <h1 id="title" data-i18n="heroTitle">你的 agent，
+还差一个 skill。</h1>
     <form class="search search--hero" id="find" role="search">
-      <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6.2"/><path d="m13.8 13.8 4 4"/></svg>
+      <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6.2"/><path d="m13.8 13.8 4 4"/></svg>
       <label class="visually-hidden" for="q" data-i18n="searchLabel">关键词搜索</label>
       <input id="q" type="search" autocomplete="off" spellcheck="false" placeholder="搜索 skill">
-      <button type="submit" class="go" data-i18n="heroGo">查看</button>
+      <button type="submit" class="go label" data-i18n="heroGo">查看</button>
     </form>
     <p class="hero__hint" id="hint" role="status" aria-live="polite"></p>
   </div>
@@ -53,7 +53,7 @@
   <div class="tools" id="tools">
     <div class="tools__in">
       <form class="search" id="find2" role="search">
-        <svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6.2"/><path d="m13.8 13.8 4 4"/></svg>
+        <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="9" cy="9" r="6.2"/><path d="m13.8 13.8 4 4"/></svg>
         <label class="visually-hidden" for="q2" data-i18n="searchLabel">关键词搜索</label>
         <input id="q2" type="search" autocomplete="off" spellcheck="false" placeholder="搜索 skill">
         <button type="button" class="clear" id="clear" hidden data-i18n="clear">清除</button>
@@ -69,7 +69,7 @@
   <div class="wrap">
     <p class="count" id="count" role="status" aria-live="polite"></p>
     <ol class="rows" id="rows"></ol>
-    <button class="pill more" id="more" type="button" hidden data-i18n="more">再显示 60 个</button>
+    <button class="pill label more" id="more" type="button" hidden></button>
     <noscript><p class="none">这个索引需要 JavaScript。This index needs JavaScript. <a href="data/skills.json">data/skills.json</a></p></noscript>
   </div>
 </section>
@@ -92,8 +92,9 @@
     <p class="foot__note" id="updated"></p>
   </div>
 </footer>
-<button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+<button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
+<svg class="visually-hidden" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=13" defer></script>
+<script src="app.js?v=14" defer></script>
 </body>
 </html>

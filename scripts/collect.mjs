@@ -10,7 +10,7 @@
 import path from 'node:path';
 import {
   ROOT, DATA, BLOCKLIST, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
-  categoryFor, stats, today, sortEntries, pool, DESCRIPTIONS, syncSubmissions,
+  categoryFor, stats, today, sortEntries, pool, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
 const dryRun = process.argv.includes('--dry-run');
@@ -28,10 +28,10 @@ for (const e of entries) {
 const found = new Map();
 for (const query of config.queries) {
   const q = `${query} stars:>=${config.minStars} fork:false archived:false`;
-  for (let page = 1; page <= 10; page++) {
-    const res = await gh(`/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=100&page=${page}`);
+  for (let page = 1; page <= LIMITS.searchMaxPages; page++) {
+    const res = await gh(`/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=${LIMITS.searchPageSize}&page=${page}`);
     for (const item of res.items) found.set(item.full_name.toLowerCase(), item);
-    if (res.items.length < 100) break;
+    if (res.items.length < LIMITS.searchPageSize) break;
   }
   console.error(`search "${query}": ${found.size} repositories so far`);
 }
@@ -80,7 +80,7 @@ const candidates = [...found.values()].filter(
 const added = [];
 const skipped = [];
 const unreadable = [];
-await pool(candidates, 6, async (item) => {
+await pool(candidates, LIMITS.pool, async (item) => {
   const repo = item.full_name;
   const result = await probe(repo);
   if (!result) {
@@ -122,15 +122,14 @@ const next = sortEntries([...entries, ...added]);
 // 4. For skill packs, list the skills inside so each can be installed on its
 // own. A pack is only read again when it has been pushed to since last time.
 const PACKS = path.join(ROOT, 'data', 'packs.json');
-const PACK_LIMIT = 60;
 const packs = await readJson(PACKS, {});
 const stale = next.filter((e) => e.kind === 'collection' && !e.path && packs[e.repo]?.pushedAt !== e.pushedAt);
-await pool(stale, 6, async (e) => {
+await pool(stale, LIMITS.pool, async (e) => {
   const result = await probe(e.repo);
   if (!result) return;
   const inner = result.skillPaths.filter(Boolean)
     .sort((x, y) => x.split('/').length - y.split('/').length || x.localeCompare(y));
-  packs[e.repo] = { pushedAt: e.pushedAt, total: inner.length, skills: inner.slice(0, PACK_LIMIT) };
+  packs[e.repo] = { pushedAt: e.pushedAt, total: inner.length, skills: inner.slice(0, LIMITS.packSkills) };
   if (result.skillPaths.length) e.skillCount = result.skillPaths.length;
 });
 const listed = new Set(next.filter((e) => e.kind === 'collection').map((e) => e.repo));

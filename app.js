@@ -1,13 +1,64 @@
-// Skilldex: loads data/skills.json and renders the index, in Chinese or English.
+// Skilldex: loads the data files and renders the index, in Chinese or English.
 (() => {
-  const PAGE = 60;
+  // ---- constants: every size, limit and duration used below is named here ----
+  const PAGE_SIZE = 60;                 // rows added per "show more"
+  const SEARCH_DEBOUNCE_MS = 100;       // wait after the last keystroke before filtering
+  const COPIED_LABEL_MS = 1600;         // how long a button reads "copied"
+  const TOAST_MS = 2200;                // how long the copy toast stays
+  const FETCH_TIMEOUT_MS = 15000;       // give up on a data file after this long
+  const IDLE_TIMEOUT_MS = 2000;         // latest start for work deferred until the page is idle
+  const FRAME_MS = 1000 / 30;           // the slow animations run at 30 frames a second
+  const MAX_FRAME_GAP_S = 0.1;          // a stalled tab resumes without a jump
+  const MAX_PIXEL_RATIO = 2;            // canvases never render above 2x
+  const AVATAR_PX = { row: 144, tile: 240 };
+  const HIT_PREVIEW = 6;                // matching inner skills named under a pack
+  const NARROW_HERO_PX = 700;           // below this the hero shows every other avatar
+  const WIDE_NEBULA_PX = 760;           // above this the category nebula turns as a ring
+  const TOP_BUTTON_AFTER = 0.9;         // show "back to top" once this share of the hero is gone
+  const DEFAULT_SORT = 'stars';
+  const LANG_KEY = 'skilldex-lang';
+  const FILES = { skills: 'data/skills.json', config: 'config.json', words: 'data/descriptions.json', meta: 'data/meta.json', packs: 'data/packs.json' };
+  const TAU = Math.PI * 2;
+
+  // The hero: avatars orbit the search box on tilted circles.
+  const ORBIT = {
+    speed: 0.034,            // radians a second at radius 1; inner rings go faster (Kepler-ish)
+    minRadius: 0.7,          // keeps the innermost avatars clear of the sentence
+    tilt: 0.37,              // vertical radius as a share of the hero's height
+    rings: [0.62, 0.82, 1.04, 1.28],
+    ringAlpha: { far: 0.05, near: 0.1 },
+    dust: 260, dustSeed: 11, dustAlphaFar: 0.4, dustSizeFar: 0.5, dustSizeGain: 0.8,
+    sizeFar: 0.55,           // an avatar's scale at the far point (1 at the nearest)
+    alphaFar: 0.34,          // and its opacity there
+    alphaFullAt: 0.75,       // nearness at which it is fully opaque
+    blurFar: 1.6, blurGoneAt: 0.6, blurStep: 0.4,
+    behindText: 0.5,         // dimming where an avatar passes behind the sentence
+    textPad: { x: 24, top: 20, bottom: 12 }, clearPx: 40,
+    arrival: 0.9, arrivalDelay: 0.15, arrivalStagger: 0.045, arrivalFrom: 0.6,
+    minScale: 0.55, fullWidthPx: 1280,
+    clickableFrom: 0.15,
+    // x%, y%, size in px: where each avatar starts and how big it is up close
+    slots: [[6, 24, 112], [14, 60, 103], [26, 31, 93], [35, 25, 82], [46, 21, 82], [58, 15, 87], [63, 28, 82], [79, 36, 98], [84, 82, 106], [73, 72, 82], [58, 88, 89],
+      [50, 80, 82], [33, 90, 95], [41, 81, 82], [62, 77, 82], [44, 3, 100], [66, 5, 104], [93, 56, 92], [21, 84, 82], [3, 90, 89], [94, 25, 82], [19, 12, 82]],
+  };
+  // The categories: one cloud of specks per category, the whole field turning.
+  const NEBULA = {
+    seed: 7, turnSeconds: 360,
+    ringX: 0.37, ringXMaxPx: 560, ringY: 0.3, innerRing: 0.5,
+    narrowX: [0.34, 0.66],
+    spreadWide: 0.15, spreadNarrow: 0.15, spreadMin: 0.62, spreadGain: 0.38, spreadFull: 150, squash: 0.82,
+    cloudReach: 2.3, cloudAlpha: { idle: 0.5, hover: 0.75, dim: 0.12 }, cloudMid: 0.35,
+    dotMin: 1.4, dotGain: 1.9, dotMaxRadius: 2.3, dotSpin: [0.02, 0.07], brightShare: 0.22, brightSize: 0.55,
+    dotAlpha: { colour: 0.9, ink: 0.85, dim: 0.18 }, labelDim: 0.35,
+  };
+
   const I18N = {
     zh: {
       htmlLang: 'zh-CN', title: 'Skilldex：高 star 的 agent skill 索引', switchTo: 'EN', switchLabel: 'Switch to English',
-      heroTitle: '好用的 agent skill，一行命令装上。', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
+      heroTitle: '你的 agent，\n还差一个 skill。', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
       heroIdle: (n, min, d) => `收录 ${n} 个，全部 ★ ${min} 以上，最近更新 ${d}`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
       navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
-      searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: '再显示 60 个',
+      searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: (n) => `再显示 ${n} 个`,
       all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
       copy: '复制', copied: '已复制', toast: '已复制到剪贴板', copyAria: (name, cmd) => `复制 ${name} 的安装命令：${cmd}`,
       showSkills: (n) => `展开 ${n} 个 skill`, hideSkills: (n) => `收起 ${n} 个 skill`, moreWays: '其他安装方式', lessWays: '收起其他方式', includes: '包含',
@@ -25,10 +76,10 @@
     },
     en: {
       htmlLang: 'en', title: 'Skilldex: an index of highly starred agent skills', switchTo: '中文', switchLabel: '切换到中文',
-      heroTitle: 'Agent skills worth installing, one command away.', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
+      heroTitle: 'Your agent is\none skill away.', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
       heroIdle: (n, min, d) => `${n} skills, all with ★ ${min} or more, last updated ${d}`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
       navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
-      searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: 'Show 60 more',
+      searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: (n) => `Show ${n} more`,
       all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
       copy: 'Copy', copied: 'Copied', toast: 'Copied to clipboard', copyAria: (name, cmd) => `Copy the install command for ${name}: ${cmd}`,
       showSkills: (n) => `Show ${n} skills`, hideSkills: (n) => `Hide ${n} skills`, moreWays: 'Other ways to install', lessWays: 'Hide other ways', includes: 'Includes',
@@ -45,35 +96,17 @@
       viaName: { npx: 'npx', claude: 'Claude Code', git: 'git', author: 'Author' },
     },
   };
-  // Where the hero tiles sit: x%, y%, size px, parallax depth, opacity. Big and
-  // sharp at the edges, small and faint toward the middle.
-  const SLOTS = [
-    [6, 24, 118, 26, 1], [14, 60, 96, 34, 1], [26, 31, 72, 18, 0.9], [35, 25, 56, 14, 0.8], [46, 21, 44, 10, 0.55], [58, 15, 58, 16, 0.9],
-    [63, 28, 40, 8, 0.5], [79, 36, 84, 22, 0.9], [84, 82, 104, 30, 1], [73, 72, 48, 12, 0.7], [58, 88, 64, 18, 0.9], [50, 80, 34, 8, 0.6],
-    [33, 90, 78, 22, 1], [41, 81, 36, 8, 0.5], [62, 77, 30, 6, 0.45], [44, 3, 90, 20, 1], [66, 5, 100, 24, 1], [93, 56, 70, 18, 0.9],
-    [21, 84, 54, 14, 0.8], [3, 90, 64, 16, 0.9], [94, 25, 48, 12, 0.7], [19, 12, 40, 10, 0.6],
-  ];
+  // ---- small helpers ----
   const $ = (id) => document.getElementById(id);
   const nf = new Intl.NumberFormat('en-US');
-  const rows = $('rows'), inputs = [$('q'), $('q2')];
-  let all = [], shown = PAGE, failed = false, minStars = 0, updatedAt = '';
-  const openPacks = new Set(), openWays = new Set(); // rows the reader has expanded
-
-  const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
-  const repo = host.endsWith('.github.io') && first ? `${host.split('.')[0]}/${first}` : document.documentElement.dataset.repo;
-  for (const id of ['repo', 'repo2']) $(id).href = `https://github.com/${repo}`;
-  for (const id of ['submit', 'submit2']) $(id).href = `https://github.com/${repo}/issues/new?template=submit-skill.yml`;
-
-  // Search, category, sort and language live in the URL so a view can be shared.
-  const params = new URLSearchParams(location.search);
-  const state = { q: params.get('q') || '', cat: params.get('cat') || '', sort: params.get('sort') || 'stars' };
-  const stored = (() => { try { return localStorage.getItem('skilldex-lang'); } catch { return null; } })();
-  const auto = /^zh\b/i.test(navigator.language || '') ? 'zh' : 'en';
-  let lang = [params.get('lang'), stored, auto].find((l) => l === 'zh' || l === 'en');
-  let explicit = Boolean(params.get('lang'));
-  let T = I18N[lang];
-  $('sort').value = state.sort;
-  if (!$('sort').value) $('sort').value = state.sort = 'stars';
+  const clamp01 = (v) => Math.max(0, Math.min(1, v));
+  const ease = (v, from, to) => { const k = clamp01((v - from) / (to - from)); return k * k * (3 - 2 * k); };
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+  const fade = (hex, alpha) => `rgba(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(', ')}, ${alpha})`;
+  // A small seeded generator, so the animations look the same on every visit.
+  const seeded = (seed) => () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  const whenIdle = (work) => (window.requestIdleCallback ? requestIdleCallback(work, { timeout: IDLE_TIMEOUT_MS }) : setTimeout(work, 0));
 
   function el(tag, attrs = {}, ...kids) {
     const n = document.createElement(tag);
@@ -85,42 +118,106 @@
     return n;
   }
 
+  async function getJson(url, fallback) {
+    const stop = new AbortController(), timer = setTimeout(() => stop.abort(), FETCH_TIMEOUT_MS);
+    try {
+      const res = await fetch(url, { cache: 'no-cache', signal: stop.signal });
+      if (!res.ok) throw new Error(`${url}: ${res.status}`);
+      return await res.json();
+    } catch (err) {
+      if (fallback === undefined) throw err;
+      return fallback;
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  /** Run `draw(seconds)` about 30 times a second while `target` is on screen; once, if motion is unwelcome. */
+  function animate(target, draw) {
+    let on = false, id = 0, clock = 0, last = 0, due = 0;
+    const tick = (now) => {
+      id = requestAnimationFrame(tick);
+      if (now < due) return;
+      due = now + FRAME_MS - 1;
+      clock += Math.min(MAX_FRAME_GAP_S, (now - last) / 1000);
+      last = now;
+      draw(clock);
+    };
+    const set = (want) => {
+      if (want === on) return;
+      on = want;
+      cancelAnimationFrame(id);
+      if (on) { last = performance.now(); due = 0; id = requestAnimationFrame(tick); }
+    };
+    draw(0);
+    if (still) return;
+    let seen = false;
+    new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; set(seen && !document.hidden); }).observe(target);
+    document.addEventListener('visibilitychange', () => set(seen && !document.hidden));
+  }
+
+  /** A canvas kept at the size of its box; `onResize` runs whenever that size changes. */
+  function surface(canvas, onResize) {
+    const g = canvas.getContext('2d'), size = { w: 0, h: 0, dpr: 1 };
+    const measure = () => {
+      size.dpr = Math.min(devicePixelRatio || 1, MAX_PIXEL_RATIO);
+      size.w = canvas.clientWidth;
+      size.h = canvas.clientHeight;
+      canvas.width = Math.round(size.w * size.dpr);
+      canvas.height = Math.round(size.h * size.dpr);
+      onResize(size);
+    };
+    new ResizeObserver(measure).observe(canvas);
+    measure();
+    return { g, size, clear() { g.setTransform(size.dpr, 0, 0, size.dpr, 0, 0); g.clearRect(0, 0, size.w, size.h); } };
+  }
+
+  // ---- state ----
+  const rows = $('rows'), inputs = [$('q'), $('q2')];
+  let all = [], failed = false, minStars = 0, updatedAt = '';
+  let view = { list: [], words: [], mark: null, shown: 0 };          // what is on screen now
+  const openPacks = new Set(), openWays = new Set();                  // rows the reader has expanded
+
+  const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
+  const repo = host.endsWith('.github.io') && first ? `${host.split('.')[0]}/${first}` : document.documentElement.dataset.repo;
+  for (const id of ['repo', 'repo2']) $(id).href = `https://github.com/${repo}`;
+  for (const id of ['submit', 'submit2']) $(id).href = `https://github.com/${repo}/issues/new?template=submit-skill.yml`;
+
+  // Search, category, sort and language live in the URL so a view can be shared.
+  const params = new URLSearchParams(location.search);
+  const state = { q: params.get('q') || '', cat: params.get('cat') || '', sort: params.get('sort') || DEFAULT_SORT };
+  const stored = (() => { try { return localStorage.getItem(LANG_KEY); } catch { return null; } })();
+  const auto = /^zh\b/i.test(navigator.language || '') ? 'zh' : 'en';
+  let lang = [params.get('lang'), stored, auto].find((l) => l in I18N);
+  let explicit = Boolean(params.get('lang'));
+  let T = I18N[lang];
+  $('sort').value = state.sort;
+  if (!$('sort').value) $('sort').value = state.sort = DEFAULT_SORT;
+  const ORDER = {
+    stars: (a, b) => b.stars - a.stars,
+    active: (a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || ''),
+    new: (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || b.stars - a.stars,
+  };
+
+  // ---- rendering ----
   /** The owner's avatar, or their initial on the category colour if it fails to load. */
   function face(e, px) {
     const letter = el('span', { text: e._owner[0].toUpperCase() });
     if (!e.avatar) return letter;
-    const img = el('img', { src: `${e.avatar}${e.avatar.includes('?') ? '&' : '?'}s=${px}`, alt: '', loading: 'lazy', decoding: 'async', width: px, height: px });
+    const img = el('img', { src: `${e.avatar}${e.avatar.includes('?') ? '&' : '?'}s=${px}`, alt: '', loading: 'lazy', decoding: 'async', fetchpriority: 'low', width: px, height: px });
     img.addEventListener('error', () => img.replaceWith(letter), { once: true });
     return img;
   }
-
-  const terms = () => state.q.toLowerCase().split(/\s+/).filter(Boolean);
-  // Each language shows its own description first and falls back to the other.
-  const desc = (e) => (lang === 'zh' ? e._zh || e.description : e._en || e.description) || T.noDesc;
+  const desc = (e) => (lang === 'zh' ? e._zh : e._en) || e.description || T.noDesc;
   const tint = (cat) => `--bg:var(--c-${cat in T.cats ? cat : 'other'})`;
-
-  /** Text with the search terms wrapped in <mark>. */
-  function lit(text, words) {
-    if (!words.length) return [text];
-    const re = new RegExp(`(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'ig');
-    return text.split(re).map((part, i) => (i % 2 ? el('mark', { text: part }) : part));
-  }
-
-  function search(ignoreCat) {
-    const words = terms();
-    const list = all.filter((e) => (ignoreCat || !state.cat || e.category === state.cat) && words.every((w) => e._text.includes(w)));
-    // Strictly by the chosen order (stars, high to low, by default), with or without a query.
-    return list.sort({
-      stars: (a, b) => b.stars - a.stars,
-      active: (a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || ''),
-      new: (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || b.stars - a.stars,
-    }[state.sort]);
-  }
+  /** Text with the current search terms wrapped in <mark>. */
+  const lit = (text) => (view.mark ? text.split(view.mark).map((part, i) => (i % 2 ? el('mark', { text: part }) : part)) : text);
 
   const command = (e, c, label) => el('button', { type: 'button', class: 'cmd', 'data-copy': c.cmd, title: `${T.via[c.via] ? T.via[c.via] + ': ' : ''}${c.cmd}`, 'aria-label': T.copyAria(e.name, c.cmd) },
-    label && T.viaName[c.via] && el('i', { text: T.viaName[c.via] }), el('code', { text: c.cmd }), el('span', { text: T.copy }));
+    label && T.viaName[c.via] && el('i', { text: T.viaName[c.via] }), el('code', { text: c.cmd }), el('span', { class: 'chipbtn label', text: T.copy }));
 
-  function row(e, i, words) {
+  function row(e, i) {
+    const { words } = view;
     // npx is the one command shown by default; the rest sit behind a toggle.
     const main = e._installs.find((c) => c.via === 'npx') || e._installs[0];
     const rest = e._installs.filter((c) => c !== main);
@@ -129,24 +226,24 @@
       ? [command(e, main, waysOpen),
         waysOpen && rest.map((c) => command(e, c, true)),
         rest.length > 0 && el('button', { type: 'button', class: 'link', 'data-ways': e.id, 'aria-expanded': String(waysOpen), text: waysOpen ? T.lessWays : T.moreWays })]
-      : el('a', { class: 'cmd cmd--link', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: T.listOnly }), el('span', { text: T.open }));
+      : el('a', { class: 'cmd cmd--link', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: T.listOnly }), el('span', { class: 'chipbtn label', text: T.open }));
     const inner = e._skills || [];
-    const hits = words.length ? inner.filter((sk) => words.some((w) => sk.name.toLowerCase().includes(w))) : [];
+    const hits = words.length ? inner.filter((sk) => words.some((w) => sk.lower.includes(w))) : [];
     const pack = packOpen && inner.length > 0 && el('div', { class: 'pack' },
-      el('p', { class: 'pack__note', text: T.packNote }),
+      el('p', { text: T.packNote }),
       el('ul', {}, [...hits, ...inner.filter((sk) => !hits.includes(sk))].map((sk) => {
         const cmd = `npx skills add ${e.repo} --skill ${sk.name}`;
         return el('li', { class: 'sk' },
-          el('a', { href: `https://github.com/${e.repo}/tree/HEAD/${sk.path}`, target: '_blank', rel: 'noopener' }, lit(sk.name, words)),
-          el('button', { type: 'button', 'data-copy': cmd, title: cmd, 'aria-label': T.copyAria(sk.name, cmd) }, el('span', { text: T.copy })));
+          el('a', { href: `https://github.com/${e.repo}/tree/HEAD/${sk.path}`, target: '_blank', rel: 'noopener' }, lit(sk.name)),
+          el('button', { type: 'button', 'data-copy': cmd, title: cmd, 'aria-label': T.copyAria(sk.name, cmd) }, el('span', { class: 'chipbtn label', text: T.copy })));
       })),
-      e._packTotal > inner.length && el('p', { class: 'pack__more' }, el('a', { href: e.url, target: '_blank', rel: 'noopener', text: T.andMore(nf.format(e._packTotal - inner.length)) })));
-    return el('li', { class: 'row' },
-      el('div', { class: 'av', style: tint(e.category) }, face(e, 144)),
+      e._packTotal > inner.length && el('p', {}, el('a', { href: e.url, target: '_blank', rel: 'noopener', text: T.andMore(nf.format(e._packTotal - inner.length)) })));
+    return el('li', { class: 'row', 'data-id': e.id },
+      el('div', { class: 'av', style: tint(e.category) }, face(e, AVATAR_PX.row)),
       el('div', {},
-        el('h3', { class: 'n' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, lit(e.name, words)), el('span', { class: 'o' }, lit(e._owner, words))),
-        el('p', { class: 'd' }, lit(desc(e), words)),
-        hits.length > 0 && el('p', { class: 'inc' }, `${T.includes} `, hits.slice(0, 6).map((sk, k) => [k ? ', ' : '', lit(sk.name, words)])),
+        el('h3', { class: 'n' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, lit(e.name)), el('span', { class: 'o' }, lit(e._owner))),
+        el('p', { class: 'd' }, lit(desc(e))),
+        hits.length > 0 && el('p', { class: 'inc' }, `${T.includes} `, hits.slice(0, HIT_PREVIEW).map((sk, k) => [k ? ', ' : '', lit(sk.name)])),
         el('ul', { class: 'm' }, el('li', { class: 'tag', style: tint(e.category), text: T.cats[e.category] || e.category }), el('li', { text: T.kinds[e.kind] || e.kind }),
           inner.length > 0
             ? el('li', {}, el('button', { type: 'button', class: 'link', 'data-pack': e.id, 'aria-expanded': String(packOpen), text: (packOpen ? T.hideSkills : T.showSkills)(nf.format(e._packTotal)) }))
@@ -157,11 +254,13 @@
       pack);
   }
 
+  /** Everything that only changes with the language. */
   function chrome() {
     document.documentElement.lang = T.htmlLang;
     document.title = T.title;
     for (const n of document.querySelectorAll('[data-i18n]')) n.textContent = T[n.dataset.i18n];
     for (const i of inputs) i.placeholder = T.placeholder;
+    $('more').textContent = T.more(PAGE_SIZE);
     $('lang').textContent = T.switchTo;
     $('lang').setAttribute('aria-label', T.switchLabel);
     $('rules').textContent = T.rules(nf.format(minStars));
@@ -169,140 +268,57 @@
     $('totop').setAttribute('aria-label', T.toTop);
     $('totop').title = T.toTop;
     // The nav's white shapes live in a separate, filtered layer so they can melt into each other.
-    const links = [...document.querySelectorAll('.meta__row a')];
-    $('goo').replaceChildren(...links.map((l) => el('span', { text: l.textContent })));
+    $('goo').replaceChildren(...[...document.querySelectorAll('.meta__row a')].map((l) => el('span', { class: 'label', text: l.textContent })));
   }
 
-  function showError() {
-    rows.replaceChildren(el('li', { class: 'none' }, el('strong', { text: T.errorTitle }),
-      el('span', {}, T.errorA, el('a', { href: '', text: T.errorRetry }), T.errorB)));
-  }
+  const notice = (title, ...body) => rows.replaceChildren(el('li', { class: 'none' }, el('strong', { text: title }), el('span', {}, body)));
+  const showError = () => notice(T.errorTitle, T.errorA, el('a', { href: '', text: T.errorRetry }), T.errorB);
 
-  // A small seeded generator, so the nebulae look the same on every visit.
-  const seeded = (seed) => () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
-  const fade = (hex, alpha) => `rgba(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(', ')}, ${alpha})`;
-  /** Run `draw(seconds)` every frame while `target` is on screen; once, if motion is unwelcome. */
-  function animate(target, draw) {
-    let on = false, id = 0, clock = 0, last = 0;
-    const tick = (now) => { clock += Math.min(0.1, (now - last) / 1000); last = now; draw(clock); id = requestAnimationFrame(tick); };
-    const set = (want) => {
-      if (want === on) return;
-      on = want;
-      cancelAnimationFrame(id);
-      if (on) { last = performance.now(); id = requestAnimationFrame(tick); }
-    };
-    draw(0);
-    if (still) { addEventListener('resize', () => draw(0)); return; }
-    let seen = false;
-    new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; set(seen && !document.hidden); }).observe(target);
-    document.addEventListener('visibilitychange', () => set(seen && !document.hidden));
-  }
-  function fit(canvas) {
-    const dpr = Math.min(devicePixelRatio || 1, 2), w = canvas.clientWidth, h = canvas.clientHeight;
-    if (canvas.width !== Math.round(w * dpr) || canvas.height !== Math.round(h * dpr)) { canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr); }
-    const g = canvas.getContext('2d');
-    g.setTransform(dpr, 0, 0, dpr, 0, 0);
-    g.clearRect(0, 0, w, h);
-    return [g, w, h];
-  }
-
-  /**
-   * Categories as a nebula: every skill is a speck in its category's colour,
-   * gathered around the category's name; the whole field turns slowly.
-   */
-  let nebulaLabels = () => {};
-  function categories() {
-    const box = $('neb'), canvas = $('nebula'), labels = $('catlist'), rand = seeded(7);
-    const gauss = () => Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(6.283 * rand());
-    const ink = cssVar('--ink');
-    const clusters = Object.keys(I18N.zh.cats).map((k) => {
-      const inCat = all.filter((e) => e.category === k);
-      return inCat.length && { k, n: inCat.length, color: cssVar(`--c-${k}`), spread: 0.62 + 0.38 * Math.sqrt(inCat.length / 150),
-        dots: inCat.map((e) => ({ r: Math.min(2.3, Math.abs(gauss())), a: rand() * 6.283, w: (rand() < 0.5 ? -1 : 1) * (0.02 + rand() * 0.05), size: 1.4 + Math.max(0, Math.log10(e.stars) - 3) * 1.9, bright: rand() < 0.22 })) };
-    }).filter(Boolean);
-    let hover = -1;
-    nebulaLabels = () => {
-      labels.replaceChildren(...clusters.map((c, i) => el('button', { type: 'button', class: 'cat', 'data-cat': c.k, 'data-i': i }, T.cats[c.k], el('small', { text: nf.format(c.n) }))));
-      clusters.forEach((c, i) => { c.node = labels.children[i]; });
-    };
-    nebulaLabels();
-    const over = (ev) => { const b = ev.target.closest('.cat'); hover = b ? Number(b.dataset.i) : -1; };
-    labels.addEventListener('pointerover', over);
-    labels.addEventListener('pointerleave', () => { hover = -1; });
-    labels.addEventListener('focusin', over);
-    labels.addEventListener('focusout', () => { hover = -1; });
-    let turn = 0, prev = 0;
-    animate(box, (t) => {
-      const [g, W, H] = fit(canvas), wide = W >= 760, n = clusters.length;
-      if (hover < 0) turn += (t - prev) * (6.283 / 360); // one turn in six minutes; holds still while a name is hovered
-      prev = t;
-      const base = wide ? Math.min(W, H) * 0.15 : W * 0.15;
-      clusters.forEach((c, i) => {
-        let x, y;
-        if (wide) {
-          const ring = i % 2 ? 0.5 : 1, ang = (i / n) * 6.283 + turn - 1.57;
-          x = W / 2 + Math.cos(ang) * Math.min(W * 0.37, 560) * ring;
-          y = H / 2 + Math.sin(ang) * H * 0.3 * ring;
-        } else {
-          x = W * (i % 2 ? 0.66 : 0.34);
-          y = ((i + 0.5) / n) * H;
-        }
-        c.node.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
-        const dim = hover >= 0 && hover !== i;
-        c.node.style.opacity = dim ? 0.35 : 1;
-        // the cloud itself: a soft wash of the category's colour behind its specks
-        const reach = base * c.spread * 2.3, cloud = g.createRadialGradient(x, y, 0, x, y, reach);
-        cloud.addColorStop(0, fade(c.color, 1));
-        cloud.addColorStop(0.5, fade(c.color, 0.35));
-        cloud.addColorStop(1, fade(c.color, 0));
-        g.globalAlpha = dim ? 0.12 : hover === i ? 0.75 : 0.5;
-        g.fillStyle = cloud;
-        g.beginPath();
-        g.arc(x, y, reach, 0, 6.283);
-        g.fill();
-        for (const d of c.dots) {
-          const ang = d.a + (still ? 0 : t * d.w), rr = d.r * base * c.spread;
-          g.globalAlpha = (dim ? 0.18 : 1) * (d.bright ? 0.85 : 0.9);
-          g.fillStyle = d.bright ? ink : c.color;
-          g.beginPath();
-          g.arc(x + Math.cos(ang) * rr, y + Math.sin(ang) * rr * 0.82, d.bright ? d.size * 0.55 : d.size, 0, 6.283);
-          g.fill();
-        }
-      });
-      g.globalAlpha = 1;
-    });
-  }
-
-  function render() {
-    chrome();
+  /** Filter, sort and draw the first page. One pass over the data. */
+  function render(keepPages) {
     if (failed) return showError();
-    const words = terms(), list = search(false), base = search(true);
+    const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
+    const base = all.filter((e) => words.every((w) => e._text.includes(w))).sort(ORDER[state.sort]);
+    const list = state.cat ? base.filter((e) => e.category === state.cat) : base;
     const count = {};
     for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
+    view = {
+      list, words, shown: Math.min(keepPages ? Math.max(PAGE_SIZE, view.shown) : PAGE_SIZE, list.length), // a redraw for new data or language keeps the pages already opened
+      mark: words.length ? new RegExp(`(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'ig') : null,
+    };
     for (const i of inputs) if (document.activeElement !== i) i.value = state.q;
     $('hint').textContent = state.q ? T.heroHint(list.length) : T.heroIdle(nf.format(all.length), nf.format(minStars), updatedAt);
     $('count').textContent = state.q || state.cat ? T.matched(list.length, all.length) : T.total(all.length);
     $('clear').hidden = !state.q;
     $('chips').replaceChildren(...[['', T.all, base.length], ...Object.entries(T.cats).map(([k, v]) => [k, v, count[k] || 0])]
       .map(([k, v, c]) => el('button', { type: 'button', class: 'chip', 'aria-pressed': String(state.cat === k), 'data-cat': k, style: k ? tint(k) : null, disabled: !c && state.cat !== k }, v, el('sup', { text: c }))));
-    rows.replaceChildren(...list.slice(0, shown).map((e, i) => row(e, i, words)));
-    if (!list.length) rows.replaceChildren(el('li', { class: 'none' }, el('strong', { text: T.emptyTitle(state.q) }), el('span', { text: T.emptyHint })));
-    $('more').hidden = list.length <= shown;
+    if (list.length) rows.replaceChildren(...list.slice(0, view.shown).map(row));
+    else notice(T.emptyTitle(state.q), T.emptyHint);
+    $('more').hidden = list.length <= view.shown;
     const p = new URLSearchParams();
     if (state.q) p.set('q', state.q);
     if (state.cat) p.set('cat', state.cat);
-    if (state.sort !== 'stars') p.set('sort', state.sort);
+    if (state.sort !== DEFAULT_SORT) p.set('sort', state.sort);
     if (explicit) p.set('lang', lang);
     history.replaceState(null, '', (p.toString() ? `?${p}` : location.pathname) + location.hash);
   }
-
-  function update(patch) {
-    Object.assign(state, patch);
-    shown = PAGE;
-    render();
+  /** "Show more" adds the next page under the rows already there. */
+  function showMore() {
+    const from = view.shown;
+    view.shown = Math.min(from + PAGE_SIZE, view.list.length);
+    rows.append(...view.list.slice(from, view.shown).map((e, k) => row(e, from + k)));
+    $('more').hidden = view.list.length <= view.shown;
   }
+  /** Expanding or collapsing something redraws that one row only. */
+  function redrawRow(id) {
+    const i = view.list.findIndex((e) => e.id === id), old = rows.querySelector(`[data-id="${CSS.escape(id)}"]`);
+    if (i < 0 || !old) return null;
+    const fresh = row(view.list[i], i);
+    old.replaceWith(fresh);
+    return fresh;
+  }
+
+  const update = (patch) => { Object.assign(state, patch); render(); };
   const toDirectory = () => $('directory').scrollIntoView({ block: 'start' });
 
   let toastTimer;
@@ -318,22 +334,23 @@
       document.execCommand('copy');
       t.remove();
     }
-    const label = btn.querySelector('span');
+    const label = btn.querySelector('.chipbtn');
     label.textContent = T.copied;
     btn.dataset.done = '';
-    setTimeout(() => { label.textContent = T.copy; delete btn.dataset.done; }, 1600);
+    setTimeout(() => { label.textContent = T.copy; delete btn.dataset.done; }, COPIED_LABEL_MS);
     const toast = $('toast');
-    toast.replaceChildren(T.toast, el('code', { text: text }));
+    toast.replaceChildren(T.toast, el('code', { text }));
     toast.hidden = false;
     clearTimeout(toastTimer);
-    toastTimer = setTimeout(() => { toast.hidden = true; }, 2200);
+    toastTimer = setTimeout(() => { toast.hidden = true; }, TOAST_MS);
   }
 
+  // ---- events ----
   let typing;
   for (const input of inputs) {
     input.addEventListener('input', () => {
       clearTimeout(typing);
-      typing = setTimeout(() => update({ q: input.value.trim() }), 100);
+      typing = setTimeout(() => update({ q: input.value.trim() }), SEARCH_DEBOUNCE_MS);
     });
     input.addEventListener('keydown', (ev) => { if (ev.key === 'Escape' && input.value) { input.value = ''; update({ q: '' }); } });
   }
@@ -342,10 +359,9 @@
   $('clear').addEventListener('click', () => { for (const i of inputs) i.value = ''; update({ q: '' }); $('q2').focus(); });
   $('chips').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) update({ cat: b.dataset.cat }); });
   $('catlist').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) { update({ cat: b.dataset.cat }); toDirectory(); } });
-  $('scatter').addEventListener('click', (ev) => {
-    const t = ev.target.closest('[data-q]');
-    if (t) { update({ q: t.dataset.q, cat: '' }); toDirectory(); }
-  });
+  $('scatter').addEventListener('click', (ev) => { const t = ev.target.closest('[data-q]'); if (t) { update({ q: t.dataset.q, cat: '' }); toDirectory(); } });
+  $('sort').addEventListener('change', (ev) => update({ sort: ev.target.value }));
+  $('more').addEventListener('click', showMore);
   // Hovering a nav item pulls its shape away from its neighbours.
   const lift = (ev) => {
     const links = [...document.querySelectorAll('.meta__row a')], at = links.indexOf(ev.target.closest('a'));
@@ -353,157 +369,246 @@
     links.forEach((l, i) => { l.classList.toggle('on', on && i === at); $('goo').children[i]?.classList.toggle('on', on && i === at); });
   };
   for (const type of ['pointerover', 'pointerout', 'focusin', 'focusout']) $('meta').addEventListener(type, lift);
-  $('sort').addEventListener('change', (ev) => update({ sort: ev.target.value }));
-  $('more').addEventListener('click', () => { shown += PAGE; render(); });
   $('lang').addEventListener('click', () => {
     lang = lang === 'zh' ? 'en' : 'zh';
     T = I18N[lang];
     explicit = true;
-    try { localStorage.setItem('skilldex-lang', lang); } catch { /* private mode */ }
+    try { localStorage.setItem(LANG_KEY, lang); } catch { /* private mode */ }
+    chrome();
     if (!failed) nebulaLabels();
-    render();
+    render(true);
   });
   rows.addEventListener('click', (ev) => {
     const b = ev.target.closest('button');
     if (!b) return;
     if (b.dataset.copy) return copy(b);
-    const [set, id] = b.dataset.pack ? [openPacks, b.dataset.pack] : b.dataset.ways ? [openWays, b.dataset.ways] : [];
-    if (!set) return;
+    const kind = b.dataset.pack ? 'pack' : b.dataset.ways ? 'ways' : '';
+    if (!kind) return;
+    const id = b.dataset[kind], set = kind === 'pack' ? openPacks : openWays, y = b.getBoundingClientRect().top;
     set.has(id) ? set.delete(id) : set.add(id);
-    const y = b.getBoundingClientRect().top;
-    render();
     // Keep the toggle under the pointer after the row grows or shrinks.
-    const again = rows.querySelector(`[data-${b.dataset.pack ? 'pack' : 'ways'}="${CSS.escape(id)}"]`);
+    const again = redrawRow(id)?.querySelector(`[data-${kind}]`);
     if (again) { scrollBy(0, again.getBoundingClientRect().top - y); again.focus({ preventScroll: true }); }
   });
   addEventListener('keydown', (ev) => {
     if (ev.key !== '/' || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) return;
     ev.preventDefault();
-    const input = scrollY > $('hero').offsetHeight * 0.6 ? $('q2') : $('q');
+    const input = $('totop').hidden ? $('q') : $('q2');
     input.focus();
     input.select();
   });
+  // A way back up: shown once the first screen is behind you.
+  $('totop').addEventListener('click', () => { scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' }); $('q').focus({ preventScroll: true }); });
+  new IntersectionObserver(([entry]) => { $('totop').hidden = entry.intersectionRatio > 1 - TOP_BUTTON_AFTER; }, { threshold: 1 - TOP_BUTTON_AFTER }).observe($('hero'));
 
-  /**
-   * Hero: the makers of the most starred skills orbit the sentence like a slow
-   * nebula, inner rings a little faster than outer ones, with dust between.
-   */
-  function scatter() {
-    const hero = $('hero'), box = $('scatter'), canvas = $('dust'), text = hero.querySelector('.hero__in'), sun = $('find');
-    const seen = new Set(), picks = [], rand = seeded(11);
-    for (const e of [...all].sort((a, b) => b.stars - a.stars)) {
-      if (!e.avatar || seen.has(e._owner)) continue;
-      seen.add(e._owner);
-      picks.push(e);
-      if (picks.length === SLOTS.length) break;
-    }
-    const tiles = picks.map((e, i) => {
-      const [x, y, size, depth, o] = SLOTS[i], dx = (x - 50) / 50, dy = (y - 50) / 50;
-      const r = Math.max(0.7, Math.hypot(dx, dy));
-      const node = el('button', { type: 'button', class: 'tile', tabindex: '-1', title: e.repo, 'data-q': e.name, style: tint(e.category) }, face(e, 240));
-      return { node, r, a: Math.atan2(dy, dx), w: 0.034 / Math.pow(r, 1.5), size: 62 + 50 * (o > 0.85 ? size / 118 : 0.4), born: 0.15 + i * 0.045 };
-    });
-    box.append(...tiles.map((t) => t.node));
-    const ink = cssVar('--ink');
-    const palette = ['--c-dev', '--c-design', '--c-automation', '--c-data', '--c-docs', '--c-writing', '--ink'].map(cssVar);
-    const dust = Array.from({ length: 260 }, (_, i) => {
-      const r = 0.2 + Math.pow(rand(), 0.8) * 1.15; // two loose spiral arms
-      return { r, a: (i % 2) * 3.1416 + r * 2.6 + (rand() - 0.5) * 1.5, w: 0.034 / Math.pow(Math.max(r, 0.35), 1.5), size: 0.6 + rand() * 1.9, color: palette[Math.floor(rand() * palette.length)], o: 0.25 + rand() * 0.5 };
-    });
-    // The orbits are circles seen at a tilt: the lower half of each ellipse is the
-    // near side, the upper half the far side. An avatar coming round from the back
-    // starts small, faint and soft, grows sharp and full-size as it passes in
-    // front, then recedes and dims again. It never vanishes: the far side stays
-    // visible, just quieter.
-    const near = (ang) => (Math.sin(ang) + 1) / 2; // 0 at the far point, 1 at the nearest
-    const ease = (v, from, to) => { const k = Math.max(0, Math.min(1, (v - from) / (to - from))); return k * k * (3 - 2 * k); };
-    animate(hero, (t) => {
-      const [g, W, H] = fit(canvas), scale = Math.max(0.55, Math.min(1, W / 1280));
-      const hr = hero.getBoundingClientRect(), tr = text.getBoundingClientRect(), sr = sun.getBoundingClientRect();
-      // Everything revolves around the search box, the way planets go round a star.
-      const cx = sr.left - hr.left + sr.width / 2, cy = sr.top - hr.top + sr.height / 2;
-      const RY = H * 0.37; // the orbits are tilted well over, so their near side stays on screen
-      const box0 = { l: tr.left - hr.left - 24, r: tr.right - hr.left + 24, t: tr.top - hr.top - 20, b: tr.bottom - hr.top + 12 };
-      // How far a point sits outside the sentence and search, 0 (inside) to 1.
-      const clear = (x, y, half) => Math.max(0, Math.min(1, (Math.max(box0.l - x, x - box0.r, box0.t - y, y - box0.b) - half) / 40 + 1));
-      // the orbits themselves: faint at the back, a little stronger in front
-      g.strokeStyle = ink;
-      g.lineWidth = 1;
-      for (const r of [0.62, 0.82, 1.04, 1.28]) {
-        for (const [from, to, alpha] of [[3.1416, 6.2832, 0.05], [0, 3.1416, 0.1]]) {
-          g.globalAlpha = alpha;
-          g.beginPath();
-          g.ellipse(cx, cy, r * W * 0.5, r * RY, 0, from, to);
-          g.stroke();
+  // ---- the category nebula ----
+  let nebulaLabels = () => {};
+  function categories() {
+    const N = NEBULA, box = $('neb'), labels = $('catlist'), rand = seeded(N.seed), ink = cssVar('--ink');
+    const gauss = () => Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(TAU * rand());
+    const clusters = Object.keys(I18N.zh.cats).map((k) => {
+      const inCat = all.filter((e) => e.category === k);
+      return inCat.length && {
+        k, n: inCat.length, colour: cssVar(`--c-${k}`), spread: N.spreadMin + N.spreadGain * Math.sqrt(inCat.length / N.spreadFull), dim: null,
+        dots: inCat.map((e) => {
+          const bright = rand() < N.brightShare, size = N.dotMin + Math.max(0, Math.log10(e.stars) - 3) * N.dotGain;
+          return { r: Math.min(N.dotMaxRadius, Math.abs(gauss())), a: rand() * TAU, w: (rand() < 0.5 ? -1 : 1) * (N.dotSpin[0] + rand() * (N.dotSpin[1] - N.dotSpin[0])), size: bright ? size * N.brightSize : size, bright };
+        }),
+      };
+    }).filter(Boolean);
+    let hover = -1, base = 0, wide = true;
+    // Each cloud is painted once onto its own small canvas and stamped every frame.
+    const paintClouds = ({ w, h, dpr }) => {
+      wide = w >= WIDE_NEBULA_PX;
+      base = wide ? Math.min(w, h) * N.spreadWide : w * N.spreadNarrow;
+      for (const c of clusters) {
+        const reach = base * c.spread * N.cloudReach, px = Math.max(2, Math.ceil(reach * 2 * dpr));
+        c.reach = reach;
+        c.cloud = Object.assign(document.createElement('canvas'), { width: px, height: px });
+        const cg = c.cloud.getContext('2d'), mid = px / 2, wash = cg.createRadialGradient(mid, mid, 0, mid, mid, mid);
+        wash.addColorStop(0, fade(c.colour, 1));
+        wash.addColorStop(0.5, fade(c.colour, N.cloudMid));
+        wash.addColorStop(1, fade(c.colour, 0));
+        cg.fillStyle = wash;
+        cg.fillRect(0, 0, px, px);
+      }
+    };
+    const { g, size, clear } = surface($('nebula'), paintClouds);
+    nebulaLabels = () => {
+      labels.replaceChildren(...clusters.map((c, i) => el('button', { type: 'button', class: 'cat', 'data-cat': c.k, 'data-i': i }, T.cats[c.k], el('small', { text: nf.format(c.n) }))));
+      clusters.forEach((c, i) => { c.node = labels.children[i]; c.dim = null; });
+    };
+    nebulaLabels();
+    const over = (ev) => { const b = ev.target.closest('.cat'); hover = b ? Number(b.dataset.i) : -1; };
+    labels.addEventListener('pointerover', over);
+    labels.addEventListener('pointerleave', () => { hover = -1; });
+    labels.addEventListener('focusin', over);
+    labels.addEventListener('focusout', () => { hover = -1; });
+    let turn = 0, prev = 0;
+    animate(box, (t) => {
+      const { w: W, h: H } = size, n = clusters.length;
+      clear();
+      if (hover < 0) turn += (t - prev) * (TAU / N.turnSeconds); // holds still while a name is hovered
+      prev = t;
+      clusters.forEach((c, i) => {
+        let x, y;
+        if (wide) {
+          const ring = i % 2 ? N.innerRing : 1, ang = (i / n) * TAU + turn - TAU / 4;
+          x = W / 2 + Math.cos(ang) * Math.min(W * N.ringX, N.ringXMaxPx) * ring;
+          y = H / 2 + Math.sin(ang) * H * N.ringY * ring;
+        } else {
+          x = W * N.narrowX[i % 2];
+          y = ((i + 0.5) / n) * H;
         }
-      }
-      for (const d of dust) {
-        const ang = d.a + t * d.w, x = cx + Math.cos(ang) * d.r * W * 0.5, y = cy + Math.sin(ang) * d.r * RY, z = near(ang);
-        g.globalAlpha = d.o * (0.4 + 0.6 * z) * (0.25 + 0.75 * clear(x, y, 0));
-        g.fillStyle = d.color;
-        g.beginPath();
-        g.arc(x, y, d.size * (0.5 + 0.8 * z), 0, 6.283);
-        g.fill();
-      }
+        const dim = hover >= 0 && hover !== i;
+        c.node.style.transform = `translate(-50%, -50%) translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
+        if (c.dim !== dim) { c.dim = dim; c.node.style.opacity = dim ? N.labelDim : 1; }
+        g.globalAlpha = dim ? N.cloudAlpha.dim : hover === i ? N.cloudAlpha.hover : N.cloudAlpha.idle;
+        g.drawImage(c.cloud, x - c.reach, y - c.reach, c.reach * 2, c.reach * 2);
+        // All of a cluster's specks of one kind go down in a single fill.
+        const scale = base * c.spread;
+        for (const bright of [false, true]) {
+          g.globalAlpha = (dim ? N.dotAlpha.dim : 1) * (bright ? N.dotAlpha.ink : N.dotAlpha.colour);
+          g.fillStyle = bright ? ink : c.colour;
+          g.beginPath();
+          for (const d of c.dots) {
+            if (d.bright !== bright) continue;
+            const ang = d.a + t * d.w, dx = x + Math.cos(ang) * d.r * scale, dy = y + Math.sin(ang) * d.r * scale * N.squash;
+            g.moveTo(dx + d.size, dy);
+            g.arc(dx, dy, d.size, 0, TAU);
+          }
+          g.fill();
+        }
+      });
       g.globalAlpha = 1;
-      for (const [i, tile] of tiles.entries()) {
-        if (W < 700 && i % 2) { tile.node.style.opacity = 0; tile.node.style.pointerEvents = 'none'; continue; } // a narrow screen has room for half of them
-        const ang = tile.a + t * tile.w, z = near(ang), s = Math.round(tile.size * scale);
-        const x = cx + Math.cos(ang) * tile.r * W * 0.5, y = cy + Math.sin(ang) * tile.r * RY;
-        const k = still ? 1 : Math.max(0, Math.min(1, (t - tile.born) / 0.9)), grow = 1 - Math.pow(1 - k, 3); // arrival, once
-        const size = 0.55 + 0.45 * z, shown = 0.34 + 0.66 * ease(z, 0, 0.75), soft = (1 - ease(z, 0, 0.6)) * 1.6;
-        const opacity = grow * shown * (0.5 + 0.5 * clear(x, y, s * size * 0.5 + 40)); // dimmer, not gone, where it passes behind the sentence
-        tile.node.style.width = tile.node.style.height = `${s}px`;
-        tile.node.style.opacity = opacity.toFixed(3);
-        tile.node.style.zIndex = Math.round(z * 100);
-        tile.node.style.filter = soft > 0.15 ? `blur(${soft.toFixed(1)}px)` : '';
-        tile.node.style.pointerEvents = opacity < 0.15 ? 'none' : '';
-        tile.node.style.transform = `translate(${(x - s / 2).toFixed(1)}px, ${(y - s / 2).toFixed(1)}px) scale(${((0.6 + 0.4 * grow) * size).toFixed(3)})`;
-      }
     });
   }
 
-  // A way back up: shown once the first screen is behind you.
-  const totop = $('totop');
-  totop.addEventListener('click', () => { scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' }); $('q').focus({ preventScroll: true }); });
-  addEventListener('scroll', () => { totop.hidden = scrollY < innerHeight * 0.9; }, { passive: true });
+  // ---- the hero ----
+  /**
+   * The makers of the most starred skills revolve around the search box. The
+   * orbits are circles seen at a tilt: the lower half of each ellipse is the
+   * near side, the upper half the far side. An avatar coming round from the
+   * back is smaller, fainter and a little soft; it grows sharp and full-size as
+   * it passes in front, then recedes again. It never vanishes.
+   */
+  function scatter() {
+    const O = ORBIT, hero = $('hero'), box = $('scatter'), text = hero.querySelector('.hero__in'), sun = $('find');
+    const seen = new Set(), picks = [], rand = seeded(O.dustSeed), ink = cssVar('--ink');
+    for (const e of [...all].sort(ORDER.stars)) {
+      if (!e.avatar || seen.has(e._owner)) continue;
+      seen.add(e._owner);
+      picks.push(e);
+      if (picks.length === O.slots.length) break;
+    }
+    const tiles = picks.map((e, i) => {
+      const [x, y, size] = O.slots[i], dx = (x - 50) / 50, dy = (y - 50) / 50, r = Math.max(O.minRadius, Math.hypot(dx, dy));
+      const node = el('button', { type: 'button', class: 'tile', tabindex: '-1', title: e.repo, 'data-q': e.name, style: tint(e.category) }, face(e, AVATAR_PX.tile));
+      return { node, r, a: Math.atan2(dy, dx), w: O.speed / Math.pow(r, 1.5), size, born: O.arrivalDelay + i * O.arrivalStagger, last: {} };
+    });
+    box.append(...tiles.map((t) => t.node));
+    const palette = ['--c-dev', '--c-design', '--c-automation', '--c-data', '--c-docs', '--c-writing', '--ink'].map(cssVar);
+    const dust = Array.from({ length: O.dust }, (_, i) => {
+      const r = 0.2 + Math.pow(rand(), 0.8) * 1.15; // two loose spiral arms
+      return { r, a: (i % 2) * Math.PI + r * 2.6 + (rand() - 0.5) * 1.5, w: O.speed / Math.pow(Math.max(r, 0.35), 1.5), size: 0.6 + rand() * 1.9, colour: palette[Math.floor(rand() * palette.length)], o: 0.25 + rand() * 0.5 };
+    }).sort((a, b) => a.colour.localeCompare(b.colour)); // so the fill colour changes seven times a frame, not 260
 
+    // Layout is measured when it changes, never inside a frame.
+    const geo = { cx: 0, cy: 0, ry: 0, scale: 1, narrow: false, box: { l: 0, r: 0, t: 0, b: 0 } };
+    const { g, size, clear } = surface($('dust'), measure);
+    function measure() {
+      const hr = hero.getBoundingClientRect(), tr = text.getBoundingClientRect(), sr = sun.getBoundingClientRect();
+      geo.cx = sr.left - hr.left + sr.width / 2;   // everything revolves around the search box
+      geo.cy = sr.top - hr.top + sr.height / 2;
+      geo.ry = hr.height * O.tilt;
+      geo.scale = Math.max(O.minScale, Math.min(1, hr.width / O.fullWidthPx));
+      geo.narrow = hr.width < NARROW_HERO_PX;
+      geo.box = { l: tr.left - hr.left - O.textPad.x, r: tr.right - hr.left + O.textPad.x, t: tr.top - hr.top - O.textPad.top, b: tr.bottom - hr.top + O.textPad.bottom };
+      for (const tile of tiles) { const s = Math.round(tile.size * geo.scale); tile.px = s; tile.node.style.width = tile.node.style.height = `${s}px`; }
+    }
+    new ResizeObserver(measure).observe(text); // the sentence changes size with the language
+
+    const near = (ang) => (Math.sin(ang) + 1) / 2; // 0 at the far point, 1 at the nearest
+    // How far a point sits outside the sentence and search, 0 (inside) to 1.
+    const clearOf = (x, y, half) => clamp01((Math.max(geo.box.l - x, x - geo.box.r, geo.box.t - y, y - geo.box.b) - half) / O.clearPx + 1);
+    // Style writes are skipped when the value has not changed since the last frame.
+    const put = (tile, prop, value) => { if (tile.last[prop] !== value) { tile.last[prop] = value; tile.node.style[prop] = value; } };
+
+    animate(hero, (t) => {
+      const W = size.w, rx = W / 2, { cx, cy, ry } = geo;
+      clear();
+      g.strokeStyle = ink;
+      g.lineWidth = 1;
+      for (const r of O.rings) {
+        for (const [from, to, alpha] of [[Math.PI, TAU, O.ringAlpha.far], [0, Math.PI, O.ringAlpha.near]]) {
+          g.globalAlpha = alpha;
+          g.beginPath();
+          g.ellipse(cx, cy, r * rx, r * ry, 0, from, to);
+          g.stroke();
+        }
+      }
+      let colour = '';
+      for (const d of dust) {
+        const ang = d.a + t * d.w, x = cx + Math.cos(ang) * d.r * rx, y = cy + Math.sin(ang) * d.r * ry, z = near(ang);
+        if (d.colour !== colour) g.fillStyle = colour = d.colour;
+        g.globalAlpha = d.o * (O.dustAlphaFar + (1 - O.dustAlphaFar) * z) * (0.25 + 0.75 * clearOf(x, y, 0));
+        g.beginPath();
+        g.arc(x, y, d.size * (O.dustSizeFar + O.dustSizeGain * z), 0, TAU);
+        g.fill();
+      }
+      g.globalAlpha = 1;
+      tiles.forEach((tile, i) => {
+        if (geo.narrow && i % 2) { put(tile, 'opacity', '0'); put(tile, 'pointerEvents', 'none'); return; } // a narrow screen has room for half of them
+        const ang = tile.a + t * tile.w, z = near(ang), s = tile.px;
+        const x = cx + Math.cos(ang) * tile.r * rx, y = cy + Math.sin(ang) * tile.r * ry;
+        const grow = still ? 1 : 1 - Math.pow(1 - clamp01((t - tile.born) / O.arrival), 3); // arrival, once
+        const scale = O.sizeFar + (1 - O.sizeFar) * z;
+        const blur = Math.round(((1 - ease(z, 0, O.blurGoneAt)) * O.blurFar) / O.blurStep) * O.blurStep;
+        const opacity = grow * (O.alphaFar + (1 - O.alphaFar) * ease(z, 0, O.alphaFullAt)) * (O.behindText + (1 - O.behindText) * clearOf(x, y, s * scale * 0.5 + O.clearPx));
+        put(tile, 'opacity', opacity.toFixed(2));
+        put(tile, 'zIndex', String(Math.round(z * 100)));
+        put(tile, 'filter', blur ? `blur(${blur.toFixed(1)}px)` : '');
+        put(tile, 'pointerEvents', opacity < O.clickableFrom ? 'none' : '');
+        tile.node.style.transform = `translate(${(x - s / 2).toFixed(1)}px, ${(y - s / 2).toFixed(1)}px) scale(${((O.arrivalFrom + (1 - O.arrivalFrom) * grow) * scale).toFixed(3)})`;
+      });
+    });
+  }
+
+  // ---- start ----
   async function load() {
     chrome();
     rows.replaceChildren(...Array.from({ length: 4 }, () => el('li', { class: 'skel' })));
     try {
-      const [skills, config, words, meta] = await Promise.all([
-        fetch('data/skills.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))),
-        fetch('config.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
-        // translated descriptions; the page still works without them
-        fetch('data/descriptions.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
-        fetch('data/meta.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).catch(() => ({})),
-      ]);
+      const [skills, config, words, meta] = await Promise.all([getJson(FILES.skills), getJson(FILES.config, {}), getJson(FILES.words, {}), getJson(FILES.meta, {})]);
+      minStars = config.minStars || 0;
       // when the collector last ran; older data falls back to the newest entry's date
       updatedAt = meta.updatedAt || skills.reduce((d, e) => ((e.addedAt || '') > d ? e.addedAt : d), '');
-      minStars = config.minStars || 0;
-      all = skills.map((e) => ({
-        ...e, _zh: words[e.id]?.zh || e.descriptionZh || '', _en: words[e.id]?.en || '', _owner: e.repo.split('/')[0], _installs: e.installs || (e.install ? [{ via: '', cmd: e.install }] : []),
-        // Searchable in either language, whichever one is on screen.
-        _text: [e.repo, e.name, e.path, e.description, e.descriptionZh, words[e.id]?.zh, words[e.id]?.en, I18N.zh.cats[e.category], I18N.en.cats[e.category], I18N.zh.kinds[e.kind], I18N.en.kinds[e.kind],
-          e.language, (e.installs || []).map((i) => i.cmd).join(' '), (e.topics || []).join(' ')].filter(Boolean).join(' ').toLowerCase(),
-      }));
-      scatter();
-      categories();
+      all = skills.map((e) => {
+        const record = words[e.id] || {};
+        return {
+          ...e, _zh: record.zh || '', _en: record.en || '', _owner: e.repo.split('/')[0], _installs: e.installs || [],
+          // Searchable in either language, whichever one is on screen.
+          _text: [e.repo, e.name, e.path, e.description, record.zh, record.en, I18N.zh.cats[e.category], I18N.en.cats[e.category], I18N.zh.kinds[e.kind], I18N.en.kinds[e.kind],
+            e.language, (e.installs || []).map((i) => i.cmd).join(' '), (e.topics || []).join(' ')].filter(Boolean).join(' ').toLowerCase(),
+        };
+      });
+      chrome();
       render();
       if (location.hash === '#directory' || state.q || state.cat) toDirectory();
-      // The skills inside each pack arrive separately so the list shows up fast.
-      fetch('data/packs.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).then((packs) => {
+      // The two animations and the skills inside each pack can wait until the list is up.
+      whenIdle(() => { scatter(); categories(); });
+      whenIdle(async () => {
+        const packs = await getJson(FILES.packs, {});
         for (const e of all) {
           const pack = !e.path && packs[e.repo];
           if (!pack || !pack.skills.length) continue;
           const seen = new Set();
-          e._skills = pack.skills.map((p) => ({ name: p.split('/').pop(), path: p })).filter((sk) => !seen.has(sk.name) && seen.add(sk.name));
+          e._skills = pack.skills.map((p) => { const name = p.split('/').pop(); return { name, lower: name.toLowerCase(), path: p }; }).filter((sk) => !seen.has(sk.name) && seen.add(sk.name));
           e._packTotal = pack.total;
-          e._text += ' ' + e._skills.map((sk) => sk.name.toLowerCase()).join(' ');
+          e._text += ' ' + e._skills.map((sk) => sk.lower).join(' ');
         }
-        render();
-      }).catch(() => {});
+        render(true);
+      });
     } catch (err) {
       console.error(err);
       failed = true;

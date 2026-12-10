@@ -15,7 +15,7 @@
 // data/submissions.json, the index of author-submitted skills, is brought up
 // to date on every apply.
 import path from 'node:path';
-import { DATA, DESCRIPTIONS, readJson, writeJson, hasChinese, syncSubmissions } from './lib.mjs';
+import { DATA, DESCRIPTIONS, LIMITS, readJson, writeJson, hasChinese, syncSubmissions } from './lib.mjs';
 
 const [command, arg] = process.argv.slice(2);
 const entries = await readJson(DATA, []);
@@ -55,7 +55,7 @@ if (command === 'pending') {
     // An English original is its own English text; otherwise one must be supplied.
     const en = clean(text?.en) || kept.en || (hasChinese(source) ? '' : source);
     // Translations are plain one-line text; anything else is refused.
-    if (!entry || !zh || !en || zh.length > 300 || en.length > 400 || /[<>]/.test(zh + clean(text?.en))) { rejected.push(id); continue; }
+    if (!entry || !zh || !en || zh.length > LIMITS.zhChars || en.length > LIMITS.enChars || /[<>]/.test(zh + clean(text?.en))) { rejected.push(id); continue; }
     records[id] = { source, zh, en };
     applied += 1;
   }
