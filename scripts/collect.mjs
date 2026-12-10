@@ -9,7 +9,7 @@
 // kind, category); only the stats are refreshed.
 import path from 'node:path';
 import {
-  ROOT, DATA, BLOCKLIST, REVIEW, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
+  ROOT, DATA, BLOCKLIST, queueReview, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
   categoryFor, stats, today, sortEntries, pool, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
@@ -150,9 +150,7 @@ if (added.length > LIMITS.maxAdded) {
 }
 if (!dryRun) {
   // New entries wait in the review queue until the weekly task has checked them.
-  const live = new Set(next.map((e) => e.id));
-  const queue = [...new Set([...(await readJson(REVIEW, [])), ...added.map((e) => e.id)])].filter((id) => live.has(id)).sort();
-  await writeJson(REVIEW, queue);
+  await queueReview(next, added.map((e) => ({ id: e.id, by: 'action' })));
   await writeJson(DATA, next);
   await writeJson(PACKS, nextPacks);
   await syncSubmissions(next, await readJson(DESCRIPTIONS, {})); // index of author submissions, for the translation step

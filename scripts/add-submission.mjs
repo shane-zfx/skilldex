@@ -10,7 +10,7 @@
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
-  ROOT, DATA, BLOCKLIST, readJson, writeJson, probe, lookup, installsFor, kindFor,
+  ROOT, DATA, BLOCKLIST, queueReview, readJson, writeJson, probe, lookup, installsFor, kindFor,
   stats, today, sortEntries, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
@@ -160,6 +160,7 @@ await writeJson(DATA, sortEntries(entries));
 // Index the submission; its description is translated at the next weekly update.
 const issue = Number(process.env.ISSUE_NUMBER) || null;
 await syncSubmissions(entries, await readJson(DESCRIPTIONS, {}), { [id]: { issue } });
+await queueReview(entries, [{ id, by: author || 'unknown', issue }]); // checked by the weekly task, like collected entries
 
 await finish(true, [
   T.passed(id),

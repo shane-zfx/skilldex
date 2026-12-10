@@ -5,7 +5,7 @@
 ## 每周采集
 
 1. 运行 `NODE_USE_ENV_PROXY=1 node scripts/collect.mjs > /tmp/report.json`。它会刷新所有条目的 star 等统计，并把新发现的仓库加进 `data/skills.json`。报告里有 `added`、`skipped`、`notFound`。
-2. 逐条复核 `data/review.json` 里的每个 id（它是待复核队列：本次运行的 `added` 和 GitHub Actions 每三天自动采集时加进来的新条目都在里面）：读一下对方的 README（`https://raw.githubusercontent.com/<repo>/HEAD/README.md`），确认它真的是 skill、技能集或 skill 清单，而不是顺带放了一个 SKILL.md 的普通应用。不是的，从 `data/skills.json` 删掉，并写进 `data/blocklist.json`（带原因），以后不会再被采进来。
+2. 逐条复核 `data/review.json` 里的每一条（它是待复核队列，所有辅助提交的条目都在里面，走同一套复核：`by` 是 `action` 的是采集器收进来的，包括本次运行的 `added` 和 GitHub Actions 每三天自动采集的；`by` 是 GitHub 用户名的是个人通过 issue 提交的，带 `issue` 编号）：读一下对方的 README（`https://raw.githubusercontent.com/<repo>/HEAD/README.md`），确认它真的是 skill、技能集或 skill 清单，而不是顺带放了一个 SKILL.md 的普通应用。不是的，从 `data/skills.json` 删掉，并写进 `data/blocklist.json`（带原因），以后不会再被采进来。
 3. 对留下的新条目：
    - 核对 `installs`：通用的 `npx skills add` 命令排第一；对方 README 写了别的安装方式就补上或改正，不适用的自动推断命令删掉；
    - 核对 `category` 和 `kind`。
@@ -21,7 +21,7 @@
 
 `data/submissions.json` 是作者手动提交的条目的索引（谁提交的、来自哪个 issue、哪天收录、是否已翻译）。它在提交被处理时、每次采集时和每次 `translate.mjs apply` 之后自动重建，不要手工改；`translated` 为 `false` 的就是本周要翻译的手动提交。
 
-GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采集器并直接提交到 `main`，只刷新统计、收进新仓库，不复核也不翻译；它新增的条目记在 `data/review.json` 里，留给每周任务处理。一次新增超过 `LIMITS.maxAdded` 条时采集器直接报错退出，什么都不写。
+GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采集器并直接提交到 `main`，只刷新统计、收进新仓库，不复核也不翻译；它新增的条目记在 `data/review.json` 里，留给每周任务处理。个人通过 issue 提交的条目在处理提交时同样记进这个队列。一次新增超过 `LIMITS.maxAdded` 条时采集器直接报错退出，什么都不写。
 
 `data/packs.json`（技能集里有哪些 skill）和 `data/meta.json`（最近更新日期，显示在网站上）由采集器自动维护，不需要手工处理，和 `data/skills.json`、`data/descriptions.json` 一起提交即可。
 

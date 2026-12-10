@@ -37,7 +37,7 @@ export const DATA = path.join(ROOT, 'data', 'skills.json');
 export const BLOCKLIST = path.join(ROOT, 'data', 'blocklist.json');
 export const DESCRIPTIONS = path.join(ROOT, 'data', 'descriptions.json');
 export const SUBMISSIONS = path.join(ROOT, 'data', 'submissions.json');
-export const REVIEW = path.join(ROOT, 'data', 'review.json'); // ids added by the collector that nobody has checked yet
+export const REVIEW = path.join(ROOT, 'data', 'review.json'); // entries nobody has checked yet
 
 export const hasChinese = (text) => /[\u3400-\u9fff]/.test(text || '');
 
@@ -66,6 +66,22 @@ export async function syncSubmissions(entries, records, extra = {}) {
   }).sort((a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || a.id.localeCompare(b.id));
   await writeJson(SUBMISSIONS, index);
   return index;
+}
+
+/**
+ * Adds entries to the review queue (data/review.json). Everything that reaches
+ * the list without a maintainer reading it first waits here for the weekly
+ * task: `by` is "action" for the collector or the GitHub login of the person
+ * who submitted it. Entries no longer in the list are dropped from the queue.
+ */
+export async function queueReview(entries, items) {
+  const live = new Set(entries.map((e) => e.id));
+  const queue = new Map((await readJson(REVIEW, [])).map((q) => [q.id, q]));
+  for (const item of items) if (!queue.has(item.id)) queue.set(item.id, { addedAt: today(), ...item });
+  const next = [...queue.values()].filter((q) => live.has(q.id))
+    .sort((a, b) => (a.addedAt || '').localeCompare(b.addedAt || '') || a.id.localeCompare(b.id));
+  await writeJson(REVIEW, next);
+  return next;
 }
 
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';

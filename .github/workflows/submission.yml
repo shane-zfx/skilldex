@@ -45,7 +45,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout -B "$branch"
-          git add data/skills.json data/submissions.json
+          git add data/skills.json data/submissions.json data/review.json
           git commit -m "Add submission from issue #$NUMBER"
           git push --force origin "$branch"
           if ! gh pr view "$branch" --json number >/dev/null 2>&1; then
