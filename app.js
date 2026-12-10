@@ -410,7 +410,8 @@
     // The orbits are circles seen at a tilt: the lower half of each ellipse is the
     // near side, the upper half the far side. An avatar coming round from the back
     // starts small, faint and soft, grows sharp and full-size as it passes in
-    // front, then recedes and fades again.
+    // front, then recedes and dims again. It never vanishes: the far side stays
+    // visible, just quieter.
     const near = (ang) => (Math.sin(ang) + 1) / 2; // 0 at the far point, 1 at the nearest
     const ease = (v, from, to) => { const k = Math.max(0, Math.min(1, (v - from) / (to - from))); return k * k * (3 - 2 * k); };
     animate(hero, (t) => {
@@ -426,7 +427,7 @@
       g.strokeStyle = ink;
       g.lineWidth = 1;
       for (const r of [0.62, 0.82, 1.04, 1.28]) {
-        for (const [from, to, alpha] of [[3.1416, 6.2832, 0.035], [0, 3.1416, 0.1]]) {
+        for (const [from, to, alpha] of [[3.1416, 6.2832, 0.05], [0, 3.1416, 0.1]]) {
           g.globalAlpha = alpha;
           g.beginPath();
           g.ellipse(cx, cy, r * W * 0.5, r * RY, 0, from, to);
@@ -435,7 +436,7 @@
       }
       for (const d of dust) {
         const ang = d.a + t * d.w, x = cx + Math.cos(ang) * d.r * W * 0.5, y = cy + Math.sin(ang) * d.r * RY, z = near(ang);
-        g.globalAlpha = d.o * (0.15 + 0.85 * z) * (0.25 + 0.75 * clear(x, y, 0));
+        g.globalAlpha = d.o * (0.4 + 0.6 * z) * (0.25 + 0.75 * clear(x, y, 0));
         g.fillStyle = d.color;
         g.beginPath();
         g.arc(x, y, d.size * (0.5 + 0.8 * z), 0, 6.283);
@@ -447,13 +448,13 @@
         const ang = tile.a + t * tile.w, z = near(ang), s = Math.round(tile.size * scale);
         const x = cx + Math.cos(ang) * tile.r * W * 0.5, y = cy + Math.sin(ang) * tile.r * RY;
         const k = still ? 1 : Math.max(0, Math.min(1, (t - tile.born) / 0.9)), grow = 1 - Math.pow(1 - k, 3); // arrival, once
-        const size = 0.4 + 0.6 * z, shown = ease(z, 0.02, 0.6), soft = (1 - ease(z, 0.15, 0.65)) * 4;
-        const opacity = grow * shown * (0.05 + 0.95 * clear(x, y, s * size * 0.5 + 40));
+        const size = 0.55 + 0.45 * z, shown = 0.34 + 0.66 * ease(z, 0, 0.75), soft = (1 - ease(z, 0, 0.6)) * 1.6;
+        const opacity = grow * shown * (0.5 + 0.5 * clear(x, y, s * size * 0.5 + 40)); // dimmer, not gone, where it passes behind the sentence
         tile.node.style.width = tile.node.style.height = `${s}px`;
         tile.node.style.opacity = opacity.toFixed(3);
         tile.node.style.zIndex = Math.round(z * 100);
         tile.node.style.filter = soft > 0.15 ? `blur(${soft.toFixed(1)}px)` : '';
-        tile.node.style.pointerEvents = opacity < 0.3 ? 'none' : '';
+        tile.node.style.pointerEvents = opacity < 0.15 ? 'none' : '';
         tile.node.style.transform = `translate(${(x - s / 2).toFixed(1)}px, ${(y - s / 2).toFixed(1)}px) scale(${((0.6 + 0.4 * grow) * size).toFixed(3)})`;
       }
     });
