@@ -53,7 +53,7 @@ jobs:
               --title "Add submission from issue #$NUMBER" \
               --body "Author submission from #$NUMBER; the automatic check passed. Please confirm the description and install command before merging.
 
-          来自 #$NUMBER 的作者提交，自动检查已通过。合并前请确认说明和安装命令。
+          来自 #$NUMBER 的辅助收录，自动检查已通过。合并前请确认说明和安装命令。
 
           Closes #$NUMBER"
           fi

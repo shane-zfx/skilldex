@@ -53,7 +53,7 @@ const TEXT = {
     longDescription: (n) => `简要说明请控制在 ${n} 字以内。`,
     notFound: '找不到这个仓库，请确认它是公开的。',
     archived: '这个仓库已经归档。',
-    fewStars: (need, has) => `作者提交需要至少 ${need} 个 star，这个仓库目前有 ${has} 个。`,
+    fewStars: (need, has) => `辅助收录需要至少 ${need} 个 star，这个仓库目前有 ${has} 个。`,
     blocked: '这个仓库在不收录名单里，如有疑问请在这里留言。',
     listed: (id) => `${id} 已经收录了。要修改它，请直接改 data/skills.json 提合并请求。`,
     unreadable: '读取不到仓库内容，请稍后修改 issue 重试。',
