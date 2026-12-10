@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN" data-repo="shane-zfx/skill-universe">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KILOSTAR：1,000+ star 的 agent skill 榜</title>
+<meta name="description" content="只收录 GitHub 上 1,000 star 以上的 agent skill，每周更新，附安装命令。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=JetBrains+Mono:wght@400;700&family=Noto+Sans+SC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root { --bg: oklch(13% 0.004 110); --bg2: oklch(17% 0.004 110); --ink: oklch(95% 0.005 110); --dim: oklch(66% 0.006 110); --line: oklch(32% 0.005 110); --hot: oklch(91% 0.21 122); --hot-ink: oklch(15% 0.02 122);
+  --display: "Archivo", "Noto Sans SC", "PingFang SC", sans-serif; --mono: "JetBrains Mono", "Noto Sans SC", "PingFang SC", monospace; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 14px/1.5 var(--mono); -webkit-font-smoothing: antialiased; }
+body::after { content: ""; position: fixed; inset: 0; pointer-events: none; opacity: 0.07; mix-blend-mode: overlay; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 2px solid var(--hot); outline-offset: 2px; }
+button, input { font: inherit; color: inherit; }
+.wrap { max-width: 1680px; margin: 0 auto; padding: 0 24px; }
+.top { display: flex; justify-content: space-between; align-items: center; gap: 16px; height: 48px; border-bottom: 1px solid var(--line); text-transform: uppercase; font-size: 12px; }
+.top nav { display: flex; gap: 0; height: 100%; }
+.top nav a { display: flex; align-items: center; padding: 0 16px; border-left: 1px solid var(--line); }
+.top nav a:hover { background: var(--ink); color: var(--bg); }
+.top nav a.cta { background: var(--hot); color: var(--hot-ink); font-weight: 700; }
+.top nav a.cta:hover { background: var(--ink); }
+h1 { margin: 0; font: 900 13.2vw/0.8 var(--display); font-stretch: 125%; letter-spacing: -0.045em; text-transform: uppercase; white-space: nowrap; padding: 3.2vw 0 2vw; margin-left: -0.6vw; }
+h1 b { color: var(--hot); font-weight: 900; }
+@media (min-width: 1680px) { h1 { font-size: 218px; padding: 52px 0 34px; margin-left: -8px; } }
+.facts { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; border: 1px solid var(--line); }
+.facts > * { padding: 16px; border-left: 1px solid var(--line); margin: 0; }
+.facts > :first-child { border-left: 0; font: 500 18px/1.5 var(--display); max-width: none; }
+.facts dt { font-size: 12px; color: var(--dim); text-transform: uppercase; }
+.facts dd { margin: 4px 0 0; font: 700 28px/1 var(--mono); }
+.tick { overflow: hidden; border-bottom: 1px solid var(--line); white-space: nowrap; padding: 10px 0; font-size: 12px; text-transform: uppercase; color: var(--dim); }
+.tick div { display: inline-block; animation: tick 80s linear infinite; }
+.tick span { margin-right: 40px; } .tick b { color: var(--hot); font-weight: 400; }
+@keyframes tick { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .tick div { animation: none; } }
+.ctl { position: sticky; top: 0; z-index: 5; background: var(--bg); display: grid; grid-template-columns: minmax(0, 1fr); border-bottom: 1px solid var(--ink); margin-top: 40px; }
+.ctl label { display: flex; align-items: center; gap: 12px; padding: 0 16px; height: 56px; border: 1px solid var(--line); border-bottom: 0; }
+.ctl label span { color: var(--hot); }
+.ctl input { flex: 1; min-width: 0; background: none; border: 0; outline: 0; font-size: 16px; text-transform: uppercase; }
+.ctl input::placeholder { color: var(--dim); }
+.ctl label:focus-within { border-color: var(--hot); }
+.ctl kbd { font: inherit; font-size: 12px; color: var(--dim); border: 1px solid var(--line); padding: 2px 6px; }
+.cats { display: flex; overflow-x: auto; scrollbar-width: none; border: 1px solid var(--line); border-bottom: 0; }
+.cats button { flex: 1 0 auto; background: none; border: 0; border-left: 1px solid var(--line); padding: 0 14px; height: 40px; font-size: 12px; cursor: pointer; white-space: nowrap; }
+.cats button:first-child { border-left: 0; }
+.cats button:hover { background: var(--bg2); }
+.cats button[aria-pressed="true"] { background: var(--ink); color: var(--bg); font-weight: 700; }
+.cats i { font-style: normal; color: var(--dim); margin-left: 6px; } .cats button[aria-pressed="true"] i { color: inherit; }
+ol { list-style: none; margin: 0; padding: 0; }
+.r { display: grid; grid-template-columns: 5.5rem minmax(0, 1.5fr) 9rem minmax(0, 1fr); gap: 24px; align-items: center; padding: 14px 16px; border-bottom: 1px solid var(--line); }
+.r:hover, .r:focus-within { background: var(--hot); color: var(--hot-ink); }
+.r:hover .d, .r:hover .n small, .r:hover .k, .r:focus-within .d, .r:focus-within .n small, .r:focus-within .k { color: inherit; }
+.k { font: 700 24px/1 var(--mono); color: var(--dim); }
+.n { font: 800 26px/1.1 var(--display); font-stretch: 100%; letter-spacing: -0.02em; overflow-wrap: anywhere; }
+.n small { display: block; font: 400 12px/1.6 var(--mono); letter-spacing: 0; color: var(--dim); text-transform: uppercase; }
+.d { margin: 4px 0 0; font-size: 13px; color: var(--dim); display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; font-family: var(--display); }
+.s { font: 700 26px/1 var(--mono); text-align: right; letter-spacing: -0.03em; }
+.s small { display: block; margin-top: 4px; font-size: 11px; font-weight: 400; letter-spacing: 0; text-transform: uppercase; }
+.c { display: flex; border: 1px solid currentColor; min-width: 0; }
+.c code { flex: 1; min-width: 0; padding: 9px 12px; font: 400 12px/1.5 var(--mono); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.c button { flex: none; background: none; border: 0; border-left: 1px solid currentColor; padding: 0 12px; font-size: 12px; font-weight: 700; cursor: pointer; }
+.c button:hover, .c button[data-done] { background: var(--hot-ink); color: var(--hot); }
+.r:nth-child(-n+3) .n { font-size: 44px; font-stretch: 112%; } .r:nth-child(-n+3) .k, .r:nth-child(-n+3) .s { font-size: 40px; } .r:nth-child(-n+3) { padding-block: 26px; }
+.more { display: block; width: 100%; height: 64px; background: none; border: 1px solid var(--line); border-top: 0; cursor: pointer; text-transform: uppercase; font-weight: 700; }
+.more:hover { background: var(--ink); color: var(--bg); }
+.none { padding: 64px 16px; border-bottom: 1px solid var(--line); font: 800 32px/1.2 var(--display); }
+footer { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding: 24px 0 40px; font-size: 12px; color: var(--dim); text-transform: uppercase; }
+@media (max-width: 900px) {
+  .wrap { padding: 0 12px; } .top nav a:not(.cta) { display: none; }
+  .facts { grid-template-columns: 1fr 1fr 1fr; } .facts > :first-child { grid-column: 1 / -1; border-bottom: 1px solid var(--line); } .facts > :nth-child(2) { border-left: 0; } .facts dd { font-size: 18px; }
+  .r { grid-template-columns: 3rem minmax(0, 1fr) auto; gap: 12px; } .c { grid-column: 1 / -1; } .k { font-size: 16px; } .n { font-size: 20px; } .s { font-size: 18px; }
+  .r:nth-child(-n+3) .n { font-size: 26px; } .r:nth-child(-n+3) .k, .r:nth-child(-n+3) .s { font-size: 20px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a href="./kilostar.html">KILOSTAR / agent skill 榜</a>
+    <nav><a href="../README.md">收录规则</a><a data-repo href="#">GitHub</a><a class="cta" data-submit href="#">+ 提交 skill</a></nav></header>
+  <h1>KILO<b>★</b>STAR</h1>
+  <dl class="facts"><p>只收 1,000 star 以上的 agent skill。每周扫一遍 GitHub，给出仓库地址和一行安装命令。</p>
+    <div><dt>收录</dt><dd id="f-n">–</dd></div><div><dt>门槛</dt><dd>★1K+</dd></div><div><dt>更新</dt><dd id="f-d">–</dd></div></dl>
+  <div class="tick" aria-hidden="true"><div id="tick"></div></div>
+  <div class="ctl">
+    <label><span>&gt;</span><input id="q" type="search" placeholder="搜索 skill、作者或关键词" autocomplete="off" spellcheck="false" aria-label="搜索"><kbd>/</kbd></label>
+    <div class="cats" id="cats"></div>
+  </div>
+  <ol id="rows"></ol>
+  <button class="more" id="more" type="button" hidden>再来 60 条 ↓</button>
+  <footer><span>数据来自 GitHub 公开接口，star 为采集时数值</span><a data-repo href="#">源码与数据</a></footer>
+</div>
+<script src="common.js"></script>
+<script>
+(async () => {
+  const { el, fmt, CATS } = SU; SU.links();
+  const all = await SU.load(); let q = '', cat = '', n = 60;
+  document.getElementById('f-n').textContent = fmt(all.length);
+  document.getElementById('f-d').textContent = all.reduce((d, e) => (e.addedAt > d ? e.addedAt : d), '').slice(5);
+  const recent = [...all].sort((a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || '')).slice(0, 14);
+  const tick = document.getElementById('tick');
+  for (let i = 0; i < 2; i++) for (const e of recent) tick.append(el('span', {}, '最近活跃 ', e.repo, ' ', el('b', { text: '★' + SU.short(e.stars) })));
+  const rows = document.getElementById('rows'), cats = document.getElementById('cats'), more = document.getElementById('more');
+  function draw() {
+    const list = SU.filter(all, q, cat), base = SU.filter(all, q, '');
+    const count = {}; for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
+    cats.replaceChildren(...[['', '全部', base.length], ...Object.entries(CATS).map(([k, v]) => [k, v, count[k] || 0])]
+      .map(([k, v, c]) => el('button', { type: 'button', 'aria-pressed': String(cat === k), 'data-cat': k }, v, el('i', { text: c }))));
+    rows.replaceChildren(...list.slice(0, n).map((e, i) => el('li', { class: 'r' },
+      el('span', { class: 'k', text: String(i + 1).padStart(3, '0') }),
+      el('div', {}, el('a', { class: 'n', href: e.url, target: '_blank', rel: 'noopener' }, e.name, el('small', { text: `${e.owner} / ${CATS[e.category]} / ${SU.KINDS[e.kind]}` })), el('p', { class: 'd', text: e.desc })),
+      el('span', { class: 's' }, fmt(e.stars), el('small', { text: 'star' })),
+      e.install ? el('div', { class: 'c' }, el('code', { text: e.install }), el('button', { type: 'button', 'data-copy': e.install, text: 'COPY' }))
+        : el('a', { class: 'c', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: '清单类仓库，打开查看 ↗' })))));
+    if (!list.length) rows.replaceChildren(el('li', { class: 'none', text: '没有匹配的 skill。换个词，或者把它提交进来。' }));
+    more.hidden = list.length <= n;
+  }
+  document.getElementById('q').addEventListener('input', (ev) => { q = ev.target.value; n = 60; draw(); });
+  cats.addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) { cat = b.dataset.cat; n = 60; draw(); } });
+  more.addEventListener('click', () => { n += 60; draw(); });
+  rows.addEventListener('click', (ev) => { const b = ev.target.closest('[data-copy]'); if (b) SU.copy(b.dataset.copy, b, 'COPIED'); });
+  addEventListener('keydown', (ev) => { if (ev.key === '/' && document.activeElement.tagName !== 'INPUT') { ev.preventDefault(); document.getElementById('q').focus(); } });
+  draw();
+})();
+</script>
+</body>
+</html>
