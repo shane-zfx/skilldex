@@ -207,7 +207,7 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 /* use it from your agent */
 /* The /skilldex section and the footer share the last screen: together they fill it, so nothing of the directory shows above. */
 .last { display: flex; flex-direction: column; min-height: calc(100vh - var(--h-top)); min-height: calc(100svh - var(--h-top)); }
-.agent { flex: 1; scroll-margin-top: var(--h-top); padding: var(--sp-64) 0; border-top: var(--hair) solid var(--line); }
+.agent { flex: 1; display: grid; align-content: center; scroll-margin-top: var(--h-top); padding: var(--sp-64) 0; border-top: var(--hair) solid var(--line); }
 .agent__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-64); align-items: start; }
 .agent h2 { font-size: var(--fs-empty); line-height: var(--lh-snug); letter-spacing: var(--ls-display); }
 .agent__lead { max-width: var(--w-note); margin-top: var(--sp-16); color: var(--ink-soft); }
