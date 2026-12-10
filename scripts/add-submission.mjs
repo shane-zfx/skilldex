@@ -32,7 +32,7 @@ const TEXT = {
     longDescription: (n) => `please keep the description within ${n} characters.`,
     notFound: 'the repository was not found. Please check that it is public.',
     archived: 'the repository is archived.',
-    fewStars: (need, has) => `author submissions need at least ${need} stars; this repository has ${has}.`,
+    fewStars: (need, has) => `assisted listings need at least ${need} stars; this repository has ${has}.`,
     blocked: 'this repository is on the do-not-list. Leave a comment here if you think that is a mistake.',
     listed: (id) => `${id} is already listed. To change it, edit data/skills.json in a pull request.`,
     unreadable: 'the repository could not be read. Edit the issue later to try again.',

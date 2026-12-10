@@ -7,7 +7,7 @@ An index of highly starred agent skills on GitHub. Each entry has a link to the 
 - Site: GitHub Pages, plain static files, no build step
 - Data: [`data/skills.json`](data/skills.json)
 - Weekly update: a scheduled task runs [`scripts/collect.mjs`](scripts/collect.mjs) and reviews every new entry
-- Submissions: [fill in the form](../../issues/new?template=submit-skill.yml); a pull request is opened once the automatic check passes
+- Assisted listing: [fill in the form](../../issues/new?template=submit-skill.yml); a pull request is opened once the automatic check passes
 
 ## What gets listed
 
@@ -17,7 +17,7 @@ A repository is listed automatically when all of these hold:
 2. It presents itself as a skill, through topics such as `agent-skills` or `claude-skills`, or through its name and description.
 3. It really contains a `SKILL.md` or a `.claude-plugin/marketplace.json`, or it is a list of skills.
 
-Skills submitted by their authors are not held to the star minimum (`submissionMinStars`, 0 by default). They are marked "Author submitted" on the site and a maintainer confirms them before merging.
+Assisted listing means an author submits their own skill. These entries are not held to the star minimum (`submissionMinStars`, 0 by default). They are marked "Assisted listing" on the site and a maintainer confirms them before merging.
 
 To keep a repository out, add it to [`data/blocklist.json`](data/blocklist.json): `[{ "repo": "owner/name", "reason": "why" }]`.
 
@@ -41,14 +41,14 @@ To change an existing entry, edit `data/skills.json` in a pull request.
 | `installs` | Install commands, each `{ via, cmd }`: `npx` (universal), `claude` (plugin marketplace), `git` (plain clone), `author` (provided by the author). Empty for lists |
 | `kind` | `skill` (single skill), `collection` (skill pack), `list` |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
-| `source` | `auto` (collected) or `submitted` (by the author) |
+| `source` | `auto` (collected) or `submitted` (assisted listing) |
 | `stars` `avatar` `topics` `language` `license` `pushedAt` `skillCount` | Refreshed by the collector every week |
 
 The skills inside each pack are kept in `data/packs.json`: `{ "owner/repo": { pushedAt, total, skills: [folder, …] } }`, at most 60 per pack. The collector maintains this file; do not edit it by hand. The site uses it to offer `npx skills add owner/repo --skill name` for each skill.
 
 Descriptions in both languages are kept in `data/descriptions.json`: `{ "<id>": { source, zh, en } }`. `zh` is shown in the Chinese interface and `en` in the English one. Whichever language the original lacks is translated during the weekly update: an English original gets a Chinese version, an original containing Chinese gets an English one. `source` is the text the record was made from, so a changed description is picked up again. The file is maintained with `scripts/translate.mjs` (`pending`, `apply <file>`, `check`). `data/meta.json` holds the date of the last update shown on the site.
 
-Skills submitted by their authors are indexed in `data/submissions.json` (who submitted each one, from which issue, when, and whether its description has been translated). Untranslated submissions are translated first at the next weekly update. The file is rebuilt automatically; do not edit it by hand.
+Assisted listings are indexed in `data/submissions.json` (who submitted each one, from which issue, when, and whether its description has been translated). Untranslated submissions are translated first at the next weekly update. The file is rebuilt automatically; do not edit it by hand.
 
 The collector only refreshes the fields in the last row of the table (and the description of collected entries). Everything else is left alone once written, so hand edits are safe.
 
@@ -68,4 +68,4 @@ The collector needs Node 22 and git. Searches are faster with `GITHUB_TOKEN` set
 
 In the repository, go to Settings → Pages → Source, choose "Deploy from a branch", branch `main`, folder `/ (root)`.
 
-The submission flow also needs Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests".
+The assisted-listing flow also needs Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests".
