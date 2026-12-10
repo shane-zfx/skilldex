@@ -10,6 +10,8 @@
       searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: '再显示 60 个',
       all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
       copy: '复制', copied: '已复制', toast: '已复制到剪贴板', copyAria: (name, cmd) => `复制 ${name} 的安装命令：${cmd}`,
+      showSkills: (n) => `展开 ${n} 个 skill`, hideSkills: (n) => `收起 ${n} 个 skill`, moreWays: '其他安装方式', lessWays: '收起其他方式', includes: '包含',
+      packNote: '每个 skill 可以单独安装，点一下就复制对应的命令。', andMore: (n) => `还有 ${n} 个，去仓库查看`,
       listOnly: '清单类仓库，无需安装', open: '打开', noDesc: '作者没有填写说明。', skills: (n) => `${n} 个 skill`, submitted: '作者提交',
       emptyTitle: (q) => (q ? `没有找到“${q}”` : '这个分类下还没有内容'), emptyHint: '换个关键词试试，英文关键词通常命中更多；也可以把它提交进来。',
       errorTitle: '数据没有加载出来', errorA: '可能是网络问题，', errorRetry: '刷新重试', errorB: '，或直接查看仓库里的 data/skills.json。',
@@ -29,6 +31,8 @@
       searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: 'Show 60 more',
       all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
       copy: 'Copy', copied: 'Copied', toast: 'Copied to clipboard', copyAria: (name, cmd) => `Copy the install command for ${name}: ${cmd}`,
+      showSkills: (n) => `Show ${n} skills`, hideSkills: (n) => `Hide ${n} skills`, moreWays: 'Other ways to install', lessWays: 'Hide other ways', includes: 'Includes',
+      packNote: 'Each skill installs on its own. Click one to copy its command.', andMore: (n) => `${n} more in the repository`,
       listOnly: 'A list, nothing to install', open: 'Open', noDesc: 'No description provided.', skills: (n) => `${n} skills`, submitted: 'Author submitted',
       emptyTitle: (q) => (q ? `Nothing found for “${q}”` : 'Nothing in this category yet'), emptyHint: 'Try another keyword, or submit the skill you were looking for.',
       errorTitle: 'The data did not load', errorA: 'This may be a network problem. ', errorRetry: 'Reload', errorB: ', or read data/skills.json in the repository.',
@@ -53,6 +57,7 @@
   const nf = new Intl.NumberFormat('en-US');
   const rows = $('rows'), inputs = [$('q'), $('q2')];
   let all = [], shown = PAGE, failed = false, minStars = 0;
+  const openPacks = new Set(), openWays = new Set(); // rows the reader has expanded
 
   const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
   const repo = host.endsWith('.github.io') && first ? `${host.split('.')[0]}/${first}` : document.documentElement.dataset.repo;
@@ -76,7 +81,7 @@
       if (v == null || v === false) continue;
       if (k === 'text') n.textContent = v; else if (k === 'class') n.className = v; else n.setAttribute(k, v === true ? '' : v);
     }
-    for (const c of kids.flat()) if (c) n.append(c);
+    for (const c of kids.flat(Infinity)) if (c) n.append(c);
     return n;
   }
 
@@ -112,20 +117,44 @@
     }[state.sort]);
   }
 
+  const command = (e, c, label) => el('button', { type: 'button', class: 'cmd', 'data-copy': c.cmd, title: `${T.via[c.via] ? T.via[c.via] + ': ' : ''}${c.cmd}`, 'aria-label': T.copyAria(e.name, c.cmd) },
+    label && T.viaName[c.via] && el('i', { text: T.viaName[c.via] }), el('code', { text: c.cmd }), el('span', { text: T.copy }));
+
   function row(e, i, words) {
-    const get = e._installs.length
-      ? e._installs.map((c) => el('button', { type: 'button', class: 'cmd', 'data-copy': c.cmd, title: `${T.via[c.via] ? T.via[c.via] + ': ' : ''}${c.cmd}`, 'aria-label': T.copyAria(e.name, c.cmd) },
-          T.viaName[c.via] && el('i', { text: T.viaName[c.via] }), el('code', { text: c.cmd }), el('span', { text: T.copy })))
+    // npx is the one command shown by default; the rest sit behind a toggle.
+    const main = e._installs.find((c) => c.via === 'npx') || e._installs[0];
+    const rest = e._installs.filter((c) => c !== main);
+    const waysOpen = openWays.has(e.id), packOpen = openPacks.has(e.id);
+    const get = main
+      ? [command(e, main, waysOpen),
+        waysOpen && rest.map((c) => command(e, c, true)),
+        rest.length > 0 && el('button', { type: 'button', class: 'link', 'data-ways': e.id, 'aria-expanded': String(waysOpen), text: waysOpen ? T.lessWays : T.moreWays })]
       : el('a', { class: 'cmd cmd--link', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: T.listOnly }), el('span', { text: T.open }));
+    const inner = e._skills || [];
+    const hits = words.length ? inner.filter((sk) => words.some((w) => sk.name.toLowerCase().includes(w))) : [];
+    const pack = packOpen && inner.length > 0 && el('div', { class: 'pack' },
+      el('p', { class: 'pack__note', text: T.packNote }),
+      el('ul', {}, [...hits, ...inner.filter((sk) => !hits.includes(sk))].map((sk) => {
+        const cmd = `npx skills add ${e.repo} --skill ${sk.name}`;
+        return el('li', { class: 'sk' },
+          el('a', { href: `https://github.com/${e.repo}/tree/HEAD/${sk.path}`, target: '_blank', rel: 'noopener' }, lit(sk.name, words)),
+          el('button', { type: 'button', 'data-copy': cmd, title: cmd, 'aria-label': T.copyAria(sk.name, cmd) }, el('span', { text: T.copy })));
+      })),
+      e._packTotal > inner.length && el('p', { class: 'pack__more' }, el('a', { href: e.url, target: '_blank', rel: 'noopener', text: T.andMore(nf.format(e._packTotal - inner.length)) })));
     return el('li', { class: 'row' },
       el('div', { class: 'av', style: tint(e.category) }, face(e, 144)),
       el('div', {},
         el('h3', { class: 'n' }, el('a', { href: e.url, target: '_blank', rel: 'noopener' }, lit(e.name, words)), el('span', { class: 'o' }, lit(e._owner, words))),
         el('p', { class: 'd' }, lit(desc(e), words)),
+        hits.length > 0 && el('p', { class: 'inc' }, `${T.includes} `, hits.slice(0, 6).map((sk, k) => [k ? ', ' : '', lit(sk.name, words)])),
         el('ul', { class: 'm' }, el('li', { class: 'tag', style: tint(e.category), text: T.cats[e.category] || e.category }), el('li', { text: T.kinds[e.kind] || e.kind }),
-          e.skillCount > 1 && el('li', { text: T.skills(nf.format(e.skillCount)) }), e.source === 'submitted' && el('li', { text: T.submitted }),
+          inner.length > 0
+            ? el('li', {}, el('button', { type: 'button', class: 'link', 'data-pack': e.id, 'aria-expanded': String(packOpen), text: (packOpen ? T.hideSkills : T.showSkills)(nf.format(e._packTotal)) }))
+            : e.skillCount > 1 && el('li', { text: T.skills(nf.format(e.skillCount)) }),
+          e.source === 'submitted' && el('li', { text: T.submitted }),
           e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license }))),
-      el('div', { class: 'get' }, el('p', { class: 's' }, '★ ' + nf.format(e.stars), el('small', { text: `#${i + 1}` })), get));
+      el('div', { class: 'get' }, el('p', { class: 's' }, '★ ' + nf.format(e.stars), el('small', { text: `#${i + 1}` })), get),
+      pack);
   }
 
   function chrome() {
@@ -240,7 +269,19 @@
     if (!failed) categories();
     render();
   });
-  rows.addEventListener('click', (ev) => { const b = ev.target.closest('[data-copy]'); if (b) copy(b); });
+  rows.addEventListener('click', (ev) => {
+    const b = ev.target.closest('button');
+    if (!b) return;
+    if (b.dataset.copy) return copy(b);
+    const [set, id] = b.dataset.pack ? [openPacks, b.dataset.pack] : b.dataset.ways ? [openWays, b.dataset.ways] : [];
+    if (!set) return;
+    set.has(id) ? set.delete(id) : set.add(id);
+    const y = b.getBoundingClientRect().top;
+    render();
+    // Keep the toggle under the pointer after the row grows or shrinks.
+    const again = rows.querySelector(`[data-${b.dataset.pack ? 'pack' : 'ways'}="${CSS.escape(id)}"]`);
+    if (again) { scrollBy(0, again.getBoundingClientRect().top - y); again.focus({ preventScroll: true }); }
+  });
   addEventListener('keydown', (ev) => {
     if (ev.key !== '/' || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) return;
     ev.preventDefault();
@@ -295,6 +336,18 @@
       categories();
       render();
       if (location.hash === '#directory' || state.q || state.cat) toDirectory();
+      // The skills inside each pack arrive separately so the list shows up fast.
+      fetch('data/packs.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : {})).then((packs) => {
+        for (const e of all) {
+          const pack = !e.path && packs[e.repo];
+          if (!pack || !pack.skills.length) continue;
+          const seen = new Set();
+          e._skills = pack.skills.map((p) => ({ name: p.split('/').pop(), path: p })).filter((sk) => !seen.has(sk.name) && seen.add(sk.name));
+          e._packTotal = pack.total;
+          e._text += ' ' + e._skills.map((sk) => sk.name.toLowerCase()).join(' ');
+        }
+        render();
+      }).catch(() => {});
     } catch (err) {
       console.error(err);
       failed = true;

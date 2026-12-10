@@ -112,6 +112,24 @@ await pool(candidates, 6, async (item) => {
 
 const next = sortEntries([...entries, ...added]);
 
+// 4. For skill packs, list the skills inside so each can be installed on its
+// own. A pack is only read again when it has been pushed to since last time.
+const PACKS = path.join(ROOT, 'data', 'packs.json');
+const PACK_LIMIT = 60;
+const packs = await readJson(PACKS, {});
+const stale = next.filter((e) => e.kind === 'collection' && !e.path && packs[e.repo]?.pushedAt !== e.pushedAt);
+await pool(stale, 6, async (e) => {
+  const result = await probe(e.repo);
+  if (!result) return;
+  const inner = result.skillPaths.filter(Boolean)
+    .sort((x, y) => x.split('/').length - y.split('/').length || x.localeCompare(y));
+  packs[e.repo] = { pushedAt: e.pushedAt, total: inner.length, skills: inner.slice(0, PACK_LIMIT) };
+  if (result.skillPaths.length) e.skillCount = result.skillPaths.length;
+});
+const listed = new Set(next.filter((e) => e.kind === 'collection').map((e) => e.repo));
+const nextPacks = Object.fromEntries(Object.entries(packs).filter(([repo]) => listed.has(repo)).sort(([x], [y]) => x.localeCompare(y)));
+console.error(`skill packs read: ${stale.length}`);
+
 console.error(`\nrefreshed ${refreshed}, added ${added.length}, skipped ${skipped.length}, unreadable ${unreadable.length}, not found ${unresolved.length}`);
 const report = {
   added: added.map((e) => ({ id: e.id, stars: e.stars, kind: e.kind, description: e.description })),
@@ -120,4 +138,7 @@ const report = {
   skipped: skipped.sort(),
 };
 console.log(JSON.stringify(report, null, 2));
-if (!dryRun) await writeJson(DATA, next);
+if (!dryRun) {
+  await writeJson(DATA, next);
+  await writeJson(PACKS, nextPacks);
+}

@@ -44,6 +44,8 @@ An index of highly starred agent skills on GitHub: repository links, one-line su
 | `source` | `auto` 自动收录，`submitted` 作者提交 |
 | `stars` `topics` `language` `license` `pushedAt` `skillCount` | 采集器每周刷新 |
 
+技能集内部的 skill 列表单独放在 `data/packs.json`：`{ "owner/repo": { pushedAt, total, skills: [目录, …] } }`，每个技能集最多列 60 个，由采集器维护，不要手工改。页面用它生成每个 skill 的 `npx skills add owner/repo --skill 名称` 命令。
+
 采集器只刷新最后一行的统计字段，其余字段一经写入就不再覆盖，可以放心手工修改。
 
 ## 本地运行
