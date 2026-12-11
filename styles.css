@@ -219,6 +219,26 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 .egs code { font-family: var(--mono); font-size: var(--fs-base); }
 .egs span { font-size: var(--fs-md); color: var(--muted); }
 
+/* The plain category pages written by scripts/pages.mjs: no script, the same tokens. */
+.doc__nav { display: flex; align-items: center; gap: var(--sp-20); min-width: 0; }
+.doc__nav a { text-decoration: none; }
+.doc__pill { display: inline-flex; align-items: center; height: var(--top-ctl); padding: 0 var(--sp-24); border-radius: var(--r-xl); background: var(--white); }
+.doc__main { max-width: var(--w-page); margin: 0 auto; padding: calc(var(--h-top) + var(--sp-64)) var(--pad) var(--sp-96); }
+.doc h1 { font-size: var(--fs-title); font-weight: var(--fw-regular); line-height: var(--lh-tight); letter-spacing: var(--ls-display); }
+.doc__lead { max-width: var(--w-text); margin-top: var(--sp-20); color: var(--ink-soft); }
+.doc__list { margin-top: var(--sp-48); padding: 0; list-style: none; }
+.doc__list li { padding: var(--sp-24) 0; border-top: var(--hair) solid var(--line); }
+.doc__list h2 { font-size: var(--fs-name); font-weight: var(--fw-regular); line-height: var(--lh-snug); letter-spacing: var(--ls-display); }
+.doc__list h2 a { text-decoration: none; }
+.doc__list h2 a:hover { text-decoration: underline; }
+.doc__list small { margin-left: var(--sp-8); font-size: var(--fs-md); letter-spacing: var(--ls-none); color: var(--muted); white-space: nowrap; }
+.doc__list p { max-width: var(--w-text); margin-top: var(--sp-8); color: var(--ink-soft); }
+.doc__list code { display: inline-block; max-width: 100%; margin-top: var(--sp-12); padding: var(--sp-8) var(--sp-14); border-radius: var(--r-md); background: var(--white); font-family: var(--mono); font-size: var(--fs-md); overflow-wrap: anywhere; }
+.doc__cats { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-8); margin-top: var(--sp-48); padding-top: var(--sp-24); border-top: var(--hair) solid var(--line); }
+.doc__cats h2 { margin-right: var(--sp-8); font-size: var(--fs-md); font-weight: var(--fw-regular); color: var(--muted); }
+.doc__cats a { display: inline-flex; align-items: center; height: var(--ctl-md); padding: 0 var(--sp-14); border-radius: var(--r-md); background: var(--white); font-size: var(--fs-md); text-decoration: none; }
+.foot__cats { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--sp-4) var(--sp-16); font-size: var(--fs-md); }
+
 /* closing block */
 .foot { overflow: hidden; background: var(--yellow); padding: var(--sp-72) var(--pad) var(--sp-40); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--sp-48); align-items: end; }
 .foot__mark { font-size: var(--fs-mark); font-weight: var(--fw-medium); line-height: var(--lh-mark); letter-spacing: var(--ls-mark); }

@@ -202,5 +202,6 @@ if (!dryRun) {
   await writeJson(DATA, next);
   await writeJson(PACKS, nextPacks);
   await syncSubmissions(next, descriptions); // index of author submissions, for the translation step
+  await import('./pages.mjs'); // the plain pages search engines read are rebuilt from the new data
   await writeJson(path.join(ROOT, 'data', 'meta.json'), { updatedAt: today(), trendFrom }); // shown on the site: "last updated", and the date star gains are counted from
 }

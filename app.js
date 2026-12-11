@@ -292,6 +292,8 @@
     $('rules').textContent = T.rules(nf.format(minStars));
     $('updated').textContent = updatedAt ? T.updated(updatedAt) : '';
     $('totop').setAttribute('aria-label', T.toTop);
+    // the footer's links to the plain category pages follow the language
+    for (const a of $('foot-cats').children) { const key = a.getAttribute('href').split('/').slice(-2)[0]; a.textContent = T.cats[key]; a.setAttribute('href', `${lang === 'zh' ? 'zh/' : ''}c/${key}/`); }
     $('chips-prev').setAttribute('aria-label', T.chipsPrev);
     $('chips-next').setAttribute('aria-label', T.chipsNext);
     $('totop').title = T.toTop;

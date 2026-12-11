@@ -42,6 +42,12 @@ export const SUBMISSIONS = path.join(ROOT, 'data', 'submissions.json');
 export const HISTORY = path.join(ROOT, 'data', 'history.json'); // star counts of the last few weeks, for the gains
 export const REVIEW = path.join(ROOT, 'data', 'review.json'); // entries nobody has checked yet
 
+// Category names, English then Chinese. The site (app.js) and the /skilldex script keep their own copies.
+export const CATEGORIES = {
+  dev: ['Engineering', '开发工程'], design: ['Design', '设计前端'], automation: ['Automation', '自动化'], data: ['Research', '数据研究'],
+  writing: ['Writing', '写作营销'], docs: ['Knowledge', '文档知识'], security: ['Security', '安全'], collection: ['Collections', '合集清单'], other: ['Other', '其他'],
+};
+
 export const hasChinese = (text) => /[\u3400-\u9fff]/.test(text || '');
 
 /**
