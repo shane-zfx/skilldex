@@ -209,7 +209,7 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 /* use it from your agent */
 /* The /skilldex section and the footer share the last screen: together they fill it, so nothing of the directory shows above. */
 .last { display: flex; flex-direction: column; min-height: calc(100vh - var(--h-top)); min-height: calc(100svh - var(--h-top)); }
-.agent { flex: 1; display: grid; align-content: center; scroll-margin-top: var(--h-top); padding: var(--sp-64) 0; border-top: var(--hair) solid var(--line); }
+.agent { flex: 1; display: grid; align-content: center; scroll-margin-top: var(--h-top); padding: var(--sp-32) 0; border-top: var(--hair) solid var(--line); }
 .agent__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--sp-64); align-items: start; }
 .agent h2 { font-size: var(--fs-empty); line-height: var(--lh-snug); letter-spacing: var(--ls-display); }
 .agent__lead { max-width: var(--w-note); margin-top: var(--sp-16); color: var(--ink-soft); }
@@ -241,13 +241,13 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 .foot__cats { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--sp-4) var(--sp-16); font-size: var(--fs-md); }
 
 /* closing block */
-.foot { overflow: hidden; background: var(--yellow); padding: var(--sp-72) var(--pad) var(--sp-40); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--sp-48); align-items: end; }
+.foot { overflow: hidden; background: var(--yellow); padding: var(--sp-40) var(--pad) var(--sp-24); display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: var(--sp-48); align-items: end; }
 .foot__mark { font-size: var(--fs-mark); font-weight: var(--fw-medium); line-height: var(--lh-mark); letter-spacing: var(--ls-mark); }
-.foot__cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--sp-32); padding-top: var(--sp-28); border-top: var(--hair) solid var(--ink); }
+.foot__cols { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: var(--sp-20) var(--sp-32); padding-top: var(--sp-24); border-top: var(--hair) solid var(--ink); }
 .foot h2 { margin-bottom: var(--sp-10); font-size: var(--fs-2xl); letter-spacing: var(--ls-label); }
 .foot li { margin-bottom: var(--sp-4); }
 .foot a { padding-bottom: var(--sp-2); text-decoration: none; }
-.foot__note { grid-column: 1 / -1; padding-top: var(--sp-20); border-top: var(--hair) solid var(--ink); font-size: var(--fs-md); }
+.foot__note { grid-column: 1 / -1; padding-top: var(--sp-14); border-top: var(--hair) solid var(--ink); font-size: var(--fs-md); }
 .totop { position: fixed; right: var(--sp-24); bottom: var(--sp-24); z-index: var(--z-float); display: grid; place-items: center; width: var(--ctl-xl); height: var(--ctl-xl); border: 0; border-radius: var(--r-xl); background: var(--white); cursor: pointer; box-shadow: var(--shadow-float); transition: transform var(--t-quick) var(--spring), background-color var(--t-slow) var(--expo); }
 .totop:hover { transform: scale(var(--grow-md)); background: var(--yellow); }
 .totop .icon { transition: transform var(--t-quick) var(--spring); }
