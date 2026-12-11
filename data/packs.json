@@ -412,7 +412,7 @@
     ]
   },
   "AgentWorkforce/relay": {
-    "pushedAt": "2026-12-11T07:14:40Z",
+    "pushedAt": "2026-12-11T09:10:13Z",
     "total": 30,
     "skills": [
       ".openskills/writing-relayflows",
@@ -660,7 +660,7 @@
     ]
   },
   "aipoch/open-science": {
-    "pushedAt": "2026-12-11T07:35:55Z",
+    "pushedAt": "2026-12-11T10:05:00Z",
     "total": 30,
     "skills": [
       "resources/skills/3d-assets",
@@ -805,7 +805,7 @@
     ]
   },
   "alibaba/skill-up": {
-    "pushedAt": "2026-12-11T08:39:17Z",
+    "pushedAt": "2026-12-11T10:13:59Z",
     "total": 36,
     "skills": [
       "examples/code-stats",
@@ -1985,7 +1985,7 @@
     ]
   },
   "career-ops-hq/career-ops": {
-    "pushedAt": "2026-12-11T09:02:33Z",
+    "pushedAt": "2026-12-11T10:11:23Z",
     "total": 15,
     "skills": [
       "plugins/apify",
@@ -2216,7 +2216,7 @@
     ]
   },
   "CherryHQ/cherry-studio": {
-    "pushedAt": "2026-12-11T09:03:04Z",
+    "pushedAt": "2026-12-11T10:14:21Z",
     "total": 41,
     "skills": [
       ".agents/skills/agent-notes",
@@ -2451,7 +2451,7 @@
     ]
   },
   "code-yeongyu/oh-my-openagent": {
-    "pushedAt": "2026-12-11T09:01:41Z",
+    "pushedAt": "2026-12-11T10:11:27Z",
     "total": 61,
     "skills": [
       ".agents/skills/codex-qa",
@@ -2995,7 +2995,7 @@
     ]
   },
   "daymade/claude-code-skills": {
-    "pushedAt": "2026-12-11T09:02:37Z",
+    "pushedAt": "2026-12-11T10:04:13Z",
     "total": 130,
     "skills": [
       "agent-message",
@@ -3254,7 +3254,7 @@
     ]
   },
   "digitalsamba/agent-video-toolkit": {
-    "pushedAt": "2026-12-11T08:51:56Z",
+    "pushedAt": "2026-12-11T10:08:27Z",
     "total": 17,
     "skills": [
       "skills/video-toolkit",
@@ -3343,7 +3343,7 @@
     ]
   },
   "dotnet/skills": {
-    "pushedAt": "2026-12-11T08:58:04Z",
+    "pushedAt": "2026-12-11T09:49:36Z",
     "total": 117,
     "skills": [
       ".agents/skills/authoring-github-workflows",
@@ -3602,7 +3602,7 @@
     ]
   },
   "eclipse-theia/theia": {
-    "pushedAt": "2026-12-11T08:36:47Z",
+    "pushedAt": "2026-12-11T09:43:42Z",
     "total": 2,
     "skills": [
       ".agents/skills/update-default-models",
@@ -3815,7 +3815,7 @@
     ]
   },
   "erkamyaman/rust-anything": {
-    "pushedAt": "2026-12-11T08:45:09Z",
+    "pushedAt": "2026-12-11T09:41:41Z",
     "total": 3,
     "skills": [
       "skills/rust-anything",
@@ -4140,8 +4140,8 @@
     ]
   },
   "forcedotcom/sf-skills": {
-    "pushedAt": "2026-12-09T05:08:52Z",
-    "total": 444,
+    "pushedAt": "2026-12-11T09:25:39Z",
+    "total": 450,
     "skills": [
       "skills/afcc-setup-coordinate",
       "skills/agentforce-architecture-analyze",
@@ -4153,6 +4153,9 @@
       "skills/agentforce-offline-experimentation-run",
       "skills/agentforce-persona-generate",
       "skills/agentforce-test",
+      "skills/agentforce-voice-generate",
+      "skills/agentforce-voice-readiness-analyze",
+      "skills/agentic-mobile-apps-create",
       "skills/automation-flow-generate",
       "skills/automation-sandbox-post-copy-config-generate",
       "skills/automation-sandbox-post-copy-configure",
@@ -4168,7 +4171,10 @@
       "skills/consumer-goods-tpe-dashboard-custom-kpi-configure",
       "skills/consumer-goods-tpe-datakit-deploy",
       "skills/crm-analytics-wave-generate",
+      "skills/data360-ace-agent-configure",
+      "skills/data360-ace-telemetry-observe",
       "skills/data360-code-extension-generate",
+      "skills/data360-context-pack-generate",
       "skills/design-systems-slds-apply",
       "skills/design-systems-slds-validate",
       "skills/design-systems-slds2-migrate",
@@ -4196,13 +4202,7 @@
       "skills/dx-org-snapshot-manage",
       "skills/dx-org-switch",
       "skills/dx-org-trial-expiration-check",
-      "skills/dx-packaging-convert-1gp-to-2gp-create",
-      "skills/dx-packaging-move-to-2gp-migrate",
-      "skills/dx-packaging-move-to-2gp-subscriber-migration-plan-generate",
-      "skills/dx-packaging-push-upgrade-configure",
-      "skills/dx-pkg-post-install-configure",
-      "skills/dx-scratch-def-configure",
-      "skills/education-cloud-academic-calendar-generate"
+      "skills/dx-packaging-convert-1gp-to-2gp-create"
     ]
   },
   "Forward-Future/loopy": {
@@ -5049,7 +5049,7 @@
     ]
   },
   "heygen-com/hyperframes": {
-    "pushedAt": "2026-12-11T09:01:23Z",
+    "pushedAt": "2026-12-11T10:12:57Z",
     "total": 29,
     "skills": [
       "skills/figma",
@@ -5420,7 +5420,7 @@
     ]
   },
   "iflytek/skillhub": {
-    "pushedAt": "2026-12-11T08:49:21Z",
+    "pushedAt": "2026-12-11T10:11:08Z",
     "total": 30,
     "skills": [
       "examples/skill-authoring",
@@ -6022,7 +6022,7 @@
     ]
   },
   "jeremylongshore/tons-of-skills-marketplace": {
-    "pushedAt": "2026-12-11T08:42:47Z",
+    "pushedAt": "2026-12-11T10:05:09Z",
     "total": 5743,
     "skills": [
       ".agents/skills/beads",
@@ -6095,7 +6095,7 @@
     ]
   },
   "JetBrains/thinkrail": {
-    "pushedAt": "2026-12-11T07:00:29Z",
+    "pushedAt": "2026-12-11T10:10:45Z",
     "total": 18,
     "skills": [
       ".agents/skills/upgrading-core-dependencies",
@@ -6202,7 +6202,7 @@
     ]
   },
   "JimLiu/baocut": {
-    "pushedAt": "2026-12-10T16:44:54Z",
+    "pushedAt": "2026-12-11T09:29:07Z",
     "total": 27,
     "skills": [
       "skills/baocut",
@@ -6986,7 +6986,7 @@
     ]
   },
   "LilMGenius/paperthin": {
-    "pushedAt": "2026-12-11T08:58:02Z",
+    "pushedAt": "2026-12-11T09:12:01Z",
     "total": 45,
     "skills": [
       "skills/breadth/labelchk",
@@ -7266,7 +7266,7 @@
     ]
   },
   "maxritter/qualitylayer": {
-    "pushedAt": "2026-12-11T01:21:46Z",
+    "pushedAt": "2026-12-11T09:45:36Z",
     "total": 6,
     "skills": [
       "docs/site/skills/website-screenshots",
@@ -7275,6 +7275,29 @@
       "qualitylayer/src/skills/ql-manage",
       "qualitylayer/src/skills/ql-quality",
       "qualitylayer/src/skills/ql-workflow"
+    ]
+  },
+  "mcncarl/yichen-skills": {
+    "pushedAt": "2026-12-07T16:21:15Z",
+    "total": 17,
+    "skills": [
+      "yichen-agent-memory",
+      "yichen-asr",
+      "yichen-bookmarks-export",
+      "yichen-chatgpt-web-research",
+      "yichen-codex-chatgpt",
+      "yichen-content-archive",
+      "yichen-mac-wechat-dual-open",
+      "yichen-unified-search",
+      "yichen-web-research",
+      "yichen-wechat-local-vault",
+      "yichen-wechat-mp-batch-exporter",
+      "yichen-wecom-local-vault",
+      "yichen-wecom-operations",
+      "yichen-worldforge-3d",
+      "yichen-x-article-draft-uploader",
+      "yichen-x-slicer",
+      "plugins/yichen-grok-consult/skills/yichen-grok-consult"
     ]
   },
   "mdpsec/bug-bounty-hunting-prompts": {
@@ -7355,8 +7378,8 @@
     ]
   },
   "MengTo/Skills": {
-    "pushedAt": "2026-12-11T08:36:52Z",
-    "total": 288,
+    "pushedAt": "2026-12-11T09:09:33Z",
+    "total": 289,
     "skills": [
       "agent-skills/3d/3d-cloth-material",
       "agent-skills/3d/3d-construction-sequence",
@@ -7421,7 +7444,7 @@
     ]
   },
   "metalbear-co/mirrord": {
-    "pushedAt": "2026-12-11T08:54:47Z",
+    "pushedAt": "2026-12-11T09:45:18Z",
     "total": 14,
     "skills": [
       "skills/skills/mirrord-beyond",
@@ -7586,7 +7609,7 @@
     ]
   },
   "microsoft/power-platform-skills": {
-    "pushedAt": "2026-12-11T09:00:18Z",
+    "pushedAt": "2026-12-11T10:07:43Z",
     "total": 136,
     "skills": [
       "plugins/canvas-apps/skills/add-data-source",
@@ -7742,8 +7765,8 @@
     ]
   },
   "mohitagw15856/pm-claude-skills": {
-    "pushedAt": "2026-12-10T20:52:55Z",
-    "total": 3983,
+    "pushedAt": "2026-12-11T10:03:52Z",
+    "total": 4141,
     "skills": [
       "skills/360-feedback-template",
       "skills/401k-plan-decoder",
@@ -7841,7 +7864,7 @@
     ]
   },
   "morluto/rea": {
-    "pushedAt": "2026-12-11T09:03:11Z",
+    "pushedAt": "2026-12-11T10:12:59Z",
     "total": 8,
     "skills": [
       ".agents/skills/rea-analysis-optimization",
@@ -7959,7 +7982,7 @@
     ]
   },
   "mvschwarz/openrig": {
-    "pushedAt": "2026-12-11T06:56:59Z",
+    "pushedAt": "2026-12-11T10:00:37Z",
     "total": 100,
     "skills": [
       "skills/rigs",
@@ -8055,7 +8078,7 @@
     ]
   },
   "nanocoai/nanoclaw": {
-    "pushedAt": "2026-12-10T18:29:01Z",
+    "pushedAt": "2026-12-11T10:01:36Z",
     "total": 64,
     "skills": [
       ".claude/skills/add-anydoc",
@@ -8351,7 +8374,7 @@
     ]
   },
   "nexu-io/opengame": {
-    "pushedAt": "2026-12-11T09:02:30Z",
+    "pushedAt": "2026-12-11T10:15:56Z",
     "total": 458,
     "skills": [
       ".codex-plugin/onboarding",
@@ -8417,7 +8440,7 @@
     ]
   },
   "nexu-io/openmotion": {
-    "pushedAt": "2026-12-11T03:56:26Z",
+    "pushedAt": "2026-12-11T10:04:22Z",
     "total": 432,
     "skills": [
       ".codex-plugin/onboarding",
@@ -9152,7 +9175,7 @@
     ]
   },
   "paperclipai/paperclip": {
-    "pushedAt": "2026-12-11T09:00:57Z",
+    "pushedAt": "2026-12-11T09:48:56Z",
     "total": 86,
     "skills": [
       "skills/agentmail",
@@ -9549,7 +9572,7 @@
     ]
   },
   "Pinvou/pinvou-agent": {
-    "pushedAt": "2026-12-11T09:02:55Z",
+    "pushedAt": "2026-12-11T10:11:33Z",
     "total": 36,
     "skills": [
       "pinvou3-app/src-tauri/resources/common/skill-marketplace/government-writing",
@@ -10249,7 +10272,7 @@
     ]
   },
   "scenario-labs/skills": {
-    "pushedAt": "2026-12-11T01:36:29Z",
+    "pushedAt": "2026-12-11T10:15:49Z",
     "total": 192,
     "skills": [
       "skills/scenario",
@@ -10539,7 +10562,7 @@
     ]
   },
   "silverstein/minutes": {
-    "pushedAt": "2026-12-11T08:19:53Z",
+    "pushedAt": "2026-12-11T09:04:21Z",
     "total": 175,
     "skills": [
       ".opencode/skills/minutes-brief",
@@ -10781,7 +10804,7 @@
     ]
   },
   "software-mansion/argent": {
-    "pushedAt": "2026-12-11T08:54:04Z",
+    "pushedAt": "2026-12-11T10:04:57Z",
     "total": 6,
     "skills": [
       "packages/skills/skills/argent-create-e2e",
@@ -11179,7 +11202,7 @@
     ]
   },
   "thedotmack/claude-mem": {
-    "pushedAt": "2026-12-11T09:02:22Z",
+    "pushedAt": "2026-12-11T10:08:49Z",
     "total": 47,
     "skills": [
       "openclaw",
@@ -11232,7 +11255,7 @@
     ]
   },
   "ThinkInAIXYZ/deepchat": {
-    "pushedAt": "2026-12-11T09:00:50Z",
+    "pushedAt": "2026-12-11T10:02:14Z",
     "total": 24,
     "skills": [
       ".agents/skills/add-provider",
@@ -11328,7 +11351,7 @@
     ]
   },
   "topoteretes/cognee": {
-    "pushedAt": "2026-12-11T09:02:23Z",
+    "pushedAt": "2026-12-11T09:31:41Z",
     "total": 27,
     "skills": [
       "cognee",
@@ -12149,7 +12172,7 @@
     ]
   },
   "yikart/AiToEarn": {
-    "pushedAt": "2026-12-11T07:52:40Z",
+    "pushedAt": "2026-12-11T10:10:54Z",
     "total": 77,
     "skills": [
       "skills/aitoearn",
