@@ -9,7 +9,7 @@
 // kind, category); only the stats are refreshed.
 import path from 'node:path';
 import {
-  ROOT, DATA, BLOCKLIST, REVIEW, SUBMISSIONS, headOf, queueReview, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
+  ROOT, DATA, BLOCKLIST, REVIEW, SUBMISSIONS, headOf, queueReview, trend, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
   categoryFor, stats, today, sortEntries, pool, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
@@ -198,8 +198,9 @@ if (!dryRun) {
   }
   // New entries wait in the review queue until the weekly task has checked them.
   await queueReview(next, added.map((e) => ({ id: e.id, by: 'action' })));
+  const trendFrom = await trend(next, moved);
   await writeJson(DATA, next);
   await writeJson(PACKS, nextPacks);
   await syncSubmissions(next, descriptions); // index of author submissions, for the translation step
-  await writeJson(path.join(ROOT, 'data', 'meta.json'), { updatedAt: today() }); // shown on the site as "last updated"
+  await writeJson(path.join(ROOT, 'data', 'meta.json'), { updatedAt: today(), trendFrom }); // shown on the site: "last updated", and the date star gains are counted from
 }

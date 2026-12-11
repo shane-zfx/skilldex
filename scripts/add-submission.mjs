@@ -44,6 +44,7 @@ const TEXT = {
     passed: (id) => `Checks passed. A pull request for **${id}** is open; the entry goes live once a maintainer merges it.`,
     install: 'Install command: ',
     owner: (who) => `@${who} is the repository owner.`,
+    badge: 'Once this is merged you can show that the skill is listed by adding this badge to its README:',
     notOwner: (who) => `@${who} is not the repository owner; a maintainer will confirm authorship.`,
   },
   zh: {
@@ -66,9 +67,13 @@ const TEXT = {
     passed: (id) => `检查通过，已为 **${id}** 生成合并请求，维护者合并后就会出现在网站上。`,
     install: '安装命令：',
     owner: (who) => `@${who} 是仓库所有者。`,
+    badge: '合并之后，可以把下面这个徽章加到 skill 的 README 里，表明它已被收录：',
     notOwner: (who) => `@${who} 不是仓库所有者，维护者会人工确认作者身份。`,
   },
 };
+// The site's address follows the repository the workflow runs in.
+const [siteOwner, siteRepo] = (process.env.GITHUB_REPOSITORY || 'shane-zfx/skilldex').split('/');
+const site = `https://${siteOwner.toLowerCase()}.github.io/${siteRepo}/`;
 const resultFile = process.env.RESULT_FILE || 'submission-result.md';
 
 // Issue forms render as "### Label\n\nvalue" blocks.
@@ -172,4 +177,10 @@ await finish(true, [
   '',
   ...installs.map((i) => `- ${T.install}\`${i.cmd.replace(/`/g, '')}\``),
   `- ${(verifiedAuthor ? T.owner : T.notOwner)(author)}`,
+  '',
+  T.badge,
+  '',
+  '```markdown',
+  `[![Listed on Skilldex](${site}assets/badge.svg)](${site}?q=${encodeURIComponent(name)})`,
+  '```',
 ].join('\n'));

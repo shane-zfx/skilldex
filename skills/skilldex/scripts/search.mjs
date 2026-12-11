@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Query the Skilldex index from the command line.
 //
-//   node search.mjs [keywords…] [--top N] [--sort stars|active|new]
+//   node search.mjs [keywords…] [--top N] [--sort stars|active|new|rising]
 //                   [--category NAME] [--kind skill|collection|list]
 //                   [--lang en|zh] [--json]
 //
@@ -29,10 +29,11 @@ const ORDER = {
   stars: (a, b) => b.stars - a.stars,
   active: (a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || ''),
   new: (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || b.stars - a.stars,
+  rising: (a, b) => (b.gain || 0) - (a.gain || 0) || b.stars - a.stars, // stars gained since meta.trendFrom
 };
 const TEXT = {
-  en: { none: 'No skills match.', of: (n, all) => `${n} of ${all} skills match`, top: (n, all) => `Top ${n} of ${all} skills`, updated: 'index updated', install: 'install', also: 'also', inside: 'inside', more: 'more', noInstall: 'a list, nothing to install', browse: 'Browse everything at' },
-  zh: { none: '没有匹配的 skill。', of: (n, all) => `${all} 个里匹配 ${n} 个`, top: (n, all) => `共 ${all} 个，显示前 ${n} 个`, updated: '索引更新于', install: '安装', also: '其他方式', inside: '其中', more: '更多', noInstall: '清单类仓库，无需安装', browse: '完整目录见' },
+  en: { none: 'No skills match.', of: (n, all) => `${n} of ${all} skills match`, top: (n, all) => `Top ${n} of ${all} skills`, updated: 'index updated', since: 'since', install: 'install', also: 'also', inside: 'inside', more: 'more', noInstall: 'a list, nothing to install', browse: 'Browse everything at' },
+  zh: { none: '没有匹配的 skill。', of: (n, all) => `${all} 个里匹配 ${n} 个`, top: (n, all) => `共 ${all} 个，显示前 ${n} 个`, updated: '索引更新于', since: '自', install: '安装', also: '其他方式', inside: '其中', more: '更多', noInstall: '清单类仓库，无需安装', browse: '完整目录见' },
 };
 
 // ---- arguments ----
@@ -78,7 +79,7 @@ const shown = results.slice(0, top).map(({ e, record, inner }, i) => {
   const installs = e.installs || [], main = installs.find((c) => c.via === 'npx') || installs[0];
   const hits = words.length ? [...new Set(inner.filter((name) => words.some((w) => name.toLowerCase().includes(w))))] : [];
   return {
-    rank: i + 1, id: e.id, name: e.name, repo: e.repo, stars: e.stars, url: e.url,
+    rank: i + 1, id: e.id, name: e.name, repo: e.repo, stars: e.stars, gain: meta.trendFrom && e.gain > 0 ? e.gain : 0, url: e.url,
     category: (CATEGORIES[e.category] || [e.category, e.category])[col], kind: (KINDS[e.kind] || [e.kind, e.kind])[col],
     description: (lang === 'zh' ? record.zh : record.en) || e.description || '',
     install: main?.cmd || '', otherInstalls: installs.filter((c) => c !== main).map((c) => c.cmd),
@@ -90,14 +91,14 @@ const shown = results.slice(0, top).map(({ e, record, inner }, i) => {
 
 // ---- output ----
 if (opts.json) {
-  console.log(JSON.stringify({ total: skills.length, matched: results.length, updatedAt: meta.updatedAt || '', results: shown }, null, 2));
+  console.log(JSON.stringify({ total: skills.length, matched: results.length, updatedAt: meta.updatedAt || '', trendFrom: meta.trendFrom || '', results: shown }, null, 2));
 } else if (!shown.length) {
   console.log(`${T.none}\n${T.browse} ${SITE}`);
 } else {
   const nf = new Intl.NumberFormat('en-US');
   console.log(`${words.length || category || opts.kind ? T.of(results.length, skills.length) : T.top(shown.length, skills.length)}${meta.updatedAt ? ` (${T.updated} ${meta.updatedAt})` : ''}\n`);
   for (const r of shown) {
-    console.log(`${r.rank}. ${r.name}  (${r.repo})  ★ ${nf.format(r.stars)}  [${r.category}, ${r.kind}${r.skillCount > 1 ? `, ${r.skillCount} skills` : ''}]`);
+    console.log(`${r.rank}. ${r.name}  (${r.repo})  ★ ${nf.format(r.stars)}${r.gain ? ` (+${nf.format(r.gain)} ${T.since} ${meta.trendFrom})` : ''}  [${r.category}, ${r.kind}${r.skillCount > 1 ? `, ${r.skillCount} skills` : ''}]`);
     if (r.description) console.log(`   ${r.description}`);
     console.log(`   ${r.url}`);
     console.log(`   ${T.install}: ${r.install || T.noInstall}`);

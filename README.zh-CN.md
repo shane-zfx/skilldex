@@ -42,7 +42,7 @@ npx skills add shane-zfx/skilldex
 | `/skilldex 设计 --top 3 --sort new` | 最新收录的 3 个设计相关条目 |
 | “有没有做代码评审的 skill？” | 直接提问，效果相同 |
 
-每条结果都带作用说明、star 数、地址和安装命令。列出之后 agent 会问你要装哪几个，只安装你选中的。技能集里的 skill 可以单独挑。可用参数：`--top N`（默认 10）、`--sort stars|active|new`、`--category`、`--kind skill|collection|list`、`--lang en|zh`。
+每条结果都带作用说明、star 数、地址和安装命令。列出之后 agent 会问你要装哪几个，只安装你选中的。技能集里的 skill 可以单独挑。可用参数：`--top N`（默认 10）、`--sort stars|active|new|rising`、`--category`、`--kind skill|collection|list`、`--lang en|zh`。
 
 这个 skill 放在 [`skills/skilldex`](skills/skilldex)。里面的查询脚本也可以单独运行：`node skills/skilldex/scripts/search.mjs pdf --top 5`。
 
@@ -66,6 +66,16 @@ npx skills add shane-zfx/skilldex
 
 要修改已收录的条目，直接改 `data/skills.json` 提合并请求。
 
+## 给已收录 skill 的徽章
+
+你的 skill 已经在索引里的话，可以在它的 README 里标出来。把 `your-skill` 换成它的名称，点徽章就会打开对应条目：
+
+```markdown
+[![Listed on Skilldex](https://shane-zfx.github.io/skilldex/assets/badge.svg)](https://shane-zfx.github.io/skilldex/?q=your-skill)
+```
+
+[![Listed on Skilldex](assets/badge.svg)](https://shane-zfx.github.io/skilldex/)
+
 ## 数据格式
 
 `data/skills.json` 是一个数组，每条：
@@ -79,6 +89,7 @@ npx skills add shane-zfx/skilldex
 | `kind` | `skill` 单个、`collection` 技能集、`list` 清单 |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
 | `source` | `auto` 自动收录，`submitted` 辅助收录 |
+| `gain` | 自 `data/meta.json` 里的 `trendFrom`（约一周前）以来涨的 star 数；还没有可比较的历史时没有这个字段 |
 | `repoId` `stars` `avatar` `topics` `language` `license` `pushedAt` `skillCount` | 采集器每周刷新 |
 
 技能集内部的 skill 列表单独放在 `data/packs.json`：`{ "owner/repo": { pushedAt, total, skills: [目录, …] } }`，每个技能集最多列 60 个，由采集器维护，不要手工改。页面用它生成每个 skill 的 `npx skills add owner/repo --skill 名称` 命令。

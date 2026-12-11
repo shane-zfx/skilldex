@@ -67,7 +67,7 @@
       heroTitle: 'agent skill 图鉴', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
       heroIdle: (n, min, d) => `收录 ${n} 个，全部 ★ ${min} 以上，最近更新 ${d}`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
       navSearch: '搜索', navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
-      searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', more: (n) => `再显示 ${n} 个`,
+      searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', sortRising: '上升最快', gain: (n, since) => `+${n}`, gainTitle: (n, since) => `${since} 以来新增 ${n} 个 star`, more: (n) => `再显示 ${n} 个`,
       all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
       copy: '复制', copied: '已复制', toast: '已复制到剪贴板', copyAria: (name, cmd) => `复制 ${name} 的安装命令：${cmd}`,
       showSkills: (n) => `展开 ${n} 个 skill`, hideSkills: (n) => `收起 ${n} 个 skill`, moreWays: '其他安装方式', lessWays: '收起其他方式', includes: '包含',
@@ -92,7 +92,7 @@
       heroTitle: 'A field guide to agent skills', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
       heroIdle: (n, min, d) => `${n} skills, all with ★ ${min} or more, last updated ${d}`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
       navSearch: 'Search', navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
-      searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', more: (n) => `Show ${n} more`,
+      searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', sortRising: 'Fastest rising', gain: (n, since) => `+${n}`, gainTitle: (n, since) => `${n} stars gained since ${since}`, more: (n) => `Show ${n} more`,
       all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
       copy: 'Copy', copied: 'Copied', toast: 'Copied to clipboard', copyAria: (name, cmd) => `Copy the install command for ${name}: ${cmd}`,
       showSkills: (n) => `Show ${n} skills`, hideSkills: (n) => `Hide ${n} skills`, moreWays: 'Other ways to install', lessWays: 'Hide other ways', includes: 'Includes',
@@ -191,7 +191,7 @@
 
   // ---- state ----
   const rows = $('rows'), inputs = [$('q'), $('q2')];
-  let all = [], failed = false, minStars = 0, updatedAt = '';
+  let all = [], failed = false, minStars = 0, updatedAt = '', trendFrom = '';
   let view = { list: [], words: [], mark: null, shown: 0 };          // what is on screen now
   const openPacks = new Set(), openWays = new Set();                  // rows the reader has expanded
 
@@ -213,6 +213,7 @@
     stars: (a, b) => b.stars - a.stars,
     active: (a, b) => (b.pushedAt || '').localeCompare(a.pushedAt || ''),
     new: (a, b) => (b.addedAt || '').localeCompare(a.addedAt || '') || b.stars - a.stars,
+    rising: (a, b) => (b.gain || 0) - (a.gain || 0) || b.stars - a.stars,
   };
 
   // ---- rendering ----
@@ -266,7 +267,7 @@
             : e.skillCount > 1 && el('li', { text: T.skills(nf.format(e.skillCount)) }),
           e.source === 'submitted' && el('li', { text: T.submitted }),
           e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license }))),
-      el('div', { class: 'get' }, el('p', { class: 's' }, '★ ' + nf.format(e.stars), el('small', { text: `#${i + 1}` })), get),
+      el('div', { class: 'get' }, el('p', { class: 's' }, '★ ' + nf.format(e.stars), trendFrom && e.gain > 0 ? el('em', { class: 'gain', title: T.gainTitle(nf.format(e.gain), trendFrom), text: T.gain(nf.format(e.gain), trendFrom) }) : null, el('small', { text: `#${i + 1}` })), get),
       pack);
   }
 
@@ -727,6 +728,9 @@
       const [skills, config, words, meta] = await Promise.all([getJson(FILES.skills), getJson(FILES.config, {}), getJson(FILES.words, {}), getJson(FILES.meta, {})]);
       minStars = config.minStars || 0;
       // when the collector last ran; older data falls back to the newest entry's date
+      trendFrom = meta.trendFrom || '';
+      $('sort-rising').hidden = !trendFrom; // nothing to rank by until the collector has two snapshots
+      if (!trendFrom && state.sort === 'rising') $('sort').value = state.sort = DEFAULT_SORT;
       updatedAt = meta.updatedAt || skills.reduce((d, e) => ((e.addedAt || '') > d ? e.addedAt : d), '');
       all = skills.map((e) => {
         const record = words[e.id] || {};

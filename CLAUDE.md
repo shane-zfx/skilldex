@@ -23,7 +23,11 @@
 
 GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采集器并直接提交到 `main`，只刷新统计、收进新仓库，不复核也不翻译；它新增的条目记在 `data/review.json` 里，留给每周任务处理。个人通过 issue 提交的条目在处理提交时同样记进这个队列。一次新增超过 `LIMITS.maxAdded` 条时采集器直接报错退出，什么都不写。
 
-`data/packs.json`（技能集里有哪些 skill）和 `data/meta.json`（最近更新日期，显示在网站上）由采集器自动维护，不需要手工处理，和 `data/skills.json`、`data/descriptions.json` 一起提交即可。
+`data/history.json` 存最近三周每次采集时的 star 数。采集器用它算出每个条目的 `gain`（相对约一周前那次快照涨了多少 star；历史不足一周时相对最早的一次），并把起算日期写进 `data/meta.json` 的 `trendFrom`。网站目录的“上升最快”排序和 `/skilldex --sort rising` 都用这两个字段；`trendFrom` 为空时网站不显示这个排序。
+
+`assets/` 下是对外展示用的图：`og.png` 是链接分享图（也用作仓库的社交预览图），`preview-*.jpg` 是 README 里的截图，`badge.svg` 是给被收录的 skill 贴在自己 README 里的徽章。网站外观有大改动时重新截图。
+
+`data/packs.json`（技能集里有哪些 skill）、`data/history.json` 和 `data/meta.json`（最近更新日期，显示在网站上）由采集器自动维护，不需要手工处理，和 `data/skills.json`、`data/descriptions.json` 一起提交即可。
 
 收录立场（所有者定的，复核时照此执行）：本站是索引，工具就是工具，怎么用是使用者的事。复核只判断“它是不是 skill、技能集或 skill 清单”，不因为题材有争议（成人内容、爬虫、绕过限制、灰色用途等）而移除或拒收，也不加警示标记。唯一的例外是有明确反人类、反社会危害倾向的（例如以伤害他人、大规模破坏为目的）：这类不收，已收的移除并写进 `data/blocklist.json`，在总结里说明原因。拿不准是否属于例外时不要自己移除，留着并在总结里提出来让所有者决定。
 

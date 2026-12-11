@@ -183,6 +183,7 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 .tag { display: inline-flex; align-items: center; height: var(--ctl-xs); padding: 0 var(--sp-10); border-radius: var(--r-sm); background: var(--bg); color: var(--ink); font-weight: var(--fw-medium); }
 .get { min-width: 0; display: grid; gap: var(--sp-6); }
 .s { justify-self: end; margin-bottom: var(--sp-4); font-size: var(--fs-xl); letter-spacing: var(--ls-label); font-variant-numeric: tabular-nums; }
+.s .gain { margin-left: var(--sp-8); padding: var(--sp-2) var(--sp-8); border-radius: var(--r-sm); background: var(--white); font-size: var(--fs-sm); font-style: normal; letter-spacing: var(--ls-none); vertical-align: middle; }
 .s small { margin-left: var(--sp-8); font-size: var(--fs-sm); letter-spacing: var(--ls-none); color: var(--muted); }
 .get .link { justify-self: end; color: var(--muted); }
 .cmd, .sk { display: flex; align-items: center; gap: var(--sp-10); min-width: 0; height: var(--ctl-lg); padding: 0 var(--sp-4) 0 var(--sp-16); border: 0; border-radius: var(--r-lg); background: var(--white); }

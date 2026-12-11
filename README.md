@@ -42,7 +42,7 @@ npx skills add shane-zfx/skilldex
 | `/skilldex design --top 3 --sort new` | The three newest design-related entries |
 | "is there a skill for code review?" | The same search, from a plain question |
 
-Each result comes with what it does, its star count, its address and its install command. The agent then asks which ones you want and installs only those. Skills inside a pack can be picked one at a time. Options: `--top N` (default 10), `--sort stars|active|new`, `--category`, `--kind skill|collection|list`, `--lang en|zh`.
+Each result comes with what it does, its star count, its address and its install command. The agent then asks which ones you want and installs only those. Skills inside a pack can be picked one at a time. Options: `--top N` (default 10), `--sort stars|active|new|rising`, `--category`, `--kind skill|collection|list`, `--lang en|zh`.
 
 The skill lives in [`skills/skilldex`](skills/skilldex). Its query script also runs on its own: `node skills/skilldex/scripts/search.mjs pdf --top 5`.
 
@@ -66,6 +66,16 @@ To keep a repository out, add it to [`data/blocklist.json`](data/blocklist.json)
 
 To change an existing entry, edit `data/skills.json` in a pull request.
 
+## A badge for listed skills
+
+If your skill is in the index, you can say so in its README. Replace `your-skill` with its name so the badge opens its entry:
+
+```markdown
+[![Listed on Skilldex](https://shane-zfx.github.io/skilldex/assets/badge.svg)](https://shane-zfx.github.io/skilldex/?q=your-skill)
+```
+
+[![Listed on Skilldex](assets/badge.svg)](https://shane-zfx.github.io/skilldex/)
+
 ## Data format
 
 `data/skills.json` is an array. Each entry has:
@@ -79,6 +89,7 @@ To change an existing entry, edit `data/skills.json` in a pull request.
 | `kind` | `skill` (single skill), `collection` (skill pack), `list` |
 | `category` | `dev` `design` `automation` `data` `writing` `docs` `security` `collection` `other` |
 | `source` | `auto` (collected) or `submitted` (assisted listing) |
+| `gain` | Stars gained since `trendFrom` in `data/meta.json` (about a week); absent until there is history to compare with |
 | `repoId` `stars` `avatar` `topics` `language` `license` `pushedAt` `skillCount` | Refreshed by the collector every week |
 
 The skills inside each pack are kept in `data/packs.json`: `{ "owner/repo": { pushedAt, total, skills: [folder, …] } }`, at most 60 per pack. The collector maintains this file; do not edit it by hand. The site uses it to offer `npx skills add owner/repo --skill name` for each skill.

@@ -15,7 +15,7 @@ Arguments after `/skilldex` are free text. Work out:
 
 - **Keywords**: what the user is looking for (`pdf`, `code review`, `幻灯片`). No keywords means "show me the top ones".
 - **How many**: "top 5", `--top 20`, "前 10 个". Default 10, at most 50.
-- **Order**: most stars (default), recently active (`--sort active`), newly added (`--sort new`).
+- **Order**: most stars (default), recently active (`--sort active`), newly added (`--sort new`), fastest rising (`--sort rising`: stars gained over about the last week; use it for "trending", "hot" or "what's rising").
 - **Category**, if named: Engineering, Design, Automation, Research, Writing, Knowledge, Security, Collections, Other (or the Chinese names 开发工程, 设计前端, 自动化, 数据研究, 写作营销, 文档知识, 安全, 合集清单, 其他).
 - **Kind**, if named: a single skill, a skill pack, or a list.
 
@@ -26,7 +26,7 @@ If the request is only a vague goal ("something to help with my thesis"), turn i
 Run the bundled script from this skill's folder:
 
 ```bash
-node scripts/search.mjs <keywords> --top <n> --sort <stars|active|new> --category <name> --kind <skill|collection|list> --lang <en|zh> --json
+node scripts/search.mjs <keywords> --top <n> --sort <stars|active|new|rising> --category <name> --kind <skill|collection|list> --lang <en|zh> --json
 ```
 
 Every option is optional. `--json` returns `{ total, matched, updatedAt, results: [{ rank, name, repo, stars, url, category, kind, description, install, otherInstalls, skillCount, matchingSkills }] }`. Without `--json` it prints a readable list.

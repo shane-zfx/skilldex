@@ -274,11 +274,6 @@
     "zh": "开源的 AI agent skill，用于在 Claude Code 和 Cursor 中做股票分析、期权研究和金融研究，并明确说明数据、访问和使用限制。",
     "en": "Open-source AI agent skills for stock analysis, options research and financial research in Claude Code and Cursor. Explicit data, access and usage limits."
   },
-  "alsnfoiaiofn/niaom": {
-    "source": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
-    "zh": "精选的 agent skill 列表，围绕人物、关系、纪念场景和方法论视角。",
-    "en": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives"
-  },
   "amElnagdy/delegate-skills": {
     "source": "Delegate a coding task to a separate coding agent CLI, review the diff, land the commit yourself — one per implementer.",
     "zh": "把编码任务委派给另一个 coding agent CLI，由你审查 diff 并亲自提交，每种实现方 CLI 各对应一个 skill。",
@@ -393,6 +388,11 @@
     "source": "Animated, explorable diagrams for Claude and other coding agents, from a short JSON spec.",
     "zh": "根据一份简短的 JSON 描述，为 Claude 和其他 coding agent 生成可探索的动画图表。",
     "en": "Animated, explorable diagrams for Claude and other coding agents, from a short JSON spec."
+  },
+  "aslfkmaofmo/knfr": {
+    "source": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives",
+    "zh": "精选的 agent skill 列表，围绕人物、关系、纪念场景和方法论视角。",
+    "en": "Curated list of Agent Skills centered on people, relationships, commemorative scenes, and methodological perspectives"
   },
   "Astro-Han/karpathy-llm-wiki": {
     "source": "Agent Skills-compatible LLM wiki for Claude Code, Cursor, and Codex. Build a Karpathy-style knowledge base from raw sources, citations, and linting.",

@@ -22,6 +22,8 @@ export const LIMITS = {
   zhChars: 300,               // a translated description
   enChars: 400,
   logUrlChars: 80,
+  trendDays: 7,               // star gains are measured against a snapshot about this old
+  historyDays: 21,            // older snapshots are dropped
   maxAdded: 150,             // more new entries than this in one run is treated as a fault
 };
 export const TIMING = {
@@ -37,6 +39,7 @@ export const DATA = path.join(ROOT, 'data', 'skills.json');
 export const BLOCKLIST = path.join(ROOT, 'data', 'blocklist.json');
 export const DESCRIPTIONS = path.join(ROOT, 'data', 'descriptions.json');
 export const SUBMISSIONS = path.join(ROOT, 'data', 'submissions.json');
+export const HISTORY = path.join(ROOT, 'data', 'history.json'); // star counts of the last few weeks, for the gains
 export const REVIEW = path.join(ROOT, 'data', 'review.json'); // entries nobody has checked yet
 
 export const hasChinese = (text) => /[\u3400-\u9fff]/.test(text || '');
@@ -82,6 +85,27 @@ export async function queueReview(entries, items) {
     .sort((a, b) => (a.addedAt || '').localeCompare(b.addedAt || '') || a.id.localeCompare(b.id));
   await writeJson(REVIEW, next);
   return next;
+}
+
+/**
+ * Star gains. Each run stores the day's star counts in data/history.json and
+ * sets every entry's `gain`: stars gained since the newest snapshot that is at
+ * least LIMITS.trendDays old, or since the oldest one while the history is
+ * still shorter than that. Returns the date the gains are counted from, or ''
+ * when there is nothing to compare with yet. `moved` maps old ids to new ones.
+ */
+export async function trend(entries, moved = new Map()) {
+  const day = today(), ago = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+  const past = (await readJson(HISTORY, [])).filter((s) => s.date !== day && s.date >= ago(LIMITS.historyDays))
+    .map((s) => ({ date: s.date, stars: Object.fromEntries(Object.entries(s.stars).map(([id, n]) => [moved.get(id) || id, n])) }))
+    .sort((a, b) => a.date.localeCompare(b.date));
+  const base = past.filter((s) => s.date <= ago(LIMITS.trendDays)).pop() || past[0];
+  for (const e of entries) {
+    if (base && e.id in base.stars) e.gain = e.stars - base.stars[e.id];
+    else delete e.gain;
+  }
+  await writeJson(HISTORY, [...past, { date: day, stars: Object.fromEntries(entries.map((e) => [e.id, e.stars]).sort(([a], [b]) => a.localeCompare(b))) }]);
+  return base ? base.date : '';
 }
 
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
