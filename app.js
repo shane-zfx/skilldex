@@ -59,8 +59,8 @@
     spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
     camera: { fov: 42, distance: 300, lift: 0.35, min: 140, max: 640, squareAt: 0.85 },
     pick: 2.4, cardGap: 14, tapPx: 5,
-    // Silver sparks that run along the threads from one skill to the next, like signals between nerve cells.
-    pulse: { count: 26, trail: 14, gap: 0.024, ms: [650, 1500], hop: 0.8, size: 5, shrink: 0.92, alpha: 1, fade: 0.93, farAlpha: 0.8, dimmed: 0.12, flashGrow: 1.1, flashMs: 520, maxStepMs: 100 },
+    // Light that leaves the Skilldex origin for the fastest rising skills, one after another in ranking order.
+    pulse: { top: 24, count: 8, everyMs: 420, msPerUnit: 16, length: 0.6, widthPx: 4.2, originSize: 13, spoke: 0.1, dimmed: 0.12, flashGrow: 1.3, flashFall: 0.5, flashMs: 620, maxStepMs: 100 },
   };
 
   const I18N = {
@@ -506,18 +506,18 @@
       const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
       const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(N.camera.fov, 1, 1, N.camera.max * 3);
       // Round dots with a soft edge; the ones on the far side of the ball are fainter, as in the hero.
-      const material = (farAlpha) => new THREE.ShaderMaterial({
-        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: farAlpha } },
+      const material = () => new THREE.ShaderMaterial({
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha } },
         vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
         fragmentShader: 'varying vec4 vTint; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); gl_FragColor = vec4(vTint.rgb * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
-      const points = (list, farAlpha = N.farAlpha) => {
+      const points = (list) => {
         const geo = new THREE.BufferGeometry();
         geo.setAttribute('position', new THREE.Float32BufferAttribute(list.flatMap((s) => [s.p.x, s.p.y, s.p.z]), 3));
         geo.setAttribute('size', new THREE.Float32BufferAttribute(list.map((s) => s.size), 1));
         geo.setAttribute('tint', new THREE.Float32BufferAttribute(new Float32Array(list.length * 4), 4));
-        const mesh = new THREE.Points(geo, material(farAlpha));
+        const mesh = new THREE.Points(geo, material());
         scene.add(mesh);
         return mesh;
       };
@@ -542,6 +542,7 @@
 
       // With nothing chosen every cluster keeps its colour; choosing one turns the rest plain grey.
       let lit = null, over = null, dirty = true;
+      const afterTint = [];
       const tint = () => {
         const t = starMesh.geometry.attributes.tint, c = lines.attributes.color;
         stars.forEach((s, i) => { const on = !lit || s.g === lit, col = on ? s.g.colour : plain; t.setXYZW(i, col.r, col.g, col.b, on ? 1 : N.plainAlpha); });
@@ -551,6 +552,7 @@
           c.setXYZW(i * 2 + 1, ink.r, ink.g, ink.b, alpha);
         });
         t.needsUpdate = c.needsUpdate = dirty = true;
+        for (const paintSpokes of afterTint) paintSpokes();
       };
       light = (g) => { if (g !== lit) { lit = g; tint(); } };
       tint();
@@ -576,10 +578,11 @@
         camera.aspect = w / h;
         camera.position.setLength(N.camera.distance * Math.max(1, N.camera.squareAt / camera.aspect)); // step back when the box is narrow
         camera.updateProjectionMatrix();
-        for (const m of [starMesh.material, dustMesh.material, ...(sparkMesh ? [sparkMesh.material] : [])]) {
+        for (const m of [starMesh.material, dustMesh.material, ...scene.children.filter((o) => o.material && o.material.uniforms && o.material.uniforms.scale && o !== starMesh && o !== dustMesh).map((o) => o.material)]) {
           m.uniforms.scale.value = h * renderer.getPixelRatio() / 2;
           m.uniforms.near.value = camera.position.length() - N.radius;
           m.uniforms.far.value = camera.position.length() + N.radius;
+          if (m.uniforms.res) { m.uniforms.res.value.set(w * renderer.getPixelRatio() / 2, h * renderer.getPixelRatio() / 2); m.uniforms.thick.value = N.pulse.widthPx * renderer.getPixelRatio() / 2; }
         }
         dirty = true;
       }).observe(canvas);
@@ -620,36 +623,59 @@
       });
 
       // It is drawn only while something moves, and not at all off screen or in a background tab.
-      // Sparks: each runs along one thread, lights up the skill it reaches, then usually carries on down another thread from there.
-      const U = N.pulse, links = stars.map(() => []);
-      pairs.forEach(([a, b]) => { links[a].push(b); links[b].push(a); });
-      const spark = Array.from({ length: U.count * U.trail }, (_, i) => ({ p: new THREE.Vector3(), size: U.size * U.shrink ** (i % U.trail) }));
-      const silver = new THREE.Color(cssVar('--silver'));
-      const sparkMesh = still ? null : points(spark, U.farAlpha), flash = new Float32Array(stars.length), baseSize = stars.map((st) => st.size);
-      if (sparkMesh) sparkMesh.frustumCulled = false;         // its points move, so its first bounding box says nothing
-      const begin = (q, from, came) => {
-        const onward = from >= 0 ? links[from].filter((n) => n !== came) : [];
-        if (onward.length && rand() < U.hop) { q.a = from; q.b = onward[Math.floor(rand() * onward.length)]; q.t = 0; }
-        else { const pair = pairs[Math.floor(rand() * pairs.length)], flip = rand() < 0.5; q.a = pair[flip ? 1 : 0]; q.b = pair[flip ? 0 : 1]; q.t = -rand(); } // a fresh spark waits a moment, so they do not all start together
-        q.ms = U.ms[0] + rand() * (U.ms[1] - U.ms[0]);
-      };
-      const sparks = Array.from({ length: U.count }, () => { const q = {}; begin(q, -1, -1); return q; });
-      let last = 0;
+      // The origin: one white point for Skilldex itself at the centre of the ball, joined by a spoke to each of the fastest
+      // rising skills. Light leaves it along those spokes in ranking order, the fastest riser first, and starts over.
+      const U = N.pulse, origin = new THREE.Vector3(0, 0, 0);
+      const byGain = trendFrom ? stars.map((st, i) => i).filter((i) => stars[i].e.gain > 0).sort((x, y) => stars[y].e.gain - stars[x].e.gain) : [];
+      const ranked = (byGain.length ? byGain : stars.map((st, i) => i).sort((x, y) => stars[y].e.stars - stars[x].e.stars)).slice(0, U.top); // by stars until there are gains to rank by
+      const hub = points([{ p: origin, size: U.originSize }]);
+      const accent = new THREE.Color(cssVar('--white'));      // white on the warm page, like every button on the site
+      hub.geometry.attributes.tint.setXYZW(0, accent.r, accent.g, accent.b, 1);
+      const spokes = new THREE.BufferGeometry();
+      spokes.setAttribute('position', new THREE.Float32BufferAttribute(ranked.flatMap((i) => [0, 0, 0, ...stars[i].p.toArray()]), 3));
+      spokes.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(ranked.length * 2 * 4), 4));
+      scene.add(new THREE.LineSegments(spokes, new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, depthWrite: false })));
+      const paintSpokes = () => { const c = spokes.attributes.color; ranked.forEach((i, k) => { const a = !lit || stars[i].g === lit ? U.spoke : N.line.dim; c.setXYZW(k * 2, ink.r, ink.g, ink.b, a); c.setXYZW(k * 2 + 1, ink.r, ink.g, ink.b, a); }); c.needsUpdate = true; };
+      afterTint.push(paintSpokes);
+      paintSpokes();
+      // Each flow is a hair-thin strip laid over its spoke, in the colour of the category it is heading for: faint at the
+      // tail, full at the head. It keeps the same thickness on screen however near or far it is.
+      const flash = new Float32Array(stars.length), baseSize = stars.map((st) => st.size);
+      const ribbon = new THREE.BufferGeometry(), four = U.count * 4, corner = new Float32Array(four * 2), index = [];
+      for (let k = 0; k < U.count; k++) { corner.set([0, -1, 0, 1, 1, -1, 1, 1], k * 8); index.push(k * 4, k * 4 + 1, k * 4 + 2, k * 4 + 2, k * 4 + 1, k * 4 + 3); }
+      for (const [name, width] of [['position', 3], ['tail', 3], ['head', 3], ['paint', 4]]) ribbon.setAttribute(name, new THREE.Float32BufferAttribute(new Float32Array(four * width), width));
+      ribbon.setAttribute('corner', new THREE.Float32BufferAttribute(corner, 2));
+      ribbon.setIndex(index);
+      const sparkMesh = still ? null : new THREE.Mesh(ribbon, new THREE.ShaderMaterial({
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, res: { value: new THREE.Vector2(1, 1) }, thick: { value: 1 } },
+        vertexShader: 'attribute vec3 tail; attribute vec3 head; attribute vec2 corner; attribute vec4 paint; uniform vec2 res; uniform float thick; varying vec2 vAt; varying vec4 vPaint; void main() { vec4 a = projectionMatrix * modelViewMatrix * vec4(tail, 1.0); vec4 b = projectionMatrix * modelViewMatrix * vec4(head, 1.0); vec2 dir = b.xy / b.w * res - a.xy / a.w * res; float len = length(dir); dir = len > 0.0001 ? dir / len : vec2(1.0, 0.0); vec4 c = mix(a, b, corner.x); c.xy += vec2(-dir.y, dir.x) * corner.y * thick / res * c.w; vAt = corner; vPaint = paint; gl_Position = c; }',
+        fragmentShader: 'varying vec2 vAt; varying vec4 vPaint; void main() { float a = (1.0 - smoothstep(0.6, 1.0, abs(vAt.y))) * smoothstep(0.0, 0.7, vAt.x) * vPaint.a; gl_FragColor = vec4(vPaint.rgb * a, a); }',
+        depthWrite: false, transparent: true, premultipliedAlpha: true, side: THREE.DoubleSide,
+      }));
+      if (sparkMesh) { sparkMesh.frustumCulled = false; scene.add(sparkMesh); } // its corners are placed by the shader, so its bounding box says nothing
+      const flows = Array.from({ length: U.count }, () => ({ to: -1, t: 0, ms: 1 }));
+      let last = 0, wait = 0, next = 0;
       const pulse = (now) => {
         const dt = Math.min(U.maxStepMs, now - (last || now)); last = now;
-        const pos = sparkMesh.geometry.attributes.position, col = sparkMesh.geometry.attributes.tint, size = starMesh.geometry.attributes.size;
-        sparks.forEach((q, k) => {
-          q.t += dt / q.ms;
-          if (q.t >= 1 + U.trail * U.gap) { flash[q.b] = 1; begin(q, q.b, q.a); }
-          const A = stars[q.a].p, B = stars[q.b].p, shown = !lit || stars[q.a].g === lit ? 1 : U.dimmed;
-          for (let j = 0; j < U.trail; j++) {
-            const t = q.t - j * U.gap, on = t > 0 && t < 1, i = k * U.trail + j;
-            pos.setXYZ(i, A.x + (B.x - A.x) * t, A.y + (B.y - A.y) * t, A.z + (B.z - A.z) * t);
-            col.setXYZW(i, silver.r, silver.g, silver.b, on ? U.alpha * U.fade ** j * shown : 0);
+        const tail = ribbon.attributes.tail, head = ribbon.attributes.head, paint = ribbon.attributes.paint, size = starMesh.geometry.attributes.size;
+        wait -= dt;
+        flows.forEach((q, k) => {
+          if (q.to < 0 && wait <= 0 && ranked.length) {                         // the next rank sets off
+            q.to = ranked[next % ranked.length]; q.rank = next % ranked.length; next++;
+            q.t = 0; q.ms = U.msPerUnit * stars[q.to].p.length(); wait = U.everyMs;
+          }
+          if (q.to >= 0) { q.t += dt / q.ms; if (q.t >= 1 + U.length) { flash[q.to] = 1 - U.flashFall * (q.rank / ranked.length); q.to = -1; } }
+          const on = q.to >= 0, B = on ? stars[q.to].p : origin, h = on ? Math.min(1, q.t) : 0, t = on ? Math.min(1, Math.max(0, q.t - U.length)) : 0;
+          const col = on ? stars[q.to].g.colour : ink, alpha = on ? (!lit || stars[q.to].g === lit ? 1 : U.dimmed) : 0;
+          for (let j = 0; j < 4; j++) {
+            const i = k * 4 + j;
+            tail.setXYZ(i, B.x * t, B.y * t, B.z * t);
+            head.setXYZ(i, B.x * h, B.y * h, B.z * h);
+            paint.setXYZW(i, col.r, col.g, col.b, alpha);
           }
         });
         for (let i = 0; i < flash.length; i++) if (flash[i] > 0) { flash[i] = Math.max(0, flash[i] - dt / U.flashMs); size.setX(i, baseSize[i] * (1 + U.flashGrow * flash[i])); }
-        pos.needsUpdate = col.needsUpdate = size.needsUpdate = true;
+        tail.needsUpdate = head.needsUpdate = paint.needsUpdate = size.needsUpdate = true;
       };
       const frame = (now) => { if (sparkMesh) { pulse(now); dirty = true; } if (controls.update() || dirty) { dirty = false; renderer.render(scene, camera); } };
       let seen = false;
