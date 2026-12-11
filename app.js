@@ -60,7 +60,7 @@
     camera: { fov: 42, distance: 300, lift: 0.35, min: 140, max: 640, squareAt: 0.85 },
     pick: 2.4, cardGap: 14, tapPx: 5,
     // Silver sparks that run along the threads from one skill to the next, like signals between nerve cells.
-    pulse: { count: 26, trail: 12, gap: 0.032, ms: [650, 1500], hop: 0.8, size: 10.5, shrink: 0.88, alpha: 1, fade: 0.82, dimmed: 0.12, flashGrow: 1.1, flashMs: 520, maxStepMs: 100 },
+    pulse: { count: 26, trail: 14, gap: 0.024, ms: [650, 1500], hop: 0.8, size: 5, shrink: 0.92, alpha: 1, fade: 0.93, farAlpha: 0.8, dimmed: 0.12, flashGrow: 1.1, flashMs: 520, maxStepMs: 100 },
   };
 
   const I18N = {
@@ -506,19 +506,18 @@
       const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
       const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(N.camera.fov, 1, 1, N.camera.max * 3);
       // Round dots with a soft edge; the ones on the far side of the ball are fainter, as in the hero.
-      // `sheen` draws a point as a white bead with a faint silver edge, sitting on a soft shadow. The shadow is what lets pure white read as bright on the pale page.
-      const material = (sheen) => new THREE.ShaderMaterial({
-        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: sheen ? 1 : N.farAlpha }, core: { value: new THREE.Color(cssVar('--white')) }, rim: { value: new THREE.Color(cssVar('--silver-deep')) }, sheen: { value: sheen ? 1 : 0 } },
+      const material = (farAlpha) => new THREE.ShaderMaterial({
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: farAlpha } },
         vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
-        fragmentShader: 'varying vec4 vTint; uniform vec3 core; uniform vec3 rim; uniform float sheen; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; if (sheen < 0.5) { float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); gl_FragColor = vec4(vTint.rgb * a, a); } else { float bead = 1.0 - smoothstep(0.56, 0.64, d); float shade = (1.0 - smoothstep(0.5, 1.0, d)) * 0.42 * (1.0 - bead); vec3 body = mix(core, vTint.rgb, smoothstep(0.34, 0.6, d)); gl_FragColor = vec4(body * bead + rim * shade, bead + shade) * vTint.a; } }',
+        fragmentShader: 'varying vec4 vTint; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); gl_FragColor = vec4(vTint.rgb * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
-      const points = (list, sheen) => {
+      const points = (list, farAlpha = N.farAlpha) => {
         const geo = new THREE.BufferGeometry();
         geo.setAttribute('position', new THREE.Float32BufferAttribute(list.flatMap((s) => [s.p.x, s.p.y, s.p.z]), 3));
         geo.setAttribute('size', new THREE.Float32BufferAttribute(list.map((s) => s.size), 1));
         geo.setAttribute('tint', new THREE.Float32BufferAttribute(new Float32Array(list.length * 4), 4));
-        const mesh = new THREE.Points(geo, material(sheen));
+        const mesh = new THREE.Points(geo, material(farAlpha));
         scene.add(mesh);
         return mesh;
       };
@@ -626,7 +625,7 @@
       pairs.forEach(([a, b]) => { links[a].push(b); links[b].push(a); });
       const spark = Array.from({ length: U.count * U.trail }, (_, i) => ({ p: new THREE.Vector3(), size: U.size * U.shrink ** (i % U.trail) }));
       const silver = new THREE.Color(cssVar('--silver'));
-      const sparkMesh = still ? null : points(spark, true), flash = new Float32Array(stars.length), baseSize = stars.map((st) => st.size);
+      const sparkMesh = still ? null : points(spark, U.farAlpha), flash = new Float32Array(stars.length), baseSize = stars.map((st) => st.size);
       if (sparkMesh) sparkMesh.frustumCulled = false;         // its points move, so its first bounding box says nothing
       const begin = (q, from, came) => {
         const onward = from >= 0 ? links[from].filter((n) => n !== came) : [];
