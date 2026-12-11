@@ -28,6 +28,8 @@ GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采�
 
 `c/<分类>/` 和 `zh/c/<分类>/` 是给搜索引擎看的静态分类页（英文和中文各一套，不含脚本），连同 `sitemap.xml` 由 `scripts/pages.mjs` 从 `data/` 生成，采集器每次运行结束时会自动调用它。页面样式是 `styles.css` 里的 `.doc*` 规则；网站地址取自 `config.json` 的 `site`。首页页脚有一排指向这些页面的链接，随语言切换。
 
+根目录的 `google40c70bfc224ad70c.html` 是 Google Search Console 的所有权验证文件，不能删也不能改，删了验证会失效。
+
 `assets/` 下是对外展示用的图：`og.png` 是链接分享图（也用作仓库的社交预览图），`preview-*.jpg` 是 README 里的截图，`badge.svg` 是给被收录的 skill 贴在自己 README 里的徽章。网站外观有大改动时重新截图。
 
 `data/packs.json`（技能集里有哪些 skill）、`data/history.json` 和 `data/meta.json`（最近更新日期，显示在网站上）由采集器自动维护，不需要手工处理，和 `data/skills.json`、`data/descriptions.json` 一起提交即可。
