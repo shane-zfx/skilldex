@@ -1,4 +1,4 @@
-# Skilldex
+# <img src="assets/icon.svg" alt="" width="40" height="40" align="top"> Skilldex
 
 [English](README.md) | 中文
 

@@ -87,7 +87,8 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 /* header */
 /* The header stays put while the page scrolls under it. */
 .top { position: fixed; inset: 0 0 auto 0; z-index: var(--z-header); display: flex; justify-content: space-between; align-items: center; gap: var(--sp-16); height: var(--h-top); padding: 0 var(--pad); background: var(--paper); border-bottom: var(--hair) solid var(--line); }
-.logo { font-size: var(--fs-logo); font-weight: var(--fw-medium); letter-spacing: var(--ls-logo); text-decoration: none; }
+.logo { display: inline-flex; align-items: center; gap: var(--sp-10); font-size: var(--fs-logo); font-weight: var(--fw-medium); letter-spacing: var(--ls-logo); text-decoration: none; }
+.logo img { flex: none; width: var(--ctl-md); height: var(--ctl-md); }
 .nav { display: flex; align-items: center; gap: var(--sp-16); }
 /* Navigation: neighbouring shapes are fused; the one under the pointer pulls free with a little spring. */
 .meta { display: grid; }

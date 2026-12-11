@@ -30,6 +30,8 @@ GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采�
 
 根目录的 `google40c70bfc224ad70c.html` 是 Google Search Console 的所有权验证文件，不能删也不能改，删了验证会失效。
 
+标志是一个切开的奇异果：粗黑线、不填果肉，13 粒种子绕着芯排一圈，其中一粒带颜色。Skilldex 的那一粒是黄色（金果），所有者个人博客（`shane-zfx.github.io` 仓库）用同一个图形、那一粒是绿色，两个站是一家。它取自所有者旧博客图标“很多种子放在一起”的意思。文件：`assets/icon.svg`（带底板，浏览器标签用）、`assets/mark.svg`（只有图形，放在站名旁边）、`assets/icon-square.svg` 和由它导出的几种 PNG（`icon-32.png`、`icon-192.png`、`icon-512.png`、`apple-touch-icon.png`）。不要自行改动图形或换颜色。
+
 `assets/` 下是对外展示用的图：`og.png` 是链接分享图（也用作仓库的社交预览图），`preview-*.jpg` 是 README 里的截图，`badge.svg` 是给被收录的 skill 贴在自己 README 里的徽章。网站外观有大改动时重新截图。
 
 `data/packs.json`（技能集里有哪些 skill）、`data/history.json` 和 `data/meta.json`（最近更新日期，显示在网站上）由采集器自动维护，不需要手工处理，和 `data/skills.json`、`data/descriptions.json` 一起提交即可。

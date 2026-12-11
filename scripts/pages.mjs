@@ -57,6 +57,9 @@ function page(key, l) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(T.title(cat))} · Skilldex</title>
 <meta name="description" content="${esc(T.description(list.length, cat))}">
+<link rel="icon" href="${up}assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="${up}assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="${up}assets/apple-touch-icon.png">
 <link rel="canonical" href="${url}">
 <link rel="alternate" hreflang="${T.lang}" href="${url}">
 <link rel="alternate" hreflang="${T.otherLang}" href="${alt}">
@@ -75,7 +78,7 @@ function page(key, l) {
 </head>
 <body class="doc">
 <header class="top">
-  <a class="logo" href="${up}?lang=${l}" title="${esc(T.home)}">Skilldex</a>
+  <a class="logo" href="${up}?lang=${l}" title="${esc(T.home)}"><img src="${up}assets/mark.svg" alt="" width="36" height="36">Skilldex</a>
   <nav class="doc__nav"><a class="doc__pill label" href="${up}?cat=${key}&amp;lang=${l}#directory">${T.open}</a><a class="label" href="${up}${T.other}/${key}/" hreflang="${T.otherLang}">${T.switchTo}</a></nav>
 </header>
 <main class="doc__main">
