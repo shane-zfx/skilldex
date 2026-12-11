@@ -60,7 +60,7 @@
     camera: { fov: 42, distance: 300, lift: 0.35, min: 140, max: 640, squareAt: 0.85 },
     pick: 2.4, cardGap: 14, tapPx: 5,
     // Silver sparks that run along the threads from one skill to the next, like signals between nerve cells.
-    pulse: { count: 26, trail: 12, gap: 0.032, ms: [650, 1500], hop: 0.8, size: 6.4, shrink: 0.88, alpha: 1, fade: 0.8, dimmed: 0.12, flashGrow: 1.1, flashMs: 520, maxStepMs: 100 },
+    pulse: { count: 26, trail: 12, gap: 0.032, ms: [650, 1500], hop: 0.8, size: 7.4, shrink: 0.88, alpha: 1, fade: 0.8, dimmed: 0.12, flashGrow: 1.1, flashMs: 520, maxStepMs: 100 },
   };
 
   const I18N = {
@@ -506,11 +506,11 @@
       const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
       const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(N.camera.fov, 1, 1, N.camera.max * 3);
       // Round dots with a soft edge; the ones on the far side of the ball are fainter, as in the hero.
-      // `sheen` gives a point a white core that shades out to its own colour, for the silver sparks.
+      // `sheen` shades a point like polished metal: a white highlight in the middle, its own bright colour around it, and a thin darker rim so it still shows on the pale page.
       const material = (sheen) => new THREE.ShaderMaterial({
-        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: sheen ? 1 : N.farAlpha }, core: { value: new THREE.Color(cssVar('--white')) }, sheen: { value: sheen ? 1 : 0 } },
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: sheen ? 1 : N.farAlpha }, core: { value: new THREE.Color(cssVar('--white')) }, rim: { value: new THREE.Color(cssVar('--silver-deep')) }, sheen: { value: sheen ? 1 : 0 } },
         vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
-        fragmentShader: 'varying vec4 vTint; uniform vec3 core; uniform float sheen; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(mix(0.78, 0.5, sheen), 1.0, d)); vec3 c = mix(vTint.rgb, mix(core, vTint.rgb, smoothstep(0.0, 0.42, d)), sheen); gl_FragColor = vec4(c * a, a); }',
+        fragmentShader: 'varying vec4 vTint; uniform vec3 core; uniform vec3 rim; uniform float sheen; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); vec3 metal = mix(mix(core, vTint.rgb, smoothstep(0.05, 0.6, d)), rim, smoothstep(0.66, 0.98, d)); vec3 c = mix(vTint.rgb, metal, sheen); gl_FragColor = vec4(c * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
       const points = (list, sheen) => {
