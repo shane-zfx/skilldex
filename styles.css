@@ -7,7 +7,7 @@
    fails the build when a literal slips in. */
 :root {
   /* colour */
-  --paper: #F2EFEA; --ink: #241F21; --ink-soft: #4A4446; --muted: #6E686A; --white: #FFFFFF; --yellow: #E8E46E;
+  --paper: #F2EFEA; --ink: #241F21; --ink-soft: #4A4446; --muted: #6E686A; --white: #FFFFFF; --yellow: #E8E46E; --silver: #8F99AB;
   --line: rgba(36, 31, 33, 0.14); --shade: rgba(36, 31, 33, 0.4); --veil: rgba(255, 255, 255, 0.55); --sheen: rgba(255, 255, 255, 0.7); --opaque: #000;
   --c-dev: #A9C4F5; --c-design: #F3C6D0; --c-automation: #F2A07B; --c-data: #9DD6B0; --c-writing: #D9C7A3;
   --c-docs: #D6C8F0; --c-security: #CBD5C0; --c-collection: #E8E46E; --c-other: #D8D4CE;

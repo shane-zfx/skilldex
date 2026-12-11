@@ -59,8 +59,8 @@
     spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
     camera: { fov: 42, distance: 300, lift: 0.35, min: 140, max: 640, squareAt: 0.85 },
     pick: 2.4, cardGap: 14, tapPx: 5,
-    // Sparks that run along the threads from one skill to the next, like signals between nerve cells.
-    pulse: { count: 26, trail: 6, gap: 0.07, ms: [650, 1500], hop: 0.8, size: 5, shrink: 0.78, alpha: 0.9, fade: 0.62, dimmed: 0.12, flashGrow: 1.1, flashMs: 520, maxStepMs: 100 },
+    // Silver sparks that run along the threads from one skill to the next, like signals between nerve cells.
+    pulse: { count: 26, trail: 12, gap: 0.032, ms: [650, 1500], hop: 0.8, size: 6.4, shrink: 0.88, alpha: 1, fade: 0.8, dimmed: 0.12, flashGrow: 1.1, flashMs: 520, maxStepMs: 100 },
   };
 
   const I18N = {
@@ -506,18 +506,19 @@
       const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
       const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(N.camera.fov, 1, 1, N.camera.max * 3);
       // Round dots with a soft edge; the ones on the far side of the ball are fainter, as in the hero.
-      const material = () => new THREE.ShaderMaterial({
-        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha } },
+      // `sheen` gives a point a white core that shades out to its own colour, for the silver sparks.
+      const material = (sheen) => new THREE.ShaderMaterial({
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: sheen ? 1 : N.farAlpha }, core: { value: new THREE.Color(cssVar('--white')) }, sheen: { value: sheen ? 1 : 0 } },
         vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
-        fragmentShader: 'varying vec4 vTint; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); gl_FragColor = vec4(vTint.rgb * a, a); }',
+        fragmentShader: 'varying vec4 vTint; uniform vec3 core; uniform float sheen; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(mix(0.78, 0.5, sheen), 1.0, d)); vec3 c = mix(vTint.rgb, mix(core, vTint.rgb, smoothstep(0.0, 0.42, d)), sheen); gl_FragColor = vec4(c * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
-      const points = (list) => {
+      const points = (list, sheen) => {
         const geo = new THREE.BufferGeometry();
         geo.setAttribute('position', new THREE.Float32BufferAttribute(list.flatMap((s) => [s.p.x, s.p.y, s.p.z]), 3));
         geo.setAttribute('size', new THREE.Float32BufferAttribute(list.map((s) => s.size), 1));
         geo.setAttribute('tint', new THREE.Float32BufferAttribute(new Float32Array(list.length * 4), 4));
-        const mesh = new THREE.Points(geo, material());
+        const mesh = new THREE.Points(geo, material(sheen));
         scene.add(mesh);
         return mesh;
       };
@@ -624,7 +625,8 @@
       const U = N.pulse, links = stars.map(() => []);
       pairs.forEach(([a, b]) => { links[a].push(b); links[b].push(a); });
       const spark = Array.from({ length: U.count * U.trail }, (_, i) => ({ p: new THREE.Vector3(), size: U.size * U.shrink ** (i % U.trail) }));
-      const sparkMesh = still ? null : points(spark), flash = new Float32Array(stars.length), baseSize = stars.map((st) => st.size);
+      const silver = new THREE.Color(cssVar('--silver'));
+      const sparkMesh = still ? null : points(spark, true), flash = new Float32Array(stars.length), baseSize = stars.map((st) => st.size);
       if (sparkMesh) sparkMesh.frustumCulled = false;         // its points move, so its first bounding box says nothing
       const begin = (q, from, came) => {
         const onward = from >= 0 ? links[from].filter((n) => n !== came) : [];
@@ -644,7 +646,7 @@
           for (let j = 0; j < U.trail; j++) {
             const t = q.t - j * U.gap, on = t > 0 && t < 1, i = k * U.trail + j;
             pos.setXYZ(i, A.x + (B.x - A.x) * t, A.y + (B.y - A.y) * t, A.z + (B.z - A.z) * t);
-            col.setXYZW(i, ink.r, ink.g, ink.b, on ? U.alpha * U.fade ** j * shown : 0);
+            col.setXYZW(i, silver.r, silver.g, silver.b, on ? U.alpha * U.fade ** j * shown : 0);
           }
         });
         for (let i = 0; i < flash.length; i++) if (flash[i] > 0) { flash[i] = Math.max(0, flash[i] - dt / U.flashMs); size.setX(i, baseSize[i] * (1 + U.flashGrow * flash[i])); }
