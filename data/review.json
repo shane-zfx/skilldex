@@ -1,7 +1,17 @@
 [
   {
     "addedAt": "2026-12-11",
+    "id": "artokun/comfyui-mcp",
+    "by": "action"
+  },
+  {
+    "addedAt": "2026-12-11",
     "id": "brianlee0113/hire-your-mck",
+    "by": "action"
+  },
+  {
+    "addedAt": "2026-12-11",
+    "id": "Nexting-ai/nexting",
     "by": "action"
   }
 ]

@@ -24,7 +24,7 @@
 
 GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采集器并直接提交到 `main`，只刷新统计、收进新仓库，不复核也不翻译；它新增的条目记在 `data/review.json` 里，留给每周任务处理。个人通过 issue 提交的条目在处理提交时同样记进这个队列。一次新增超过 `LIMITS.maxAdded` 条时采集器直接报错退出，什么都不写。
 
-`data/history.json` 存最近三周每次采集时的 star 数。采集器用它算出每个条目的 `gain`（相对约一周前那次快照涨了多少 star；历史不足一周时相对最早的一次），并把起算日期写进 `data/meta.json` 的 `trendFrom`。网站目录的“上升最快”排序和 `/skilldex --sort rising` 都用这两个字段；`trendFrom` 为空时网站不显示这个排序。
+`data/history.json` 存最近三周每次采集时的 star 数。采集器用它算出每个条目的 `gain`（相对约一周前那次快照涨了多少 star；历史不足一周时相对最早的一次），并把起算日期写进 `data/meta.json` 的 `trendFrom`。刚开始记录的第一天没有更早的快照，这一天的第一次快照会被留作基准，当天之后的采集都相对它计算。网站目录的“上升最快”排序和 `/skilldex --sort rising` 都用这两个字段；`trendFrom` 为空时网站不显示这个排序。
 
 `c/<分类>/` 和 `zh/c/<分类>/` 是给搜索引擎看的静态分类页（英文和中文各一套，不含脚本），连同 `sitemap.xml` 由 `scripts/pages.mjs` 从 `data/` 生成，采集器每次运行结束时会自动调用它。页面样式是 `styles.css` 里的 `.doc*` 规则；网站地址取自 `config.json` 的 `site`。首页页脚有一排指向这些页面的链接，随语言切换。
 

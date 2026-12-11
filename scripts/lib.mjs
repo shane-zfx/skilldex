@@ -102,15 +102,19 @@ export async function queueReview(entries, items) {
  */
 export async function trend(entries, moved = new Map()) {
   const day = today(), ago = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
-  const past = (await readJson(HISTORY, [])).filter((s) => s.date !== day && s.date >= ago(LIMITS.historyDays))
-    .map((s) => ({ date: s.date, stars: Object.fromEntries(Object.entries(s.stars).map(([id, n]) => [moved.get(id) || id, n])) }))
-    .sort((a, b) => a.date.localeCompare(b.date));
+  const move = (snap) => ({ date: snap.date, stars: Object.fromEntries(Object.entries(snap.stars).map(([id, n]) => [moved.get(id) || id, n])) });
+  const all = (await readJson(HISTORY, [])).map(move).sort((a, b) => a.date.localeCompare(b.date));
+  const earlier = all.filter((s) => s.date !== day && s.date >= ago(LIMITS.historyDays));
+  // On the very first day there is nothing older to compare with, so the day's first snapshot is kept as the
+  // baseline and later runs that day are measured against it.
+  const sameDay = all.filter((s) => s.date === day).slice(0, 1), past = earlier.length ? earlier : sameDay;
   const base = past.filter((s) => s.date <= ago(LIMITS.trendDays)).pop() || past[0];
   for (const e of entries) {
     if (base && e.id in base.stars) e.gain = e.stars - base.stars[e.id];
     else delete e.gain;
   }
-  await writeJson(HISTORY, [...past, { date: day, stars: Object.fromEntries(entries.map((e) => [e.id, e.stars]).sort(([a], [b]) => a.localeCompare(b))) }]);
+  const now = { date: day, stars: Object.fromEntries(entries.map((e) => [e.id, e.stars]).sort(([a], [b]) => a.localeCompare(b))) };
+  await writeJson(HISTORY, earlier.length || !sameDay.length ? [...earlier, now] : sameDay);
   return base ? base.date : '';
 }
 
