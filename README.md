@@ -2,7 +2,25 @@
 
 English | [中文](README.zh-CN.md)
 
-An index of highly starred agent skills on GitHub. Each entry has a link to the repository, a one-line summary and install commands you can copy with one click. The site is available in English and Chinese and is updated weekly.
+**A field guide to agent skills.** More than 600 highly starred skills from GitHub in one place: search them, read a one-line summary of each, and copy the install command. In English and Chinese, updated weekly.
+
+**[Open the site →](https://shane-zfx.github.io/skilldex/)**
+
+[![The Skilldex home page: a search box with the avatars of skill authors orbiting it](assets/preview-hero.jpg)](https://shane-zfx.github.io/skilldex/)
+
+| Every skill on one turning map | A directory you can search and filter |
+| --- | --- |
+| ![A ball of dots, one per skill, clustered and coloured by category](assets/preview-sky.jpg) | ![The directory: each row has a summary, star count and a copyable install command](assets/preview-dir.jpg) |
+
+Or ask from inside your agent, without opening the site:
+
+```bash
+npx skills add shane-zfx/skilldex
+```
+
+then type `/skilldex pdf`, or `/skilldex --top 5`. [More below](#use-it-from-your-agent).
+
+## How it works
 
 - Site: GitHub Pages, plain static files, no build step
 - Data: [`data/skills.json`](data/skills.json)

@@ -2,7 +2,25 @@
 
 [English](README.md) | 中文
 
-收录 GitHub 上高 star agent skill 的索引站：仓库地址、简要说明、安装命令，可直接跳到具体仓库和目录。网站是中英双语，每周更新。
+**agent skill 图鉴。** GitHub 上 600 多个高 star 的 agent skill 收在一处：可以搜索，每个都有一句话说明和可直接复制的安装命令。中英双语，每周更新。
+
+**[打开网站 →](https://shane-zfx.github.io/skilldex/)**
+
+[![Skilldex 首页：搜索框，周围是 skill 作者的头像在公转](assets/preview-hero.jpg)](https://shane-zfx.github.io/skilldex/)
+
+| 所有 skill 在一张转动的星图上 | 可搜索、可筛选的目录 |
+| --- | --- |
+| ![由圆点组成的球，每个点是一个 skill，按分类聚集并着色](assets/preview-sky.jpg) | ![目录：每行有说明、star 数和可复制的安装命令](assets/preview-dir.jpg) |
+
+不打开网站，也可以在 agent 里直接查：
+
+```bash
+npx skills add shane-zfx/skilldex
+```
+
+然后输入 `/skilldex pdf` 或 `/skilldex --top 5`。[详见下文](#在-agent-里使用)。
+
+## 它是怎么运作的
 
 - 网站：GitHub Pages，纯静态，无构建步骤
 - 数据：[`data/skills.json`](data/skills.json)
