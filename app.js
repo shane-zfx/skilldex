@@ -59,6 +59,8 @@
     spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
     camera: { fov: 42, distance: 300, lift: 0.35, min: 140, max: 640, squareAt: 0.85 },
     pick: 2.4, cardGap: 14, tapPx: 5,
+    // Sparks that run along the threads from one skill to the next, like signals between nerve cells.
+    pulse: { count: 26, trail: 6, gap: 0.07, ms: [650, 1500], hop: 0.8, size: 5, shrink: 0.78, alpha: 0.9, fade: 0.62, dimmed: 0.12, flashGrow: 1.1, flashMs: 520, maxStepMs: 100 },
   };
 
   const I18N = {
@@ -574,7 +576,7 @@
         camera.aspect = w / h;
         camera.position.setLength(N.camera.distance * Math.max(1, N.camera.squareAt / camera.aspect)); // step back when the box is narrow
         camera.updateProjectionMatrix();
-        for (const m of [starMesh.material, dustMesh.material]) {
+        for (const m of [starMesh.material, dustMesh.material, ...(sparkMesh ? [sparkMesh.material] : [])]) {
           m.uniforms.scale.value = h * renderer.getPixelRatio() / 2;
           m.uniforms.near.value = camera.position.length() - N.radius;
           m.uniforms.far.value = camera.position.length() + N.radius;
@@ -618,7 +620,37 @@
       });
 
       // It is drawn only while something moves, and not at all off screen or in a background tab.
-      const frame = () => { if (controls.update() || dirty) { dirty = false; renderer.render(scene, camera); } };
+      // Sparks: each runs along one thread, lights up the skill it reaches, then usually carries on down another thread from there.
+      const U = N.pulse, links = stars.map(() => []);
+      pairs.forEach(([a, b]) => { links[a].push(b); links[b].push(a); });
+      const spark = Array.from({ length: U.count * U.trail }, (_, i) => ({ p: new THREE.Vector3(), size: U.size * U.shrink ** (i % U.trail) }));
+      const sparkMesh = still ? null : points(spark), flash = new Float32Array(stars.length), baseSize = stars.map((st) => st.size);
+      if (sparkMesh) sparkMesh.frustumCulled = false;         // its points move, so its first bounding box says nothing
+      const begin = (q, from, came) => {
+        const onward = from >= 0 ? links[from].filter((n) => n !== came) : [];
+        if (onward.length && rand() < U.hop) { q.a = from; q.b = onward[Math.floor(rand() * onward.length)]; q.t = 0; }
+        else { const pair = pairs[Math.floor(rand() * pairs.length)], flip = rand() < 0.5; q.a = pair[flip ? 1 : 0]; q.b = pair[flip ? 0 : 1]; q.t = -rand(); } // a fresh spark waits a moment, so they do not all start together
+        q.ms = U.ms[0] + rand() * (U.ms[1] - U.ms[0]);
+      };
+      const sparks = Array.from({ length: U.count }, () => { const q = {}; begin(q, -1, -1); return q; });
+      let last = 0;
+      const pulse = (now) => {
+        const dt = Math.min(U.maxStepMs, now - (last || now)); last = now;
+        const pos = sparkMesh.geometry.attributes.position, col = sparkMesh.geometry.attributes.tint, size = starMesh.geometry.attributes.size;
+        sparks.forEach((q, k) => {
+          q.t += dt / q.ms;
+          if (q.t >= 1 + U.trail * U.gap) { flash[q.b] = 1; begin(q, q.b, q.a); }
+          const A = stars[q.a].p, B = stars[q.b].p, shown = !lit || stars[q.a].g === lit ? 1 : U.dimmed;
+          for (let j = 0; j < U.trail; j++) {
+            const t = q.t - j * U.gap, on = t > 0 && t < 1, i = k * U.trail + j;
+            pos.setXYZ(i, A.x + (B.x - A.x) * t, A.y + (B.y - A.y) * t, A.z + (B.z - A.z) * t);
+            col.setXYZW(i, ink.r, ink.g, ink.b, on ? U.alpha * U.fade ** j * shown : 0);
+          }
+        });
+        for (let i = 0; i < flash.length; i++) if (flash[i] > 0) { flash[i] = Math.max(0, flash[i] - dt / U.flashMs); size.setX(i, baseSize[i] * (1 + U.flashGrow * flash[i])); }
+        pos.needsUpdate = col.needsUpdate = size.needsUpdate = true;
+      };
+      const frame = (now) => { if (sparkMesh) { pulse(now); dirty = true; } if (controls.update() || dirty) { dirty = false; renderer.render(scene, camera); } };
       let seen = false;
       const run = () => renderer.setAnimationLoop(seen && !document.hidden ? frame : null);
       new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; run(); }).observe(box);
