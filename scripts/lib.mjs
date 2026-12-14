@@ -30,6 +30,7 @@ export const LIMITS = {
   innerSearchChars: 120,      // how much of an inner skill's own description the search looks through
   lineChars: 40,              // the line itself
   innerWordChars: 300,        // a pack's inner skill: its own description, cut to this
+  maxUnreadShare: 0.2,        // the daily star count gives up when more than this share of repositories cannot be read
   maxAdded: 150,             // more new entries than this in one run is treated as a fault
 };
 export const TIMING = {

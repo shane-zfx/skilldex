@@ -1,0 +1,38 @@
+# Counts stars once a day so the "fastest rising" order stays current. It only
+# reads star counts: finding new repositories is the Collect workflow's job.
+name: Rising
+
+on:
+  schedule:
+    - cron: "43 21 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+# Shares a queue with Collect so the two never push at the same time.
+concurrency: collect
+
+jobs:
+  rising:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Count stars
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/rising.mjs
+      - name: Check the data files
+        run: for f in data/*.json; do node -e "JSON.parse(require('fs').readFileSync('$f'))"; done
+      - name: Commit to main
+        run: |
+          if [ -z "$(git status --porcelain data c zh sitemap.xml)" ]; then echo "Nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data c zh sitemap.xml
+          git commit -m "Star count $(date +%Y-%m-%d)"
+          git pull --rebase origin "${{ github.event.repository.default_branch }}"
+          git push origin "HEAD:${{ github.event.repository.default_branch }}"
