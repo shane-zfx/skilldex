@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "skills/nanoresearch-experiment": {
+      "name": "nanoresearch-experiment",
+      "description": "Generate a Python code skeleton from an experiment blueprint"
+    },
+    "skills/nanoresearch-ideation": {
+      "name": "nanoresearch-ideation",
+      "description": "Search academic literature and generate research hypotheses"
+    },
+    "skills/nanoresearch-planning": {
+      "name": "nanoresearch-planning",
+      "description": "Produce an experiment blueprint from a research hypothesis"
+    },
+    "skills/nanoresearch-writing": {
+      "name": "nanoresearch-writing",
+      "description": "Draft a LaTeX research paper from all previous stage outputs"
+    },
+    "skills/vendor-ai-research/0-autoresearch-skill": {
+      "name": "autoresearch",
+      "description": "Orchestrates end-to-end autonomous AI research projects using a two-loop architecture. The inner loop runs rapid experiment iterations with clear optimization targets. The outer loop synthesizes results, identifies patterns, and steers research direction. Routes to domain-specific skills for…"
+    },
+    "skills/vendor-ai-research/academic-plotting": {
+      "name": "academic-plotting",
+      "description": "Generates publication-quality figures for ML papers from research context. Given a paper section or description, extracts system components and relationships to generate architecture diagrams via Gemini. Given experiment results or data, auto-selects chart type and generates data-driven figures via…"
+    },
+    "skills/vendor-ai-research/accelerate": {
+      "name": "huggingface-accelerate",
+      "description": "Simplest distributed training API. 4 lines to add distributed support to any PyTorch script. Unified API for DeepSpeed/FSDP/Megatron/DDP. Automatic device placement, mixed precision (FP16/BF16/FP8). Interactive config, single launch command. HuggingFace ecosystem standard."
+    },
+    "skills/vendor-ai-research/brainstorming-research-ideas": {
+      "name": "brainstorming-research-ideas",
+      "description": "Guides researchers through structured ideation frameworks to discover high-impact research directions. Use when exploring new problem spaces, pivoting between projects, or seeking novel angles on existing work."
+    },
+    "skills/vendor-ai-research/creative-thinking-for-research": {
+      "name": "creative-thinking-for-research",
+      "description": "Applies cognitive science frameworks for creative thinking to CS and AI research ideation. Use when seeking genuinely novel research directions by leveraging combinatorial creativity, analogical reasoning, constraint manipulation, and other empirically grounded creative strategies."
+    },
+    "skills/vendor-ai-research/lm-evaluation-harness": {
+      "name": "evaluating-llms-harness",
+      "description": "Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting academic results, or tracking training progress. Industry standard used by EleutherAI, HuggingFace, and major labs. Supports HuggingFace,…"
+    },
+    "skills/vendor-ai-research/ml-paper-writing": {
+      "name": "ml-paper-writing",
+      "description": "Write publication-ready ML/AI/Systems papers for NeurIPS, ICML, ICLR, ACL, AAAI, COLM, OSDI, NSDI, ASPLOS, SOSP. Use when drafting papers from research repos, structuring arguments, verifying citations, or preparing camera-ready submissions. Includes LaTeX templates, reviewer guidelines, and…"
+    },
+    "skills/vendor-ai-research/ml-training-recipes": {
+      "name": "ml-training-recipes",
+      "description": "Battle-tested PyTorch training recipes for all domains — LLMs, vision, diffusion, medical imaging, protein/drug discovery, spatial omics, genomics. Covers training loops, optimizer selection (AdamW, Muon), LR scheduling, mixed precision, debugging, and systematic experimentation. Use when training…"
+    },
+    "skills/vendor-ai-research/peft": {
+      "name": "peft-fine-tuning",
+      "description": "Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when fine-tuning large models (7B-70B) with limited GPU memory, when you need to train <1% of parameters with minimal accuracy loss, or for multi-adapter serving. HuggingFace's official library integrated with…"
+    },
+    "skills/vendor-ai-research/ray-data": {
+      "name": "ray-data",
+      "description": "Scalable data processing for ML workloads. Streaming execution across CPU/GPU, supports Parquet/CSV/JSON/images. Integrates with Ray Train, PyTorch, TensorFlow. Scales from single machine to 100s of nodes. Use for batch inference, data preprocessing, multi-modal data loading, or distributed ETL…"
+    },
+    "skills/vendor-ai-research/skypilot": {
+      "name": "skypilot-multi-cloud-orchestration",
+      "description": "Multi-cloud orchestration for ML workloads with automatic cost optimization. Use when you need to run training or batch jobs across multiple clouds, leverage spot instances with auto-recovery, or optimize GPU costs across providers."
+    },
+    "skills/vendor-ai-research/unsloth": {
+      "name": "unsloth",
+      "description": "Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization"
+    }
+  }
+}

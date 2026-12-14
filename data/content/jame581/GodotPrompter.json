@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".claude/skills/authoring-godot-prompter-skills": {
+      "name": "authoring-godot-prompter-skills",
+      "description": "Use when writing or editing a SKILL.md, a skill's references/*.md, or an agent definition in this repo — required frontmatter, section ordering, the GDScript-then-C# example convention, and C# parity exemptions."
+    },
+    "skills/2d-essentials": {
+      "name": "2d-essentials",
+      "description": "Use when working with 2D-specific systems — TileMaps, parallax scrolling, 2D lights and shadows, canvas layers, particles 2D, custom drawing, and 2D meshes in Godot 4.3+"
+    },
+    "skills/3d-essentials": {
+      "name": "3d-essentials",
+      "description": "Use when working with 3D-specific systems — materials, lighting, shadows, environment, global illumination, fog, LOD, occlusion culling, and decals in Godot 4.3+"
+    },
+    "skills/ability-system": {
+      "name": "ability-system",
+      "description": "Use when building or replacing an ability system — abilities with cost/cooldown, buffs/debuffs, stat modifiers, and gameplay tags. Not for extending an existing one"
+    },
+    "skills/addon-development": {
+      "name": "addon-development",
+      "description": "Use when creating Godot editor plugins — EditorPlugin, @tool scripts, custom inspectors, and dock panels"
+    },
+    "skills/ai-navigation": {
+      "name": "ai-navigation",
+      "description": "Use when implementing AI movement — NavigationAgent2D/3D, steering behaviors, behavior trees, and patrol patterns"
+    },
+    "skills/animation-system": {
+      "name": "animation-system",
+      "description": "Use when implementing animations — AnimationPlayer, AnimationTree, blend trees, state machines, sprite animation, and code-driven animation"
+    },
+    "skills/assets-pipeline": {
+      "name": "assets-pipeline",
+      "description": "Use when importing and managing assets — image compression, 3D scene import, audio formats, resource formats, and import configuration"
+    },
+    "skills/audio-system": {
+      "name": "audio-system",
+      "description": "Use when implementing audio — audio buses, AudioStreamPlayer, spatial audio, music management, SFX pooling, and dynamic mixing"
+    },
+    "skills/beehave": {
+      "name": "beehave",
+      "description": "Use when using the Beehave addon — pure-GDScript behavior trees with composites, decorators, leaves, a blackboard, and a visual runtime debugger"
+    },
+    "skills/camera-system": {
+      "name": "camera-system",
+      "description": "Use when implementing cameras — smooth follow, screen shake, camera zones, and transitions for 2D and 3D"
+    },
+    "skills/component-system": {
+      "name": "component-system",
+      "description": "Use when building reusable node components — composition patterns, component communication, and interface design"
+    },
+    "skills/csharp-godot": {
+      "name": "csharp-godot",
+      "description": "Use when working with C# in Godot — conventions, GodotSharp API differences from GDScript, project setup, and interop"
+    },
+    "skills/csharp-signals": {
+      "name": "csharp-signals",
+      "description": "Use when implementing signals in C# — [Signal] delegates, EmitSignal patterns, and async signal awaiting. Triggers on declaring, emitting, connecting, or awaiting a signal from a C# script, and on a signal crossing between C# and GDScript in either direction."
+    },
+    "skills/dedicated-server": {
+      "name": "dedicated-server",
+      "description": "Use when building dedicated servers — headless export, server architecture, lobby management, and deployment"
+    },
+    "skills/dependency-injection": {
+      "name": "dependency-injection",
+      "description": "Use when choosing how systems get their dependencies — autoloads, service locators, @export injection, and scene injection patterns"
+    },
+    "skills/dialogue-manager": {
+      "name": "dialogue-manager",
+      "description": "Use when using the Dialogue Manager addon — .dialogue files with cues, responses, conditions and mutations, runtime balloons, actionable nodes, and C# support"
+    },
+    "skills/dialogue-system": {
+      "name": "dialogue-system",
+      "description": "Use when building or replacing a dialogue system without an addon — branching data, conditions, and UI presentation. Not for extending an existing one"
+    },
+    "skills/event-bus": {
+      "name": "event-bus",
+      "description": "Use when setting up decoupled node communication — a global EventBus autoload with typed signals. Not for adding signals to an existing bus"
+    },
+    "skills/export-pipeline": {
+      "name": "export-pipeline",
+      "description": "Use when exporting and distributing Godot games — export presets, platform settings, CI/CD with GitHub Actions"
+    },
+    "skills/gdextension": {
+      "name": "gdextension",
+      "description": "Use when building native extensions for Godot — godot-cpp (C++) or gdext (Rust), binding classes, building, and GDScript/C# interop"
+    },
+    "skills/gdscript-advanced": {
+      "name": "gdscript-advanced",
+      "description": "Use when writing production-grade GDScript — performance idioms, metaprogramming, @tool lifecycle, async pitfalls, and signal/Callable trade-offs"
+    },
+    "skills/gdscript-patterns": {
+      "name": "gdscript-patterns",
+      "description": "Use when writing GDScript — static typing, await/coroutines, lambdas, match patterns, export annotations, inner classes, and common idioms"
+    },
+    "skills/godot-brainstorming": {
+      "name": "godot-brainstorming",
+      "description": "Use when designing a new Godot feature or system — scene tree, node choice, and architecture decisions. Not for non-Godot work or changes to existing code"
+    },
+    "skills/godot-code-review": {
+      "name": "godot-code-review",
+      "description": "Use when reviewing GDScript or C# Godot code — checklist of best practices, common anti-patterns, and Godot-specific pitfalls. Triggers on \"review this script\", \"check my code\", \"any issues with this\", \"what's wrong with this code\", including a short pasted snippet."
+    },
+    "skills/godot-debugging": {
+      "name": "godot-debugging",
+      "description": "Use when debugging Godot projects — remote debugger, print techniques, signal tracing, common error patterns and fixes"
+    },
+    "skills/godot-grill": {
+      "name": "godot-grill",
+      "description": "Use when a new Godot system or feature has open design decisions — asks them in batched rounds, each with a recommended answer, and records them before any design or code. Triggers on \"grill me\", \"ask me first\", \"question me on the design\", \"what do I need to decide before building\". Not for…"
+    },
+    "skills/godot-mentor": {
+      "name": "godot-mentor",
+      "description": "Use when the user wants to learn Godot while building — teaching mode that explains the concept, the editor setup, and what to verify, instead of just delivering code. Triggers on \"teach me\", \"explain as we go\", \"I'm learning Godot\", \"guide me\", \"walk me through\", \"help me understand\"."
+    },
+    "skills/godot-optimization": {
+      "name": "godot-optimization",
+      "description": "Use when optimizing Godot games — profiler, draw calls, physics tuning, memory management, and common bottlenecks"
+    },
+    "skills/godot-project-setup": {
+      "name": "godot-project-setup",
+      "description": "Use when creating a new Godot 4.x project — scaffolds recommended directory structure, project settings, autoloads, and .gitignore"
+    },
+    "skills/godot-testing": {
+      "name": "godot-testing",
+      "description": "Use when writing tests for Godot projects — TDD workflow with GUT and gdUnit4, covers both GDScript and C#"
+    },
+    "skills/godot-ui": {
+      "name": "godot-ui",
+      "description": "Use when building user interfaces — Control nodes, themes, anchors, containers, and layout patterns"
+    },
+    "skills/hud-system": {
+      "name": "hud-system",
+      "description": "Use when building in-game HUDs — health bars, score displays, minimap, notifications, and damage numbers"
+    },
+    "skills/input-handling": {
+      "name": "input-handling",
+      "description": "Use when implementing input — InputEvent system, Input Map actions, controllers/gamepads, mouse/touch, action rebinding, and input architecture"
+    },
+    "skills/inventory-system": {
+      "name": "inventory-system",
+      "description": "Use when building or replacing an inventory system — Resource-based items, slots, stacking, and UI binding. Not for extending an existing one"
+    },
+    "skills/limboai": {
+      "name": "limboai",
+      "description": "Use when using the LimboAI addon — behavior trees and hierarchical state machines (C++ GDExtension) with a visual editor, BTTask subclassing, and a blackboard"
+    },
+    "skills/localization": {
+      "name": "localization",
+      "description": "Use when implementing localization (i18n/l10n) — TranslationServer, CSV/PO translation files, locale switching, RTL support, and pluralization in Godot 4.3+"
+    },
+    "skills/math-essentials": {
+      "name": "math-essentials",
+      "description": "Use when implementing game math — vectors, transforms, interpolation, curves, random number generation, and common geometric recipes"
+    },
+    "skills/mobile-development": {
+      "name": "mobile-development",
+      "description": "Use when targeting Android/iOS — export and signing, permissions, plugins, in-app purchases, ads, app lifecycle, device features, and mobile performance"
+    },
+    "skills/multiplayer-basics": {
+      "name": "multiplayer-basics",
+      "description": "Use when implementing multiplayer — MultiplayerAPI, ENet/WebSocket peers, @rpc annotations, authority model, and replacing Godot 3 networking syntax (remote, master, puppet, rset)"
+    },
+    "skills/multiplayer-sync": {
+      "name": "multiplayer-sync",
+      "description": "Use when synchronizing multiplayer state — MultiplayerSynchronizer, interpolation, prediction, and lag compensation"
+    },
+    "skills/multithreading": {
+      "name": "multithreading",
+      "description": "Use when running work off the main thread — WorkerThreadPool, Thread/Mutex/Semaphore, call_deferred, thread-safe scene access, and threaded resource loading"
+    },
+    "skills/particles-vfx": {
+      "name": "particles-vfx",
+      "description": "Use when implementing particle effects — GPUParticles2D/3D, ParticleProcessMaterial, emission shapes, subemitters, trails, attractors, collision, and common VFX recipes"
+    },
+    "skills/phantom-camera": {
+      "name": "phantom-camera",
+      "description": "Use when using the Phantom Camera addon — PhantomCamera2D/3D with priority-based switching, follow and look-at modes, and tween transitions"
+    },
+    "skills/physics-system": {
+      "name": "physics-system",
+      "description": "Use when working with physics bodies, collision shapes, raycasting, areas, rigid bodies, ragdolls, soft bodies, Jolt physics, and physics interpolation in Godot 4.3+"
+    },
+    "skills/player-controller": {
+      "name": "player-controller",
+      "description": "Use when building player movement — CharacterBody2D/3D patterns, movement physics, and common movement recipes"
+    },
+    "skills/popochiu": {
+      "name": "popochiu",
+      "description": "Use when using the Popochiu addon — point-and-click adventure framework with rooms, characters, props/hotspots, inventory, dialog trees, and a command-based GUI"
+    },
+    "skills/procedural-generation": {
+      "name": "procedural-generation",
+      "description": "Use when implementing procedural generation — noise-based terrain, BSP dungeons, cellular automata caves, wave function collapse, and seeded randomness in Godot 4.3+"
+    },
+    "skills/rendering-pipeline": {
+      "name": "rendering-pipeline",
+      "description": "Use when choosing a renderer or planning a project's look and frame budget — renderer per platform, lighting strategy and light limits, anti-aliasing, 3D resolution scaling (FSR, MetalFX), SubViewports and render targets, shader stutter, graphics settings menus, and rendering stats"
+    },
+    "skills/resource-pattern": {
+      "name": "resource-pattern",
+      "description": "Use when creating data containers in Godot — custom Resources for configuration, items, stats, and editor integration"
+    },
+    "skills/responsive-ui": {
+      "name": "responsive-ui",
+      "description": "Use when handling multiple resolutions — stretch modes, aspect ratios, DPI scaling, and mobile/desktop adaptation"
+    },
+    "skills/save-load": {
+      "name": "save-load",
+      "description": "Use when building or replacing a save/load system — ConfigFile, JSON, Resource serialization, and save game architecture"
+    },
+    "skills/scene-organization": {
+      "name": "scene-organization",
+      "description": "Use when designing scene tree structure — composition vs inheritance, when to split scenes, node hierarchy patterns"
+    },
+    "skills/shader-basics": {
+      "name": "shader-basics",
+      "description": "Use when implementing shaders — Godot shader language, visual shaders, common visual recipes, and post-processing effects"
+    },
+    "skills/state-machine": {
+      "name": "state-machine",
+      "description": "Use when building a state machine or refactoring logic into one — enum, node, and resource-based FSM patterns with trade-offs. Not for adding states to an existing one"
+    },
+    "skills/tween-animation": {
+      "name": "tween-animation",
+      "description": "Use when implementing tweens — property animation, method tweening, chaining, parallel sequences, easing, and common UI/gameplay motion recipes"
+    },
+    "skills/using-godot-prompter": {
+      "name": "using-godot-prompter",
+      "description": "Bootstrap skill — establishes how to find and use GodotPrompter skills, with platform-specific tool mapping"
+    },
+    "skills/web-export": {
+      "name": "web-export",
+      "description": "Use when shipping a Godot game to the browser — Web export preset options, threads vs no-threads and COOP/COEP headers, hosting on itch.io or your own server, PWA, JavaScriptBridge, user:// persistence, audio and input limits, and load size"
+    },
+    "skills/web-services": {
+      "name": "web-services",
+      "description": "Use when a Godot game calls a web server — HTTPRequest, downloads, REST/JSON APIs, auth headers, WebSocketPeer clients, TLS, retries, and keeping secrets out of the build. Not for game networking/RPCs (multiplayer-basics) or browser export (web-export)"
+    },
+    "skills/xr-development": {
+      "name": "xr-development",
+      "description": "Use when building VR/AR/XR applications — OpenXR setup, XROrigin3D, hand tracking, controllers, passthrough, and Meta Quest deployment in Godot 4.3+"
+    }
+  }
+}

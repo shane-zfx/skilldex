@@ -1,0 +1,29 @@
+{
+  "skills": {
+    ".automations/pr-labeling/skills/pr-labeling": {
+      "name": "pr-labeling",
+      "description": "Classify a skills CLI pull request from its description and patch, while respecting existing labels.",
+      "zh": "根据描述和补丁给 skills CLI 的 PR 分类打标签"
+    },
+    ".automations/triage/skills/triage": {
+      "name": "triage",
+      "description": "Identify focused, evidence-backed skills CLI bug fixes worth quuu's attention.",
+      "zh": "筛选出值得关注、证据充分的 skills CLI bug 修复"
+    },
+    ".vc/automations/workflows/pr-labeling/skills/pr-labeling": {
+      "name": "pr-labeling",
+      "description": "Classify a skills CLI pull request from its description and patch, while respecting existing labels.",
+      "zh": "根据描述和补丁给 skills CLI 的 PR 分类打标签"
+    },
+    ".vc/automations/workflows/triage/skills/triage": {
+      "name": "triage",
+      "description": "Identify focused, evidence-backed skills CLI bug fixes worth quuu's attention.",
+      "zh": "筛选出值得关注、证据充分的 skills CLI bug 修复"
+    },
+    "skills/find-skills": {
+      "name": "find-skills",
+      "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable…",
+      "zh": "帮用户发现并安装 agent skill"
+    }
+  }
+}

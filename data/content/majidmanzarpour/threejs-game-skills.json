@@ -1,0 +1,44 @@
+{
+  "skills": {
+    "skills/threejs-3d-generator": {
+      "name": "threejs-3d-generator",
+      "description": "Generate, texture, rig, animate, decimate, convert, and download 3D assets for Three.js games via the Tripo OpenAPI v3. Use for text-to-3D, image-to-3D, game-ready GLB/FBX hero characters, creatures, vehicles, buildings, props, weapons, auto-rigging, animation retargeting, model retexturing, and…"
+    },
+    "skills/threejs-aaa-graphics-builder": {
+      "name": "threejs-aaa-graphics-builder",
+      "description": "Upgrade Three.js games from prototype visuals to premium browser graphics: art-direction critique, procedural hero/world model kits, PBR material and texture libraries, lighting and shadows, surface shaders (onBeforeCompile, skies, HDR bloom), LOD/instancing, render budgets, and the 10-category…"
+    },
+    "skills/threejs-aaa-vfx-builder": {
+      "name": "threejs-aaa-vfx-builder",
+      "description": "Author AAA real-time Three.js game VFX: combat abilities, spells, weapon fire, melee slashes, explosions, shields, portals, boosts, and environmental FX. Covers 5-beat choreography, anti-circle 3D topology diversity, 2-pass HDR DepthTexture soft particles and contact rims, procedural…"
+    },
+    "skills/threejs-audio-generator": {
+      "name": "threejs-audio-generator",
+      "description": "Generate, convert, clean, and integrate audio for Three.js browser games with ElevenLabs: sound effects, looping ambience, music tracks and loops (menu, gameplay, boss, victory/defeat stingers), UI sounds, impact/weapon/vehicle audio, creature and boss stingers, announcer and dialogue TTS, voice…"
+    },
+    "skills/threejs-debug-profiler": {
+      "name": "threejs-debug-profiler",
+      "description": "Debug and profile Three.js browser games: blank canvases, HDR bloom NaN blackouts, composer/depth feedback bugs, render and runtime errors, asset and audio loading, animation/retargeting bugs, resize, mobile input, plus performance profiling of draw calls, triangles, textures, memory,…"
+    },
+    "skills/threejs-game-director": {
+      "name": "threejs-game-director",
+      "description": "Entrypoint for building, upgrading, and finishing Three.js browser games. Routes work across the nine sibling threejs-* skills for gameplay, graphics, AAA VFX, UI, 3D/image/audio generation, debugging, and release. Use for any request to build, upgrade, polish, or ship a Three.js game as a whole,…"
+    },
+    "skills/threejs-game-ui-designer": {
+      "name": "threejs-game-ui-designer",
+      "description": "Design premium Three.js game UI: HUDs, menus, overlays, pause/win/lose screens, settings, icon controls, touch UI, typography, responsive layout, safe areas, text fit, and UI/world cohesion. Use for HUD and overlay layout or styling; not for 3D scene rendering, shaders, or VFX…"
+    },
+    "skills/threejs-gameplay-systems": {
+      "name": "threejs-gameplay-systems",
+      "description": "Build and iterate playable Three.js game systems: starter scaffold, architecture, design briefs, core loops, level and encounter design, entities, input, camera, collision and physics, scoring, objectives, and kinesthetic game feel (hitstop, trauma shake, FOV punch, squash-stretch). Use for first…"
+    },
+    "skills/threejs-image-generator": {
+      "name": "threejs-image-generator",
+      "description": "Generate and edit 2D image assets for Three.js games with Google's Gemini image API: concept sheets, image-to-3D inputs, texture and material references, sky and background plates, decals, logos, icons, GUI art, title and menu art, and marketing stills. Use for 2D asset creation or image editing;…"
+    },
+    "skills/threejs-qa-release": {
+      "name": "threejs-qa-release",
+      "description": "Verify and release Three.js browser games: playtest QA, automated bot playtests, mobile and responsive checks, production builds, static-hosting base paths, debug gating, bundle review, screenshots, visual regression baselines, canvas-pixel inspection with measured metrics, and release risk…"
+    }
+  }
+}

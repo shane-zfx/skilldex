@@ -1,0 +1,44 @@
+{
+  "skills": {
+    "synthadoc/skills/docx": {
+      "name": "docx",
+      "description": "Extract text from Microsoft Word documents"
+    },
+    "synthadoc/skills/image": {
+      "name": "image",
+      "description": "Extract text from images using a vision LLM"
+    },
+    "synthadoc/skills/markdown": {
+      "name": "markdown",
+      "description": "Ingest Markdown and plain text files"
+    },
+    "synthadoc/skills/pdf": {
+      "name": "pdf",
+      "description": "Extract text from PDF documents"
+    },
+    "synthadoc/skills/pptx": {
+      "name": "pptx",
+      "description": "Extract text from Microsoft PowerPoint presentations"
+    },
+    "synthadoc/skills/session": {
+      "name": "session",
+      "description": "Extract conversation turns from AI session history files (.jsonl)"
+    },
+    "synthadoc/skills/url": {
+      "name": "url",
+      "description": "Fetch and extract text from web URLs"
+    },
+    "synthadoc/skills/web_search": {
+      "name": "web_search",
+      "description": "Search the web and ingest results as wiki pages"
+    },
+    "synthadoc/skills/xlsx": {
+      "name": "xlsx",
+      "description": "Extract data from Excel and CSV files"
+    },
+    "synthadoc/skills/youtube": {
+      "name": "youtube",
+      "description": "Extract transcripts from YouTube videos via the YouTube caption system"
+    }
+  }
+}

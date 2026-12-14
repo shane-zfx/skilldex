@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "packages/browser-runtime/src/skill/built-in/skill-creator-browser": {
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends AIPex's capabilities with specialized knowledge, workflows, or tool integrations."
+    },
+    "packages/browser-runtime/src/skill/built-in/ux-audit-walkthrough": {
+      "name": "ux-audit-walkthrough",
+      "description": "Minimalist UX/Interaction Audit Expert that deconstructs complex interactions through cognitive load and operational efficiency lenses. Use this skill when you need to perform a UX walkthrough audit on a Figma prototype or web interface, evaluating usability based on principles like fewer clicks,…"
+    },
+    "packages/browser-runtime/src/skill/built-in/wcag22-a11y-audit": {
+      "name": "wcag22-a11y-audit",
+      "description": "WCAG 2.2 Accessibility Audit skill that systematically evaluates web pages against 8 core Success Criteria (1.1.1, 1.4.3, 1.4.11, 2.1.1, 2.1.2, 2.4.3, 2.4.7, 4.1.2) using accessibility tree inspection and visual analysis. Use this skill when you need to perform accessibility testing/auditing on a…"
+    },
+    "skill": {
+      "name": "aipex-browser",
+      "description": "AI-powered browser automation using the AIPex Chrome Extension via MCP bridge. Use this skill when the agent needs to control a Chrome browser — navigating pages, clicking elements, filling forms, capturing screenshots, managing tabs, or downloading content — by connecting to the AIPex MCP bridge."
+    }
+  }
+}

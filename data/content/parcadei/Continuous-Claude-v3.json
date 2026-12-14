@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".claude/skills/agent-context-isolation": {
+      "name": "agent-context-isolation",
+      "description": "Agent Context Isolation"
+    },
+    ".claude/skills/agent-orchestration": {
+      "name": "agent-orchestration",
+      "description": "Agent Orchestration Rules"
+    },
+    ".claude/skills/agentic-workflow": {
+      "name": "agentic-workflow",
+      "description": "Agentic Workflow Pattern"
+    },
+    ".claude/skills/agentica-claude-proxy": {
+      "name": "agentica-claude-proxy",
+      "description": "Guide for integrating Agentica SDK with Claude Code CLI proxy"
+    },
+    ".claude/skills/agentica-infrastructure": {
+      "name": "agentica-infrastructure",
+      "description": "Reference guide for Agentica multi-agent infrastructure APIs"
+    },
+    ".claude/skills/agentica-prompts": {
+      "name": "agentica-prompts",
+      "description": "Write reliable prompts for Agentica/REPL agents that avoid LLM instruction ambiguity"
+    },
+    ".claude/skills/agentica-sdk": {
+      "name": "agentica-sdk",
+      "description": "Build Python agents with Agentica SDK - @agentic decorator, spawn(), persistence, MCP integration"
+    },
+    ".claude/skills/agentica-server": {
+      "name": "agentica-server",
+      "description": "Agentica server + Claude proxy setup - architecture, startup sequence, debugging"
+    },
+    ".claude/skills/agentica-spawn": {
+      "name": "agentica-spawn",
+      "description": "Spawn Agentica multi-agent patterns"
+    },
+    ".claude/skills/ast-grep-find": {
+      "name": "ast-grep-find",
+      "description": "AST-based code search and refactoring via ast-grep MCP"
+    },
+    ".claude/skills/async-repl-protocol": {
+      "name": "async-repl-protocol",
+      "description": "Async REPL Protocol"
+    },
+    ".claude/skills/background-agent-pings": {
+      "name": "background-agent-pings",
+      "description": "Background Agent Pings"
+    },
+    ".claude/skills/braintrust-analyze": {
+      "name": "braintrust-analyze",
+      "description": "Analyze Claude Code sessions via Braintrust"
+    },
+    ".claude/skills/braintrust-tracing": {
+      "name": "braintrust-tracing",
+      "description": "Braintrust tracing for Claude Code - hook architecture, sub-agent correlation, debugging"
+    },
+    ".claude/skills/build": {
+      "name": "build",
+      "description": "Workflow orchestrator that chains existing skills for feature development"
+    },
+    ".claude/skills/cli-reference": {
+      "name": "cli-reference",
+      "description": "Claude Code CLI commands, flags, headless mode, and automation patterns"
+    },
+    ".claude/skills/commit": {
+      "name": "commit",
+      "description": "Create git commits with user approval and no Claude attribution"
+    },
+    ".claude/skills/complete-skill": {
+      "name": "complete-skill",
+      "description": "A complete skill for E2E testing"
+    },
+    ".claude/skills/completion-check": {
+      "name": "completion-check",
+      "description": "Completion Check: Verify Infrastructure Is Wired"
+    },
+    ".claude/skills/compound-learnings": {
+      "name": "compound-learnings",
+      "description": "Transform session learnings into permanent capabilities (skills, rules, agents). Use when asked to \"improve setup\", \"learn from sessions\", \"compound learnings\", or \"what patterns should become skills\"."
+    },
+    ".claude/skills/continuity_ledger": {
+      "name": "continuity-ledger",
+      "description": "Create or update continuity ledger for state preservation across clears"
+    },
+    ".claude/skills/create_handoff": {
+      "name": "create-handoff",
+      "description": "Create handoff document for transferring work to another session"
+    },
+    ".claude/skills/dead-code": {
+      "name": "dead-code",
+      "description": "Find unused functions and dead code in the codebase"
+    },
+    ".claude/skills/debug": {
+      "name": "debug",
+      "description": "Debug issues by investigating logs, database state, and git history"
+    },
+    ".claude/skills/debug-hooks": {
+      "name": "debug-hooks",
+      "description": "Systematic hook debugging workflow. Use when hooks aren't firing, producing wrong output, or behaving unexpectedly."
+    },
+    ".claude/skills/describe_pr": {
+      "name": "describe-pr",
+      "description": "Generate comprehensive PR descriptions following repository templates"
+    },
+    ".claude/skills/discovery-interview": {
+      "name": "discovery-interview",
+      "description": "Deep interview process to transform vague ideas into detailed specs. Works for technical and non-technical users."
+    },
+    ".claude/skills/environment-triage": {
+      "name": "environment-triage",
+      "description": "Environment Triage"
+    },
+    ".claude/skills/explicit-identity": {
+      "name": "explicit-identity",
+      "description": "Explicit Identity Across Boundaries"
+    },
+    ".claude/skills/explore": {
+      "name": "explore",
+      "description": "Meta-skill for internal codebase exploration at varying depths (quick/deep/architecture)"
+    },
+    ".claude/skills/firecrawl-scrape": {
+      "name": "firecrawl-scrape",
+      "description": "Scrape web pages and extract content via Firecrawl MCP"
+    },
+    ".claude/skills/fix": {
+      "name": "fix",
+      "description": "Meta-skill workflow orchestrator for bug investigation and resolution. Routes to debug, implement, test, and commit based on scope."
+    },
+    ".claude/skills/git-commits": {
+      "name": "git-commits",
+      "description": "Git Commit Rules"
+    },
+    ".claude/skills/github-search": {
+      "name": "github-search",
+      "description": "Search GitHub code, repositories, issues, and PRs via MCP"
+    },
+    ".claude/skills/graceful-degradation": {
+      "name": "graceful-degradation",
+      "description": "Graceful Degradation with Helpful Messages"
+    },
+    ".claude/skills/help": {
+      "name": "help",
+      "description": "Interactive workspace discovery - learn what tools, workflows, agents, and hooks are available"
+    },
+    ".claude/skills/hook-developer": {
+      "name": "hook-developer",
+      "description": "Complete Claude Code hooks reference - input/output schemas, registration, testing patterns"
+    },
+    ".claude/skills/hooks": {
+      "name": "hooks",
+      "description": "Hook Development Rules"
+    },
+    ".claude/skills/idempotent-redundancy": {
+      "name": "idempotent-redundancy",
+      "description": "Idempotent Redundancy"
+    },
+    ".claude/skills/implement_plan": {
+      "name": "implement_plan",
+      "description": "Implement technical plans from thoughts/shared/plans with verification"
+    },
+    ".claude/skills/implement_plan_micro": {
+      "name": "implement_plan_micro",
+      "description": "Implement technical plans from thoughts/shared/plans with verification"
+    },
+    ".claude/skills/implement_task": {
+      "name": "implement_task",
+      "description": "Implementation agent that executes a single task and creates handoff on completion"
+    },
+    ".claude/skills/index-at-creation": {
+      "name": "index-at-creation",
+      "description": "Index at Creation Time"
+    },
+    ".claude/skills/llm-tuning-patterns": {
+      "name": "llm-tuning-patterns",
+      "description": "LLM Tuning Patterns"
+    },
+    ".claude/skills/loogle-search": {
+      "name": "loogle-search",
+      "description": "Search Mathlib for lemmas by type signature pattern"
+    },
+    ".claude/skills/math-help": {
+      "name": "math-help",
+      "description": "Guide to the math cognitive stack - what tools exist and when to use each"
+    },
+    ".claude/skills/math-router": {
+      "name": "math-router",
+      "description": "Deterministic router for math cognitive stack - maps user intent to exact CLI commands"
+    },
+    ".claude/skills/math-unified": {
+      "name": "math",
+      "description": "Unified math capabilities - computation, solving, and explanation. I route to the right tool."
+    },
+    ".claude/skills/mcp-chaining": {
+      "name": "mcp-chaining",
+      "description": "Research-to-implement pipeline chaining 5 MCP tools with graceful degradation"
+    },
+    ".claude/skills/mcp-scripts": {
+      "name": "mcp-scripts",
+      "description": "MCP Script Rules"
+    },
+    ".claude/skills/migrate": {
+      "name": "migrate",
+      "description": "Migration workflow - research → analyze → plan → implement → review"
+    },
+    ".claude/skills/modular-code": {
+      "name": "modular-code",
+      "description": "Modular Code Organization"
+    },
+    ".claude/skills/morph-apply": {
+      "name": "morph-apply",
+      "description": "Fast file editing via Morph Apply API (10,500 tokens/sec, 98% accuracy)"
+    },
+    ".claude/skills/morph-search": {
+      "name": "morph-search",
+      "description": "Fast codebase search via WarpGrep (20x faster than grep)"
+    },
+    ".claude/skills/mot": {
+      "name": "mot",
+      "description": "System health check (MOT) for skills, agents, hooks, and memory"
+    },
+    ".claude/skills/nia-docs": {
+      "name": "nia-docs",
+      "description": "Search library documentation and code examples via Nia"
+    },
+    ".claude/skills/no-polling-agents": {
+      "name": "no-polling-agents",
+      "description": "No Polling for Background Agents"
+    },
+    ".claude/skills/no-task-output": {
+      "name": "no-task-output",
+      "description": "Never Use TaskOutput"
+    },
+    ".claude/skills/observe-before-editing": {
+      "name": "observe-before-editing",
+      "description": "Observe Before Editing"
+    },
+    ".claude/skills/onboard": {
+      "name": "onboard",
+      "description": "Analyze brownfield codebase and create initial continuity ledger"
+    }
+  }
+}

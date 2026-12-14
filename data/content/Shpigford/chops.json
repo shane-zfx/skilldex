@@ -1,0 +1,12 @@
+{
+  "skills": {
+    ".claude/skills/release": {
+      "name": "release",
+      "description": "Determine the next version, update the marketing site, and run the full release pipeline."
+    },
+    ".claude/skills/setup": {
+      "name": "setup",
+      "description": "Get a new developer up and running with the Chops codebase — prerequisites, build, architecture, and common tasks."
+    }
+  }
+}

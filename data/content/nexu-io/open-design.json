@@ -1,0 +1,256 @@
+{
+  "skills": {
+    "design-templates/aster-atelier": {
+      "name": "aster-atelier",
+      "description": "Use this template when the user wants an artistic creative-studio website with classical imagery, cobalt skies, elegant serif typography and cinematic scrolling.",
+      "zh": "艺术感创意工作室网站模板：古典图像、钴蓝天空、衬线字"
+    },
+    "design-templates/audio-jingle": {
+      "name": "audio-jingle",
+      "description": "Audio generation skill — jingles, beds, voiceover, and sound effects. Routes music requests to Suno V5 / Udio / Lyria, speech to MiniMax TTS / FishAudio / ElevenLabs V3, and SFX to ElevenLabs SFX or AudioCraft. Output is one MP3/WAV file saved to the project folder.",
+      "zh": "音频生成：广告曲、背景乐、配音和音效"
+    },
+    "design-templates/blog-post": {
+      "name": "blog-post",
+      "description": "A long-form article / blog post — masthead, hero image placeholder, article body with figures and pull quotes, author byline, related posts. Use when the brief asks for \"blog\", \"article\", \"post\", \"essay\", or \"case study\".",
+      "zh": "长文博客页：刊头、主图、正文配图和引语、作者署名"
+    },
+    "design-templates/clinical-case-report": {
+      "name": "clinical-case-report",
+      "description": "Structured medical case presentation for clinical rounds, conferences, and documentation. Generates SOAP-format or narrative case reports with physiologically accurate vitals, labs, and evidence-based plans. Use when the brief mentions \"case report\", \"case presentation\", \"SOAP note\", \"clinical…",
+      "zh": "结构化的临床病例报告，用于查房、会议和存档"
+    },
+    "design-templates/contact-widget": {
+      "name": "contact-widget",
+      "description": "Self-contained floating chat widget with welcome screen, social links, meeting button, and message input. Single HTML file, zero dependencies.",
+      "zh": "独立的悬浮聊天挂件，单个 HTML 文件、零依赖"
+    },
+    "design-templates/critique": {
+      "name": "critique",
+      "description": "Run a 5-dimension expert design review on any HTML artifact in the project — Philosophy / Visual hierarchy / Detail / Functionality / Innovation, each scored 0–10. Outputs a single self-contained HTML report with a radar chart, evidence-backed scores, and three lists: Keep / Fix / Quick-wins. Use…",
+      "zh": "从五个维度对项目里的 HTML 成品做专家设计评审"
+    },
+    "design-templates/dashboard": {
+      "name": "dashboard",
+      "description": "Admin / analytics dashboard in a single HTML file. Fixed left sidebar, top bar with user/search, main grid of KPI cards and one or two charts. Use when the brief asks for a \"dashboard\", \"admin\", \"analytics\", or \"control panel\" screen.",
+      "zh": "单文件的后台和数据分析仪表盘"
+    },
+    "design-templates/dating-web": {
+      "name": "dating-web",
+      "description": "A consumer-feeling dating / matchmaking dashboard — left rail navigation, ticker bar of community signals, headline KPIs, a 30-day mutual-matches bar chart, and a match-rate trend block. Editorial typography, restrained accent. Use when the brief asks for a \"dating site\", \"matchmaking\", \"community…",
+      "zh": "面向消费者的交友匹配仪表盘"
+    },
+    "design-templates/dcf-valuation": {
+      "name": "dcf-valuation",
+      "description": "Discounted cash flow valuation and intrinsic value analysis for public companies. Use when the brief asks for DCF, fair value, intrinsic value, price target, undervalued or overvalued analysis, or \"what is this company worth?\"",
+      "zh": "上市公司的现金流折现估值和内在价值分析"
+    },
+    "design-templates/digital-eguide": {
+      "name": "digital-eguide",
+      "description": "A two-spread digital e-guide preview — page 1 is a cover (display title, author, \"What's inside\" stats, table of contents teaser); page 2 is a spread (lesson body with pull-quote and a step list). Lifestyle / creator brand tone. Use when the brief asks for an \"e-guide\", \"digital guide\", \"lookbook\",…",
+      "zh": "电子指南预览：封面加一个内页跨版"
+    },
+    "design-templates/docs-page": {
+      "name": "docs-page",
+      "description": "A documentation page — inline-start nav, scrollable article body, inline-end table of contents. Use when the brief mentions \"docs\", \"documentation\", \"guide\", \"API reference\", or \"tutorial\".",
+      "zh": "文档页：侧边导航、正文和目录"
+    },
+    "design-templates/email-marketing": {
+      "name": "email-marketing",
+      "description": "A brand product-launch email — masthead with wordmark, hero image block, headline lockup with skewed-italic accent, body copy, primary CTA, and a specifications grid. Pure HTML email layout (centered single column, table fallback). Use when the brief asks for an \"email\", \"newsletter blast\", \"MJML\",…",
+      "zh": "品牌新品发布邮件：刊头、主图、标题、正文和按钮"
+    },
+    "design-templates/eng-runbook": {
+      "name": "eng-runbook",
+      "description": "An engineering runbook — service overview, alerts table, dashboards links, common procedures with copy-pasteable commands, on-call rotation, and an incident-response checklist. Use when the brief mentions \"runbook\", \"ops doc\", \"on-call guide\", \"SRE doc\", or \"运维手册\"."
+    },
+    "design-templates/finance-report": {
+      "name": "finance-report",
+      "description": "Quarterly / monthly financial report — masthead with KPIs, revenue and burn charts, P&L summary table, top-line highlights, and an outlook paragraph. Use when the brief mentions \"financial report\", \"Q3 report\", \"MRR review\", \"P&L\", or \"财报\"."
+    },
+    "design-templates/flowai-live-dashboard-template": {
+      "name": "flowai-live-dashboard-template",
+      "description": "Team-management dashboard skill in the FlowAI aesthetic — three tabs (Team Members, Team Details, Activity Log), KPI stat row, member table, role distribution bar chart, online presence and activity sparklines, and a top-contributors panel, all in a single self-contained HTML file with light/dark…"
+    },
+    "design-templates/gamified-app": {
+      "name": "gamified-app",
+      "description": "A multi-frame gamified mobile-app prototype — three phone frames on a dark showcase stage. Frame 1: cover / poster, Frame 2: today's quests with XP ribbons and a level bar, Frame 3: quest detail. Vivid quest tiles, level ribbon, bottom tab bar. Use when the brief asks for a \"gamified app\", \"habit…"
+    },
+    "design-templates/github-dashboard": {
+      "name": "github-dashboard",
+      "description": "GitHub repository analytics dashboard — stars, forks, contributors, issues, pull requests, recent activity, and top contributors. Use when the brief asks for a GitHub repo dashboard, open-source growth report, repository health page, or GitHub analytics view."
+    },
+    "design-templates/guizang-ppt": {
+      "name": "magazine-web-ppt",
+      "description": "For marketing and gtm work: bind launches, campaigns, events, and brand plans to growth and pipeline outcomes. Built around the core query \"annual-marketing-plan\", with GTM strategy lead judgment, buyer-ready proof, and this outcome: approve launch plan, campaign budget, or GTM motion."
+    },
+    "design-templates/hr-onboarding": {
+      "name": "hr-onboarding",
+      "description": "A new-hire onboarding plan as a single page — first week schedule, buddy + manager intro, learning track, equipment checklist, and \"you're set when…\" outcomes. Use when the brief mentions \"onboarding\", \"new hire\", \"first week plan\", or \"入职\"."
+    },
+    "design-templates/html-ppt": {
+      "name": "html-ppt",
+      "description": "For consulting delivery work: turn diagnosis, frameworks, and project work into a client-adoptable action plan. Built around the core query \"consulting-final-deck\", with engagement manager judgment, buyer-ready proof, and this outcome: accept the recommendation and commit owners to the roadmap."
+    },
+    "design-templates/html-ppt-course-module": {
+      "name": "html-ppt-course-module",
+      "description": "A first-30-days onboarding module for new hospitality hires — the behaviors, the practice, the checks, and the manager follow-up. Built as a decision-grade professional training deck for new hires, managers."
+    },
+    "design-templates/html-ppt-graphify-dark-graph": {
+      "name": "html-ppt-graphify-dark-graph",
+      "description": "OpenDesign's feature business case for the plugin marketplace: the user pain, options, tradeoffs, and the measure of success. Built as a decision-grade product management deck for PM, eng, design, leadership."
+    },
+    "design-templates/html-ppt-hermes-cyber-terminal": {
+      "name": "html-ppt-hermes-cyber-terminal",
+      "description": "OpenDesign + BYOK: choosing and wiring your own model, hands-on — cost, quality, and the routing decision. Built as a decision-grade AI literacy deck for engineers, IT, applied-AI teams."
+    },
+    "design-templates/html-ppt-knowledge-arch-blueprint": {
+      "name": "html-ppt-knowledge-arch-blueprint",
+      "description": "OpenDesign's incident retro: the daemon-restart data bug, the root cause, the fix, and the systemic follow-ups. Built as a decision-grade product management deck for engineering, SRE, leadership."
+    },
+    "design-templates/html-ppt-obsidian-claude-gradient": {
+      "name": "html-ppt-obsidian-claude-gradient",
+      "description": "OpenDesign's enterprise AI-adoption brief: local-first agents at work, the risk controls, the ROI, and the rollout plan. Built as a decision-grade AI literacy deck for leadership, IT, security."
+    },
+    "design-templates/html-ppt-pitch-deck": {
+      "name": "html-ppt-pitch-deck",
+      "description": "OpenDesign's demo-day pitch: hook, traction, moat, and the raise — built to make a partner sit up by page three. Built as a decision-grade fundraising pitch deck for accelerator partners, angels."
+    },
+    "design-templates/html-ppt-presenter-mode-reveal": {
+      "name": "html-ppt-presenter-mode",
+      "description": "OpenDesign live demo: from a one-line prompt to runnable design in a single session — the flow, live. Built as a decision-grade AI literacy deck for developers, prospects, community."
+    },
+    "design-templates/html-ppt-product-launch": {
+      "name": "html-ppt-product-launch",
+      "description": "OpenDesign Teams: a launch-and-adoption proposal for a mid-market design team weighing a switch from closed cloud tools. Built as a decision-grade B2B sales deck for design team lead, IT."
+    },
+    "design-templates/html-ppt-taste-brutalist": {
+      "name": "html-ppt-taste-brutalist",
+      "description": "16:9 HTML deck in tactical-telemetry / CRT-terminal taste. Deactivated-CRT charcoal slides, white-phosphor monospace, hazard-red accent, scanline overlay, ASCII syntax, density over decoration. Distilled from Leonxlnx/taste-skill `brutalist-skill` (Tactical Telemetry mode)."
+    },
+    "design-templates/html-ppt-taste-editorial": {
+      "name": "html-ppt-taste-editorial",
+      "description": "16:9 HTML deck in editorial-minimalist taste. Warm cream slides, serif display + grotesque body, hairline rules, monospace meta, generous macro-whitespace, one accent. Distilled from Leonxlnx/taste-skill `minimalist-skill`."
+    },
+    "design-templates/html-ppt-tech-sharing": {
+      "name": "html-ppt-tech-sharing",
+      "description": "OpenDesign internals: how the agent stream, sandbox, and artifacts work — an engineering deep-dive talk. Built as a decision-grade AI literacy deck for engineers, dev community."
+    },
+    "design-templates/html-ppt-testing-safety-alert": {
+      "name": "html-ppt-testing-safety-alert",
+      "description": "A hospital data-governance briefing: patient-data risk, the control framework, accountability, and the approval the board must give. Built as a decision-grade policy briefing deck for health-system board, regulators."
+    },
+    "design-templates/html-ppt-weekly-report": {
+      "name": "html-ppt-weekly-report",
+      "description": "OpenDesign's weekly growth review: stars, installs, activation — the number, the driver, and the recommended move. Built as a decision-grade data & finance deck for growth & product team."
+    },
+    "design-templates/html-ppt-xhs-pastel-card": {
+      "name": "html-ppt-xhs-pastel-card",
+      "description": "A personal manifesto: a year of saying yes — the premise, the scenes, the turn, and the meaning that lands. Built as a decision-grade story deck for community, talk audience."
+    },
+    "design-templates/html-ppt-xhs-white-editorial": {
+      "name": "html-ppt-xhs-white-editorial",
+      "description": "A staff-engineer promotion packet — scope, the proof moments, the artifacts, and the impact that clears the bar. Built as a decision-grade career deck for manager, calibration committee."
+    },
+    "design-templates/html-ppt-zhangzara-8-bit-orbit": {
+      "name": "html-ppt-zhangzara-8-bit-orbit",
+      "description": "A gamer's journey building a retro-arcade collection — the obsession, the hunt, and what the machines came to mean. Built as a decision-grade story deck for friends, hobby community."
+    },
+    "design-templates/html-ppt-zhangzara-biennale-yellow": {
+      "name": "html-ppt-zhangzara-biennale-yellow",
+      "description": "A curatorial deck for a contemporary art biennale — the thesis, the rooms, the works, and the visitor journey. Built as a decision-grade design craft deck for museum board, curators."
+    },
+    "design-templates/html-ppt-zhangzara-block-frame": {
+      "name": "html-ppt-zhangzara-block-frame",
+      "description": "Rescuing a messy startup deck into a board-grade system — the diagnosis, the page grammar, and the rebuilt proof pages. Built as a decision-grade design craft deck for founders, exec presenter."
+    },
+    "design-templates/html-ppt-zhangzara-blue-professional": {
+      "name": "html-ppt-zhangzara-blue-professional",
+      "description": "OpenDesign's QBR for the executive committee: what moved, what stalled, and the resource reallocation ask. Built as a decision-grade corporate strategy deck for executive committee."
+    },
+    "design-templates/html-ppt-zhangzara-bold-poster": {
+      "name": "html-ppt-zhangzara-bold-poster",
+      "description": "OpenDesign's Series A growth story: the traction curve, the expansion motion, and why it's venture-scale. Built as a decision-grade fundraising pitch deck for Series A partners."
+    },
+    "design-templates/html-ppt-zhangzara-broadside": {
+      "name": "html-ppt-zhangzara-broadside",
+      "description": "OpenDesign's product-launch announcement and press narrative — the headline, the proof points, and the call to action. Built as a decision-grade marketing & GTM deck for press, community, prospects."
+    },
+    "design-templates/html-ppt-zhangzara-capsule": {
+      "name": "html-ppt-zhangzara-capsule",
+      "description": "A year-end self-review for a product manager — the role, the outcomes, the learning, and the ask, all evidence-backed. Built as a decision-grade career deck for manager, review committee."
+    },
+    "design-templates/html-ppt-zhangzara-cartesian": {
+      "name": "html-ppt-zhangzara-cartesian",
+      "description": "An economics senior thesis on the employment effects of local minimum-wage increases — identification strategy, evidence, and limitations. Built as a decision-grade coursework defense deck for thesis committee."
+    },
+    "design-templates/html-ppt-zhangzara-cobalt-grid": {
+      "name": "html-ppt-zhangzara-cobalt-grid",
+      "description": "OpenDesign renewal + seat-expansion business case for a growing customer: realized value, usage proof, and the expansion ROI. Built as a decision-grade B2B sales deck for champion, finance approver."
+    },
+    "design-templates/html-ppt-zhangzara-coral": {
+      "name": "html-ppt-zhangzara-coral",
+      "description": "OpenDesign's community-growth campaign across GitHub, Discord, and X: the loops, the content calendar, and the pipeline math. Built as a decision-grade marketing & GTM deck for growth team, community lead."
+    },
+    "design-templates/html-ppt-zhangzara-creative-mode": {
+      "name": "html-ppt-zhangzara-creative-mode",
+      "description": "A brand visual-identity system reveal for an outdoor label — logo, color, type, and the rules that keep it consistent. Built as a decision-grade design craft deck for brand team, client."
+    },
+    "design-templates/html-ppt-zhangzara-daisy-days": {
+      "name": "html-ppt-zhangzara-daisy-days",
+      "description": "A customer-success workshop onboarding users to a project-management app — the first-value path and the habits that retain. Built as a decision-grade professional training deck for new customers, CS team."
+    },
+    "design-templates/html-ppt-zhangzara-editorial-tri-tone": {
+      "name": "html-ppt-zhangzara-editorial-tri-tone",
+      "description": "A type-and-color system for a culture magazine relaunch — the grid, the tri-tone palette, and the layout kit. Built as a decision-grade design craft deck for editorial & design team."
+    },
+    "design-templates/html-ppt-zhangzara-grove": {
+      "name": "html-ppt-zhangzara-grove",
+      "description": "A municipal urban-tree-canopy policy proposal — the public need, the evidence, the options, and the funding decision. Built as a decision-grade policy briefing deck for city council, agency reviewers."
+    },
+    "design-templates/html-ppt-zhangzara-long-table": {
+      "name": "html-ppt-zhangzara-long-table",
+      "description": "OpenDesign's unit-economics and BYOK cost model: the assumptions, the sensitivity, and why it scales. Built as a decision-grade data & finance deck for CFO, investors."
+    },
+    "design-templates/html-ppt-zhangzara-mat": {
+      "name": "html-ppt-zhangzara-mat",
+      "description": "A margin-recovery diagnosis for a regional grocery chain — the governing thought, the driver tree, the priorities, and the roadmap. Built as a decision-grade consulting deck for client sponsor, steering committee."
+    },
+    "design-templates/html-ppt-zhangzara-monochrome": {
+      "name": "html-ppt-zhangzara-monochrome",
+      "description": "A grant proposal on CRISPR base-editing for sickle-cell disease — the hypothesis, the approach, the milestones, and the risk. Built as a decision-grade academic research deck for grant review committee."
+    },
+    "design-templates/html-ppt-zhangzara-neo-grid-bold": {
+      "name": "html-ppt-zhangzara-neo-grid-bold",
+      "description": "A designer's portfolio narrative for a senior interview — three case studies, the craft, and the judgment behind each. Built as a decision-grade career deck for hiring panel."
+    },
+    "design-templates/html-ppt-zhangzara-peoples-platform": {
+      "name": "html-ppt-zhangzara-peoples-platform",
+      "description": "A public-transit funding proposal for a city council — ridership need, the plan, the risk controls, and the ask. Built as a decision-grade policy briefing deck for city council, public board."
+    },
+    "design-templates/html-ppt-zhangzara-pin-and-paper": {
+      "name": "html-ppt-zhangzara-pin-and-paper",
+      "description": "A field-biology capstone on urban pollinator decline — the survey design, the data, the contribution, and the caveats. Built as a decision-grade coursework defense deck for faculty reviewers."
+    },
+    "design-templates/html-ppt-zhangzara-pink-script": {
+      "name": "html-ppt-zhangzara-pink-script",
+      "description": "A wedding-anniversary tribute photo essay — a decade in scenes, the turning points, and the quiet meaning of staying. Built as a decision-grade story deck for couple, family, friends."
+    },
+    "design-templates/html-ppt-zhangzara-playful": {
+      "name": "html-ppt-zhangzara-playful",
+      "description": "A retail sales-floor training on consultative selling — the flow, the role-plays, and the daily habit that lifts conversion. Built as a decision-grade professional training deck for store associates, floor managers."
+    },
+    "design-templates/html-ppt-zhangzara-raw-grid": {
+      "name": "html-ppt-zhangzara-raw-grid",
+      "description": "A brutalist poster-series case study for a music festival — the concept, the system, and how it scaled across formats. Built as a decision-grade design craft deck for design peers, client."
+    },
+    "design-templates/html-ppt-zhangzara-retro-windows": {
+      "name": "html-ppt-zhangzara-retro-windows",
+      "description": "An IT security-awareness training on spotting phishing — the tells, the drill, and what to do in the first 60 seconds. Built as a decision-grade professional training deck for all employees."
+    },
+    "design-templates/html-ppt-zhangzara-retro-zine": {
+      "name": "html-ppt-zhangzara-retro-zine",
+      "description": "A neighborhood zine on the disappearing corner shops — portraits, voices, and what a block loses when they close. Built as a decision-grade story deck for community, local readers."
+    }
+  }
+}

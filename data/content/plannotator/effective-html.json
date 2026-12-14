@@ -1,0 +1,36 @@
+{
+  "skills": {
+    "skills/big-pics-little-words": {
+      "name": "big-pics-little-words",
+      "description": "Explain the current subject in HTML with large visuals and minimal text while preserving key details."
+    },
+    "skills/design-artifact": {
+      "name": "design-artifact",
+      "description": "Design principles and creative direction for building HTML artifacts — pages, reports, plans, landing pages, demos, decks, and small tools. Use when creating or restyling any visual HTML deliverable and deciding its palette, type pairing, layout, theming, or overall register, or when the output…"
+    },
+    "skills/html": {
+      "name": "html",
+      "description": "Create or redesign self-contained single-file HTML artifacts with a visual direction shaped by the user's brief, project, and subject. Use when HTML is the deliverable for a report, explainer, landing page, presentation, tool, mixed artifact, or broad request. This is the collection's only implicit…"
+    },
+    "skills/html-diagram": {
+      "name": "html-diagram",
+      "description": "Direct-invocation specialist for self-contained HTML diagrams whose layout, notation, and interaction clarify relationships, sequence, topology, state, hierarchy, or quantitative structure. Use when the user explicitly invokes html-diagram or the broad html skill routes a diagram request here. Do…"
+    },
+    "skills/html-plan": {
+      "name": "html-plan",
+      "description": "Direct-invocation specialist for clear, self-contained HTML plans that preserve source material while improving hierarchy, sequence, ownership, dependencies, and reviewability. Use when the user explicitly invokes html-plan or the broad html skill routes a plan request here. Do not activate…"
+    },
+    "skills/html-prototype": {
+      "name": "html-prototype",
+      "description": "Direct-invocation specialist for polished, responsive, self-contained HTML mockups and interactive prototypes grounded in the user's conversation, product context, and design language. Use when the user explicitly invokes html-prototype or the broad html skill routes a mockup or prototype request…"
+    },
+    "skills/html-wireframe": {
+      "name": "html-wireframe",
+      "description": "Direct-invocation specialist for low-fidelity, self-contained HTML wireframes that test information hierarchy, content, navigation, task flow, and responsive structure before visual design. Use when the user explicitly invokes html-wireframe or the broad html skill routes a wireframe request here.…"
+    },
+    "skills/one-pager": {
+      "name": "one-pager",
+      "description": "Make a one-pager: one HTML page that shares an idea with teammates early, or recaps work for them, with big pictures and little words."
+    }
+  }
+}

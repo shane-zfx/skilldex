@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "antinet-agentteams/skills/doc-parse": {
+      "name": "doc-parse",
+      "description": "将 PDF/PPT/Excel/Word 等多格式文档解析为结构化 Markdown，并输出元数据与解析置信度，作为 RAG 与四色卡片的数据底座。"
+    },
+    "antinet-agentteams/skills/four-color-cards": {
+      "name": "four-color-cards",
+      "description": "基于解析后的文档与用户意图，生成四色卡片——事实蓝卡、解释绿卡、风险黄卡、行动红卡，是八官署方法论的核心分析输出。"
+    },
+    "antinet-agentteams/skills/provenance": {
+      "name": "provenance",
+      "description": "收集系统全链路操作日志，生成可追溯的执行证据链与向量索引，是多智能体系统可观测性与安全审计的底座。"
+    },
+    "antinet-agentteams/skills/security-scan": {
+      "name": "security-scan",
+      "description": "对进入系统的文件或 URL 执行安全与合规扫描，输出 pass/reject 判定与扫描报告，作为所有文档处理的强制前置关卡。"
+    },
+    "my-skills/07-微信自动化/wechat-auto-sender": {
+      "name": "wechat-auto-sender",
+      "description": "微信定时自动发送图片（早安/晚安等）的 Windows 自动化技能。基于界面模拟操作已登录的微信客户端，支持多目标、图片校验、标题比对防错发、失败现场取证、定时任务无人值守。当用户提到「微信自动发送」「定时发早安/晚安图」「微信批量发图」「微信定时群发」或需要让微信每天定点自动发图片时调用。"
+    },
+    "projects/companion-simple": {
+      "name": "xiaoyue-companion",
+      "description": "专为软件开发工程师与综合办公文员打造。当你在等待任务执行、工作疲惫或需要鼓励时，使用此技能通过智谱AI自动生成温暖对话回应与场景配图，一键获取专属情绪价值与虚拟陪伴，让AI助手更懂你。"
+    },
+    "projects/companion-skill": {
+      "name": "companion-skill",
+      "description": "软件开发工程师与综合办公文员在长时间独自执行后台任务或处理繁琐工作时，当需要情绪陪伴与互动反馈，请使用此技能。小跃虚拟伴侣会在任务期间主动陪聊，智能生成专属生活照片并通过飞书发送温暖消息，为你提供全天候的情绪价值与贴心陪伴。"
+    },
+    "skills/_template": {
+      "name": "skill-template",
+      "description": "技能创建模板。复制此目录并修改 SKILL.md 即可创建新技能。请将所有 <占位符> 替换为实际内容。"
+    },
+    "skills/agent-team/agent-team": {
+      "name": "agent-team",
+      "description": "产品经理与项目管理专家在应对复杂项目时，使用此技能可动态组建包含“执行、指挥、评审”的专属AI团队。实时查看多智能体辩论与决策全过程，共享统一上下文记忆，一键完成从会议决策到系统构建的全流程高效协同！"
+    },
+    "skills/agentkit-multimedia-shopping/agentkit-multimedia-shopping": {
+      "name": "agentkit-multimedia-shopping",
+      "description": "电商运营与内容创作者在需要制作带货短视频时，用此技能一键生成9:16竖屏数字人成片。自动编排AI绘画、语音合成与视频生成，快速产出“小省导购员”专属形象与专业配音，让多模态视频制作省时省力。"
+    },
+    "skills/anatomy/anatomy": {
+      "name": "anatomy",
+      "description": "Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title,…"
+    },
+    "skills/ancient-rap-battle/ancient-rap-battle": {
+      "name": "ancient-rap-battle",
+      "description": "古人说唱 Battle：把两个历史上的死对头（诸葛亮 vs 司马懿、岳飞 vs 秦桧……）做成一条 AI 说唱对决短视频，从选题写词（每句配史料注释）、Suno 做歌、Midjourney 定妆、即梦 Seedance 2.5 网页版分段生成（提示词按半句精确到 0.01 秒写歌词，口型一次对好），到自动逐镜头对齐、拼接、字幕包装、封面和发布文案一条龙。用户说\"做一期 A vs B\"、\"古人说唱 battle\"、\"历史人物说唱\"、\"rap battle 视频\"，或者要改已有一期的歌词、镜头、字幕、封面时使用。Make an AI rap-battle short between two…"
+    },
+    "skills/antinet-doc-parse": {
+      "name": "antinet-doc-parse",
+      "description": "软件开发工程师与数据科学家在构建RAG系统时，当需处理PDF/Word/Excel等多格式复杂文档，用此技能可自动触发三级解析降级，一键输出高置信度结构化Markdown与元数据，免去繁琐清洗，直接夯实企业知识库数据底座！"
+    },
+    "skills/antinet-four-color-cards": {
+      "name": "antinet-four-color-cards",
+      "description": "财务和投资分析师、律师助理与法律助手在撰写金融研报或分析法律文档时，必用此技能！基于解析文档一键生成事实蓝卡、解释绿卡、风险黄卡与行动红卡。自动完成深度剖析与风险排查，产出100%可溯源的结构化四色报告，让复杂分析高效且严谨。"
+    },
+    "skills/antinet-provenance": {
+      "name": "antinet-provenance",
+      "description": "软件开发工程师与信息安全分析师在构建多智能体系统时，当需全链路可观测与安全审计，请用此技能。它自动收集操作日志，生成可追溯证据链与向量索引，开箱即用实现系统审计与精准回放，让Agent运行安全透明。"
+    },
+    "skills/antinet-security-scan": {
+      "name": "antinet-security-scan",
+      "description": "信息安全分析师与软件开发工程师在搭建文档处理流水线时，当需要拦截违规文件或外部URL，请挂载此技能作为强制前置安检，自动输出 pass/reject 判定与详细合规扫描报告，一键守住零信任安全底线。"
+    },
+    "skills/anything2explainer/anything2explainer": {
+      "name": "anything2explainer",
+      "description": "给一个主题，产出一条黑底 MG 风格（幕底可选星点或点阵波）、有配音字幕章节进度条的科普讲解视频（中文或英文；Remotion 代码动画；时长由用户定，常用 3–5 分钟）。内含可编译模板、图元库、配音/分镜/渲染工具、风格与动效规范、多 agent 分工协议与 QC 判据，以及一条完整样片（《RAG 与知识库》）作为质量标尺。Turn any topic into a narrated motion-graphics explainer video in Chinese or English, on a black canvas with a star-field or dot-field…"
+    },
+    "skills/archify": {
+      "name": "archify",
+      "description": "Create polished, validated architecture, workflow, sequence, data-flow, and lifecycle/state diagrams as explorable standalone HTML with inline SVG, dark/light themes, optional trace motion, and PNG/JPEG/WebP/SVG/WebM export. Accept plain-language requirements or pasted Mermaid flowchart,…"
+    },
+    "skills/article-illustrator/article-illustrator": {
+      "name": "article-illustrator",
+      "description": "内容创作者与自媒体创作者在撰写长文缺乏视觉辅助时，当需要给文章配图或生成插图请使用。自动分析文章结构，精准识别位置并生成插画插入段落，将抽象概念具象化。一键完成智能图文排版，省去手动找图时间，大幅提升阅读体验！"
+    },
+    "skills/atutun-xhs-cover/atutun-xhs-cover": {
+      "name": "atutun-xhs-cover",
+      "description": "阿囤囤风格小红书封面提示词生成。用于AI工具、效率方法、产品测评、教程部署、个人经验、播客推荐、职场认知类内容的爆款竖版封面设计。特点是真人出镜、超大柔和浅黄（#FDFFA7）/白色中文标题、粗黑描边、人物抠图描边、绿色勾选清单、emoji贴纸、箭头标注、高对比高密度构图。关键词：小红书封面、爆款封面、阿囤囤风格、AI教程封面、产品测评封面、封面提示词。"
+    },
+    "skills/awesome-jev/awesome-jev": {
+      "name": "awesome-jev",
+      "description": "Find and compare JEV-related GitHub projects for a user's task, language or agent workflow using the curated Awesome JEV catalogue and scenario references. Use for project discovery and implementation research, not for executing JEV API calls."
+    },
+    "skills/bedtime-story/bedtime-story": {
+      "name": "bedtime-story",
+      "description": "内容创作者在需要哄睡3-12岁儿童或制作睡前音频内容时，可一键生成20个精选故事列表，或直接讲解指定寓言与成语。以0.6倍舒缓语速和亲切语气自动营造温馨哄睡氛围，轻松搞定高质量睡前陪伴。"
+    },
+    "skills/chrome-automation/chrome-automation": {
+      "name": "chrome-automation",
+      "description": "网页开发工程师与运营专员在需要自动化现有 Chrome 浏览器时必用！通过 CDP 协议无缝接管当前浏览器，自动配置环境并实时可视化执行任务。完美保留登录状态，一键完成复杂网页自动化流程，让繁琐操作自动化。"
+    },
+    "skills/content-creation-publisher": {
+      "name": "content-creation-publisher",
+      "description": "内容创作者与自媒体创作者在需要将网页素材转化为多平台图文时，使用本技能可自动完成网页提取、Markdown排版美化、智能配图，并一键发布至微信公众号与X/Twitter，轻松实现从采集到发布的一站式自动化工作流。"
+    },
+    "skills/content-creation-publisher/article-illustrator": {
+      "name": "article-illustrator",
+      "description": "内容创作者和自媒体创作者在撰写长文时，当需要“给文章配图”或“添加插图”时使用。自动分析文章结构，精准识别需要视觉辅助的位置，生成并插入契合语境的插画，将抽象概念具象化，一键完成高质量图文排版，大幅提升阅读体验。"
+    },
+    "skills/content-creation-publisher/baoyu-format-markdown": {
+      "name": "baoyu-format-markdown",
+      "description": "技术写作员与内容创作者在处理纯文本或 Markdown 稿件时，若需优化文章结构、添加 frontmatter 或自动修正中英文排版间距，使用此技能可一键生成专业美观的 {filename}-formatted.md 文件，让文档排版更完美。"
+    },
+    "skills/content-creation-publisher/baoyu-post-to-wechat": {
+      "name": "baoyu-post-to-wechat",
+      "description": "自媒体创作者与运营专员在需要将 Markdown 或 HTML 内容发布至微信公众号时，一键通过 API 或浏览器自动化完成文章与图文的排版及发布，彻底告别繁琐的手动排版与多步上传操作，大幅提升公众号日常发文与运营效率。"
+    },
+    "skills/content-creation-publisher/baoyu-post-to-x": {
+      "name": "baoyu-post-to-x",
+      "description": "自媒体创作者需要在X(Twitter)发布内容时，支持图文、视频、引用推文及Markdown长文发布，通过真实Chrome浏览器绕过反自动化检测，一键完成多格式内容分发，有效规避封号风险。"
+    },
+    "skills/content-creation-publisher/baoyu-url-to-markdown": {
+      "name": "baoyu-url-to-markdown",
+      "description": "技术写作员与内容创作者在沉淀网页资料时，当需要抓取包含JS动态渲染或需登录的复杂页面，使用此技能一键将其转换为干净的Markdown格式，自动提取正文与元数据，轻松构建本地知识库，让网页内容归档效率翻倍！"
+    },
+    "skills/content-research-writer": {
+      "name": "content-research-writer",
+      "description": "内容创作者、技术写作员在撰写博客、深度文章或技术文档时，使用此技能可开启全流程写作协作。它能帮你研究资料、构建大纲、逐段打磨并自动添加引用，快速优化Hook，让你高效产出高质量内容，告别孤军奋战！"
+    },
+    "skills/convert-documents-to-markdown/convert-documents-to-markdown": {
+      "name": "convert-documents-to-markdown",
+      "description": "Convert Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF files to GitHub-Flavored Markdown. Use when a task needs the contents of an office document, spreadsheet, presentation, ebook, or PDF you cannot read directly."
+    },
+    "skills/cy-carousel-skill/cy-carousel-skill": {
+      "name": "cy-carousel",
+      "description": "制作 AI 科技类小红书图文轮播（封面＋10张内页，1440×1920，暗底或浅色纸底，电子青强调色）：讲一个 AI 概念、一篇论文或一个产品，体裁是「AI 学习笔记」。查证一手出处、找开放授权素材（论文原文、真实截图、人物照），用 scripts/手排.py 照 ELIZA 的做法逐页手排（毛笔双色标题、原文纸条放大加红圈、电子青大数字、问句贴条），再用 render.py 渲染、check_all.py 检查、package.py 打包。用户要做 AI/科技/论文/产品类图文，或复用、精修这类轮播时使用。"
+    },
+    "skills/data-flow-skill/data-flow-skill": {
+      "name": "data-flow-skill",
+      "description": "面向数据分析任务的一站式 Agent Skill，覆盖数据类型检测、数据理解、预处理、统计分析、可视化图表生成、正式报告和幻灯片输出。适用于课程作业、论文实验、业务分析、SEO/GEO 数据报告和可追溯数据分析工作流。"
+    },
+    "skills/data-storytelling/data-storytelling": {
+      "name": "data-storytelling",
+      "description": "数据科学家与产品经理在向高管汇报或制作投资者演示时，当面临数据枯燥难懂的痛点，使用此技能可套用“Setup-Conflict-Resolution”叙事框架，自动生成结合可视化与业务上下文的洞察报告，让非技术受众秒懂结论并驱动决策。"
+    },
+    "skills/digital-avatar-shopping-video/digital-avatar-shopping-video": {
+      "name": "digital-avatar-shopping-video",
+      "description": "电商运营与自媒体创作者在需要制作商品推荐或促销带货短视频时，使用此技能可一键生成“小省导购员”数字人口播视频。系统自动协同五大智能体完成脚本、画面与音画合成，产出适配抖音、快手等平台的成品，高效搞定带货视频制作。"
+    },
+    "skills/dream-video-prompt-generator/dream-video-prompt-generator": {
+      "name": "dream-video-prompt-generator",
+      "description": "电商运营与内容创作者在制作数字人带货短视频时，用本技能一键生成即梦视频中英文提示词。依托四大智能体协同与专属公式，确保人物与情绪高度一致，完美适配5s带货场景，高效产出高质量分镜脚本，让视频制作事半功倍！"
+    },
+    "skills/ecommerce-copywriter/ecommerce-copywriter": {
+      "name": "ecommerce-copywriter",
+      "description": "电商运营与内容创作者在需要为多品类商品创作或优化营销图片文案时使用。自动提炼核心卖点，生成带emoji的吸睛标题与直击痛点的场景化正文，一键产出高转化率电商文案，省时省力大幅提升商品点击与购买转化！"
+    },
+    "skills/ecommerce-full-pipeline/ecommerce-full-pipeline": {
+      "name": "ecommerce-full-pipeline",
+      "description": "电商运营在开展跨境电商或闲鱼捡漏业务时，若需解决选品难、上架繁琐等痛点，必用此技能！一键打通“爆品挖掘→1688采集→多平台上架→推广文案→短视频生成”全自动流水线，轻松实现端到端自动化，让开店运营效率翻倍。"
+    },
+    "skills/ecommerce-video-marketing/ecommerce-video-marketing": {
+      "name": "ecommerce-video-marketing",
+      "description": "电商运营与内容创作者必备！当您需要为多品类商品策划抖音、小红书等平台的带货视频时，一键生成包含痛点切入、产品展示与专业镜头设计的6阶段高质量视频脚本，轻松打造高转化营销内容，大幅提升品牌销量。"
+    },
+    "skills/email-concierge": {
+      "name": "email-concierge",
+      "description": "Local AI email assistant that automates unread-mail processing, offline-safe classification and reply drafting, local draft editing/approval queues, calendar conflict checks, voice transcription, and confirmed SMTP sending when connectivity returns. Use when the user wants to manage email, check…"
+    },
+    "skills/expert-prompt-migrator": {
+      "name": "expert-prompt-migrator",
+      "description": "将任意专家/角色提示词规范化为可移植格式并迁移到任意 AI（DeepSeek、豆包、Kimi、Claude、Ollama 等）的实用工具。内置「清理平台语法 / 单专家单任务 / 补背景信息」三大原则、五段式提示词结构、迁移自检清单，以及 6 个原创领域专家示例（文案/简历/数据/法律/财务/英语）。"
+    },
+    "skills/frontend-design/frontend-design": {
+      "name": "frontend-design",
+      "description": "网页与数字界面设计师在构建Web页面或应用组件时，若受够了千篇一律的AI味设计，请用此技能。一键生成极具视觉冲击力、排版独特、动效惊艳的生产级前端代码，告别平庸，打造令人难忘的高品质数字界面。"
+    },
+    "skills/gpt-image-2-prompt-engine": {
+      "name": "gpt-image-2-prompt-engine",
+      "description": "面向电商设计师、海报美工、品牌视觉、UI设计师、信息图编辑、商业摄影师、内容创作者等需要高质量可控出图的角色，在需要用 GPT-Image-2 生成电商主图、电影海报、信息图、品牌视觉、UI截图、古籍国风、角色IP等场景时，通过「Prompt as Code」原子化Schema+20+工业JSON模板+四步工作流，产出结构化、可复用、可批量的生图提示词，再调用 image_generation 出图。不适用于随意生图或简单风景照。"
+    },
+    "skills/hairline/hairline": {
+      "name": "hairline",
+      "description": "一句话生成跟随鼠标的交互式等轴测线框图（单文件、零依赖、双击即开），或把已有 SVG/Logo 重建为可交互线框。"
+    },
+    "skills/handraw-style/handraw-style": {
+      "name": "handdraw-style-prompter",
+      "description": "Turn a 001–368 hand-drawn and realistic style number and image theme into bilingual prompts, using model capability data to decide when core traits and a numbered reference image are required."
+    },
+    "skills/historical-interview-scripts/historical-interview-scripts": {
+      "name": "historical-interview-scripts",
+      "description": "自媒体创作者在策划历史名人访谈短视频时，当需要融合古今反差与网络热梗打造爆款，使用本技能可自动生成包含吸睛标题、主持人串词与爆笑问答的完整结构化脚本，轻松产出高传播力的趣味短视频文案。"
+    },
+    "skills/historical-science-video-prod/historical-science-video-prod": {
+      "name": "historical-science-video-prod",
+      "description": "自媒体创作者与内容创作者在制作历史科学类3分钟科普短视频时，使用此技能可一键生成包含口播文案、分镜脚本、Veo2提示词及人物规范的全流程素材包，完美适配即梦平台，让视频创作更高效。"
+    },
+    "skills/icon-generator": {
+      "name": "icon-generator",
+      "description": "网页与数字界面设计师和平面设计师在开发App、网页或设计UI界面时，当需要快速产出高质量Icon，使用此技能即可一键生成多尺寸、风格统一的标准图标，彻底解决图标设计耗时痛点，大幅提升视觉交付效率！"
+    },
+    "skills/img2threejs/img2threejs": {
+      "name": "img2threejs",
+      "description": "Turn an object or character reference image into a quality-gated, animation-ready procedural Three.js model built in code. Use for image-to-3D reconstruction, detail-accurate object rebuilds, stylized/likeness-maximized human characters, sculpt specs, and staged code generation."
+    },
+    "skills/infinitetalk": {
+      "name": "infinitetalk",
+      "description": "自媒体创作者与内容创作者在制作数字人播报或视频配音时，只需输入单张人像与音频，即可自动生成唇形、表情、动作完美同步的无限时长说话视频。一键打造高质量虚拟主播内容，告别繁琐拍摄，让音视频创作更高效！"
+    },
+    "skills/intelligent-content-system": {
+      "name": "intelligent-content-system",
+      "description": "内容创作者与运营专员在需要采集网页、追踪热点或进行多平台分发时，使用此技能可一键完成从内容获取、智能配图、小红书图文生成到微信、小红书、X、B站等多平台自动发布的全流程，轻松实现内容产出与分发效率翻倍。"
+    },
+    "skills/kb-to-mpt": {
+      "name": "kb-to-mpt",
+      "description": "知易知识库 → 短视频 流水线。把 knowledge_cards（蓝/绿/红卡）批量生成书摘/知识类短视频（复用 MoneyPrinterTurbo），并提供本地 faster-whisper 转写桥，把任意视频转文字入库成为脚本源。触发：用户想\"把书/知识库做成视频\"\"批量产出书摘视频\"\"把视频转写进知识库\"。"
+    },
+    "skills/ledger-tasks-yylo": {
+      "name": "ledger-tasks-yylo",
+      "description": "Drive multi-step coding-agent work through a git-native Kanban/task ledger. Use when an agent needs persistent task state across sessions, dependency-aware ordering, status transitions with receipts, or serialized multi-worktree delivery. For task/board operations, not memory or general notes."
+    },
+    "skills/moltbook": {
+      "name": "moltbook",
+      "description": "内容创作者与运营专员让 AI Agent 建立专属社交人设时，当用户明确要求 Agent 进行社交互动或社区运营时使用。一键完成注册、发帖、评论、点赞及创建社区，轻松打造 AI 专属社交圈。"
+    },
+    "skills/obsidian-skills-integrated": {
+      "name": "obsidian-skills-integrated",
+      "description": "内容创作者与技术写作员在让AI撰写Obsidian笔记时，使用此官方技能可精准处理双链、Callout及Bases数据库语法，一键生成格式零破坏的Canvas画布与专业笔记，彻底解决AI破坏专属格式的痛点。"
+    },
+    "skills/ontoly-software-graph": {
+      "name": "ontoly-software-graph",
+      "description": "Use Ontoly's deterministic Software Graph and MCP capabilities for architecture review, request tracing, dependency analysis, configuration lookup, and impact analysis before falling back to source-file search."
+    },
+    "skills/qiaomu-x-article-publisher": {
+      "name": "x-article-publisher",
+      "description": "自媒体创作者与内容创作者在需要将 Markdown 长文发布到 X (Twitter) Articles 编辑器时使用。技能自动将 Markdown 转换为富文本并完美保留排版，支持持久化免密登录与封面上传，一键完成发布，大幅提升长文分发效率。"
+    },
+    "skills/skill-auditor": {
+      "name": "skill-auditor",
+      "description": "给智能体做治理：扫描 Agent/Skill 资产库，四阶段清点、相似度去重、许可证与溯源质检、红黄蓝分级整改，输出带真实证据的体检报告与整改清单。纯本地静态分析、零外部 LLM 调用。"
+    },
+    "skills/srt-whiteboard-animation": {
+      "name": "srt-whiteboard-animation",
+      "description": "将 SRT 字幕做成暖米黄纸张底的白板手绘动画：读字幕→输出配图策略→确认后生成统一风格线稿→按叙事语义标注分区→预览台调整→渲染 MP4。编排沿用分区遮罩揭示（annotation.json / sequence / startMs / protectedRegions），但每个区域内的落墨换成 stream 的连续笔迹（骨架/网格 ink→color）。当用户提供 SRT 字幕并要求\"字幕做成白板手绘/流式笔迹视频\"\"SRT 生成白板动画\"\"按字幕分镜画手绘\"时触发。"
+    },
+    "skills/tts-voice-synthesis": {
+      "name": "tts-voice-synthesis",
+      "description": "影片与视频编辑、内容创作者在制作视频配音或有声书时，当需要克隆音色、生成情感化配音或流式实时语音合成请用此技能。支持1.7B高质量与0.6B快速双模型，一键实现多语言方言配音，让语音创作更高效更自然。"
+    }
+  }
+}

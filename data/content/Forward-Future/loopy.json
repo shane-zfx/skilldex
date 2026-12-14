@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/loop-library": {
+      "name": "loop-library",
+      "description": "Compatibility alias for Loopy. Use only when an existing installation or older instruction explicitly invokes loop-library; use Loopy for new installations and requests. Provides the same discovery, recommendation, audit, repair, adaptation, guided crafting, bounded execution, run debrief, project…"
+    },
+    "skills/loopy": {
+      "name": "loopy",
+      "description": "Discover, find, compare, audit, repair, adapt, craft, run, debrief, save, and prepare repeatable AI-agent loops for publication. Use when a user asks to analyze code or coding threads for recurring work, find a published loop, interview them to turn a goal into a bounded loop, review a loop for…"
+    }
+  }
+}

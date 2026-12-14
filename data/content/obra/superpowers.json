@@ -1,0 +1,79 @@
+{
+  "skills": {
+    "skills/brainstorming": {
+      "name": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).",
+      "zh": "动手做任何创造性工作前，先梳理想法和需求"
+    },
+    "skills/diagnosing-superpowers": {
+      "name": "diagnosing-superpowers",
+      "description": "Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn't fire, \"it took too long\", \"why is it so expensive\", \"what is it doing\" — or wants to build a bug report for the superpowers maintainers, for…",
+      "zh": "会话出了问题时，查明 superpowers 哪里没起作用"
+    },
+    "skills/dispatching-parallel-agents": {
+      "name": "dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies",
+      "zh": "有两个以上互不依赖的任务时，分派给并行 agent"
+    },
+    "skills/executing-plans": {
+      "name": "executing-plans",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available",
+      "zh": "在当前会话里亲自按实施计划执行"
+    },
+    "skills/finishing-a-development-branch": {
+      "name": "finishing-a-development-branch",
+      "description": "Use when implementation is complete, all tests pass, and you need to decide how to integrate the work",
+      "zh": "实现完成、测试通过后，决定如何合入这条分支"
+    },
+    "skills/receiving-code-review": {
+      "name": "receiving-code-review",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "zh": "收到代码评审意见后，先核实再决定是否采纳"
+    },
+    "skills/requesting-code-review": {
+      "name": "requesting-code-review",
+      "description": "Use when completing tasks, implementing major features, or before merging to verify work meets requirements",
+      "zh": "完成任务或合并前，请求评审以确认满足要求"
+    },
+    "skills/subagent-driven-development": {
+      "name": "subagent-driven-development",
+      "description": "Use when executing implementation plans with independent tasks in the current session",
+      "zh": "用子 agent 逐个执行计划里相互独立的任务"
+    },
+    "skills/systematic-debugging": {
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "zh": "遇到 bug 或测试失败时，先系统排查再提修复"
+    },
+    "skills/test-driven-development": {
+      "name": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "zh": "实现功能或修 bug 前先写测试"
+    },
+    "skills/using-git-worktrees": {
+      "name": "using-git-worktrees",
+      "description": "Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback",
+      "zh": "开始功能开发前，用 git worktree 建立隔离工作区"
+    },
+    "skills/using-superpowers": {
+      "name": "using-superpowers",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions",
+      "zh": "会话开始时确立如何查找和使用各个 skill"
+    },
+    "skills/verification-before-completion": {
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "zh": "宣称完成之前，先运行验证命令确认结果"
+    },
+    "skills/writing-plans": {
+      "name": "writing-plans",
+      "description": "Use when you have a spec or requirements for a multi-step task, before touching code",
+      "zh": "有了需求或规格后，动代码前先写实施计划"
+    },
+    "skills/writing-skills": {
+      "name": "writing-skills",
+      "description": "Use when creating new skills, editing existing skills, or verifying skills work before deployment",
+      "zh": "创建、修改 skill，并在发布前验证它有效"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".agents/skills/developing-openrig": {
+      "name": "developing-openrig",
+      "description": "Use when changing OpenRig's own source in a clone of the openrig repository: finding which package or file owns a behaviour, choosing which tests to run, testing a change without disturbing the OpenRig daemon your own session runs on, judging whether a diff touches a high-risk area, or preparing a…"
+    },
+    ".claude/skills/developing-openrig": {
+      "name": "developing-openrig",
+      "description": "Use when changing OpenRig's own source in a clone of the openrig repository: finding which package or file owns a behaviour, choosing which tests to run, testing a change without disturbing the OpenRig daemon your own session runs on, judging whether a diff touches a high-risk area, or preparing a…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/agent-operated-software": {
+      "name": "agent-operated-software",
+      "description": "Use when designing, building, operating, or diagnosing an ongoing application whose live backend or control loop includes OpenRig agents, including applications with a Markdown, YAML, or JSON agent control plane or a thin surface over specialist agent roles."
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/agent-operated-workflows": {
+      "name": "agent-operated-workflows",
+      "description": "Use when a bounded real-world procedure has a deterministic happy path but brownfield, variable, or partially knowable state; when an operation must resume from verified evidence; or when deciding whether agent judgment or ordinary code should own a procedure's control loop."
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/applying-a-permission-policy": {
+      "name": "applying-a-permission-policy",
+      "description": "Use before launching a team during agent-guided setup, or when a user asks to configure OpenRig command permissions, reduce repeated native approval prompts, or apply a selected rig/seat permission policy."
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/claude-compaction-restore": {
+      "name": "claude-compaction-restore",
+      "description": "Use when a Claude Code session is about to compact, has just compacted, reached its context limit, resumed after /compact, or must rebuild its working picture of a long-running seat from its own restore map, its JSONL transcript and the files it touched."
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/delegating-work": {
+      "name": "delegating-work",
+      "description": "Use when you have a task and must decide WHO does it — yourself, a spawned subagent, or another agent in the topology that already holds the context — or how to brief the agent you hand it to, which depends on the model it runs. The rule: how much would a blank slate have to read in to do this…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/forming-an-openrig-mental-model": {
+      "name": "forming-an-openrig-mental-model",
+      "description": "Use when the system around you does not make sense yet: you just booted into a seat and do not know how the pieces fit; someone said rig, pod, seat, fleet, topology, or slice and you are not certain what they mean here; you are unsure what kind of rig you are in or what it is for; you do not know…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/loading-addressable-markdown": {
+      "name": "loading-addressable-markdown",
+      "description": "Use when a mission, slice, dashboard, or task references Markdown as path#h2-slug or path#h2-slug/h3-slug outside the OpenRig context-pack library."
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/messaging-the-human": {
+      "name": "messaging-the-human",
+      "description": "Use when you're about to ask a person something (a question, a choice or an approval), before you use your harness's own question prompt, which shows only in your terminal; and when project policy calls for a human decision or update, a human delivery is pending or failed, or a reply must resume…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/mission-slice-sop": {
+      "name": "mission-slice-sop",
+      "description": "Use when starting, building, handing off, restoring, or closing a mission or slice under the default lightweight SDLC."
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/openrig-operating-model": {
+      "name": "openrig-operating-model",
+      "description": "Use when you do not know WHERE something belongs: you learned a lesson and are unsure which file takes it; you are about to create a new doc, folder, or convention; you are asking \"should this be a skill, a note, or a chain file?\"; you inherited a seat and want to know what SHOULD exist; or you are…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/openrig-skills": {
+      "name": "openrig-skills",
+      "description": "Use when an agent running inside OpenRig needs the right skill or context for fleet recovery, seat handover, new-seat orientation, a watchdog wake, cross-host reach to an agent on another machine, rig packaging, an OpenRig upgrade, systematic debugging, queue triage, or implementation planning;…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/openrig-user": {
+      "name": "openrig-user",
+      "description": "Use when a specific `rig` command, subcommand, or flag is already known and you need its exact syntax, JSON shape, defaults, or error meaning. NOT for natural capability discovery, open-ended how-do-I questions, or choosing which OpenRig move applies."
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/orienting-to-an-inherited-seat": {
+      "name": "orienting-to-an-inherited-seat",
+      "description": "Use when you have just been primed into an EXISTING seat through a planned handover — a different agent retired and handed you the seat plus its earned context — and you need a world model of what just happened to you. Covers how a handover differs from compaction and from a fresh launch, the…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/queue-handoff": {
+      "name": "queue-handoff",
+      "description": "Use when ending a turn, finishing a slice, blocked on another agent's work, or escalating to a human — durable work handoff via queue items so the system keeps moving across compactions, missed messages, and interruptions. Covers the hot-potato terminal-turn-rule (active work ends by passing the…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/refocusing": {
+      "name": "refocusing",
+      "description": "Use when a long-running agent may have lost the product outcome, when context was compacted, when work has crossed a major boundary, or when a fresh path-based trace is needed before the next consequential action. Not for fresh-session orientation, waking an idle seat, or checkpoints."
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat": {
+      "name": "retiring-and-inheriting-a-seat",
+      "description": "Use when you are a sitting agent near your context threshold (~85%) and a PLANNED seat transition is due — retire deliberately and hand your seat to a fresh successor primed from a packet, rather than let compaction degrade you. Covers the handover packet, the append-only lineage ledger (one row…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/running-a-service": {
+      "name": "running-a-service",
+      "description": "Use when a person asks for standing or recurring work rather than a project that ends (a daily digest, a weekly report, keeping something tidy, answering a kind of request as it comes), when setting one up so it shows under its project in Work, or when a queue row belongs to one. The ongoing…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/seat-continuity-and-handover": {
+      "name": "seat-continuity-and-handover",
+      "description": "Use when replacing a seat's occupant (rebuild/handover/swap), reasoning about stable-seat-identity vs fluid-occupant-identity, choosing an old-occupant disposition (retire/advise/shadow), or recording provenance for an occupant change. Two independent outcomes (continuityOutcome +…"
+    },
+    "packages/daemon/assets/plugins/openrig-core/skills/session-compaction-and-restore": {
+      "name": "session-compaction-and-restore",
+      "description": "Use when reasoning about what survives compaction/context-loss/restart/seat-refresh, designing a high-fidelity restore packet, or distinguishing native runtime resume vs fork vs artifact-backed mental-model rebuild. Covers the 4 failure modes that prevent honest restore (compacted seat drops hot…"
+    },
+    "packages/daemon/assets/skills/rigs": {
+      "name": "rigs",
+      "description": "Use when a person in their own Claude Code, Codex or OMP (Oh My Pi) session mentions OpenRig, rigs or the rig command, or wants a team of coding agents (Claude Code, Codex, OMP) on their project. That includes installing, setting up, starting or updating OpenRig, seeing, getting back to or…"
+    },
+    "plugins/claude-directory/skills/working-with-an-openrig-team": {
+      "name": "working-with-an-openrig-team",
+      "description": "Use when the person runs an OpenRig team of agents on this machine and wants it to do some work, wants to know how that work is going, has a question from the team to answer, or wants to read what the team returned. Works through the `rig` command in your shell; no MCP server is needed."
+    },
+    "skills/_canonical/core/agent-starters": {
+      "name": "agent-starters",
+      "description": "Use when creating, refreshing, packaging, inspecting, promoting, or deprecating a named per-seat starting point — Agent Starter manifest authoring, the 6-state lifecycle (captured → named → inspectable → used → promoted → deprecated), provenance honesty, and refusal rules. NOT a VM image; a managed…"
+    },
+    "skills/_canonical/core/agent-startup-and-context-ingestion": {
+      "name": "agent-startup-and-context-ingestion",
+      "description": "Use when designing or auditing how an agent becomes useful after launch — AGENTS.md overlays, role files, skills, rig specs, workflow specs, startup checklists, refocus messages, \"rig context\" surface. Covers the 4 failure modes that make startup context fail (old rig spec misses current operating…"
+    },
+    "skills/_canonical/core/cross-host-rig-commands": {
+      "name": "cross-host-rig-commands",
+      "description": "Use when addressing a registered remote OpenRig host, choosing its transport, or interpreting a cross-host result."
+    },
+    "skills/_canonical/core/human-in-the-loop": {
+      "name": "human-in-the-loop",
+      "description": "Use when classifying a slice closeout (auto-continue / human gate / park), routing a real decision to a human, or designing a human queue/dashboard surface. Treats humans as durable network participants with attention surfaces, queues, and decision records — escalation lands as a durable attention…"
+    },
+    "skills/_canonical/core/messaging-the-human": {
+      "name": "messaging-the-human",
+      "description": "Use when you're about to ask a person something (a question, a choice or an approval), before you use your harness's own question prompt, which shows only in your terminal; and when project policy calls for a human decision or update, a human delivery is pending or failed, or a reply must resume…"
+    },
+    "skills/_canonical/core/openrig-architect": {
+      "name": "openrig-architect",
+      "description": "Use when designing multi-agent topologies that run ON OpenRig — authoring RigSpec and AgentSpec files for new rigs, creating agent startup content (guidance / skills / culture), or diagnosing why a launched rig's agents aren't behaving as intended. NOT for changing OpenRig itself (use…"
+    },
+    "skills/_canonical/core/openrig-cmux": {
+      "name": "openrig-cmux",
+      "description": "Use when opening OpenRig fleet terminals into cmux — turning a rig, pod, mission, slice, or saved view into live agent tiles via `rig terminal --provider cmux`, or driving cmux on an agent's request. Same OpenRig view semantics as openrig-herdr (the verbs, honest-partial/degrade, read-only…"
+    },
+    "skills/_canonical/core/openrig-herdr": {
+      "name": "openrig-herdr",
+      "description": "Use when opening OpenRig fleet terminals as a herdr wall — turning a rig, pod, mission, slice, or saved view into live interactive agent tiles via `rig terminal`, watching another rig read-only, or driving herdr on an agent's request (\"open all my rigs + a mission as views\"). Covers the `rig…"
+    },
+    "skills/_canonical/core/openrig-skills": {
+      "name": "openrig-skills",
+      "description": "Use when an agent running inside OpenRig needs the right skill or context for fleet recovery, seat handover, new-seat orientation, a watchdog wake, cross-host reach to an agent on another machine, rig packaging, an OpenRig upgrade, systematic debugging, queue triage, or implementation planning;…"
+    },
+    "skills/_canonical/core/openrig-software-factory": {
+      "name": "openrig-software-factory",
+      "description": "Use when a user wants a continuing software team for a real repository, or has a first OpenRig team and needs a repeatable path for reviewed work and later tasks."
+    },
+    "skills/_canonical/core/openrig-upgrade": {
+      "name": "openrig-upgrade",
+      "description": "Use when an agent is preparing or performing an OpenRig CLI/daemon upgrade and must preserve live seats, verify each mutation, or reconcile managed plugin and skill files without overwriting local work."
+    },
+    "skills/_canonical/core/rig-bundles-and-shareable-artifacts": {
+      "name": "rig-bundles-and-shareable-artifacts",
+      "description": "Use when authoring or installing a rig bundle (packaged, shareable artifact that instantiates an opinionated OpenRig topology + workflow), reasoning about the bundle vs extension boundary, or auditing a bundle for portability. Covers the 4 failure modes that prevent bundles from working anywhere…"
+    },
+    "skills/_canonical/core/rig-lifecycle": {
+      "name": "rig-lifecycle",
+      "description": "Use when reasoning about the rig lifecycle operations family (create / start / stop / resume / restore / snapshot / release / unclaim / destroy), reading or trusting `rig ps` / lifecycle projections after recovery, or designing proof for a lifecycle scenario. Covers the 4 failure modes…"
+    },
+    "skills/_canonical/core/session-source-fork": {
+      "name": "session-source-fork",
+      "description": "Use when authoring a rig spec member or `rig expand` payload that needs to start a new managed seat from a prior runtime conversation source — `session_source: { mode: fork, ref: { kind, value } }`. v1 supports `mode: fork` with `ref.kind: native_id` for Claude and Codex. The new seat persists a…"
+    },
+    "skills/_canonical/core/specification-system": {
+      "name": "specification-system",
+      "description": "Use when authoring rig specs, agent specs, workflow specs, startup/context fragments, operating-mode declarations, or designing the user spec library. Covers the 4 failure modes (spec instantiates topology but not workflow/mode; spec depends on local paths and fails on another host; agents modify…"
+    },
+    "skills/_canonical/core/topology-mutation-and-seat-management": {
+      "name": "topology-mutation-and-seat-management",
+      "description": "Use when changing a rig while it is alive — `rig grow` / `rig expand` / `rig shrink` / `rig launch` / `rig remove` / `rig discover` / `rig bind` / `rig adopt` / `rig attach`. Covers the 4 failure modes (newly created seat lacks queue/startup/role; edges and permissions not updated; adopt/bind…"
+    },
+    "skills/_canonical/core/watchdog": {
+      "name": "watchdog",
+      "description": "Use when configuring `rig watchdog` policies, authoring wake/refocus/alignment-checkpoint messages, or choosing the right intervention level for a stale-owner situation. The 3-level continuity-check stack (wake / refocus / alignment-checkpoint), the discipline that prevents cadence pollution and…"
+    },
+    "skills/_canonical/core/working-with-an-openrig-team": {
+      "name": "working-with-an-openrig-team",
+      "description": "Use when you are a person's coding agent in an app such as Claude Code, Codex, Cursor or VS Code, connected through the OpenRig MCP server, and the person wants their OpenRig team to do some work, wants to know how that work is going, has a question from the team to answer, or wants to read what…"
+    },
+    "skills/_canonical/pm/backlog-capture": {
+      "name": "backlog-capture",
+      "description": "Quickly capture product ideas, feature requests, or insights from meetings and conversations. Rapid documentation with smart categorization and deduplication."
+    },
+    "skills/_canonical/pm/context-builder": {
+      "name": "context-builder",
+      "description": "Gather and distill context from meetings, competitors, regulatory sources, and internal discussions. Produces background.md for a feature and updates shared context docs when new knowledge is discovered."
+    },
+    "skills/_canonical/pm/exec-summary": {
+      "name": "exec-summary",
+      "description": "Generate a 1-2 page executive summary for a feature — orients sales, leadership, and engineering from a single document."
+    },
+    "skills/_canonical/pm/office-hours": {
+      "name": "office-hours",
+      "description": "YC-style product validation using six forcing questions. Pressure-tests a feature idea before it becomes a requirement — ensuring real demand, a clear wedge, and evidence behind assumptions."
+    },
+    "skills/_canonical/pm/plan-review": {
+      "name": "plan-review",
+      "description": "Multi-perspective review of a feature plan or requirements doc before development begins. Evaluates from strategy, design/UX, and engineering angles to catch gaps early."
+    },
+    "skills/_canonical/pm/requirements-writer": {
+      "name": "requirements-writer",
+      "description": "Use when converting PM intake into a slice SPEC.md with observable acceptance outcomes, explicit scope, and advisory sibling build dependencies."
+    },
+    "skills/_canonical/pm/ui-mockup": {
+      "name": "ui-mockup",
+      "description": "Create UI mockups at three fidelity levels — ASCII wireframes for quick iteration, standalone HTML mockups for delivery with requirements, and live prototypes for interaction testing."
+    },
+    "skills/_canonical/pods/development-team": {
+      "name": "development-team",
+      "description": "Use when a development pod begins or hands off implementation, QA, or design work."
+    },
+    "skills/_canonical/pods/orchestration-team": {
+      "name": "orchestration-team",
+      "description": "Use when coordinating assignments, selected review boundaries, or blocked work across a rig."
+    },
+    "skills/_canonical/pods/oversight-team": {
+      "name": "oversight-team",
+      "description": "Use when you are a seat on the oversight pod (a standing monitor-mode rig that keeps OTHER rigs healthy), configuring or running the drift detectors, or choosing whether to intervene vs escalate. Covers the pull-not-poll posture, the v0 detectors (premature-park, process-drift, off-task,…"
+    },
+    "skills/_canonical/pods/review-team": {
+      "name": "review-team",
+      "description": "Use when assigned a review or when an authored review boundary is reached."
+    },
+    "skills/_canonical/process/agent-browser": {
+      "name": "agent-browser",
+      "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a…"
+    },
+    "skills/_canonical/process/context-engineering": {
+      "name": "context-engineering",
+      "description": "Use when designing, reviewing, or debugging how an agent's context window gets filled, pruned, or shared — choosing what loads at boot versus on demand, sizing an install or an always-loaded file, fixing an agent that drifts, repeats itself, or forgets constraints mid-task, planning compaction or…"
+    },
+    "skills/_canonical/process/dogfood": {
+      "name": "dogfood",
+      "description": "Systematically explore and test a web application to find bugs, UX issues, and other problems. Use when asked to \"dogfood\", \"QA\", \"exploratory test\", \"find issues\", \"bug hunt\", \"test this app/site/platform\", or review the quality of a web application. Produces a structured report with full…"
+    },
+    "skills/_canonical/process/frontend-design": {
+      "name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when…"
+    },
+    "skills/_canonical/process/systematic-debugging": {
+      "name": "systematic-debugging",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+    },
+    "skills/_canonical/process/test-driven-development": {
+      "name": "test-driven-development",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code"
+    },
+    "skills/_canonical/process/verification-before-completion": {
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, or before committing or creating PRs"
+    },
+    "skills/rigs": {
+      "name": "rigs",
+      "description": "Use when a person in their own Claude Code, Codex or OMP (Oh My Pi) session mentions OpenRig, rigs or the rig command, or wants a team of coding agents (Claude Code, Codex, OMP) on their project. That includes installing, setting up, starting or updating OpenRig, seeing, getting back to or…"
+    }
+  }
+}

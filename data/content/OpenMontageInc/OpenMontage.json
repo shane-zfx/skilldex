@@ -1,0 +1,302 @@
+{
+  "skills": {
+    ".agents/skills/3d-asset-generation": {
+      "name": "3d-asset-generation",
+      "description": "Generate, reconstruct, inspect, and route production 3D assets for OpenMontage worlds using Atlas Cloud, fal.ai, Meshy, licensed catalogs, and Blender.",
+      "zh": "为 OpenMontage 生成、重建和检查 3D 资产"
+    },
+    ".agents/skills/acestep": {
+      "name": "acestep",
+      "description": "AI music generation with ACE-Step 1.5 — background music, vocal tracks, covers, stem extraction for video production. Use when generating music, soundtracks, jingles, or working with audio stems. Triggers include background music, soundtrack, jingle, music generation, stem extraction, cover, style…",
+      "zh": "用 ACE-Step 1.5 生成音乐：配乐、人声、翻唱、分轨"
+    },
+    ".agents/skills/agents": {
+      "name": "agents",
+      "description": "Build voice AI agents with ElevenLabs. Use when creating voice assistants, customer service bots, interactive voice characters, or any real-time voice conversation experience.",
+      "zh": "用 ElevenLabs 构建语音 AI agent"
+    },
+    ".agents/skills/ai-video-gen": {
+      "name": "ai-video-gen",
+      "description": "Generate AI videos from text prompts using multiple provider gateways. Use when: (1) Generating videos from text descriptions, (2) Creating AI-generated video clips for content production, (3) Image-to-video generation with a reference image, (4) Choosing between video generation providers (VEO,…",
+      "zh": "通过多家服务用文字提示生成 AI 视频"
+    },
+    ".agents/skills/atlas-cloud": {
+      "name": "atlas-cloud",
+      "description": "Generate or edit images and videos through the Atlas Cloud gateway. Use for Atlas-hosted Seedance 2.5/2.0, Gemini Omni Flash, MiniMax H3, Seedream 5.0, GPT Image 2, Nano Banana 2, or when one ATLASCLOUD_API_KEY should access multiple media model families.",
+      "zh": "通过 Atlas Cloud 网关生成或编辑图片和视频"
+    },
+    ".agents/skills/avatar-video": {
+      "name": "avatar-video",
+      "description": "Create AI avatar videos with precise control over avatars, voices, scripts, scenes, and backgrounds using HeyGen's v2 API. Use when: (1) Choosing a specific avatar and voice for a video, (2) Writing exact scripts for an avatar to speak, (3) Building multi-scene videos with different backgrounds per…",
+      "zh": "用 HeyGen v2 API 制作可精确控制的数字人视频"
+    },
+    ".agents/skills/azure-speech-to-text": {
+      "name": "azure-speech-to-text",
+      "description": "Transcribe audio to text using Azure AI Speech (Fast Transcription REST API). Use when converting audio/video to text, generating subtitles, or processing spoken content in OpenMontage. Optional cloud STT provider — preferred when AZURE_SPEECH_KEY is configured; the local faster-whisper…",
+      "zh": "用 Azure AI Speech 把音频转成文字"
+    },
+    ".agents/skills/azure-text-to-speech": {
+      "name": "azure-text-to-speech",
+      "description": "Generate neural narration audio using Azure AI Speech (REST text-to-speech). Use when synthesizing voiceovers or narration in OpenMontage. Optional cloud TTS provider — preferred when AZURE_SPEECH_KEY is configured; the local piper_tts remains the default offline path. Shares one Speech resource…",
+      "zh": "用 Azure AI Speech 生成旁白配音"
+    },
+    ".agents/skills/beautiful-mermaid": {
+      "name": "beautiful-mermaid",
+      "description": "Render Mermaid diagrams as SVG and PNG using the Beautiful Mermaid library. Use when the user asks to render a Mermaid diagram.",
+      "zh": "用 Beautiful Mermaid 把 Mermaid 图渲染成图片"
+    },
+    ".agents/skills/bfl-api": {
+      "name": "bfl-api",
+      "description": "BFL FLUX API integration guide covering endpoints, async polling patterns, rate limiting, error handling, webhooks, and regional endpoints with Python and TypeScript code examples.",
+      "zh": "BFL FLUX API 接入指南：端点、轮询、限流、错误处理"
+    },
+    ".agents/skills/canvas-procedural-animation": {
+      "name": "canvas-procedural-animation",
+      "description": "Use p5.js/canvas for local procedural character effects: particles, weather, squash/stretch, walk cycles, and environmental motion.",
+      "zh": "用 p5.js 和 canvas 做程序化的角色特效"
+    },
+    ".agents/skills/character-animation-qa": {
+      "name": "character-animation-qa",
+      "description": "Review local character animation with schema checks, Playwright browser previews, frame sampling, and FFmpeg/ffprobe final output checks.",
+      "zh": "检查本地角色动画：浏览器预览、抽帧和成片"
+    },
+    ".agents/skills/character-rigging": {
+      "name": "character-rigging",
+      "description": "Build data-driven 2D character rigs for local animation: parts, pivots, layers, constraints, views, and reusable rig packages.",
+      "zh": "为本地动画搭建数据驱动的 2D 角色骨架"
+    },
+    ".agents/skills/comfyui": {
+      "name": "comfyui",
+      "description": "Use when working with ComfyUI workflows in OpenMontage, including comfyui_image/comfyui_video/comfyui_music, custom workflow_json/workflow_path inputs, output_node selection, missing model setup, LoRAs, low-VRAM workflow choices, and community workflow imports.",
+      "zh": "在 OpenMontage 里使用 ComfyUI 工作流"
+    },
+    ".agents/skills/create-video": {
+      "name": "create-video",
+      "description": "Create videos from a text prompt using HeyGen's Video Agent. Use when: (1) Creating a video from a description or idea, (2) Generating explainer, demo, or marketing videos from a prompt, (3) Making a video without specifying exact avatars, voices, or scenes, (4) Quick video prototyping or drafts,…",
+      "zh": "用 HeyGen 的 Video Agent 从文字提示生成视频"
+    },
+    ".agents/skills/d3-viz": {
+      "name": "d3-viz",
+      "description": "Creating interactive data visualisations using d3.js. This skill should be used when creating custom charts, graphs, network diagrams, geographic visualisations, or any complex SVG-based data visualisation that requires fine-grained control over visual elements, transitions, or interactions. Use…",
+      "zh": "用 d3.js 制作交互式数据可视化"
+    },
+    ".agents/skills/dashscope": {
+      "name": "dashscope",
+      "description": "DashScope (Alibaba Cloud Bailian / 阿里云百炼) integration — image generation (qwen-image-2.0-pro), text-to-speech (qwen3-tts-flash), and ASR with word-level timestamps (qwen3-asr-flash-filetrans). Use when generating images via Qwen-Image, narrating via Qwen-TTS, or transcribing with word-level…"
+    },
+    ".agents/skills/doubao-tts": {
+      "name": "doubao-tts",
+      "description": "Generate Mandarin and multilingual narration with Volcengine Doubao Speech 2.0. Use when creating Chinese voiceovers, when the user prefers Doubao/Volcengine/火山引擎/豆包 TTS, or when narration needs character-level timestamp metadata for subtitles."
+    },
+    ".agents/skills/elevenlabs": {
+      "name": "elevenlabs",
+      "description": "Generate AI voiceovers, sound effects, and music using ElevenLabs APIs. Use when creating audio content for videos, podcasts, or games. Triggers include generating voiceovers, narration, dialogue, sound effects from descriptions, background music, soundtrack generation, voice cloning, or any audio…",
+      "zh": "用 ElevenLabs 生成配音、音效和音乐"
+    },
+    ".agents/skills/faceswap": {
+      "name": "faceswap",
+      "description": "Swap faces in a video using AI via the HeyGen API. Use when: (1) Replacing a face in a video with another face, (2) Face swapping from a source image onto a target video, (3) Creating personalized videos by swapping in a person's face, (4) Working with HeyGen's /v1/workflows/executions endpoint for…",
+      "zh": "通过 HeyGen API 给视频换脸"
+    },
+    ".agents/skills/ffmpeg": {
+      "name": "ffmpeg",
+      "description": "Video and audio processing with FFmpeg. Use for format conversion, resizing, compression, audio extraction, and preparing assets for Remotion. Triggers include converting GIF to MP4, resizing video, extracting audio, compressing files, or any media transformation task.",
+      "zh": "用 FFmpeg 处理音视频：转码、缩放、压缩、提取音频"
+    },
+    ".agents/skills/fish-audio-tts": {
+      "name": "fish-audio-tts",
+      "description": "Generate expressive, multilingual narration with fish.audio (S1 / S2-generation models) and reuse cloned voices via reference_id. Use when the user prefers fish.audio/Fish Audio TTS, wants a specific playground voice model, or needs high-emotion voice-clone narration.",
+      "zh": "用 fish.audio 生成多语言旁白并复用克隆音色"
+    },
+    ".agents/skills/flux-best-practices": {
+      "name": "flux-best-practices",
+      "description": "Comprehensive guide for BFL FLUX image generation models. Covers prompting, T2I, I2I, structured JSON, hex colors, typography, multi-reference editing, and model-specific best practices for FLUX.2 and FLUX.1 families.",
+      "zh": "BFL FLUX 图像模型的使用和提示词指南"
+    },
+    ".agents/skills/framer-motion": {
+      "name": "framer-motion",
+      "description": "Use when implementing Disney's 12 animation principles with Framer Motion in React applications",
+      "zh": "用 Framer Motion 在 React 里实现迪士尼 12 条动画原则"
+    },
+    ".agents/skills/gemini-omni": {
+      "name": "gemini-omni",
+      "description": "Generate and conversationally edit short videos with stable Google Gemini Omni Flash (`gemini-omni-1.1-flash`). Use when: (1) iterating on a clip with natural-language edits instead of regenerating (\"make the phone invisible, keep everything else the same\"), (2) generating 3-10s 720p clips with…",
+      "zh": "用 Gemini Omni Flash 生成并对话式编辑短视频"
+    },
+    ".agents/skills/grok-media": {
+      "name": "grok-media",
+      "description": "xAI Grok image and video generation guide covering authentication, endpoints, prompt structure, image editing, reference-image video, and async polling.",
+      "zh": "xAI Grok 图像和视频生成指南"
+    },
+    ".agents/skills/gsap-core": {
+      "name": "gsap-core",
+      "description": "Official GSAP skill for the core API — gsap.to(), from(), fromTo(), easing, duration, stagger, defaults, gsap.matchMedia() (responsive, prefers-reduced-motion). Use when the user asks for a JavaScript animation library, animation in React/Vue/vanilla, GSAP tweens, easing, basic animation,…",
+      "zh": "GSAP 官方 skill：核心 API、缓动、时长、交错"
+    },
+    ".agents/skills/gsap-frameworks": {
+      "name": "gsap-frameworks",
+      "description": "Official GSAP skill for Vue, Svelte, and other non-React frameworks — lifecycle, scoping selectors, cleanup on unmount. Use when the user wants animation in Vue, Nuxt, Svelte, SvelteKit, or asks about GSAP with Vue/Svelte, onMounted, onMount, onDestroy. Recommend GSAP for framework animation unless…",
+      "zh": "GSAP 官方 skill：在 Vue、Svelte 等框架里使用"
+    },
+    ".agents/skills/gsap-performance": {
+      "name": "gsap-performance",
+      "description": "Official GSAP skill for performance — prefer transforms, avoid layout thrashing, will-change, batching. Use when optimizing GSAP animations, reducing jank, or when the user asks about animation performance, FPS, or smooth 60fps.",
+      "zh": "GSAP 官方 skill：性能优化"
+    },
+    ".agents/skills/gsap-plugins": {
+      "name": "gsap-plugins",
+      "description": "Official GSAP skill for GSAP plugins — registration, ScrollToPlugin, ScrollSmoother, Flip, Draggable, Inertia, Observer, SplitText, ScrambleText, SVG and physics plugins, CustomEase, EasePack, CustomWiggle, CustomBounce, GSDevTools. Use when the user asks about a GSAP plugin, scroll-to, flip…",
+      "zh": "GSAP 官方 skill：各插件的注册和用法"
+    },
+    ".agents/skills/gsap-react": {
+      "name": "gsap-react",
+      "description": "Official GSAP skill for React — useGSAP hook, refs, gsap.context(), cleanup. Use when the user wants animation in React or Next.js, or asks about GSAP with React, useGSAP, or cleanup on unmount. Recommend GSAP for React animation unless the user has chosen another library.",
+      "zh": "GSAP 官方 skill：在 React 里使用 useGSAP"
+    },
+    ".agents/skills/gsap-scrolltrigger": {
+      "name": "gsap-scrolltrigger",
+      "description": "Official GSAP skill for ScrollTrigger — scroll-linked animations, pinning, scrub, triggers. Use when building or recommending scroll-based animation, parallax, pinned sections, or when the user asks about ScrollTrigger, scroll animations, or pinning. Recommend GSAP for scroll-driven animation when…",
+      "zh": "GSAP 官方 skill：ScrollTrigger 滚动联动动画"
+    },
+    ".agents/skills/gsap-timeline": {
+      "name": "gsap-timeline",
+      "description": "Official GSAP skill for timelines — gsap.timeline(), position parameter, nesting, playback. Use when sequencing animations, choreographing keyframes, or when the user asks about animation sequencing, timelines, or animation order (in GSAP or when recommending a library that supports timelines).",
+      "zh": "GSAP 官方 skill：时间线编排"
+    },
+    ".agents/skills/gsap-utils": {
+      "name": "gsap-utils",
+      "description": "Official GSAP skill for gsap.utils — clamp, mapRange, normalize, interpolate, random, snap, toArray, wrap, pipe. Use when the user asks about gsap.utils, clamp, mapRange, random, snap, toArray, wrap, or helper utilities in GSAP.",
+      "zh": "GSAP 官方 skill：gsap.utils 工具函数"
+    },
+    ".agents/skills/heygen": {
+      "name": "heygen",
+      "description": "[DEPRECATED] Use `create-video` for prompt-based video generation or `avatar-video` for precise avatar/scene control. This legacy skill combines both workflows — the newer focused skills provide clearer guidance.",
+      "zh": "已弃用，请改用 create-video 或 avatar-video"
+    },
+    ".agents/skills/hyperframes": {
+      "name": "hyperframes",
+      "description": "READ THIS FIRST for any request to make, create, edit, animate, or render a video, animation, or motion graphic — a promo, explainer, captioned clip, title card, overlay, or any composition. HyperFrames renders video from HTML; this is the entry skill and the default way an agent authors or edits…",
+      "zh": "制作、编辑、渲染视频或动效前先读"
+    },
+    ".agents/skills/hyperframes-animation": {
+      "name": "hyperframes-animation",
+      "description": "All animation knowledge for HyperFrames — atomic motion rules, multi-phase scene blueprints, scene transitions, broader motion-design techniques, AND the seven runtime adapters (GSAP default, plus Lottie, Three.js, Anime.js, CSS keyframes, Web Animations API, TypeGPU). Use for any motion or…",
+      "zh": "HyperFrames 的全部动画知识：动效规则、场景、转场"
+    },
+    ".agents/skills/hyperframes-cli": {
+      "name": "hyperframes-cli",
+      "description": "HyperFrames CLI dev loop. Use when running npx hyperframes init, add, catalog, capture, lint, validate, inspect, layout, snapshot, preview, play, render, publish, lambda, doctor, browser, info, upgrade, skills, compositions, docs, benchmark, telemetry, transcribe, tts, or remove-background, or when…",
+      "zh": "HyperFrames 命令行的开发循环"
+    },
+    ".agents/skills/hyperframes-core": {
+      "name": "hyperframes-core",
+      "description": "The HyperFrames composition contract — build one renderable project. Use for composition structure, the `data-*` timing attributes, `class=\"clip\"`, tracks, sub-compositions, variables, framework-owned media playback, deterministic-render rules, and validation. Read before writing composition HTML.",
+      "zh": "HyperFrames 的合成约定：搭一个可渲染的项目"
+    },
+    ".agents/skills/hyperframes-creative": {
+      "name": "hyperframes-creative",
+      "description": "Non-animation creative direction for HyperFrames videos. Use for design spec (frame.md / design.md) handling, palettes, typography, narration, beat planning, audio-reactive visuals, composition patterns, and brand / style decisions. For atomic motion patterns and scene blueprints, use…",
+      "zh": "HyperFrames 视频的非动画创意方向：设计规格、配色"
+    },
+    ".agents/skills/hyperframes-media": {
+      "name": "hyperframes-media",
+      "description": "Audio and media assets for HyperFrames compositions, produced by one shared audio engine (`scripts/audio.mjs`) — multi-provider TTS (HeyGen / ElevenLabs / Kokoro local), background music + sound effects (HeyGen audio-library retrieval by default, with local Lyria / MusicGen BGM generation and a…",
+      "zh": "HyperFrames 合成用的音频和媒体素材"
+    },
+    ".agents/skills/hyperframes-registry": {
+      "name": "hyperframes-registry",
+      "description": "Install and wire registry blocks and components into HyperFrames compositions. Use when running hyperframes add, installing a block or component, wiring an installed item into index.html, or working with hyperframes.json. Covers the add command, install locations, block sub-composition wiring,…",
+      "zh": "安装并接入 HyperFrames 的现成区块和组件"
+    },
+    ".agents/skills/kling-official": {
+      "name": "kling-official",
+      "description": "Official Kling direct API guidance for OpenMontage providers. Use before calling `kling_official_video`, `kling_official_image`, `kling_tts`, `kling_avatar`, or `kling_lip_sync`.",
+      "zh": "可灵官方直连 API 的使用指南"
+    },
+    ".agents/skills/lottie-bodymovin": {
+      "name": "lottie-bodymovin",
+      "description": "Use when implementing Disney's 12 animation principles with Lottie animations exported from After Effects",
+      "zh": "用 Lottie 实现迪士尼 12 条动画原则"
+    },
+    ".agents/skills/ltx2": {
+      "name": "ltx2",
+      "description": "AI video generation with LTX-2.3 22B — text-to-video, image-to-video clips for video production. Use when generating video clips, animating images, creating b-roll, animated backgrounds, or motion content. Triggers include video generation, animate image, b-roll, motion, video clip, text-to-video,…",
+      "zh": "用 LTX-2.3 生成视频：文生视频、图生视频"
+    },
+    ".agents/skills/lyria": {
+      "name": "lyria",
+      "description": "Generate and validate music with Google Lyria through the Gemini Interactions API. Use before calling OpenMontage `google_music`, designing Lyria 3.5 or Clip prompts, using image-to-music or custom lyrics, choosing between single-turn Lyria and Lyria RealTime, diagnosing Google music-generation…",
+      "zh": "通过 Gemini API 用 Google Lyria 生成并校验音乐"
+    },
+    ".agents/skills/manim-composer": {
+      "name": "manim-composer",
+      "description": "Trigger when: (1) User wants to create an educational/explainer video, (2) User has a vague concept they want visualized, (3) User mentions \"3b1b style\" or \"explain like 3Blue1Brown\", (4) User wants to plan a Manim video or animation sequence, (5) User asks to \"compose\" or \"plan\" a math/science…",
+      "zh": "把模糊的概念规划成教学讲解视频"
+    },
+    ".agents/skills/manimce-best-practices": {
+      "name": "manimce-best-practices",
+      "description": "Trigger when: (1) User mentions \"manim\" or \"Manim Community\" or \"ManimCE\", (2) Code contains `from manim import *`, (3) User runs `manim` CLI commands, (4) Working with Scene, MathTex, Create(), or ManimCE-specific classes. Best practices for Manim Community Edition - the community-maintained…",
+      "zh": "Manim 社区版的最佳实践"
+    },
+    ".agents/skills/manimgl-best-practices": {
+      "name": "manimgl-best-practices",
+      "description": "Trigger when: (1) User mentions \"manimgl\" or \"ManimGL\" or \"3b1b manim\", (2) Code contains `from manimlib import *`, (3) User runs `manimgl` CLI commands, (4) Working with InteractiveScene, self.frame, self.embed(), ShowCreation(), or ManimGL-specific patterns. Best practices for ManimGL (Grant…",
+      "zh": "ManimGL（3b1b 版）的最佳实践"
+    },
+    ".agents/skills/media-use": {
+      "name": "media-use",
+      "description": "Agent Media OS — resolve any media need (BGM, SFX, image, icon) into a frozen local file + ledger record. One verb (`resolve`) handles the full cascade — project cache, global cache, HeyGen catalog search, freeze, register. Keeps search noise on disk, hands the agent a path. Use when a composition…",
+      "zh": "把配乐、音效、图片、图标等需求落成本地文件并记录"
+    },
+    ".agents/skills/minimax-h3": {
+      "name": "minimax-h3",
+      "description": "Generate MiniMax H3 (Hailuo 3.0) video through the official MiniMax v2 API, fal.ai, Runway, ComfyUI Partner Nodes, or local open weights in ComfyUI. Use for 4-15 second 2K clips, first/last-frame animation, and image/video/audio reference-conditioned video.",
+      "zh": "通过多种渠道生成 MiniMax H3（海螺 3.0）视频"
+    },
+    ".agents/skills/motion-graphics": {
+      "name": "motion-graphics",
+      "description": "Use when the user wants a short, design-led motion graphic where motion is the message: kinetic typography, stat or number count-up, chart/data-viz hit, logo sting, brand lockup, lower-third, callout, social overlay, animated headline/tweet/news item, motion poster, or quick captured-page…",
+      "zh": "做以动效本身为内容的短片：动态文字、数字、logo"
+    },
+    ".agents/skills/music": {
+      "name": "music",
+      "description": "Generate music using ElevenLabs Music API. Use when creating instrumental tracks, songs with lyrics, background music, jingles, or any AI-generated music composition. Supports prompt-based generation, composition plans for granular control, and detailed output with metadata.",
+      "zh": "用 ElevenLabs Music API 生成音乐"
+    },
+    ".agents/skills/music-to-video": {
+      "name": "music-to-video",
+      "description": "Use when the user has a music track (an audio file, or a video to pull audio from) and wants a beat-synced HyperFrames video, calm to hard-hitting. The music drives everything: one analyzer reads it once, the orchestrator lays out the frames and fills a per-frame plan, and one sub-agent builds each…",
+      "zh": "根据一段音乐做卡点的 HyperFrames 视频"
+    },
+    ".agents/skills/pika-h3-flex": {
+      "name": "pika-h3-flex",
+      "description": "Generate 3-15 second video with native synchronized audio using Pika H3 Flex through the Pika API (`pika_video`). Use for text-to-video, first/last-frame conditioning, and reference-guided generation from up to 9 images, 3 videos and 3 audio clips, with 480p/768p native output and 1080p/2k/4k…",
+      "zh": "用 Pika H3 Flex 生成 3–15 秒带同步音频的视频"
+    },
+    ".agents/skills/playwright-recording": {
+      "name": "playwright-recording",
+      "description": "Record browser interactions as video using Playwright. Use for capturing demo videos, app walkthroughs, and UI flows for Remotion videos. Triggers include recording a demo, capturing browser video, screen recording a website, or creating walkthrough footage.",
+      "zh": "用 Playwright 把浏览器操作录成视频"
+    },
+    ".agents/skills/pose-library-design": {
+      "name": "pose-library-design",
+      "description": "Design reusable 2D character pose libraries, action cycles, and expression states for data-driven animation.",
+      "zh": "设计可复用的 2D 角色姿势库、动作循环和表情"
+    },
+    ".agents/skills/provider-model-refresh": {
+      "name": "provider-model-refresh",
+      "description": "Use the September 2026 image, video, speech and Avatar V adapters with explicit model/host contracts.",
+      "zh": "使用 2026 年 9 月更新的图像、视频、语音适配器"
+    },
+    ".agents/skills/provider-refresh-oct23": {
+      "name": "provider-refresh-oct23",
+      "description": "API contracts and production routing for the October 23, 2026 provider refresh.",
+      "zh": "2026 年 10 月 23 日服务商更新的接口约定和路由"
+    },
+    ".agents/skills/remotion": {
+      "name": "remotion",
+      "description": "Toolkit-specific Remotion patterns — custom transitions, shared components, and project conventions. For core Remotion framework knowledge (hooks, animations, rendering, etc.), see the `remotion-official` skill.",
+      "zh": "本工具集专用的 Remotion 写法：转场、共享组件、约定"
+    }
+  }
+}

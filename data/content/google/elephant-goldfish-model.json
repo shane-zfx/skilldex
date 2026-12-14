@@ -1,0 +1,54 @@
+{
+  "skills": {
+    "openai/skills/egm-in-chat": {
+      "name": "egm-in-chat",
+      "description": "Use for a lightweight, document-first EGM brainstorm, plan, or proposal review in ChatGPT on web or desktop, especially when the user is not doing software engineering. Requires no shell or independent reviewers.",
+      "zh": "在 ChatGPT 里做轻量的、以文档为先的 EGM 构思和评审"
+    },
+    "skills/egm": {
+      "name": "egm",
+      "description": "Start or resume EGM from the user's task, project context, and available tools. Use when the user asks to use EGM or invokes /egm, including action arguments such as review or draft. Adapt guidance to stated preferences and observed familiarity.",
+      "zh": "根据任务和项目上下文开始或继续 EGM 流程"
+    },
+    "skills/egm-bootstrap": {
+      "name": "egm-bootstrap",
+      "description": "Bootstrap directory README.md files across a repository subtree.",
+      "zh": "为仓库的一棵子目录批量生成 README.md"
+    },
+    "skills/egm-brainstorm": {
+      "name": "egm-brainstorm",
+      "description": "Interactive ideation and brainstorming skill for the Elephant & Goldfish Model (EGM). Helps turn half-baked concepts into structured hypotheses via clarifying questions, review, and iterative refinement. Produces an RFC summary for human review or more detailed design with egm-draft.",
+      "zh": "EGM 的交互式构思，把不成熟的想法整理成概念简报"
+    },
+    "skills/egm-draft": {
+      "name": "egm-draft",
+      "description": "Drafts a design document section-by-section using the concepts brief from egm-brainstorm (or user notes). This is the second step in the Elephant-Goldfish (EGM) feature flow. Use when you are ready to write a design doc after aligning on requirements + solution.",
+      "zh": "根据概念简报逐节起草设计文档"
+    },
+    "skills/egm-drift-report": {
+      "name": "egm-drift-report",
+      "description": "Runs drift detection on all design documents to check for document and code consistency. Produces an actionable report with differences. Use when the user asks to detect drift or check for consistency across all design documents or READMEs in a directory.",
+      "zh": "检查设计文档与代码是否一致，并出报告"
+    },
+    "skills/egm-lite": {
+      "name": "egm-lite",
+      "description": "Executes a lightweight 5-step EGM (Elephant-Goldfish-Model) protocol for small, rapid iterations, specification revisions, code refactors, and bug fixes. Use when the user invokes /egm-lite, issues a phase command (checklist, exec, review, goldfish), or resolves a subagent review response. Don't…",
+      "zh": "用于小改动的五步轻量 EGM 流程"
+    },
+    "skills/egm-resolve": {
+      "name": "egm-resolve",
+      "description": "The Elephant resolution skill. Ingests flat deficiency reports from concurrent Goldfish reviewers, applies automated fixes for PROPOSE FIX items via UI multiple-choice gates, and presents interactive negotiation/re-sync checkpoints.",
+      "zh": "汇总各评审者的问题报告并逐项解决"
+    },
+    "skills/egm-review": {
+      "name": "egm-review",
+      "description": "Orchestrates the EGM Goldfish Review Protocol. Used as part of the EGM process to perform design document reviews. Executes five review phases: Initial Zoom Out Review, Comprehension Review, Design Critique, Intermediate Zoom Out Review, and Implementation Readiness.",
+      "zh": "组织 EGM 的设计文档评审流程"
+    },
+    "skills/egm-review-loop": {
+      "name": "egm-review-loop",
+      "description": "Executes the Antagonistic-Review process from the Elephant-Goldfish Model (EGM) via an automated multi-agent review loop to audit documents against qualitative standards and structural templates, and automatically apply approved fixes. Use when reviewing design docs, READMEs, feature…",
+      "zh": "用多 agent 自动循环执行对抗式评审"
+    }
+  }
+}

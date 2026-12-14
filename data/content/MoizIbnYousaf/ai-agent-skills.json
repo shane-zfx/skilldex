@@ -1,0 +1,76 @@
+{
+  "skills": {
+    "skills/ask-questions-if-underspecified": {
+      "name": "ask-questions-if-underspecified",
+      "description": "Clarify requirements before implementing. Do not use automatically, only when invoked explicitly."
+    },
+    "skills/audit-library-health": {
+      "name": "audit-library-health",
+      "description": "Use when checking the overall health of a skills library. Run doctor, validate, check for stale skills, and verify generated docs are in sync."
+    },
+    "skills/backend-development": {
+      "name": "backend-development",
+      "description": "Backend API design, database architecture, microservices patterns, and test-driven development. Use for designing APIs, database schemas, or backend system architecture."
+    },
+    "skills/best-practices": {
+      "name": "best-practices",
+      "description": "Transforms vague prompts into optimized Claude Code prompts. Adds verification, specific context, constraints, and proper phasing. Invoke with /best-practices."
+    },
+    "skills/browse-and-evaluate": {
+      "name": "browse-and-evaluate",
+      "description": "Use when exploring the ai-agent-skills catalog to find, compare, and evaluate skills before installing. Always use --fields to limit output size and --dry-run before committing to an install."
+    },
+    "skills/build-workspace-docs": {
+      "name": "build-workspace-docs",
+      "description": "Use when regenerating README.md and WORK_AREAS.md in a managed library workspace. Always dry-run first to preview changes."
+    },
+    "skills/changelog-generator": {
+      "name": "changelog-generator",
+      "description": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated generation."
+    },
+    "skills/code-documentation": {
+      "name": "code-documentation",
+      "description": "Writing effective code documentation - API docs, README files, inline comments, and technical guides. Use for documenting codebases, APIs, or writing developer guides."
+    },
+    "skills/content-research-writer": {
+      "name": "content-research-writer",
+      "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership."
+    },
+    "skills/curate-a-team-library": {
+      "name": "curate-a-team-library",
+      "description": "Use when building a managed team skills library for a real stack. Map work to shelves, browse before curating, write meaningful `whyHere` notes, and create a starter pack once the first pass is solid."
+    },
+    "skills/database-design": {
+      "name": "database-design",
+      "description": "Database schema design, optimization, and migration patterns for PostgreSQL, MySQL, and NoSQL databases. Use for designing schemas, writing migrations, or optimizing queries."
+    },
+    "skills/install-from-remote-library": {
+      "name": "install-from-remote-library",
+      "description": "Use when installing skills from a shared ai-agent-skills library repo. Inspect with `--list` first, prefer `--collection`, and preview with `--dry-run` before installing."
+    },
+    "skills/llm-application-dev": {
+      "name": "llm-application-dev",
+      "description": "Building applications with Large Language Models - prompt engineering, RAG patterns, and LLM integration. Use for AI-powered features, chatbots, or LLM-based automation."
+    },
+    "skills/migrate-skills-between-libraries": {
+      "name": "migrate-skills-between-libraries",
+      "description": "Use when moving skills between library workspaces or upgrading from a personal library to a team library. Export from one workspace, import into another."
+    },
+    "skills/review-a-skill": {
+      "name": "review-a-skill",
+      "description": "Use when evaluating whether a skill belongs in a library. Preview content, check frontmatter, validate structure, and decide whether to keep, curate, or remove."
+    },
+    "skills/share-a-library": {
+      "name": "share-a-library",
+      "description": "Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. Run the GitHub publishing steps, then return the exact shareable install command."
+    },
+    "skills/update-installed-skills": {
+      "name": "update-installed-skills",
+      "description": "Use when syncing or updating previously installed skills to their latest version. Always dry-run updates before applying, and check for breaking changes."
+    },
+    "skills/verification-agent": {
+      "name": "verification-agent",
+      "description": "Verify claims, quotations, citations and references against live primary sources, and produce a reproducible audit record instead of an assertion. Use when asked to: check whether a quotation, verse, statistic, date, attribution or citation is accurate; verify references before publishing a report,…"
+    }
+  }
+}

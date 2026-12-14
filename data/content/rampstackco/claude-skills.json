@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/accessibility-audit": {
+      "name": "accessibility-audit",
+      "description": "Run a comprehensive WCAG accessibility audit covering perceivable, operable, understandable, and robust principles. Use this skill whenever the user wants to audit accessibility, review WCAG compliance, fix accessibility issues, prepare for accessibility certification, address an accessibility…"
+    },
+    "skills/ads-creative-development": {
+      "name": "ads-creative-development",
+      "description": "How to produce ad creative that converts at performance scale. Hook patterns, format selection, video pacing, variation systems, sequential testing methodology, fatigue detection, brand-voice alignment without conversion dilution, and platform-specific creative norms. Triggers on ad creative, ad…"
+    },
+    "skills/ads-performance-analytics": {
+      "name": "ads-performance-analytics",
+      "description": "How to read paid media dashboards without fooling yourself. Attribution models, platform reporting quirks, multi-platform reconciliation, ROAS vs LTV horizon traps, statistical noise in performance metrics, incrementality testing, and the failure modes that produce expensive lessons. Triggers on…"
+    },
+    "skills/after-action-report": {
+      "name": "after-action-report",
+      "description": "Run a structured after-action review (postmortem, retrospective) on a launch, incident, or completed project to capture timeline, root cause analysis, contributing factors, and actionable lessons. Use this skill whenever the user wants to run a postmortem, retrospective, AAR, or after-action review…"
+    },
+    "skills/ai-content-collaboration": {
+      "name": "ai-content-collaboration",
+      "description": "How humans and AI compose in content workflows. Where AI legitimately participates, where humans must own, hybrid workflow patterns, voice ownership preservation, the AI slop problem, disclosure and transparency, team calibration, and the ethics of intellectually honest AI-assisted content…"
+    },
+    "skills/analytics-strategy": {
+      "name": "analytics-strategy",
+      "description": "Design measurement frameworks including event taxonomy, KPI hierarchy, dashboard architecture, attribution models, and analytics implementation strategy. Use this skill whenever the user wants to plan analytics, design dashboards, build event taxonomies, define KPIs, set up tracking, or audit…"
+    },
+    "skills/art-direction": {
+      "name": "art-direction",
+      "description": "Direct visual and creative work for campaigns, photography, illustration, video, and branded experiences. Use this skill whenever the user wants to brief a photographer, direct illustrators, plan a creative campaign, develop visual concepts, or evaluate creative work for fit. Triggers on art…"
+    },
+    "skills/backlog-triage": {
+      "name": "backlog-triage",
+      "description": "Turn an inbox of raw requests (bug reports, feature asks, support escalations, feedback, incident follow-ups) into a ranked, deduplicated backlog where every item at the top meets the definition of ready, with recorded scores, merge links, and a written reason for every park and decline. Use this…"
+    },
+    "skills/backup-and-disaster-recovery": {
+      "name": "backup-and-disaster-recovery",
+      "description": "Plan and run backups, set recovery objectives, and run disaster recovery drills. Use this skill when defining RPO/RTO targets, designing backup architecture, deciding what to back up and how often, planning for full-region or platform outages, or running a restoration drill. Triggers on backup,…"
+    },
+    "skills/beta-program-management": {
+      "name": "beta-program-management",
+      "description": "Running closed and open betas that produce real signal. Beta participant selection, structured feedback collection, beta-to-GA decision criteria, and the difference between soft-launch (no structure, no signal), kitchen-sink (everyone in, no actionable feedback), and structured beta (calibrated…"
+    },
+    "skills/brand-archetype-system": {
+      "name": "brand-archetype-system",
+      "description": "Apply pre-composed aesthetic archetype defaults to jumpstart brand design work covering color, typography, layout, voice, and imagery direction. Use this skill whenever the user wants a starting point for brand visual and verbal direction, references a brand they want to design near (for example…"
+    },
+    "skills/brand-discovery": {
+      "name": "brand-discovery",
+      "description": "Run upstream brand discovery covering audience research, competitive landscape, category dynamics, problem space, and positioning territory exploration. Use this skill at the very start of a brand or website project when the user needs to understand who they're for, who they compete with, what the…"
+    },
+    "skills/brand-ideation": {
+      "name": "brand-ideation",
+      "description": "Generate, evaluate, and narrow brand concepts during early ideation including positioning territories, naming candidates, mood directions, and narrative angles. Use this skill whenever the user is in the early phase of brand creation, exploring brand directions, brainstorming names, building…"
+    },
+    "skills/brand-identity": {
+      "name": "brand-identity",
+      "description": "Design or evaluate a brand visual identity system covering logo, color, typography, imagery direction, iconography, and motion principles. Use this skill whenever the user wants to design a logo, build a visual identity, define brand colors, choose brand typography, develop iconography, plan brand…"
+    },
+    "skills/brand-style-guide": {
+      "name": "brand-style-guide",
+      "description": "Build or audit a comprehensive brand style guide that documents the full brand system including story, logo system, color, typography, imagery, voice, applications, and dos/don'ts. Use this skill whenever the user wants to create brand guidelines, document an existing brand, build a brand book,…"
+    },
+    "skills/brand-voice": {
+      "name": "brand-voice",
+      "description": "Develop or document a complete brand voice and tone system covering voice attributes, tone shifts by context, vocabulary preferences, grammar rules, and copy examples. Use this skill whenever the user wants to define how a brand sounds, write a voice and tone document, audit existing copy for voice…"
+    },
+    "skills/calculator-design": {
+      "name": "calculator-design",
+      "description": "Designing interactive calculators (ROI calculators, pricing estimators, savings projections, mortgage calculators, custom assessments) that deliver real decision-support value while serving as lead magnets and qualified-traffic generators. Honest about vanity-calculator (no real value), lead-trap…"
+    },
+    "skills/chatbot-flow-design": {
+      "name": "chatbot-flow-design",
+      "description": "Designing conversational flows for website chatbots and AI agents. Intent recognition architecture, branching logic, fallback handling, escalation to human, conversation analytics. Honest about scripted-bot (rigid trees, fail edge cases), hallucinating-bot (LLM without structure, makes things up),…"
+    },
+    "skills/code-review-web": {
+      "name": "code-review-web",
+      "description": "Review web application code for bugs, security issues, performance problems, and stack-specific anti-patterns. Use this skill whenever the user wants to review code, debug a production issue, investigate a build failure, audit security, or check a PR before merging. Triggers on code review, review…"
+    },
+    "skills/comparison-tool-design": {
+      "name": "comparison-tool-design",
+      "description": "Designing side-by-side comparison tools (plan-compare, product-compare, alternative-compare) that help users decide rather than just listing features. Axis selection, default-comparison logic, recommendation discipline. Honest about feature-list-dump (every feature in a row, no decision support),…"
+    },
+    "skills/competitor-experience-audit": {
+      "name": "competitor-experience-audit",
+      "description": "Audit the brand, UX, and site design of the leading sites in a vertical as a set of observable cross-site patterns, producing the experience bar a new build must meet or beat. Use this skill whenever the user wants to assess the competitive design field, capture vertical conventions, identify the…"
+    },
+    "skills/content-and-copy": {
+      "name": "content-and-copy",
+      "description": "Write or edit website copy, blog content, and editorial pieces with attention to voice, structure, and goal. Use this skill whenever the user wants to write an article, draft website copy, edit existing content for clarity or voice, write a blog post, or produce general editorial content. Triggers…"
+    },
+    "skills/content-brief-authoring": {
+      "name": "content-brief-authoring",
+      "description": "How to author a content brief that actually guides a writer (human or AI) to produce a piece that ranks, converts, or both. Per-piece editorial brief: target keyword and cluster, search intent, audience and JTBD, heading structure, entity coverage for AEO/GEO, internal linking strategy, success…"
+    },
+    "skills/content-distribution": {
+      "name": "content-distribution",
+      "description": "Content distribution as a discipline. Owned channels (newsletter, blog, social), earned channels (PR, syndication, mentions), paid channels (boosted posts, syndication networks), and the channel-fit decisions that distinguish strategic distribution from spam-everywhere. Audience-channel matching,…"
+    },
+    "skills/content-migration": {
+      "name": "content-migration",
+      "description": "Move content between platforms, domains, or URL structures while preserving SEO equity, user bookmarks, and integrations. Use this skill when planning a CMS migration, replatforming, consolidating sites, changing URL structures, or merging content from multiple sources. Triggers on content…"
+    },
+    "skills/content-refresh-system": {
+      "name": "content-refresh-system",
+      "description": "Systematic content refresh discipline. Quarterly audits, refresh prioritization (which pieces, when, how deep), refresh-vs-merge-vs-delete decisions, the lifecycle that distinguishes intentional refresh from set-and-forget decay. Builds on the refresh sections of pillar-content-architecture and…"
+    },
+    "skills/content-repurposing": {
+      "name": "content-repurposing",
+      "description": "Cross-format content adaptation. Turning one substantial piece into many derivative formats (blog series, email sequences, social posts, webinars, podcasts, video shorts) without losing the original's value or producing AI-slop variants. The discipline of adaptation per medium rather than…"
+    },
+    "skills/content-strategy": {
+      "name": "content-strategy",
+      "description": "Develop a content strategy covering editorial positioning, content pillars, formats, calendar, governance, and topical authority planning. Use this skill whenever the user wants to plan a content program, define content pillars, build an editorial calendar, structure topic clusters, set up content…"
+    },
+    "skills/cost-optimization": {
+      "name": "cost-optimization",
+      "description": "Audit and reduce infrastructure and tooling costs without sacrificing reliability or velocity. Use this skill when reviewing monthly cloud or SaaS spend, finding unused resources, rightsizing infrastructure, negotiating vendor contracts, deciding what to consolidate, or planning for budget cuts.…"
+    },
+    "skills/creative-brief": {
+      "name": "creative-brief",
+      "description": "Create or refine a creative brief that bridges discovery and execution. Use this skill whenever the user is starting a new project, kicking off a website, beginning a brand build or redesign, briefing a designer or developer or AI agent, or trying to align a team before building. Triggers on…"
+    },
+    "skills/creative-brief-selector": {
+      "name": "creative-brief-selector",
+      "description": "Produce a creative brief grounded in live reference sites and deliberately distinct from existing demos, for any new brand build. Composes with brand-archetype-system and creative-direction. Use this skill at the start of any brand or microsite build when the result needs to land in a specific…"
+    },
+    "skills/creative-direction": {
+      "name": "creative-direction",
+      "description": "Walk the user through four directional axes (tone register, aesthetic philosophy, audience relationship, sensory ambition) and produce a structured aesthetic brief that downstream content, copy, design, and art-direction skills consume as required input. The aesthetic depth layer, distinct from…"
+    },
+    "skills/cro-optimization": {
+      "name": "cro-optimization",
+      "description": "Run conversion rate optimization through hypothesis-driven testing including audit, hypothesis generation, test design, statistical analysis, and rollout decisions. Use this skill whenever the user wants to optimize conversion, run A/B tests, audit a funnel, generate test hypotheses, design…"
+    },
+    "skills/data-warehouse-experimentation": {
+      "name": "data-warehouse-experimentation",
+      "description": "Running experiments out of the data warehouse instead of via dedicated experiment platforms. SQL-based assignment, exposure logging discipline, metric definitions in dbt models, statistical analysis in SQL or Python, variance reduction with CUPED, sequential testing, and the operational tradeoffs…"
+    },
+    "skills/dependency-management": {
+      "name": "dependency-management",
+      "description": "Manage third-party libraries, runtimes, and SaaS dependencies. Use this skill when setting an update cadence, responding to security advisories, dealing with deprecated dependencies, evaluating new dependencies, auditing what's installed, or unblocking a dependency upgrade. Triggers on dependency,…"
+    },
+    "skills/design-standards": {
+      "name": "design-standards",
+      "description": "Apply production-grade design standards when building or reviewing pages, components, or UI. Use this skill whenever the user asks to build a page, design a component, lay out a section, review the UI, fix the layout, or check design quality. Triggers on build a page, create a component, design a…"
+    },
+    "skills/design-system": {
+      "name": "design-system",
+      "description": "Build or audit a design system including component library, design tokens, naming conventions, contribution model, and documentation. Use this skill whenever the user wants to build a design system, audit an existing system, define design tokens at the system level, structure a component library,…"
+    },
+    "skills/discovery-research-synthesis": {
+      "name": "discovery-research-synthesis",
+      "description": "Turning research artifacts into actionable PM insight. Customer interviews, user research notes, support ticket reviews, sales call transcripts, survey data, in-app feedback, all synthesized into the decisions they are meant to inform. The discipline of moving from raw discovery data to clear…"
+    },
+    "skills/dispatch-authoring": {
+      "name": "dispatch-authoring",
+      "description": "Write the structured handoff from a planning session to a coding agent: a dispatch with a header, Gate 0 checks, scope, specification, verification, delivery rules, and stop conditions, so the agent can execute unattended and return a reviewable draft PR. Use this skill whenever the user wants to…"
+    },
+    "skills/documentation-strategy": {
+      "name": "documentation-strategy",
+      "description": "Design and run a documentation system for a team or product. Use this skill when planning what to document, choosing a documentation tool, organizing existing docs, fixing stale documentation, designing a maintenance cadence, or scoping technical writing work. Triggers on documentation, docs, tech…"
+    },
+    "skills/domain-strategy": {
+      "name": "domain-strategy",
+      "description": "Plan, manage, and optimize a domain portfolio. Use this skill for DNS architecture decisions, redirect strategies, registrar choice, parking unused domains, multi-site setups, and domain consolidation or split planning. Triggers on DNS, domain, registrar, redirect, parking, subdomain, apex, www vs…"
+    },
+    "skills/editorial-qa": {
+      "name": "editorial-qa",
+      "description": "Pre-publish QA framework for content. Brief adherence, voice consistency, fact accuracy, structure and clarity, AI-content audit, SEO and AEO compliance, internal linking and schema validation, QA at scale via sampling, the QA workflow, and the discipline that distinguishes catch-problems QA from…"
+    },
+    "skills/email-deliverability": {
+      "name": "email-deliverability",
+      "description": "Make sure email actually reaches inboxes. Use this skill when setting up email authentication (SPF, DKIM, DMARC), diagnosing emails landing in spam, planning a domain reputation strategy, monitoring sender reputation, or hardening against email spoofing. Triggers on email deliverability, SPF, DKIM,…"
+    },
+    "skills/email-sequences": {
+      "name": "email-sequences",
+      "description": "Design and write email campaigns and sequences including onboarding flows, lifecycle campaigns, transactional emails, newsletters, broadcast sends, and launch and announcement emails. Use this skill whenever the user wants to write email copy, plan an email sequence, design an onboarding drip, or…"
+    },
+    "skills/evidence-based-reviews": {
+      "name": "evidence-based-reviews",
+      "description": "Produce honest product reviews and buying guides without fabricated first-hand experience, using disclosed evidence tiers: verified specs, owner-experience synthesis at scale, expert triangulation, and hands-on only when true. Use this skill whenever the user wants to write product reviews or…"
+    },
+    "skills/experiment-design": {
+      "name": "experiment-design",
+      "description": "A discipline for designing experiments (A/B tests, multivariate, holdouts) so the results actually answer the question you asked. Hypothesis writing, sample size, duration, segment analysis, running discipline, matching a result to a pre-committed decision rule, and the common failure modes that…"
+    },
+    "skills/experimentation-analytics": {
+      "name": "experimentation-analytics",
+      "description": "How to read experiment results without fooling yourself. Confidence intervals, p-values, multiple testing, sequential testing, CUPED, heterogeneous treatment effects, ratio metrics, network effects, dashboard reconciliation, and the interpretation failures that produce confidently wrong shipping…"
+    },
+    "skills/experimentation-platform-orchestrator": {
+      "name": "experimentation-platform-orchestrator",
+      "description": "A platform decision framework for experimentation. When to use Statsig vs PostHog vs GrowthBook vs Optimizely vs Amplitude vs Eppo vs Kameleoon. How to migrate between them. How to coordinate when multi-platform is genuinely warranted. The decisions that compound for years and the ones you can…"
+    },
+    "skills/feature-flagging": {
+      "name": "feature-flagging",
+      "description": "Operational discipline for feature flags as production infrastructure. Flag types, naming, targeting rules, rollout strategy, lifecycle, governance, stale flag management, and the technical debt patterns that bite teams who weren't deliberate about it."
+    },
+    "skills/feature-launch-playbook": {
+      "name": "feature-launch-playbook",
+      "description": "The operational playbook for launching a feature well. Positioning, internal alignment, customer comms, sales enablement, support readiness, rollout strategy, monitoring with pre-defined rollback triggers, post-launch measurement against spec hypotheses, and the discipline that distinguishes…"
+    },
+    "skills/form-strategy": {
+      "name": "form-strategy",
+      "description": "Design forms that convert, validate well, resist spam, and integrate cleanly with downstream systems. Use this skill when designing or auditing any form (contact, signup, checkout, multi-step, embedded), planning validation logic, fighting spam, choosing form tooling, or improving form conversion.…"
+    },
+    "skills/frontend-component-build": {
+      "name": "frontend-component-build",
+      "description": "Build production-ready frontend components with accessible markup, sensible props, defined states, and tested behavior. Use this skill whenever the user wants to build a component from scratch, refactor an existing one, design a component API, or implement a UI element with proper states and…"
+    },
+    "skills/funnel-flow-architecture": {
+      "name": "funnel-flow-architecture",
+      "description": "Architecting cross-tool conversion flows that match audience and stage. Landing page to lead magnet to nurture sequence to offer to advanced funnels. Honest about silo-funnels (every tool standalone), kitchen-sink-funnels (every audience squeezed through one path), and matched-funnels (architecture…"
+    },
+    "skills/incident-response": {
+      "name": "incident-response",
+      "description": "Manage active production incidents through detection, triage, mitigation, communication, and resolution with structured roles and decision-making. Use this skill whenever the user has an active incident, a production issue, a service outage, a security incident, or needs to plan incident response…"
+    },
+    "skills/information-architecture": {
+      "name": "information-architecture",
+      "description": "Design the structure of a website or product including sitemap, navigation, URL structure, content types, taxonomy, and labeling. Use this skill whenever the user asks to plan a sitemap, design navigation, structure URLs, define content types, build taxonomies, design site search, or organize…"
+    },
+    "skills/integration-orchestrator": {
+      "name": "integration-orchestrator",
+      "description": "Generate a phased delivery orchestration plan for creative-direction-driven work: which skills run when, what locks at which gate, how handoffs occur, and how the cadence implements in the team's tools (Jira, Linear, Notion, Figma, GitHub) with AI agents via MCP and CLI. A temporal map of phases,…"
+    },
+    "skills/interactive-product-tour": {
+      "name": "interactive-product-tour",
+      "description": "Designing in-product tours, tooltips, and contextual help that teach product capabilities without becoming friction. Trigger logic, tour architecture, contextual placement, completion tracking. Honest about tooltip-spam (visual noise that users develop blindness to), one-and-done (help invisible at…"
+    },
+    "skills/internationalization": {
+      "name": "internationalization",
+      "description": "Plan and run a multi-language or multi-region site. Use this skill when adding new locales, choosing URL structure for languages (subfolders vs subdomains vs ccTLDs), implementing hreflang, planning translation workflow, handling currency and date formats, designing for RTL languages, or auditing a…"
+    },
+    "skills/journey-mapping": {
+      "name": "journey-mapping",
+      "description": "Build customer journey maps and service blueprints that visualize the end-to-end user experience including touchpoints, emotions, friction, and underlying systems. Use this skill whenever the user wants to map a customer journey, build a service blueprint, identify friction across an experience,…"
+    },
+    "skills/jtbd-framing": {
+      "name": "jtbd-framing",
+      "description": "The Jobs-to-be-Done framework as applied product methodology. Job statements, struggling moments, hire and fire criteria, the difference between feature-thinking and job-thinking. Honest about where JTBD adds clarity (discovery, prioritization, positioning) and where it becomes performative ritual…"
+    }
+  }
+}

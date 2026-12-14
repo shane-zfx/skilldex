@@ -1,0 +1,92 @@
+{
+  "skills": {
+    "skills/agy-delegate": {
+      "name": "agy-delegate",
+      "description": "Delegate a coding task to the Google Antigravity CLI (`agy`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Antigravity or agy - phrasings like \"have Antigravity do X\", \"delegate this to agy\", \"run it through…"
+    },
+    "skills/aider-delegate": {
+      "name": "aider-delegate",
+      "description": "Delegate a coding task to Aider (`aider`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Aider - phrasings like \"have Aider do X\", \"delegate this to aider\", \"run it through Aider\", or \"use Aider to…"
+    },
+    "skills/claude-delegate": {
+      "name": "claude-delegate",
+      "description": "Delegate a coding task to a separate Claude Code CLI process or another Claude session as an implementer, then review its diff and land it yourself. Use only when the user explicitly asks to delegate implementation to Claude Code, another Claude session, or the `claude` CLI — for example, \"have…"
+    },
+    "skills/cline-delegate": {
+      "name": "cline-delegate",
+      "description": "Delegate a coding task to the Cline coding agent CLI (`cline`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to delegate implementation work to Cline - phrasings like \"have Cline implement X\", \"delegate this to cline\", \"run it through…"
+    },
+    "skills/codex-delegate": {
+      "name": "codex-delegate",
+      "description": "Delegate a coding task to the OpenAI Codex CLI as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Codex — phrasings like \"have Codex do X\", \"delegate this to Codex\", \"run it through Codex\", or \"use Codex to…"
+    },
+    "skills/commandcode-delegate": {
+      "name": "commandcode-delegate",
+      "description": "Delegate a coding task to the Command Code CLI (`cmd`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Command Code — phrasings like \"have Command Code do X\", \"delegate this to commandcode\", \"run it through…"
+    },
+    "skills/copilot-delegate": {
+      "name": "copilot-delegate",
+      "description": "Delegate a coding task to the GitHub Copilot CLI (`copilot`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to delegate implementation work to Copilot - phrasings like \"have Copilot implement X\", \"delegate this to copilot\", \"run it through…"
+    },
+    "skills/cursor-delegate": {
+      "name": "cursor-delegate",
+      "description": "Delegate a coding task to the Cursor Agent CLI (`cursor-agent`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Cursor — phrasings like \"have Cursor implement X\", \"delegate this to Cursor\", \"run it through…"
+    },
+    "skills/delegate-setup": {
+      "name": "delegate-setup",
+      "description": "Configure delegation fleet lanes: which implementer CLI handles which kind of work, with optional model and effort (or variant) dials. Discovers installed CLIs, proposes a lane map for user approval, and writes global or project config only after explicit yes. Use when the user asks to set up,…"
+    },
+    "skills/devin-delegate": {
+      "name": "devin-delegate",
+      "description": "Delegate a coding task to the Devin CLI (`devin`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Devin — phrasings like \"have Devin do X\", \"delegate this to Devin\", \"run it through Devin\", or \"use Devin to…"
+    },
+    "skills/grok-delegate": {
+      "name": "grok-delegate",
+      "description": "Delegate a coding task to the Grok Build CLI as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Grok — phrasings like \"have Grok do X\", \"delegate this to Grok\", \"run it through Grok\", \"use Grok Build to…"
+    },
+    "skills/kimi-delegate": {
+      "name": "kimi-delegate",
+      "description": "Delegate a coding task to the Kimi Code CLI (`kimi`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Kimi - phrasings like \"have Kimi implement X\", \"delegate this to Kimi\", \"run it through Kimi Code\", or \"use…"
+    },
+    "skills/mcode-delegate": {
+      "name": "mcode-delegate",
+      "description": "Delegate a coding task to the MiniMax Code CLI (`mcode`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to MiniMax Code or a MiniMax model — phrasings like \"have MiniMax do X\", \"delegate this to mcode\", \"run it…"
+    },
+    "skills/muse-delegate": {
+      "name": "muse-delegate",
+      "description": "Delegate a coding task to Muse Code (`muse`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Muse — phrasings like \"have Muse do X\", \"delegate this to Muse\", \"run it through Muse\", or \"use Muse to…"
+    },
+    "skills/omp-delegate": {
+      "name": "omp-delegate",
+      "description": "Delegate a coding task to Oh My Pi (`omp`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to delegate implementation work to Oh My Pi / omp - phrasings like \"have omp implement X\", \"delegate this to oh my pi\", \"run it through omp\", \"use…"
+    },
+    "skills/opencode-delegate": {
+      "name": "opencode-delegate",
+      "description": "Delegate a coding task to the OpenCode CLI as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to OpenCode — phrasings like \"have OpenCode do X\", \"delegate this to OpenCode\", \"run it through OpenCode\", or \"use OpenCode…"
+    },
+    "skills/pi-delegate": {
+      "name": "pi-delegate",
+      "description": "Delegate a coding task to the Pi coding agent CLI (`pi`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to delegate implementation work to Pi - phrasings like \"have Pi implement X\", \"delegate this to pi\", \"run it through Pi\", or \"use pi to…"
+    },
+    "skills/qoder-delegate": {
+      "name": "qoder-delegate",
+      "description": "Delegate a coding task to the Qoder CLI (`qodercli`) as a background implementer, then review its diff and land it yourself. Use this whenever the user asks to have Qoder implement, fix, refactor, or run a queue of coding tasks while the orchestrator remains the reviewer. DO NOT USE for tasks small…"
+    },
+    "skills/trae-delegate": {
+      "name": "trae-delegate",
+      "description": "Delegate a coding task to TRAE CLI 2.0 (`traecli`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to TRAE — phrasings like \"have Trae do X\", \"delegate this to Trae\", \"run it through TRAE CLI\", or \"use traecli to…"
+    },
+    "skills/vibe-delegate": {
+      "name": "vibe-delegate",
+      "description": "Delegate a coding task to the Mistral Vibe CLI (`vibe`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Vibe — phrasings like \"have Vibe implement X\", \"delegate this to Vibe\", \"run it through Mistral Vibe\", \"use…"
+    },
+    "skills/warp-delegate": {
+      "name": "warp-delegate",
+      "description": "Delegate a coding task to the Warp Agent CLI (`oz`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Warp - phrasings like \"have Warp implement X\", \"delegate this to the Warp CLI\", \"run it through Warp\", \"use oz…"
+    },
+    "skills/zcode-delegate": {
+      "name": "zcode-delegate",
+      "description": "Delegate a coding task to the Z.AI ZCode CLI as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to ZCode — phrasings like \"have ZCode do X\", \"delegate this to ZCode\", \"run it through ZCode\", or \"use ZCode to…"
+    }
+  }
+}

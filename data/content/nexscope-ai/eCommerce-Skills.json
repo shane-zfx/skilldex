@@ -1,0 +1,176 @@
+{
+  "skills": {
+    "brand-monitoring": {
+      "name": "brand-monitoring",
+      "description": "Brand monitoring tool for tracking mentions across social media platforms. Monitor Reddit, Google News, YouTube, and DuckDuckGo for brand mentions. Includes sentiment analysis, trend tracking, crisis detection, and competitor comparison. No API key required for basic monitoring."
+    },
+    "competitive-pricing-strategy": {
+      "name": "competitive-pricing-strategy",
+      "description": "Build an evidence-based competitive pricing strategy for ecommerce products. Use when a seller asks how to position a price against competitors, set regular and promotional prices, protect contribution margin, design bundles or price tiers, respond to competitor moves, or coordinate prices across…"
+    },
+    "competitor-price-analysis": {
+      "name": "competitor-price-analysis",
+      "description": "Competitor pricing strategy analysis and market positioning. Price mapping, pricing gaps identification, elasticity signals evaluation, and strategic pricing optimization. Use when the user asks about competitor pricing, price analysis, pricing strategy, or competitive pricing research."
+    },
+    "competitor-price-tracker": {
+      "name": "competitor-price-tracker",
+      "description": "Set up competitor price tracking and monitoring workflows. Track price changes, detect promotions, analyze pricing patterns, and get alerts for competitive price movements."
+    },
+    "cross-border-ecommerce": {
+      "name": "cross-border-ecommerce",
+      "description": "Cross-border e-commerce expansion advisor. Scores target markets on 8 weighted dimensions (market size, ecommerce penetration, competition, regulatory complexity, logistics infrastructure, payment ecosystem, cultural distance, IP protection), compares 5 fulfillment models with cost and transit…"
+    },
+    "dropshipping-product-research": {
+      "name": "dropshipping-product-research",
+      "description": "Product research for dropshipping businesses. Identify profitable products with reliable suppliers, healthy margins, and manageable competition. Evaluates shipping times, return risk, and marketing viability."
+    },
+    "dynamic-pricing-ecommerce": {
+      "name": "dynamic-pricing-ecommerce",
+      "description": "Design a controlled dynamic-pricing or repricing system for ecommerce products. Use when a seller asks for demand-based, inventory-based, competitor-responsive, or time-based price rules; SKU eligibility; price floors and ceilings; automation approvals; simulations; monitoring; or rollback plans…"
+    },
+    "ecommerce-branding": {
+      "name": "ecommerce-branding",
+      "description": "Build and strengthen your e-commerce brand identity. Brand positioning, messaging, visual identity guidelines, and brand consistency across sales channels and marketing touchpoints."
+    },
+    "ecommerce-business-plan": {
+      "name": "ecommerce-business-plan",
+      "description": "Create a comprehensive e-commerce business plan. Market analysis, financial projections, marketing strategy, operations planning, and milestone roadmap for new or growing e-commerce businesses."
+    },
+    "ecommerce-checkout-optimization": {
+      "name": "ecommerce-checkout-optimization",
+      "description": "Optimize e-commerce checkout flow to reduce cart abandonment. Friction analysis, payment method optimization, trust signals, and checkout UX best practices."
+    },
+    "ecommerce-competitor-analysis": {
+      "name": "ecommerce-competitor-analysis",
+      "description": "Cross-platform ecommerce competitor analysis and strategic intelligence. Multi-channel presence evaluation, strategy assessment, positioning analysis, and competitive benchmarking. Use when the user asks about competitor analysis, competitive research, market analysis, or competitive intelligence…"
+    },
+    "ecommerce-content-marketing": {
+      "name": "ecommerce-content-marketing",
+      "description": "E-commerce content marketing strategy planner. Generates content calendars, topic ideas, and platform-specific strategies by analyzing customer reviews, trends, competitor content, and SEO opportunities. Two modes: (A) Build — create a full content strategy from scratch, (B) Audit — analyze…"
+    },
+    "ecommerce-email-marketing-builder": {
+      "name": "ecommerce-email-marketing-builder",
+      "description": "E-commerce email marketing system builder. Creates complete email automation flows with full copywriting, subject lines, ESP setup instructions, segmentation rules, and annual campaign calendars. Generates copy-paste-ready email sequences for Klaviyo, Omnisend, Mailchimp, or any ESP. Covers welcome…"
+    },
+    "ecommerce-growth-strategy": {
+      "name": "ecommerce-growth-strategy",
+      "description": "E-commerce growth strategy advisor. Diagnoses current business health using unit economics (CAC, LTV, AOV, contribution margin), identifies the highest-impact growth opportunities across 5 levers (traffic, conversion, AOV, retention, expansion), and builds a prioritized 90-day growth roadmap. Uses…"
+    },
+    "ecommerce-keyword-research": {
+      "name": "ecommerce-keyword-research",
+      "description": "Cross-platform keyword research for e-commerce. Discover high-converting keywords across Amazon, Shopify, Etsy, Google Shopping, TikTok Shop, and Walmart. Analyzes search volume signals, competition indicators, commercial intent, and long-tail opportunities."
+    },
+    "ecommerce-landing-page": {
+      "name": "ecommerce-landing-page",
+      "description": "Audit and optimize e-commerce landing pages for conversion. CTA placement, trust signals, page structure, copy optimization, and A/B testing strategy for product pages, collection pages, and campaign landing pages."
+    },
+    "ecommerce-marketing-strategy-builder": {
+      "name": "ecommerce-marketing-strategy-builder",
+      "description": "Full-stack e-commerce marketing strategy builder. Analyzes your product, market, and competitors, then builds a complete omnichannel marketing plan covering paid ads, SEO, email/SMS, content marketing, social media, influencer partnerships, and referral programs. Includes target audience persona,…"
+    },
+    "ecommerce-personalization": {
+      "name": "ecommerce-personalization",
+      "description": "Design personalization strategies for e-commerce stores. Product recommendations, dynamic content, customer segmentation, and personalized email/SMS based on browsing and purchase behavior."
+    },
+    "ecommerce-ppc-strategy-planner": {
+      "name": "ecommerce-ppc-strategy-planner",
+      "description": "Cross-platform PPC strategy planner for ecommerce businesses. Analyzes your product and margins, recommends the right advertising platforms (Google Ads, Meta Ads, TikTok Ads), calculates ROAS targets, allocates budget across channels, and generates platform-specific campaign briefs with ad copy and…"
+    },
+    "ecommerce-returns-management": {
+      "name": "ecommerce-returns-management",
+      "description": "Optimize e-commerce returns process and reduce return rates. Returns policy design, reverse logistics, root cause analysis, and customer retention through better returns experience."
+    },
+    "ecommerce-shipping-rates": {
+      "name": "ecommerce-shipping-rates",
+      "description": "Compare and optimize shipping rates across carriers and fulfillment methods. UPS, FedEx, USPS, DHL rate comparison, zone optimization, and shipping strategy to maximize margins."
+    },
+    "ecommerce-social-media-marketing": {
+      "name": "ecommerce-social-media-marketing",
+      "description": "Social media marketing strategy for ecommerce brands. Content calendar planning, platform-specific strategies, social commerce optimization, influencer collaboration, and community building. Use when the user asks about social media marketing, social commerce, content strategy, or social media for…"
+    },
+    "etsy-advertising": {
+      "name": "etsy-advertising",
+      "description": "Etsy Ads strategy — budget allocation, bid management, promoted listings, offsite ads opt-out analysis"
+    },
+    "etsy-competitor-analysis": {
+      "name": "etsy-competitor-analysis",
+      "description": "Competitor research — pricing comparison, bestseller analysis, differentiation strategy"
+    },
+    "etsy-custom-orders": {
+      "name": "etsy-custom-orders",
+      "description": "Custom order management — communication templates, pricing, delivery timelines, return policies"
+    },
+    "etsy-digital-products": {
+      "name": "etsy-digital-products",
+      "description": "Digital product creation and selling — templates, printables, planners, digital art, delivery setup"
+    },
+    "etsy-keyword-research": {
+      "name": "etsy-keyword-research",
+      "description": "Etsy search optimization — long-tail keywords, tag research, competitor analysis, seasonal trends"
+    },
+    "etsy-listing-photography": {
+      "name": "etsy-listing-photography",
+      "description": "Product photography for Etsy — composition, lighting, backgrounds, editing, lifestyle shots, 360 views"
+    },
+    "etsy-multi-shop": {
+      "name": "etsy-multi-shop",
+      "description": "Multi-shop management — category separation, brand differentiation, efficiency optimization"
+    },
+    "etsy-offsite-ads": {
+      "name": "etsy-offsite-ads",
+      "description": "Offsite Ads analysis — when to opt out, ROI tracking, fee impact on margins, attribution"
+    },
+    "etsy-pricing-strategy": {
+      "name": "etsy-pricing-strategy",
+      "description": "Etsy pricing — cost calculation, competitor pricing, perceived value, shipping cost integration, sales and coupons"
+    },
+    "etsy-print-on-demand": {
+      "name": "etsy-print-on-demand",
+      "description": "POD integration — Printful, Printify, mockups, niche selection, margin optimization"
+    },
+    "etsy-product-description": {
+      "name": "etsy-product-description",
+      "description": "Product description writing — keyword integration, benefit-focused copy, FAQ, formatting"
+    },
+    "etsy-review-strategy": {
+      "name": "etsy-review-strategy",
+      "description": "Etsy review generation — thank you cards, follow-up messages, photo review incentives"
+    },
+    "etsy-seasonal-strategy": {
+      "name": "etsy-seasonal-strategy",
+      "description": "Seasonal selling calendar — holiday prep, trending categories, listing refresh timing, inventory planning"
+    },
+    "etsy-seo": {
+      "name": "etsy-seo",
+      "description": "Etsy SEO analyzer and optimizer. Improve search visibility with title optimization, tag analysis, description scoring, and keyword research. Includes SEO scoring (0-100), long-tail keyword suggestions, and prioritized action plans. No API key required."
+    },
+    "etsy-seo-tags": {
+      "name": "etsy-seo-tags",
+      "description": "Etsy tag optimization — 13-tag strategy, attribute optimization, search ranking factors"
+    },
+    "etsy-shipping-strategy": {
+      "name": "etsy-shipping-strategy",
+      "description": "Shipping strategy — free shipping vs markup, shipping profiles, international shipping, tracking"
+    },
+    "etsy-shop-analytics": {
+      "name": "etsy-shop-analytics",
+      "description": "Shop analytics — traffic sources, conversion rates, search terms, top listings performance"
+    },
+    "etsy-shop-branding": {
+      "name": "etsy-shop-branding",
+      "description": "Shop branding — banner design, logo, brand story, cohesive listing photography, packaging"
+    },
+    "etsy-shop-setup": {
+      "name": "etsy-shop-setup",
+      "description": "Etsy shop launch guide — policies, branding, first listings, SEO foundation, payment setup"
+    },
+    "etsy-social-media-marketing": {
+      "name": "etsy-social-media-marketing",
+      "description": "Social media marketing for Etsy — Pinterest, Instagram, TikTok strategies to drive shop traffic"
+    },
+    "etsy-star-seller": {
+      "name": "etsy-star-seller",
+      "description": "Star Seller achievement guide — response time, shipping tracking, 5-star ratings, maintaining status"
+    }
+  }
+}

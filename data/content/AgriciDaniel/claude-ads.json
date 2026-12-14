@@ -1,0 +1,140 @@
+{
+  "skills": {
+    "plugins/paid-ads/skills/ads": {
+      "name": "ads",
+      "description": "Source-grounded paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X: audits, strategy, budget, math, attribution, tracking, creative, landing pages, experiments, reporting, monitoring, and approved changes."
+    },
+    "plugins/paid-ads/skills/ads-amazon": {
+      "name": "ads-amazon",
+      "description": "Audit Amazon Ads Sponsored Products, Sponsored Brands, Sponsored Display, DSP, ACOS, TACOS, ASIN targeting, retail readiness, and search terms. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-apple": {
+      "name": "ads-apple",
+      "description": "Audit Apple Ads Search Match, App Store placements, custom product pages, AdServices and AdAttributionKit attribution, keywords, and MMP reconciliation. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-attribution": {
+      "name": "ads-attribution",
+      "description": "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices, MMPs, and discrepancies. Refuses incompatible conversion totals."
+    },
+    "plugins/paid-ads/skills/ads-audit": {
+      "name": "ads-audit",
+      "description": "Run a complete multi-platform paid advertising account audit with deterministic diagnostics, platform workers, partial-audit weighting, and unscored beta checks. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-budget": {
+      "name": "ads-budget",
+      "description": "Plan and review paid-media budget allocation, bidding strategy, pacing, marginal return, and ROAS targets across platforms. Use ads-math for calculations."
+    },
+    "plugins/paid-ads/skills/ads-competitor": {
+      "name": "ads-competitor",
+      "description": "Research competitor paid ads, messaging, formats, landing pages, Google Ads Transparency, and Meta Ad Library from transparent public sources. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-create": {
+      "name": "ads-create",
+      "description": "Write paid-ad concepts, copy, and creative briefs from a brand profile; text only, no image files or video. Triggers on: campaign brief, campaign concepts, ad copy, ad messaging, campaign from brand-profile.json."
+    },
+    "plugins/paid-ads/skills/ads-creative": {
+      "name": "ads-creative",
+      "description": "Audit paid-ad copy, images, video hooks, creative diversity, format coverage, message match, and creative fatigue across platforms. Read-only review."
+    },
+    "plugins/paid-ads/skills/ads-dna": {
+      "name": "ads-dna",
+      "description": "Extract a public-safe brand and offer profile from an authorized website. Triggers on: brand DNA, brand profile, brand identity, brand style, brand colors, brand voice, visual identity, style guide."
+    },
+    "plugins/paid-ads/skills/ads-generate": {
+      "name": "ads-generate",
+      "description": "Render paid-ad image files from an approved creative brief via a configured provider; writes no copy or concepts. Triggers on: generate ad images, create ad creatives, make ad images, generate visuals, campaign visuals."
+    },
+    "plugins/paid-ads/skills/ads-google": {
+      "name": "ads-google",
+      "description": "Audit Google Ads Search, Shopping, Performance Max, PMax, Demand Gen, GAQL export, search terms, negative keywords, and conversion tracking. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-landing": {
+      "name": "ads-landing",
+      "description": "Audit paid-ad landing pages for message match, mobile UX, forms, tracking, and conversion friction via guarded fetch. Blocks redirects to private or metadata IPs."
+    },
+    "plugins/paid-ads/skills/ads-launch": {
+      "name": "ads-launch",
+      "description": "Draft a campaign launch and prepare an approved apply plan through capability-gated adapters with rollback and guardrails. Defaults to --draft."
+    },
+    "plugins/paid-ads/skills/ads-linkedin": {
+      "name": "ads-linkedin",
+      "description": "Audit LinkedIn Ads Insight Tag, Lead Gen Forms, ABM campaigns, Thought Leader Ads, professional audiences, bidding, and B2B policy. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-math": {
+      "name": "ads-math",
+      "description": "Calculate paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets, contribution margin, LTV:CAC, and budget forecast models via claude-ads-core."
+    },
+    "plugins/paid-ads/skills/ads-meta": {
+      "name": "ads-meta",
+      "description": "Audit Meta Ads (Facebook and Instagram), Pixel, Events Manager, Advantage+, creative diversity, audiences, placements, and cold-start accounts. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-microsoft": {
+      "name": "ads-microsoft",
+      "description": "Audit Microsoft Advertising (Bing Ads) UET, search and audience campaigns, Google Ads imports, syndication, Copilot inventory, and immutable settings. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-monitor": {
+      "name": "ads-monitor",
+      "description": "Monitor weekly pacing, delivery, post-launch performance, creative fatigue, tracking health, policy status, and anomalies across paid-ad snapshots. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-optimize": {
+      "name": "ads-optimize",
+      "description": "Optimize campaign bids and budget with a reversible draft change, counter-hypothesis, and rollback. Campaign optimization defaults to --draft; refuses deletion."
+    },
+    "plugins/paid-ads/skills/ads-photoshoot": {
+      "name": "ads-photoshoot",
+      "description": "Generate rights-cleared product photography variants from an authorized product image. Triggers on: product photo, product photography, photoshoot, enhance product image, studio shot, lifestyle shot."
+    },
+    "plugins/paid-ads/skills/ads-pinterest": {
+      "name": "ads-pinterest",
+      "description": "Audit Pinterest Ads promoted Pins, catalog sales, shopping ads, Pinterest Tag, Performance+, and visual creative. Read-only platform audit."
+    },
+    "plugins/paid-ads/skills/ads-plan": {
+      "name": "ads-plan",
+      "description": "Build paid-advertising strategy, media plan, channel architecture, budget cadence, and a prioritized test roadmap. Plans what to test; ads-test owns single-test design, power, and readout."
+    },
+    "plugins/paid-ads/skills/ads-reddit": {
+      "name": "ads-reddit",
+      "description": "Audit Reddit Ads community targeting, conversation ads, Reddit Pixel, dynamic product ads, catalog readiness, and brand safety. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-report": {
+      "name": "ads-report",
+      "description": "Render a client Markdown, HTML, or PDF report from a validated Claude Ads JSON audit bundle with calibrated Observed, Diagnosed, Assumed, and Unverified labels."
+    },
+    "plugins/paid-ads/skills/ads-research": {
+      "name": "ads-research",
+      "description": "Refresh stale paid-ads API, policy, benchmark, and GitHub research sources, handling expired refresh_due dates and reverify-or-demote checks cleanly."
+    },
+    "plugins/paid-ads/skills/ads-server-side-tracking": {
+      "name": "ads-server-side-tracking",
+      "description": "Audit server-side tracking, sGTM, Meta CAPI, TikTok Events API, browser/server deduplication, event_id, consent, and hashing. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-setup": {
+      "name": "ads-setup",
+      "description": "Onboard a new paid-media client and set up KPI, data-source, privacy, credential-reference, and account guardrails. Handles safe installation and refuses secret storage."
+    },
+    "plugins/paid-ads/skills/ads-snapchat": {
+      "name": "ads-snapchat",
+      "description": "Audit Snapchat Ads Snap Pixel, AR Lens ads, app-install campaigns, catalog formats, mobile creative, and brand safety. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-test": {
+      "name": "ads-test",
+      "description": "Design one paid-ad A/B test or experiment and read it out: preregistered hypothesis, power, sample size, duration, randomization, and stopping rules without peeking."
+    },
+    "plugins/paid-ads/skills/ads-tiktok": {
+      "name": "ads-tiktok",
+      "description": "Audit TikTok Ads Pixel, Smart+, TikTok Shop, GMV Max, Spark Ads, mobile creative, and attribution. Read-only; use ads-server-side-tracking for server events."
+    },
+    "plugins/paid-ads/skills/ads-validate": {
+      "name": "ads-validate",
+      "description": "Validate the Claude Ads run bundle, schemas, maturity, capabilities, ownership-manifest uninstall, and release readiness via ads validate, ads status, and ads next."
+    },
+    "plugins/paid-ads/skills/ads-x": {
+      "name": "ads-x",
+      "description": "Audit X Ads (Twitter Ads) promoted posts, conversation targeting, X Pixel, keyword targeting, brand safety, and reporting. Read-only."
+    },
+    "plugins/paid-ads/skills/ads-youtube": {
+      "name": "ads-youtube",
+      "description": "Audit YouTube Ads Shorts, skippable in-stream, pre-roll, bumper, CTV campaigns, video creative, brand safety, and measurement. Read-only; use ads-google for Search."
+    }
+  }
+}

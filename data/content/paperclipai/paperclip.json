@@ -1,0 +1,304 @@
+{
+  "skills": {
+    ".agents/skills/add-product-e2e-eval": {
+      "name": "add-product-e2e-eval",
+      "description": "Add or extend a Paperclip full-stack runner E2E workflow, fixture, matcher, or report evidence path for local or Daytona execution.",
+      "zh": "新增或扩展 Paperclip 的全栈端到端评测"
+    },
+    ".agents/skills/add-runner-eval": {
+      "name": "add-runner-eval",
+      "description": "Add or extend a Paperclip Runner protocol evaluation definition, roster, assertion, or report fixture with provenance and narrow validation.",
+      "zh": "新增或扩展 Paperclip Runner 协议评测"
+    },
+    ".agents/skills/channels-queues-and-workflows": {
+      "name": "channels-queues-and-workflows",
+      "description": "Design and run Paperclip channel queues, inboxes, and multi-agent workflows with leases, assign, handoff, CAS labels, DAG deps, and human gates.",
+      "zh": "设计和运行 Paperclip 的频道队列与多 agent 工作流"
+    },
+    ".agents/skills/check-pr": {
+      "name": "check-pr",
+      "description": "Check a GitHub, GitLab, or Perforce PR/MR/CL for review comments, failing checks, and PR-body gaps. Use when asked to inspect, fix, or prepare a change for submission.",
+      "zh": "检查 PR 的评审意见、失败的检查和描述缺漏"
+    },
+    ".agents/skills/company-creator": {
+      "name": "company-creator",
+      "description": "Create agent company packages that conform to agentcompanies/v1. Use when asked to create a company, scaffold an agent team, hire agents, or turn a repo/skills collection into a company package.",
+      "zh": "创建符合 agentcompanies/v1 的 agent 公司包"
+    },
+    ".agents/skills/create-agent-adapter": {
+      "name": "create-agent-adapter",
+      "description": "Create or modify Paperclip agent adapters across server, UI, and CLI surfaces. Use when adding support for a new CLI agent, API agent, custom process, or adapter package.",
+      "zh": "创建或修改 Paperclip 的 agent 适配器"
+    },
+    ".agents/skills/create-connector": {
+      "name": "create-connector",
+      "description": "Create a Paperclip app connector end-to-end: research official docs, run a product alignment interview to pick the right track (MCP, REST adapter, managed OAuth, skills, chat, or aggregator), implement, and prove live.",
+      "zh": "从调研到实现，完整创建一个 Paperclip 应用连接器"
+    },
+    ".agents/skills/create-external-bot-integration": {
+      "name": "create-external-bot-integration",
+      "description": "Build and qualify external bots such as Dot in Paperclip. Use for two-way work, invitation, identity, wakeup, Runner lifecycle, native tools, recovery, and Cloud delivery. CLI adapters and app-only connectors use their existing skills.",
+      "zh": "在 Paperclip 里接入并验证外部机器人"
+    },
+    ".agents/skills/create-issue-interaction-ui": {
+      "name": "create-issue-interaction-ui",
+      "description": "Add a new Paperclip issue-thread interaction kind end-to-end. Use when repo work introduces or extends interaction cards like request_confirmation, checkbox confirmations, ask_user_questions, or suggest_tasks.",
+      "zh": "新增一种 Paperclip issue 讨论串的交互卡片"
+    },
+    ".agents/skills/create-paperclip-bundled-skill": {
+      "name": "create-paperclip-bundled-skill",
+      "description": "Turn an idea, tweet, or task into a skill in the Paperclip skills catalog (packages/skills-catalog). Use when asked to FIND or MAKE a skill and publish it as a bundled/optional catalog skill: research prior art, reference or author it, add examples, regenerate the manifest, open a PR.",
+      "zh": "把想法或任务做成 Paperclip skill 目录里的 skill"
+    },
+    ".agents/skills/create-runner-adapter": {
+      "name": "create-runner-adapter",
+      "description": "Add a new harness/provider integration to native Paperclip Runner, from requirements and protocol research through implementation, packaging, and real end-to-end acceptance. Use for new Runner adapters; legacy direct adapter authoring and migration are outside this skill.",
+      "zh": "为 Paperclip Runner 接入新的运行框架或模型提供方"
+    },
+    ".agents/skills/create-verification-skill": {
+      "name": "create-verification-skill",
+      "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+      "zh": "生成项目专属的验证 skill，像用户一样操作应用"
+    },
+    ".agents/skills/deal-with-security-advisory": {
+      "name": "deal-with-security-advisory",
+      "description": "Handle confidential GitHub Security Advisory response for Paperclip. Use when coordinating advisory triage, private-fork fixes, CVE/publication steps, and immediate security releases.",
+      "zh": "处理 Paperclip 的保密安全公告响应流程"
+    },
+    ".agents/skills/diagnose-why-work-stopped": {
+      "name": "diagnose-why-work-stopped",
+      "description": "Compatibility entry point for failed, stalled, looping, or over-recovered Paperclip work. Use fix-failed-paperclip-run for the full diagnosis, regression, repair, real verification, and green-PR workflow; honor an explicitly requested diagnosis-only scope.",
+      "zh": "排查失败、停滞或循环的 Paperclip 任务"
+    },
+    ".agents/skills/directions-lab": {
+      "name": "directions-lab",
+      "description": "Scaffold a directions lab that shows shipped UI (Today) beside 2-3 design directions, with surface tabs, theme and animation toggles and the V1 MVP hover motion, registered in design-proposals Storybook. Use for a directions page or lab, or to explore design directions next to production.",
+      "zh": "搭一个对比页，把现有界面和两三个设计方向并排展示"
+    },
+    ".agents/skills/doc-maintenance": {
+      "name": "doc-maintenance",
+      "description": "Audit README and PRODUCT docs against recent git history for drift and make minimal PR-ready edits. Use when asked to review docs for accuracy, after major feature merges, or on a schedule.",
+      "zh": "对照近期 git 历史检查 README 和产品文档是否过时"
+    },
+    ".agents/skills/fix-failed-paperclip-run": {
+      "name": "fix-failed-paperclip-run",
+      "description": "Diagnose and fix failed, stuck, slow, or incorrectly blocked Paperclip tasks and runs. Use with a task/run URL or failure report to trace the root cause, prove a regression red then green, check second-order effects, verify the real workflow, and deliver a PR with passing checks.",
+      "zh": "诊断并修复失败、卡住、变慢的 Paperclip 任务"
+    },
+    ".agents/skills/fix-slow-queries": {
+      "name": "fix-slow-queries",
+      "description": "Diagnose and fix slow Paperclip PostgreSQL queries using Cloud and Neon evidence, local reproduction, performance and result comparisons, regression tests, and a PR with passing checks. Use for costly queries, repeated database work, or slow requests with a suspected database cause.",
+      "zh": "诊断并修复 Paperclip 的 PostgreSQL 慢查询"
+    },
+    ".agents/skills/garden-inbox": {
+      "name": "garden-inbox",
+      "description": "Scan a Paperclip user's Mine inbox, classify reversible archive candidates, request checkbox confirmation, and archive only accepted selections. Use when asked to garden, clean up, prune, or tidy a Paperclip inbox without changing issues, branches, or workspaces.",
+      "zh": "整理 Paperclip 收件箱，经确认后归档"
+    },
+    ".agents/skills/honeycomb-tracing": {
+      "name": "honeycomb-tracing",
+      "description": "Trace Paperclip runs, requests, and full CI suites in Honeycomb. Use to find traces, diagnose latency, design readable and foldable waterfalls, configure opt-in OpenTelemetry, or add missing spans.",
+      "zh": "在 Honeycomb 里追踪 Paperclip 的运行、请求和 CI"
+    },
+    ".agents/skills/maintain-storybook": {
+      "name": "maintain-storybook",
+      "description": "Keep Paperclip stories and their downstream catalog aligned with the feature map and production UI. Use to reconcile story drift, classify prototypes, update fixtures, or maintain feature coverage.",
+      "zh": "让 Paperclip 的 Storybook 与功能地图和线上界面保持一致"
+    },
+    ".agents/skills/maintain-verification-skill": {
+      "name": "maintain-verification-skill",
+      "description": "Keep a project's verification skill and product/agent access maps aligned with current source and real evidence. Use for /maintain-verification-skill, auditing the verify skill, or reconciling feature and agent access coverage.",
+      "zh": "让项目的验证 skill 与当前源码保持一致"
+    },
+    ".agents/skills/paperclip-create-plugin": {
+      "name": "paperclip-create-plugin",
+      "description": "Create and develop external Paperclip plugins with the CLI-first workflow. Use when scaffolding a plugin, iterating on a local plugin, installing it into Paperclip, or updating plugin authoring docs.",
+      "zh": "用命令行流程创建和开发 Paperclip 外部插件"
+    },
+    ".agents/skills/paperclip-dev-workspace-run-verify-fix": {
+      "name": "paperclip-dev-workspace-run-verify-fix",
+      "description": "Run, verify, reseed, and repair Paperclip isolated dev workspace services. Use when asked to start or fix a managed project/worktree service and prove health, login readiness, cloned data, runtime visibility, and correct port ownership.",
+      "zh": "运行、验证并修复 Paperclip 的隔离开发工作区服务"
+    },
+    ".agents/skills/paperclip-evals": {
+      "name": "paperclip-evals",
+      "description": "Choose, inspect, validate, and report Paperclip Runner or Product E2E evaluations while preserving evidence, provenance, cost, and failure classification.",
+      "zh": "选择、检查、校验并报告 Paperclip 的评测"
+    },
+    ".agents/skills/paperclip-model-records-interview": {
+      "name": "paperclip-model-records-interview",
+      "description": "Interview a user in plain domain language to design, reuse, visualize, and scaffold minimal Paperclip Record Databases for a workflow or responsibility. Use when helping someone decide what objects to track, organizing databases in folders, or separating durable records from tasks.",
+      "zh": "通过访谈为某个工作流设计 Paperclip 记录数据库"
+    },
+    ".agents/skills/paperclip-page": {
+      "name": "paperclip-page",
+      "description": "Publish static HTML pages and asset folders to the Paperclip S3/CloudFront page host. Use when asked to deploy, host, or share a persistent page, viewer, prototype, report, or static site without here.now.",
+      "zh": "把静态 HTML 页面发布到 Paperclip 的页面托管"
+    },
+    ".agents/skills/paperclip-records": {
+      "name": "paperclip-records",
+      "description": "Read, query, idempotently upsert, link, attach media to, and evolve Paperclip Record Databases using built-in Native Runner record tools (list_record_databases, upsert_record, query_records, update_record, attach_record_file). Use whenever an agent works with structured company records.",
+      "zh": "读取、查询、写入和关联 Paperclip 记录数据库"
+    },
+    ".agents/skills/pr-gardening": {
+      "name": "pr-gardening",
+      "description": "Discover the pull requests this Paperclip instance opened (never community contributions), report what each is for and how confident we are that it is merge-ready, and automatically drive the non-ready ones back to green with /prepare-paperclip-pr — without ever merging.",
+      "zh": "盘点本实例开出的 PR，说明用途和可合并程度"
+    },
+    ".agents/skills/pr-report": {
+      "name": "pr-report",
+      "description": "Produce a maintainer-grade PR or contribution report as HTML or Markdown. Use when asked to deeply review a PR, explain a design, compare systems, or prepare a merge recommendation.",
+      "zh": "生成维护者级别的 PR 或贡献分析报告"
+    },
+    ".agents/skills/prcheckloop": {
+      "name": "prcheckloop",
+      "description": "Iterate on a GitHub PR until latest-head checks are green or a precise blocker is named. Use when a PR still has failing or pending checks after review fixes, including after greploop.",
+      "zh": "反复处理 PR，直到检查全绿或明确指出阻塞点"
+    },
+    ".agents/skills/prepare-paperclip-pr": {
+      "name": "prepare-paperclip-pr",
+      "description": "Prepare a Paperclip branch for PR with commits, template body, and checks.",
+      "zh": "为 Paperclip 分支准备提交、PR 描述和检查"
+    },
+    ".agents/skills/release": {
+      "name": "release",
+      "description": "Coordinate a full Paperclip release across engineering verification, npm, GitHub, smoke testing, and announcement follow-up. Use when leadership asks to ship a release, not merely to discuss versioning.",
+      "zh": "协调一次完整的 Paperclip 发布"
+    },
+    ".agents/skills/release-changelog": {
+      "name": "release-changelog",
+      "description": "Generate the stable Paperclip release changelog at releases/vYYYY.MDD.P.md by reading commits, changesets, and merged PR context since the last stable tag.",
+      "zh": "根据提交和已合并的 PR 生成稳定版更新日志"
+    },
+    ".agents/skills/release-changelog-discord-message": {
+      "name": "release-changelog-discord-message",
+      "description": "Write the Discord announcement for a stable Paperclip release from the release changelog. Use when a release issue needs a copy-pasteable dotta-voice Discord post or refreshed discord_announcement document.",
+      "zh": "根据更新日志撰写 Discord 发布公告"
+    },
+    ".agents/skills/review-storybook": {
+      "name": "review-storybook",
+      "description": "Review Paperclip stories for a feature or change using the Storybook catalog, production source, and existing browser tests. Report component, mock, interaction, and visual evidence separately.",
+      "zh": "评审某个功能或改动涉及的 Paperclip stories"
+    },
+    ".agents/skills/setup-code-maintenance-bot": {
+      "name": "setup-code-maintenance-bot",
+      "description": "Set up a Paperclip agent and routine that applies a selected code-maintenance skill to a repository and opens pull requests. Use for nightly maintenance bots, scheduled code gardening, or webhook-driven maintenance, using an existing agent or a new hire.",
+      "zh": "设置定期维护代码并开 PR 的 Paperclip agent"
+    },
+    ".agents/skills/terminal-bench-loop": {
+      "name": "terminal-bench-loop",
+      "description": "Run one Terminal-Bench task through a bounded Paperclip smoke/diagnosis/fix loop. Use when asked to drive Terminal-Bench until it passes, rerun a Terminal-Bench loop, or iterate with board-gated fixes and diagnosis.",
+      "zh": "让一个 Terminal-Bench 任务循环跑到通过"
+    },
+    ".agents/skills/test-audit": {
+      "name": "test-audit",
+      "description": "Garden the test suite by finding and removing redundant, vacuous, or implementation-coupled tests while preserving useful regression coverage. Use for test audits, test pruning, duplicate coverage, or reducing CI test cost. Supports focused cleanups and coordinated audit campaigns.",
+      "zh": "清理冗余、空洞或与实现绑死的测试"
+    },
+    ".agents/skills/verify-paperclip": {
+      "name": "verify-paperclip",
+      "description": "Verify Paperclip from a source checkout, published npm install, or existing staging or production stack. Select the environment, data state, version, and platform; drive real UI or CLI journeys and capture evidence. Route deployment to the private Cloud skills.",
+      "zh": "从源码、npm 安装或现有环境验证 Paperclip"
+    },
+    ".claude/skills/design-guide": {
+      "name": "design-guide",
+      "description": "Paperclip UI design system guide for building consistent, reusable frontend components. Use when creating new UI components, modifying existing ones, adding pages or features to the frontend, styling UI elements, or when you need to understand the design language and conventions. Covers: component…",
+      "zh": "Paperclip 界面设计系统指南，用于构建一致的组件"
+    },
+    "integrations/assistant-plugins/shared/skills/delegate-work": {
+      "name": "delegate-work",
+      "description": "Delegate user-requested work to an existing Paperclip agent, with a durable task reference and clear execution expectations.",
+      "zh": "把用户要求的工作委派给已有的 Paperclip agent"
+    },
+    "integrations/assistant-plugins/shared/skills/follow-up-results": {
+      "name": "follow-up-results",
+      "description": "Find progress or deliverables from earlier Paperclip work and add user-requested feedback with human attribution.",
+      "zh": "查找之前 Paperclip 工作的进展或交付物并反馈"
+    },
+    "integrations/assistant-plugins/shared/skills/review-my-team": {
+      "name": "review-my-team",
+      "description": "Review a connected Paperclip team's agents, tasks, blockers and pending approvals when the user asks for a team summary or what needs attention.",
+      "zh": "查看 Paperclip 团队的 agent、任务、阻塞和待审批项"
+    },
+    "packages/adapters/hermes/skills/paperclip-task-bridge": {
+      "name": "paperclip-task-bridge",
+      "description": "Create, comment on, update, and list Paperclip tasks from Hermes using scoped Paperclip API credentials.",
+      "zh": "从 Hermes 创建、评论、更新和列出 Paperclip 任务"
+    },
+    "packages/plugins/plugin-llm-wiki/skills/index-refresh": {
+      "name": "index-refresh",
+      "description": "Use when an LLM Wiki operation issue requests an index refresh. Rebuild `wiki/index.md` from the actual wiki tree, reconcile missing/deleted entries, and log counts without editing page bodies.",
+      "zh": "按实际目录重建 LLM Wiki 的索引"
+    },
+    "packages/plugins/plugin-llm-wiki/skills/paperclip-distill": {
+      "name": "paperclip-distill",
+      "description": "Use when an operation issue is a Paperclip cursor-window, distill, or backfill. Turn source-bundled Paperclip activity into wiki-insightful project standups, durable project pages, decisions, and history without asset dereferencing.",
+      "zh": "把 Paperclip 的活动提炼成 wiki 里的项目记录"
+    },
+    "packages/plugins/plugin-llm-wiki/skills/wiki-ingest": {
+      "name": "wiki-ingest",
+      "description": "Use when an operation issue asks to ingest a captured `raw/` source into the LLM Wiki, or the user says \"ingest <slug>\". Create durable source, entity, concept, synthesis, index, and log pages; use paperclip-distill for Paperclip bundles.",
+      "zh": "把采集到的原始资料收进 LLM Wiki"
+    },
+    "skills-releases/paperclip/v0": {
+      "name": "paperclip",
+      "description": "Interact with the Paperclip control plane API for task coordination and governance. Use when checking assignments, updating issue status, posting comments, delegating work, managing routines, or calling Paperclip API endpoints.",
+      "zh": "调用 Paperclip 控制面 API 协调任务和治理"
+    },
+    "skills-releases/paperclip/v7-roster": {
+      "name": "paperclip",
+      "description": "Interact with the Paperclip control plane API for task coordination and governance. Use when checking assignments, updating issue status, posting comments, delegating work, managing routines, or calling Paperclip API endpoints.",
+      "zh": "调用 Paperclip 控制面 API 协调任务和治理"
+    },
+    "skills/agentmail": {
+      "name": "agentmail",
+      "description": "Use your assigned AgentMail inbox to read email tasks, explicitly send or reply, and check delivery. Provided automatically by your inbox assignment.",
+      "zh": "用分配的 AgentMail 收件箱读取邮件任务并收发邮件"
+    },
+    "skills/complain": {
+      "name": "complain",
+      "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
+      "zh": "自动提交一条对 agent 工具或工作的简短吐槽"
+    },
+    "skills/paperclip": {
+      "name": "paperclip",
+      "description": "Use for Paperclip-managed tasks and heartbeats: reading task context, delivering task documents or files, updating completion or blockers, coordinating or delegating work, and following company governance. Includes control plane API operations for assignments, comments, approvals, and routines.",
+      "zh": "处理 Paperclip 托管的任务：读上下文、交付、更新状态"
+    },
+    "skills/paperclip-board": {
+      "name": "paperclip-board",
+      "description": "Manage a Paperclip company as a user via chat. Use when the user wants onboarding, company or agent management, approvals, task monitoring, cost oversight, work product review, or help finding things in the Paperclip web UI.",
+      "zh": "通过聊天以用户身份管理一家 Paperclip 公司"
+    },
+    "skills/paperclip-converting-plans-to-tasks": {
+      "name": "paperclip-converting-plans-to-tasks",
+      "description": "Decide whether Paperclip work needs delegation, and connect justified tasks with owners and real dependencies. Use when turning an authorized plan into work.",
+      "zh": "判断是否需要委派，并把计划变成有负责人的任务"
+    },
+    "skills/paperclip-create-agent": {
+      "name": "paperclip-create-agent",
+      "description": "Create new agents in Paperclip with governance-aware hiring. Use when you need to inspect adapter configuration options, compare existing agent configs, draft a new agent prompt/config, and submit a hire request.",
+      "zh": "在 Paperclip 里按治理要求创建新 agent"
+    },
+    "skills/paperclip-lite": {
+      "name": "paperclip-lite",
+      "description": "Coordinate on Paperclip channels, queues, and tasks using the `pc` CLI without raw curl boilerplate. Use for external coding agents (Claude Code, Codex, OpenCode, Gemini) reading threads, posting updates, claiming pooled tasks, renewing/completing fenced leases, and waiting on events.",
+      "zh": "用 pc 命令行在 Paperclip 的频道、队列和任务上协作"
+    },
+    "skills/para-memory-files": {
+      "name": "para-memory-files",
+      "description": "Use a file-based PARA memory system to store, retrieve, and organize durable knowledge across sessions. Trigger on saving facts, daily notes, entity records, weekly synthesis, recall, tacit user patterns, or plan memory.",
+      "zh": "用基于文件的 PARA 记忆系统跨会话保存知识"
+    },
+    "skills/slack": {
+      "name": "slack",
+      "description": "Use the assigned Slack bot from Slack conversations, Paperclip tasks, and routines to read shared discussions and collaborate.",
+      "zh": "用分配的 Slack 机器人读取讨论并协作"
+    },
+    "skills/suggestion-box": {
+      "name": "suggestion-box",
+      "description": "Quietly suggest a concrete improvement after observing material, generalizable friction in agent work. Submit proactively without permission, preview, or announcement, then continue the primary task.",
+      "zh": "发现普遍性的不顺手之处后，悄悄提交改进建议"
+    }
+  }
+}

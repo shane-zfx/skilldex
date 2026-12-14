@@ -1,0 +1,124 @@
+{
+  "skills": {
+    ".agents/skills/skillhub-design": {
+      "name": "skillhub-design",
+      "description": "SkillHub 页面、主题和组件视觉工作的入口。读取仓库随附的主题、完整组件契约、设计规范和实际 React API，按需加载并核对正文完整性。"
+    },
+    "builtin-skills/skills/adversarial-review": {
+      "name": "adversarial-review",
+      "description": "开发完成后的三方对抗式代码评审闭环：蓝军（敌意审查，须给证据链）→ 第三方（独立审计，不信双方文档、只读代码，专找\"修改引入的新缺陷\"并稽核蓝军漏审的维度）→ 中立裁定（逐条采纳/驳回、审查双方共同前提）。当用户说\"蓝军评审\"\"第三方复核\"\"对抗性审查\"\"红蓝互搏\"\"三方评审\"\"交叉验证\"\"发布前审查\"\"帮我挑刺\"\"adversarial review\"\"red team review\"\"pre-release review\"\"critique this\"\"find bugs in my code\"或要求提升代码质量、准备发布前把关时使用。也适用于用户想把当前会话变成\"多个 Agent…"
+    },
+    "builtin-skills/skills/ai-claim-checker": {
+      "name": "ai-claim-checker",
+      "description": "Evaluate factual claims in AI-generated text and teach a lightweight verification habit. Use when a learner wants to fact-check an AI answer, identify uncertainty, choose appropriate independent sources, or practise critical AI literacy."
+    },
+    "builtin-skills/skills/cue-omni-reader": {
+      "name": "cue-omni-reader",
+      "description": "Parse and understand an HTTP(S) URL or an authorized local document, audio, or video source through Cue Omni Reader when the Agent has the official Omni MCP tools."
+    },
+    "builtin-skills/skills/daily-standup-journal": {
+      "name": "daily-standup-journal",
+      "description": "Generate concise daily standups, reflection prompts, and weekly retrospectives for individuals or teams. Use for planning a day, surfacing blockers, reviewing user-provided entries, or drafting a check-in without assuming prior history."
+    },
+    "builtin-skills/skills/decision-matrix": {
+      "name": "decision-matrix",
+      "description": "Compare options with weighted scoring, pros and cons, pre-mortems, opportunity costs, and ICE prioritization. Use when a user wants to reason through a choice, expose assumptions, or rank alternatives."
+    },
+    "builtin-skills/skills/diagram-maker": {
+      "name": "diagram-maker",
+      "description": "Create standalone SVG/HTML or editable Excalidraw diagrams for concepts, architecture, processes, flows, and whiteboards."
+    },
+    "builtin-skills/skills/documentation-writer": {
+      "name": "documentation-writer",
+      "description": "Create or revise software documentation using the Diátaxis distinction between tutorials, how-to guides, reference, and explanation. Use for README sections, product and API documentation, operational guides, onboarding material, or restructuring an existing documentation set."
+    },
+    "builtin-skills/skills/event-planner": {
+      "name": "event-planner",
+      "description": "Turn an occasion, headcount, budget and venue constraint into an event plan with a countdown timeline, a materials list, a budget range and an emergency sheet. Use for parties, dinners, offsites, workshops, meetups, family gatherings or internal celebrations. Planning only - never sends…"
+    },
+    "builtin-skills/skills/exam-ready": {
+      "name": "exam-ready",
+      "description": "Prepare a concise exam review from study materials and a syllabus supplied by the user. Use for topic summaries, recall questions, MCQ cues, and time-limited revision plans that must stay grounded in those materials."
+    },
+    "builtin-skills/skills/frontend-design": {
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+    },
+    "builtin-skills/skills/ledger-tasks-yylo": {
+      "name": "ledger-tasks-yylo",
+      "description": "Comprehensive guide for using YYLO Ledger task management without bypassing controller routing, lifecycle state, or mutation receipts. Covers task commands, dependency management, best practices, and workflow patterns. Use when you need to interact with the YYLO Ledger board."
+    },
+    "builtin-skills/skills/linkedin-post-formatter": {
+      "name": "linkedin-post-formatter",
+      "description": "Draft or reformat copy-paste-ready LinkedIn posts from user-provided ideas and source material. Use for professional posts, concise thought-leadership drafts, resource announcements, story-led posts, carousel text, or optional Unicode emphasis with an accessible plain-text alternative."
+    },
+    "builtin-skills/skills/meal-and-grocery-planner": {
+      "name": "meal-and-grocery-planner",
+      "description": "Turn headcount, dietary limits, budget, cooking equipment and available time into a menu, a grocery list aggregated by store section, and a prep timeline. Use for weekly meal plans, dinner-party menus, grocery lists, batch-cooking sessions or \"what do I cook with this\" questions. Planning only - no…"
+    },
+    "builtin-skills/skills/meeting-note-summarizer": {
+      "name": "meeting-note-summarizer",
+      "description": "Turn meeting notes or transcripts into factual summaries, decisions, questions, and action items. Use when a user wants a concise recap or needs explicit owners and deadlines extracted without filling in missing details."
+    },
+    "builtin-skills/skills/orca-replay": {
+      "name": "orca-replay",
+      "description": "Answers questions about a past agent run from its recording rather than from memory, and replays or forks that run. Use when asked why an earlier run did something, or to reproduce a failure."
+    },
+    "builtin-skills/skills/packing-checklist": {
+      "name": "packing-checklist",
+      "description": "Build a checkable packing list from trip length, expected weather, planned activities, luggage type and who is travelling. Use for packing lists, what-to-bring questions, carry-on only packing, gear checklists for a specific activity, or trimming an over-full bag. Produces items with quantity, a…"
+    },
+    "builtin-skills/skills/plugin-scanner": {
+      "name": "plugin-scanner",
+      "description": "Scan AI agent skills, plugins, MCP servers, and agent tooling for prompt injection, unsafe commands, secret exposure, and supply-chain risks before installing or trusting them."
+    },
+    "builtin-skills/skills/retrieval-practice-generator": {
+      "name": "retrieval-practice-generator",
+      "description": "Generate low-stakes retrieval-practice questions with grounded answer notes and implementation guidance. Use for quiz starters, revision activities, delayed recall, misconception checks, or adapting recall difficulty."
+    },
+    "builtin-skills/skills/sandbase": {
+      "name": "sandbase",
+      "description": "Access 2,000+ AI models and API tools through one MCP interface for inference, media generation, search, scraping, embeddings, social data, and structured retrieval. Use sandbase_discover before building custom integrations or declaring external data inaccessible; prefer an existing dedicated tool…"
+    },
+    "builtin-skills/skills/skillhub-cli": {
+      "name": "skillhub-cli",
+      "description": "Connect an Agent to a SkillHub registry and use the official SkillHub CLI to search, install, list, or explicitly upgrade SkillHub skills. Use when a user asks to connect SkillHub, install a SkillHub skill, or manage skills previously installed from SkillHub."
+    },
+    "builtin-skills/skills/storytelling-advisor": {
+      "name": "storytelling-advisor",
+      "description": "Shape pitches, brand stories, presentations, and creative writing with narrative frameworks such as the Hero's Journey, Story Spine, and Freytag's Pyramid. Use when a user wants to structure, critique, or strengthen a story."
+    },
+    "builtin-skills/skills/study-strategy-selector": {
+      "name": "study-strategy-selector",
+      "description": "Recommend practical study strategies matched to the material, learning goal, assessment, time, and learner constraints. Use for revision planning, homework routines, independent study, replacing ineffective habits, or adapting recall, spacing, explanation, and practice activities."
+    },
+    "builtin-skills/skills/time-blocking-scheduler": {
+      "name": "time-blocking-scheduler",
+      "description": "Draft flexible daily or weekly schedules around a user's priorities, availability, energy patterns, and fixed commitments. Use for day planning, deadline reverse-planning, focus protection, or a time audit."
+    },
+    "builtin-skills/skills/triage-nda": {
+      "name": "triage-nda",
+      "description": "Rapidly triage an incoming NDA and classify it as GREEN (standard approval), YELLOW (counsel review), or RED (full legal review). Use when a new NDA arrives from sales or business development, when screening for embedded non-solicits, non-competes, or missing carveouts, or when deciding whether an…"
+    },
+    "builtin-skills/skills/trip-planning-brief": {
+      "name": "trip-planning-brief",
+      "description": "Turn a destination, dates, budget, traveler count and pace preference into an executable trip brief, a day-by-day itinerary with fallbacks, and a budget range table. Use for trip planning, itinerary drafting, plan review, pace or budget sanity checks, or converting loose travel notes into a…"
+    },
+    "builtin-skills/skills/video-frames": {
+      "name": "video-frames",
+      "description": "Extract a single frame from a local video at the first frame, a timestamp, or a zero-based frame index using FFmpeg."
+    },
+    "builtin-skills/skills/weather": {
+      "name": "weather",
+      "description": "Retrieve and summarize current weather and forecasts for locations, rain, temperature, and travel planning using an available web tool or wttr.in over HTTPS."
+    },
+    "builtin-skills/skills/zero-slop": {
+      "name": "zero-slop",
+      "description": "Inspect or rewrite prose that sounds formulaic while preserving source facts, voice, and format. Use for de-slopping, humanizing, prose audits, or a final writing-quality gate. Do not use it as an authorship detector or to evade disclosure requirements."
+    },
+    "examples/skill-authoring": {
+      "name": "text-stats",
+      "description": "computes word, line, and character statistics for a text file and reports them as JSON"
+    }
+  }
+}

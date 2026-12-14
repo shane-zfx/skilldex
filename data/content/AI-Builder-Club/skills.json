@@ -1,0 +1,48 @@
+{
+  "skills": {
+    "skills/agent-context-audit": {
+      "name": "agent-context-audit",
+      "description": "Audit a repo's agent context — CLAUDE.md files, codebase docs, skills, and tool/MCP designs — against Anthropic's Claude 5 context-engineering guidance (\"unhobbling\": Anthropic cut ~80% of Claude Code's system prompt with no eval loss). Finds overconstraint, conflicting instructions, redundancy,…"
+    },
+    "skills/crabbox-setup": {
+      "name": "crabbox-setup",
+      "description": "Scaffold an isolated CLOUD dev box per agent (via crabbox + Daytona) for any codebase — the parallel-safe counterpart to dev-local-setup. Each agent gets its own full stack (own DB + dev server) and an in-box browser for e2e, so concurrent loops never collide on ports/state. Sets up the snapshot…"
+    },
+    "skills/dev-local-setup": {
+      "name": "dev-local-setup",
+      "description": "Scaffold a one-command `dev-local` launcher for ANY codebase. Investigates the repo to find its services, ports, and infra dependencies, then generates a single `scripts/dev-local.sh` (up/down/status/logs/restart) that runs every dev server in one tmux session, plus a short skill doc describing it.…"
+    },
+    "skills/e2e-setup": {
+      "name": "e2e-setup",
+      "description": "Set up an end-to-end test suite in any repo, following practices that make e2e a reliable per-PR gate: real flows over bypass, layered assertions, a reusable auth/session helper, video+trace evidence, and a compounding suite. Use when a repo has no e2e (or weak e2e) and you want system-level tests…"
+    },
+    "skills/karaoke-captions": {
+      "name": "karaoke-captions",
+      "description": "Generate TikTok/Shorts-style karaoke captions using MLX Whisper, ASS subtitles, and FFmpeg libass. Use when burning word-level highlight captions into a video, matching caption style from a screenshot, rendering ASS karaoke subtitles, or when the user runs /karaoke-captions."
+    },
+    "skills/new-loop": {
+      "name": "new-loop",
+      "description": "Spin up a new loop (domain) in a file-based knowledge base — bootstrap the substrate if it's missing, gather the loop's charter, scaffold domains/<loop>/README.md, then do ONE real test run and record it in the loop's Timeline and LOG.md. Use when the user says \"set up a new loop\", \"create a…"
+    },
+    "skills/open-agent-teams": {
+      "name": "open-agent-teams",
+      "description": "Delegate tasks to ANY CLI agent (claude, codex, aider, ...) running in a detached tmux session, with a race-safe done-signal protocol and multi-turn iteration. Use when delegating work to a non-Claude CLI agent, when the user says \"tmux delegate\", \"run agent in tmux\", \"delegate to codex/aider\", or…"
+    },
+    "skills/seo-growth": {
+      "name": "seo-growth",
+      "description": "Use when deciding WHERE to point SEO effort, not how to write a page. Triggers: a new site or brand with no rankings and no authority (\"cold start\", \"starting from zero\", \"nobody knows us\"), deciding what to double down on, a page or cluster that ranks but earns nothing, hunting emerging or…"
+    },
+    "skills/setup-codebase-harness": {
+      "name": "setup-codebase-harness",
+      "description": "Master skill — set up the full agent harness for any repo so an agent can work it reliably: legible (map-not-manual docs + custom lints), executable (one-command dev stack), verifiable (e2e gate + a verify-before-ship loop), plus commit hygiene and entropy control. Use when onboarding a…"
+    },
+    "skills/verifier-setup": {
+      "name": "verifier-setup",
+      "description": "Set a repo up to prove engineering-task work actually works before it ships. Investigates the repo, ensures a one-command dev stack (`dev-local`) exists, asks whether verification runs locally or in a sandbox (crabbox), confirms/installs the driver (the `playwright-cli` skill for web by default).…"
+    },
+    "skills/visual-flow-gif": {
+      "name": "visual-flow-gif",
+      "description": "Create animated flow diagrams from articles, workflow notes, architecture sketches, or process descriptions using a JSON specification and a local Python/Pillow renderer. Use when the user wants to turn source material into a static PNG + animated GIF diagram."
+    }
+  }
+}

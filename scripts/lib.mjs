@@ -15,6 +15,7 @@ export const LIMITS = {
   lookupBatch: 5,             // repositories per by-name lookup
   lookupPageSize: 10,
   pool: 6,                    // repositories read at once
+  saveEvery: 50,              // a long read saves what it has after this many repositories
   packSkills: 60,             // inner skills listed per pack
   descriptionChars: 200,      // a submitted description
   installChars: 200,          // a submitted install command
@@ -24,6 +25,10 @@ export const LIMITS = {
   logUrlChars: 80,
   trendDays: 7,               // star gains are measured against a snapshot about this old
   historyDays: 21,            // older snapshots are dropped
+  lineBatch: 1000,            // inner skills handed out at a time for a one-line Chinese description
+  lineSourceChars: 200,       // how much of an inner skill's description that line is written from
+  lineChars: 40,              // the line itself
+  innerWordChars: 300,        // a pack's inner skill: its own description, cut to this
   maxAdded: 150,             // more new entries than this in one run is treated as a fault
 };
 export const TIMING = {
@@ -40,6 +45,7 @@ export const BLOCKLIST = path.join(ROOT, 'data', 'blocklist.json');
 export const DESCRIPTIONS = path.join(ROOT, 'data', 'descriptions.json');
 export const SUBMISSIONS = path.join(ROOT, 'data', 'submissions.json');
 export const HISTORY = path.join(ROOT, 'data', 'history.json'); // star counts of the last few weeks, for the gains
+export const CONTENT = path.join(ROOT, 'data', 'content'); // what the skills inside each pack say of themselves: an index, and one file per pack
 export const REVIEW = path.join(ROOT, 'data', 'review.json'); // entries nobody has checked yet
 
 // Category names, English then Chinese. The site (app.js) and the /skilldex script keep their own copies.
@@ -48,6 +54,8 @@ export const CATEGORIES = {
   writing: ['Writing', '写作营销'], docs: ['Knowledge', '文档知识'], security: ['Security', '安全'], collection: ['Collections', '合集清单'], other: ['Other', '其他'],
 };
 
+/** Somebody else's text with line ends evened out and control and invisible characters removed. */
+export const tidy = (text) => String(text || '').replace(/\r\n?/g, '\n').replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F\u200B-\u200F\u202A-\u202E\u2066-\u2069\uFEFF]/g, '');
 export const hasChinese = (text) => /[\u3400-\u9fff]/.test(text || '');
 
 /**
@@ -181,6 +189,39 @@ async function listFiles(repo) {
     const { stdout } = await run('git', ['-C', dir, '-c', 'core.quotePath=false', 'ls-tree', '-r', '--name-only', 'HEAD'],
       { env, maxBuffer: GIT_OUTPUT_BYTES });
     return stdout.split('\n').filter(Boolean);
+  } finally {
+    await rm(dir, { recursive: true, force: true });
+  }
+}
+
+/**
+ * Read a few files from a repository's default branch. `choose` gets every
+ * path in the repository and returns the ones wanted; the result maps each of
+ * those to its text. One shallow, blob-less clone, then one fetch for the
+ * chosen files. Returns null when the repository cannot be read.
+ */
+export async function readFiles(repo, choose) {
+  const dir = await mkdtemp(path.join(tmpdir(), 'skilldex-'));
+  const env = { ...process.env, GIT_TERMINAL_PROMPT: '0' }, git = (args) => run('git', ['-C', dir, ...args], { env, timeout: TIMING.gitCloneMs, maxBuffer: GIT_OUTPUT_BYTES });
+  try {
+    await run('git', ['clone', '--quiet', '--depth', '1', '--filter=blob:none', '--no-checkout',
+      `https://github.com/${repo}.git`, dir], { env, timeout: TIMING.gitCloneMs });
+    const { stdout } = await git(['-c', 'core.quotePath=false', 'ls-tree', '-r', 'HEAD']);
+    const blobs = new Map(); // path -> the id of its contents
+    for (const line of stdout.split('\n')) {
+      const [info, file] = line.split('\t');
+      if (file && info.split(' ')[1] === 'blob') blobs.set(file, info.split(' ')[2]);
+    }
+    const wanted = choose([...blobs.keys()]).filter((p) => blobs.has(p));
+    const files = {};
+    if (!wanted.length) return files;
+    // The contents are fetched in one request and read straight out of git: nothing is checked out and nothing is run.
+    await git(['-c', 'fetch.negotiationAlgorithm=noop', 'fetch', '--quiet', '--no-tags', '--no-write-fetch-head', '--recurse-submodules=no', '--filter=blob:none', 'origin', ...new Set(wanted.map((p) => blobs.get(p)))]);
+    for (const p of wanted) files[p] = (await git(['cat-file', 'blob', blobs.get(p)])).stdout;
+    return files;
+  } catch (err) {
+    console.error(`  could not read ${repo}: ${String(err.message).split('\n')[0]}`);
+    return null;
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

@@ -1,0 +1,108 @@
+{
+  "skills": {
+    "distribution/claude-plugin/skills/skill-builder": {
+      "name": "skill-builder",
+      "description": "Automatically detect source types and build AI skills using Skill Seekers. Use when the user wants to create skills from documentation, repos, PDFs, videos, or other knowledge sources."
+    },
+    "skills/skill-seekers": {
+      "name": "skill-builder",
+      "description": "Automatically detect source types and build AI skills using Skill Seekers. Use when the user wants to create skills from documentation, repos, PDFs, videos, or other knowledge sources."
+    },
+    "tests/golden/phase2/chat": {
+      "name": "golden-chat",
+      "description": "Use when testing the golden_chat golden build"
+    },
+    "tests/golden/phase2/chat_empty": {
+      "name": "golden-chat-empty",
+      "description": "Use when testing the golden_chat_empty golden build"
+    },
+    "tests/golden/phase2/chat_single": {
+      "name": "golden-chat-single",
+      "description": "Use when testing the golden_chat_single golden build"
+    },
+    "tests/golden/phase2/chat_topics": {
+      "name": "golden-chat-topics",
+      "description": "Use when testing the golden_chat_topics golden build"
+    },
+    "tests/golden/phase2/epub": {
+      "name": "golden-epub",
+      "description": "Use when testing the epub golden build"
+    },
+    "tests/golden/phase2/epub_kw": {
+      "name": "golden-epub-kw",
+      "description": "Use when testing keyword categorization"
+    },
+    "tests/golden/phase2/html": {
+      "name": "golden-html",
+      "description": "Use when testing the html golden build"
+    },
+    "tests/golden/phase2/html_kw": {
+      "name": "golden-html-kw",
+      "description": "Use when testing keyword categorization"
+    },
+    "tests/golden/phase2/html_multi": {
+      "name": "golden-html-multi",
+      "description": "Use when testing the multi-file html build"
+    },
+    "tests/golden/phase2/jupyter": {
+      "name": "golden-jupyter",
+      "description": "Use when testing the golden_jupyter golden build"
+    },
+    "tests/golden/phase2/jupyter_dir": {
+      "name": "golden-jupyter-dir",
+      "description": "Use when testing the golden_jupyter_dir golden build"
+    },
+    "tests/golden/phase2/jupyter_kw": {
+      "name": "golden-jupyter-kw",
+      "description": "Use when testing the golden_jupyter_kw golden build"
+    },
+    "tests/golden/phase2/jupyter_topics": {
+      "name": "golden-jupyter-topics",
+      "description": "Use when testing the golden_jupyter_topics golden build"
+    },
+    "tests/golden/phase2/man": {
+      "name": "golden-man",
+      "description": "Use when testing the man golden build"
+    },
+    "tests/golden/phase2/man_kw": {
+      "name": "golden-man-kw",
+      "description": "Use when testing the man golden build"
+    },
+    "tests/golden/phase2/man_single": {
+      "name": "golden-man-single",
+      "description": "Use when testing the man golden build"
+    },
+    "tests/golden/phase2/pdf": {
+      "name": "golden-pdf",
+      "description": "Use when testing the pdf golden build"
+    },
+    "tests/golden/phase2/pdf_chapters": {
+      "name": "golden-pdf-ch",
+      "description": "Use when testing chapter categorization"
+    },
+    "tests/golden/phase2/pdf_kw": {
+      "name": "golden-pdf-kw",
+      "description": "Use when testing keyword categorization"
+    },
+    "tests/golden/phase2/pptx": {
+      "name": "golden-pptx",
+      "description": "Use when testing the pptx golden build"
+    },
+    "tests/golden/phase2/pptx_kw": {
+      "name": "golden-pptx-kw",
+      "description": "Use when testing keyword categorization"
+    },
+    "tests/golden/phase2/rss": {
+      "name": "golden-rss",
+      "description": "Use when testing the rss golden build"
+    },
+    "tests/golden/phase2/rss_empty": {
+      "name": "golden-rss-empty",
+      "description": "Use when testing the empty rss golden build"
+    },
+    "tests/golden/phase2/word": {
+      "name": "golden-word",
+      "description": "Use when testing the word golden build"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "config/.claude/skills/ai-model-nodejs": {
+      "name": "ai-model-nodejs",
+      "description": "Use this skill for Node.js backend AI via @cloudbase/node-sdk (>=3.16.0) — cloud functions, CloudRun, Express/Koa/NestJS, serverless APIs, scheduled jobs, LLM proxies, agent orchestration. Node image generation uses ai.createImageModel('hunyuan-image') plus a prompt. Browser hy-image-v3.5-preview…"
+    },
+    "config/.claude/skills/ai-model-web": {
+      "name": "ai-model-web",
+      "description": "Use this skill when a browser/Web app (React, Vue, Next, Nuxt, static sites, SPAs, dashboards, AI chat UI, 页面, 前端, 网页) needs AI models via @cloudbase/js-sdk. Default routing for Web/frontend AI — call directly from the browser, do NOT propose a Node.js proxy. Covers generateText, streamText, and…"
+    },
+    "config/.claude/skills/ai-model-wechat": {
+      "name": "ai-model-wechat",
+      "description": "Use this skill for WeChat Mini Program AI via wx.cloud.extend.AI (小程序, wx.cloud apps). Covers generateText and streamText with callbacks (onText, onEvent, onFinish); streamText needs a data wrapper, generateText returns the raw response. Also covers multimodal image input (image_url content blocks,…"
+    },
+    "config/.claude/skills/auth-nodejs-cloudbase": {
+      "name": "auth-nodejs-cloudbase",
+      "description": "CloudBase Node SDK auth guide for server-side identity, user lookup, and custom login tickets. This skill should be used when Node.js code must read caller identity, inspect end users, or bridge an existing user system into CloudBase; not when configuring providers or building client login UI."
+    },
+    "config/.claude/skills/auth-tool-cloudbase": {
+      "name": "auth-tool-cloudbase",
+      "description": "CloudBase auth provider configuration and login-readiness guide. This skill should be used when users need to inspect, enable, disable, or configure auth providers, publishable-key prerequisites, login methods, SMS/email sender setup, or other provider-side readiness before implementing a client or…"
+    },
+    "config/.claude/skills/auth-web-cloudbase": {
+      "name": "auth-web-cloudbase",
+      "description": "CloudBase Web Authentication Quick Guide for frontend integration after auth-tool has already been checked. Provides concise and practical Web authentication solutions with multiple login methods and complete user management."
+    },
+    "config/.claude/skills/auth-wechat-miniprogram": {
+      "name": "auth-wechat-miniprogram",
+      "description": "CloudBase WeChat Mini Program native authentication guide. This skill should be used when users need mini program identity handling, OPENID/UNIONID access, or `wx.cloud` auth behavior in projects where login is native and automatic."
+    },
+    "config/.claude/skills/cloud-api-operations": {
+      "name": "cloud-api-operations",
+      "description": "Operate Tencent Cloud control-plane resources (monitoring/alarms, CLB, CAM roles, COS, MySQL, SCF) via cloud APIs when no dedicated MCP tool covers the task. Use when a task needs control-plane operations beyond CloudBase's own tooling, or when a callCloudApi call failed and needs classifying. Also…"
+    },
+    "config/.claude/skills/cloud-functions": {
+      "name": "cloud-functions",
+      "description": "CloudBase function runtime guide for building, deploying, and debugging your own Event Functions or HTTP Functions. This skill should be used when users need application runtime code on CloudBase, not when they are merely calling CloudBase official platform APIs."
+    },
+    "config/.claude/skills/cloud-storage-web": {
+      "name": "cloud-storage-web",
+      "description": "Complete guide for CloudBase cloud storage using Web SDK (@cloudbase/js-sdk) - upload, download, temporary URLs, file management, and best practices."
+    },
+    "config/.claude/skills/cloudbase-cli": {
+      "name": "cloudbase-cli",
+      "description": "CloudBase CLI (tcb, 云开发CLI, Tencent CloudBase命令行) resource management skill. Use when deploying cloud functions, CloudRun, storage, NoSQL/MySQL, static hosting, permissions, CORS/domains via tcb; for CI/CD and batch ops; when the user prefers CLI; or as the first-session fallback when CloudBase MCP…"
+    },
+    "config/.claude/skills/cloudbase-code-review": {
+      "name": "cloudbase-code-review",
+      "description": "Code review and validation for CloudBase projects. After writing code for Web / miniprogram / CloudRun / cloud-function projects, call this skill to check for known pitfalls — auth guard misuse, missing database tables, RLS misconfiguration, storage domain setup, and SDK API misuse. Supports…"
+    },
+    "config/.claude/skills/cloudbase-declarative-deploy": {
+      "name": "cloudbase-declarative-deploy",
+      "description": "CloudBase declarative deployment from a cloudbaserc config (声明式部署, 配置式部署, cloudbaserc 部署) through the deployBuild / deployPlan / deployApply MCP tools. Use when deploying database, functions, app, hosting, or gateway resources described in cloudbaserc.json/yaml as a single desired-state config,…"
+    },
+    "config/.claude/skills/cloudbase-document-database-in-wechat-miniprogram": {
+      "name": "cloudbase-document-database-in-wechat-miniprogram",
+      "description": "Use CloudBase document database WeChat MiniProgram SDK to query, create, update, and delete data. Supports complex queries, pagination, aggregation, and geolocation queries. Also use when a PostgreSQL-mode environment must run existing document-database cloud functions / wx.cloud.database() code:…"
+    },
+    "config/.claude/skills/cloudbase-document-database-web-sdk": {
+      "name": "cloudbase-document-database-web-sdk",
+      "description": "Use CloudBase document database Web SDK only for confirmed NoSQL collection work. Query, create, update, and delete document data; if the task mentions PostgreSQL / CloudBase PG / app.rdb(), route to postgresql-development instead. Exception: when an existing document-database app must keep running…"
+    },
+    "config/.claude/skills/cloudbase-mcp": {
+      "name": "cloudbase-mcp",
+      "description": "CloudBase MCP reference. Use when connecting local or remote MCP, calling tools from the shell with mcporter, reading tool schemas, choosing the domestic or international endpoint, setting site, region, cloud mode, or plugin flags, or contributing a fix to the open-source MCP server, skills, or…"
+    },
+    "config/.claude/skills/cloudbase-platform": {
+      "name": "cloudbase-platform",
+      "description": "CloudBase platform overview and routing guide. This skill should be used when users need high-level capability selection, platform concepts, console navigation, realtime (broadcast / presence / live database changes), or cross-platform best practices before choosing a more specific implementation…"
+    },
+    "config/.claude/skills/cloudbase-wechat-integration": {
+      "name": "cloudbase-wechat-integration",
+      "description": "CloudBase WeChat integration guide for Mini Program WeChat Pay, Mini Program virtual payment (虚拟支付, wx.requestVirtualPayment), Official Account JSAPI Pay, Native QR-code Pay, Official Account OAuth, openid handling, payment callbacks, and CloudBase Integration Center generated functions. This skill…"
+    },
+    "config/.claude/skills/cloudrun-development": {
+      "name": "cloudrun-development",
+      "description": "CloudBase Run backend development rules (Function mode/Container mode). Use this skill when deploying backend services that require long connections, multi-language support, custom environments, AI agent development, or migrating existing/GitHub apps that need VPC access to MySQL/PostgreSQL/Redis.…"
+    },
+    "config/.claude/skills/http-api-cloudbase": {
+      "name": "http-api-cloudbase",
+      "description": "CloudBase official HTTP API client guide. This skill should be used when backends, scripts, or non-SDK clients must call CloudBase platform APIs over raw HTTP instead of using a platform SDK or MCP management tool."
+    },
+    "config/.claude/skills/minimal-web-baas-demo": {
+      "name": "minimal-web-baas-demo",
+      "description": "Fast path for a minimal CloudBase Web + database demo (最小前后端 / 最小可用 fullstack / Lovable-like BaaS). Defaults to @cloudbase/js-sdk client CRUD (NoSQL app.database / PG app.rdb), MCP-only schema, preview-first, and forbids cloud functions unless secrets, cron/background jobs, or logic that security…"
+    },
+    "config/.claude/skills/miniprogram-development": {
+      "name": "miniprogram-development",
+      "description": "WeChat Mini Program development skill for building, debugging, previewing, testing, publishing, and optimizing mini program projects (小程序开发、调试、预览、发布). Covers project structure and config (`project.config.json`, `appid`, `miniprogramRoot`, `tabBar`, routing/navigation, icon assets), WeChat Developer…"
+    },
+    "config/.claude/skills/ops-inspector": {
+      "name": "ops-inspector",
+      "description": "AIOps-style CloudBase inspection skill. Use when users need health checks, log diagnosis, alarm interpretation (CPU alert normal?, peak QPS), metrics via queryEnv(action=metrics), fault playbooks for 429 / AI model 429 / function timeout / function 404 / ACCESS_TOKEN_INVALID / zero invocations, or…"
+    },
+    "config/.claude/skills/postgresql-best-practices-cloudbase": {
+      "name": "postgresql-best-practices-cloudbase",
+      "description": "CloudBase PostgreSQL access-pattern and slow-query quality guidance. Use when designing how tables are read and written, eliminating per-row database calls, adding indexes for filters or joins, reviewing high-traffic data access, or explaining a slow SQL query. Not for first-time PG SDK setup,…"
+    },
+    "config/.claude/skills/postgresql-development-cloudbase": {
+      "name": "postgresql-development-cloudbase",
+      "description": "Use when building, debugging, or evaluating CloudBase PostgreSQL / CloudBase PG / PG mode apps, including Postgres schema setup, queryPgDatabase/managePgDatabase, JS SDK v3 app.rdb() CRUD/RPC, PG HTTP API fallback, RLS-style permissions, username-password auth, and Web CMS/admin CRUD flows backed…"
+    },
+    "config/.claude/skills/relational-database-mcp-cloudbase": {
+      "name": "relational-database-mcp-cloudbase",
+      "description": "[Deprecated] Existing CloudBase MySQL only. Do not recommend MySQL for new relational work — use postgresql-development. Read this when the environment already has a MySQL instance and the task is queryMysqlDatabase, manageMysqlDatabase, queryPermissions, or managePermissions (inspect, write SQL,…"
+    },
+    "config/.claude/skills/relational-database-web-cloudbase": {
+      "name": "relational-database-web-cloudbase",
+      "description": "[Deprecated] Existing CloudBase MySQL Web SDK only. Do not recommend MySQL for new relational apps — use postgresql-development and app.rdb(). Read this only when a browser app must keep using @cloudbase/js-sdk against an environment that already has MySQL."
+    },
+    "config/.claude/skills/spec-workflow": {
+      "name": "spec-workflow",
+      "description": "Use when medium-to-large changes need explicit requirements, technical design, and task planning before implementation, especially for multi-module work, unclear acceptance criteria, or architecture-heavy requests."
+    },
+    "config/.claude/skills/ui-design": {
+      "name": "ui-design",
+      "description": "Use when users need visual direction, interface hierarchy, layout decisions, design specifications, or prototypes before implementing a Web or mini program UI."
+    },
+    "config/.claude/skills/web-development": {
+      "name": "web-development",
+      "description": "Use when users need to implement, integrate, debug, build, deploy, or validate a Web frontend after the product direction is already clear, especially for React, Vue, Vite, browser flows, or CloudBase Web integration."
+    },
+    "config/source/guideline/cloudbase": {
+      "name": "cloudbase",
+      "description": "Use this skill when you develop, design, build, deploy, debug, migrate, or troubleshoot CloudBase (腾讯云开发, 云开发, TCB, 微信云开发) projects — Web, 微信小程序, 小程序, uni-app, mobile (iOS, Android, Flutter, React Native). Covers UI (页面, 界面, 表单, dashboard, prototype, 原型); auth (登录, 注册, OAuth, publishable key);…"
+    },
+    "config/source/skills": {
+      "name": "cloudbase-all-in-one",
+      "description": "Unified CloudBase execution guide for all-in-one skill installs. Use this first for CloudBase app tasks, especially existing apps with TODOs, fixed pages, or active handlers. Routes PostgreSQL / CloudBase PG / app.rdb() / queryPgDatabase / managePgDatabase work away from legacy NoSQL and old auth…"
+    },
+    "config/source/skills/ai-model-nodejs": {
+      "name": "ai-model-nodejs",
+      "description": "Use this skill for Node.js backend AI via @cloudbase/node-sdk (>=3.16.0) — cloud functions, CloudRun, Express/Koa/NestJS, serverless APIs, scheduled jobs, LLM proxies, agent orchestration. Node image generation uses ai.createImageModel('hunyuan-image') plus a prompt. Browser hy-image-v3.5-preview…"
+    },
+    "config/source/skills/ai-model-web": {
+      "name": "ai-model-web",
+      "description": "Use this skill when a browser/Web app (React, Vue, Next, Nuxt, static sites, SPAs, dashboards, AI chat UI, 页面, 前端, 网页) needs AI models via @cloudbase/js-sdk. Default routing for Web/frontend AI — call directly from the browser, do NOT propose a Node.js proxy. Covers generateText, streamText, and…"
+    },
+    "config/source/skills/ai-model-wechat": {
+      "name": "ai-model-wechat",
+      "description": "Use this skill for WeChat Mini Program AI via wx.cloud.extend.AI (小程序, wx.cloud apps). Covers generateText and streamText with callbacks (onText, onEvent, onFinish); streamText needs a data wrapper, generateText returns the raw response. Also covers multimodal image input (image_url content blocks,…"
+    },
+    "config/source/skills/auth-nodejs-cloudbase": {
+      "name": "auth-nodejs-cloudbase",
+      "description": "CloudBase Node SDK auth guide for server-side identity, user lookup, and custom login tickets. This skill should be used when Node.js code must read caller identity, inspect end users, or bridge an existing user system into CloudBase; not when configuring providers or building client login UI."
+    },
+    "config/source/skills/auth-tool-cloudbase": {
+      "name": "auth-tool-cloudbase",
+      "description": "CloudBase auth provider configuration and login-readiness guide. This skill should be used when users need to inspect, enable, disable, or configure auth providers, publishable-key prerequisites, login methods, SMS/email sender setup, or other provider-side readiness before implementing a client or…"
+    },
+    "config/source/skills/auth-web-cloudbase": {
+      "name": "auth-web-cloudbase",
+      "description": "CloudBase Web Authentication Quick Guide for frontend integration after auth-tool has already been checked. Provides concise and practical Web authentication solutions with multiple login methods and complete user management."
+    },
+    "config/source/skills/auth-wechat-miniprogram": {
+      "name": "auth-wechat-miniprogram",
+      "description": "CloudBase WeChat Mini Program native authentication guide. This skill should be used when users need mini program identity handling, OPENID/UNIONID access, or `wx.cloud` auth behavior in projects where login is native and automatic."
+    },
+    "config/source/skills/cloud-api-operations": {
+      "name": "cloud-api-operations",
+      "description": "Operate Tencent Cloud control-plane resources (monitoring/alarms, CLB, CAM roles, COS, MySQL, SCF) via cloud APIs when no dedicated MCP tool covers the task. Use when a task needs control-plane operations beyond CloudBase's own tooling, or when a callCloudApi call failed and needs classifying. Also…"
+    },
+    "config/source/skills/cloud-functions": {
+      "name": "cloud-functions",
+      "description": "CloudBase function runtime guide for building, deploying, and debugging your own Event Functions or HTTP Functions. This skill should be used when users need application runtime code on CloudBase, not when they are merely calling CloudBase official platform APIs."
+    },
+    "config/source/skills/cloud-storage-web": {
+      "name": "cloud-storage-web",
+      "description": "Complete guide for CloudBase cloud storage using Web SDK (@cloudbase/js-sdk) - upload, download, temporary URLs, file management, and best practices."
+    },
+    "config/source/skills/cloudbase-cli": {
+      "name": "cloudbase-cli",
+      "description": "CloudBase CLI (tcb, 云开发CLI, Tencent CloudBase命令行) resource management skill. Use when deploying cloud functions, CloudRun, storage, NoSQL/MySQL, static hosting, permissions, CORS/domains via tcb; for CI/CD and batch ops; when the user prefers CLI; or as the first-session fallback when CloudBase MCP…"
+    },
+    "config/source/skills/cloudbase-code-review": {
+      "name": "cloudbase-code-review",
+      "description": "Code review and validation for CloudBase projects. After writing code for Web / miniprogram / CloudRun / cloud-function projects, call this skill to check for known pitfalls — auth guard misuse, missing database tables, RLS misconfiguration, storage domain setup, and SDK API misuse. Supports…"
+    },
+    "config/source/skills/cloudbase-declarative-deploy": {
+      "name": "cloudbase-declarative-deploy",
+      "description": "CloudBase declarative deployment from a cloudbaserc config (声明式部署, 配置式部署, cloudbaserc 部署) through the deployBuild / deployPlan / deployApply MCP tools. Use when deploying database, functions, app, hosting, or gateway resources described in cloudbaserc.json/yaml as a single desired-state config,…"
+    },
+    "connectors/cloudbase-intl/skills": {
+      "name": "cloudbase",
+      "description": "Use this skill when you develop, design, build, deploy, debug, migrate, or troubleshoot CloudBase (腾讯云开发, 云开发, TCB, 微信云开发) projects — Web, 微信小程序, 小程序, uni-app, mobile (iOS, Android, Flutter, React Native). Covers UI (页面, 界面, 表单, dashboard, prototype, 原型); auth (登录, 注册, OAuth, publishable key);…"
+    },
+    "connectors/cloudbase/skills": {
+      "name": "cloudbase",
+      "description": "Use this skill when you develop, design, build, deploy, debug, migrate, or troubleshoot CloudBase (腾讯云开发, 云开发, TCB, 微信云开发) projects — Web, 微信小程序, 小程序, uni-app, mobile (iOS, Android, Flutter, React Native). Covers UI (页面, 界面, 表单, dashboard, prototype, 原型); auth (登录, 注册, OAuth, publishable key);…"
+    },
+    "skills/api-contract-review": {
+      "name": "api-contract-review",
+      "description": "Use when auditing CloudBase cloud API wrappers, MCP tools, generated action metadata, or related docs for outdated or incorrect action names, parameters, casing, request shapes, or missing contract tests, especially during periodic quality review or before preparing corrective PRs."
+    },
+    "skills/cloud-api-recipe-authoring": {
+      "name": "cloud-api-recipe-authoring",
+      "description": "Author or revise a cloud-api-operations recipe (config/source/skills/cloud-api-operations/references/recipes/). Encodes why the long tail of control-plane capabilities is deliberately NOT wrapped as MCP/CLI tools, the API-first admission test for whether a capability deserves a recipe, the negative…"
+    },
+    "skills/codebase-audit": {
+      "name": "codebase-audit",
+      "description": "Perform a full codebase review, categorize findings by severity, file GitHub issues, then fix each issue in an isolated git worktree and submit PRs. Use this skill when the user asks to audit the codebase, do a comprehensive code review, find and fix security/quality/reliability issues, or run a…"
+    },
+    "skills/codebuddy-ide-mcp-upgrade": {
+      "name": "codebuddy-ide-mcp-upgrade",
+      "description": "升级 CodeBuddy IDE（genie 扩展）内置的 CloudBase MCP，以及 MCP 发版时同步 IDE 侧白名单。当用户提到「更新 IDE 里的 MCP」「内置 MCP 版本太老」「IDE 集成的 CloudBase 功能不足」「改工具白名单 toolWhiteList」「把新 bundle 打进 CodeBuddy」「白名单漂移」「MCP 发版要同步什么」时使用。覆盖：解包定位内置 bundle 与内嵌配置、重新构建 mcp bundle、生成新的工具白名单与系统提示词、安全注入 IDE 并备份、用 MCP 协议验证工具清单、人工端到端验收、一键回滚。"
+    },
+    "skills/doc-freshness-review": {
+      "name": "doc-freshness-review",
+      "description": "Use when auditing repository documentation for drift, stale statements, broken references, or README mismatches, especially across published docs under `doc/` and key entry surfaces such as `README.md` (English default), `README.zh-CN.md`, `mcp/README.md`, and `mcp/README.zh-CN.md` during periodic…"
+    },
+    "skills/docs-workflows": {
+      "name": "docs-workflows",
+      "description": "Documentation and extension workflows derived from local slash commands (docs, explanation, issues, prototypes, tutorials, MCP design review)."
+    },
+    "skills/git-workflows": {
+      "name": "git-workflows",
+      "description": "Reusable git delivery workflows derived from local slash commands (commit, push, PR, release notes, GitHub Actions failure triage with worktree-based fixes, and isolating your own changes from a shared dirty workspace)."
+    },
+    "skills/manage-local-skills": {
+      "name": "manage-local-skills",
+      "description": "Analyze, standardize, validate, and sync locally maintained skills into agent skill directories with a `skills` CLI-aligned workflow. Use this skill when Codex needs to turn ad-hoc prompt or rules folders into reusable `SKILL.md`-based skills, install or sync one or more local skills from…"
+    },
+    "skills/mcp-attribution-worktree": {
+      "name": "mcp-attribution-worktree",
+      "description": "Triage, repair, and close MCP attribution issues from the local report API with evidence-driven decisions and isolated Worktrunk worktrees. Use this skill when Codex needs to process `tool` attribution issues and skills-related attribution issues, inspect related runs, decide whether the issue is…"
+    },
+    "skills/planning-workflows": {
+      "name": "planning-workflows",
+      "description": "Spec and no-spec planning workflows derived from local slash commands (requirements, design, tasks)."
+    },
+    "skills/pr-review-fix": {
+      "name": "pr-review-fix",
+      "description": "Periodically analyze open pull requests for CI failures, code review feedback, and quality issues, then fix them in batch. Use this skill when the user asks to check PR status, triage CI failures, fix review comments, analyze open PRs, or run a scheduled PR health check across the repository."
+    },
+    "skills/review-automation-orchestrator": {
+      "name": "review-automation-orchestrator",
+      "description": "Use when running or scheduling periodic repository review cycles that must dispatch the correct reviewer, aggregate findings, and escalate outcomes into reports, issues, or corrective PRs across API contracts, documentation freshness, code quality, and CloudBase skill quality."
+    },
+    "skills/skill-authoring": {
+      "name": "skill-authoring",
+      "description": "Design, improve, and evaluate reusable agent skills with high-quality SKILL.md files, precise trigger descriptions, progressive disclosure, and testable behavior. This skill should be used when users ask to create a new skill, rewrite or review an existing skill, audit a skill collection such as…"
+    }
+  }
+}

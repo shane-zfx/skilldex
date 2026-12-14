@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/builtin/ai-image-gen": {
+      "name": "ai-image-gen",
+      "description": "通用 AI 生图：文生图 / 图生图 / 图像变体。当用户说 AI 生图、AI 画图、文生图、图生图、生成图片、生成配图、图像生成、AI 出图、AI 作图、换图、改图、图像编辑、给我画一张、生成一张图 时使用。支持 OpenAI 兼容 API 与 apimart 异步 API，用户自备 API key。"
+    },
+    "skills/builtin/ai-music": {
+      "name": "ai-music",
+      "description": "AI 音乐 / BGM 生成：给短视频、社媒内容生成原创背景音乐 / 配乐 / 纯音乐。通过可插拔 provider（阿里 DashScope / Suno 类第三方 API）文生音乐，异步提交→轮询→下载，产物可再裁剪/归一化或加到视频。当用户说“AI 音乐”“AI 配乐”“生成 BGM”“背景音乐”“原创音乐”“AI 作曲”“纯音乐”“给视频配乐”“做首曲子”时使用。与 tts-voiceover 的区别：tts-voiceover 生成人声口播/旁白，ai-music 生成背景音乐/配乐（无人声或带演唱）。"
+    },
+    "skills/builtin/ai-video-gen": {
+      "name": "ai-video-gen",
+      "description": "AI 视频生成：文生视频 / 图生视频 / 数字人首帧驱动。通过可插拔 provider（通义万相 Wan / 火山 Seedance / 快手可灵 / OpenAI 兼容）异步生成视频，用户自备 API key。当用户说 AI 视频生成、文生视频、图生视频、AI 生成视频、AI 短视频、让图片动起来、数字人视频、生成一段视频 时使用。与 video-strategy（选型/策略）、video-editing（剪辑处理）、clipify（切片）区别：本 SKILL 是从 0 用 AI 生成新视频。"
+    },
+    "skills/builtin/asset-manager": {
+      "name": "asset-manager",
+      "description": "outputs/ 目录下的产物管理：按日期/平台/类型归档、打标签、搜索历史内容、生成素材清单。 当用户说\"整理素材\"、\"归档\"、\"找之前的内容\"、\"搜索历史\"、\"素材管理\"、 \"outputs 整理\"、\"之前做的\"时使用。 与其他 produce 层 SKILL 的区别：produce 层负责生成内容， asset-manager 负责生成后的产物管理（归档、检索、标签）。"
+    },
+    "skills/builtin/audio-denoise": {
+      "name": "audio-denoise",
+      "description": "音频降噪：去除录音中的背景噪声、电流声、风噪、嗡嗡声，基于 ffmpeg 滤镜链（afftdn/highpass/lowpass）。 当用户说\"降噪\"\"去噪\"\"去杂音\"\"消除背景噪声\"\"电流声\"\"风噪\"\"录音有杂音\"\"音频降噪\"时使用。 和 audio-editing 的区别：audio-editing 做剪辑/转码/音量等通用音频操作（内置 denoise 兜底），本 SKILL 专做降噪调参。"
+    },
+    "skills/builtin/audio-editing": {
+      "name": "audio-editing",
+      "description": "通用音频处理：音频剪辑/裁剪、格式转码（mp3/wav/m4a/aac）、音量归一化、从视频提取音轨、多段拼接、淡入淡出、变速（保音高）。当用户说“剪音频”“裁一段”“转成 mp3”“调音量/响度”“提取音轨/扒音频”“拼接音频”“淡入淡出”“加速/减速音频”“变速不变调”时使用。与 audio-denoise 的区别：audio-denoise 专做降噪，audio-editing 做除降噪外的通用音频操作（也内置 denoise 作为兜底）。"
+    },
+    "skills/builtin/audio-mix": {
+      "name": "audio-mix",
+      "description": "音频混合 / 混音：把旁白口播 + 背景音乐 + 音效混成一轨，BGM 自动循环补足并可闪避（旁白说话时自动压低 BGM 保证人声清晰）。当用户说 混音、音频混合、旁白加背景音乐、配音加BGM、人声和音乐混一起、加音效、音频叠加、BGM 压低、闪避、ducking、把配音和bgm合起来 时使用。基于 shared/scripts/audio_mix.py。与 audio-editing concat 区别：concat 是前后顺序拼接，本 SKILL 是同时叠加混音；与 video-editing bgm 区别：那个给视频配乐，本 SKILL 输出纯音频。"
+    },
+    "skills/builtin/audio-visualizer": {
+      "name": "audio-visualizer",
+      "description": "音频可视化视频：把纯音频（播客片段、音乐、口播金句、电台）渲染成带动态波形/频谱的视频，配封面和标题，好发到抖音/B站/视频号等只收视频的平台。当用户说 音频可视化、音频转视频、播客做成视频、音频波形视频、音乐可视化、给音频配画面、声波视频、频谱视频、把音频发到视频平台、电台切片视频 时使用。基于 shared/scripts/audio_viz.py（ffmpeg showwaves/showcqt/showspectrum）。与 audio-mix 区别：那个输出音频，本 SKILL 输出视频；与 slideshow-video 区别：那个用图片，本 SKILL 用音频驱动画面。"
+    },
+    "skills/builtin/auto-short-video": {
+      "name": "auto-short-video",
+      "description": "一句话主题 → 成品短视频：自动串联 文案→配图/AI视频→配音→字幕→BGM→合成，把 Easel 制作层零件编排成一条'一键出片'流水线。**单条视频、口播/资讯向，画面默认逐句配图 + Ken Burns 缓动，需要动态时才逐段图生视频**。当用户说 一键生成视频、自动做短视频、主题生成视频、帮我做条视频、口播视频一条龙、自动出片、短视频一键生成 时使用。**有剧情/角色/对白/反转/多集的短剧改用 short-drama（每镜强制图生视频、不用静态图冒充）；只写脚本用 video-script；只生成单个片段用 ai-video-gen。**"
+    },
+    "skills/builtin/auto-subtitle": {
+      "name": "auto-subtitle",
+      "description": "自动字幕 / 语音转字幕：把音频或视频里的语音识别成字幕文件（SRT/ASS/TXT/JSON），可选把字幕烧录进视频。当用户说自动字幕、语音转字幕、视频加字幕、上字幕、转录、听写、字幕文件、生成字幕、烧字幕时使用。"
+    },
+    "skills/builtin/batch-process": {
+      "name": "batch-process",
+      "description": "批量处理：对一个目录里的一批图片/视频/音频统一套用同一操作——批量压缩、加水印、转格式、缩放、转比例、音量归一化等。当用户说 批量处理、批量压缩、批量加水印、批量转格式、一批图片/视频、给这个文件夹、全部转成、批量缩放、批量转竖版、整个目录 时使用。基于 shared/scripts/batch_process.py（委派 image_ops/video_ops/audio_ops）。与 image-editing/video-editing/audio-editing 区别：那些处理单文件，本 SKILL 批量套用到整个目录。"
+    },
+    "skills/builtin/beat-sync-video": {
+      "name": "beat-sync-video",
+      "description": "音乐卡点视频 / 踩点视频：检测背景音乐的节拍，让图片或片段在节拍点上切换，配推进/白闪特效，做出燃系'卡点'短视频。当用户说 卡点视频、踩点视频、音乐卡点、节奏卡点、按音乐切换、鼓点视频、踩节奏、beat 卡点、图片卡点、卡点混剪 时使用。基于 shared/scripts/beatsync.py（librosa 节拍检测）。与 slideshow-video 区别：slideshow 每图固定时长、柔和转场，本 SKILL 切换点由音乐节拍决定、硬切踩点带特效。"
+    },
+    "skills/builtin/card-design": {
+      "name": "card-design",
+      "description": "社媒卡片视觉设计系统：提供配色、中文字体层级、满画幅布局、品类骨架和死空白/密度质检，避免模板化 PPT 与廉价 AI 感。 当用户说“卡片难看、优化视觉、封面/海报设计、排版配色、卡片填不满、AI 味重”时使用；所有 card-*、poster-hero 等视觉产出应把它作为设计规范，而非最终渲染器。"
+    },
+    "skills/builtin/card-quote": {
+      "name": "card-quote",
+      "description": "生成适合微博、知乎、公众号或 X/Twitter 分享的 16:9 横版金句卡和数据卡。当用户说“做金句卡、语录卡、数据卡、横版分享卡”时使用。小红书竖版知识卡用 card-xiaohongshu，竖版营销海报用 poster-hero。"
+    },
+    "skills/builtin/card-xiaohongshu": {
+      "name": "card-xiaohongshu",
+      "description": "把已有卡片文案渲染为 1080×1440 小红书竖版知识卡片组，并按 card-design 选择视觉风格。当用户说“渲染/制作小红书卡片、知识卡、滑动卡片组”时使用。整套笔记策划与文案用 xhs-note-creator；横版金句卡用 card-quote。"
+    },
+    "skills/builtin/chart-visualization": {
+      "name": "chart-visualization",
+      "description": "将数据可视化为图表。当用户需要生成柱状图、折线图、饼图、散点图、雷达图、桑基图、思维导图、流程图等图表时调用此技能，通过 curl 工具调用 AntV API 生成图表图片。产出静态图片 URL（25+ 类型）；要本地渲染的信息图/GIF 动画图表用 infographic，要 CSV/JSON→整页报告用 data-report"
+    },
+    "skills/builtin/clipify": {
+      "name": "clipify",
+      "description": "从长视频中自动提取精彩片段，切成独立短视频，支持 16:9→9:16 竖版转制和逐字字幕烧录。 当用户说\"视频切片\"\"提取精彩片段\"\"长视频切短\"\"切成短视频\"\"高光剪辑\"\"逐字字幕\"\"转竖版短视频\"时使用。 和 video-highlights 的区别：clipify 专做英文口播找笑点+动态人脸 pan；video-highlights 更通用（中文/直播皆可），静态转竖版更稳。"
+    },
+    "skills/builtin/comparison-card": {
+      "name": "comparison-card",
+      "description": "对比图/一图流：生成 A vs B 参数对比图、优劣势对比表、产品参数一图流。 用 HTML+CSS 渲染成可截图的视觉卡片，适合小红书/微博等平台分享。 使用时机：用户说\"做个对比图\"、\"A vs B\"、\"参数对比\"、\"优劣对比\"、 \"一图流\"、\"对比表\"、\"哪个好\"、\"对比一下\"。 和 chart-visualization 的区别：chart 做数据图表（柱状图/折线图），comparison-card 做对比表/一图流。 和 infographic 的区别：infographic 做多维信息图，comparison-card 专注 A vs B 对比。"
+    },
+    "skills/builtin/copywriting": {
+      "name": "copywriting",
+      "description": "国内带货转化营销文案：提炼卖点并产出种草、信息流广告、活动促销、电商详情页或落地页的标题、正文和 CTA。 当用户说“写种草/广告/活动/促销/详情页/落地页文案、提炼卖点、广告语”时使用。 整套小红书笔记用 xhs-note-creator；涨粉互动内容用 social-content；严格套 PAS/AIDA 等框架用 post-formatter。"
+    },
+    "skills/builtin/data-report": {
+      "name": "data-report",
+      "description": "把 CSV、Excel 或 JSON 数据生成包含 KPI、图表和洞察的完整可视化报告页。当用户说“数据报告、CSV/Excel 转报告、做 KPI 看板、生成可视化报告页”时使用。单张图表用 chart-visualization；信息图或 GIF 动画图表用 infographic。"
+    },
+    "skills/builtin/doc-convert": {
+      "name": "doc-convert",
+      "description": "把 Markdown 文稿排版并转换为 HTML、可打印 PDF 或长图 PNG。当用户说“Markdown/MD 转 HTML/PDF/图片、文章导出长图、MD 排版/渲染”时使用。仅处理 Markdown；DOCX/PPT 不在范围内，层级大纲转脑图用 mindmap。"
+    },
+    "skills/builtin/ecom-details-image": {
+      "name": "ecom-details-image",
+      "description": "生成电商商品视觉方案：主图概念、场景图、详情页视觉方向和 AI 生图 Prompt。 当用户说\"商品主图\"\"详情页视觉\"\"电商配图方案\"\"商品场景图\"\"带货视觉\"\"产品视觉方向\"\"详情页设计\"时使用。 本 SKILL 出视觉方案+生图 Prompt（策划）；实际抠白底图用 remove-bg，实际生成图片用 ai-image-gen。"
+    },
+    "skills/builtin/green-screen": {
+      "name": "green-screen",
+      "description": "绿幕抠像 / 换背景 / 合成：把绿幕（或蓝幕/指定色）拍摄的前景人物抠出来，合成到新背景——图片、视频、纯色或前景自身模糊。当用户说 绿幕、抠像、抠图换背景、去绿幕、chromakey、绿幕合成、换背景、蓝幕、把绿幕背景换掉、人物抠出来、绿布 时使用。基于 shared/scripts/chromakey.py（ffmpeg chromakey + despill）。与 video-reframe 区别：reframe 只改画幅不换背景；与 ai-image-gen 区别：那个生成新图，本 SKILL 处理已拍的绿幕素材。"
+    },
+    "skills/builtin/gzh-design": {
+      "name": "gzh-design",
+      "description": "微信公众号文章排版引擎：把 Markdown / Word(.docx) / PDF / 纯文本转成可直接粘贴进公众号编辑器的 HTML，自动章节编号、关键词标记、引言卡、目录、代码块、图片/GIF、作者签名；主题从 references/theme-index.md 组件库按题材推荐，支持\"一键自动排版\"与按描述/参考图生成自定义主题。触发：用户提到\"公众号排版/微信排版/gzh\"、想把文章(md/docx/pdf/纯文本)转成公众号 HTML、说\"自动排版/一键排版\"公众号内容。不用于普通网页/落地页/PPT。"
+    },
+    "skills/builtin/image-editing": {
+      "name": "image-editing",
+      "description": "通用图像处理加工：改尺寸/缩放、裁剪、补边适配平台尺寸、格式转换（png/jpg/webp）、 压缩到目标大小、加文字或图片水印、圆角、多图拼接、生成缩略图、读图片信息。 基于 image_ops.py 确定性处理。 使用时机：用户说\"改尺寸\"、\"缩放图片\"、\"裁剪\"、\"压缩图片\"、\"加水印\"、\"转格式\"、 \"圆角\"、\"拼图/多图联排\"、\"缩略图\"、\"适配小红书/朋友圈尺寸\"、\"把图 pad 成 1:1\"。 和 card-*（卡片类）的区别：card-* 是\"HTML 设计→渲染出图\"， image-editing 只加工已有图片，不负责视觉设计。"
+    },
+    "skills/builtin/image-enhance": {
+      "name": "image-enhance",
+      "description": "图片增强 / 放大 / 变清晰：高质量放大（Lanczos 2x/4x）+ 去噪 + 锐化 + 自动对比度/饱和度，改善偏糊、偏暗、噪点多的图片。当用户说 图片放大、图片变清晰、提高清晰度、图片增强、去噪点、锐化、图片太糊了、放大到高清、提升画质、优化图片、图片调亮调色 时使用。基于 shared/scripts/img_enhance.py（Pillow+OpenCV）。注意：这是传统增强非 AI 超分，凭空生成细节请用 ai-image-gen 图生图。与 image-editing 区别：那个做缩放/裁切/水印等常规操作，本 SKILL 专做画质提升。"
+    },
+    "skills/builtin/infographic": {
+      "name": "infographic",
+      "description": "将数据或文字内容转化为可视化信息图，支持静态（AntV）和动画 GIF 两种模式。当用户需要制作信息图、数据可视化、流程图、对比图、动画图表、GIF 图表、思维导图、SWOT 分析图时调用。本地渲染信息图/GIF 动画；要单张静态图片 URL 用 chart-visualization，要 CSV/JSON→整页报告用 data-report"
+    },
+    "skills/builtin/meme-generator": {
+      "name": "meme-generator",
+      "description": "表情包 / Meme 生成：给图片加经典上下大字（白字黑边）做梗图，或在图上/下加配文条做反应图（'当…的时候'格式）。中英文都支持，自动换行和字号自适应。当用户说 表情包、做表情包、meme、梗图、reaction 图、配图加字、给这张图加字、做个梗、反应图、当xx的时候 时使用。基于 shared/scripts/meme_ops.py（Pillow）。与 card-quote 区别：card-quote 做精致金句卡片，meme-generator 做梗图/表情包；与 image-editing watermark 区别：那个加水印，本 SKILL 加梗字。"
+    },
+    "skills/builtin/mindmap": {
+      "name": "mindmap",
+      "description": "思维导图：把 Markdown 大纲（标题层级 + 列表）渲染成可交互思维导图 HTML，可选导出 PNG。适合知识结构、内容框架、SWOT、脑图梳理。当用户说 思维导图、脑图、mindmap、知识导图、大纲图、把要点做成脑图、内容结构图、SWOT图、树状图 时使用。基于 shared/scripts/mindmap.py（markmap 自包含 HTML + Chromium 渲染 PNG）。与 chart-visualization/infographic 区别：那些做数据图表/信息图，本 SKILL 专做层级大纲思维导图。"
+    },
+    "skills/builtin/multi-voice-dubbing": {
+      "name": "multi-voice-dubbing",
+      "description": "多角色对话配音：按 cast 和逐行对白为不同角色分配音色与情绪，合成多声线音轨和带角色名字幕。 当用户说“多角色/双人/剧本/对话配音、多人对白、不同角色不同声音、有声剧配音”时使用。 单一公共音色用 tts-voiceover；克隆本人音色用 voice-clone；整部短剧制作由 short-drama 编排。"
+    },
+    "skills/builtin/novel-writer": {
+      "name": "novel-writer",
+      "description": "长篇小说/网文连载创作：从世界观、人设和三级大纲写到逐章正文，并用文件化状态维护伏笔、前情和跨章一致性。 当用户说“写小说/网文/盐选故事、连载、续写下一章、小说大纲、人物设定、世界观、黄金三章”时使用。 通用文章用 article-outline/social-content；单段改风格或润色用 style-transfer/text-polisher。"
+    },
+    "skills/builtin/paper-explainer": {
+      "name": "paper-explainer",
+      "description": "科研论文解读：解析 arXiv/PDF 的公式与图表，提炼问题、贡献、方法、关键图和结论，再产出 B站/视频号解读视频或知乎/公众号图文。 当用户说“论文解读、讲论文、论文转视频/图文、科研科普、arXiv、学术视频”时使用。 本 SKILL 从论文做内容；video-to-article 从视频做图文，doc-convert 只转换文档格式。"
+    },
+    "skills/builtin/post-formatter": {
+      "name": "post-formatter",
+      "description": "用 PAS、AIDA、BAB、STAR、SLAY 等经典框架将主题结构化为社媒帖子。 200-250 字、20 行以内、移动端友好排版。适用于公众号、知乎、微博、LinkedIn 等长文帖子。 当用户说\"用 PAS 写\"、\"AIDA 框架\"、\"结构化帖子\"、\"套框架写\"时使用。 和 social-content 的区别：post-formatter 严格套用营销框架，social-content 偏自由写作。"
+    },
+    "skills/builtin/poster-hero": {
+      "name": "poster-hero",
+      "description": "生成 1080×1920 竖版营销海报，包含大标题、核心卖点和可选二维码，适合产品发布、活动宣传与朋友圈传播。当用户说“做竖版营销海报、活动宣传图、朋友圈海报、产品发布海报”时使用。横版金句卡用 card-quote，小红书知识卡用 card-xiaohongshu。"
+    },
+    "skills/builtin/real-lab-paper-promotion": {
+      "name": "real-lab-paper-promotion",
+      "description": "当用户需要论文小红书宣传稿与忠实截图时，为 REAL Lab AI 论文生成小红书中文宣传文案及与正文对应的原始 PDF 截图。输入本地 PDF、PDF 下载地址、arXiv 链接或编号，输出严格限长的 MD 与截图文件夹；支持修改已有稿件，不用于自动发布或普通长篇论文博客。"
+    },
+    "skills/builtin/real-lab-paper2video-v1": {
+      "name": "real-lab-paper2video-v1",
+      "description": "当用户需要论文视频、研究成果宣传片或修订成片时，制作或修订简洁优雅的论文讲解与宣传视频。将论文 PDF、arXiv 链接或素材包转为约三分钟的中文视频，使用完整论文原图、精准框选、内容动画、清晰轻快的配音配乐，并提供可编辑工程与成片检查；仅需图文时不使用本技能，通用论文解读用 paper-explainer。"
+    },
+    "skills/builtin/remove-bg": {
+      "name": "remove-bg",
+      "description": "图片去背景 / 抠图 / 换背景：用 AI 语义分割把主体从背景抠出，输出透明 PNG，或直接换成纯色（电商白底）/ 新场景背景。无需绿幕。当用户说 去背景、抠图、抠图换背景、去掉背景、透明背景、白底图、换背景、抠人像、抠产品、扣图、KO图、商品白底 时使用。基于 shared/scripts/remove_bg.py（rembg u2net）。与 green-screen 区别：green-screen 处理绿幕视频，本 SKILL 处理任意图片；与 ecom-details-image 区别：那个出电商视觉方案，本 SKILL 只做抠图。"
+    },
+    "skills/builtin/roi-calculator": {
+      "name": "roi-calculator",
+      "description": "计算内容营销 ROI：根据投放数据算出 CTR/CPC/CPM/ROAS 等指标，对比行业基准，支持单活动分析与多活动横向比较。 当用户说\"算ROI\"\"投放效果\"\"CTR/CPC/CPM/ROAS\"\"投产比\"\"广告效果\"\"投放数据分析\"\"活动ROI\"时使用。"
+    },
+    "skills/builtin/short-drama": {
+      "name": "short-drama",
+      "description": "制作多集 AI 微短剧：建立剧集圣经和角色参考，完成分集剧本、逐镜 I2V、对白审计、配音字幕 BGM 与成片，保持跨镜跨集一致性。 当用户说“AI/横屏/竖屏/微短剧、拍短剧、分集剧本、连续剧情视频、做几集短剧”时使用。 单条非剧情视频用 auto-short-video；只写单条脚本用 video-script；只生成一个视频片段用 ai-video-gen。"
+    },
+    "skills/builtin/skill-account-diagnosis": {
+      "name": "skill-account-diagnosis",
+      "description": "账号诊断/起号体检：读取已完善的画像 Profile + 近期内容数据，诊断垂直度、定位清晰度、限流降权信号、流量池阶段，给出病因→证据→处方式的起号意见与发布建议。当用户说账号诊断/起号体检/为什么没流量/是不是被限流了/账号定位诊断/起号建议/怎么起号时使用"
+    },
+    "skills/builtin/skill-algorithm-updates": {
+      "name": "skill-algorithm-updates",
+      "description": "追踪抖音、小红书、B站、微博、知乎、视频号和今日头条的算法、推荐分发、审核与变现规则变化，并分析对创作者的影响。 当用户说“算法/推荐机制变了吗、流量规则更新、为什么流量下降、平台规则变化”时使用。 内容热点用 skill-trending-topics；泛行业资讯用 skill-news-intelligence；本 SKILL 只看平台机制。"
+    },
+    "skills/builtin/skill-article-outline": {
+      "name": "skill-article-outline",
+      "description": "生成长文大纲：基于搜索分析生成 H2/H3 标题结构、段落字数目标、图表位置和 FAQ 规划，适用于公众号文章、知乎专栏、博客。 当用户说\"文章大纲\"\"长文结构\"\"公众号大纲\"\"知乎回答框架\"\"写作提纲\"\"文章框架\"\"H2/H3 结构\"时使用。"
+    },
+    "skills/builtin/skill-audience-profiler": {
+      "name": "skill-audience-profiler",
+      "description": "构建目标受众画像：分析粉丝人群特征、痛点需求、内容偏好和触达渠道，输出可执行的受众画像卡。 当用户说\"受众画像\"\"粉丝画像\"\"我的用户是谁\"\"目标人群\"\"用户痛点\"\"受众分析\"\"谁在看我\"时使用。 构建的是受众/粉丝画像，创作者自己的声音画像用 skill-voice-builder。"
+    },
+    "skills/builtin/skill-bilibili-upload": {
+      "name": "skill-bilibili-upload",
+      "description": "B站视频投稿：把视频投稿到哔哩哔哩，支持标题/简介/分区/标签/封面/转载声明/定时发布。 当用户说\"投稿B站\"\"发B站\"\"上传到哔哩哔哩\"\"B站视频发布\"\"投个稿\"\"发到bilibili\"时使用。 包装成熟的 biliup CLI，扫码登录 + cookie 复用。"
+    },
+    "skills/builtin/skill-brand-onboarding": {
+      "name": "skill-brand-onboarding",
+      "description": "创作者/品牌入驻：通过结构化访谈收集视觉风格、内容调性、受众画像和运营目标，生成完整的账号画像档案。 当用户说\"账号入驻\"\"建档案\"\"新账号建立画像\"\"品牌入驻\"\"从零建号\"\"完善账号信息\"\"onboarding\"时使用。 产出覆盖多维度的完整账号档案；只建声音画像用 skill-voice-builder，只建受众画像用 skill-audience-profiler。"
+    },
+    "skills/builtin/skill-campaign-planner": {
+      "name": "skill-campaign-planner",
+      "description": "活动/营销策划（国内本地化）：为节日营销、电商大促（618/双11/年货节）、新品发布、活动造势 制定完整方案——目标拆解、营销节奏（预热-爆发-返场）、多平台内容矩阵、互动玩法、KOL 分层、 预算分配、风险合规、效果指标。当用户说\"营销方案\"\"活动策划\"\"大促方案\"\"618/双11 怎么做\" \"节日营销\"\"新品发布方案\"\"造势\"\"campaign\"\"营销节奏\"\"怎么搞活动\"时使用。"
+    },
+    "skills/builtin/skill-carousel-planner": {
+      "name": "skill-carousel-planner",
+      "description": "规划轮播图/多图笔记的分页结构：封面 Hook、内容节奏、每页文案和视觉方向、CTA 设计，附互动评分。 当用户说\"轮播图策划\"\"多图笔记\"\"图集结构\"\"分页设计\"\"九宫格怎么排\"\"每页写什么\"\"carousel\"时使用。 本 SKILL 出分页结构与文案规划（策划层）；实际渲染卡片图用 card-xiaohongshu / xhs-note-creator。"
+    },
+    "skills/builtin/skill-channels-upload": {
+      "name": "skill-channels-upload",
+      "description": "微信视频号发布：把竖版短视频发布到微信视频号（channels.weixin.qq.com）。当用户说 \"发视频号\"\"上传视频号\"\"视频号发布\"\"发到微信视频号\"\"视频号投稿\"时使用。基于通用浏览器 发布框架（Playwright + 登录态持久化），微信扫码登录。"
+    },
+    "skills/builtin/skill-collab-proposal": {
+      "name": "skill-collab-proposal",
+      "description": "品牌合作方案与联名策划。当用户提到\"品牌合作\"、\"商单方案\"、\"合作报价\"、\"联名\"、\"联动方案\"、 \"博主合作\"、\"品牌植入\"、\"商务合作\"、\"合作提案\"时触发。支持两种模式：商单方案（品牌找上门， 基于 KOL 定价表生成报价、内容形式、排期、KPI 预估）和联名策划（与博主/品牌联动，生成双方 优势互补、内容分工、互推策略）。"
+    },
+    "skills/builtin/skill-comment-insights": {
+      "name": "skill-comment-insights",
+      "description": "评论区量化分析：对一批评论做情感分析（正/中/负占比 + 代表评论）、高频词与短语提取、 以及需求/吐槽/提问的诉求挖掘，为内容复盘和选题反哺提供数据。当用户说\"评论情感分析\" \"评论区分析\"\"用户在说什么\"\"评论正负面比例\"\"评论高频词\"\"评论关键词\"\"口碑分析\"\"评论词云\" \"用户诉求\"\"评论区吐槽\"时使用。基于 jieba（分词）+ SnowNLP（情感）+ 社媒情感词典。"
+    },
+    "skills/builtin/skill-community-ops": {
+      "name": "skill-community-ops",
+      "description": "评论区运营与舆情危机应对：为一批评论生成分层回复模板（赞美/提问/求购/杠精/黑粉） 与分级处理规则，从评论中挖掘选题反哺内容，负面事件时做危机分级 + 声明草稿 + 统一口径。 当用户说\"回复评论\"、\"评论区运营\"、\"评论怎么回\"、\"钓评论\"、\"引导互动\"、 \"评论区选题\"、\"舆情\"、\"危机公关\"、\"差评\"、\"黑粉\"、\"被骂了\"、\"道歉声明\"、 \"统一口径\"、\"负面缠上来了\"、\"翻车了怎么办\"时触发。 和 skill-quality-gate 的区别：quality-gate 是发布前合规质检， community-ops 是发布后的评论互动与危机响应。"
+    },
+    "skills/builtin/skill-competitor-analysis": {
+      "name": "skill-competitor-analysis",
+      "description": "分析竞品账号的内容策略，拆解选题、格式、爆款规律和互动模式，输出差异化机会与行动建议。 当用户说\"分析竞品\"\"竞品账号\"\"对标账号\"\"拆解爆款\"\"竞品在做什么\"\"对手内容策略\"\"竞争分析\"时使用。 和 skill-content-gap-analysis 的区别：本 SKILL 拆解具体竞品账号的内容策略与爆款规律； content-gap-analysis 从赛道整体供需找\"没人做好\"的蓝海选题空白。"
+    },
+    "skills/builtin/skill-content-calendar": {
+      "name": "skill-content-calendar",
+      "description": "生成月度社媒内容排期表：逐条选题+角度+视觉方向，覆盖小红书/抖音/B站/微博。 当用户说\"内容排期\"\"月度日历\"\"发布计划\"\"内容日历\"\"排期表\"\"这个月发什么\"\"内容节奏表\"时使用。 消费 skill-content-strategy 定义的支柱与 shared 频率基线，只出具体排期不重复定义支柱理论。"
+    },
+    "skills/builtin/skill-content-calendar-log": {
+      "name": "skill-content-calendar-log",
+      "description": "统一内容日历底座。记录每次发布（发布页/对话页均自动落库）、用户排期、平台活动/节日/特殊日期到 一个时间线，并供 Agent 规划前读回。当用户说\"内容日历\"\"日历里有什么\"\"接下来发什么\"\"这周发了啥\" \"把这个活动记到日历\"\"最近的发布节奏\"\"哪个平台该更新了\"时触发。是发布时间线的权威底座， 与 skill-publish-log（指标底座）互补：本底座管\"何时发什么/该做什么\"，publish-log 管\"每条数据表现\"。"
+    },
+    "skills/builtin/skill-content-gap-analysis": {
+      "name": "skill-content-gap-analysis",
+      "description": "分析社媒赛道的内容空白，发现高需求低竞争的蓝海选题机会。 当用户说\"蓝海选题\"\"内容空白\"\"没人做的选题\"\"选题机会\"\"高需求低竞争\"\"差异化选题\"\"内容缺口\"时使用。 和 skill-competitor-analysis 的区别：本 SKILL 从赛道供需交叉验证找蓝海选题空白； competitor-analysis 拆解具体竞品账号的内容策略。"
+    },
+    "skills/builtin/skill-content-matrix": {
+      "name": "skill-content-matrix",
+      "description": "将内容支柱与多种格式交叉，生成选题矩阵，每个格子产出一个可直接执行的选题。 当用户说\"选题矩阵\"\"批量选题\"\"选题池\"\"内容矩阵\"\"一次多个选题\"\"支柱×格式\"\"选题规划表\"时使用。 和 skill-topic-evaluator 的区别：本 SKILL 批量生成选题池；topic-evaluator 评估单个选题是否值得做。"
+    },
+    "skills/builtin/skill-content-postmortem": {
+      "name": "skill-content-postmortem",
+      "description": "内容复盘与爆款规律提炼。两种模式：(A) 单条复盘 — 分析一条已发布内容为什么爆/扑， 从 Hook、结构、选题、时间、平台适配等维度拆解原因；(B) 规律提炼 — 从多条内容中 提炼爆款共同特征、总结可复制的爆款公式。当用户说\"这条为什么火了\"、\"为什么扑了\"、 \"复盘\"、\"分析数据\"、\"爆款规律\"、\"总结规律\"、\"爆款公式\"、\"内容复盘\"、\"什么规律\"时触发。"
+    },
+    "skills/builtin/skill-content-repurposing": {
+      "name": "skill-content-repurposing",
+      "description": "将一篇内容拆解改编到小红书、抖音、B站、微博等多平台，适配各平台原生格式和风格。 当用户说\"一稿多发\"\"改编到各平台\"\"内容复用\"\"多平台适配\"\"这篇改成小红书/抖音\"\"转成其他平台\"\"一鱼多吃\"时使用。 和 skill-cross-platform-diff 的区别：diff 做平台差异洞察分析（发现层）；本 SKILL 实际改写内容到各平台。 和 skill-cross-platform-publish 的区别：本 SKILL 只改写适配内容，cross-platform-publish 负责实际一键分发到多平台。"
+    },
+    "skills/builtin/skill-content-strategy": {
+      "name": "skill-content-strategy",
+      "description": "制定全面的内容策略方案：内容支柱架构、受众路径规划、90 天节奏原则、分发渠道策略、KPI 体系，输出可执行的策略文档。 当用户说\"内容策略\"\"策略方案\"\"内容规划\"\"怎么做内容\"\"内容支柱\"\"增长策略\"\"涨粉策略\"时使用。 元策略层，只出框架不出具体排期表（排期用 skill-content-calendar）。"
+    },
+    "skills/builtin/skill-cross-platform-diff": {
+      "name": "skill-cross-platform-diff",
+      "description": "跨平台内容差异深度分析。分析同一话题/内容在不同平台（小红书、抖音、B站、知乎、 微博、公众号、今日头条、X 等）的呈现差异：内容形式、受众偏好、话语体系、流量逻辑、变现路径。 帮创作者理解\"同一个内容在不同平台应该怎么做\"。当用户说\"小红书和抖音有什么区别\"、 \"这个话题在B站怎么做\"、\"跨平台差异\"、\"不同平台\"、\"各平台怎么做\"、\"平台特点\"时触发。 和 skill-content-repurposing 的区别：repurposing 做格式适配和内容改写， cross-platform-diff 做深度差异分析和策略洞察。"
+    }
+  }
+}

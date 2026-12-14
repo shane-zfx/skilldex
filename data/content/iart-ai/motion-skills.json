@@ -1,0 +1,44 @@
+{
+  "skills": {
+    "skills/animated-infographic": {
+      "name": "animated-infographic",
+      "description": "This skill should be used when the user asks to \"make an animated infographic\", \"create an infographic video\", \"build an infographic animation\", \"animate an explainer infographic\", \"do a sequenced reveal of icons and stats\", \"animate icons with key numbers and connectors\", or \"lay out a designed…"
+    },
+    "skills/animation-principles": {
+      "name": "animation-principles",
+      "description": "This skill should be used when the user asks to \"make this animation feel natural\", \"fix motion that feels stiff/floaty/cheap\", \"my animation looks robotic\", \"choose an easing curve\", \"how do I use the Graph Editor\", \"add overshoot or bounce\", \"Easy Ease isn't enough\", \"make snappy motion\", \"pick a…"
+    },
+    "skills/chart-animation": {
+      "name": "chart-animation",
+      "description": "This skill should be used when the user asks to \"make a bar chart race\", \"turn a CSV into a video\", \"make a motion graphic from these numbers/percentages/statistics\" (any short video whose subject is a set of figures), \"build an animated data visualization\", \"create an animated statistics video\",…"
+    },
+    "skills/explainer-video": {
+      "name": "explainer-video",
+      "description": "This skill should be used when the user asks to \"make an explainer video\", \"a 30-second explainer\" (any request for an N-second explainer is a video, even without the word), \"turn this into a short explainer\", \"write a script and storyboard for a product video\", \"produce a how-it-works/onboarding…"
+    },
+    "skills/javascript-animation": {
+      "name": "javascript-animation",
+      "description": "This skill should be used when the user asks to \"draw every frame in JavaScript\", \"make an animation with no image assets\", \"animate this in code / on a canvas\", \"make a hand-drawn style animated video\", \"turn this into a short animated film\", \"make an animated explainer drawn in code\", \"make an…"
+    },
+    "skills/lower-thirds": {
+      "name": "lower-thirds",
+      "description": "Make animated lower thirds and other broadcast overlays (name straps, corner bugs, subscribe reminders, scripture or song titles) as transparent video files, drawn frame by frame in JavaScript on a canvas and rendered to WebM with alpha for OBS and browsers, or ProRes 4444 for Premiere Pro, DaVinci…"
+    },
+    "skills/motion-art-direction": {
+      "name": "motion-art-direction",
+      "description": "This skill should be used when the user asks to \"direct a motion graphics video\", \"do creative/art direction for a video\", \"define a motion language\", \"set the tone and pacing\", \"make the animation feel consistent\", \"decide what to animate (and what not to)\", \"turn a brief/brand into motion…"
+    },
+    "skills/remotion-video": {
+      "name": "remotion-video",
+      "description": "This skill should be used when the user asks to \"make a video with Remotion\", \"create a programmatic/data-driven video in React\", \"render an MP4/GIF from code\", \"animate with useCurrentFrame/interpolate/spring\", \"sync video to audio/beats\", or \"render a templated video per record headlessly\", or…"
+    },
+    "skills/repo-launch-video": {
+      "name": "repo-launch-video",
+      "description": "Make a short launch or release video for a software project from its own repository. Reads the README, package manifest, changelog and examples, collects only facts the repo states, then shows the real thing (its actual code, commands, output and API names) moving on one continuous stage instead of…"
+    },
+    "skills/talking-head-b-roll": {
+      "name": "talking-head-b-roll",
+      "description": "Add b-roll motion graphics to a talking-head video. Transcribes the recording with word timings, decides line by line when the speaker is shown, when a graphic is laid over them and when a full-frame graphic covers them, draws each graphic from what is actually said (numbers, comparisons, steps,…"
+    }
+  }
+}

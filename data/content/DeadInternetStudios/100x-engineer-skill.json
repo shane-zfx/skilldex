@@ -1,0 +1,144 @@
+{
+  "skills": {
+    "plugins/100x/skills/100x": {
+      "name": "100x",
+      "description": "Use when the owner types 100x, with or without a brief, or asks for a prototype worth keeping. Runs one thread from brief to a finished, reviewed, screenshot-proven prototype with a report. A message that starts with 100x is a brief to build, even when the brief holds the name of a mode below as a…",
+      "zh": "从需求到值得保留的原型，一条线跑完"
+    },
+    "plugins/100x/skills/100x-adhd": {
+      "name": "100x-adhd",
+      "description": "Use for /100x-adhd, or when the owner wants short back and forth: 'adhd mode', 'go back and forth with me', 'ask me questions', 'talk it through'. Small turns: at most three points, one question, then wait. It answers questions about the project and shapes a loose idea into a brief, one question at…",
+      "zh": "短平快的来回问答模式"
+    },
+    "plugins/100x/skills/100x-bakeoff": {
+      "name": "100x-bakeoff",
+      "description": "Use for /100x-bakeoff, or when the owner asks whether 100x makes better prototypes than the same agent without it: 'does 100x help', 'run the bake-off', 'compare with and without the skill'. Runs a blind skill-off against skill-on comparison from the protocol and answers with one honest paragraph…",
+      "zh": "对比用和不用 100x 做出的原型哪个更好"
+    },
+    "plugins/100x/skills/100x-continue": {
+      "name": "100x-continue",
+      "description": "Use for /100x-continue, or when a 100x run stopped and the owner says to pick it up: 'continue the run', 'resume the 100x run'. A watchdog message asks for the same. Resumes the unfinished run in this folder from its last true state.",
+      "zh": "接着跑一次中断的 100x 运行"
+    },
+    "plugins/100x/skills/100x-grind": {
+      "name": "100x-grind",
+      "description": "Use for /100x-grind, or when the owner wants work judged and fixed until a judge says yes: 'grind it', 'keep going until it is ready to ship', 'do not stop until the judge is happy'. Keeps judge rounds going past the usual count until a fresh judge says ready to ship with no blocker or major…",
+      "zh": "反复评判和修改，直到评审说通过"
+    },
+    "plugins/100x/skills/100x-judge": {
+      "name": "100x-judge",
+      "description": "Use for /100x-judge, or when the owner wants a second model to judge what 100x already built: 'judge it', 'is this ready to ship'. Runs judge rounds, triage and fixes, and builds nothing new. Stage 6 of a normal build runs these same rounds.",
+      "zh": "让第二个模型评判 100x 已经做出的东西"
+    },
+    "plugins/100x/skills/100x-mockup": {
+      "name": "100x-mockup",
+      "description": "Use for /100x-mockup, or when the owner wants to see an idea as running code fast: 'mock it up', 'just show me'. Only the moment has to work. It runs no judges, takes about 15 minutes and ends UNREVIEWED, and says so on its card and in the final message.",
+      "zh": "快速把想法做成能运行的代码看看"
+    },
+    "plugins/100x/skills/100x-overnight": {
+      "name": "100x-overnight",
+      "description": "Use for /100x-overnight, or when the owner is leaving and wants finished prototypes waiting: 'while I sleep', 'I'm leaving', 'build these tonight', several briefs at once. Sets the clock, arms the watchdog, runs one brief here or one child per brief, and ends with the report ranking.",
+      "zh": "离开期间自动做好原型，回来就能看"
+    },
+    "plugins/100x/skills/100x-report": {
+      "name": "100x-report",
+      "description": "Use for /100x-report, or when the owner comes back and asks what 100x finished: 'what got built', 'show me the report', 'morning report'. Ranks the finished runs, says what each is and why the judge held any back, lists the runs still being built, and opens the gallery page. Nothing builds.",
+      "zh": "汇报 100x 完成了什么"
+    },
+    "plugins/100x/skills/100x-setup": {
+      "name": "100x-setup",
+      "description": "Use for /100x-setup, or when the owner wants to choose the models, effort or judge for 100x, or a 100x doctor check says settings are missing. Asks one question, 'which models do which job', sorts the answer into jobs and saves it.",
+      "zh": "选择 100x 用的模型、投入程度和评审"
+    },
+    "plugins/100x/skills/100x-solo": {
+      "name": "100x-solo",
+      "description": "Use for /100x-solo, or when the owner wants a whole 100x run done by this one model in this one chat, with no subagents, no helpers and no second model: 'solo', 'do it all yourself', 'never delegate'. Same pipeline as 100x. It judges its own work in writing at every step, as a stranger would, and…",
+      "zh": "整个 100x 流程由当前这一个模型独自完成"
+    },
+    "plugins/100x/skills/100x-status": {
+      "name": "100x-status",
+      "description": "Use for /100x-status, or when the owner asks where a 100x project is at: 'where are we at', 'explain where this run is'. Answers in at most six lines: stage, done, next, risks, and the one thing waiting on the owner. Nothing builds. Not for git status, build status or the status of any tool but a…",
+      "zh": "说明某个 100x 项目进行到哪了"
+    },
+    "plugins/100x/skills/100x-wrapup": {
+      "name": "100x-wrapup",
+      "description": "Use for /100x-wrapup, or when a deadline is close and a project must just work: 'wrap it up', 'I have until 5pm'. The main path runs from a clean start, everything unfinished is hidden or removed cleanly, and a short note says what is what. No new features.",
+      "zh": "临近截止时收尾，确保项目能用"
+    },
+    "skills/100x": {
+      "name": "100x",
+      "description": "Use when the owner types 100x, with or without a brief, or asks for a prototype worth keeping. Runs one thread from brief to a finished, reviewed, screenshot-proven prototype with a report. A message that starts with 100x is a brief to build, even when the brief holds the name of a mode below as a…",
+      "zh": "从需求到值得保留的原型，一条线跑完"
+    },
+    "skills/100x-adhd": {
+      "name": "100x-adhd",
+      "description": "Use for /100x-adhd, or when the owner wants short back and forth: 'adhd mode', 'go back and forth with me', 'ask me questions', 'talk it through'. Small turns: at most three points, one question, then wait. It answers questions about the project and shapes a loose idea into a brief, one question at…",
+      "zh": "短平快的来回问答模式"
+    },
+    "skills/100x-bakeoff": {
+      "name": "100x-bakeoff",
+      "description": "Use for /100x-bakeoff, or when the owner asks whether 100x makes better prototypes than the same agent without it: 'does 100x help', 'run the bake-off', 'compare with and without the skill'. Runs a blind skill-off against skill-on comparison from the protocol and answers with one honest paragraph…",
+      "zh": "对比用和不用 100x 做出的原型哪个更好"
+    },
+    "skills/100x-continue": {
+      "name": "100x-continue",
+      "description": "Use for /100x-continue, or when a 100x run stopped and the owner says to pick it up: 'continue the run', 'resume the 100x run'. A watchdog message asks for the same. Resumes the unfinished run in this folder from its last true state.",
+      "zh": "接着跑一次中断的 100x 运行"
+    },
+    "skills/100x-grind": {
+      "name": "100x-grind",
+      "description": "Use for /100x-grind, or when the owner wants work judged and fixed until a judge says yes: 'grind it', 'keep going until it is ready to ship', 'do not stop until the judge is happy'. Keeps judge rounds going past the usual count until a fresh judge says ready to ship with no blocker or major…",
+      "zh": "反复评判和修改，直到评审说通过"
+    },
+    "skills/100x-judge": {
+      "name": "100x-judge",
+      "description": "Use for /100x-judge, or when the owner wants a second model to judge what 100x already built: 'judge it', 'is this ready to ship'. Runs judge rounds, triage and fixes, and builds nothing new. Stage 6 of a normal build runs these same rounds.",
+      "zh": "让第二个模型评判 100x 已经做出的东西"
+    },
+    "skills/100x-mockup": {
+      "name": "100x-mockup",
+      "description": "Use for /100x-mockup, or when the owner wants to see an idea as running code fast: 'mock it up', 'just show me'. Only the moment has to work. It runs no judges, takes about 15 minutes and ends UNREVIEWED, and says so on its card and in the final message.",
+      "zh": "快速把想法做成能运行的代码看看"
+    },
+    "skills/100x-overnight": {
+      "name": "100x-overnight",
+      "description": "Use for /100x-overnight, or when the owner is leaving and wants finished prototypes waiting: 'while I sleep', 'I'm leaving', 'build these tonight', several briefs at once. Sets the clock, arms the watchdog, runs one brief here or one child per brief, and ends with the report ranking.",
+      "zh": "离开期间自动做好原型，回来就能看"
+    },
+    "skills/100x-report": {
+      "name": "100x-report",
+      "description": "Use for /100x-report, or when the owner comes back and asks what 100x finished: 'what got built', 'show me the report', 'morning report'. Ranks the finished runs, says what each is and why the judge held any back, lists the runs still being built, and opens the gallery page. Nothing builds.",
+      "zh": "汇报 100x 完成了什么"
+    },
+    "skills/100x-setup": {
+      "name": "100x-setup",
+      "description": "Use for /100x-setup, or when the owner wants to choose the models, effort or judge for 100x, or a 100x doctor check says settings are missing. Asks one question, 'which models do which job', sorts the answer into jobs and saves it.",
+      "zh": "选择 100x 用的模型、投入程度和评审"
+    },
+    "skills/100x-solo": {
+      "name": "100x-solo",
+      "description": "Use for /100x-solo, or when the owner wants a whole 100x run done by this one model in this one chat, with no subagents, no helpers and no second model: 'solo', 'do it all yourself', 'never delegate'. Same pipeline as 100x. It judges its own work in writing at every step, as a stranger would, and…",
+      "zh": "整个 100x 流程由当前这一个模型独自完成"
+    },
+    "skills/100x-status": {
+      "name": "100x-status",
+      "description": "Use for /100x-status, or when the owner asks where a 100x project is at: 'where are we at', 'explain where this run is'. Answers in at most six lines: stage, done, next, risks, and the one thing waiting on the owner. Nothing builds. Not for git status, build status or the status of any tool but a…",
+      "zh": "说明某个 100x 项目进行到哪了"
+    },
+    "skills/100x-wrapup": {
+      "name": "100x-wrapup",
+      "description": "Use for /100x-wrapup, or when a deadline is close and a project must just work: 'wrap it up', 'I have until 5pm'. The main path runs from a clean start, everything unfinished is hidden or removed cleanly, and a short note says what is what. No new features.",
+      "zh": "临近截止时收尾，确保项目能用"
+    },
+    "standalone/prove-it": {
+      "name": "prove-it",
+      "description": "Use before claiming work is done, fixed, working or passing, and before committing or opening a PR. Runs the smallest real check that could prove the claim wrong, shows the evidence, and states exactly what was checked and what was not. Triggers: done, fixed, works, passing, ready, ship it, tests…",
+      "zh": "宣称完成之前，先用最小的真实检查证明"
+    },
+    "vendor/unslop-text": {
+      "name": "unslop-text",
+      "description": "Rewrites padded, stock or stiff text so it reads plain and natural, then checks the result: a changed number, code block, link or placeholder fails, and a lost name, negation, hedge or condition warns. Works on English text: game and app UI strings (JSON, .xcstrings, .properties, .strings, Android…",
+      "zh": "把冗长、套话、生硬的文字改得平实自然"
+    }
+  }
+}

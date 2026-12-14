@@ -1,0 +1,60 @@
+{
+  "skills": {
+    "skills/skills/mirrord-beyond": {
+      "name": "mirrord-beyond",
+      "description": "Help users set up and use mirrord Beyond, which runs a local process against workloads outside Kubernetes (docs section \"Beyond Kubernetes\"; the CLI, dashboard and config call them serverless workloads and `serverless/` targets). Two tracks. ECS setup, for platform teams - wire an existing Amazon…"
+    },
+    "skills/skills/mirrord-chaos": {
+      "name": "mirrord-chaos",
+      "description": "Help users chaos test their app with mirrord: inject artificial latency or connection errors into a mirrord session's outgoing traffic via per-session chaos rules managed with the `mirrord chaos` CLI. Use when a user wants to add latency or delay to outgoing connections or a dependency (e.g. a slow…"
+    },
+    "skills/skills/mirrord-ci": {
+      "name": "mirrord-ci",
+      "description": "Help users set up mirrord in CI pipelines for testing against real Kubernetes environments. Use when users want to run end-to-end tests, integration tests, or automated tests in CI using mirrord to connect to staging/shared clusters."
+    },
+    "skills/skills/mirrord-config": {
+      "name": "mirrord-config",
+      "description": "Helps users generate, edit, and validate mirrord.json configuration files for mirrord (MetalBear). Use when the user runs mirrord from the VS Code or IntelliJ extension or with `mirrord exec`, needs feedback on or changes to an existing mirrord.json, or needs mirrord.json options (env/fs/network)…"
+    },
+    "skills/skills/mirrord-db-branching": {
+      "name": "mirrord-db-branching",
+      "description": "Helps users configure mirrord.json for database branching, enabling isolated database copies for safe development and testing. Use when the user wants to set up MySQL, MariaDB, PostgreSQL, MSSQL, MongoDB, Redis, DynamoDB, ClickHouse, Google Spanner, Amazon S3, turbopuffer, or generic branches,…"
+    },
+    "skills/skills/mirrord-header-propagation": {
+      "name": "mirrord-header-propagation",
+      "description": "Makes a codebase propagate W3C baggage (the `baggage` header carrying `mirrord-session=<key>`) end to end, so mirrord HTTP filters, preview environments, and queue splitting can route a whole request chain to one developer's session. Detects existing OpenTelemetry, Datadog, or other tracing that…"
+    },
+    "skills/skills/mirrord-kafka": {
+      "name": "mirrord-kafka",
+      "description": "Helps DevOps engineers configure mirrord Operator's Kafka queue splitting feature end-to-end. Generates the MirrordSplitConfig and MirrordPropertyList Kubernetes CRD YAMLs (the current resources; MirrordKafkaTopicsConsumer + MirrordKafkaClientConfig are deprecated but still supported), the matching…"
+    },
+    "skills/skills/mirrord-operator": {
+      "name": "mirrord-operator",
+      "description": "Help users install and configure the mirrord Operator for team/enterprise environments. Use when users ask about operator setup, Helm installation, cloud API key or license configuration, air-gapped/offline licensing, enabling features (queue splitting, DB branching, preview environments,…"
+    },
+    "skills/skills/mirrord-prev-env": {
+      "name": "mirrord-prev-env",
+      "description": "Help users create and manage mirrord preview environments — running a modified service as an isolated pod in a shared Kubernetes cluster, scoped by an environment key and HTTP/queue traffic filtering, so teams can validate and review changes against real traffic without affecting live services. Use…"
+    },
+    "skills/skills/mirrord-propagation-discovery": {
+      "name": "mirrord-propagation-discovery",
+      "description": "Scans a live Kubernetes environment with `mirrord dump` to find an identifier mirrord can filter traffic on: a header, a `baggage` or `tracestate` member, a tenant or user id, a trace id (W3C, B3, X-Ray, Google, Jaeger), a JWT claim, a cookie, a path segment, or a JSON body field that is present on…"
+    },
+    "skills/skills/mirrord-quickstart": {
+      "name": "mirrord-quickstart",
+      "description": "Guide users from zero to their first working mirrord session — check system requirements, install mirrord via CLI, VS Code, or IntelliJ, run a first session against a Kubernetes target, and verify the connection. Use when a user is new to mirrord, wants to install it, needs help running their first…"
+    },
+    "skills/skills/mirrord-replay": {
+      "name": "mirrord-replay",
+      "description": "Help users and AI agents send an HTTP request that a mirrord session already received to the local application again with the `mirrord replay` CLI, instead of triggering it through the cluster again. Use when a user iterates on a handler that sits behind other services, debugs a failing request on…"
+    },
+    "skills/skills/mirrord-temporal": {
+      "name": "mirrord-temporal",
+      "description": "Helps DevOps engineers configure mirrord Operator's Temporal task queue splitting feature end-to-end. Generates the MirrordSplitConfig and MirrordPropertyList Kubernetes CRD YAMLs, the matching mirrord.json split_queues section with message_filter and jq_filter, and Helm value guidance. Use this…"
+    },
+    "skills/skills/mirrord-up": {
+      "name": "mirrord-up",
+      "description": "Helps users write and run a mirrord-up.yaml, the config `mirrord up` reads to run one or more local services against a Kubernetes cluster. This is the default for any new mirrord config, for one service or several. Use when the user wants to run or debug a local process against the cluster from the…"
+    }
+  }
+}

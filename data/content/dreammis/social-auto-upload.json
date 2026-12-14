@@ -1,0 +1,80 @@
+{
+  "skills": {
+    "skills/alipay-upload": {
+      "name": "alipay-upload",
+      "description": "使用 social-auto-upload 的 `sau alipay` 登录支付宝生活号并发布视频。Use when 用户要向支付宝生活号发布视频或检查创作账号状态。"
+    },
+    "skills/baijiahao-upload": {
+      "name": "baijiahao-upload",
+      "description": "使用 social-auto-upload 的 `sau baijiahao` 登录百家号、检查账号并发布视频。Use when 用户要向百家号发布视频或核验百家号登录状态。"
+    },
+    "skills/bilibili-upload": {
+      "name": "bilibili-upload",
+      "description": "当 agent 需要通过已安装的 `sau` CLI 完成 Bilibili 登录、账号校验或视频上传时使用这个 skill。优先使用 `sau bilibili ...`，程序会自动准备 `biliup`，不要求用户手动安装。"
+    },
+    "skills/dayu-upload": {
+      "name": "dayu-upload",
+      "description": "通过 social-auto-upload 的 sau CLI 完成大鱼号登录、账号核验、视频和文章的立即或定时发布，以及原作品结果查询。文章接收 HTML、Markdown 或 TXT 文件，Markdown 可选择主题。适用于已安装 sau 的环境，无需先阅读上传器源码。"
+    },
+    "skills/douyin-upload": {
+      "name": "douyin-upload",
+      "description": "当 agent 需要通过已安装的 `sau` CLI 完成抖音登录、cookie 校验、视频上传或图文发布时使用这个 skill。该 skill 适用于已经安装 `social-auto-upload` 且可调用 `sau` 命令的环境。优先使用这个 skill 进行稳定的命令式抖音工作流，而不是一开始就阅读 uploader 源码。"
+    },
+    "skills/facebook-upload": {
+      "name": "facebook-upload",
+      "description": "使用 sau CLI 登录 Facebook 个人主页，立即发布视频或图文，查询原作品、移至垃圾箱或永久删除。"
+    },
+    "skills/hupu-upload": {
+      "name": "hupu-upload",
+      "description": "使用 social-auto-upload 的 `sau hupu` 登录虎扑并发布视频，可指定封面。Use when 用户要向虎扑发布视频或检查虎扑账号状态。"
+    },
+    "skills/instagram-upload": {
+      "name": "instagram-upload",
+      "description": "使用 sau CLI 在 Instagram 独立网页登录、立即发布 Reels/单图/轮播、核验原作品并移至最近删除。"
+    },
+    "skills/kuaishou-upload": {
+      "name": "kuaishou-upload",
+      "description": "当 agent 需要通过已安装的 `sau` CLI 完成快手登录、cookie 校验、视频上传或图文发布时使用这个 skill。该 skill 适用于已经安装 `social-auto-upload` 且可调用 `sau` 命令的环境。优先使用这个 skill 进行稳定的命令式快手工作流，而不是一开始就阅读 uploader 源码。"
+    },
+    "skills/meta-upload": {
+      "name": "meta-upload",
+      "description": "使用 sau CLI 登录 Facebook Page，发布视频或图文、设置北京时间排期、查询原作品并删除。"
+    },
+    "skills/social-auto-upload": {
+      "name": "social-auto-upload",
+      "description": "为 social-auto-upload 提供总入口，按平台和内容类型选择对应发布流程。Use when 用户要在本仓库支持的平台发布视频、文章或图文，或需要把内容分发到多个指定平台。"
+    },
+    "skills/tencent-upload": {
+      "name": "tencent-upload",
+      "description": "使用 social-auto-upload 的 `sau tencent` 登录视频号并发布或定时发布视频、保存草稿。Use when 用户要向微信视频号发布视频或检查视频号账号状态。"
+    },
+    "skills/tiktok-upload": {
+      "name": "tiktok-upload",
+      "description": "使用仓库现有 Patchright/Playwright Chrome 上传器登录并发布 TikTok 视频。Use when 用户要发布 TikTok 视频，且当前环境可访问本仓库及其本地 Chrome 配置。"
+    },
+    "skills/wechat-upload": {
+      "name": "wechat-upload",
+      "description": "使用 social-auto-upload 的 sau CLI 登录微信公众平台、发布图文文章，支持摘要、作者、独立封面、创作来源声明与群发通知；发表最后一步的管理员扫码验证由账号管理员本人完成。"
+    },
+    "skills/weibo-upload": {
+      "name": "weibo-upload",
+      "description": "使用 social-auto-upload 的 `sau weibo` 登录微博并发布视频，可指定封面。Use when 用户要向微博发布视频或检查微博账号状态。"
+    },
+    "skills/xiaohongshu-upload": {
+      "name": "xiaohongshu-upload",
+      "description": "当 agent 需要通过已安装的 `sau` CLI 完成小红书登录、cookie 校验、视频上传或图文发布时使用这个 skill。该 skill 适用于已经安装 `social-auto-upload` 且可调用 `sau` 命令的环境。优先使用这个 skill 进行稳定的命令式小红书工作流，而不是一开始就阅读 uploader 源码。"
+    },
+    "skills/xueqiu-upload": {
+      "name": "xueqiu-upload",
+      "description": "通过 social-auto-upload 的 sau CLI 登录和核验雪球账号，发布 HTML、Markdown 或 TXT 长文，保留原稿段间配图、原生文字结构与独立封面，并查询原作品确认结果。适用于雪球创作者平台，不支持定时或视频。"
+    },
+    "skills/youtube-upload": {
+      "name": "youtube-upload",
+      "description": "使用 social-auto-upload 的 `sau youtube` 登录 YouTube 并上传、安排定时或设置视频可见范围。Use when 用户要向 YouTube 发布或定时发布视频，或检查 Google/YouTube 登录状态。"
+    },
+    "skills/zhihu-upload": {
+      "name": "zhihu-upload",
+      "description": "使用 social-auto-upload 的 sau CLI 登录知乎、发布文章或视频，并按作品链接核对结果；支持原稿位置配图与视频领域、声明选项。"
+    }
+  }
+}

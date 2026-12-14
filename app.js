@@ -19,9 +19,11 @@
   const HIT_PREVIEW = 6;                // matching inner skills named under a pack
   const NARROW_HERO_PX = 700;           // below this the hero shows every other avatar
   const TOP_BUTTON_AFTER = 0.9;         // show "back to top" once this share of the hero is gone
-  const DEFAULT_SORT = 'stars';
+  const DEFAULT_SORT = 'rising';        // the directory opens on the fastest risers
+  const FALLBACK_SORT = 'stars';        // used until there are star gains to rank by
   const LANG_KEY = 'skilldex-lang';
-  const FILES = { skills: 'data/skills.json', config: 'config.json', words: 'data/descriptions.json', meta: 'data/meta.json', packs: 'data/packs.json' };
+  const FILES = { skills: 'data/skills.json', config: 'config.json', words: 'data/descriptions.json', meta: 'data/meta.json', packs: 'data/packs.json', has: 'data/content/index.json' };
+  const CONTENT_DIR = 'data/content/';  // one file per skill pack with what its skills say of themselves, fetched when its row is opened
   const TAU = Math.PI * 2;
 
   // The hero: avatars orbit the search box on tilted circles.
@@ -195,7 +197,8 @@
   const rows = $('rows'), inputs = [$('q'), $('q2')];
   let all = [], failed = false, minStars = 0, updatedAt = '', trendFrom = '';
   let view = { list: [], words: [], mark: null, shown: 0 };          // what is on screen now
-  const openPacks = new Set(), openWays = new Set();                  // rows the reader has expanded
+  const openPacks = new Set(), openWays = new Set();
+  const said = new Map();                                             // pack id -> what its skills say of themselves, once fetched (null while on its way)                  // rows the reader has expanded
 
   const host = location.hostname, first = location.pathname.split('/').filter(Boolean)[0];
   const repo = host.endsWith('.github.io') && first ? `${host.split('.')[0]}/${first}` : document.documentElement.dataset.repo;
@@ -240,7 +243,7 @@
     // npx is the one command shown by default; the rest sit behind a toggle.
     const main = e._installs.find((c) => c.via === 'npx') || e._installs[0];
     const rest = e._installs.filter((c) => c !== main);
-    const waysOpen = openWays.has(e.id), packOpen = openPacks.has(e.id);
+    const waysOpen = openWays.has(e.id), packOpen = openPacks.has(e.id), own = said.get(e.id);
     const get = main
       ? [command(e, main, waysOpen),
         waysOpen && rest.map((c) => command(e, c, true)),
@@ -250,11 +253,14 @@
     const hits = words.length ? inner.filter((sk) => words.some((w) => sk.lower.includes(w))) : [];
     const pack = packOpen && inner.length > 0 && el('div', { class: 'pack' },
       el('p', { text: T.packNote }),
-      el('ul', {}, [...hits, ...inner.filter((sk) => !hits.includes(sk))].map((sk) => {
+      el('ul', { class: own?.skills ? 'told' : '' }, [...hits, ...inner.filter((sk) => !hits.includes(sk))].map((sk) => {
         const cmd = `npx skills add ${e.repo} --skill ${sk.name}`;
-        return el('li', { class: 'sk' },
-          el('a', { href: `https://github.com/${e.repo}/tree/HEAD/${sk.path}`, target: '_blank', rel: 'noopener' }, lit(sk.name)),
-          el('button', { type: 'button', 'data-copy': cmd, title: cmd, 'aria-label': T.copyAria(sk.name, cmd) }, el('span', { class: 'chipbtn label', text: T.copy })));
+        const told = own?.skills?.[sk.path], line = told && ((lang === 'zh' && told.zh) || told.description); // one line on the skill: its own description, or the Chinese line written from it
+        return el('li', {},
+          el('div', { class: 'sk' },
+            el('a', { href: `https://github.com/${e.repo}/tree/HEAD/${sk.path}`, target: '_blank', rel: 'noopener' }, lit(sk.name)),
+            el('button', { type: 'button', 'data-copy': cmd, title: cmd, 'aria-label': T.copyAria(sk.name, cmd) }, el('span', { class: 'chipbtn label', text: T.copy }))),
+          line && el('p', { class: 'sk__d', title: line, text: line }));
       })),
       e._packTotal > inner.length && el('p', {}, el('a', { href: e.url, target: '_blank', rel: 'noopener', text: T.andMore(nf.format(e._packTotal - inner.length)) })));
     return el('li', { class: 'row', 'data-id': e.id },
@@ -295,11 +301,7 @@
     $('updated').textContent = updatedAt ? T.updated(updatedAt) : '';
     $('totop').setAttribute('aria-label', T.toTop);
     // the footer's links to the plain category pages follow the language
-    for (const a of $('foot-cats').children) {
-      const root = lang === 'zh' ? 'zh/' : '', page = a.dataset.page; // the two links after the categories name their page directly
-      if (page) { a.setAttribute('href', root + page); if (page === 'rising/') a.textContent = T.sortRising; continue; }
-      const key = a.getAttribute('href').split('/').slice(-2)[0]; a.textContent = T.cats[key]; a.setAttribute('href', `${root}c/${key}/`);
-    }
+    for (const a of $('foot-cats').children) { const key = a.getAttribute('href').split('/').slice(-2)[0]; a.textContent = T.cats[key]; a.setAttribute('href', `${lang === 'zh' ? 'zh/' : ''}c/${key}/`); }
     $('chips-prev').setAttribute('aria-label', T.chipsPrev);
     $('chips-next').setAttribute('aria-label', T.chipsNext);
     $('totop').title = T.toTop;
@@ -462,6 +464,12 @@
     if (!kind) return;
     const id = b.dataset[kind], set = kind === 'pack' ? openPacks : openWays, y = b.getBoundingClientRect().top;
     set.has(id) ? set.delete(id) : set.add(id);
+    // What a pack's skills say of themselves is fetched the first time it is opened, and the row drawn again when it arrives.
+    const entry = all.find((e) => e.id === id);
+    if (kind === 'pack' && set.has(id) && entry?._has === 'skills' && !said.has(id)) {
+      said.set(id, null);
+      getJson(`${CONTENT_DIR}${id.split('/').map(encodeURIComponent).join('/')}.json`, {}).then((own) => { said.set(id, own); redrawRow(id); });
+    }
     // Keep the toggle under the pointer after the row grows or shrinks.
     const again = redrawRow(id)?.querySelector(`[data-${kind}]`);
     if (again) { scrollBy(0, again.getBoundingClientRect().top - y); again.focus({ preventScroll: true }); }
@@ -795,7 +803,7 @@
       // when the collector last ran; older data falls back to the newest entry's date
       trendFrom = meta.trendFrom || '';
       $('sort-rising').hidden = !trendFrom; // nothing to rank by until the collector has two snapshots
-      if (!trendFrom && state.sort === 'rising') $('sort').value = state.sort = DEFAULT_SORT;
+      if (!trendFrom && state.sort === 'rising') $('sort').value = state.sort = FALLBACK_SORT;
       updatedAt = meta.updatedAt || skills.reduce((d, e) => ((e.addedAt || '') > d ? e.addedAt : d), '');
       all = skills.map((e) => {
         const record = words[e.id] || {};
@@ -812,7 +820,8 @@
       // The two animations and the skills inside each pack can wait until the list is up.
       whenIdle(() => { scatter(); categories(); });
       whenIdle(async () => {
-        const packs = await getJson(FILES.packs, {});
+        const [packs, has] = await Promise.all([getJson(FILES.packs, {}), getJson(FILES.has, {})]);
+        for (const e of all) e._has = has[e.id]?.has || '';
         for (const e of all) {
           const pack = !e.path && packs[e.repo];
           if (!pack || !pack.skills.length) continue;

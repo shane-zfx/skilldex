@@ -1,0 +1,48 @@
+{
+  "skills": {
+    ".agents/skills/brooks-harness": {
+      "name": "brooks-harness",
+      "description": "Maintain this brooks-lint checkout when asked to change its skills, shared framework, evals, developer tooling or release configuration, or to prepare or publish a brooks-lint release. Do NOT trigger for: running a shipped skill on code, explaining the project, generic follow-ups without a…"
+    },
+    ".claude/skills/brooks-harness": {
+      "name": "brooks-harness",
+      "description": "Maintenance orchestrator for the brooks-lint plugin itself. Runs a sequential subagent pipeline — author → eval → QA → trigger-audit → release — to add or edit a skill, refresh the eval suite, keep the four manifests + all README translations + CHANGELOG + AGENTS/GEMINI in sync, audit trigger…"
+    },
+    ".claude/skills/new-skill": {
+      "name": "new-skill",
+      "description": "Scaffold a new brooks-lint analysis skill so it passes `npm run validate` and `npm run evals` on the first try — generates skills/{name}/SKILL.md (with the mandatory \"Do NOT trigger for:\" clause and a Process section citing guide step ranges) plus skills/{name}/{name}-guide.md (sequentially…"
+    },
+    ".claude/skills/release": {
+      "name": "release",
+      "description": "Cut a brooks-lint release: set the version in package.json, propagate it across all four plugin manifests and every version-bearing text file (README badges, docs site metadata), write the CHANGELOG entry, validate, then commit, push, tag, and publish the GitHub release. Triggers when the…"
+    },
+    "skills/brooks-audit": {
+      "name": "brooks-audit",
+      "description": "Architecture audit that maps module dependencies, checks layering integrity, and flags structural decay across a codebase, drawing on twelve classic engineering books. Triggers when: user asks to audit architecture, review folder/module structure, check for circular imports, understand how the…"
+    },
+    "skills/brooks-debt": {
+      "name": "brooks-debt",
+      "description": "Tech debt assessment that identifies, classifies, and prioritizes maintainability problems — helping teams build a refactoring roadmap — drawing on twelve classic engineering books. Triggers when: user asks about tech debt, refactoring priorities, what to clean up first, or asks \"why is this so…"
+    },
+    "skills/brooks-health": {
+      "name": "brooks-health",
+      "description": "Combined codebase health dashboard that scores a project across all four quality dimensions — PR quality, architecture, tech debt, and test quality — in a single pass, drawing on twelve classic engineering books. Triggers when: user wants an overall quality assessment, asks \"how healthy is this…"
+    },
+    "skills/brooks-review": {
+      "name": "brooks-review",
+      "description": "PR code review that surfaces decay risks, design smells, and maintainability issues with concrete Symptom → Source → Consequence → Remedy findings, drawing on twelve classic engineering books. Triggers when: user asks to review code, check a PR, shares a diff or pastes code asking \"does this look…"
+    },
+    "skills/brooks-sweep": {
+      "name": "brooks-sweep",
+      "description": "Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, tech debt, and test quality — then applies fixes directly to the codebase. Safe changes are auto-applied; risky changes are confirmed before execution. Drawing on twelve classic engineering books.…"
+    },
+    "skills/brooks-test": {
+      "name": "brooks-test",
+      "description": "Test quality review drawing on twelve classic engineering books — with primary focus on xUnit Test Patterns, The Art of Unit Testing, How Google Tests Software, and Working Effectively with Legacy Code — that diagnoses structural problems in an existing test suite: brittleness, mock abuse, coverage…"
+    },
+    "skills/brooks-verify": {
+      "name": "brooks-verify",
+      "description": "Verify a supported Python integer predicate, stable deduplication cost, validate-before-write batch update, Bash/xargs worker exit propagation, Go file handle lifetimes, Go 1.22 loop capture and callback completion, Python cross-call Fibonacci cache correctness, Java date formatter concurrency, or…"
+    }
+  }
+}

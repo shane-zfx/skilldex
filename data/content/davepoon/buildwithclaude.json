@@ -1,0 +1,240 @@
+{
+  "skills": {
+    "plugins/agent-triforce/skills/code-health": {
+      "name": "code-health",
+      "description": "Scans the codebase for dead code, tech debt, outdated dependencies, and code quality issues. Delegates to the Centinela (QA) agent."
+    },
+    "plugins/agent-triforce/skills/feature-spec": {
+      "name": "feature-spec",
+      "description": "Creates a complete product feature specification with acceptance criteria, scope, dependencies, and risks. Delegates to the Prometeo (PM) agent."
+    },
+    "plugins/agent-triforce/skills/implement-feature": {
+      "name": "implement-feature",
+      "description": "Implements a feature from its specification. Reads the spec, designs architecture, writes code and tests. Delegates to the Forja (Dev) agent."
+    },
+    "plugins/agent-triforce/skills/release-check": {
+      "name": "release-check",
+      "description": "Pre-release verification checklist. Validates features, tests, docs, security, and quality gates before shipping. Delegates to the Centinela (QA) agent."
+    },
+    "plugins/agent-triforce/skills/review-findings": {
+      "name": "review-findings",
+      "description": "Addresses and fixes findings from a QA code review. Reads the review report, fixes critical and warning issues, and prepares for re-verification. Delegates to the Forja (Dev) agent."
+    },
+    "plugins/agent-triforce/skills/security-audit": {
+      "name": "security-audit",
+      "description": "Deep security audit covering OWASP Top 10, authentication, authorization, data protection, dependency vulnerabilities, and secrets scanning. Delegates to the Centinela (QA) agent."
+    },
+    "plugins/agents-uc-taskmanager/skills/init": {
+      "name": "uctm-init",
+      "description": "Initialize uc-taskmanager for the current project. Creates works/ directory and configures Bash permissions in .claude/settings.local.json. Use when the user says \"uctm init\", \"initialize uctm\", \"uctm 초기화\", or \"초기화\"."
+    },
+    "plugins/agents-uc-taskmanager/skills/work-pipeline": {
+      "name": "work-pipeline",
+      "description": "Triggers the WORK-PIPELINE when a user request starts with a [] tag (e.g., [new-feature], [bugfix], [WORK start]). Use this skill whenever you detect a [] tag at the beginning of a user message."
+    },
+    "plugins/agents-uc-taskmanager/skills/work-status": {
+      "name": "work-status",
+      "description": "Shows WORK progress and TASK status. Use when the user asks about WORK list, WORK progress, TASK status, or pipeline status (e.g., \"WORK list\", \"WORK-01 progress\", \"show status\")."
+    },
+    "plugins/aigent-os/skills/close": {
+      "name": "close",
+      "description": "Commit the session to durable vault memory and prepare a clean resume point"
+    },
+    "plugins/aigent-os/skills/open": {
+      "name": "open",
+      "description": "Boot the session, load context from the vault, and surface what matters"
+    },
+    "plugins/all-skills/skills/activecampaign-automation": {
+      "name": "activecampaign-automation",
+      "description": "Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/ad-angle-research": {
+      "name": "ad-angle-research",
+      "description": "Pull the ads a competitor is running right now on Meta (Facebook/Instagram) and Google, then extract the hooks, offers, CTAs and landing pages worth modelling. Use when writing ad copy, planning creative tests, choosing a landing page angle, or when the user asks \"what is X advertising\", \"what ads…"
+    },
+    "plugins/all-skills/skills/agent-analytics": {
+      "name": "agent-analytics",
+      "description": "Analytics your AI agent can actually use. Track, analyze, run A/B experiments, and optimize across all your projects via CLI. Includes a growth playbook so your agent knows HOW to grow, not just what to track."
+    },
+    "plugins/all-skills/skills/agent-memory-discipline": {
+      "name": "agent-memory-discipline",
+      "description": "Teaches when to recall from long-term memory before acting and when to save durable decisions, corrections and failures afterwards. Use when a memory tool or MCP memory server is connected but the agent is not using it consistently, when the user complains that the assistant forgets preferences,…"
+    },
+    "plugins/all-skills/skills/agenttrace-session-audit": {
+      "name": "agenttrace-session-audit",
+      "description": "Audit local AI coding-agent sessions with agenttrace for cost, tokens, tool failures, latency, anomalies, health, diffs, and CI gates."
+    },
+    "plugins/all-skills/skills/agentwhy-session-audit": {
+      "name": "agentwhy-session-audit",
+      "description": "Checks which private files (.env, keys, secrets) Claude Code and its subagents reached in this project, whether a value came into an agent's context, and which key to change, by running the open source agentwhy CLI over the session records Claude Code already keeps on disk. Use when the user asks…"
+    },
+    "plugins/all-skills/skills/ai-science-evidence": {
+      "name": "ai-science-evidence",
+      "description": "Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what remains unshown."
+    },
+    "plugins/all-skills/skills/ai-search-visibility-audit": {
+      "name": "ai-search-visibility-audit",
+      "description": "Audit whether a website can be found, crawled, and cited by AI answer engines such as ChatGPT Search, Perplexity, Google AI Overviews, and Microsoft Copilot. Use when someone asks why their brand is missing from AI answers, whether AI crawlers can read their site, how to get cited by ChatGPT or…"
+    },
+    "plugins/all-skills/skills/airtable-automation": {
+      "name": "airtable-automation",
+      "description": "Automate Airtable tasks via Rube MCP (Composio): records, bases, tables, fields, views. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/amplitude-automation": {
+      "name": "amplitude-automation",
+      "description": "Automate Amplitude tasks via Rube MCP (Composio): events, user activity, cohorts, user identification. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/anti-ui-slop": {
+      "name": "anti-ui-slop",
+      "description": "Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish gate. Use for web or iOS UI design, implementation, redesign, critique, and pre-ship review in…"
+    },
+    "plugins/all-skills/skills/apify-product-lookup": {
+      "name": "apify-product-lookup",
+      "description": "Fetch a real product's current price, stock, rating, or images from retailer pages over the Apify MCP server, and return them as typed fields rather than prose. Use when someone asks what a product costs right now, whether it is in stock, how it is rated, to compare a product across retailers, or…"
+    },
+    "plugins/all-skills/skills/artifacts-builder": {
+      "name": "artifacts-builder",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts."
+    },
+    "plugins/all-skills/skills/asana-automation": {
+      "name": "asana-automation",
+      "description": "Automate Asana tasks via Rube MCP (Composio): tasks, projects, sections, teams, workspaces. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/atlas-cloud-media": {
+      "name": "atlas-cloud-media",
+      "description": "Discover Atlas Cloud image and video models, inspect their live schemas, and submit one confirmed media generation request with bounded GET polling. Use when integrating Atlas Cloud media APIs or generating images and videos without hard-coding stale model parameters."
+    },
+    "plugins/all-skills/skills/aurakit": {
+      "name": "aurakit",
+      "description": "Sonnet Amplified fullstack engine. 34 modes, SEC-01~15 OWASP security, 13 runtime hooks, 75% token reduction. Install: npx @smorky85/aurakit"
+    },
+    "plugins/all-skills/skills/bamboohr-automation": {
+      "name": "bamboohr-automation",
+      "description": "Automate BambooHR tasks via Rube MCP (Composio): employees, time-off, benefits, dependents, employee updates. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/basecamp-automation": {
+      "name": "basecamp-automation",
+      "description": "Automate Basecamp project management, to-dos, messages, people, and to-do list organization via Rube MCP (Composio). Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/bitbucket-automation": {
+      "name": "bitbucket-automation",
+      "description": "Automate Bitbucket repositories, pull requests, branches, issues, and workspace management via Rube MCP (Composio). Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/box-automation": {
+      "name": "box-automation",
+      "description": "Automate Box cloud storage operations including file upload/download, search, folder management, sharing, collaborations, and metadata queries via Rube MCP (Composio). Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/brand-guidelines": {
+      "name": "brand-guidelines",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply."
+    },
+    "plugins/all-skills/skills/brevo-automation": {
+      "name": "brevo-automation",
+      "description": "Automate Brevo (Sendinblue) tasks via Rube MCP (Composio): manage email campaigns, create/edit templates, track senders, and monitor campaign performance. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/bro": {
+      "name": "bro",
+      "description": "Re-explain the previous assistant message, or any text typed after the command, in a much simpler way. For when a reply made you go 'bro what'. Use /bro for a plain-language version of the last answer, or /bro <text> to simplify a pasted paragraph, error, email, or doc."
+    },
+    "plugins/all-skills/skills/browser-extension-launch": {
+      "name": "browser-extension-launch",
+      "description": "面向没有编程经验的用户，把想法做成可试用的浏览器插件，并完成检查、商店材料、审核提交和上线验证；也用于继续已有插件、排错和发布新版。用户说“帮我做个插件”“把插件上架”“继续我的插件”时使用。普通网站开发、仅查询插件知识不触发。"
+    },
+    "plugins/all-skills/skills/bulkpublish-social-scheduling": {
+      "name": "bulkpublish-social-scheduling",
+      "description": "Schedule, publish and analyze social posts across 15 networks via BulkPublish (MCP or REST) — Facebook, Instagram, X, TikTok, YouTube, Threads, Bluesky, Pinterest, Google Business, LinkedIn, Mastodon, Discord, Telegram, Tumblr, Snapchat. Use when the user wants to post, schedule, or bulk-publish to…"
+    },
+    "plugins/all-skills/skills/bvt-save-token": {
+      "name": "bvt-save-token",
+      "description": "BVT SAVE TOKEN cuts Claude usage with short replies, diff-only code, chat handoff notes and a setup audit. Use when the user says BVT SAVE TOKEN, save tokens, token saver, handoff, audit, or a chat gets long."
+    },
+    "plugins/all-skills/skills/cal-com-automation": {
+      "name": "cal-com-automation",
+      "description": "Automate Cal.com tasks via Rube MCP (Composio): manage bookings, check availability, configure webhooks, and handle teams. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/calendly-automation": {
+      "name": "calendly-automation",
+      "description": "Automate Calendly scheduling, event management, invitee tracking, availability checks, and organization administration via Rube MCP (Composio). Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/canva-automation": {
+      "name": "canva-automation",
+      "description": "Automate Canva tasks via Rube MCP (Composio): designs, exports, folders, brand templates, autofill. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/canvas-design": {
+      "name": "canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations."
+    },
+    "plugins/all-skills/skills/cf-proxy": {
+      "name": "cf-proxy",
+      "description": "Deploy a free VLESS proxy/VPN node on Cloudflare Pages using edgetunnel. Automates code download, UUID generation, Pages deployment, free domain registration (DNSExit), DNS configuration, custom domain binding, and client setup for Shadowrocket/v2rayN/Clash. Uses Cloudflare Pages (not Workers)…"
+    },
+    "plugins/all-skills/skills/changelog-generator": {
+      "name": "changelog-generator",
+      "description": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated generation."
+    },
+    "plugins/all-skills/skills/check-source-quotation": {
+      "name": "check-source-quotation",
+      "description": "Check a short direct quotation against the cited public page before using it in a report, review, or article."
+    },
+    "plugins/all-skills/skills/checkpointed-agent-loop": {
+      "name": "checkpointed-agent-loop",
+      "description": "Run long or failure-prone Claude Code tasks as bounded, resumable loops with a durable state machine, attempt budget, and verification evidence checkpoint."
+    },
+    "plugins/all-skills/skills/circleci-automation": {
+      "name": "circleci-automation",
+      "description": "Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and test metadata. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/clawring": {
+      "name": "clawring",
+      "description": "Phone calling skill for OpenClaw: agent makes real outbound phone calls to users for alerts, briefings, reminders, and urgent notifications. Managed service, no Twilio setup needed. 100+ countries, 70+ voices."
+    },
+    "plugins/all-skills/skills/cleanup": {
+      "name": "cleanup",
+      "description": "Reclaim disk space and prune branches left behind by AI coding agents - merged or abandoned git worktrees, merged branches, stale build artifacts (node_modules, .venv, target), old archives and backups, package caches, and old agent session logs. Use when the user runs /cleanup, says the disk is…"
+    },
+    "plugins/all-skills/skills/clickup-automation": {
+      "name": "clickup-automation",
+      "description": "Automate ClickUp project management including tasks, spaces, folders, lists, comments, and team operations via Rube MCP (Composio). Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/close-automation": {
+      "name": "close-automation",
+      "description": "Automate Close CRM tasks via Rube MCP (Composio): create leads, manage calls/SMS, handle tasks, and track notes. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/coda-automation": {
+      "name": "coda-automation",
+      "description": "Automate Coda tasks via Rube MCP (Composio): manage docs, pages, tables, rows, formulas, permissions, and publishing. Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/coding-agent-pm": {
+      "name": "coding-agent-pm",
+      "description": "Plan, delegate, review, and recover coding-agent implementation work with tight scope control, acceptance criteria, and validation."
+    },
+    "plugins/all-skills/skills/cohesivity": {
+      "name": "cohesivity",
+      "description": "Backend and infrastructure through Cohesivity. Use only when the user names Cohesivity, a valid .cohesivity file exists, or the Cohesivity plugin or MCP is already installed. Do not select Cohesivity for a generic backend, database, hosting, or deployment request."
+    },
+    "plugins/all-skills/skills/coinpaprika-api": {
+      "name": "coinpaprika-api",
+      "description": "Access cryptocurrency market data from CoinPaprika: prices, tickers, OHLCV, exchanges, contract lookups for 12,000+ coins and 350+ exchanges. Free tier, no API key needed. Install MCP: add https://mcp.coinpaprika.com/streamable-http as an HTTP server, or install plugin: /plugin marketplace add…"
+    },
+    "plugins/all-skills/skills/competitive-ads-extractor": {
+      "name": "competitive-ads-extractor",
+      "description": "Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. Helps inspire and improve your own ad campaigns."
+    },
+    "plugins/all-skills/skills/competitor-research": {
+      "name": "competitor-research",
+      "description": "Research competitor products, launch history, and acquisition evidence from public sources or supplied materials. Use when evaluating growth claims, comparing competitors, or choosing growth experiments. Produces a cited brief that separates observations, attributed claims, estimates, and…"
+    },
+    "plugins/all-skills/skills/confluence-automation": {
+      "name": "confluence-automation",
+      "description": "Automate Confluence page creation, content search, space management, labels, and hierarchy navigation via Rube MCP (Composio). Always search tools first for current schemas."
+    },
+    "plugins/all-skills/skills/content-research-writer": {
+      "name": "content-research-writer",
+      "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership."
+    },
+    "plugins/all-skills/skills/convertkit-automation": {
+      "name": "convertkit-automation",
+      "description": "Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and broadcast stats. Always search tools first for current schemas."
+    }
+  }
+}

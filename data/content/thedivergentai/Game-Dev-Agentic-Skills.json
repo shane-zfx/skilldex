@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/bevy-2d-animation": {
+      "name": "bevy-2d-animation",
+      "description": "Bevy ECS skill for 2D sprite animation. Keywords: Bevy, sprite, animation, AnimationPlayer, AnimationClip, 2D."
+    },
+    "skills/bevy-3d-lighting": {
+      "name": "bevy-3d-lighting",
+      "description": "Spawn and tune Bevy 0.20 directional, point, and spot lights, cascade shadows, distance fog, and a nearest-light shadow budget. Use when a 3D scene needs a sun, local lights, or fog on the camera. Keywords: DirectionalLight, PointLight, SpotLight, CascadeShadowConfig, DistanceFog, bevy_light."
+    },
+    "skills/bevy-3d-materials": {
+      "name": "bevy-3d-materials",
+      "description": "Bevy ECS skill for PBR materials. Keywords: Bevy, StandardMaterial, PBR, material, ExtendedMaterial."
+    },
+    "skills/bevy-3d-world-building": {
+      "name": "bevy-3d-world-building",
+      "description": "Bevy ECS skill for 3D level assembly. Keywords: Bevy, level, scene, mesh, world, ECS."
+    },
+    "skills/bevy-ability-system": {
+      "name": "bevy-ability-system",
+      "description": "Bevy ECS skill for abilities. Keywords: Bevy, ability, cooldown, ECS, gameplay."
+    },
+    "skills/bevy-adapt-2d-to-3d": {
+      "name": "bevy-adapt-2d-to-3d",
+      "description": "Rewrite Bevy 2D actors and cameras into 3D meshes and Camera3d while keeping gameplay components. Use when a Bevy 2D game should gain a perspective camera, mesh draw, and a planar velocity lifted onto XZ. Keywords: Camera2d, Camera3d, Sprite, Mesh3d, StandardMaterial, WishVelocity."
+    },
+    "skills/bevy-adapt-3d-to-2d": {
+      "name": "bevy-adapt-3d-to-2d",
+      "description": "Bevy ECS skill for moving a Bevy game from 3D to 2D. Keywords: Bevy, 3D, 2D, adapt, sprite, camera."
+    },
+    "skills/bevy-adapt-desktop-to-mobile": {
+      "name": "bevy-adapt-desktop-to-mobile",
+      "description": "Bevy ECS skill for adapting a Bevy desktop game to mobile. Keywords: Bevy, mobile, touch, UI, adapt."
+    },
+    "skills/bevy-adapt-mobile-to-desktop": {
+      "name": "bevy-adapt-mobile-to-desktop",
+      "description": "Bevy ECS skill for adapting a Bevy mobile game to desktop. Keywords: Bevy, desktop, mouse, keyboard, adapt, window."
+    },
+    "skills/bevy-ai-navigation": {
+      "name": "bevy-ai-navigation",
+      "description": "Bevy 0.20 chase, patrol, and wait policy: an enum brain, a goal, a desired velocity, and a retarget timer on FixedUpdate. Use when an actor must choose a goal before movement. Paths stay on bevy-navigation. Keywords: Brain, Goal, DesiredVelocity, PatrolRoute, FixedUpdate, chase, patrol."
+    },
+    "skills/bevy-animation": {
+      "name": "bevy-animation",
+      "description": "Bevy ECS skill for animation playback. Keywords: Bevy, AnimationPlayer, AnimationClip, AnimationPlugin, animate_targets."
+    },
+    "skills/bevy-animation-graph": {
+      "name": "bevy-animation-graph",
+      "description": "Bevy ECS skill for animation blending. Keywords: Bevy, AnimationGraph, blend, AnimationGraphHandle, AnimationNodeType."
+    },
+    "skills/bevy-app-resources": {
+      "name": "bevy-app-resources",
+      "description": "Bevy ECS skill for app-wide resources and schedules. Keywords: Bevy, Resource, App, Schedule, Plugin."
+    },
+    "skills/bevy-asset-scenes": {
+      "name": "bevy-asset-scenes",
+      "description": "Load Bevy 0.20 assets with AssetServer and spawn scenes with bsn!, spawn_scene, and queue_spawn_scene. Use when content comes from disk, a handle must be ready, or a level root should be replaced. Keywords: AssetServer, Handle, is_loaded_with_dependencies, bsn, Scene, file_watcher, LevelRoot."
+    },
+    "skills/bevy-audio-systems": {
+      "name": "bevy-audio-systems",
+      "description": "Bevy ECS skill for audio playback. Keywords: Bevy, AudioPlayer, AudioSink, PlaybackSettings, AssetServer."
+    },
+    "skills/bevy-camera-systems": {
+      "name": "bevy-camera-systems",
+      "description": "Bevy ECS skill for cameras. Keywords: Bevy, Camera, Camera2d, Camera3d, Transform."
+    },
+    "skills/bevy-character-movement": {
+      "name": "bevy-character-movement",
+      "description": "Bevy 0.20 kinematic character movement: intent components, FixedUpdate integration, coyote time, and jump buffer. Use when a player or actor walks or jumps and the step must stay stable. Keywords: Bevy, movement, FixedUpdate, coyote, jump buffer, ECS."
+    },
+    "skills/bevy-combat-system": {
+      "name": "bevy-combat-system",
+      "description": "Bevy ECS combat: Health, Team, and Invuln on actors, Hit messages, melee reach, despawn on FixedUpdate after damage. Use when a hit must change health before death. Keywords: Bevy, combat, health, Hit, Invuln, chain, FixedUpdate."
+    },
+    "skills/bevy-data-resources": {
+      "name": "bevy-data-resources",
+      "description": "Place Bevy 0.20 gameplay data on a Component or a Resource. Use when choosing Query versus Res/ResMut, insert_resource, Time and Timer, or a RON/asset handle stored once for the app. Keywords: Bevy, Resource, Res, ResMut, Component, Timer, AssetServer."
+    },
+    "skills/bevy-debugging-profiling": {
+      "name": "bevy-debugging-profiling",
+      "description": "Bevy ECS skill for logs and diagnostics. Keywords: Bevy, LogPlugin, DiagnosticsPlugin, FrameTimeDiagnosticsPlugin."
+    },
+    "skills/bevy-dialogue-system": {
+      "name": "bevy-dialogue-system",
+      "description": "Bevy 0.20 dialogue data: line tables in a resource, the current line index on a component, and choice flags filtered before the write. Use when lines or choices advance. Keywords: Bevy, dialogue, line index, choices, ECS."
+    },
+    "skills/bevy-economy-system": {
+      "name": "bevy-economy-system",
+      "description": "Bevy ECS economy: Wallet components, a PriceTable resource, Purchase and Transfer messages, vendor stock. Use when a debit must see the price row and two wallets must not be written by unordered systems. Keywords: Bevy, economy, wallet, price, Purchase, get_many_mut."
+    },
+    "skills/bevy-ecs-composition": {
+      "name": "bevy-ecs-composition",
+      "description": "Compose Bevy 0.20 entities from small components and systems. Use when spawning tuples with Commands, filtering Query with With, ordering writers with chain, or attaching ChildOf. Keywords: Bevy, ECS, Component, Query, Commands, chain, ChildOf."
+    },
+    "skills/bevy-events-messaging": {
+      "name": "bevy-events-messaging",
+      "description": "Bevy ECS skill for messages and observers. Keywords: Bevy, Message, Event, Observer."
+    },
+    "skills/bevy-game-loop-collection": {
+      "name": "bevy-game-loop-collection",
+      "description": "Bevy 0.20 collection loop: pickup markers, a quota resource, one score per entity per pass, and NextState when the quota is met. Use when the run is about collecting objects. Keywords: Bevy, collection, pickup, quota, NextState, ECS."
+    },
+    "skills/bevy-game-loop-harvest": {
+      "name": "bevy-game-loop-harvest",
+      "description": "Bevy ECS harvest loop: Crop stage on Time<Fixed>, season scale, catch-up from a LastVisit resource, Harvested messages. Use when growth must finish before the yield message. Keywords: Bevy, harvest, crop, FixedUpdate, season, catch-up."
+    },
+    "skills/bevy-game-loop-time-trial": {
+      "name": "bevy-game-loop-time-trial",
+      "description": "Run a Bevy 0.20 time trial as ECS data. Use when a race clock, split gates, and a finish line share one resource and must be chained, while movement steps on FixedUpdate. Keywords: Bevy, time trial, RaceClock, SplitGate, FixedUpdate, chain."
+    },
+    "skills/bevy-game-loop-waves": {
+      "name": "bevy-game-loop-waves",
+      "description": "Bevy ECS skill for encounter waves. Keywords: Bevy, waves, spawn, encounter, ECS."
+    },
+    "skills/bevy-genre-action-rpg": {
+      "name": "bevy-genre-action-rpg",
+      "description": "Bevy 0.20 action-RPG router: real-time hits, stats, inventory, and quests as ECS joins, with domain work in the linked skills. Use when routing an action RPG. Keywords: Bevy, action RPG, hits, stamina, quests, ECS, router."
+    },
+    "skills/bevy-genre-card-game": {
+      "name": "bevy-genre-card-game",
+      "description": "Bevy card-game router: zones, turn resource, deck order, catalog costs, EndTurn and PlayCard messages. Use for a local hand, board, and seat order. Keywords: Bevy, card game, zone, turn, deck, energy, chain."
+    },
+    "skills/bevy-genre-educational": {
+      "name": "bevy-genre-educational",
+      "description": "Route a Bevy 0.20 educational loop. Use when prompts and choices are components, lesson totals are one resource, and grading must run after selection in one chain. Keywords: Bevy, Educational, LessonProgress, Choice, chain, genre."
+    },
+    "skills/bevy-genre-fighting": {
+      "name": "bevy-genre-fighting",
+      "description": "Bevy genre router for fighting. Keywords: Bevy, Fighting, genre, ECS, router."
+    },
+    "skills/bevy-genre-horror": {
+      "name": "bevy-genre-horror",
+      "description": "Bevy 0.20 horror router: sanity, stalker suspicion, and light energy as ECS data, with lighting, audio, and navigation in the linked skills. Use when routing a horror game. Keywords: Bevy, Horror, sanity, stalker, ECS, router."
+    },
+    "skills/bevy-genre-idle-clicker": {
+      "name": "bevy-genre-idle-clicker",
+      "description": "Route a Bevy 0.20 idle clicker: one Wallet resource, generator entities, click on Update, offline bank capped in hours. Keywords: Bevy, idle, clicker, Wallet, Generator, offline, chain, ECS."
+    },
+    "skills/bevy-genre-metroidvania": {
+      "name": "bevy-genre-metroidvania",
+      "description": "Bevy genre router for Metroidvania. Keywords: Bevy, Metroidvania, genre, ECS, router."
+    },
+    "skills/bevy-genre-open-world": {
+      "name": "bevy-genre-open-world",
+      "description": "Route a Bevy 0.20 open world. Use when region membership is a component, the player cell is one resource, and activation runs after the cell write in one chain. Keywords: Bevy, Open world, Resident, PlayerCell, Active, chain, genre."
+    },
+    "skills/bevy-genre-party": {
+      "name": "bevy-genre-party",
+      "description": "Bevy 0.20 party router: local seats, shared scores, and minigame swaps as ECS data. Use when routing a local party game. Keywords: Bevy, Party, minigame, score, ECS, router."
+    },
+    "skills/bevy-genre-platformer": {
+      "name": "bevy-genre-platformer",
+      "description": "Route a Bevy 0.20 platformer: coyote time and jump buffer on Mover, gravity on FixedUpdate, one-way ledges, follow camera. Keywords: Bevy, platformer, coyote, Mover, FixedUpdate, Camera2d, ECS."
+    },
+    "skills/bevy-genre-puzzle": {
+      "name": "bevy-genre-puzzle",
+      "description": "Bevy genre router for Puzzle. Keywords: Bevy, Puzzle, genre, ECS, router."
+    },
+    "skills/bevy-genre-racing": {
+      "name": "bevy-genre-racing",
+      "description": "Route a Bevy 0.20 race. Use when lap and gate index live on the racer, the race clock is one resource, and gate checks run after the clock step in one chain. Keywords: Bevy, Racing, Racer, RaceClock, FixedUpdate, chain, genre."
+    },
+    "skills/bevy-genre-rhythm": {
+      "name": "bevy-genre-rhythm",
+      "description": "Bevy 0.20 rhythm router: chart notes, a song clock, and hit windows as ECS data. Use when routing a rhythm game. Keywords: Bevy, Rhythm, chart, hit window, ECS, router."
+    },
+    "skills/bevy-genre-roguelike": {
+      "name": "bevy-genre-roguelike",
+      "description": "Route a Bevy 0.20 roguelike: RunSeed resource, room entities, permadeath flag, turn energy, grid pickup. Keywords: Bevy, roguelike, RunSeed, permadeath, turn, loot, ECS."
+    },
+    "skills/bevy-genre-romance": {
+      "name": "bevy-genre-romance",
+      "description": "Bevy genre router for Romance. Keywords: Bevy, Romance, genre, ECS, router."
+    },
+    "skills/bevy-genre-rts": {
+      "name": "bevy-genre-rts",
+      "description": "Route a Bevy 0.20 RTS. Use when selection and move orders are components, a control group is one resource, and marching runs after the order write in one chain. Keywords: Bevy, RTS, Selected, MoveOrder, ControlGroup, chain, genre."
+    },
+    "skills/bevy-genre-sandbox": {
+      "name": "bevy-genre-sandbox",
+      "description": "Bevy 0.20 sandbox router: placed cells, remove, and a serde snapshot of the build. Use when routing a sandbox. Keywords: Bevy, Sandbox, place, save, ECS, router."
+    },
+    "skills/bevy-genre-shooter": {
+      "name": "bevy-genre-shooter",
+      "description": "Route a Bevy 0.20 shooter: projectile entities, hitscan by translation, collide-and-despawn, wave budget resource. Keywords: Bevy, shooter, Projectile, hitscan, Wave, despawn, ECS."
+    },
+    "skills/bevy-genre-shooter-fps": {
+      "name": "bevy-genre-shooter-fps",
+      "description": "Bevy genre router for FPS shooter. Keywords: Bevy, FPS shooter, genre, ECS, router."
+    },
+    "skills/bevy-genre-simulation": {
+      "name": "bevy-genre-simulation",
+      "description": "Route a Bevy 0.20 simulation. Use when hunger and jobs are components, the sim hour is one resource, and needs run after the clock step in one chain. Keywords: Bevy, Simulation, SimClock, Hunger, Job, FixedUpdate, chain, genre."
+    },
+    "skills/bevy-genre-sports": {
+      "name": "bevy-genre-sports",
+      "description": "Thin Bevy genre router for Sports. Keywords: Bevy, Sports, genre, ECS, router."
+    },
+    "skills/bevy-genre-stealth": {
+      "name": "bevy-genre-stealth",
+      "description": "Thin Bevy genre router for Stealth. Keywords: Bevy, Stealth, genre, ECS, router."
+    },
+    "skills/bevy-genre-survival": {
+      "name": "bevy-genre-survival",
+      "description": "Bevy ECS skill for survival loops. Keywords: Bevy, survival, hunger, warmth, day clock, crafting, ECS."
+    },
+    "skills/bevy-genre-tower-defense": {
+      "name": "bevy-genre-tower-defense",
+      "description": "Bevy genre router for tower defense. Use when placing towers, marching creeps along waypoints, and spending gold on a fixed timestep. Keywords: Bevy, tower defense, creep, waypoint, gold, ECS."
+    },
+    "skills/bevy-genre-visual-novel": {
+      "name": "bevy-genre-visual-novel",
+      "description": "Thin Bevy genre router for Visual novel. Keywords: Bevy, Visual novel, genre, ECS, router."
+    },
+    "skills/bevy-input-handling": {
+      "name": "bevy-input-handling",
+      "description": "Bevy ECS skill for player input. Keywords: Bevy, ButtonInput, KeyCode, MouseButton, Gamepad."
+    },
+    "skills/bevy-inventory-system": {
+      "name": "bevy-inventory-system",
+      "description": "Bevy ECS skill for inventories. Keywords: Bevy, inventory, stack, item, ECS."
+    },
+    "skills/bevy-master": {
+      "name": "bevy-master",
+      "description": "Bevy ECS hub for Bevy 0.20+. Use when starting a Bevy game, choosing ECS boundaries, or picking a Bevy skill. Keywords: Bevy, ECS, bevy-master, schedules, plugins."
+    },
+    "skills/bevy-mechanic-revival": {
+      "name": "bevy-mechanic-revival",
+      "description": "Bevy ECS skill for a Bevy downed and revival loop. Keywords: Bevy, revival, downed, respawn, ECS."
+    },
+    "skills/bevy-mechanic-secrets": {
+      "name": "bevy-mechanic-secrets",
+      "description": "Bevy ECS skill for secrets and discovery flags. Keywords: Bevy, secrets, discovery, flags, ECS."
+    },
+    "skills/bevy-navigation": {
+      "name": "bevy-navigation",
+      "description": "Bevy ECS skill for navigation. Keywords: Bevy, navigation, pathfinding, ECS."
+    },
+    "skills/bevy-particles": {
+      "name": "bevy-particles",
+      "description": "Bevy ECS skill for particle effects. Use when spawning a one-shot burst or a trail of sprite motes with life and velocity. Keywords: Bevy, particles, burst, trail, Sprite, ECS."
+    }
+  }
+}

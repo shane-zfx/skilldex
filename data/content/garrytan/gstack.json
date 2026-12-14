@@ -1,0 +1,304 @@
+{
+  "skills": {
+    "autoplan": {
+      "name": "autoplan",
+      "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
+      "zh": "编码前自动评审功能计划：CEO、设计、工程、开发体验"
+    },
+    "benchmark": {
+      "name": "benchmark",
+      "description": "Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack)",
+      "zh": "检测网页性能回退"
+    },
+    "benchmark-models": {
+      "name": "benchmark-models",
+      "description": "Cross-model benchmark for gstack skills. Use for: cross model benchmark, compare claude gpt gemini. (gstack)",
+      "zh": "跨模型对比 gstack 各 skill 的表现"
+    },
+    "browse": {
+      "name": "browse",
+      "description": "Drive a real browser via Aside: open pages, click flows, take screenshots, check console. Use for: browse a page, open this url, take page screenshot. (gstack)",
+      "zh": "驱动真实浏览器：打开页面、点击、截图、看控制台"
+    },
+    "build-check": {
+      "name": "build-check",
+      "description": "Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass, make it green. (gstack)",
+      "zh": "编码时反复运行检查和测试直到全部通过"
+    },
+    "canary": {
+      "name": "canary",
+      "description": "Post-deploy canary monitoring. Use for: monitor after deploy, canary check. (gstack)",
+      "zh": "部署后的金丝雀监控"
+    },
+    "captain": {
+      "name": "captain",
+      "description": "Control a crew of coding agents (/crew): lanes send READY; controller merges trains, keeps the digest, and fixes flakes. Use for: captain, crew. (gstack)",
+      "zh": "指挥一组编码 agent，合并成果并处理不稳定测试"
+    },
+    "careful": {
+      "name": "careful",
+      "description": "Safety guardrails for destructive commands (not for general coding cautions). Use for: careful mode, warn before destructive, safety mode. (gstack)",
+      "zh": "为破坏性命令加安全护栏，执行前先警告"
+    },
+    "ci-audit": {
+      "name": "ci-audit",
+      "description": "Audit GitHub Actions speed, critical path, runner spend, cache, concurrency, and VM defaults. Use for: ci audit, ci speed, why is ci slow. (gstack)",
+      "zh": "审计 GitHub Actions 的速度、关键路径、开销和缓存"
+    },
+    "codex": {
+      "name": "codex",
+      "description": "OpenAI Codex CLI wrapper: three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
+      "zh": "封装 OpenAI Codex CLI，用来评审和听第二意见"
+    },
+    "context-restore": {
+      "name": "context-restore",
+      "description": "Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack)",
+      "zh": "恢复之前保存的工作上下文"
+    },
+    "context-save": {
+      "name": "context-save",
+      "description": "Save working context. Use for: save progress, save state, save my work, context save. (gstack)",
+      "zh": "保存当前工作上下文和进度"
+    },
+    "design-consultation": {
+      "name": "design-consultation",
+      "description": "Design consultation: researches your space, proposes a complete design system, and previews fonts and colors. Use for: design system, create a brand. (gstack)",
+      "zh": "设计咨询：调研后提出完整设计系统并预览字体配色"
+    },
+    "design-html": {
+      "name": "design-html",
+      "description": "Design finalization: generates production-quality Pretext-native HTML/CSS. Use for: build the design, code the mockup, make design real. (gstack)",
+      "zh": "把定稿设计生成可上线的 HTML/CSS"
+    },
+    "design-motion": {
+      "name": "design-motion",
+      "description": "Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack)",
+      "zh": "为界面写动效，或把设计导出为循环的 MP4/GIF"
+    },
+    "design-review": {
+      "name": "design-review",
+      "description": "Designer's eye QA: fixes live visual/spacing issues; --build checks UI while you build it (for plans, use /plan-design-review; not 1-line tweaks). (gstack)",
+      "zh": "以设计师眼光检查并修复线上的视觉和间距问题"
+    },
+    "design-shotgun": {
+      "name": "design-shotgun",
+      "description": "Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design variants, build working versions. (gstack)",
+      "zh": "生成多个 AI 设计方案，并排比较后迭代"
+    },
+    "design-taste": {
+      "name": "design-taste",
+      "description": "Measure a URL or image into a taste specimen canvas with verified tokens and DESIGN.md. (gstack)",
+      "zh": "把网址或图片量化成带设计令牌的品味样本"
+    },
+    "deslop-shared-libs": {
+      "name": "deslop-shared-libs",
+      "description": "Find duplicated utilities and deduplicate shared code in recent work (report-only). Use for: find code worth sharing. (gstack)",
+      "zh": "找出近期代码里重复的工具函数（只出报告）"
+    },
+    "devex-review": {
+      "name": "devex-review",
+      "description": "Live developer experience audit. Use for: live dx audit, test developer experience. (gstack)",
+      "zh": "实测并审计开发者体验"
+    },
+    "diagram": {
+      "name": "diagram",
+      "description": "Turn English or mermaid into a diagram triplet: source, editable .excalidraw file, and rendered SVG + PNG. Use for: make a diagram, draw a diagram. (gstack)",
+      "zh": "把文字或 mermaid 变成可编辑的 excalidraw 图"
+    },
+    "digital-twin": {
+      "name": "digital-twin",
+      "description": "Use when testing or verifying external APIs, webhooks, OAuth, billing, email, multi-service workers without live keys or mocks. Use for: digital twin. (gstack)",
+      "zh": "不用真实密钥或 mock 测试外部 API、webhook、OAuth"
+    },
+    "document-generate": {
+      "name": "document-generate",
+      "description": "Generate missing documentation from scratch for a feature, module, or entire project. Use for: write docs for this, generate documentation. (gstack)",
+      "zh": "为功能、模块或整个项目从零生成文档"
+    },
+    "document-release": {
+      "name": "document-release",
+      "description": "Release documentation audit. Use for: update docs after ship, document what changed. (gstack)",
+      "zh": "发布后核对并更新文档"
+    },
+    "eval-plan": {
+      "name": "eval-plan",
+      "description": "Preregister a paid eval (bars, arms, decoys, stop rules), dry-run it at zero cost, then run a three-item priced pilot whose spend table gates approval. (gstack)",
+      "zh": "预先登记付费评测方案，先零成本演练再小规模试跑"
+    },
+    "freeze": {
+      "name": "freeze",
+      "description": "Restrict file edits to a specific directory for the session. Use for: freeze edits to directory, lock editing scope. (gstack)",
+      "zh": "把本次会话的文件修改限制在指定目录"
+    },
+    "gstack-upgrade": {
+      "name": "gstack-upgrade",
+      "description": "Upgrade gstack to the latest version. Use for: upgrade gstack, update gstack version. (gstack)",
+      "zh": "把 gstack 升级到最新版本"
+    },
+    "guard": {
+      "name": "guard",
+      "description": "Full safety mode: destructive command warnings + directory-scoped edits. Use for: full safety mode, guard against mistakes. (gstack)",
+      "zh": "完整安全模式：破坏性命令警告加目录范围限制"
+    },
+    "health": {
+      "name": "health",
+      "description": "Code quality dashboard: wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time. Use for: code health check. (gstack)",
+      "zh": "代码质量面板：类型检查、lint、测试汇成 0–10 分"
+    },
+    "ios-clean": {
+      "name": "ios-clean",
+      "description": "Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, remove debugbridge. (gstack)",
+      "zh": "从 iOS 应用里移除 DebugBridge 调试桥接"
+    },
+    "ios-design-review": {
+      "name": "ios-design-review",
+      "description": "Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstack)",
+      "zh": "在真机上审查 iOS 应用的视觉设计"
+    },
+    "ios-fix": {
+      "name": "ios-fix",
+      "description": "Autonomous iOS bug fixer. Use for: fix this ios bug, patch the iphone app. (gstack)",
+      "zh": "自动修复 iOS 应用的 bug"
+    },
+    "ios-qa": {
+      "name": "ios-qa",
+      "description": "Live-device iOS QA for SwiftUI apps. Use for: ios qa, test the iphone app, test the ipad app. (gstack)",
+      "zh": "在真机上对 SwiftUI 应用做 QA 测试"
+    },
+    "ios-sync": {
+      "name": "ios-sync",
+      "description": "Regenerate the iOS debug bridge against the latest upstream gstack templates. Use for: resync the ios debug bridge, regenerate ios accessors. (gstack)",
+      "zh": "按上游最新模板重新生成 iOS 调试桥接"
+    },
+    "land-and-deploy": {
+      "name": "land-and-deploy",
+      "description": "Land and deploy workflow. Use for: merge and deploy, land the pr, ship to production. (gstack)",
+      "zh": "合并 PR 并部署到生产环境"
+    },
+    "landing-report": {
+      "name": "landing-report",
+      "description": "Read-only queue dashboard for workspace-aware ship. Use for: landing report, version queue, ship queue. (gstack)",
+      "zh": "只读查看待发布队列的面板"
+    },
+    "learn": {
+      "name": "learn",
+      "description": "Manage project learnings. Use for: show learnings, learn my taste. (gstack)",
+      "zh": "管理项目里积累的经验和偏好"
+    },
+    "make-pdf": {
+      "name": "make-pdf",
+      "description": "Read first before any PDF (skip ReportLab, WeasyPrint or fpdf): one command turns markdown into a PDF. Use for: create pdf, write pdf, export pdf. (gstack)",
+      "zh": "一条命令把 markdown 转成 PDF"
+    },
+    "modernize": {
+      "name": "modernize",
+      "description": "Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack)",
+      "zh": "把老旧 PR 更新到当前基线，并决定更新、重做或关闭"
+    },
+    "office-hours": {
+      "name": "office-hours",
+      "description": "YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack)",
+      "zh": "YC 式答疑：验证创业需求，或把副业想法写成设计文档"
+    },
+    "open-gstack-browser": {
+      "name": "open-gstack-browser",
+      "description": "Launch GStack Browser: AI-controlled Chromium with the sidebar extension baked in. Use for: open gstack browser, launch chromium. (gstack)",
+      "zh": "启动内置侧边栏扩展、由 AI 控制的 Chromium"
+    },
+    "pair-agent": {
+      "name": "pair-agent",
+      "description": "Pair a remote AI agent with your browser. Use for: pair with agent, connect remote agent. (gstack)",
+      "zh": "把远程 AI agent 和你的浏览器配对"
+    },
+    "plan-ceo-review": {
+      "name": "plan-ceo-review",
+      "description": "CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack)",
+      "zh": "从 CEO 和创始人视角评审计划"
+    },
+    "plan-design-review": {
+      "name": "plan-design-review",
+      "description": "Designer's eye plan review (interactive; for live-UI visual fixes, use /design-review). Use for: design plan review, review ux plan. (gstack)",
+      "zh": "以设计师眼光交互式评审计划"
+    },
+    "plan-devex-review": {
+      "name": "plan-devex-review",
+      "description": "Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack)",
+      "zh": "交互式评审计划的开发者体验"
+    },
+    "plan-eng-review": {
+      "name": "plan-eng-review",
+      "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack)",
+      "zh": "评审计划的架构、数据流、边界情况和测试"
+    },
+    "plan-tune": {
+      "name": "plan-tune",
+      "description": "Self-tuning question sensitivity + developer psychographic for gstack (v1: observational). Use for: tune questions, stop asking me that. (gstack)",
+      "zh": "调节 gstack 提问的频率和敏感度"
+    },
+    "port": {
+      "name": "port",
+      "description": "Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrites. Use for /port. (gstack)",
+      "zh": "为大型重写规划分批迁移，跟踪主干漂移"
+    },
+    "qa": {
+      "name": "qa",
+      "description": "Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack)",
+      "zh": "测试网站、API、CLI、后台任务等并修复发现的 bug"
+    },
+    "qa-only": {
+      "name": "qa-only",
+      "description": "Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, just report bugs. (gstack)",
+      "zh": "只报告 bug，不改代码"
+    },
+    "retro": {
+      "name": "retro",
+      "description": "Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack)",
+      "zh": "每周工程回顾：这周交付了什么"
+    },
+    "review": {
+      "name": "review",
+      "description": "Use when you review a diff before it lands: local changes, a branch or a PR. Use for: review my changes, look over my diff, review this pr. (gstack)",
+      "zh": "合入前评审改动：本地修改、分支或 PR"
+    },
+    "runaway-stopper": {
+      "name": "runaway-stopper",
+      "description": "Find runaway Capy threads and subagents, stop or rotate them safely, and prevent repeats. Use for: find runaway threads, stop runaway jobs. (gstack)",
+      "zh": "找出失控的线程和子 agent，安全地停掉"
+    },
+    "scrape": {
+      "name": "scrape",
+      "description": "Pull data from a web page through the Aside browser (your real, already signed-in sessions). Use for: scrape this page, get data from, pull from. (gstack)",
+      "zh": "通过已登录的真实浏览器抓取网页数据"
+    },
+    "setup-browser-cookies": {
+      "name": "setup-browser-cookies",
+      "description": "Import cookies from your real Chromium browser into the headless browse session. Use for: import browser cookies, login to test site. (gstack)",
+      "zh": "把真实浏览器的 cookie 导入无头浏览会话"
+    },
+    "setup-deploy": {
+      "name": "setup-deploy",
+      "description": "Configure deployment settings for /land-and-deploy. Use for: configure deploy, setup deployment. (gstack)",
+      "zh": "配置 land-and-deploy 的部署设置"
+    },
+    "setup-gbrain": {
+      "name": "setup-gbrain",
+      "description": "Set up gbrain: install the CLI, initialize a PGLite or Supabase brain, register MCP and trust. Use for: setup gbrain, install gbrain, connect gbrain. (gstack)",
+      "zh": "安装并初始化 gbrain，注册 MCP"
+    },
+    "ship": {
+      "name": "gstack-ship",
+      "description": "Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)",
+      "zh": "发布：合并基线、跑测试、评审、改版本号、建 PR"
+    },
+    "skillify": {
+      "name": "skillify",
+      "description": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)",
+      "zh": "把刚成功的抓取流程固化成一个浏览器 skill"
+    },
+    "spec": {
+      "name": "spec",
+      "description": "Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)",
+      "zh": "分五步把模糊的想法写成可执行的规格"
+    }
+  }
+}

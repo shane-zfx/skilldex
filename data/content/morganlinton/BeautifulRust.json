@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "skills/rust-best-practices": {
+      "name": "rust-best-practices",
+      "description": "Write idiomatic, robust, maintainable Rust. Use this skill whenever you write, review, refactor, debug, or explain Rust code: new crates, modules, functions, structs, traits, error types, async code, unsafe or FFI code, Cargo.toml, tests, or rustdoc. Trigger on any mention of Rust, cargo, crates,…"
+    },
+    "skills/rust-port": {
+      "name": "rust-port",
+      "description": "Port code from C, C++, Python, Go, JavaScript, or TypeScript into idiomatic Rust that keeps the original behavior: ownership instead of manual memory, Result instead of error codes and exceptions, enums instead of flag ints and magic strings, and tests that prove the port matches. Use this whenever…"
+    },
+    "skills/rust-review": {
+      "name": "rust-review",
+      "description": "Review existing Rust code for idiom, API design, error handling, safety, and maintainability, and produce a prioritized report where every finding cites the rule it breaks and gives a concrete fix. Use this whenever the user asks to review, audit, critique, grade, or \"check\" Rust code, a crate, a…"
+    }
+  }
+}

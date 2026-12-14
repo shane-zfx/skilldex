@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "skills/build-pdf": {
+      "name": "build-pdf",
+      "description": "Compile a LaTeX resume (.tex) into a one-page PDF and fix compile errors. Use after creating or editing a resume .tex, or when the user asks to compile or generate the PDF (\"gerar o PDF do currículo\")."
+    },
+    "skills/create-resume": {
+      "name": "create-resume",
+      "description": "Write or improve a one-page LaTeX resume/CV in any language, from an old CV, LinkedIn, notes or a conversation. Use when the user asks to make, rewrite or improve a resume or CV (\"fazer/melhorar meu currículo\")."
+    },
+    "skills/tailor-resume": {
+      "name": "tailor-resume",
+      "description": "Tailor an existing resume/CV to a specific job posting and show how well it matches. Use when the user shares a job description or link with their resume and asks to adapt, tailor or optimize it for that job (\"adaptar meu currículo para essa vaga\")."
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "directory/skills/rust-anything": {
+      "name": "rust-anything",
+      "description": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan, bridge one unit at a time, record the original's behavior, port, diff,…",
+      "zh": "把 TypeScript、Python、C、Go、Java 等代码迁到 Rust"
+    },
+    "plugin/skills/rust-anything": {
+      "name": "rust-anything",
+      "description": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan, bridge one unit at a time, record the original's behavior,…",
+      "zh": "把 TypeScript、Python、C、Go、Java 等代码迁到 Rust"
+    },
+    "skills/rust-anything": {
+      "name": "rust-anything",
+      "description": "Port or migrate TypeScript/JavaScript, Python, C, Go, Ruby, Java, Kotlin, PHP, C#, PowerShell and Swift to Rust with the rust-anything CLI or MCP tools, from one hot function up to a whole app rewritten as a pure Rust app - profile, plan, bridge one unit at a time, record the original's behavior,…",
+      "zh": "把 TypeScript、Python、C、Go、Java 等代码迁到 Rust"
+    }
+  }
+}

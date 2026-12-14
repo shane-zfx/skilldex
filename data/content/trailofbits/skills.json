@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "plugins/agentic-actions-auditor/skills/agentic-actions-auditor": {
+      "name": "agentic-actions-auditor",
+      "description": "Audits GitHub Actions workflows for security vulnerabilities in AI agent integrations including Claude Code Action, Gemini CLI, OpenAI Codex, and GitHub AI Inference. Detects attack vectors where attacker-controlled input reaches AI agents running in CI/CD pipelines, including env var intermediary…"
+    },
+    "plugins/audit-context-building/skills/audit-context-building": {
+      "name": "audit-context-building",
+      "description": "Understand a codebase before looking for bugs in it - what each function assumes, what it guarantees, and what it depends on elsewhere. Use when starting an audit, threat model, or architecture review on unfamiliar code, and before any vulnerability-hunting pass."
+    },
+    "plugins/building-secure-contracts/skills/algorand-vulnerability-scanner": {
+      "name": "algorand-vulnerability-scanner",
+      "description": "Scans Algorand smart contracts for 11 common vulnerabilities including rekeying attacks, unchecked transaction fees, missing field validations, and access control issues. Use when auditing Algorand projects (TEAL/PyTeal)."
+    },
+    "plugins/building-secure-contracts/skills/audit-prep-assistant": {
+      "name": "audit-prep-assistant",
+      "description": "Prepares codebases for security review using Trail of Bits' checklist. Helps set review goals, runs static analysis tools, increases test coverage, removes dead code, ensures accessibility, and generates documentation (flowcharts, user stories, inline comments). Use when preparing your own codebase…"
+    },
+    "plugins/building-secure-contracts/skills/cairo-vulnerability-scanner": {
+      "name": "cairo-vulnerability-scanner",
+      "description": "Scans Cairo/StarkNet smart contracts for 6 critical vulnerabilities including felt252 arithmetic overflow, L1-L2 messaging issues, address conversion problems, and signature replay. Use when auditing StarkNet projects."
+    },
+    "plugins/building-secure-contracts/skills/code-maturity-assessor": {
+      "name": "code-maturity-assessor",
+      "description": "Systematic code maturity assessment using Trail of Bits' 9-category framework. Analyzes codebase for arithmetic safety, auditing practices, access controls, complexity, decentralization, documentation, MEV risks, low-level code, and testing, then produces a scorecard with evidence-based ratings and…"
+    },
+    "plugins/building-secure-contracts/skills/cosmos-vulnerability-scanner": {
+      "name": "cosmos-vulnerability-scanner",
+      "description": "Scans Cosmos SDK blockchain modules and CosmWasm contracts for consensus-critical vulnerabilities — chain halts, fund loss, state divergence. 25 core + 16 IBC + 10 EVM + 3 CosmWasm patterns. Use when auditing custom x/ modules, reviewing IBC integrations, or assessing pre-launch chain security.…"
+    },
+    "plugins/building-secure-contracts/skills/guidelines-advisor": {
+      "name": "guidelines-advisor",
+      "description": "Smart contract development advisor based on Trail of Bits' best practices. Analyzes codebase to generate documentation/specifications, review architecture, check upgradeability patterns, assess implementation quality, identify pitfalls, review dependencies, and evaluate testing. Use when asking…"
+    },
+    "plugins/building-secure-contracts/skills/secure-workflow-guide": {
+      "name": "secure-workflow-guide",
+      "description": "Guides through Trail of Bits' 5-step secure development workflow. Runs Slither scans, checks special features (upgradeability/ERC conformance/token integration), generates visual security diagrams, helps document security properties for fuzzing/verification, and reviews manual security areas. Use…"
+    },
+    "plugins/building-secure-contracts/skills/solana-vulnerability-scanner": {
+      "name": "solana-vulnerability-scanner",
+      "description": "Scans Solana programs for 6 critical vulnerabilities including arbitrary CPI, improper PDA validation, missing signer/ownership checks, and sysvar spoofing. Use when auditing Solana/Anchor programs."
+    },
+    "plugins/building-secure-contracts/skills/substrate-vulnerability-scanner": {
+      "name": "substrate-vulnerability-scanner",
+      "description": "Scans Substrate/Polkadot pallets for 7 critical vulnerabilities including arithmetic overflow, panic DoS, incorrect weights, and bad origin checks. Use when auditing Substrate runtimes or FRAME pallets."
+    },
+    "plugins/building-secure-contracts/skills/token-integration-analyzer": {
+      "name": "token-integration-analyzer",
+      "description": "Token integration and implementation analyzer based on Trail of Bits' token integration checklist. Analyzes token implementations for ERC20/ERC721 conformity, checks for 20+ weird token patterns, assesses contract composition and owner privileges, performs on-chain scarcity analysis, and evaluates…"
+    },
+    "plugins/building-secure-contracts/skills/ton-vulnerability-scanner": {
+      "name": "ton-vulnerability-scanner",
+      "description": "Scans TON (The Open Network) smart contracts for 3 critical vulnerabilities including integer-as-boolean misuse, fake Jetton contracts, and forward TON without gas checks. Use when auditing FunC contracts."
+    },
+    "plugins/burpsuite-project-parser/skills/burpsuite-project-parser": {
+      "name": "burpsuite-project-parser",
+      "description": "Searches and explores Burp Suite project files (.burp) from the command line. Use when searching response headers or bodies with regex patterns, extracting security audit findings, dumping proxy history or site map data, or analyzing HTTP traffic captured in a Burp project."
+    },
+    "plugins/c-review/skills/c-review": {
+      "name": "c-review",
+      "description": "Performs comprehensive C/C++ security review for memory corruption, integer overflows, race conditions, and platform-specific vulnerabilities. Use when auditing native C/C++ applications, reviewing daemons or services for memory safety, or hunting integer overflow / use-after-free / race conditions…"
+    },
+    "plugins/chrome-mcp-troubleshooting/skills/chrome-mcp-troubleshooting": {
+      "name": "chrome-mcp-troubleshooting",
+      "description": "Diagnose and fix Claude in Chrome MCP extension connectivity issues. Use when mcp__claude-in-chrome__* tools fail, return \"Browser extension is not connected\", or behave erratically."
+    },
+    "plugins/code-improver/skills/code-improver": {
+      "name": "code-improver",
+      "description": "Runs an autonomous review-and-fix improvement loop over any code target — a skill, plugin, module, or directory — using a reviewer the user names: any installed skill or agent. Keeps a cross-round findings ledger, escalates when fixes stop converging, and guards scope mechanically. Use when asked…"
+    },
+    "plugins/code-improver/skills/pr-improver": {
+      "name": "pr-improver",
+      "description": "Runs an autonomous review-and-fix improvement loop over the current branch's changes until a PR review comes back clean, scoped mechanically to the directories the branch touched. Reviews are performed by an installed PR-review skill (default: pr-review-toolkit's review-pr). Use to fix review…"
+    },
+    "plugins/code-improver/skills/skill-improver": {
+      "name": "skill-improver",
+      "description": "Runs an autonomous review-and-fix improvement loop over a Claude Code skill until a review comes back clean, with a cross-round findings ledger, escalation when fixes stop converging, and a mechanical scope guard. Reviews are performed by the plugin-dev skill-reviewer agent. Use to fix skill…"
+    },
+    "plugins/constant-time-analysis/skills/constant-time-analysis": {
+      "name": "constant-time-analysis",
+      "description": "Detects timing side-channel vulnerabilities in cryptographic code. Use when implementing or reviewing crypto code, encountering division on secrets, secret-dependent branches, or constant-time programming questions in C, C++, Go, Rust, Swift, Java, Kotlin, C#, PHP, JavaScript, TypeScript, Python,…"
+    },
+    "plugins/culture-index/skills/interpreting-culture-index": {
+      "name": "interpreting-culture-index",
+      "description": "Interprets Culture Index (CI) surveys, behavioral profiles, and personality assessment data. Supports individual profile interpretation, team composition analysis (gas/brake/glue), burnout detection, profile comparison, hiring profiles, manager coaching, interview transcript analysis for trait…"
+    },
+    "plugins/cvss-scoring/skills/cvss-scoring": {
+      "name": "cvss-scoring",
+      "description": "Produces CVSS v4.0 vector strings from plain-text vulnerability descriptions by systematically evaluating base metrics. Use when scoring a vulnerability, generating a CVSS vector, or estimating severity."
+    },
+    "plugins/devcontainer-setup/skills/devcontainer-setup": {
+      "name": "devcontainer-setup",
+      "description": "Creates devcontainers with Claude Code, language-specific tooling (Python/Node/Rust/Go), and persistent volumes. Use when adding devcontainer support to a project, setting up isolated development environments, or configuring sandboxed Claude Code workspaces."
+    },
+    "plugins/differential-review/skills/differential-review": {
+      "name": "differential-review",
+      "description": "Performs security-focused differential review of code changes. Adapts analysis depth to codebase size, uses git blame for context, calculates blast radius by counting callers, checks test coverage of modified code, and generates a markdown report. Use when reviewing a PR, commit, or diff for…"
+    },
+    "plugins/dimensional-analysis/skills/dimensional-analysis": {
+      "name": "dimensional-analysis",
+      "description": "Audits code for unit and decimal-scaling bugs and annotates it with dimensional comments recording the units of each value. Use when someone asks to audit or review code for unit confusion, decimals or scaling mismatches, WAD/RAY scale errors, or the wrong token's decimals; to annotate units in a…"
+    },
+    "plugins/dwarf-expert/skills/dwarf-expert": {
+      "name": "dwarf-expert",
+      "description": "Analyzes DWARF debug information in compiled binaries. Use when inspecting .debug_* sections, DIE trees, or DW_TAG_/DW_AT_ entries with dwarfdump/llvm-dwarfdump or readelf, verifying debug info with llvm-dwarfdump --verify, answering DWARF standard questions, or writing code that parses DWARF…"
+    },
+    "plugins/entry-point-analyzer/skills/entry-point-analyzer": {
+      "name": "entry-point-analyzer",
+      "description": "Analyzes smart contract codebases to identify state-changing entry points for security auditing. Detects externally callable functions that modify state, categorizes them by access level (public, admin, role-restricted, contract-only), and generates structured audit reports. Excludes…"
+    },
+    "plugins/firebase-apk-scanner/skills/firebase-apk-scanner": {
+      "name": "firebase-apk-scanner",
+      "description": "Scans Android APKs for Firebase security misconfigurations including open databases, storage buckets, authentication issues, and exposed cloud functions. Use when analyzing APK files for Firebase vulnerabilities, performing mobile app security audits, or testing Firebase endpoint security. For…"
+    },
+    "plugins/fp-check/skills/fp-check": {
+      "name": "fp-check",
+      "description": "Systematically verifies suspected security bugs to eliminate false positives, producing a TRUE POSITIVE or FALSE POSITIVE verdict with documented evidence for each. Use when asked whether a specific finding is real, exploitable, or a false positive, or to verify or validate a suspected…"
+    },
+    "plugins/gh-cli/skills/gh-cli": {
+      "name": "gh-cli",
+      "description": "Enforces authenticated gh CLI workflows over unauthenticated curl, WebFetch, and MCP fetch patterns. Use when working with GitHub URLs, API access, pull requests, or issues."
+    },
+    "plugins/github-triage/skills/github-triage": {
+      "name": "github-triage",
+      "description": "Triages a repository's open GitHub issues and pull requests via the gh CLI. Optionally reviews and merges ready PRs — incrementally merging passing automated/bot PRs and maintainer-approved ones, and spawning review subagents for never-reviewed ones — then closes already-resolved issues with…"
+    },
+    "plugins/goal-prompt/skills/goal-prompt": {
+      "name": "goal-prompt",
+      "description": "Drafts copy-paste-ready /goal commands for goal mode in Claude Code and Codex. Use when the user asks to create, write, rewrite, improve, compress, clean up, or prepare a goal prompt, goal condition, /goal command, goal-mode objective, or copy-ready long-running task objective."
+    },
+    "plugins/let-fate-decide/skills/let-fate-decide": {
+      "name": "let-fate-decide",
+      "description": "Draws the 12 Houses of the Zodiac Tarot spread to inject entropy into planning when prompts are vague, ambiguous, or casually delegated. Interprets the spread to guide next steps. Use when the user says 'let fate decide', 'YOLO', 'whatever', 'idk', or other nonchalant phrases, makes Yu-Gi-Oh…"
+    },
+    "plugins/migrate-orjson-to-meteorjson/skills/migrate-orjson-to-meteorjson": {
+      "name": "migrate-orjson-to-meteorjson",
+      "description": "Migrates direct Python uses of orjson to meteorjson and identifies packages that still require orjson. Use when implementing or reviewing that migration."
+    },
+    "plugins/modern-cpp/skills/modern-cpp": {
+      "name": "modern-cpp",
+      "description": "Guides C++ code toward modern idioms (C++20/23/26). Use when writing new C++ code, modernizing legacy patterns, or working on security-critical C++. Replaces raw pointers with smart pointers, SFINAE with concepts, printf with std::print, error codes with std::expected."
+    },
+    "plugins/modern-python/skills/modern-python": {
+      "name": "modern-python",
+      "description": "Configures Python projects with modern tooling (uv, ruff, ty). Use when creating projects, writing standalone scripts, or migrating from pip/Poetry/mypy/black."
+    },
+    "plugins/mutation-testing/skills/mutation-testing": {
+      "name": "mutation-testing",
+      "description": "Configures mewt or muton campaigns, analyzes surviving mutants, and investigates bugs exposed by testing gaps. Use when setting up mutation testing, reviewing campaign results, identifying equivalent mutants, or finding bugs from surviving mutations."
+    },
+    "plugins/open-sourcing/skills/open-sourcing": {
+      "name": "open-sourcing",
+      "description": "This skill should be used when the user asks to \"open source this project\", \"prepare this repository for public release\", \"make this repo public\", \"check open-source readiness\", \"choose a license for this project\", or \"set up release automation\" ahead of a public launch. Provides a…"
+    },
+    "plugins/patching-bugs/skills/implement-patch": {
+      "name": "implement-patch",
+      "description": "Use when a confirmed local bug needs an invariant-level fix, variant search, tests, and one local commit."
+    },
+    "plugins/patching-bugs/skills/patching-bugs": {
+      "name": "patching-bugs",
+      "description": "Use when a known bug or falsifiable bug hypothesis in a local codebase needs a patch commit and reviewable proof report."
+    },
+    "plugins/patching-bugs/skills/prove-patch": {
+      "name": "prove-patch",
+      "description": "Use when a local security patch commit needs independent scoped and three-arm proof."
+    },
+    "plugins/patching-bugs/skills/reproduce-bug": {
+      "name": "reproduce-bug",
+      "description": "Use when a named runtime or compiler bug in a local repository needs independent reproduction."
+    },
+    "plugins/patching-bugs/skills/validate-bug": {
+      "name": "validate-bug",
+      "description": "Use when a bug PoC package needs an independent rerun and judgment before patching."
+    },
+    "plugins/post-patch-validation/skills/post-patch-validation": {
+      "name": "post-patch-validation",
+      "description": "Validates security patches with reproducible baseline-versus-patched evidence, including original exploits, root-cause variants, behavior preservation, regressions, and newly introduced security failures. Use after a patch exists and before accepting, merging, or reporting it as fixed; also use…"
+    },
+    "plugins/property-based-testing/skills/property-based-testing": {
+      "name": "property-based-testing",
+      "description": "Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. Use whenever tests should cover a whole input domain instead of a hand-picked list of examples: encode/decode and serialize/deserialize pairs, parsers,…"
+    },
+    "plugins/regression-hunt/skills/adjudicate-regression": {
+      "name": "adjudicate-regression",
+      "description": "Use when deciding whether source and live reproduction evidence establish a new regression or an exclusion."
+    },
+    "plugins/regression-hunt/skills/hunt-regressions": {
+      "name": "hunt-regressions",
+      "description": "Use when discovering possible regressions from a pinned change and its callers before reproduction."
+    },
+    "plugins/regression-hunt/skills/prepare-regression": {
+      "name": "prepare-regression",
+      "description": "Use when pinning before/after sources and collecting PR or commit context for a regression investigation."
+    },
+    "plugins/regression-hunt/skills/regression-hunt": {
+      "name": "regression-hunt",
+      "description": "Use when investigating regressions in PRs or commits, coordinating a regression campaign, or resuming saved progress."
+    },
+    "plugins/regression-hunt/skills/replay-regression": {
+      "name": "replay-regression",
+      "description": "Use when independently verifying a supplied PoC against fresh live before/after deployments."
+    },
+    "plugins/regression-hunt/skills/report-regressions": {
+      "name": "report-regressions",
+      "description": "Use when assembling or refreshing an evidence-linked regression report from saved campaign decisions."
+    },
+    "plugins/regression-hunt/skills/reproduce-regression": {
+      "name": "reproduce-regression",
+      "description": "Use when deploying before/after systems and building a live-system PoC for a regression candidate."
+    },
+    "plugins/review-walkthrough/skills/review-walkthrough": {
+      "name": "review-walkthrough",
+      "description": "Generates an interactive HTML walkthrough for reviewing code changes. Use only when explicitly called."
+    },
+    "plugins/rust-review/skills/rust-review": {
+      "name": "rust-review",
+      "description": "Performs comprehensive Rust security review for safe/unsafe boundary issues, memory safety in unsafe blocks, concurrency hazards, panic-induced DoS, FFI safety, and async runtime mistakes. Use when auditing Rust crates, services, or libraries — particularly those with `unsafe`, FFI, or concurrent…"
+    },
+    "plugins/second-opinion/skills/second-opinion": {
+      "name": "second-opinion",
+      "description": "Gets independent code reviews from Codex or Antigravity for uncommitted changes, branch diffs, and commits. Use when the user requests an external review, a second opinion on code, a codex review, a gemini review, an antigravity review, or /second-opinion."
+    },
+    "plugins/semgrep-rule-creator/skills/semgrep-rule-creator": {
+      "name": "semgrep-rule-creator",
+      "description": "Creates custom Semgrep rules for detecting security vulnerabilities, bug patterns, and code patterns. Use when writing Semgrep rules or building custom static analysis detections."
+    },
+    "plugins/semgrep-rule-variant-creator/skills/semgrep-rule-variant-creator": {
+      "name": "semgrep-rule-variant-creator",
+      "description": "Creates language variants of existing Semgrep rules. Use when porting a Semgrep rule to specified target languages. Takes an existing rule and target languages as input, produces independent rule+test directories for each language."
+    },
+    "plugins/sharp-edges/skills/sharp-edges": {
+      "name": "sharp-edges",
+      "description": "Identifies error-prone APIs, dangerous configurations, and footgun designs that enable security mistakes. Use when reviewing API designs, configuration schemas, cryptographic library ergonomics, or evaluating whether code follows 'secure by default' and 'pit of success' principles. Triggers:…"
+    },
+    "plugins/spec-to-code-compliance/skills/spec-to-code-compliance": {
+      "name": "spec-to-code-compliance",
+      "description": "Check code against the documentation that specifies it - which requirements hold, which the code contradicts, which are absent, and what the code does that no document mentions. Use when comparing an implementation against a whitepaper, protocol spec, or design document."
+    },
+    "plugins/static-analysis/skills/codeql": {
+      "name": "codeql",
+      "description": "Scans a codebase for security vulnerabilities using CodeQL's interprocedural data flow and taint tracking analysis. Triggers on \"run codeql\", \"codeql scan\", \"build codeql database\", \"SAST scan\", \"taint analysis\", \"dataflow analysis\", or \"find vulnerabilities in this repo\". Covers Python,…"
+    }
+  }
+}

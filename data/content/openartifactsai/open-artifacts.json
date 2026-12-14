@@ -1,0 +1,52 @@
+{
+  "skills": {
+    "artifact-types/data": {
+      "name": "data",
+      "description": "Make and change a Data artifact: a dashboard, metrics page, KPI tracker, scorecard, data visualization or recurring report, as a page or scroll story of charts, numbers and tables that works itself out again each time someone opens it, from live queries on the person's MCP connectors, uploaded…"
+    },
+    "artifact-types/design": {
+      "name": "design",
+      "description": "Make and revise designs in the Design (canvas) format as local files: project/canvas.json places artboards on an infinite canvas, and each artboard is one live .dc.html Design Component file. A local page shows the artboards side by side and lets people move them, retype copy, adjust tweaks and…"
+    },
+    "artifact-types/design-system": {
+      "name": "design-system",
+      "description": "Create and revise design systems in the Design System artifact format (project/design-system.json, tokens.json, a README brand book, component previews, fonts and asset groups) as local files, then open them in a local design-system page where the user can browse and edit tokens, type, components…"
+    },
+    "artifact-types/docs": {
+      "name": "docs",
+      "description": "Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures, charts and diagrams) whose characters carry ids, with chips…"
+    },
+    "artifact-types/motion": {
+      "name": "motion",
+      "description": "Create or edit a Motion artifact, a short animated film with editable scenes and sound. Use for an explainer, demo, launch, social video, title sequence, animated story, original illustrated characters, a cut from supplied footage, a script for a recording or a request from a film's page. Use when…"
+    },
+    "artifact-types/page": {
+      "name": "page",
+      "description": "Make a free page: one complete HTML document you write yourself, kept as index.html in the artifact's folder with any files it needs beside it, opened as a live local page the person can use and comment on. The page can keep a small shared database, store files people add, hand the viewer a file to…"
+    },
+    "artifact-types/sheets": {
+      "name": "sheets",
+      "description": "Make, read and change a Sheet: a shared spreadsheet (cells, formulas, several sheets, formats, tables, dropdowns, conditional formats and charts) that people fill in by hand in its page and that you read and fill in too, through this type's read and update calls. Use when someone asks for a…"
+    },
+    "artifact-types/slides": {
+      "name": "slides",
+      "description": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/<id>.html) on a fixed 1920×1080 canvas (1440×1080 at 4:3), written as HTML with classes sharing…"
+    },
+    "artifact-types/whiteboard": {
+      "name": "whiteboard",
+      "description": "Make and change a Whiteboard: a shared, infinite board where people and the agent lay out thinking together with sticky notes, shapes, sections, text, arrows, pen lines, pictures, tables, stickers, link cards and small working embeds. Its content is the board's own document store (small JSON…"
+    },
+    "e2e/fixtures/site-type/team-poll": {
+      "name": "team-poll",
+      "description": "A synthetic poll type for the e2e tests; votes and the question live in its database."
+    },
+    "plugins/omp/skills/open-artifacts": {
+      "name": "open-artifacts",
+      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types…"
+    },
+    "skills/open-artifacts": {
+      "name": "open-artifacts",
+      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types…"
+    }
+  }
+}

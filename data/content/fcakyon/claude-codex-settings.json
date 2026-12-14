@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "plugins/adhd-output-style/skills/adhd-output-style": {
+      "name": "adhd-output-style",
+      "description": "This skill should be used when the user asks for \"ADHD output\", \"fewer output tokens\", \"short numbered steps\", \"limited working memory formatting\", or explicitly invokes \"adhd-output-style\"."
+    },
+    "plugins/agent-browser/skills/agent-browser": {
+      "name": "agent-browser",
+      "description": "Agent-browser usage guide. Read this before running any agent-browser commands. Covers the snapshot-and-ref workflow, navigating pages, interacting with elements (click, fill, type, select), extracting text and data, taking screenshots, managing tabs, handling forms and auth, waiting for content,…"
+    },
+    "plugins/agent-browser/skills/derive-client": {
+      "name": "derive-client",
+      "description": "Reverse-engineer a website's internal API by recording browser traffic into a HAR file, then generate a standalone client or CLI that calls the endpoints directly, with no browser needed after the first recording. Use when asked to \"derive a client\", \"build a CLI for <site>\", \"reverse engineer this…"
+    },
+    "plugins/agent-browser/skills/dogfood": {
+      "name": "dogfood",
+      "description": "Systematically explore and test a web application to find bugs, UX issues, and other problems. Use when asked to \"dogfood\", \"exploratory test\", \"find issues\", \"bug hunt\", or review the quality of a web application. Produces a structured report with full reproduction evidence -- step-by-step…"
+    },
+    "plugins/agent-browser/skills/electron": {
+      "name": "electron",
+      "description": "Automate Electron desktop apps (VS Code, Slack, Discord, Figma, Notion, Spotify, etc.) using agent-browser via Chrome DevTools Protocol. Use when the user needs to interact with an Electron app, automate a desktop app, connect to a running app, control a native app, or test an Electron application.…"
+    },
+    "plugins/agent-browser/skills/webmcp-gen": {
+      "name": "webmcp-gen",
+      "description": "Build and validate experimental WebMCP tools for an existing web page. Use when an agent needs to expose a site's real workflows as page tools, create webmcp.init.js, define deterministic checks, or compare WebMCP with accessibility-tree automation."
+    },
+    "plugins/anthropic-office-skills/skills/docx": {
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of…"
+    },
+    "plugins/anthropic-office-skills/skills/pdf": {
+      "name": "pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs,…"
+    },
+    "plugins/anthropic-office-skills/skills/pptx": {
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an…"
+    },
+    "plugins/anthropic-office-skills/skills/xlsx": {
+      "name": "xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new…"
+    },
+    "plugins/apple-app-skills/skills/asc-build-lifecycle": {
+      "name": "asc-build-lifecycle",
+      "description": "This skill should be used when the user asks to \"check build processing\", \"find the latest build\", \"clean up old builds\", or manage App Store Connect build retention with asc."
+    },
+    "plugins/apple-app-skills/skills/asc-cli-usage": {
+      "name": "asc-cli-usage",
+      "description": "This skill should be used when the user asks to \"use asc\", \"run an asc command\", \"configure asc authentication\", or look up asc flags, output formats and pagination for App Store Connect."
+    },
+    "plugins/apple-app-skills/skills/asc-id-resolver": {
+      "name": "asc-id-resolver",
+      "description": "This skill should be used when the user asks to \"find an App Store Connect app ID\", \"resolve a build ID\", or map app, build, version, group or tester names to the IDs asc commands need."
+    },
+    "plugins/apple-app-skills/skills/asc-notarization": {
+      "name": "asc-notarization",
+      "description": "This skill should be used when the user asks to \"notarize a Mac app with asc\", \"submit a notarization via asc CLI\", or staple an Apple notarization ticket after an Xcode export."
+    },
+    "plugins/apple-app-skills/skills/asc-release-flow": {
+      "name": "asc-release-flow",
+      "description": "This skill should be used when the user asks to \"release to the App Store\", \"submit an app for review\", or stage a version, upload a build and publish an App Store release with asc."
+    },
+    "plugins/apple-app-skills/skills/asc-signing-setup": {
+      "name": "asc-signing-setup",
+      "description": "This skill should be used when the user asks to \"set up code signing with asc\", \"create a provisioning profile\", \"rotate signing certificates\", or register bundle IDs and capabilities for an Apple app."
+    },
+    "plugins/apple-app-skills/skills/asc-submission-health": {
+      "name": "asc-submission-health",
+      "description": "This skill should be used when the user asks to \"check App Store submission readiness\", \"fix a failed App Store submission\", or diagnose a stuck review, cancel a submission or decide on a retry with asc."
+    },
+    "plugins/apple-app-skills/skills/asc-testflight-orchestration": {
+      "name": "asc-testflight-orchestration",
+      "description": "This skill should be used when the user asks to \"distribute a TestFlight build\", \"add TestFlight testers\", or manage beta groups and What to Test notes with asc."
+    },
+    "plugins/apple-app-skills/skills/asc-xcode-build": {
+      "name": "asc-xcode-build",
+      "description": "This skill should be used when the user asks to \"archive an iOS app\", \"export an IPA\", \"bump the build number\", or build an IPA or PKG for App Store Connect, TestFlight or registered-device testing."
+    },
+    "plugins/apple-app-skills/skills/mobilebuildmcp-cli": {
+      "name": "mobilebuildmcp-cli",
+      "description": "This skill should be used when the user asks to \"build an iOS app\", \"run iOS tests\", \"debug a simulator app\", \"automate simulator UI\", or use the MobileBuildMCP CLI for iOS, macOS, watchOS, tvOS or visionOS work."
+    },
+    "plugins/azure-tools/skills/azure-usage": {
+      "name": "azure-usage",
+      "description": "This skill should be used when user asks to \"query Azure resources\", \"list storage accounts\", \"manage Key Vault secrets\", \"work with Cosmos DB\", \"check AKS clusters\", \"use Azure MCP\", or interact with any Azure service."
+    },
+    "plugins/azure-tools/skills/setup": {
+      "name": "setup",
+      "description": "This skill should be used when user encounters \"Azure MCP error\", \"Azure authentication failed\", \"az login required\", \"Azure CLI not found\", or needs help configuring Azure MCP integration."
+    },
+    "plugins/capture/skills/capture-demo-video": {
+      "name": "capture-demo-video",
+      "description": "This skill should be used when the user asks to \"record a demo\", \"capture a walkthrough video\", or \"record a visual bug reproduction\" in a running product."
+    },
+    "plugins/capture/skills/capture-screenshot": {
+      "name": "capture-screenshot",
+      "description": "This skill should be used when the user asks to \"capture a screenshot\", \"annotate a screenshot\", or \"show a before-and-after screenshot\" of a UI change."
+    },
+    "plugins/capture/skills/check-auto-capture": {
+      "name": "check-auto-capture",
+      "description": "This skill should be used when the user asks to \"check auto capture\", \"change my PR demo preference\", or \"stop offering PR demos\"."
+    },
+    "plugins/capture/skills/cirro-setup": {
+      "name": "cirro-setup",
+      "description": "This skill should be used when the user asks to \"set up Cirro\", \"install the capture recorder\", or \"check whether Cirro runs\", and before a Capture workflow needs the executable."
+    },
+    "plugins/capture/skills/create-demo-video": {
+      "name": "create-demo-video",
+      "description": "This skill should be used when the user asks to \"edit a screen recording\", \"create a demo video\", or \"add captions or zooms to a recording\"."
+    },
+    "plugins/capture/skills/offer-pr-demo": {
+      "name": "offer-pr-demo",
+      "description": "This skill should be used when the user asks to \"offer a PR demo\" or GitHub Dev reaches its post-create demo handoff for a visible change."
+    },
+    "plugins/capture/skills/plan-demo": {
+      "name": "plan-demo",
+      "description": "This skill should be used when the user asks to \"plan a demo\", \"outline a product walkthrough\", or \"write a shot list\" for a visible change."
+    },
+    "plugins/capture/skills/share-demo-video": {
+      "name": "share-demo-video",
+      "description": "This skill should be used when the user asks to \"attach a demo video\", \"share a screenshot\", or \"publish a reviewed recording\" to a pull request or issue."
+    },
+    "plugins/cloudflare-skills/skills/agents-sdk": {
+      "name": "agents-sdk",
+      "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package."
+    },
+    "plugins/cloudflare-skills/skills/basin": {
+      "name": "basin",
+      "description": "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL. Use for streaming data into R2 Iceberg tables, managing catalogs, or querying those tables; also use for requests using the former Data Platform, Pipelines, R2 Data Catalog, or R2 SQL…"
+    },
+    "plugins/cloudflare-skills/skills/cf-cli": {
+      "name": "cf-cli",
+      "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects. Use for finding and running Cloudflare commands from the terminal — sign-in and profiles, cf cli search, cf schema, cf deploy/dev/build, resource commands for DNS, zones, D1, KV, and R2 — and for choosing…"
+    },
+    "plugins/cloudflare-skills/skills/cloudflare-deploy": {
+      "name": "cloudflare-deploy",
+      "description": "Discover and choose Cloudflare products for apps, APIs, AI agents, storage, networking, and security. Use for architecture and product selection, including when the user describes a need without naming a Cloudflare product; then find the relevant skill or documentation."
+    },
+    "plugins/cloudflare-skills/skills/cloudflare-email-service": {
+      "name": "cloudflare-email-service",
+      "description": "Implement or troubleshoot Cloudflare Email Sending and Email Routing integrations and their delivery configuration."
+    },
+    "plugins/cloudflare-skills/skills/cloudflare-one": {
+      "name": "cloudflare-one",
+      "description": "Design, configure, troubleshoot, or review Cloudflare One Zero Trust and SASE deployments. Use cloudflare-one-migrations for migration planning from other vendors."
+    },
+    "plugins/cloudflare-skills/skills/cloudflare-one-migrations": {
+      "name": "cloudflare-one-migrations",
+      "description": "Assess and plan migrations from existing VPN, SWG, or SASE platforms to Cloudflare One, including policy mapping, parity gaps, and rollout."
+    },
+    "plugins/cloudflare-skills/skills/durable-objects": {
+      "name": "durable-objects",
+      "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination."
+    },
+    "plugins/cloudflare-skills/skills/gateway-workers": {
+      "name": "gateway-workers",
+      "description": "Build, debug, or review Cloudflare Workers invoked by the Forward action in Gateway HTTP policies, including the GatewayMiddleware entrypoint, Gateway types, context, and continuation."
+    },
+    "plugins/cloudflare-skills/skills/k2": {
+      "name": "k2",
+      "description": "Build and troubleshoot Cloudflare K2 or K2 Streams durable logs. Use for stream setup, producing from Workers or HTTP, configuring retention and inputs, and consuming through subscriptions."
+    },
+    "plugins/cloudflare-skills/skills/nextjs-on-cloudflare": {
+      "name": "nextjs-on-cloudflare",
+      "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext. Use when starting a Next.js project on Cloudflare, moving an existing app to Workers, choosing between vinext and OpenNext, or setting up vinext for Workers. For setup, migration, or deployment, install vinext's upstream…"
+    },
+    "plugins/cloudflare-skills/skills/sandbox-migrate-to-next": {
+      "name": "sandbox-migrate-to-next",
+      "description": "Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-next for apps already on the preview."
+    },
+    "plugins/cloudflare-skills/skills/sandbox-next": {
+      "name": "sandbox-next",
+      "description": "Build or maintain Cloudflare Sandbox apps on @cloudflare/sandbox@next (SDK 1.0 preview). Use sandbox-migrate-to-next when porting a stable app."
+    },
+    "plugins/cloudflare-skills/skills/sandbox-stable": {
+      "name": "sandbox-stable",
+      "description": "Build or maintain Cloudflare Sandbox apps on the stable @cloudflare/sandbox package. Use sandbox-next for preview apps and sandbox-migrate-to-next for stable-to-preview migrations."
+    },
+    "plugins/cloudflare-skills/skills/turnstile-spin": {
+      "name": "turnstile-spin",
+      "description": "Set up, repair, or migrate to Cloudflare Turnstile bot verification in an existing frontend and backend, including server-side Siteverify."
+    },
+    "plugins/cloudflare-skills/skills/web-perf": {
+      "name": "web-perf",
+      "description": "Audit, diagnose, or optimize website loading and interaction performance, Core Web Vitals, and Lighthouse performance scores."
+    },
+    "plugins/cloudflare-skills/skills/workers-best-practices": {
+      "name": "workers-best-practices",
+      "description": "Cloudflare Workers best practices for production applications. Use when writing, reviewing, or configuring Workers."
+    },
+    "plugins/cloudflare-skills/skills/workers-profiling": {
+      "name": "workers-profiling",
+      "description": "Profile or debug CPU usage and memory allocation in deployed Cloudflare Workers and Durable Objects. Then use this information to optimize your code."
+    },
+    "plugins/cloudflare-skills/skills/wrangler": {
+      "name": "wrangler",
+      "description": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development, Previews, deployment, and resource management. For new projects and projects without a Wrangler configuration file, use the cf CLI instead."
+    },
+    "plugins/code-review/skills/code-review": {
+      "name": "code-review",
+      "description": "This skill should be used when the user asks to \"review this diff\", \"find bugs in my changes\", \"review this branch\", or invokes \"code-review\". Review local changes or a Git target at the requested effort, with optional fixes and PR or MR comments."
+    },
+    "plugins/codex-advisor/skills/codex-advisor": {
+      "name": "codex-advisor",
+      "description": "This skill should be used when the user asks for a \"GPT second opinion\", wants a \"cross-model review\", needs to \"check a plan before committing\", wants another view after repeated failures, or explicitly invokes \"codex-advisor\"."
+    },
+    "plugins/compliance/skills/casa-audit": {
+      "name": "casa-audit",
+      "description": "This skill should be used when user asks to \"run CASA audit\", \"audit security for Google OAuth\", \"prepare for CASA AL1\", \"respond to a CASA assignment\", \"prepare for CASA Tier 2\", \"check Limited Use privacy policy\", \"audit web app security headers\", or \"set up weekly vulnerability and ZAP CI\"."
+    },
+    "plugins/compliance/skills/google-oauth-verification-demo": {
+      "name": "google-oauth-verification-demo",
+      "description": "This skill should be used when the user asks to \"record a Google OAuth verification video\", \"demonstrate Google permissions\", or \"prepare reviewer access instructions\"."
+    },
+    "plugins/compliance/skills/zoom-app-publish": {
+      "name": "zoom-app-publish",
+      "description": "This skill should be used when the user asks to \"publish a Zoom app\", \"submit Zoom Marketplace app\", \"debug Zoom OAuth login error for external users\", \"prepare Zoom Technical Design\", \"verify Zoom domain\", or \"switch Zoom Development to Production credentials\"."
+    },
+    "plugins/designmd-skills/skills/design-md": {
+      "name": "design-md",
+      "description": "This skill should be used when the user asks to \"create DESIGN.md\", \"audit DESIGN.md\", \"align DESIGN.md to Google format\", \"validate design tokens\", \"export design tokens\", or wants structured brand, UI, and social-preview rules enforced across repositories."
+    },
+    "plugins/designmd-skills/skills/extract-design-md": {
+      "name": "extract-design-md",
+      "description": "This skill should be used when the user asks to \"extract DESIGN.md\", \"pull design tokens from code\", \"audit styling\", or \"reverse-engineer a design system\" from frontend source files or a live URL."
+    },
+    "plugins/dokploy-skills/skills/dokploy-deploy": {
+      "name": "dokploy-deploy",
+      "description": "This skill should be used when user asks to \"deploy with Dokploy\", \"use Dokploy Cloud\", \"manage self-hosted Dokploy\", \"deploy Docker Compose on Dokploy\", \"manage Dokploy databases\", \"configure Dokploy domains\", or \"look up Dokploy CLI commands\"."
+    },
+    "plugins/fable-advisor/skills/fable-advisor": {
+      "name": "fable-advisor",
+      "description": "This skill should be used when the user asks for a \"Fable second opinion\", wants to \"check a plan before committing\", needs another view after repeated failures, or explicitly invokes \"fable-advisor\"."
+    },
+    "plugins/frontend-design-skills/skills/anthropic-frontend-design": {
+      "name": "anthropic-frontend-design",
+      "description": "This skill should be used when the user asks for \"art direction\", \"a distinctive visual identity\", or \"a visual redesign\". Develop typography and composition for a new direction. Use product-ui-design for everyday product screens and controls."
+    },
+    "plugins/frontend-design-skills/skills/frontend-testing-debugging": {
+      "name": "frontend-testing-debugging",
+      "description": "This skill should be used when user asks to \"debug this UI\", \"verify a rendered frontend change\", or \"check responsive layouts\". Diagnose visual and interaction problems, compare reference screenshots, and reuse project QA journeys when available."
+    }
+  }
+}

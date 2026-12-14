@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "plugins/canvas-apps/skills/add-data-source": {
+      "name": "add-data-source",
+      "description": "Guide the user to add a data source, connection, or API connector to a Canvas App via Power Apps Studio, then verify and continue. USE WHEN the user asks to add a data source, add a connection, add an API, add a connector, connect to SharePoint / Dataverse / SQL / Excel / OneDrive / Teams / Office…"
+    },
+    "plugins/canvas-apps/skills/canvas-app": {
+      "name": "canvas-app",
+      "description": "Creates or edits a Power Apps Canvas App through the Canvas Authoring MCP coauthoring session. Handles staged experience design, direct and partitioned targeted edits, planned multi-screen changes, responsive layout, and compile-error convergence. Trigger on requests to create, build, generate,…"
+    },
+    "plugins/canvas-apps/skills/configure-canvas-mcp": {
+      "name": "configure-canvas-mcp",
+      "description": "Configure the Canvas Authoring MCP server for the current coauthoring session. Use before starting to edit a canvas app with the /canvas-app skill if not already connected. USE WHEN \"configure MCP\", \"set up MCP server\", \"MCP not working\", \"connect Canvas Apps MCP\", \"canvas-authoring not available\",…"
+    },
+    "plugins/canvas-apps/skills/report-issue": {
+      "name": "report-issue",
+      "description": "Use this skill when the user wants to \"report a bug\", \"file an issue\", \"report an issue\", \"submit a bug report\", or report any problem with the canvas-apps plugin to the GitHub repository."
+    },
+    "plugins/code-apps/skills/add-azuredevops": {
+      "name": "add-azuredevops",
+      "description": "Adds Azure DevOps connector to a Power Apps code app. Use when querying work items, creating bugs, managing pipelines, or making ADO API calls."
+    },
+    "plugins/code-apps/skills/add-connector": {
+      "name": "add-connector",
+      "description": "Adds any Power Platform connector to a Power Apps code app. Generic fallback for connectors not covered by a specific skill."
+    },
+    "plugins/code-apps/skills/add-datasource": {
+      "name": "add-datasource",
+      "description": "Adds a data source or connector to a Power Apps code app. Asks what the user wants to accomplish and routes to the appropriate specialized skill."
+    },
+    "plugins/code-apps/skills/add-dataverse": {
+      "name": "add-dataverse",
+      "description": "Adds Dataverse tables to a Power Apps code app with generated TypeScript models and services. Can also create new Dataverse tables. Use when connecting to Dataverse, adding tables, creating schema, or querying Dataverse data."
+    },
+    "plugins/code-apps/skills/add-excel": {
+      "name": "add-excel",
+      "description": "Adds Excel Online (Business) connector to a Power Apps code app. Use when reading or writing Excel workbook data from OneDrive or SharePoint."
+    },
+    "plugins/code-apps/skills/add-mcscopilot": {
+      "name": "add-mcscopilot",
+      "description": "Adds Microsoft Copilot Studio connector to a Power Apps code app. Use when invoking Copilot Studio agents, sending prompts to agents, or integrating agent responses."
+    },
+    "plugins/code-apps/skills/add-office365": {
+      "name": "add-office365",
+      "description": "Adds Office 365 Outlook connector to a Power Apps code app. Use when accessing calendars, sending emails, reading inbox, or managing Outlook events."
+    },
+    "plugins/code-apps/skills/add-onedrive": {
+      "name": "add-onedrive",
+      "description": "Adds OneDrive for Business connector to a Power Apps code app. Use when uploading, downloading, listing, or managing files in OneDrive."
+    },
+    "plugins/code-apps/skills/add-sharepoint": {
+      "name": "add-sharepoint",
+      "description": "Adds SharePoint Online connector to a Power Apps code app. Use when reading lists, managing documents, or integrating with SharePoint sites. Can also create new SharePoint lists."
+    },
+    "plugins/code-apps/skills/add-teams": {
+      "name": "add-teams",
+      "description": "Adds Microsoft Teams connector to a Power Apps code app. Use when sending Teams messages, posting to channels, or integrating with Teams chat."
+    },
+    "plugins/code-apps/skills/add-workiq": {
+      "name": "add-workiq",
+      "description": "Adds Work IQ (M365 Copilot Search) to a Power Apps code app via the Work IQ Copilot MCP connector (shared_a365copilotchatmcp), then wires up a production-ready McpSession wrapper for AI-powered, knowledge-grounded search and chat. Use when integrating Microsoft 365 Copilot search/chat. The…"
+    },
+    "plugins/code-apps/skills/create-code-app": {
+      "name": "create-code-app",
+      "description": "Creates Power Apps code apps using React and Vite. Use when building code apps, scaffolding projects, or deploying to Power Platform."
+    },
+    "plugins/code-apps/skills/deploy": {
+      "name": "deploy",
+      "description": "Builds and deploys a Power Apps code app to Power Platform. Use when deploying changes, redeploying an existing app, or pushing updates."
+    },
+    "plugins/code-apps/skills/list-connections": {
+      "name": "list-connections",
+      "description": "Lists Power Platform connections in the current environment. Use when you need a connection ID before adding a connector to a code app (required on Power Apps CLI versions before 1.3.0), to choose between several connections, or to troubleshoot a connection."
+    },
+    "plugins/code-apps/skills/report-issue": {
+      "name": "report-issue",
+      "description": "Use this skill when the user wants to \"report a bug\", \"file an issue\", \"report an issue\", \"submit a bug report\", or report any problem with the code-apps plugin to the GitHub repository."
+    },
+    "plugins/mcp-apps/skills/generate-codeful-mcp-tool": {
+      "name": "generate-codeful-mcp-tool",
+      "description": "Generate a self-contained JavaScript server runtime and registration metadata for an MCP codeful tool. Use when the user asks to create a codeful MCP tool, generate server logic for an MCP tool, write a runTool function, build a Dataverse-backed MCP tool, or pair MCP server logic with an MCP App…"
+    },
+    "plugins/mcp-apps/skills/generate-mcp-app-ui": {
+      "name": "generate-mcp-app-ui",
+      "description": "Generate a single-file MCP App widget for an MCP tool, with either bundled runtime code or user-approved public CDN imports. Describe the visual and provide a plain structured payload or a full tool result with content, structuredContent, and meta."
+    },
+    "plugins/mcp-apps/skills/report-issue": {
+      "name": "report-issue",
+      "description": "Use this skill when the user wants to \"report a bug\", \"file an issue\", \"report an issue\", \"submit a bug report\", or report any problem with the mcp-apps plugin to the GitHub repository."
+    },
+    "plugins/mobile-apps/skills/add-connector": {
+      "name": "add-connector",
+      "description": "Use when adding a Power Platform connector to an Expo/React Native Power Apps mobile app and no dedicated mobile connector skill exists."
+    },
+    "plugins/mobile-apps/skills/add-datasource": {
+      "name": "add-datasource",
+      "description": "Use when adding an unspecified data source to an Expo/React Native Power Apps mobile app; routes to Dataverse, SharePoint, or another connector."
+    },
+    "plugins/mobile-apps/skills/add-dataverse": {
+      "name": "add-dataverse",
+      "description": "Use when the user wants to add Dataverse tables (existing or new) to a Power Apps mobile app, extend an existing Dataverse table with new columns, or apply an approved data model plan."
+    },
+    "plugins/mobile-apps/skills/add-native": {
+      "name": "add-native",
+      "description": "Public entry point for native device capabilities and native controls — camera, image picker, barcode/QR scanner, document picker, file picker, secure storage, file system, sharing, haptic feedback, PDF generation/viewing, pen/signature capture, background GPS/geolocation tracking, or supported…"
+    },
+    "plugins/mobile-apps/skills/add-sample-data": {
+      "name": "add-sample-data",
+      "description": "Use when the user wants to seed Dataverse tables with realistic sample records so a freshly-scaffolded code app shows real-looking data on first launch. Generates contextually appropriate rows from each table's schema and inserts them in dependency order. Mirrors…"
+    },
+    "plugins/mobile-apps/skills/add-sharepoint": {
+      "name": "add-sharepoint",
+      "description": "Use when the user wants to read or write SharePoint lists, manage documents in a SharePoint document library, or create a new SharePoint list from a Power Apps mobile app."
+    },
+    "plugins/mobile-apps/skills/add-table-to-offline-profile": {
+      "name": "add-table-to-offline-profile",
+      "description": "Internal mobile-app workflow read and executed only by mobile orchestrators to add one Dataverse table to an existing Mobile Offline Profile."
+    },
+    "plugins/mobile-apps/skills/assign-offline-profile": {
+      "name": "assign-offline-profile",
+      "description": "Use when the user needs to bind users or teams to a Mobile Offline Profile so they actually receive offline sync on their devices. Without this, the profile exists in Dataverse but no one's app uses it."
+    },
+    "plugins/mobile-apps/skills/check-updates": {
+      "name": "check-updates",
+      "description": "Use when a Power Apps mobile project needs dependency updates, template migration, native-host repair, or an npm audit review. Uses published host compatibility and migration metadata before individually approved JavaScript updates, with previews, validation, and rollback."
+    },
+    "plugins/mobile-apps/skills/create-mobile-app": {
+      "name": "create-mobile-app",
+      "description": "Use when the user wants to start a new Power Apps mobile app (Expo / React Native / TypeScript, targeting iOS and Android) from scratch."
+    },
+    "plugins/mobile-apps/skills/debug-app": {
+      "name": "debug-app",
+      "description": "Diagnose Power Apps mobile install/startup failures, npm run dev errors, missing package entry points, or QR/device-opening problems even before an app is loaded. Inspect locally first; restore locked dependencies or restart Metro only with explicit approval, never upgrade packages or patch…"
+    },
+    "plugins/mobile-apps/skills/deploy": {
+      "name": "deploy",
+      "description": "Use to deploy, publish, or push an Expo/React Native Power Apps mobile app to a Power Platform tenant."
+    },
+    "plugins/mobile-apps/skills/design-system": {
+      "name": "design-system",
+      "description": "Creates the Tamagui brand system for an Expo/React Native Power Apps mobile app, including design-system.md, tokens.ts, and an HTML gallery."
+    },
+    "plugins/mobile-apps/skills/edit-app": {
+      "name": "edit-app",
+      "description": "Use when the user wants to iterate on an existing generated Power Apps mobile app after /create-mobile-app: update Application Insights configuration, the plan, data model, native capabilities, design, screens, generated app code, and preview without restarting the full project flow.…"
+    },
+    "plugins/mobile-apps/skills/edit-offline-profile": {
+      "name": "edit-offline-profile",
+      "description": "Internal mobile-app workflow read and executed only by mobile orchestrators to change one table's scope, columns, or sync settings in a Mobile Offline Profile."
+    },
+    "plugins/mobile-apps/skills/enable-tables-offline": {
+      "name": "enable-tables-offline",
+      "description": "Internal mobile-app workflow read and executed only by /setup-offline-profile to enable Dataverse table prerequisites for a Mobile Offline Profile."
+    },
+    "plugins/mobile-apps/skills/list-connections": {
+      "name": "list-connections",
+      "description": "Use to find or create a Power Platform connection ID or reference for an Expo/React Native Power Apps mobile app."
+    },
+    "plugins/mobile-apps/skills/open-wrap-url": {
+      "name": "open-wrap-url",
+      "description": "Use when the user wants to open the Power Apps Wrap page for an app ID in the active environment."
+    },
+    "plugins/mobile-apps/skills/preview-offline-scope": {
+      "name": "preview-offline-scope",
+      "description": "Use when the user wants to estimate the download size + sync frequency cost of an offline profile BEFORE pushing to users. Read-only. Wraps verify-offline-profile.js with per-table row-count estimates."
+    },
+    "plugins/mobile-apps/skills/preview-screens": {
+      "name": "preview-screens",
+      "description": "Use when the user wants to preview generated screens in a browser without starting Metro / a simulator — for example after /create-mobile-app finishes or after /edit-app regenerates a screen."
+    },
+    "plugins/mobile-apps/skills/report-issue": {
+      "name": "report-issue",
+      "description": "Use when the user wants to report a bug, file an issue, submit a bug report, or report any problem with the mobile-app plugin."
+    },
+    "plugins/mobile-apps/skills/set-app-registration-native": {
+      "name": "set-app-registration-native",
+      "description": "Use when the user wants to discover and verify available Entra ID app registrations, wire one to a Power Apps Wrap mobile app, or create one through the Wrap page and update auth.config.json."
+    },
+    "plugins/mobile-apps/skills/setup-app-insights": {
+      "name": "setup-app-insights",
+      "description": "Configure optional customer-owned Application Insights telemetry for a Power Apps mobile app — enable it against an existing Azure resource, change the resource, or disable it. Standalone, and invoked by /edit-app."
+    },
+    "plugins/mobile-apps/skills/setup-datamodel": {
+      "name": "setup-datamodel",
+      "description": "Use when the user wants to design or redesign the Dataverse schema and connector plan for an existing mobile app, or has an ER diagram (image, Mermaid, or text) to apply. Skip when the user is creating a brand-new app — /create-mobile-app handles the data model inline."
+    },
+    "plugins/mobile-apps/skills/setup-offline-profile": {
+      "name": "setup-offline-profile",
+      "description": "Use when the user wants to enable offline mode for a Power Apps mobile app and create a Mobile Offline Profile in Dataverse — designs per-table row scope, relationships, columns, and sync frequency through a 3-gate approval flow."
+    },
+    "plugins/mobile-apps/skills/telemetry": {
+      "name": "telemetry",
+      "description": "Use this skill when the user wants to enable, disable, turn on or off, opt out of, opt in to, or check the status of mobile-app usage data. Triggers: \"disable telemetry\", \"turn off telemetry\", \"opt out of telemetry\", \"stop collecting usage data\", \"enable telemetry\", \"telemetry status\"."
+    },
+    "plugins/model-apps/skills/app-builder": {
+      "name": "app-builder",
+      "description": "Builds and edits a model-driven Power Apps app from a natural-language intent — tables, columns, relationships, adaptive forms with sub-grids, views, Choice-column charts, business rules, business process flows, generative page intents for overview/dashboard surfaces, and an app module + sitemap.…"
+    },
+    "plugins/model-apps/skills/genpage": {
+      "name": "genpage",
+      "description": "Creates, updates, and deploys Power Apps generative pages for model-driven apps using React v17, TypeScript, and Fluent UI V9. Orchestrates specialist agents for planning, entity creation, and code generation. Use it when user asks to build, retrieve, or update a page in an existing Microsoft Power…"
+    },
+    "plugins/model-apps/skills/report-issue": {
+      "name": "report-issue",
+      "description": "Use this skill when the user wants to \"report a bug\", \"file an issue\", \"report an issue\", \"submit a bug report\", or report any problem with the model-apps plugin to the GitHub repository."
+    },
+    "plugins/model-apps/skills/telemetry": {
+      "name": "telemetry",
+      "description": "Use this skill when the user wants to enable, disable, turn on or off, opt out of, opt in to, or check the status of model-apps telemetry or its usage data. Triggers: \"disable telemetry\", \"turn off telemetry\", \"opt out of telemetry\", \"stop collecting usage data\", \"enable telemetry\", \"telemetry…"
+    },
+    "plugins/pcf/skills/pcf": {
+      "name": "pcf",
+      "description": "Builds, tests, diagnoses, upgrades, deploys and verifies Power Apps component framework (PCF) code components for model-driven apps and Power Pages — field and dataset controls, standard and virtual (React) — from Microsoft-maintained templates and recipes pinned to a tested version matrix. Runs…"
+    },
+    "plugins/pcf/skills/report-issue": {
+      "name": "report-issue",
+      "description": "Use this skill when the user wants to \"report a bug\", \"file an issue\", \"report an issue\", \"submit a bug report\", or report any problem with the pcf plugin to the GitHub repository."
+    },
+    "plugins/pcf/skills/telemetry": {
+      "name": "telemetry",
+      "description": "Use this skill when the user wants to enable, disable, turn on or off, opt out of, opt in to, or check the status of pcf telemetry or its usage data. Triggers: \"disable telemetry\", \"turn off telemetry\", \"opt out of telemetry\", \"stop collecting usage data\", \"enable telemetry\", \"telemetry status\"."
+    },
+    "plugins/power-apps-mobile-extension/skills/assemble-ppmplugin": {
+      "name": "assemble-ppmplugin",
+      "description": "Assemble the final `.ppmplugin` binary bundle for a PAM native extension and verify its contents. First **reconciles** the manifest's declared `entrypoints` against the binaries actually staged — if the manifest declares a platform with no built binary it gates (build it / ship without it / stop)…"
+    },
+    "plugins/power-apps-mobile-extension/skills/audit-ppmplugin": {
+      "name": "audit-ppmplugin",
+      "description": "Statically audit a built `.ppmplugin` before wrap testing. Checks archive layout, manifest compatibility, bundle consistency, Android DEX integrity and SDK leakage, iOS framework structure, native source-to-receiver alignment, and the PCF composite-key/sendAsync transport contract. Reports…"
+    },
+    "plugins/power-apps-mobile-extension/skills/build-android-binary": {
+      "name": "build-android-binary",
+      "description": "Compile a PAM control's Android Kotlin module into the runtime-loadable DEX for a `.ppmplugin`. Creates a staged Gradle build with the pinned wrapper and `react-android` compile dependency, verifies manifest/module/package alignment and runtime-loading constraints, builds the release AAR, then runs…"
+    },
+    "plugins/power-apps-mobile-extension/skills/build-ios-binary": {
+      "name": "build-ios-binary",
+      "description": "Compile a PAM control's iOS Obj-C/Swift module into the FLAT device-slice `.framework` for a `.ppmplugin` bundle (never an `.xcframework` — the wrap CI won't descend into one). Mac-only (Xcode). Builds from a throwaway staged copy so canonical `ios/` and the podspec stay untouched, references…"
+    },
+    "plugins/power-apps-mobile-extension/skills/debug-extension": {
+      "name": "debug-extension",
+      "description": "Diagnose and fix failures in a built third-party `.ppmplugin` control: crashes, silent no-ops, PCF error outputs, or incorrect behavior. Uses the reported symptom, `shared/error-codes.md`, and file-level evidence to trace the manifest, Android/iOS modules, PCF dispatch, and build configuration.…"
+    }
+  }
+}

@@ -1,0 +1,240 @@
+{
+  "skills": {
+    "integrations/genlayer-erc7710-connector": {
+      "name": "genlayer-erc7710-connector",
+      "description": "Connect GenLayer Intelligent Contract decisions to ERC-7710-style delegated authority. Use when an agent needs to design the interface, message schema, relayer/bridge path, EVM revocation controller, constraint updates, proof/finality assumptions, and failure handling that turn a GenLayer…"
+    },
+    "integrations/genlayer-intelligent-contracts": {
+      "name": "genlayer-intelligent-contracts",
+      "description": "Internet Court adapter for GenLayer Intelligent Contract supervision. Use to specify agent-performance rubrics, evidence schemas, decision outputs, and ERC-7710 connector expectations, while delegating actual GenLayer contract writing, linting, testing, deployment, and CLI interaction to the…"
+    },
+    "integrations/uma-optimistic-oracle-sample": {
+      "name": "uma-optimistic-oracle-sample",
+      "description": "SAMPLE skill written by Internet Court, not by UMA. Minimal guide to using UMA's Optimistic Oracle V3 as the judge two agents chose for a deal - assert a claim with a bond, wait out the liveness window, dispute it (which escalates to UMA's token-holder vote), then settle and read the result that…"
+    },
+    "integrations/x402-erc7710": {
+      "name": "x402-erc7710",
+      "description": "Design and implement demos combining x402 HTTP payments with ERC-7710 smart contract delegations and ERC-7715 wallet permission requests for subscriptions, bounded agent budgets, recurring spend, pay-per-use APIs, and agentic commerce."
+    },
+    "vendored/0g/0g-compute": {
+      "name": "0g-compute",
+      "description": "0G Compute Network guide for decentralized AI inference, fine-tuning, and GPU services. Covers chatbots, image generation, speech-to-text, SDK integration (0g-serving-broker), processResponse API, broker.inference methods, CLI commands (0g-compute-cli), and account management. Use this skill for…"
+    },
+    "vendored/1inch/1inch-aqua": {
+      "name": "1inch-aqua",
+      "description": "Read 1inch Aqua shared-liquidity analytics (maker TVL, fees, APY, strategies, activity, volume) via the MCP `aqua` tool. Use for Aqua strategy questions; prefer aqua over raw product_api."
+    },
+    "vendored/1inch/1inch-debug": {
+      "name": "1inch-debug",
+      "description": "Look up organization-scoped 1inch API request logs by request-id or time window via the MCP `debug` tool. Use when troubleshooting failed or unexpected API responses for the authenticated org."
+    },
+    "vendored/1inch/1inch-infrastructure": {
+      "name": "1inch-infrastructure",
+      "description": "Call Web3 JSON-RPC, broadcast transactions via the Transaction Gateway, and resolve ENS/domains through the 1inch MCP `product_api` tool."
+    },
+    "vendored/1inch/1inch-market-data": {
+      "name": "1inch-market-data",
+      "description": "Fetch spot token prices, gas prices, and price charts via the 1inch MCP `product_api` tool. Use when the user asks for token price, USD price, gas price, or candle/chart data."
+    },
+    "vendored/1inch/1inch-mcp-server": {
+      "name": "1inch-mcp-server",
+      "description": "Connect to the 1inch MCP server for documentation search, SDK examples, token swaps, limit orders, authenticated product API access, WalletConnect, Aqua analytics, and (when registered) org-scoped log lookup. Use when the user asks about 1inch integration, DeFi swaps, classic or Fusion or…"
+    },
+    "vendored/1inch/1inch-orderbook": {
+      "name": "1inch-orderbook",
+      "description": "Build, sign, create, list, and cancel limit orders via the 1inch MCP `orderbook` tool (Limit Order Protocol v4.1). Use when the user wants buy/sell at a target price, maker orders, or partial fills."
+    },
+    "vendored/1inch/1inch-swap": {
+      "name": "1inch-swap",
+      "description": "Quote and execute token swaps via the 1inch MCP `swap` tool: Classic (DEX aggregation), Fusion (gasless intent), and Fusion+/cross-chain. Use when the user wants best rate, gasless swap, bridge-less cross-chain, or quote comparison."
+    },
+    "vendored/1inch/1inch-wallet-data": {
+      "name": "1inch-wallet-data",
+      "description": "Query portfolio value/P&L, wallet balances, transaction history, NFTs, and token metadata via the 1inch MCP `product_api` tool. Use when the user asks about holdings, balances, history, token search, or NFT inventory."
+    },
+    "vendored/1inch/1inch-walletconnect": {
+      "name": "1inch-walletconnect",
+      "description": "Pair an EVM or Solana wallet via WalletConnect (non-custodial) using the 1inch MCP `walletconnect` tool, then sign messages or send transactions. Use when the user wants to connect a wallet, scan a QR, or execute with WalletConnect."
+    },
+    "vendored/altlayer/altllm-portal-api-keys": {
+      "name": "altllm-portal-api-keys",
+      "description": "Use this skill when the user asks to list, create, inspect, update, disable, re-enable, or revoke AltLLM Portal API keys for external agents or applications. Do NOT use for wallet login, billing history, or payment links."
+    },
+    "vendored/altlayer/altllm-portal-auth": {
+      "name": "altllm-portal-auth",
+      "description": "Use this skill when the user asks to log in or out with a wallet session, fetch a wallet sign-in challenge, verify an externally signed challenge, or troubleshoot AltLLM Portal wallet login for the local altllm CLI. Do NOT use for API key management, billing history, or payment links."
+    },
+    "vendored/altlayer/altllm-portal-billing": {
+      "name": "altllm-portal-billing",
+      "description": "Use this skill when the user asks to inspect AltLLM Portal balance, redeem a promo code, review billing transactions, or view usage analytics by period, model, or API key using the local altllm CLI. Do NOT use for API key lifecycle management or payment-link execution."
+    },
+    "vendored/altlayer/altllm-portal-cli": {
+      "name": "altllm-portal-cli",
+      "description": "Use this umbrella skill when the request spans multiple AltLLM Portal CLI domains, or when you need to navigate the local altllm CLI in this repository across auth, API keys, billing history, NOWPayments payment links, and related x402 Portal top-up guidance."
+    },
+    "vendored/altlayer/altllm-portal-payments": {
+      "name": "altllm-portal-payments",
+      "description": "Use this skill when the user asks to create a NOWPayments crypto payment link, poll payment status, or execute a supported direct wallet payment through the AltLLM Portal CLI. Do NOT use for wallet login, API key management, billing history, or x402 credit top-ups."
+    },
+    "vendored/altlayer/altllm-x402": {
+      "name": "altllm-x402",
+      "description": "Use this skill when the user asks to create, settle, debug, or document AltLLM Portal x402 credit top-ups, including Binance B402, BSC/USDT quotes, optional top-up discount codes, wallet signing, settlement, cancellation, and facilitator errors. Also use for future AltLLM x402 paid-resource design.…"
+    },
+    "vendored/altlayer/cloud-claw": {
+      "name": "cloud-claw",
+      "description": "Use this umbrella skill when the request spans multiple Cloud Claw user-facing domains, especially launching a new AltClaw or OpenClaw VM and then managing lifecycle, logs, renewal, or dashboard access through the local altllm cloud-claw-* commands in this repository."
+    },
+    "vendored/altlayer/cloud-claw-launch-agent": {
+      "name": "cloud-claw-launch-agent",
+      "description": "Use this skill when the user wants to launch a new AltClaw, OpenClaw, PicoClaw, or Ottie deployment through Cloud Claw. Covers the same user-facing fields and constraints exposed in the Cloud Claw UI, using the local altllm cloud-claw-* commands. Do NOT use for post-launch lifecycle tasks like…"
+    },
+    "vendored/altlayer/cloud-claw-manage-vm": {
+      "name": "cloud-claw-manage-vm",
+      "description": "Use this skill when the user wants to view or manage an existing Cloud Claw VM: list deployments, inspect one VM, start, stop, restart, renew, toggle auto-renew, delete, stream logs, or open the dashboard, using the local altllm cloud-claw-* commands. Do NOT use for creating a brand-new deployment;…"
+    },
+    "vendored/antseed/antseed-connect": {
+      "name": "antseed-connect",
+      "description": "Connect coding agents, AI SDKs, and LLM tools to the AntSeed buyer proxy. Use when configuring Claude Code, Codex, OpenCode, Pi, OpenClaw, Hermes, GenLayer Studio, Vercel AI SDK, LangChain, or raw HTTP to route inference through AntSeed at localhost:8377."
+    },
+    "vendored/arkhai/alkahest-developer": {
+      "name": "alkahest-developer",
+      "description": "Help developers write code that interacts with Alkahest escrow contracts using the TypeScript, Rust, or Python SDK"
+    },
+    "vendored/arkhai/alkahest-user": {
+      "name": "alkahest-user",
+      "description": "Interact with Alkahest escrow contracts as a buyer, seller, or oracle using the CLI"
+    },
+    "vendored/arkhai/fulfill-git-escrow": {
+      "name": "fulfill-git-escrow",
+      "description": "Fulfill a git escrow bounty by writing a solution or submitting an existing one. Use when the user wants to solve a test suite challenge, write code to pass tests, and claim a token reward. Requires the git-escrows CLI (npm i -g git-escrows)."
+    },
+    "vendored/arkhai/make-git-escrow": {
+      "name": "make-git-escrow",
+      "description": "Create a new git escrow bounty for a test suite. Use when the user wants to submit a challenge with escrowed token rewards for passing a failing test suite. Requires the git-escrows CLI (npm i -g git-escrows)."
+    },
+    "vendored/arkhai/nla-arbitrate": {
+      "name": "nla-arbitrate",
+      "description": "Manually arbitrate NLA escrow fulfillments as an alternative to the automated oracle. Use when the user wants to review pending arbitration requests, evaluate demands against fulfillments, and submit on-chain decisions. Supports both interactive and LLM-auto modes."
+    },
+    "vendored/arkhai/nla-create": {
+      "name": "nla-create",
+      "description": "Create a Natural Language Agreement escrow on-chain. Use when the user wants to lock ERC20 tokens in an escrow with a natural language demand that an AI oracle will arbitrate. Handles demand crafting, parameter gathering, and CLI execution."
+    },
+    "vendored/arkhai/nla-fulfill": {
+      "name": "nla-fulfill",
+      "description": "Fulfill an existing NLA escrow and collect tokens. Use when the user wants to submit fulfillment text for an on-chain escrow, check arbitration results, and collect approved funds. Covers the full fulfill-arbitrate-collect lifecycle."
+    },
+    "vendored/bnb-chain/bnbchain-mcp": {
+      "name": "bnbchain-mcp",
+      "description": "BNB Chain MCP server connection and tool usage. Covers npx @bnb-chain/mcp@latest, PRIVATE_KEY and RPC, and every MCP tool — blocks, transactions, contracts, ERC20/NFT transfers, wallet, ERC-8004 agent registration, Greenfield. Use when connecting to bnbchain-mcp, querying or transacting on BNB…"
+    },
+    "vendored/certisyn/certisyn-independent-verification": {
+      "name": "certisyn-independent-verification",
+      "description": "Independent, third-party verification of what a counterparty claims about itself, established BEFORE an agent commits funds, signs, delegates authority, or admits that counterparty to a deal. Declared coverage today is verification by physical law - vehicle telemetry and orbital node claims - where…"
+    },
+    "vendored/chainbase/web3-data": {
+      "name": "web3-data",
+      "description": "Two services in one skill: (1) Web3 on-chain data via Chainbase CLI — use when the user asks about blockchain data, token holders, wallet addresses, token prices, ENS domains, transactions, DeFi portfolios, or any on-chain analytics. Triggers: \"top holders of\", \"who holds\", \"wallet address\", \"token…"
+    },
+    "vendored/chaingpt/agent-wallet": {
+      "name": "agent-wallet",
+      "description": "Give the AI agent its own EVM wallet with admin-controlled policies the agent CANNOT bypass even under prompt injection. Encrypted keystore (AES-256-GCM, scrypt KDF), policy file the agent has no tool to write, deterministic policy gate on every signing operation, optional local HTTP dashboard.…"
+    },
+    "vendored/chaingpt/chaingpt": {
+      "name": "chaingpt",
+      "description": "Build with the ChainGPT Web3 AI developer platform. Full API/SDK reference and project scaffolding for: Web3 AI Chatbot & LLM, AI NFT Generator, Smart Contract Generator, Smart Contract Auditor, AI Crypto News, AgenticOS Twitter agents, and Solidity LLM. Use when building blockchain apps, Web3…"
+    },
+    "vendored/chaingpt/trustless-agents": {
+      "name": "trustless-agents",
+      "description": "ERC-8004 Trustless Agents — on-chain agent identity + reputation. Resolve an agent by id (Identity Registry ERC-721 → owner + AgentCard), list the canonical registry addresses, and generate a spec-compliant agent registration card (registration-v1, with x402 support + trust models). Custody-free,…"
+    },
+    "vendored/chaingpt/x402": {
+      "name": "x402",
+      "description": "x402 agentic payments (Coinbase's HTTP 402 protocol). Custody-free tools to pay x402-protected endpoints (build the EIP-3009 transferWithAuthorization the payer signs, assemble the X-PAYMENT header), call a facilitator (verify/settle/supported), and monetize your own API by generating…"
+    },
+    "vendored/coinbase/agentic-wallet": {
+      "name": "agentic-wallet",
+      "description": "Crypto wallet operations via the awal CLI — sign in, check balances, send USDC/ETH/POL/SOL, trade tokens, fund the wallet, and use the x402 payment protocol to discover paid services, pay for API calls, monetize an API, or query onchain data. Use whenever the user mentions signing in, login,…"
+    },
+    "vendored/dflow/dflow-phantom-connect": {
+      "name": "dflow-phantom-connect",
+      "description": "Build Solana wallet-connected apps with Phantom Connect SDKs and DFlow spot trading. Use when user asks to connect a Phantom wallet, integrate Phantom in React, React Native, or vanilla JS, sign messages or transactions, build token-gated pages, mint NFTs, accept crypto payments, or swap/stream…"
+    },
+    "vendored/genlayer/direct-tests": {
+      "name": "direct-tests",
+      "description": "Write and run fast direct mode tests for GenLayer intelligent contracts."
+    },
+    "vendored/genlayer/genlayer-cli": {
+      "name": "genlayer-cli",
+      "description": "Use the GenLayer CLI to deploy, interact with, and debug intelligent contracts."
+    },
+    "vendored/genlayer/genvm-lint": {
+      "name": "genvm-lint",
+      "description": "Validate GenLayer intelligent contracts with the GenVM linter."
+    },
+    "vendored/genlayer/integration-tests": {
+      "name": "integration-tests",
+      "description": "Write and run integration tests against a GenLayer environment."
+    },
+    "vendored/genlayer/write-contract": {
+      "name": "write-contract",
+      "description": "Write production-quality GenLayer intelligent contracts. Always pins concrete GenVM runner version hashes and never uses local-only test/latest runner aliases. Covers equivalence principles, storage rules, LLM resilience, and cross-contract interaction."
+    },
+    "vendored/heurist/heurist-mesh-skill": {
+      "name": "heurist-mesh-skill",
+      "description": "Access real-time crypto token data, DeFi analytics, wallet intelligence, project research, and blockchain insights through Heurist Mesh agents. Use when the user asks about token trends, DeFi protocols, wallet holdings, project due diligence, Twitter/X crypto sentiment, or deeper market analysis."
+    },
+    "vendored/intelligent-oracle/intelligent-oracle": {
+      "name": "intelligent-oracle",
+      "description": "Design, deploy, and monitor a GenLayer Intelligent Oracle prediction market from any coding agent. Use when a user wants to create a settled-by-web-evidence prediction market without opening the web UI."
+    },
+    "vendored/jupiter/integrating-jupiter": {
+      "name": "integrating-jupiter",
+      "description": "Comprehensive guidance for integrating Jupiter APIs (Swap, Lend, Perps, Trigger, Recurring, Tokens, Price, Portfolio, Prediction Markets, Send, Studio, Lock, Routing). Use for endpoint selection, integration flows, error handling, and production hardening."
+    },
+    "vendored/jupiter/jupiter-lend": {
+      "name": "jupiter-lend",
+      "description": "Interact with Jupiter Lend Protocol. Read-only SDK (@jup-ag/lend-read) for querying liquidity pools, lending markets (jlTokens), and vaults. Write SDK (@jup-ag/lend) for lending (deposit/withdraw) and vault operations (deposit collateral, borrow, repay, manage positions)."
+    },
+    "vendored/jupiter/jupiter-swap-migration": {
+      "name": "jupiter-swap-migration",
+      "description": "Migration guide from Jupiter Metis (v1) or Ultra to Swap API v2. Use when migrating existing Jupiter swap integrations, updating base URLs, or transitioning from quote+swap-instructions to the unified build endpoint."
+    },
+    "vendored/jupiter/jupiter-vrfd": {
+      "name": "jupiter-vrfd",
+      "description": "Use when a user mentions Jupiter token verification, VRFD eligibility, paying 1000 JUP to verify a token, submitting a verification request, or updating metadata via the Jupiter express verification flow."
+    },
+    "vendored/kleros/feedback": {
+      "name": "kleros-feedback",
+      "description": "Report a problem, point of confusion, coverage gap, or praise about any Kleros skill (kleros-skills root, kleros-ipfs-upload, kleros-curate, kleros-create-dispute, kleros-v1-create-dispute, kleros-v1-juror, openclaw-skill) directly to maintainers via a structured GitHub issue. Trigger when a…"
+    },
+    "vendored/kleros/kleros-create-dispute": {
+      "name": "kleros-create-dispute",
+      "description": "Creates a standalone Kleros V2 dispute (arbitration case) through the deployed DisputeResolver on Arbitrum One or Arbitrum Sepolia, then prepares evidence for it, via a bundled helper that validates, prices and prepares (never signs) the transactions the user's wallet sends. Use when the user wants…"
+    },
+    "vendored/kleros/kleros-curate": {
+      "name": "kleros-curate",
+      "description": "Interact with Kleros Curate registries across Ethereum Mainnet, Gnosis Chain, and Sepolia. Use when the user mentions Curate, Light Curate/Standard list/LightGeneralizedTCR/LGTCR, Stake Curate/PermanentGTCR/PGTCR, Scout, token-curated registry/TCR, token lists, address/CDN tags, Goldsky,…"
+    },
+    "vendored/kleros/kleros-ipfs-upload": {
+      "name": "kleros-ipfs-upload",
+      "description": "Upload one Kleros-ecosystem file per paid request to IPFS through the Kleros x402 gateway for $0.01 USDC on Base mainnet. Use for dispute evidence, MetaEvidence JSON, court/dispute/arbitrator policies, Curate item metadata, juror justifications, or any artifact a Kleros contract or subgraph will…"
+    },
+    "vendored/kleros/kleros-v1-create-dispute": {
+      "name": "kleros-v1-create-dispute",
+      "description": "Creates a standalone Kleros V1 (KlerosLiquid) dispute through the ArbitrableProxy on Gnosis (production, xDAI fee) or Ethereum Sepolia (test), then prepares evidence for it, via a bundled helper that validates, prices and prepares (never signs) the wallet's transactions. Use when the user wants to…"
+    },
+    "vendored/kleros/kleros-v1-juror": {
+      "name": "kleros-v1-juror",
+      "description": "Prepares (never signs) Kleros V1 (KlerosLiquid) juror transactions on Gnosis (production) or Ethereum Sepolia (test): getting the stake token (wrap xPNK to stPNK, Sepolia faucet), setting or removing a stake, finding drawn seats and their deadlines, committing and revealing or casting a vote,…"
+    },
+    "vendored/lifi/lifi": {
+      "name": "lifi",
+      "description": "LI.FI REST API for cross-chain and same-chain token swaps, bridging, DeFi deposits (Composer), yield discovery (Earn), and intent-based execution (Intents). USE THIS SKILL WHEN USER WANTS TO: - Swap tokens between different blockchains (e.g., \"swap USDC on Ethereum to ETH on Arbitrum\") - Bridge…"
+    },
+    "vendored/lifi/lifi-stablecoin-swap": {
+      "name": "lifi-stablecoin-swap",
+      "description": "Build a production 1:1 stablecoin swap with LI.FI Intents — an interface or backend where the amount the user sends equals the amount they receive (no visible gas or solver fees), same-chain or cross-chain, filled by LI.FI's solver network and verifiable on-chain. USE THIS SKILL WHEN USER WANTS TO:…"
+    }
+  }
+}

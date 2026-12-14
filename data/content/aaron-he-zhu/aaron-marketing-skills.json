@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "ad/activate/ad-account-auditor": {
+      "name": "ad-account-auditor",
+      "description": "Use when auditing a paid ad account for incremental contribution, wasted spend, or measurement integrity before scaling; runs a typed 20-item ROAS profile with verified vetoes and a SHIP/FIX/BLOCK/UNDECIDED gate on own exported data. Not for campaign structure design — use campaign-architect; not…"
+    },
+    "ad/activate/conversion-signal-qa": {
+      "name": "conversion-signal-qa",
+      "description": "Use when the user asks to \"QA my conversion tracking before launch\", \"check my UTMs / pixel / event firing\", \"set up a tracking pre-flight\", or \"set the dedup rule so Meta and Google stop double-counting\"; builds and fixes the measurement plumbing — conversion-event firing, UTM hygiene,…"
+    },
+    "ad/activate/conversion-value-mapper": {
+      "name": "conversion-value-mapper",
+      "description": "Use when the user asks to \"set up conversion values so tROAS optimizes profit not orders\", \"map margin onto my purchase value\", \"build value rules for lead / phone / signup conversions\", or \"stop bidding to revenue when I care about profit\"; defines and QAs the conversion VALUE model —…"
+    },
+    "ad/activate/placement-exclusion-manager": {
+      "name": "placement-exclusion-manager",
+      "description": "Use when the user asks to \"build my brand-safety exclusion lists\", \"set placement / topic / content exclusions before launch\", \"add network and audience exclusions\", or \"prep the A1 brand-safety evidence for the auditor\"; produces a placement/network exclusion list, a content-suitability &…"
+    },
+    "ad/orchestrate/ad-creative-builder": {
+      "name": "ad-creative-builder",
+      "description": "Use when the user asks to \"write ad copy\", \"generate RSA headlines\", or \"build ad creative at volume\"; produces ad units — RSA headlines/descriptions, hooks, and an angle matrix — message-matched to the destination landing page. Not for scoring an ad account — use ad-account-auditor; not for the…"
+    },
+    "ad/orchestrate/ad-test-designer": {
+      "name": "ad-test-designer",
+      "description": "Use when the user asks to \"design an A/B test\", \"set up a creative/landing test\", \"run an incrementality test\", or \"is this result statistically and practically material?\"; produces a hypothesis, variant matrix, sample-size/duration/power plan, and a documented effect/uncertainty read from own…"
+    },
+    "ad/orchestrate/bid-strategy-planner": {
+      "name": "bid-strategy-planner",
+      "description": "Use when the user asks to \"pick a bid strategy\", \"set a tCPA/tROAS target\", or \"plan the learning-phase entry\"; produces a bid-strategy choice (tCPA / tROAS / max-conversions / manual CPC), the starting target math, a portfolio grouping map, and a learning-phase entry plan. Not for splitting the…"
+    },
+    "ad/orchestrate/landing-experience-checker": {
+      "name": "landing-experience-checker",
+      "description": "Use when the user asks to \"pre-launch check the landing page\", \"run a Quality-Score preflight\", or \"verify ad-to-page message match before launch\"; produces an ad↔page continuity report — message-match gaps, above-the-fold check, page-speed read, form-friction count, mobile-render flags — as a…"
+    },
+    "ad/research/audience-segment-builder": {
+      "name": "audience-segment-builder",
+      "description": "Use when the user asks to \"build audience segments from my customer list\", \"make value-based / lookalike seed lists\", \"set up exclusion / suppression segments\", or \"map audiences to funnel stages across platforms\"; turns the user''s OWN customer/CRM/GA4 export into seed audiences, value-based…"
+    },
+    "ad/research/campaign-architect": {
+      "name": "campaign-architect",
+      "description": "Use when the user asks to \"plan my paid account structure\", \"pick Search vs PMax\", \"lay out ad groups / asset groups\", or \"audit paid-vs-organic cannibalization\"; designs campaign-type selection, ad-group/asset-group layout, targeting + match types, negative/exclusion hygiene, and a paid↔organic…"
+    },
+    "ad/research/product-feed-optimizer": {
+      "name": "product-feed-optimizer",
+      "description": "Use when the user asks to \"optimize my Shopping feed\", \"fix product disapprovals\", \"improve product titles/attributes\", or \"build feed-driven PMax asset groups\"; audits and rewrites the Shopping/Performance Max product feed — title/description patterns, required and recommended attributes,…"
+    },
+    "ad/research/search-term-miner": {
+      "name": "search-term-miner",
+      "description": "Use when the user asks to \"mine my search terms\", \"find new keywords from converting queries\", \"build a negative-keyword list\", or \"cut wasted paid spend\"; harvests converting queries into new keywords/ad-groups, builds a standing negative-keyword list and an n-gram waste report from the…"
+    },
+    "ad/scale/attribution-reconciler": {
+      "name": "attribution-reconciler",
+      "description": "Use when platform-reported conversions disagree with GA4/ecommerce, when you suspect Meta and Google are double-counting the same sales, or for a standing (monthly) reconciliation workbook that de-dups stacked credit against an order-ID truth set, normalizes attribution windows and currency,…"
+    },
+    "ad/scale/budget-pacing-monitor": {
+      "name": "budget-pacing-monitor",
+      "description": "Use when the user asks to \"check pacing\", \"am I over/under-spending\", \"is this campaign on track to hit budget\", or \"why did spend spike/stall mid-flight\"; returns a spend-vs-target-curve read, learning-phase status, an over/under-delivery call, and a reallocation trigger. Not for initial budget…"
+    },
+    "ad/scale/fatigue-frequency-manager": {
+      "name": "fatigue-frequency-manager",
+      "description": "Use when the user asks to \"is my ad fatiguing\", \"why is CTR dropping at scale\", or \"should I rotate creative / widen the audience\"; reads frequency, CTR and CVR decay against an early-flight baseline and returns Rotate-creative / Widen-audience / Hold triggers with a per-ad-set fatigue read. Not…"
+    },
+    "ad/scale/paid-measurement-loop": {
+      "name": "paid-measurement-loop",
+      "description": "Use when the user asks to \"read back\" a paid campaign change, \"did this ad change work\", or \"compare ROAS/CPA before and after\"; reads ROAS/CPA against a control over a fixed readback window and returns a Promote / Keep-testing / Rollback / Unproven readback decision with the math delegated to…"
+    },
+    "email/deliver/cold-outbound-sequencer": {
+      "name": "cold-outbound-sequencer",
+      "description": "Use when the user asks to \"build a B2B cold-outbound sequence\", \"design reply-triage branching\", \"plan a domain warmup / sending throttle\", or \"make my outbound CAN-SPAM / opt-in compliant\"; produces a multi-step outbound sequence with reply-triage branches (positive / objection / referral /…"
+    },
+    "email/deliver/email-quality-auditor": {
+      "name": "email-quality-auditor",
+      "description": "Use when the user asks to \"audit an email program\" or \"is this campaign safe to send\"; runs a typed 20-item SEND profile with authentication, consent, opt-out, and claim veto checks on own evidence. Not for building deliverability setup — use deliverability-qa; not for designing lifecycle flows —…"
+    },
+    "email/deliver/inbox-placement-monitor": {
+      "name": "inbox-placement-monitor",
+      "description": "Use when the user asks to \"track where my emails are actually landing after I send\", \"read my seed-list inbox vs spam vs promotions results\", \"trend my Gmail Postmaster / Microsoft SNDS reputation\", or \"did placement drop after my last send\"; produces a per-provider inbox/spam/promotions placement…"
+    },
+    "email/deliver/send-experiment-designer": {
+      "name": "send-experiment-designer",
+      "description": "Use when the user asks to \"design an email A/B test\", \"set up a multivariate subject/CTA test\", \"run a send-time test\", \"build a hold-out group\", or \"is this email result statistically and practically material?\"; produces a falsifiable hypothesis, one-variable-per-cell matrix,…"
+    },
+    "email/engage/dynamic-content-personalizer": {
+      "name": "dynamic-content-personalizer",
+      "description": "Use when the user asks to \"personalize the email\", \"add merge tags / dynamic content\", \"set up conditional blocks per segment\", or \"make first-name and product-recommendation fields fall back safely\"; produces a merge-tag map with per-tag fallbacks, conditional-block rules with per-segment…"
+    },
+    "email/engage/email-creative-builder": {
+      "name": "email-creative-builder",
+      "description": "Use when the user asks to \"write the email\", \"draft subject lines\", or \"build email creative\"; produces the pre-click unit — subject-line variants + preheader, body copy, one clear CTA, and a plain-text alt — message-matched to the destination page and claims-ledger-aware. Not for pre-scoring or…"
+    },
+    "email/engage/email-render-builder": {
+      "name": "email-render-builder",
+      "description": "Use when the user asks to \"build the email HTML\", \"make this email responsive\", \"fix dark-mode rendering\", or \"QA the email across clients\"; produces the coded HTML build — a responsive table layout, dark-mode + accessibility pass, a client-render matrix, image-block fallbacks, and a plain-text…"
+    },
+    "email/engage/subject-line-lab": {
+      "name": "subject-line-lab",
+      "description": "Use when the user asks to \"generate subject line variants\", \"pre-score my subject lines\", or \"will this subject get truncated / trigger spam filters\"; produces a labeled subject + preheader variant set and a per-variant heuristic pre-score card — spam-trigger flags, length/truncation across desktop…"
+    },
+    "email/nurture/email-sequence-designer": {
+      "name": "email-sequence-designer",
+      "description": "Use when the user asks to \"design a welcome flow\", \"set up an abandoned-cart sequence\", \"build a light re-engagement branch inside a lifecycle flow\", or \"plan a cold-outbound sequence\"; produces general lifecycle automation flows (welcome, cart, browse-abandon, post-purchase, in-flow re-engagement,…"
+    },
+    "email/nurture/newsletter-monetization-planner": {
+      "name": "newsletter-monetization-planner",
+      "description": "Use when the user asks to \"monetize my newsletter\", \"build a sponsorship rate card\", or \"model paid-subscription revenue\"; produces a revenue model (paid tiers, ad/sponsorship inventory + CPM/flat rate card, referral/boost loops), a list-growth ↔ revenue projection, and honest-offer / disclosure…"
+    },
+    "email/nurture/preference-frequency-manager": {
+      "name": "preference-frequency-manager",
+      "description": "Use when the user asks to \"build a preference center\", \"set up a frequency opt-down ladder\", \"give people a step-down instead of unsubscribe\", or \"design a topic/cadence preference page\"; produces a preference-center field spec, a frequency/topic opt-down ladder (down-tier paths that substitute for…"
+    },
+    "email/nurture/reactivation-specialist": {
+      "name": "reactivation-specialist",
+      "description": "Use when the user asks to \"build a win-back campaign\", \"re-engage lapsed subscribers\", \"run a re-permission / re-consent sweep\", or \"sunset my dead list\"; produces a closed-loop reactivation program — a lapsed-cohort definition, a staged offer ladder, a re-consent (re-permission) capture step, and…"
+    },
+    "email/setup/deliverability-qa": {
+      "name": "deliverability-qa",
+      "description": "Use when the user asks to \"run a deliverability pre-flight before I send\", \"check my SPF/DKIM/DMARC/BIMI\", \"why am I landing in spam / promotions\", or \"score my sender reputation and list hygiene\"; runs the ONE-TIME pre-send SEND S1 authentication pre-flight and builds the SEND S (Sender-integrity…"
+    },
+    "email/setup/list-growth-designer": {
+      "name": "list-growth-designer",
+      "description": "Use when the user asks to \"grow my email list\", \"design a lead magnet / signup incentive\", \"set up double opt-in\", or \"plan a referral / recommendation loop\"; produces a list-growth plan — acquisition channels, lead-magnet / incentive concepts, a compliant double-opt-in capture-flow spec,…"
+    },
+    "email/setup/list-hygiene-monitor": {
+      "name": "list-hygiene-monitor",
+      "description": "Use when the user asks to \"watch my list health over time\", \"flag decaying / unengaged subscribers on a schedule\", \"why is my open rate drifting down / bounces creeping up\", or \"build me a re-permission and prune worklist\"; runs the scheduled SEND list-decay + suppression-drift watch — an…"
+    },
+    "email/setup/list-segment-builder": {
+      "name": "list-segment-builder",
+      "description": "Use when the user asks to \"build email segments from my list\", \"make engaged / lapsed / RFM segments\", \"set up cart-abandoner or lifecycle-stage audiences\", or \"build a suppression list of unsubscribes and bounces\"; turns the user''s OWN list/CRM/GA4/ecommerce export into behavioral, attribute, and…"
+    },
+    "influencer/activate/content-amplifier": {
+      "name": "content-amplifier",
+      "description": "Use when the user asks to \"amplify influencer content with paid media\", \"set up whitelisting or Spark Ads\", \"decide which posts to boost\", \"repurpose influencer content\", \"turn one video into multiple ads\", or \"build a UGC asset library\"; produces (paid mode) a content-selection scorecard, a paid…"
+    },
+    "influencer/activate/contract-helper": {
+      "name": "contract-helper",
+      "description": "Use when the user asks to \"draft an influencer contract\", \"review these agreement terms\", or \"build a partnership template\"; produces a full influencer agreement framework (scope, compensation, usage rights, exclusivity, FTC disclosure), a clause-by-clause review with red flags, and a negotiation…"
+    },
+    "influencer/activate/creator-content-auditor": {
+      "name": "creator-content-auditor",
+      "description": "Use when the user asks to \"review this influencer content\" or \"check if this post meets brand guidelines\"; runs the typed STAR pre-publish gate, scores Trust and Appeal on the deliverable, folds in the creator Suitability read, computes the profile-weighted SQS, checks the…"
+    },
+    "influencer/activate/outreach-manager": {
+      "name": "outreach-manager",
+      "description": "Use when the user asks to \"write influencer outreach\", \"follow up with a creator\", \"pitch a journalist, hunter, or launch partner\", or \"negotiate partnership terms\"; produces personalized pitches, multi-touch follow-up sequences, negotiation scripts with objection handling, and a status pipeline…"
+    },
+    "influencer/report/landing-optimizer": {
+      "name": "landing-optimizer",
+      "description": "Use when the user asks to \"optimize our landing page for influencer traffic\", \"fix our promo-code landing page\", or \"improve conversion from a creator campaign\"; produces a message-match audit, page-structure and social-proof recommendations, a promo-code/CTA conversion plan, and an A/B test…"
+    },
+    "influencer/report/performance-analyzer": {
+      "name": "performance-analyzer",
+      "description": "Use when the user asks to \"analyze influencer campaign performance\", \"compare influencers\", or \"find what content worked\"; produces metric scorecards vs target and benchmark, platform/influencer/content rankings, engagement-quality and sentiment reads, conversion-attribution breakdowns, and ranked…"
+    },
+    "influencer/report/report-generator": {
+      "name": "report-generator",
+      "description": "Use when the user asks to \"create a campaign report\", \"build an executive summary\", or \"deliver client results\"; produces audience-tailored influencer marketing reports (executive, client, internal team) with data tables, narrative, key learnings, and recommendations. Not for raw metric computation…"
+    },
+    "influencer/report/roi-calculator": {
+      "name": "roi-calculator",
+      "description": "Use when the user asks to \"calculate influencer ROI\", \"prove campaign value\", or \"what was our ROAS\"; produces direct ROI/ROAS, earned media value, attribution-modeled revenue, LTV-based ROI, and a stakeholder-ready summary. Not for building the full slide/written report — use report-generator.…"
+    },
+    "influencer/scout/audience-mapper": {
+      "name": "audience-mapper",
+      "description": "Use when the user asks to \"analyze my target audience\", \"build an audience profile for influencer targeting\", \"research a niche community\", or \"deep-dive a subculture before partnering with creators\"; in audience mode produces demographic/psychographic profiles, a platform-priority matrix, named…"
+    },
+    "influencer/scout/fit-scorer": {
+      "name": "fit-scorer",
+      "description": "Use when the user asks to \"score this influencer\", \"rank these creators for our campaign\", or \"tell me which influencer is the best fit\"; produces the typed STAR Suitability (S) read plus a separately labeled campaign-fit ranking without mixing campaign-specific commercial fit into the Suitability…"
+    },
+    "influencer/scout/influencer-discovery": {
+      "name": "influencer-discovery",
+      "description": "Use when the user asks to \"find influencers\", \"build an influencer list\", or \"discover creators in [niche]\"; produces a multi-platform candidate pool, per-influencer evidence profiles, authenticity red-flag screening, and a Fit-readiness queue without action ranking. Not for STAR scoring or ranking…"
+    },
+    "influencer/scout/trend-spotter": {
+      "name": "trend-spotter",
+      "description": "Use when the user asks to \"find trending topics\", \"what trends should my brand jump on\", or \"time a campaign around a cultural moment\"; produces a ranked trend report with brand-fit scores, format calls (rising/peak/declining), a cultural calendar, and go/skip recommendations. Not for finding the…"
+    },
+    "influencer/target/brief-generator": {
+      "name": "brief-generator",
+      "description": "Use when the user asks to \"create an influencer brief\" or \"write a campaign brief\"; produces a structured creator brief with deliverables, key messages, creative direction, timeline, disclosure rules, and compensation terms. Not for choosing how to split spend across creators — use…"
+    },
+    "influencer/target/budget-optimizer": {
+      "name": "budget-optimizer",
+      "description": "Use when the user asks to \"allocate my influencer budget\", \"optimize spend across tiers\", or \"compare budget scenarios\"; produces a tier/platform/content allocation table, ROI and CPM/CPE projections, scenario comparisons, and mid-campaign reallocation moves. Not for building the full campaign plan…"
+    },
+    "influencer/target/campaign-planner": {
+      "name": "campaign-planner",
+      "description": "Use when the user asks to \"plan an influencer campaign\", \"build a campaign blueprint\", \"track or close a creator campaign\", or \"record a late campaign correction\"; produces the plan and, when requested, a non-canonical evidence tracker with scoped identity, publication, reconciliation, close, and…"
+    },
+    "influencer/target/competitor-tracker": {
+      "name": "competitor-tracker",
+      "description": "Use when the user asks to \"track competitor influencer marketing\", \"see who my rivals partner with\", or \"benchmark my influencer program\"; produces a competitor partnership roster, campaign and content-strategy breakdown, performance estimates, and a gap/opportunity list. Not for finding your own…"
+    },
+    "launch/assemble/launch-asset-packager": {
+      "name": "launch-asset-packager",
+      "description": "Use when the user asks to \"package the launch assets\", \"build a press kit\", or \"prep the store listing and go-live checklist\"; produces a tier-scoped launch asset manifest with production status — a press kit spec (factsheet, description, history, features, videos, images, logo and icon, awards,…"
+    },
+    "launch/assemble/message-house-builder": {
+      "name": "message-house-builder",
+      "description": "Use when the user asks to \"build a message house\", \"write a PR-FAQ for our launch\", or \"define the launch narrative and value pillars\"; derives from the positioning canvas a message house — tagline, one-liner, three value pillars, per-persona proof points (each labeled Measured / User-provided /…"
+    },
+    "launch/assemble/pricing-packaging-planner": {
+      "name": "pricing-packaging-planner",
+      "description": "Use when the user asks to \"plan launch pricing\", \"design pricing tiers / packaging\", or \"set up a launch discount / early-bird offer\"; produces a launch pricing and packaging plan — tier structure and naming, a value-to-price map aligned to the message house, a launch-offer ladder with a true…"
+    },
+    "launch/assemble/sales-enablement-kit": {
+      "name": "sales-enablement-kit",
+      "description": "Use when the user asks to \"build battle cards\", \"prep the sales team for launch\", or \"write the internal launch FAQ\"; produces the internal enablement kit for a sales-led launch — battle cards vs each named alternative (where we win / where they win / trap questions, every fact traceable), a sales…"
+    },
+    "protocol/channel-registry": {
+      "name": "channel-registry",
+      "description": "Use when the user asks to register/query a social channel, record channel state, cadence, governance, voice adaptation, UGC permission, or advocacy facts; curates them through the append-only channels event stream and derived views. Not for ECHO scoring — use social-quality-auditor; not for channel…"
+    },
+    "protocol/consent-registry": {
+      "name": "consent-registry",
+      "description": "Use when the user asks to \"log this subscriber''s opt-in\", record unsubscribes/complaints, or query lawful basis; curates pseudonymous consent facts through the append-only consent stream and applies suppression/erasure tombstones immediately. Not for SEND scoring — use email-quality-auditor; not…"
+    },
+    "protocol/creator-registry": {
+      "name": "creator-registry",
+      "description": "Use when the user asks \"what did we pay this creator last time\" or to \"update the creator roster\"; curates creator identity, rate, rights, exclusivity, compliance-event, and performance facts through the append-only creators event stream. Not for scoring fit — use fit-scorer; not for reviewing…"
+    },
+    "protocol/entity-registry": {
+      "name": "entity-registry",
+      "description": "Use when the user asks to \"optimize entity presence\", reconcile an entity identity, or update canonical Knowledge Graph facts; audits and maintains machine-facing identity, sameAs, schema, disambiguation, and AI-recognition evidence through the entities registry. Not for page-level AI-citation…"
+    },
+    "protocol/launch-registry": {
+      "name": "launch-registry",
+      "description": "Use when the user asks to \"log this launch\", query a launch date/embargo, record a stage transition, or update submissions/outcomes; curates launch facts through the append-only launches event stream with optimistic revisions and derived dossier/calendar views. Not for RAMP scoring — use…"
+    },
+    "protocol/memory-management": {
+      "name": "memory-management",
+      "description": "Use when the user asks to \"remember project context\", review saved findings, initialize runtime memory, archive stale work, reconcile notes, or erase a subject; manages authorized HOT/WARM/COLD working memory across all disciplines while preserving registry event ownership and privacy controls. Not…"
+    },
+    "protocol/narrative-registry": {
+      "name": "narrative-registry",
+      "description": "Use when the user asks to record/query the brand narrative canon, tagline, message hierarchy, voice/naming rules, or a canon re-version; curates complete versioned canon events through the append-only narrative stream and derived views. Not for TALE scoring — use narrative-quality-auditor; not for…"
+    },
+    "protocol/offer-claims-registry": {
+      "name": "offer-claims-registry",
+      "description": "Use when the user asks to \"register this claim\", \"log our current offers\", or \"where is the proof for this figure\"; curates claim wording, evidence, disclosures, terms, review dates, and live offers through the append-only claims event stream. Not for scoring claim vetoes — use the relevant…"
+    }
+  }
+}

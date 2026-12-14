@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "plugins/attention-span/skills/attention-kind": {
+      "name": "attention-kind",
+      "description": "Answer in the ADHD-friendly Attention-kind style for the rest of this chat."
+    },
+    "plugins/attention-span/skills/rundown": {
+      "name": "rundown",
+      "description": "Answer in the Rundown briefing style (TL;DR + checklist + numbered choices)."
+    },
+    "plugins/attention-span/skills/spartan": {
+      "name": "spartan",
+      "description": "Answer in the terse, zero-warmth Spartan style for the rest of this chat."
+    },
+    "plugins/attention-span/skills/tldr": {
+      "name": "tldr",
+      "description": "Compress a document, thread, transcript, or pasted text into a scannable TL;DR."
+    }
+  }
+}

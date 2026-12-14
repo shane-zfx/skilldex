@@ -1,0 +1,32 @@
+{
+  "skills": {
+    "skills/antislop": {
+      "name": "antislop",
+      "description": "Anti Slop: Rules for AI Coding Agents. Use when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. Not for backend, data, infrastructure, or test-only work."
+    },
+    "skills/antislop-code": {
+      "name": "antislop-code",
+      "description": "Code comment hygiene for AI coding agents: remove generic AI-slop comments, keep the valuable ones, never touch the code. Load with the core."
+    },
+    "skills/antislop-copywriting": {
+      "name": "antislop-copywriting",
+      "description": "Copy and text skill for antislop. Use when writing or editing prose: headlines, tone, CTAs, and anti-AI-writing patterns. Load with the core."
+    },
+    "skills/antislop-human": {
+      "name": "antislop-human",
+      "description": "Human and accessibility skill for antislop. Contrast, keyboard, focus, states, and interaction affordances for real people. Includes the contrast checker. Load with the core."
+    },
+    "skills/antislop-layoutmobile": {
+      "name": "antislop-layoutmobile",
+      "description": "Mobile layout skill for antislop. Use for layouts that reflow across screen sizes, phone to desktop: grids, overflow, tap targets. Load with the core."
+    },
+    "skills/antislop-pixel": {
+      "name": "antislop-pixel",
+      "description": "Reproduce a web UI 1:1 (Reference Website) or extract a measured Design System spec (design.md) from Screenshots (single or multi-state), Live Links, or Screen Recordings. Runs Step 0 preflight readiness checks first, adapts keyframes to cover long scrolls cleanly, keeps debug artifacts in…"
+    },
+    "skills/antislop-ui": {
+      "name": "antislop-ui",
+      "description": "UI and visual skill for antislop. Use when building or editing any interface: color, layout, components, motion, and page performance. Load with the core."
+    }
+  }
+}

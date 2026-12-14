@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "directory/anidoodle/skills/anidoodle": {
+      "name": "anidoodle",
+      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+    },
+    "plugins/anidoodle/skills/anidoodle": {
+      "name": "anidoodle",
+      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+    },
+    "scripts/directory-edition": {
+      "name": "anidoodle",
+      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+    },
+    "skills/anidoodle": {
+      "name": "anidoodle",
+      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+    }
+  }
+}

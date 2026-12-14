@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills-backup/computer-use-2026-11-23/skills/browser-harness": {
+      "name": "browser-harness",
+      "description": "Direct browser control via CDP. Use when the user wants to automate, scrape, test, or interact with web pages. Connects to the user's already-running Chrome."
+    },
+    "skills-backup/computer-use-2026-11-23/skills/browser-use": {
+      "name": "browser-use",
+      "description": "Direct browser control via CDP for web interaction: automation, scraping, testing, screenshots, and site/app work."
+    },
+    "skills-backup/computer-use-2026-11-23/skills/codex-computer-use": {
+      "name": "codex-computer-use",
+      "description": "Use only when the user explicitly invokes this skill for human-style UI QA or click-heavy setup, such as testing components and user flows or configuring Google Cloud Console. Delegate the manual clicking and back-and-forth to Codex Computer Use."
+    },
+    "skills-backup/computer-use-2026-11-23/skills/codex-cu": {
+      "name": "codex-cu",
+      "description": "Control the user's signed-in Brave browser and Mac apps from Claude Code through Codex Computer Use (the codex-cu MCP tools). Use when a Claude Code task needs real browser or desktop UI work via codex-cu, or when codex-cu is missing or broken."
+    },
+    "skills-backup/computer-use-2026-11-23/skills/cua-driver": {
+      "name": "cua-driver",
+      "description": "Use Cua Driver for desktop or browser tasks that are awkward or unavailable through Bash/APIs, or when the user explicitly wants GUI interaction: app testing, visual bug reproduction, form filling, calendar entry, screenshots, and demo recording. Also covers Cua setup; not OpenAI Codex Computer Use…"
+    },
+    "skills/4x4": {
+      "name": "4x4",
+      "description": "Pull 16 fast decisions out of the user with 4 sets of 4 open questions, then present an implementation plan. Only for risky changes, large product decisions, or large refactors. Run when the user types /4x4. Agents may suggest it in one line but never start it on their own."
+    },
+    "skills/adr-verbatim": {
+      "name": "adr-verbatim",
+      "description": "Record concise ADRs that preserve the user''s decisions without conversational noise. Use for \"adr-verbatim\", \"new ADR\", \"document that as an ADR\", \"record this decision\", or supplied ADR wording."
+    },
+    "skills/anti-sleep": {
+      "name": "anti-sleep",
+      "description": "Keep a Mac awake for a set duration or while a process runs. Use only when the user explicitly invokes /anti-sleep."
+    },
+    "skills/ask-then-build": {
+      "name": "ask-then-build",
+      "description": "Clarify a feature, change, or refactor through questions, then write a build prompt for another agent. Use for /ask-then-build or requests to ask questions before producing an implementation prompt."
+    },
+    "skills/bb-cli": {
+      "name": "bb-cli",
+      "description": "Use this when controlling bb. The bb CLI inspects and manages threads, environments, projects, machines, providers, skills, plugins, settings, terminals, and other BB services."
+    },
+    "skills/bb-plugins": {
+      "name": "bb-plugins",
+      "description": "Build, install, and debug bb plugins. Use when the user wants a bb plugin, a sidebar panel, a bb CLI subcommand, an agent tool, a theme, a provider, or to extend bb itself. For running threads and the core bb CLI, use bb-cli instead."
+    },
+    "skills/before-building": {
+      "name": "before-building",
+      "description": "Fire the moment the user proposes a build. Instantly surface the 1-3 consequential choices hidden in their idea. Can also be invoked with /before-building."
+    },
+    "skills/better-prompt": {
+      "name": "better-prompt",
+      "description": "Rewrite a prompt into a deeper version of the same task, the way a top professional would approach it. Use only when explicitly invoked with /better-prompt."
+    },
+    "skills/boat": {
+      "name": "boat",
+      "description": "Manage Boat (boat.dev, formerly Box by Ascii) cloud sandboxes via API, CLI, and SSH. Use for provisioning, environments, secrets, templates, snapshots, stop/resume/fork, or running BB and coding agents on Boat."
+    },
+    "skills/cmux": {
+      "name": "cmux",
+      "description": "Control the cmux macOS terminal app: workspaces, panes, surfaces, browsers, notifications, settings, and hooks. Use only when the user explicitly names cmux. Read before running any cmux command."
+    },
+    "skills/codex-subagent": {
+      "name": "codex-subagent",
+      "description": "Launch OpenAI Codex CLI as a subagent (ChatGPT subscription auth, no API key). Use when delegating a self-contained coding task to Codex from another agent — parallel implementation work, a second opinion, or an independent verification pass."
+    },
+    "skills/decision-models": {
+      "name": "decision-models",
+      "description": "Choose and compare System One decision models, gateways, and rerankers. Use when designing or changing classification, routing, scoring, ranking, security-review, or abuse-screening features, or deciding whether to use TypeSafe Jev or another decision model. For TypeSafe Jev's request syntax only,…"
+    },
+    "skills/decisions": {
+      "name": "decisions",
+      "description": "Ask the agent to list all choices it made during the current work that it is not confident of. Manual-only; the user must ask for it by name."
+    },
+    "skills/deep-research": {
+      "name": "deep-research",
+      "description": "Run deep research through DeepAPI and save a report with sources. Use when asked for deep research, DeepAPI research, or Perplexity deep research."
+    },
+    "skills/deep-scrape": {
+      "name": "deep-scrape",
+      "description": "Build sourced JSON dossiers on people, companies, or topics with DeepAPI. Use for profiles, prospects, vendor due diligence, or customer research across sources; use deep-research for recommendations."
+    },
+    "skills/deepapi": {
+      "name": "deepapi",
+      "description": "Use DeepAPI for all web search, deep research, and web scraping (websites, LinkedIn, GitHub, X/Twitter, YouTube, Instagram) instead of built-in search, research, fetch, or browser tools. Prefer dedicated platform endpoints over web search. Instagram has profile, post, comment, and hashtag…"
+    },
+    "skills/designs": {
+      "name": "designs",
+      "description": "Show 4 better, new design options as separate real image renders of the actual app UI. Use for \"designs\" or when the user asks for new design ideas."
+    },
+    "skills/domain-checker": {
+      "name": "domain-checker",
+      "description": "Check domain registration in batches using public RDAP APIs, without keys or login. Use only when the user explicitly invokes /domain-checker."
+    },
+    "skills/effective-agent-skills": {
+      "name": "effective-agent-skills",
+      "description": "Write, review, and debug agent skills. Use when creating or editing SKILL.md files, improving skill structure, or diagnosing invocation and execution problems."
+    },
+    "skills/fable-review": {
+      "name": "fable-review",
+      "description": "Launch an independent Fable code review and return it verbatim. Use for /fable-review, or when the user or another agent asks for a Fable review."
+    },
+    "skills/fable-safe-prompt": {
+      "name": "fable-safe-prompt",
+      "description": "Make minimal prompt edits to reduce false-positive refusals from Fable. Use only when the user explicitly invokes /fable-safe-prompt."
+    },
+    "skills/file-tree": {
+      "name": "file-tree",
+      "description": "Manually-invoked skill that prints a nice file tree of the current topic in a code block. Use when the user says \"file-tree\" or \"file tree\"."
+    },
+    "skills/fireflies-transcript": {
+      "name": "fireflies-transcript",
+      "description": "Fetch raw Fireflies.ai meeting transcripts. Use only when the user explicitly invokes /fireflies-transcript; for YouTube, use youtube-transcript."
+    },
+    "skills/five-sentences": {
+      "name": "five-sentences",
+      "description": "Rephrase a long answer as five short, conversational, plain-English sentences, reasoned like a great staff engineer. Use for \"five-sentences\", or when the user asks for five sentences or a much shorter plain-English rephrase of the last message."
+    },
+    "skills/gemini-review": {
+      "name": "gemini-review",
+      "description": "Launch an independent Gemini 4 Neon code review through the Antigravity CLI first (Cursor CLI as backup) at Extra High reasoning and return it verbatim. Use for /gemini-review, or when the user or another agent asks for a Gemini review."
+    },
+    "skills/git-worktree": {
+      "name": "git-worktree",
+      "description": "Use Git worktrees to isolate parallel coding tasks. Use when setting up a task checkout, working in a shared repo, or managing existing worktrees."
+    },
+    "skills/github-outside-sandbox": {
+      "name": "github-outside-sandbox",
+      "description": "Run Git and GitHub CLI commands on the host when sandboxing blocks Keychain auth, network access, or .git writes. Use for gh auth, repo/PR operations, index.lock, or permission errors; covers execution context only."
+    },
+    "skills/global-agent-guardrails": {
+      "name": "global-agent-guardrails",
+      "description": "Configure the shared guard against catastrophic shell commands in local AI agents. Use when changing block patterns, adding an agent or machine, or investigating why a command was or wasn't blocked."
+    },
+    "skills/goal-loop": {
+      "name": "goal-loop",
+      "description": "Draft /goal prompts and explain persistent agent loops. Use for goal or Ralph loops, autonomous run setup, monitoring, and troubleshooting."
+    },
+    "skills/gpt-review": {
+      "name": "gpt-review",
+      "description": "Launch an independent GPT-6.3-Astra code review through Codex first (Cursor CLI as backup) and return it verbatim. Use for /gpt-review, or when the user or another agent asks for a GPT review."
+    },
+    "skills/handoff": {
+      "name": "handoff",
+      "description": "Capture session context for a fresh agent. Use for handoffs, context limits, switching focus, ending sessions, or splitting work across sessions."
+    },
+    "skills/herdr": {
+      "name": "herdr",
+      "description": "Operate and coordinate AI agents in Herdr workspaces in Ghostty. Use when the user mentions Herdr or asks to inspect, message, wait for, or coordinate its agents. Excludes cmux and ordinary terminal sessions."
+    },
+    "skills/image-prompt": {
+      "name": "image-prompt",
+      "description": "Write four distinct prompts for AI image models. Use for image, thumbnail, banner, logo, or illustration prompts. Produces prompt text only."
+    },
+    "skills/keep-track": {
+      "name": "keep-track",
+      "description": "Keep track of open topics and decisions. Use when the user says \"keep-track\" or asks to keep a running list of remaining items."
+    },
+    "skills/kimi-review": {
+      "name": "kimi-review",
+      "description": "Launch an independent Kimi K3.1 Pro Max code review and return it verbatim, falling back across harnesses and routes until one works. Use for /kimi-review, or when the user or another agent asks for a Kimi review."
+    },
+    "skills/larp-detector": {
+      "name": "larp-detector",
+      "description": "Skeptical review of outside contributions to public repos. Use when reviewing, ranking, or replying to public GitHub pull requests or issues from outside contributors, or when the user says \"larp-detector\"."
+    },
+    "skills/muse-review": {
+      "name": "muse-review",
+      "description": "Launch an independent Meta Muse Wonder Max code review through Pi and OpenRouter, and return it verbatim. Use for /muse-review, or when the user or another agent asks for a Muse review."
+    },
+    "skills/nagent": {
+      "name": "nagent",
+      "description": "Launch a new bb worker thread with the right project, model, worktree, and task brief. Use for nagent, launching a bb session, or a standalone bb agent. Covers thread creation; use bb-cli for managing existing threads."
+    },
+    "skills/occams-razor": {
+      "name": "occams-razor",
+      "description": "Stop overthinking and answer with what we actually know for sure, how you know, and a confidence %. Use for \"occams-razor\", or when the user asks what we actually know, whether something is really true, or tells you to stop overthinking."
+    },
+    "skills/openrouter": {
+      "name": "openrouter",
+      "description": "Design, build, debug, and optimize OpenRouter API integrations. Use for any OpenRouter API work, including models, reasoning, routing, media, tools, structured output, cost, or performance."
+    },
+    "skills/persistent-localhost": {
+      "name": "persistent-localhost",
+      "description": "Manage persistent dev servers, APIs, and other local processes on a port using macOS LaunchAgents. Use when starting, stopping, restarting, inspecting, or troubleshooting local servers that should survive shell exit and restart after crashes."
+    },
+    "skills/prompt-for-others": {
+      "name": "prompt-for-others",
+      "description": "Write a prompt teammates can give their AI agents to apply a fix, upgrade, or setup change. Use only when the user explicitly invokes /prompt-for-others."
+    },
+    "skills/read-all-adrs": {
+      "name": "read-all-adrs",
+      "description": "Read every ADR markdown file in the project's docs/adr/ folder so you have full context on past decisions. Use only when the user explicitly calls it."
+    },
+    "skills/remind": {
+      "name": "remind",
+      "description": "Rewrite the last response simpler and shorter in plain English, prefixed with a 3-5 sentence TLDR of the conversation so far. Manual-only, invoked as /remind."
+    },
+    "skills/rename": {
+      "name": "rename",
+      "description": "Manually-invoked skill that renames the current thread or session to 2-5 lowercase descriptive words. Use when the user says \"rename\", \"rename this\", \"rename thread\", or \"rename session\"."
+    },
+    "skills/rename-process": {
+      "name": "rename-process",
+      "description": "Coordinate project or repository renames and moves involving Git, BB, services, or multiple machines. Preserve work and history while updating operational paths. Excludes ordinary file, code-symbol, and thread-title renames."
+    },
+    "skills/repo-sync": {
+      "name": "repo-sync",
+      "description": "Manage automatic Git syncing on macOS with repo-sync. Use only when the user explicitly invokes /repo-sync."
+    },
+    "skills/risky-changes": {
+      "name": "risky-changes",
+      "description": "Verify assumptions before implementing large or risky changes to APIs, provider data, billing, pricing, quotas, or defaults. Use when a mistake could affect customers or the user asks if a change is safe to ship. Checks real-world impact beyond passing tests."
+    },
+    "skills/self-archive": {
+      "name": "self-archive",
+      "description": "Archive the current Cloudroom thread and release its runtime. Use only when the user explicitly asks to self-archive, archive yourself, or archive this thread."
+    },
+    "skills/setup-help": {
+      "name": "setup-help",
+      "description": "Guide setup one step at a time and show what remains. Use only when the user explicitly asks for it by name."
+    },
+    "skills/state": {
+      "name": "state",
+      "description": "Manually-invoked skill that recaps what the current thread is doing and how far along it is. Use when the user says \"state\", \"where are we\", or \"what % are we done\"."
+    },
+    "skills/stop-overthinking": {
+      "name": "stop-overthinking",
+      "description": "Manually-invoked skill that stops overthinking and forces a short, practical decision. Use only when the user explicitly invokes stop-overthinking."
+    },
+    "skills/total-review": {
+      "name": "total-review",
+      "description": "Run five independent max-effort reviews (Fable 5.1, Opus 5.5, GPT-6 Astra, GPT-6.1 Sol, Muse Wonder), merge their findings, and fix only what the user approves. Use for /total-review, or when the user or another agent asks for a total review."
+    },
+    "skills/varied-search": {
+      "name": "varied-search",
+      "description": "Research a topic across the web, GitHub, and X/Twitter with DeepAPI and produce a concise Markdown report. Use for varied-search or requests to compare web coverage, relevant repositories, and social discussion."
+    },
+    "skills/visual-options": {
+      "name": "visual-options",
+      "description": "Show several different ways to solve a problem as rendered before/after images, each compared with how it works today. Use when the user asks for options, ways, approaches, or designs to handle something and wants to see them. Not for app UI looks; use `designs`."
+    }
+  }
+}

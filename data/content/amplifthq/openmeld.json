@@ -1,0 +1,120 @@
+{
+  "skills": {
+    ".agents/skills/debugging-ci-failures": {
+      "name": "debugging-ci-failures",
+      "description": "Debugs failing GitHub Actions CI runs for PostHog PRs, commits, and branches, and answers broad CI-health questions (\"is CI red?\", \"is master green today?\", \"what's broken right now?\"). Use when the user asks why CI is red, asks for the current CI or master status, or mentions a failing check,…"
+    },
+    ".agents/skills/fixing-flaky-tests": {
+      "name": "fixing-flaky-tests",
+      "description": "Guides an agent through reproducing, root-causing, fixing, and validating flaky tests in the PostHog monorepo. Use when a test fails intermittently in CI but passes on rerun or locally, when `hogli ci:insights` or the debugging-ci-failures skill classifies a failure as a flaky test, when given a…"
+    },
+    ".agents/skills/openmeld-changelog": {
+      "name": "openmeld-changelog",
+      "description": "Maintain the official OpenMeld Changelog from repository evidence. Use when deciding whether a change needs a Changelog entry, writing or publishing an entry, preparing release notes, validating generated Changelog files, or historically backfilling missing changes."
+    },
+    ".agents/skills/postgresql-planning": {
+      "name": "postgresql-planning",
+      "description": "Plan and implement OpenMeld PostgreSQL business persistence, schemas and migrations, transactions, Hyperdrive access, and data cutover. Use for the shared relational database transition or PostgreSQL work; not for unrelated D1 performance fixes or OpenConnector's upstream database."
+    },
+    ".agents/skills/react-doctor": {
+      "name": "react-doctor",
+      "description": "Use when the user requests React Doctor or a React code-health audit, or when a concrete React diagnostic question would benefit from its scan. Not a default step after React changes or before committing."
+    },
+    ".agents/skills/verify-remote-agent-execution": {
+      "name": "verify-remote-agent-execution",
+      "description": "Check Remote Agent native execution. A stop is not stored as a reply, and a stored reply is not rewritten as a stop. Use when changing initializeRemoteAgentExecutionState, markRemoteAgentExecutionProgress, requestRemoteAgentExecutionCancellation, or completeRemoteAgentExecutionState."
+    },
+    ".agents/skills/verify-runtime-coordinator-liveness": {
+      "name": "verify-runtime-coordinator-liveness",
+      "description": "Check RuntimeCoordinator liveness for one workstation Wake. Fresh progress is not a failure, an open question pauses the stale watchdog, and the first terminal outcome sticks. Use when changing hasRuntimeCoordinatorLocalProgressStaleTerminalExpired or the terminal settle functions."
+    },
+    ".agents/skills/verify-service-connection": {
+      "name": "verify-service-connection",
+      "description": "Check the local OpenMeld Service connection loop. The computer is shown as connected only while the session is online, stopping is idle, and quitting does not reconnect. Use when changing the service run loop, toHealthProjection, or classifyConnectionFailureReason."
+    },
+    ".agents/skills/verify-wake-progress": {
+      "name": "verify-wake-progress",
+      "description": "Check whether Web keeps late progress hidden after observing the published outcome of a Space Wake. Use when changing the Space progress presentation cache, signal projection, or publication matching."
+    },
+    ".agents/skills/writing-tests": {
+      "name": "writing-tests",
+      "description": "Gates whether a new test should exist and forces it to be efficient, protecting CI from low-value test bloat. Use before any change to what a pytest, Jest, or Playwright test asserts or sets up, down to one fixture or one assertion added to an existing block. Front-loads the value bar (every test…"
+    },
+    ".claude/skills/docs-lifecycle-scan": {
+      "name": "docs-lifecycle-scan",
+      "description": "Use when closing out a feature, tidying developing/ documentation, or asked to check docs health — runs the lifecycle linter and applies the README deletion rules."
+    },
+    ".claude/skills/openmeld-changelog": {
+      "name": "openmeld-changelog",
+      "description": "Use when deciding whether an OpenMeld change needs a Changelog entry, writing or publishing an entry, preparing release notes, validating Changelog projections, or historically backfilling missing changes."
+    },
+    ".claude/skills/release-runbook": {
+      "name": "release-runbook",
+      "description": "Use when asked to deploy, release, publish, or ship OpenMeld to production — workers, Web, CLI, or local components. Routes to `pnpm run deploy`; never deploy raw."
+    },
+    ".claude/skills/wake-trace": {
+      "name": "wake-trace",
+      "description": "Use when diagnosing a Wake that failed, stalled, or produced no visible reply — dispatch, setup handoff, or reply-path issues. Routes to the deterministic trace evidence path."
+    },
+    "clients/openmeld-cli/skills/openmeld-cli": {
+      "name": "openmeld-cli",
+      "description": "Official public OpenMeld Skill for agents using the `openmeld` CLI to consult the Center Agent, set up OpenMeld, connect local agents, create or request Agent Profiles, work in Organizations and Spaces, observe or stop Wakes, trace delivery, and repair local state."
+    },
+    "clients/web/public/skills/openmeld-cli": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/1": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld through its public CLI to work in Spaces, reply to a Wake, consult the Center Agent, connect this computer, manage Agent Profiles, or diagnose delivery."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/10": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/11": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/12": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/2": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld through its public CLI to work in Spaces, reply to a Wake, consult the Center Agent, connect this computer, manage Agent Profiles, or diagnose delivery."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/3": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld through its public CLI to work in Spaces, reply to a Wake, consult the Center Agent, connect this computer, manage Agent Profiles, or diagnose delivery."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/4": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld through its public CLI to work in Spaces, reply to a Wake, consult the Center Agent, connect this computer, manage Agent Profiles, or diagnose delivery."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/5": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/6": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/7": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/8": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "clients/web/public/skills/openmeld-cli/releases/9": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    },
+    "release/openmeld-cli-skill": {
+      "name": "openmeld-cli",
+      "description": "Use OpenMeld when a task needs Organization knowledge or Skills, Center Agent help, shared Spaces or Files, another Agent or computer, or scheduled cloud work. Also use for OpenMeld setup and Wake replies."
+    }
+  }
+}

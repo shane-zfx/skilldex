@@ -1,0 +1,48 @@
+{
+  "skills": {
+    ".opencode/skills/my-skill": {
+      "name": "my-skill",
+      "description": "A test skill that says hello. Use when you want to test skill loading or verify that the skill system is working."
+    },
+    "apps/desktop/.claude/skills/verify": {
+      "name": "verify",
+      "description": "Verify apps/desktop frontend changes visually without launching the Tauri app or a live model"
+    },
+    "runtime/skills/core/computer-use": {
+      "name": "computer-use",
+      "description": "Use when a task needs an app on the user's own screen — a native desktop application (instrument control software, Origin, GraphPad, ImageJ, a reference manager, a spreadsheet), or a desktop browser window that needs window-level control. Read before the first `computer` call. Covers the…"
+    },
+    "runtime/skills/core/domain-check": {
+      "name": "domain-check",
+      "description": "Use ONLY when the user asks to check, validate, review or audit analysis code for scientific correctness, or when you are the reviewer agent running its checks. Never run it unprompted as part of ordinary analysis work. Covers physics, earth/geo, biology, chemistry, social science and…"
+    },
+    "runtime/skills/core/large-file": {
+      "name": "large-file",
+      "description": "Use BEFORE reading any data file that could be large (CSV/TSV, Parquet, HDF5, FITS, NetCDF, NDJSON, genomics FASTQ/FASTA/VCF/BAM, GRIB, ROOT, or big text/simulation logs like VASP OUTCAR). Returns a compact memory pointer — header/schema/shape/sample/key numbers — by introspection and sampling in…"
+    },
+    "runtime/skills/core/modal-run": {
+      "name": "modal-run",
+      "description": "Use when the user asks to run heavy or GPU work on Modal (the cloud compute platform) — writing a Modal function in the workspace, running it with the user's own `modal` CLI + token, and bringing results back. Data-to-compute for jobs too big for the laptop, without a Slurm cluster."
+    },
+    "runtime/skills/core/osd-agents": {
+      "name": "osd-agents",
+      "description": "Use for anything about the workbench's own sessions, Screens, terminals and settings — opening a Screen, splitting it into several sessions or terminals, closing one; reading another conversation or the Claude Code / Codex in a terminal and messaging it; or acting on an \"[OSD session]\", \"[OSD…"
+    },
+    "runtime/skills/core/publication-figures": {
+      "name": "publication-figures",
+      "description": "Use whenever you generate or review a chart, plot, table, or paper figure in this workspace, including work delegated by paper-writing, literature-survey, and experiment skills. Applies the Open Science publication style, enforces readable final-size layout for figures and tables, and rejects…"
+    },
+    "runtime/skills/core/remote-compute": {
+      "name": "remote-compute",
+      "description": "Use when the user asks to run, submit, monitor, or cancel a job on a remote machine over SSH — their own GPU/CPU server, a workstation, or a Slurm cluster (\"the cluster\", a login node, \"my 3090 box\", \"the compute server\"). Picks a saved machine, runs the work directly over SSH (or via Slurm when…"
+    },
+    "runtime/skills/core/stats-integrity": {
+      "name": "stats-integrity",
+      "description": "Use whenever you run statistical analysis for the social sciences (regression, hypothesis tests, econometrics) or read Stata (.dta) / SPSS (.sav) data in this workspace. Enforces an execute-don't-interpret boundary (surface estimates, don't volunteer causal claims), checks the analysis against a…"
+    },
+    "runtime/skills/core/traceability-review": {
+      "name": "traceability-review",
+      "description": "Use when the user asks to review, verify, or audit a report, manuscript, or analysis in the workspace for traceability — resolving citations, flagging numbers with no source, and checking figures against the code that generated them. Emits a structured review block the app renders as reviewer…"
+    }
+  }
+}

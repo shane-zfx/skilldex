@@ -1,0 +1,184 @@
+{
+  "skills": {
+    "agents/claude": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "agents/codex": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt work with task routing, owned assignments, independent checks, and bounded recovery."
+    },
+    "agents/deepseek": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "agents/grok": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "agents/hermes": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "agents/kilo": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "agents/omp": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "agents/opencode": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "agents/prime/skills/autoprompt": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "agents/reasonix": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt work with task routing, owned assignments, independent checks, and bounded recovery."
+    },
+    "agents/reasonix/skills/ap-arbiter": {
+      "name": "ap-arbiter",
+      "description": "Report the compatibility redirect to `ap-independent-checker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-depth-prober": {
+      "name": "ap-depth-prober",
+      "description": "Report the compatibility redirect to `ap-worker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-execharness-resolver": {
+      "name": "ap-execharness-resolver",
+      "description": "Report the compatibility redirect to `ap-worker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-feature-coordinator": {
+      "name": "ap-feature-coordinator",
+      "description": "Report the compatibility redirect to `ap-run-coordinator`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-framework-generator": {
+      "name": "ap-framework-generator",
+      "description": "Report the compatibility redirect to `ap-worker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-framework-validator": {
+      "name": "ap-framework-validator",
+      "description": "Report the compatibility redirect to `ap-independent-checker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-fresh-verifier": {
+      "name": "ap-fresh-verifier",
+      "description": "Report the compatibility redirect to `ap-independent-checker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-goal-checker": {
+      "name": "ap-goal-checker",
+      "description": "Report the compatibility redirect to `ap-independent-checker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-implementer": {
+      "name": "ap-implementer",
+      "description": "Report the compatibility redirect to `ap-worker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-independent-checker": {
+      "name": "ap-independent-checker",
+      "description": "Independently review the exact result and run its real checks in one context, using isolated resources and without changing the deliverable."
+    },
+    "agents/reasonix/skills/ap-intake": {
+      "name": "ap-intake",
+      "description": "Report the compatibility redirect to `C0`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-janitor": {
+      "name": "ap-janitor",
+      "description": "Report the compatibility redirect to `C0`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-juror": {
+      "name": "ap-juror",
+      "description": "Report the compatibility redirect to `ap-independent-checker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-manager": {
+      "name": "ap-manager",
+      "description": "Report the compatibility redirect to `ap-work-group-manager`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-planner": {
+      "name": "ap-planner",
+      "description": "Report the compatibility redirect to `ap-roadmap-author`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-preflight-probe": {
+      "name": "ap-preflight-probe",
+      "description": "Report the compatibility redirect to `C0`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-re-anchor": {
+      "name": "ap-re-anchor",
+      "description": "Report the compatibility redirect to `C0`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-researcher": {
+      "name": "ap-researcher",
+      "description": "Report the compatibility redirect to `ap-worker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-reviewer": {
+      "name": "ap-reviewer",
+      "description": "Report the compatibility redirect to `ap-independent-checker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-roadmap-author": {
+      "name": "ap-roadmap-author",
+      "description": "Write one dependency-ordered roadmap with owners, integration points, success items, and real checks."
+    },
+    "agents/reasonix/skills/ap-roadmap-scout": {
+      "name": "ap-roadmap-scout",
+      "description": "Answer one named planning question with observations tied to the inspected sources; do not write or coordinate the roadmap."
+    },
+    "agents/reasonix/skills/ap-route-analyst": {
+      "name": "ap-route-analyst",
+      "description": "Inspect only enough read-only project information to recommend a route and list the facts behind that recommendation."
+    },
+    "agents/reasonix/skills/ap-run-coordinator": {
+      "name": "ap-run-coordinator",
+      "description": "Start only ready, non-overlapping roadmap work and combine returned status at the written integration points."
+    },
+    "agents/reasonix/skills/ap-scope-coordinator": {
+      "name": "ap-scope-coordinator",
+      "description": "Report the compatibility redirect to `ap-run-coordinator`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-scoper": {
+      "name": "ap-scoper",
+      "description": "Report the compatibility redirect to `ap-roadmap-author`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-scribe": {
+      "name": "ap-scribe",
+      "description": "Report the compatibility redirect to `C0`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-sweep-coordinator": {
+      "name": "ap-sweep-coordinator",
+      "description": "Report the compatibility redirect to `ap-run-coordinator`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-sweeper": {
+      "name": "ap-sweeper",
+      "description": "Report the compatibility redirect to `ap-independent-checker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-synthesizer": {
+      "name": "ap-synthesizer",
+      "description": "Report the compatibility redirect to `ap-roadmap-author`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-verifier": {
+      "name": "ap-verifier",
+      "description": "Report the compatibility redirect to `ap-independent-checker`; this retired role cannot perform new work."
+    },
+    "agents/reasonix/skills/ap-work-group-manager": {
+      "name": "ap-work-group-manager",
+      "description": "Divide one accepted work group only when at least two useful workers can have non-overlapping ownership."
+    },
+    "agents/reasonix/skills/ap-worker": {
+      "name": "ap-worker",
+      "description": "Produce only the assigned result, protect other owners' work, run the listed checks, and report an exact conflict instead of expanding scope."
+    },
+    "agents/vscode": {
+      "name": "autoprompt",
+      "description": "Run explicitly requested Autoprompt v2 work through the private controller. Ordinary coding and review requests do not activate this skill."
+    },
+    "tests/fixtures/harness-v1/agents/claude": {
+      "name": "autoprompt",
+      "description": "Explicit-only useful-first orchestration. Invoke only when the user names autoprompt - typed as /autoprompt or in plain language such as \"act in autoprompt mode\" - to turn a mission into one executable roadmap, build dependency-safe lanes, and verify the result with independent reviewers. Do not…"
+    },
+    "tests/fixtures/reasonix-v1": {
+      "name": "autoprompt",
+      "description": "Explicit-only useful-first orchestration. Invoke /autoprompt to turn a mission into one executable roadmap, build dependency-safe lanes, and verify the result with independent reviewers. Never infer invocation from ordinary requests. Never resume from leftover artifacts without an explicit resume…"
+    }
+  }
+}

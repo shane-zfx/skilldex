@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/00-andruia-consultant": {
+      "name": "00-andruia-consultant",
+      "description": "Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español."
+    },
+    "skills/007": {
+      "name": "007",
+      "description": "Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure security for any project."
+    },
+    "skills/10-andruia-skill-smith": {
+      "name": "10-andruia-skill-smith",
+      "description": "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR."
+    },
+    "skills/20-andruia-niche-intelligence": {
+      "name": "20-andruia-niche-intelligence",
+      "description": "Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis."
+    },
+    "skills/2slides-ppt-generator": {
+      "name": "2slides-ppt-generator",
+      "description": "AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use when the user chooses 2slides and authorizes sending the source material to this service."
+    },
+    "skills/360-feedback-system": {
+      "name": "360-feedback-system",
+      "description": "360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL, JSON Schema or Notion on request. Use for 360 reviews or peer feedback cycles."
+    },
+    "skills/3d-science-shorts": {
+      "name": "3d-science-shorts",
+      "description": "Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions."
+    },
+    "skills/3d-web-experience": {
+      "name": "3d-web-experience",
+      "description": "Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance."
+    },
+    "skills/60fps-animation": {
+      "name": "60fps-animation",
+      "description": "Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”."
+    },
+    "skills/a2a": {
+      "name": "a2a",
+      "description": "Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers."
+    },
+    "skills/a2a-card-lint": {
+      "name": "a2a-card-lint",
+      "description": "Lint an A2A card before publishing its discovery URL."
+    },
+    "skills/a4a": {
+      "name": "a4a",
+      "description": "Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK."
+    },
+    "skills/a7s-analytics": {
+      "name": "a7s-analytics",
+      "description": "Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI crawlers, GSC SEO radars, Cloudflare 4xx/5xx, and revenue via A7s MCP."
+    },
+    "skills/aas-compose-stack": {
+      "name": "aas-compose-stack",
+      "description": "Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence."
+    },
+    "skills/aas-discover": {
+      "name": "aas-discover",
+      "description": "Discover AAS skills for an explicit task and compare their complete instructions without installing them."
+    },
+    "skills/aas-review-stack": {
+      "name": "aas-review-stack",
+      "description": "Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes."
+    },
+    "skills/ab-test-setup": {
+      "name": "ab-test-setup",
+      "description": "Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare metrics and stopping rules."
+    },
+    "skills/ab-testing": {
+      "name": "ab-testing",
+      "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program."
+    },
+    "skills/accept-session": {
+      "name": "accept-session",
+      "description": "Independently verify one increment against its agreed scope and Definition of Done."
+    },
+    "skills/acceptance-orchestrator": {
+      "name": "acceptance-orchestrator",
+      "description": "Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human re-intervention."
+    },
+    "skills/access-matrix": {
+      "name": "access-matrix",
+      "description": "Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews."
+    },
+    "skills/access-review": {
+      "name": "access-review",
+      "description": "Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner decisions and prepare evidence from approved exports."
+    },
+    "skills/accessibility-compliance-accessibility-audit": {
+      "name": "accessibility-compliance-accessibility-audit",
+      "description": "Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation."
+    },
+    "skills/accessible-animation": {
+      "name": "accessible-animation",
+      "description": "Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”."
+    },
+    "skills/accessible-list-reordering": {
+      "name": "accessible-list-reordering",
+      "description": "Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move."
+    },
+    "skills/accesslint-audit": {
+      "name": "accesslint-audit",
+      "description": "Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a target). Prefers direct-CDP live-DOM auditing; falls back to a browser-MCP composition or HTML-string audits."
+    },
+    "skills/accesslint-diff": {
+      "name": "accesslint-diff",
+      "description": "Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch. Reports only new violations introduced, violations fixed, and pre-existing count. Use `scan` for a full audit with no diffing."
+    },
+    "skills/accesslint-scan": {
+      "name": "accesslint-scan",
+      "description": "Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing."
+    },
+    "skills/accint-commitments": {
+      "name": "accint-commitments",
+      "description": "Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime=\"outcome\")."
+    },
+    "skills/accint-frames": {
+      "name": "accint-frames",
+      "description": "Drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime=\"continue\")."
+    },
+    "skills/accint-solve": {
+      "name": "accint-solve",
+      "description": "Route a goal through acc's scored-memory loop via acc_act(runtime=\"solve\"); deliberate any returned brain_frame and submit via continue."
+    },
+    "skills/accounting-audit-system-builder": {
+      "name": "accounting-audit-system-builder",
+      "description": "Routes an accounting or audit request to the right module skill, from software selection through monthly closing, asking only what is missing. Use for books of accounts or audit files."
+    },
+    "skills/accounting-software-selection": {
+      "name": "accounting-software-selection",
+      "description": "Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion on request. Use for choosing accounting software."
+    },
+    "skills/acp-feed-lint": {
+      "name": "acp-feed-lint",
+      "description": "Lint an ACP product feed before uploading it."
+    },
+    "skills/active-directory-attacks": {
+      "name": "active-directory-attacks",
+      "description": "Assess Active Directory attack paths using scoped configuration review and controlled synthetic lab validation; identify prerequisites, evidence and mitigations."
+    },
+    "skills/activecampaign-automation": {
+      "name": "activecampaign-automation",
+      "description": "Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first for current schemas."
+    },
+    "skills/ad-campaign-analyzer": {
+      "name": "ad-campaign-analyzer",
+      "description": "Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality."
+    },
+    "skills/ad-creative": {
+      "name": "ad-creative",
+      "description": "Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, descriptions, primary text, or large sets of ad variations for testing and performance optimization."
+    },
+    "skills/ad-creative-video": {
+      "name": "ad-creative-video",
+      "description": "Use for ad creative video requests such as “make a video ad”, “create an animated ad”."
+    },
+    "skills/add-app-clip": {
+      "name": "add-app-clip",
+      "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app."
+    },
+    "skills/address-github-comments": {
+      "name": "address-github-comments",
+      "description": "Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI."
+    },
+    "skills/adhx": {
+      "name": "adhx",
+      "description": "Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metrics. No scraping or browser required."
+    },
+    "skills/admin-access-register": {
+      "name": "admin-access-register",
+      "description": "Admin account register: system, main and backup admin, seats, plan, 2FA, shared logins and access-review dates, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews."
+    },
+    "skills/advanced-analytics-dashboard": {
+      "name": "advanced-analytics-dashboard",
+      "description": "Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request. Use for KPI dashboards."
+    },
+    "skills/advanced-evaluation": {
+      "name": "advanced-evaluation",
+      "description": "Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels."
+    },
+    "skills/advogado-criminal": {
+      "name": "advogado-criminal",
+      "description": "Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal."
+    },
+    "skills/advogado-especialista": {
+      "name": "advogado-especialista",
+      "description": "Apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes oficiais e revisao profissional para casos concretos."
+    },
+    "skills/aegisops-ai": {
+      "name": "aegisops-ai",
+      "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model."
+    },
+    "skills/after-effects": {
+      "name": "after-effects",
+      "description": "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”."
+    },
+    "skills/agent-creator": {
+      "name": "agent-creator",
+      "description": "Create custom AI subagents with proper plugin structure, persona generation, and companion routing skills."
+    },
+    "skills/agent-evals": {
+      "name": "agent-evals",
+      "description": "Build automated evaluation suites for AI agents using golden datasets,"
+    },
+    "skills/agent-evaluation": {
+      "name": "agent-evaluation",
+      "description": "Evaluate agent behavior with versioned cases and explicit verifiers. Use when comparing agent or prompt changes, reproducing failures, or running agent regression tests."
+    },
+    "skills/agent-evaluation-reporting": {
+      "name": "agent-evaluation-reporting",
+      "description": "Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparable."
+    },
+    "skills/agent-framework-azure-ai-py": {
+      "name": "agent-framework-azure-ai-py",
+      "description": "Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK."
+    },
+    "skills/agent-harness-fault-injection": {
+      "name": "agent-harness-fault-injection",
+      "description": "Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures."
+    },
+    "skills/agent-instructions": {
+      "name": "agent-instructions",
+      "description": "Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule it had: make each rule get met when it applies."
+    },
+    "skills/agent-manager-skill": {
+      "name": "agent-manager-skill",
+      "description": "Coordinate authorized agent tasks using the host's available delegation and lifecycle controls."
+    },
+    "skills/agent-memory": {
+      "name": "agent-memory",
+      "description": "A hybrid memory system that provides persistent, searchable knowledge management for AI agents."
+    },
+    "skills/agent-memory-discipline": {
+      "name": "agent-memory-discipline",
+      "description": "Rules for when an agent should recall from long-term memory before acting and when it should save decisions, corrections and failures afterwards. Works with any memory backend."
+    },
+    "skills/agent-memory-mcp": {
+      "name": "agent-memory-mcp",
+      "description": "Guide to the external agentMemory MCP server and its dashboard for persistent, searchable agent knowledge. Requires a separate setup."
+    }
+  }
+}

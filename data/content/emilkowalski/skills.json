@@ -1,0 +1,114 @@
+{
+  "skills": {
+    "skills/animate": {
+      "name": "animate",
+      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate…",
+      "zh": "从零做一个动画，按决定手感的顺序逐项决策"
+    },
+    "skills/animate-expo": {
+      "name": "animate-expo",
+      "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture…",
+      "zh": "在 React Native 和 Expo 里做动画"
+    },
+    "skills/animation-performance": {
+      "name": "animation-performance",
+      "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when…",
+      "zh": "让网页动画不掉帧：只动合成属性、避开主线程"
+    },
+    "skills/animation-vocabulary": {
+      "name": "animation-vocabulary",
+      "description": "Reverse-lookup glossary that turns a vague description of a web animation or motion effect into its exact term (\"the bouncy thing when a popover opens\" → Pop in; \"the iOS rubber-band scroll\" → Rubber-banding). Use when the user asks \"what's it called when…\", or describes a motion effect without…",
+      "zh": "把对动效的模糊描述反查成准确的术语"
+    },
+    "skills/apple-design": {
+      "name": "apple-design",
+      "description": "Apple's approach to interface design and fluid, physical motion, translated for the web. Use when building or reviewing gesture-driven UI, spring animations, drag/swipe/sheet interactions, momentum and interruptible transitions, translucent materials and depth, typography (optical sizing, tracking,…",
+      "zh": "把 Apple 的界面设计和流畅物理动效用到 Web 上"
+    },
+    "skills/ask-emil": {
+      "name": "ask-emil",
+      "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+      "zh": "询问当前情况该用这个仓库里的哪个 skill"
+    },
+    "skills/ask-sonner": {
+      "name": "ask-sonner",
+      "description": "Guide to Sonner, the React toast library — install and wire up the Toaster, pick the right toast() call, promise and loading toasts, updating, dismissing and persisting toasts, styling, theming and icons, positioning and multiple toasters. Use when working with Sonner or troubleshooting it — toasts…",
+      "zh": "React 提示库 Sonner 的使用指南"
+    },
+    "skills/break-ui": {
+      "name": "break-ui",
+      "description": "Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero items, long labels, non-Latin text, emoji, extreme numbers — then render it behind a \"Demo data / Worst case\" toggle and report everything that broke, with…",
+      "zh": "用最坏情况的数据去试着把一块界面弄坏"
+    },
+    "skills/choreograph": {
+      "name": "choreograph",
+      "description": "Coordinate several elements that animate together — decide what moves, in what order, how much they overlap, and what stays still — so a group reads as one intentional motion instead of a pile of separate animations. Use when building or fixing a staggered list, a hero entrance, a view swap inside…",
+      "zh": "编排多个元素一起动：顺序、重叠和节奏"
+    },
+    "skills/emil-design-eng": {
+      "name": "emil-design-eng",
+      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions…",
+      "zh": "Emil Kowalski 的设计工程理念：界面打磨和动画决策"
+    },
+    "skills/find-animation-opportunities": {
+      "name": "find-animation-opportunities",
+      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing…",
+      "zh": "找出界面里该有动画却没有的地方（只读）"
+    },
+    "skills/fix-layout-shift": {
+      "name": "fix-layout-shift",
+      "description": "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the…",
+      "zh": "找出并修复应用里所有的布局抖动"
+    },
+    "skills/gestures": {
+      "name": "gestures",
+      "description": "Build drag, swipe, and sheet interactions that track the finger 1:1 and stay interruptible. Use when building or fixing anything the user drags, swipes, flings, holds, or dismisses with a gesture — drawers, sheets, swipe-to-dismiss toasts and cards, drag-to-reorder, pull-to-refresh, hold-to-confirm…",
+      "zh": "做跟手、可打断的拖拽、滑动和抽屉交互"
+    },
+    "skills/improve-animations": {
+      "name": "improve-animations",
+      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to…",
+      "zh": "审视代码库里的动效代码，给出按优先级排序的改进"
+    },
+    "skills/interrupt-ui": {
+      "name": "interrupt-ui",
+      "description": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are…",
+      "zh": "让每个动画都能被中途打断"
+    },
+    "skills/learn-taste": {
+      "name": "learn-taste",
+      "description": "Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check.",
+      "zh": "把会话里的设计纠正整理成带理由的规则"
+    },
+    "skills/mobile-native": {
+      "name": "mobile-native",
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content…",
+      "zh": "让 Web 应用在手机上有原生应用的感觉"
+    },
+    "skills/pick-ui-library": {
+      "name": "pick-ui-library",
+      "description": "Pick the library for a frontend task from a curated list — primitives, toasts, drawers, command menus, OTP, numbers, charts, virtualization, drag and drop, state, styling.",
+      "zh": "从精选清单里为前端任务挑选合适的库"
+    },
+    "skills/prototype": {
+      "name": "prototype",
+      "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
+      "zh": "做出同一块界面的多个不同版本，供切换比较"
+    },
+    "skills/remove-animations": {
+      "name": "remove-animations",
+      "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the…",
+      "zh": "找出界面不需要的动画并去掉"
+    },
+    "skills/review-animations": {
+      "name": "review-animations",
+      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
+      "zh": "按高标准评审动画和动效代码"
+    },
+    "skills/write-swift": {
+      "name": "write-swift",
+      "description": "How to write modern Swift well — modeling with value types, Swift 6 data-race safety and approachable concurrency (@concurrent, main-actor-by-default, actors, task groups), protocols and generics (some vs any), API design, performance and ARC, Swift Testing, macros, and the modern language features…",
+      "zh": "如何写好现代 Swift：值类型建模、Swift 6 并发安全"
+    }
+  }
+}

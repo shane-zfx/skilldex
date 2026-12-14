@@ -1,0 +1,32 @@
+{
+  "skills": {
+    ".agents/skills/cap-tool-usage": {
+      "name": "cap-tool-usage",
+      "description": "Localize objects and compose low-level CAP MCP actions using observations, Cartesian or synchronized motion, joint targets, and single-arm gripper control."
+    },
+    ".agents/skills/manipulation-tasks": {
+      "name": "manipulation-tasks",
+      "description": "Perform task-specific real YAM manipulation with native CAP tools. Use for solving or turning a physical Rubik's Cube, bottle-cap removal and pouring, pill insertion and bottle closure, or inverted cup nesting."
+    },
+    ".claude/skills/evosearch": {
+      "name": "evosearch",
+      "description": "Run the CaP Fix Loop + Evolutionary Search experiment on a user-supplied list of low-performing benchmark tasks: iterative K=8 candidate search on development seeds 51–65, validation selection, and final held-out evaluation on seeds 1–50."
+    },
+    ".claude/skills/iterative-debugging": {
+      "name": "iterative-debugging",
+      "description": "Run the baseline-free CaP iterative debugging (fix loop) pipeline on a user-supplied list of benchmark tasks: inspect one initial observed scene per task, generate task-level code, debug failures on development seeds using recorded run artifacts, validate on the held-out partition, grade the skill…"
+    },
+    ".claude/skills/iterative-debugging/behavior": {
+      "name": "iterative-debugging-behavior",
+      "description": "Block-by-block fix loop on BEHAVIOR-1K (R1 Pro, OmniGibson on Isaac Sim). The policy is grown one code block at a time against what the robot actually did, and what carries across seeds is a skill library, not a program. Use for the two R1 Pro pickup tasks; Stage 1 learns on seeds 26-35, Stage 2…"
+    },
+    ".codex/skills/evosearch": {
+      "name": "evosearch",
+      "description": "Run the CaP Fix Loop + Evolutionary Search experiment on a user-supplied list of low-performing benchmark tasks: iterative K=8 candidate search on development seeds 51–65, validation selection, and final held-out evaluation on seeds 1–50."
+    },
+    ".codex/skills/iterative-debugging": {
+      "name": "iterative-debugging",
+      "description": "Run the baseline-free CaP iterative debugging (fix loop) pipeline on a user-supplied list of benchmark tasks: inspect one initial observed scene per task, generate task-level code, debug failures on development seeds using recorded run artifacts, validate on the held-out partition, grade the skill…"
+    }
+  }
+}

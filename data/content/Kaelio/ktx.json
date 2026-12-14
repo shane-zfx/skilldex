@@ -1,0 +1,72 @@
+{
+  "skills": {
+    "packages/cli/src/skills/analytics": {
+      "name": "ktx-analytics",
+      "description": "Use when answering a question that needs data from a ktx-connected database - investigating, analyzing, \"how many\", \"show me\", \"what's the breakdown of\", finding records by value, exploring tables, comparing periods, explaining metrics, or any data-analysis request. Triggers even when the user does…"
+    },
+    "packages/cli/src/skills/dbt_ingest": {
+      "name": "dbt_ingest",
+      "description": "Map dbt `schema.yml` / `properties.yml` models and sources into ktx semantic-layer overlays and column notes. Covers `sources:` vs `models:`, column `data_tests` (not_null, unique, accepted_values, relationships), and how bundle-time writes complement manifest backfill from git sync. Load when the…"
+    },
+    "packages/cli/src/skills/gdrive_synthesize": {
+      "name": "gdrive_synthesize",
+      "description": "Synthesize durable KTX wiki pages from staged Google Drive document pulls. Load when a WorkUnit contains Google Doc raw files from `docs/**`."
+    },
+    "packages/cli/src/skills/historic_sql_patterns": {
+      "name": "historic_sql_patterns",
+      "description": "Identify recurring cross-table historic-SQL analytical intents from a bounded pattern shard and emit typed pattern evidence for deterministic wiki projection."
+    },
+    "packages/cli/src/skills/historic_sql_table_digest": {
+      "name": "historic_sql_table_digest",
+      "description": "Convert one changed historic-SQL table usage bucket into typed table usage evidence for deterministic _schema projection."
+    },
+    "packages/cli/src/skills/ingest_triage": {
+      "name": "ingest_triage",
+      "description": "Classify and resolve conflicts detected during bundle ingest (structural duplicates, definitional contradictions, near-duplicate clusters, re-ingest changes, evictions)."
+    },
+    "packages/cli/src/skills/live_database_ingest": {
+      "name": "live_database_ingest",
+      "description": "Capture semantic-layer and knowledge updates from a live database schema snapshot."
+    },
+    "packages/cli/src/skills/looker_ingest": {
+      "name": "looker_ingest",
+      "description": "Extract durable ktx knowledge and semantic-layer contribution proposals from staged Looker runtime dashboard, Look, and explore JSON. Load for WorkUnits whose raw files are under explores/, dashboards/, or looks/."
+    },
+    "packages/cli/src/skills/lookml_ingest": {
+      "name": "lookml_ingest",
+      "description": "Map a LookML view/model/explore into ktx semantic layer sources. Covers the LookML to ktx primitive table, provenance tagging, and three worked examples (overlay, standalone from derived_table, standalone with sql_always_where). Load when the turn contains `.lkml` content."
+    },
+    "packages/cli/src/skills/metabase_ingest": {
+      "name": "metabase_ingest",
+      "description": "Convert Metabase questions, models, and metrics into ktx Semantic Layer source definitions. Covers result-metadata to KSL column type mapping, FK/PK detection, near-duplicate deduplication, pre-aggregation decomposition, join-graph connectivity, and how to react to priorProvenance from earlier…"
+    },
+    "packages/cli/src/skills/metricflow_ingest": {
+      "name": "metricflow_ingest",
+      "description": "Map a MetricFlow semantic_model or metric into ktx semantic layer sources. Covers the MetricFlow to ktx primitive table, `extends:` inheritance flattening, metric-type handling (simple / derived / ratio / cumulative / conversion), `model: ref('x')` resolution, and four worked examples. Load when…"
+    },
+    "packages/cli/src/skills/notion_synthesize": {
+      "name": "notion_synthesize",
+      "description": "Synthesize durable ktx wiki pages and semantic-layer sources from staged Notion pages, databases, data-source rows, and clustered Notion evidence. Load when a WorkUnit contains Notion raw files or Notion evidence chunks."
+    },
+    "packages/cli/src/skills/sigma_ingest": {
+      "name": "sigma_ingest",
+      "description": "Extract durable ktx wiki knowledge from staged Sigma data model specs and workbook summaries. Load for WorkUnits with unitKey sigma-data-models or sigma-workbooks."
+    },
+    "packages/cli/src/skills/sl": {
+      "name": "sl",
+      "description": "ktx's semantic layer - a structured catalog of sources (tables/views), measures, joins, and segments expressed as YAML. Covers the schema and how to query it via `sl_query`. Use when the task involves querying pre-defined metrics (ARR, churn, retention, LTV, MAU) or reading SL source YAML to…"
+    },
+    "packages/cli/src/skills/sl_capture": {
+      "name": "sl_capture",
+      "description": "How to capture new reusable patterns into ktx's semantic layer - when a measure, segment, or join belongs in the catalog and how to write it generically so it stays small and useful over time. Loaded by the post-turn memory-agent only. The research agent does not write to the SL."
+    },
+    "packages/cli/src/skills/wiki_capture": {
+      "name": "wiki_capture",
+      "description": "ktx's knowledge base - wiki pages for durable, reusable business knowledge. Covers capture workflow for user preferences, metric definitions, organizational conventions, and cross-references between wiki pages and semantic-layer sources. Loaded by the post-turn memory-agent only. The research agent…"
+    },
+    "skills/ktx": {
+      "name": "ktx",
+      "description": "Installs and configures ktx, the open-source context layer for data agents — runs ktx setup non-interactively with hidden CLI flags, configures database connections and embeddings, installs agent integration, and verifies readiness. Use when the user asks an agent to add ktx to a project, connect…"
+    }
+  }
+}

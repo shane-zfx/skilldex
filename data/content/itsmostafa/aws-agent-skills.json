@@ -1,0 +1,76 @@
+{
+  "skills": {
+    "skills/api-gateway": {
+      "name": "api-gateway",
+      "description": "AWS API Gateway for REST and HTTP API management. Use when creating APIs, configuring integrations, setting up authorization, managing stages, implementing rate limiting, or troubleshooting API issues."
+    },
+    "skills/bedrock": {
+      "name": "bedrock",
+      "description": "AWS Bedrock foundation models for generative AI. Use when invoking foundation models, building AI applications, creating embeddings, configuring model access, or implementing RAG patterns."
+    },
+    "skills/cloudformation": {
+      "name": "cloudformation",
+      "description": "AWS CloudFormation infrastructure as code for stack management. Use when writing templates, deploying stacks, managing drift, troubleshooting deployments, or organizing infrastructure with nested stacks."
+    },
+    "skills/cloudwatch": {
+      "name": "cloudwatch",
+      "description": "AWS CloudWatch monitoring for logs, metrics, alarms, and dashboards. Use when setting up monitoring, creating alarms, querying logs with Insights, configuring metric filters, building dashboards, or troubleshooting application issues."
+    },
+    "skills/cognito": {
+      "name": "cognito",
+      "description": "AWS Cognito user authentication and authorization service. Use when setting up user pools, configuring identity pools, implementing OAuth flows, managing user attributes, or integrating with social identity providers."
+    },
+    "skills/dynamodb": {
+      "name": "dynamodb",
+      "description": "AWS DynamoDB NoSQL database for scalable data storage. Use when designing table schemas, writing queries, configuring indexes, managing capacity, implementing single-table design, or troubleshooting performance issues."
+    },
+    "skills/ec2": {
+      "name": "ec2",
+      "description": "AWS EC2 virtual machine management — instances, security groups, key pairs, AMIs, EBS volumes, Auto Scaling Groups, Spot Instances, Session Manager, placement groups, and instance lifecycle automation. Trigger on ANY of these, even when EC2 isn't named explicitly: - Launching or provisioning: \"spin…"
+    },
+    "skills/ecs": {
+      "name": "ecs",
+      "description": "AWS ECS container orchestration for running Docker containers. Use when deploying containerized applications, configuring task definitions, setting up services, managing clusters, or troubleshooting container issues."
+    },
+    "skills/eks": {
+      "name": "eks",
+      "description": "AWS EKS Kubernetes management for clusters, node groups, and workloads. Use when creating clusters, configuring IRSA, managing node groups, deploying applications, or integrating with AWS services."
+    },
+    "skills/eventbridge": {
+      "name": "eventbridge",
+      "description": "AWS EventBridge serverless event bus for event-driven architectures. Use when creating rules, configuring event patterns, setting up scheduled events, integrating with SaaS, or building cross-account event routing."
+    },
+    "skills/iam": {
+      "name": "iam",
+      "description": "AWS Identity and Access Management for users, roles, policies, and permissions. Use when creating IAM policies, configuring cross-account access, setting up service roles, troubleshooting permission errors, or managing access control."
+    },
+    "skills/lambda": {
+      "name": "lambda",
+      "description": "AWS Lambda serverless functions for event-driven compute. Use when creating functions, configuring triggers, debugging invocations, optimizing cold starts, setting up event source mappings, or managing layers."
+    },
+    "skills/rds": {
+      "name": "rds",
+      "description": "AWS RDS relational database service for managed databases. Use when provisioning databases, configuring backups, managing replicas, troubleshooting connectivity, or optimizing performance."
+    },
+    "skills/s3": {
+      "name": "s3",
+      "description": "AWS S3 object storage for bucket management, object operations, and access control. Use when creating buckets, uploading files, configuring lifecycle policies, setting up static websites, managing permissions, or implementing cross-region replication."
+    },
+    "skills/secrets-manager": {
+      "name": "secrets-manager",
+      "description": "AWS Secrets Manager for secure secret storage and rotation. Use when storing credentials, configuring automatic rotation, managing secret versions, retrieving secrets in applications, or integrating with RDS."
+    },
+    "skills/sns": {
+      "name": "sns",
+      "description": "AWS SNS notification service for pub/sub messaging. Use when creating topics, managing subscriptions, configuring message filtering, sending notifications, or setting up mobile push."
+    },
+    "skills/sqs": {
+      "name": "sqs",
+      "description": "AWS SQS message queue service for decoupled architectures. Use when creating queues, configuring dead-letter queues, managing visibility timeouts, implementing FIFO ordering, or integrating with Lambda."
+    },
+    "skills/step-functions": {
+      "name": "step-functions",
+      "description": "AWS Step Functions workflow orchestration with state machines. Use when designing workflows, implementing error handling, configuring parallel execution, integrating with AWS services, or debugging executions."
+    }
+  }
+}

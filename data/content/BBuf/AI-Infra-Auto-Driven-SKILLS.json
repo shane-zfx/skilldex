@@ -1,0 +1,56 @@
+{
+  "skills": {
+    "model-pr-optimization-history": {
+      "name": "model-pr-history-knowledge",
+      "description": "Use when an SGLang, vLLM, TensorRT-LLM, or TokenSpeed serving/model optimization task needs prior model-family PR evidence. Query and read the PR-driven history docs under model-pr-optimization-history before choosing source paths, fast paths, kernel/fusion ideas, regression risks, or validation…"
+    },
+    "skills/discussion-daily-digest": {
+      "name": "discussion-daily-digest",
+      "description": "Turn one local calendar day of chat or forum discussions into an anonymous, searchable Chinese technical digest PDF. Use for 群聊日报、讨论日报、资料与话题梳理 from a named discussion, a local archive or pasted messages."
+    },
+    "skills/llm-pipeline-analysis": {
+      "name": "llm-pipeline-analysis",
+      "description": "Inspect LLM torch profiler traces at forward-pass, layer, and kernel level. Use when you need layer timings, anchor-kernel boundaries, representative kernel flows, or Perfetto time ranges."
+    },
+    "skills/llm-serving-auto-benchmark": {
+      "name": "llm-serving-auto-benchmark",
+      "description": "Framework-independent LLM serving benchmark skill for comparing SGLang, vLLM, TensorRT-LLM, TokenSpeed, or another serving framework. Use when a user wants to find the best deployment command for one model across multiple serving frameworks under the same workload, GPU budget, and latency SLA."
+    },
+    "skills/llm-serving-capacity-planner": {
+      "name": "llm-serving-capacity-planner",
+      "description": "Parse SGLang/vLLM startup logs to explain GPU memory use and request capacity. Use for KV cache budget, mem-fraction-static comparisons, OOM triage, and max-concurrency estimates."
+    },
+    "skills/llm-torch-profiler-analysis": {
+      "name": "llm-torch-profiler-analysis",
+      "description": "Analyze existing Torch Profiler Chrome traces or capture from SGLang, vLLM, TensorRT-LLM and TokenSpeed servers. Return kernel attribution, overlap opportunities and fusion patterns; use for model dispatch, CUDA Graph gaps, stream contention or exposed kernel tails. Includes existing SGLang Omni…"
+    },
+    "skills/model-architecture-diagram": {
+      "name": "model-architecture-diagram",
+      "description": "Return public original model architecture diagrams for user-specified LLM, VLM, MoE, diffusion, OCR, and SGLang/sgl-cookbook model families. Use when the user asks for a model structure chart, architecture diagram, or rendered image link for a specific model such as DeepSeek, GLM, Qwen, Kimi,…"
+    },
+    "skills/model-compute-simulation": {
+      "name": "model-compute-simulation",
+      "description": "Build an operator-level compute template for an LLM and estimate FLOPs/MFU for a serving shape. Use when you need tensor shapes, per-op FLOPs, kernel-to-op MFU mapping, or parallelism what-if analysis."
+    },
+    "skills/model-optimization/sglang-model-day0-support": {
+      "name": "sglang-model-day0-support",
+      "description": "Build or audit an evidence-driven SGLang Day-0 support program for a new LLM, VLM, MoE, hybrid-attention, or speculative-decoding model. Use when Codex needs to map a model architecture into SGLang runtime work, design a public support PR DAG, create validation and release gates, sanitize private…"
+    },
+    "skills/sglang-explainer-video": {
+      "name": "sglang-explainer-video",
+      "description": "Turn an SGLang PR (number or URL) or a technical article (Markdown path) into a Chinese explainer video that fully explains every algorithm and code change (length follows the material, no time cap) — natural edge-tts narration, word-synced bilingual 中文/English captions, a cover designed for each…"
+    },
+    "skills/sglang-prod-incident-triage": {
+      "name": "sglang-prod-incident-triage",
+      "description": "Replay-first debug flow for SGLang serving problems. Use when a live or recent server shows health-check failures, latency or throughput regressions, queue growth, timeouts, distributed stalls, crash dumps, wrong outputs after deploys, or PD/EP/HiCache issues, and the job is to turn the problem…"
+    },
+    "skills/torch-profiler-layer-track": {
+      "name": "torch-profiler-layer-track",
+      "description": "Add verified layer-number guides and compact GPU display lanes to an existing Torch Profiler Chrome JSON trace. Use for L0/L1/... navigation or traces with hundreds of CUDA Graph stream rows. Changes visualization, not runtime streams."
+    },
+    "skills/wechat-scroll-ocr": {
+      "name": "wechat-scroll-ocr",
+      "description": "Export one named macOS WeChat group or reuse its local archive to write or revise a searchable, illustrated Chinese technical PDF (技术读本), monthly report (月报), or annual report (年报) with worked examples, source-code guides and resource links."
+    }
+  }
+}

@@ -1,0 +1,304 @@
+{
+  "skills": {
+    "skills/apk-redteam-pipeline": {
+      "name": "apk-redteam-pipeline",
+      "description": "End-to-end Android APK red-team pipeline — automated APK acquisition (Play Store + apkpure + apkmirror fallback), jadx decompilation, secret/URL/JWT/Firebase grep, pinned-cert extraction, exported-component enumeration, Frida runtime instrumentation templates, intent-injection probes. Built from an…",
+      "zh": "Android APK 红队流程：获取、反编译到分析"
+    },
+    "skills/bb-local-toolkit": {
+      "name": "bb-local-toolkit",
+      "description": "Use the full bug bounty workflow when you also need the local path of a tool, wordlist, or clone (SecLists, jhaddix, ffuf, dalfox, ghauri, trufflehog). Covers recon, pre-hunt research, source code audit, web and API vulnerability testing (IDOR, SSRF, XSS, SQLi, OAuth), LLM security testing, bug…",
+      "zh": "漏洞赏金流程，并给出本地工具和字典的路径"
+    },
+    "skills/bb-methodology": {
+      "name": "bb-methodology",
+      "description": "Use at the START of any bug bounty hunting session, when switching targets, or when feeling lost about what to do next. Master orchestrator that combines the 5-phase non-linear hunting workflow with the critical thinking framework (developer psychology, anomaly detection, What-If experiments).…",
+      "zh": "漏洞赏金方法论：开始挖洞或换目标时先看"
+    },
+    "skills/bug-bounty": {
+      "name": "bug-bounty",
+      "description": "Guide a bug bounty task from recon and HackerOne scope through research, vulnerability testing, finding validation, and reporting. Use for subdomain and asset discovery, fingerprinting, disclosed report research, threat modeling, source code audit, web and API bugs (IDOR, SSRF, XSS, SQLi, OAuth,…",
+      "zh": "带着走完漏洞赏金任务：侦察、范围、测试、验证、报告"
+    },
+    "skills/bugcrowd-reporting": {
+      "name": "bugcrowd-reporting",
+      "description": "Bugcrowd-specific reporting tactics complementing report-writing: VRT category search-and-fallback strategy when no exact match exists, manual severity override when VRT defaults underrate impact, severity-request paragraph as first body section, OOS-clause rebuttal templates (rate limiting on…",
+      "zh": "Bugcrowd 平台的报告技巧和 VRT 分类策略"
+    },
+    "skills/cloud-iam-deep": {
+      "name": "cloud-iam-deep",
+      "description": "Cloud IAM red-team attack chain across AWS, Azure, GCP — focused on EXTERNAL exploitation paths and post-credential-discovery privilege analysis. Covers IAM enumeration (aws iam, az role, gcloud iam), STS/AssumeRole chaining, Azure Managed Identity abuse (via SSRF/leak), GCP service account JSON…",
+      "zh": "AWS、Azure、GCP 的云 IAM 红队攻击链"
+    },
+    "skills/enterprise-vpn-attack": {
+      "name": "enterprise-vpn-attack",
+      "description": "External SSL VPN / remote-access appliance attack matrix — Cisco ASA/AnyConnect, Fortinet FortiGate/FortiOS, Citrix NetScaler/ADC, Palo Alto GlobalProtect, Pulse Secure / Ivanti Connect Secure, SonicWall, F5 Big-IP. Covers version fingerprinting, CVE matrix (2018-2026), AAA backend identification,…",
+      "zh": "企业 SSL VPN 和远程接入设备的外部攻击面梳理"
+    },
+    "skills/evidence-hygiene": {
+      "name": "evidence-hygiene",
+      "description": "Evidence-capture and PoC-redaction discipline for bug-bounty submissions: cookie redaction protocol (which fields to mask, Preview annotation / Burp panel hiding / DevTools workflow), PII black-bar discipline (what to mask in other-user data — names, emails, phones, faces — vs what is safe to leave…",
+      "zh": "漏洞赏金提交时的取证和 PoC 脱敏规范"
+    },
+    "skills/exploit-completion": {
+      "name": "exploit-completion",
+      "description": "Drive a single exploit attempt all the way to proof instead of giving up one step early — for the failure where you found the bug and wrote the right payload but never confirmed it landed. Three mechanics: (1) inspect and FOLLOW every redirect (a 3xx is a step in the flow, not the end — the…",
+      "zh": "把一次漏洞利用推进到拿出证明，不在最后一步放弃"
+    },
+    "skills/hunt-api-misconfig": {
+      "name": "hunt-api-misconfig",
+      "description": "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/account/reset endpoints — server blindly applies. JWT signature/crypto forging (alg:none, key confusion, kid/jku) is owned by…",
+      "zh": "排查 API 安全配置错误：批量赋值、原型污染、动词篡改"
+    },
+    "skills/hunt-aspnet": {
+      "name": "hunt-aspnet",
+      "description": "Hunt ASP.NET-specific surface — ViewState deserialization (signed-only vs encrypted), machineKey recovery, dual-parser MAC-bypass anti-pattern, request-validator bypass, trace.axd/elmah.axd disclosure, load-balanced ViewState cross-node failures, SafeControl enumeration via reflection, customErrors…",
+      "zh": "排查 ASP.NET 特有攻击面：ViewState 反序列化等"
+    },
+    "skills/hunt-ato": {
+      "name": "hunt-ato",
+      "description": "Hunt account takeover taxonomy — 9 distinct paths to ATO, plus chains. Paths: (1) password reset flaws (host-header injection redirects token, predictable/numeric token, Referer leak, no-expiry/reuse), (2) email change without re-auth, (3) OAuth account-link CSRF, (4) MFA bypass (per…",
+      "zh": "排查账号接管的各条路径及其组合"
+    },
+    "skills/hunt-auth-bypass": {
+      "name": "hunt-auth-bypass",
+      "description": "Hunting skill for auth bypass vulnerabilities. Built from 12 public disclosures (5 cited report URLs) across SAML XSW / parser-differential (GitHub Enterprise CVE-2025-25291/25292), SAML signature stripping (Uber, Rocket.Chat, samlify CVE-2025-47949), SAML domain enforcement bypass via control…",
+      "zh": "排查认证绕过漏洞"
+    },
+    "skills/hunt-brute-force": {
+      "name": "hunt-brute-force",
+      "description": "Hunt Missing/Weak Rate Limiting — login brute force, OTP/2FA brute force (10^6 keyspace), password-reset-token brute, credential stuffing, username/email enumeration via error-string / status-code / timing differences, weak password policy, missing CAPTCHA (CAPTCHA token replay / single-use /…",
+      "zh": "排查缺失或过弱的频率限制：登录、验证码爆破"
+    },
+    "skills/hunt-business-logic": {
+      "name": "hunt-business-logic",
+      "description": "Hunting skill for business logic vulnerabilities. Built from 25 cited public bug bounty reports. Covers coupon-race-stacking (Instacart, Stripe, Reverb), negative-quantity-in-cart price tampering (Upserve, Eternal/Zomato), decimal/fraction price-field overflow (Shipt), client-side checkout amount…",
+      "zh": "排查业务逻辑漏洞"
+    },
+    "skills/hunt-cache-poison": {
+      "name": "hunt-cache-poison",
+      "description": "Hunting skill for cache poison vulnerabilities. Built from 8 cited public bug bounty reports including X-Forwarded-Host poisoning, X-HTTP-Method-Override / GCS cache, reflected→stored XSS via cache, classic Omer-Gil Web Cache Deception, Cloudflare Cache Deception Armor bypass, session-token cache…",
+      "zh": "排查缓存投毒漏洞"
+    },
+    "skills/hunt-captcha-bypass": {
+      "name": "hunt-captcha-bypass",
+      "description": "Hunt CAPTCHA Bypass — 6 distinct patterns: (1) CAPTCHA field simply omitted from the request (server-side validation absent), (2) CAPTCHA token replayed from a solved challenge (no single-use enforcement), (3) CAPTCHA response accepted on a different endpoint than it was solved on (no binding to…",
+      "zh": "排查验证码绕过的六种模式"
+    },
+    "skills/hunt-cicd": {
+      "name": "hunt-cicd",
+      "description": "Hunt CI/CD pipeline vulnerabilities — GitHub Actions workflow injection (pull_request_target Pwnrequest + ${{ }}-into-shell), self-hosted runner poisoning, OIDC trust-policy abuse, Jenkins script-console RCE and CVE-2024-23897 file read, GitLab CI runner-token registration, Terraform state file…",
+      "zh": "排查 CI/CD 流水线漏洞，如 GitHub Actions 注入"
+    },
+    "skills/hunt-clickjacking": {
+      "name": "hunt-clickjacking",
+      "description": "Hunt Clickjacking — missing X-Frame-Options / CSP frame-ancestors lets an attacker embed the target page in an invisible iframe and trick victims into clicking buttons they cannot see (UI redressing). Targets: login flows, money transfers, account settings, OAuth confirmation pages. Confirm by…",
+      "zh": "排查点击劫持：缺少防嵌入响应头"
+    },
+    "skills/hunt-cloud-misconfig": {
+      "name": "hunt-cloud-misconfig",
+      "description": "Hunt cloud / infrastructure misconfigurations. AWS: public S3 buckets (s3:GetObject anonymous), permissive bucket policies (PutObjectAcl public-write), exposed CloudFront origin, public Lambda function URL, public RDS snapshot, IAM credentials in JS bundles, AWS metadata accessible via SSRF. GCP:…",
+      "zh": "排查云和基础设施的配置错误"
+    },
+    "skills/hunt-cors": {
+      "name": "hunt-cors",
+      "description": "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gating bypass, postMessage origin checks. High only when an attacker-controlled origin can perform a CREDENTIALED…",
+      "zh": "排查 CORS 配置错误"
+    },
+    "skills/hunt-csrf": {
+      "name": "hunt-csrf",
+      "description": "Hunting skill for csrf vulnerabilities. Built from 18 cited public bug bounty reports including modern variants — SameSite=Lax sibling-subdomain bypass (Argo CD CVE-2024-22424), GraphQL mutations-via-GET (GitLab $3,370), framework-wide CSRF middleware disabled (Stripe Dashboard $5,000),…",
+      "zh": "排查 CSRF 漏洞，包括现代变种"
+    },
+    "skills/hunt-deserialization": {
+      "name": "hunt-deserialization",
+      "description": "Hunt Insecure Deserialization — Java gadget chains (ysoserial), PHP object injection (phpggc), Python pickle RCE, .NET BinaryFormatter, Ruby Marshal.load, JNDI/Log4Shell. RCE via deserialization is almost always Critical. Use when target runs Java, PHP serialization, Python pickle, .NET, or Ruby on…",
+      "zh": "排查不安全的反序列化"
+    },
+    "skills/hunt-dispatch": {
+      "name": "hunt-dispatch",
+      "description": "Skill-set loader for /hunt orchestrator. Fingerprints the target, picks the right platform attack skills, and loads the Red Team or WAPT skill set. Use when /hunt has just received a mode answer (redteam or wapt + blackbox|greybox) and needs to load the appropriate skills and print the taxonomy.…",
+      "zh": "识别目标指纹，为 /hunt 挑选并加载合适的 skill"
+    },
+    "skills/hunt-dom": {
+      "name": "hunt-dom",
+      "description": "Hunt client-side DOM vulnerabilities — DOM Clobbering (overwrite JS globals via HTML injection), PostMessage hijacking (missing origin check), Service Worker abuse (intercept requests from same-origin script), CSS Injection/Exfiltration (attribute selectors → token char-by-char via OOB),…",
+      "zh": "排查客户端 DOM 漏洞：DOM Clobbering 等"
+    },
+    "skills/hunt-exceptional-conditions": {
+      "name": "hunt-exceptional-conditions",
+      "description": "Hunt mishandling of exceptional conditions — feed an endpoint malformed/unexpected input (wrong type, broken JSON, oversized field, null byte) and make it fail OPEN or leak internals: a verbose stack-trace / framework error page that discloses ORM internals, server file paths, library versions, or…",
+      "zh": "用畸形输入排查对异常情况处理不当的问题"
+    },
+    "skills/hunt-file-upload": {
+      "name": "hunt-file-upload",
+      "description": "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (shell.php.jpg if server checks last ext only), magic bytes spoofing (PNG header on PHP), null byte (shell.php\\0.jpg), case (PHP, .Php,…",
+      "zh": "排查文件上传漏洞"
+    },
+    "skills/hunt-fintech-graphql": {
+      "name": "hunt-fintech-graphql",
+      "description": "Hunt fintech-specific GraphQL vulnerabilities: money-movement mutations (transfers, redemptions, withdrawals, card top-ups), ledger/balance/portfolio query IDOR, decimal-precision and rounding abuse, idempotency-key bypass enabling double-spend, KYC/PII field-level authorization gaps, and…",
+      "zh": "排查金融科技场景特有的 GraphQL 漏洞"
+    },
+    "skills/hunt-forgot-password": {
+      "name": "hunt-forgot-password",
+      "description": "Hunt Forgot Password / Account Recovery Authentication Flaws — 5 distinct patterns: (1) username enumeration via different responses for valid vs invalid email, (2) reset token exposed directly in the API response body, (3) reset token not invalidated after use (replay), (4) password reset link…",
+      "zh": "排查找回密码和账号恢复流程的认证缺陷"
+    },
+    "skills/hunt-graphql": {
+      "name": "hunt-graphql",
+      "description": "Hunting skill for graphql vulnerabilities. Built from 26 cited public bug bounty reports across IDOR via node() / GID, mutation IDOR including AI/LLM features, cross-tenant IDOR, SSRF via argument, batching-DoS, query-cost-bypass, SQLi via argument, broken-object-level-authz, auth-bypass via…",
+      "zh": "排查 GraphQL 漏洞"
+    },
+    "skills/hunt-grpc": {
+      "name": "hunt-grpc",
+      "description": "Hunt gRPC vulnerabilities — server reflection enabled (enumerate all services/methods), missing authentication / metadata-stripping on internal endpoints, plaintext gRPC over HTTP/2, internal endpoint disclosure, proto file leakage, gRPC-Web/grpc-gateway transcoding injection, and HTTP/2 Rapid…",
+      "zh": "排查 gRPC 漏洞：反射开启、缺少认证等"
+    },
+    "skills/hunt-host-header": {
+      "name": "hunt-host-header",
+      "description": "Hunt Host Header Injection — password reset poisoning → ATO, web cache poisoning via unkeyed Host/X-Forwarded-Host, routing-based SSRF (Host picks upstream → cloud metadata/internal services), path-override SSRF/ACL-bypass (X-Original-URL/X-Rewrite-URL), OAuth redirect_uri/issuer poisoning, and…",
+      "zh": "排查 Host 头注入"
+    },
+    "skills/hunt-html-injection": {
+      "name": "hunt-html-injection",
+      "description": "Hunt HTML Injection — user-supplied input is rendered as raw HTML in the response without sanitisation, allowing an attacker to inject arbitrary HTML tags (but not necessarily JavaScript). Lower severity than XSS but enables phishing, UI manipulation, and credential harvesting via injected forms.…",
+      "zh": "排查 HTML 注入"
+    },
+    "skills/hunt-http-smuggling": {
+      "name": "hunt-http-smuggling",
+      "description": "Hunt HTTP request smuggling (CL.TE, TE.CL, H2.CL, H2.TE). Cause: front-end proxy and back-end server disagree on where one request ends and the next begins (Content-Length vs Transfer-Encoding header parsing inconsistency). CL.TE: front-end uses CL, back uses TE → smuggle by sending TE: chunked but…",
+      "zh": "排查 HTTP 请求走私"
+    },
+    "skills/hunt-idor": {
+      "name": "hunt-idor",
+      "description": "Hunting skill for idor vulnerabilities. Built from 39 cited public bug bounty reports. Use when hunting idor on any target.",
+      "zh": "排查 IDOR 越权访问漏洞"
+    },
+    "skills/hunt-jwt-crypto": {
+      "name": "hunt-jwt-crypto",
+      "description": "Hunt JWT cryptographic failures — alg:none signature-stripping and RS256→HS256 key-confusion that let an attacker forge a token for any identity (e.g. an admin) without knowing a secret. Use when the app authenticates with a JSON Web Token (an `eyJ...` Bearer token in the Authorization header, a…",
+      "zh": "排查 JWT 的密码学缺陷"
+    },
+    "skills/hunt-k8s": {
+      "name": "hunt-k8s",
+      "description": "Hunt Kubernetes & Docker — API anonymous access, kubelet 10250 exec (SPDY/WebSocket, NOT plain POST) and the simpler /run primitive, etcd 2379 unauth, dashboard skip-login, RBAC misconfig, secret/SA-token abuse, docker.sock host escape, runc/container-escape (Leaky Vessels CVE-2024-21626),…",
+      "zh": "排查 Kubernetes 和 Docker 的暴露面"
+    },
+    "skills/hunt-laravel": {
+      "name": "hunt-laravel",
+      "description": "Hunt Laravel specific vulnerabilities — Debug mode leakage (APP_DEBUG=true exposes full stack trace + env vars), Laravel Telescope/Horizon dashboard unauthorized access, Ignition RCE (CVE-2021-3129), Signed URL manipulation, Queue Worker abuse, mass assignment via Eloquent, deserialization via…",
+      "zh": "排查 Laravel 特有的漏洞"
+    },
+    "skills/hunt-ldap": {
+      "name": "hunt-ldap",
+      "description": "Hunt LDAP Injection and XPath Injection — authentication bypass, blind char-by-char attribute exfiltration, AD user/group enumeration, XML-store XPath bypass. Covers the LDAP special-character set (* ( ) \\\\ NUL /), search-filter-context vs DN-injection, parenthesis-balancing, AND/OR filter logic,…",
+      "zh": "排查 LDAP 注入和 XPath 注入"
+    },
+    "skills/hunt-lfi": {
+      "name": "hunt-lfi",
+      "description": "Hunt Local File Inclusion (LFI), Remote File Inclusion (RFI), and Path Traversal — /etc/passwd read, log poisoning → RCE, PHP filter-chain RCE (no upload needed), php:// / data:// / zip:// / phar:// wrappers, RFI via allow_url_include, directory traversal read/write/delete. Covers OOB/blind LFI…",
+      "zh": "排查本地和远程文件包含、路径穿越"
+    },
+    "skills/hunt-llm-ai": {
+      "name": "hunt-llm-ai",
+      "description": "Hunt LLM/AI feature bugs — prompt injection, indirect injection, exfiltration via tool-use/markdown, ASCII smuggling, agentic AI security (OWASP Agentic Apps 2026, ASI01-ASI10). Patterns: direct injection ('ignore previous instructions'), indirect injection via documents/web pages/email the model…",
+      "zh": "排查 LLM 和 AI 功能的漏洞，如提示注入"
+    },
+    "skills/hunt-mfa-bypass": {
+      "name": "hunt-mfa-bypass",
+      "description": "Hunt MFA / 2FA bypass — 7 distinct patterns. (1) MFA not enforced on sensitive endpoints (password change, email change accept without MFA challenge), (2) MFA-step skip via direct navigation to post-login URL, (3) MFA-token replay (same code accepted twice), (4) brute-force the 6-digit OTP without…",
+      "zh": "排查多因素认证绕过的七种模式"
+    },
+    "skills/hunt-misc": {
+      "name": "hunt-misc",
+      "description": "Hunting skill for misc vulnerabilities. Built from public bug bounty reports. Use when hunting misc on any target.",
+      "zh": "排查其他杂项漏洞"
+    },
+    "skills/hunt-nextjs": {
+      "name": "hunt-nextjs",
+      "description": "Hunt Next.js specific vulnerabilities — Server Actions arbitrary function execution, Middleware auth bypass via static asset paths, ISR cache poisoning, Image Optimization SSRF (/_next/image), RSC payload leakage, getServerSideProps injection, source map exposure, debug endpoint leakage. Use when…",
+      "zh": "排查 Next.js 特有的漏洞"
+    },
+    "skills/hunt-nodejs": {
+      "name": "hunt-nodejs",
+      "description": "Hunt Node.js specific vulnerabilities — Prototype Pollution → RCE chains (lodash/merge/assign), Express trust proxy misconfiguration, child_process/eval injection, template engine SSTI (EJS/Pug/Handlebars), path traversal in file servers, require() injection, environment variable exfil via…",
+      "zh": "排查 Node.js 特有的漏洞"
+    },
+    "skills/hunt-nosqli": {
+      "name": "hunt-nosqli",
+      "description": "Hunt NoSQL Injection — MongoDB operator injection ($where, $regex, $gt, $ne), CouchDB, Redis command injection, auth bypass via NoSQLi, data dump. Use when target uses MongoDB/Mongoose, CouchDB, Redis, or shows NoSQL error messages.",
+      "zh": "排查 NoSQL 注入"
+    },
+    "skills/hunt-ntlm-info": {
+      "name": "hunt-ntlm-info",
+      "description": "Hunt NTLM/Negotiate information disclosure on internet-reachable IIS/SharePoint/Exchange. Anonymous NTLM Type-2 challenge capture leaks NetBIOS domain, internal DNS forest, computer name, AD timestamp via AV_PAIRS structure. Default Windows-installer hostnames (WIN-XXXXXXXXXXX pattern) signal lazy…",
+      "zh": "排查公网 IIS、SharePoint、Exchange 的 NTLM 信息泄露"
+    },
+    "skills/hunt-oauth": {
+      "name": "hunt-oauth",
+      "description": "Hunting skill for oauth vulnerabilities. Built from 22 cited public bug bounty reports. Use when hunting oauth on any target.",
+      "zh": "排查 OAuth 漏洞"
+    },
+    "skills/hunt-open-redirect": {
+      "name": "hunt-open-redirect",
+      "description": "Hunt Open Redirect — all types including low-impact, chained to OAuth token theft → ATO, phishing chains. URL parameter manipulation, JavaScript redirect, meta refresh, header injection. Use when hunting redirect bugs or building ATO chains.",
+      "zh": "排查开放重定向及其利用链"
+    },
+    "skills/hunt-race-condition": {
+      "name": "hunt-race-condition",
+      "description": "Hunting skill for race condition vulnerabilities. Built from 10 cited public bug bounty reports including modern HTTP/2 single-packet attack cases (James Kettle DEF CON 2023 \"Smashing the State Machine\"; RyotaK / Flatt Security 10,000-request first-sequence-sync expansion 2024). Covers coupon…",
+      "zh": "排查竞态条件漏洞"
+    },
+    "skills/hunt-rag-vector": {
+      "name": "hunt-rag-vector",
+      "description": "Hunt vector-store / embedding-layer weaknesses in RAG pipelines (OWASP LLM08 Vector and Embedding Weaknesses) — persistent corpus poisoning that survives across sessions and users (distinct from one-shot indirect prompt injection, which is owned by hunt-llm-ai), cross-tenant vector-database IDOR…",
+      "zh": "排查 RAG 流程里向量库和嵌入层的弱点"
+    },
+    "skills/hunt-rce": {
+      "name": "hunt-rce",
+      "description": "Hunting skill for rce vulnerabilities. Built from 87 cited public bug bounty reports. Use when hunting rce on any target.",
+      "zh": "排查远程代码执行漏洞"
+    },
+    "skills/hunt-saml": {
+      "name": "hunt-saml",
+      "description": "Hunt SAML / SSO attacks. Patterns: XML Signature Wrapping (XSW) — modify Assertion while keeping Signature valid by relocating signed element, comment injection in NameID (admin@target.com<!--evil-->@attacker.com → some parsers see admin@target.com), signature stripping (remove Signature element…",
+      "zh": "排查 SAML 和单点登录攻击"
+    },
+    "skills/hunt-session": {
+      "name": "hunt-session",
+      "description": "Hunt Session Management vulnerabilities — session fixation (no regeneration on login), insufficient invalidation on logout / password-change / email-change, predictable or low-entropy session IDs, JWT-as-session with no exp/revocation, refresh-token rotation/reuse-detection gaps, OAuth/SSO session…",
+      "zh": "排查会话管理漏洞"
+    },
+    "skills/hunt-shadow-api": {
+      "name": "hunt-shadow-api",
+      "description": "Hunt shadow / zombie / undocumented API surface (OWASP API9 Improper Inventory Management) — enumerate the full API version history (v1/v2/beta/legacy paths, header- and subdomain-based versioning), pull and diff every reachable OpenAPI/Swagger spec (including ones only findable via the Wayback…",
+      "zh": "排查影子、僵尸和未公开的 API"
+    },
+    "skills/hunt-sharepoint": {
+      "name": "hunt-sharepoint",
+      "description": "Hunt Microsoft SharePoint Server (2013/2016/2019/Subscription Edition) on-prem farms — anonymous endpoint enumeration, version disclosure, legacy SOAP login bypass (Authentication.asmx), ToolShell precondition chain (CVE-2025-53770), SafeControl reflection enumeration via Picker.aspx, NTLM Type-2…",
+      "zh": "排查本地部署的 Microsoft SharePoint Server"
+    },
+    "skills/hunt-source-leak": {
+      "name": "hunt-source-leak",
+      "description": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route…",
+      "zh": "排查源码和构建产物泄露"
+    },
+    "skills/hunt-spa-api": {
+      "name": "hunt-spa-api",
+      "description": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web plays in modern recon — SPAs ship their entire backend route map to the browser, and the API behind them is frequently…",
+      "zh": "从单页应用的 JS 包里找出隐藏的后端 API 并测试"
+    },
+    "skills/hunt-springboot": {
+      "name": "hunt-springboot",
+      "description": "Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection → RCE, H2 console RCE, Jolokia JMX exposure, Spring4Shell (CVE-2022-22965), Spring Cloud Function SPEL (CVE-2022-22963), heap dump credential…",
+      "zh": "排查 Spring Boot 特有的漏洞"
+    },
+    "skills/hunt-sqli": {
+      "name": "hunt-sqli",
+      "description": "Hunting skill for sqli vulnerabilities. Built from 29 cited public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911 MongoDB $regex, Mongoose ORM CVE-2024-53900 $where bypass), modern ORM raw-fragment SQLi (Django CVE-2024-42005, Sequelize GHSA-wrh9-cjv3-2hpw),…",
+      "zh": "排查 SQL 注入"
+    }
+  }
+}

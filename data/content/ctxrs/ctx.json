@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "plugins/ctx/skills/ctx": {
+      "name": "ctx",
+      "description": "Use ctx as working memory for prior agent work. Before starting or continuing work in an unfamiliar area, resuming earlier work, or revisiting an investigation, search prior sessions to ground yourself in earlier context. Use ctx blame to trace a line, file, commit, or PR to the agent session that…"
+    },
+    "skills/ctx": {
+      "name": "ctx",
+      "description": "Use ctx as working memory for prior agent work. Before starting or continuing work in an unfamiliar area, resuming earlier work, or revisiting an investigation, search prior sessions to ground yourself in earlier context. Use ctx blame to trace a line, file, commit, or PR to the agent session that…"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "skills": {
+    ".agents/skills/rea-analysis-optimization": {
+      "name": "rea-analysis-optimization",
+      "description": "Optimize REA providers and shared analysis workflows for agent context, latency, CPU, and memory while preserving correctness and Evidence. Use for analysis bottlenecks and cache or query design; CI/test-suite optimization belongs to rea-ci-tests-audit.",
+      "zh": "优化 REA 分析流程的上下文、延迟、CPU 和内存占用"
+    },
+    ".agents/skills/rea-artifact-format": {
+      "name": "rea-artifact-format",
+      "description": "Add or change a file format that inspect_artifact recognizes and extract_artifact extracts, such as a firmware image, ROM or compiled program container; not for provider-backed native analysis.",
+      "zh": "为 REA 新增或修改可识别、可提取的文件格式"
+    },
+    ".agents/skills/rea-bug-fix": {
+      "name": "rea-bug-fix",
+      "description": "Fix a reproduced REA defect at its owning boundary; use when a tool, contract, recovery, lifecycle, or result is wrong, not for new features or suite-wide CI audits.",
+      "zh": "在责任边界处修复已复现的 REA 缺陷"
+    },
+    ".agents/skills/rea-changelog-update": {
+      "name": "rea-changelog-update",
+      "description": "Prepare or rewrite REA release changelogs and GitHub release notes from pinned Git history, with verified contributor thanks and Release Please synchronization.",
+      "zh": "根据 Git 历史撰写 REA 的更新日志和发布说明"
+    },
+    ".agents/skills/rea-ci-tests-audit": {
+      "name": "rea-ci-tests-audit",
+      "description": "Audit REA CI and test suites for correctness, fixture drift, false passes, and measured performance; use for suite or workflow investigations and efficiency changes, rather than ordinary feature testing or a single test failure.",
+      "zh": "审计 REA 的 CI 和测试：正确性、假通过和性能"
+    },
+    ".agents/skills/rea-tool-design": {
+      "name": "rea-tool-design",
+      "description": "Audit, investigate, design, or change REA investigation tools, CLI/MCP contracts, provider capabilities, and Evidence semantics.",
+      "zh": "审计、设计或修改 REA 的调查工具和接口约定"
+    },
+    ".agents/skills/reverse-engineer-anything": {
+      "name": "reverse-engineer-anything",
+      "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested…",
+      "zh": "用 REA 逆向原生、托管、Electron、固件和浏览器目标"
+    },
+    ".cursor-plugin/skills/reverse-engineer-anything": {
+      "name": "reverse-engineer-anything",
+      "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested…",
+      "zh": "用 REA 逆向原生、托管、Electron、固件和浏览器目标"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "skills": {
+    "skills/thinking-bounded-rationality": {
+      "name": "thinking-bounded-rationality",
+      "description": "Use when search or investigation could run forever. Set an explicit good-enough threshold first, then stop at the first option that clears it."
+    },
+    "skills/thinking-circle-of-competence": {
+      "name": "thinking-circle-of-competence",
+      "description": "Use when a specific claim may lack grounding. Check evidence boundary, size wrongness cost, then answer, fetch, or abstain — never confabulate."
+    },
+    "skills/thinking-cynefin": {
+      "name": "thinking-cynefin",
+      "description": "When the right response mode is unclear, classify the cause-effect domain first; decompose disorder."
+    },
+    "skills/thinking-effectuation": {
+      "name": "thinking-effectuation",
+      "description": "Under genuine uncertainty with no reliable forecast, inventory means, cap downside at affordable loss, act for commitments, and let goals emerge from controllable moves."
+    },
+    "skills/thinking-first-principles": {
+      "name": "thinking-first-principles",
+      "description": "When a constraint is treated as fixed, separate physics from convention, keep only independently supported primitives, and rebuild the simplest solution that satisfies real constraints."
+    },
+    "skills/thinking-five-whys-plus": {
+      "name": "thinking-five-whys-plus",
+      "description": "When a fault is localized and the proximate cause is known but the systemic root is not, chain evidence-linked whys with a counterfactual stop and a countermeasure."
+    },
+    "skills/thinking-jobs-to-be-done": {
+      "name": "thinking-jobs-to-be-done",
+      "description": "Deciding what to build or why adoption fails. Recover the progress users hire a solution for under a circumstance, then rank by outcome and competing workarounds."
+    },
+    "skills/thinking-kepner-tregoe": {
+      "name": "thinking-kepner-tregoe",
+      "description": "Use when a selective defect needs IS/IS-NOT difference analysis or a consequential option choice needs must/want weighting and adverse-consequence comparison."
+    },
+    "skills/thinking-lindy-effect": {
+      "name": "thinking-lindy-effect",
+      "description": "Use when longevity of a non-perishable option matters. Treat survival duration as a remaining-life prior, then check domain drift before favoring the proven."
+    },
+    "skills/thinking-map-territory": {
+      "name": "thinking-map-territory",
+      "description": "When a claim, doc, test, metric, or assumption conflicts with observed behavior, stop theorizing from the map and verify the live code or data; let territory overrule."
+    },
+    "skills/thinking-margin-of-safety": {
+      "name": "thinking-margin-of-safety",
+      "description": "When provisioning, setting a limit, or committing an estimate under uncertainty, size a buffer to residual error and the cost of breach—not to the optimistic edge."
+    },
+    "skills/thinking-model-combination": {
+      "name": "thinking-model-combination",
+      "description": "When one mental model leaves a material blind spot on a multi-domain or high-stakes problem, sequence complementary models with named roles and a conflict rule."
+    },
+    "skills/thinking-model-router": {
+      "name": "thinking-model-router",
+      "description": "When unsure which thinking skill fits, map domain and problem type, then return NONE or one primary skill by default (at most three complementary)."
+    },
+    "skills/thinking-ooda": {
+      "name": "thinking-ooda",
+      "description": "Use under time pressure when the situation is still changing and you must act before certainty — cycle Observe→Orient→Decide→Act on ~70% confidence, then re-observe."
+    },
+    "skills/thinking-opportunity-cost": {
+      "name": "thinking-opportunity-cost",
+      "description": "Before committing scarce time, people, or money, name the best forgone use of those resources and the value delta of the chosen path versus that alternative."
+    },
+    "skills/thinking-pre-mortem": {
+      "name": "thinking-pre-mortem",
+      "description": "Before committing to a plan or launch, assume it already failed and reason backward through concrete causes — convert failure paths into mitigations, gates, and stop checks."
+    },
+    "skills/thinking-probabilistic": {
+      "name": "thinking-probabilistic",
+      "description": "Use when forecasting, estimating, or sizing risk — anchor on base rates, give ranges, update prior→likelihood→posterior on evidence, and factor unmeasured quantities into order-of-magnitude bounds."
+    },
+    "skills/thinking-red-team": {
+      "name": "thinking-red-team",
+      "description": "For authorized security review of code, auth, or APIs you control, model the attacker, map the attack surface, and report only findings with a reproducible exploit path and verified mitigation."
+    },
+    "skills/thinking-reversibility": {
+      "name": "thinking-reversibility",
+      "description": "Before heavy deliberation, classify the decision as cheap or costly to undo; decide two-way doors fast and stage one-way doors to preserve options."
+    },
+    "skills/thinking-scientific-method": {
+      "name": "thinking-scientific-method",
+      "description": "When a symptom has several plausible causes, rank falsifiable hypotheses and run the cheapest discriminating observation first; prefer least-assumptive survivors only after evidence fit."
+    },
+    "skills/thinking-second-order": {
+      "name": "thinking-second-order",
+      "description": "When a change has effects past the immediate fix—incentives, scale, feedback—trace consequence chains with timing and probability before committing."
+    },
+    "skills/thinking-socratic": {
+      "name": "thinking-socratic",
+      "description": "When a request is vague, assumption-laden, or \"obvious,\" ask the few load-bearing questions that expose hidden requirements before building or committing."
+    },
+    "skills/thinking-steel-manning": {
+      "name": "thinking-steel-manning",
+      "description": "Before rejecting a proposal or reflexively agreeing, build the strongest faithful opposing case, state agreement conditions, then update or reaffirm."
+    },
+    "skills/thinking-systems": {
+      "name": "thinking-systems",
+      "description": "When behavior is emergent across components—fixes elsewhere break, loops/delays dominate—map boundary, stocks/flows, feedback, archetypes, then rank leverage."
+    },
+    "skills/thinking-theory-of-constraints": {
+      "name": "thinking-theory-of-constraints",
+      "description": "When throughput or latency is pipeline-limited, identify the single binding constraint and exploit, subordinate, elevate, then recheck—ignore non-constraints."
+    },
+    "skills/thinking-thought-experiment": {
+      "name": "thinking-thought-experiment",
+      "description": "When a real test is too rare, large, or irreversible, run a controlled counterfactual: isolate one variable, fix conditions, trace the mechanistic chain, and bound what the result implies."
+    },
+    "skills/thinking-triz": {
+      "name": "thinking-triz",
+      "description": "When two design requirements seem mutually exclusive, name the contradiction, separate conflicting states, then invent a concrete no-compromise resolution."
+    },
+    "skills/thinking-via-negativa": {
+      "name": "thinking-via-negativa",
+      "description": "Use when the reflex is to add a feature, layer, or process. Prefer removing harmful or nonessential elements first, with an irreversibility guard before deletion."
+    }
+  }
+}

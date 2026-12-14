@@ -1,0 +1,88 @@
+{
+  "skills": {
+    "skills/code/agent-cli": {
+      "name": "agent-cli",
+      "description": "Optional command line and MCP server for a macOS app, so Claude Code, Codex, and scripts can drive it (list, add, change, search, act) through the running app. Use when the user wants agents to work with their app or its data, asks for a CLI, an MCP server, or automation for the app, or says…"
+    },
+    "skills/code/improve-architecture": {
+      "name": "improve-architecture",
+      "description": "Architecture check-in for a growing macOS Swift codebase. Finds hot spots, proposes deeper modules, and refactors one step per commit with behavior proven unchanged. Use at the end of a milestone, before a big feature, when a file passes 600 lines, when one feature touches many files, when bugs…"
+    },
+    "skills/code/os-integrations": {
+      "name": "os-integrations",
+      "description": "Deep macOS integrations for a native app, such as global hotkeys, menu bar items, floating panels, window control with Accessibility, screen capture and recording, clipboard, Shortcuts and Spotlight, URL schemes, login items, a CLI, and the permissions each one needs. Use when an app must reach…"
+    },
+    "skills/code/performance": {
+      "name": "performance",
+      "description": "Make a macOS app fast by measuring hangs, stutter, CPU, memory, and energy, then moving work off the main thread and onto the GPU. Use when the app freezes, a shortcut feels slow, dragging stutters, the fan spins, memory grows, or the user asks to optimize or profile."
+    },
+    "skills/code/swift-swiftui": {
+      "name": "swift-swiftui",
+      "description": "Swift 6 and SwiftUI code rules for macOS apps, including concurrency, state, SwiftData, AppKit bridges, and fixes for common compiler errors. Use when writing, reviewing, or debugging Swift code in a Mac app, or on concurrency, Sendable, or \"not in scope\" errors."
+    },
+    "skills/design/app-icon": {
+      "name": "app-icon",
+      "description": "Liquid Glass macOS app icon made as an Icon Composer file (Icon/AppIcon.icon, JSON plus SVG layers), compiled with actool, and reviewed in every look with ictool. Use when the user wants an app icon, a better icon, or a Dock icon."
+    },
+    "skills/design/design-from-app": {
+      "name": "design-from-app",
+      "description": "Rebuild the look of an app the user likes as a native SwiftUI design kit, by measuring its screenshots (sizes, spacing, type, colors, icons), building its parts, and comparing pixel by pixel until they match. Use when the user names an app whose look they want, shares screenshots of one, or says…"
+    },
+    "skills/design/design-kit": {
+      "name": "design-kit",
+      "description": "Custom design system for a macOS SwiftUI app with its own parts, not Apple's, covering three token layers, type, an icon set, every part in every state, custom window chrome, a parts gallery, and checks. Use when the user wants the app to have its own look and feel, a brand, or custom buttons,…"
+    },
+    "skills/design/design-system": {
+      "name": "design-system",
+      "description": "Accent color and design system for a macOS app, from the app's accent and the accent picker in Settings to Swift tokens in code plus a design/DESIGN-SYSTEM.md that says which token to use when. Use when the user wants a brand or accent color, wants people to pick a color, when an app has more than…"
+    },
+    "skills/design/layout-grid": {
+      "name": "layout-grid",
+      "description": "Grid and alignment rules for a macOS SwiftUI app, with three checks that catch misalignment (a lint for off-grid numbers, a layout probe that measures real frames in snapshot mode, and a grid overlay). Use when building or reviewing a custom page, card, row, form, or sheet, after every build that…"
+    },
+    "skills/design/mac-design": {
+      "name": "mac-design",
+      "description": "Design rules that make a SwiftUI app look and feel like a native Mac app on macOS 26 and later, from Apple's eight design principles to Liquid Glass, layout, toolbars, menus, search, keyboard, type, color, and dark mode. Use when building or reviewing any window, sidebar, toolbar, menu, panel, or…"
+    },
+    "skills/design/ux-design": {
+      "name": "ux-design",
+      "description": "UX pass for one feature of a macOS app, covering names, flow, where it opens (inline, popover, sheet, window, alert), states, words, hover help, accessibility, and AI features. Use before coding a story that adds a screen, an action, or text, when user-stories or improve-loop call it, or when the…"
+    },
+    "skills/plan/clone": {
+      "name": "clone",
+      "description": "Walk through any existing app (native Mac app with computer use, web app with a browser), screenshot every screen, menu, and dialog, write a screen index, and turn it into user stories. Use when the user wants to clone, rebuild, replace, or copy the design of an app, or says \"screenshot every…"
+    },
+    "skills/plan/research": {
+      "name": "research",
+      "description": "Online research for a macOS app before building it, run as parallel researcher subagents, saved to docs/research/. Use when the user asks what to build, which features matter, how the best apps in a category work, how a macOS API or integration works, or wants a feature comparison."
+    },
+    "skills/plan/user-stories": {
+      "name": "user-stories",
+      "description": "Prioritized backlog of user stories with checkable acceptance criteria (docs/STORIES.md) for a macOS app, built from a brief, research, or screen index. Use after app-brief or clone, or when the user asks for user stories, a backlog, a feature list, or \"what do we build first\"."
+    },
+    "skills/ship/build-and-verify": {
+      "name": "build-and-verify",
+      "description": "Build a SwiftUI macOS app from the command line, install it, and check light and dark window snapshots of every page before calling a change done. Use after any UI code change, when a build fails, or when the user asks to run, screenshot, or check the app."
+    },
+    "skills/ship/improve-loop": {
+      "name": "improve-loop",
+      "description": "Autonomous loop that works through docs/STORIES.md one story at a time for a macOS app, building, snapshotting, comparing against reference screenshots, fixing, and committing, until a milestone is done. Use when the user says \"keep going\", \"work through the backlog\", \"make it match the reference\",…"
+    },
+    "skills/ship/test-mac-app": {
+      "name": "test-mac-app",
+      "description": "Test a macOS app at three levels, from Swift Testing unit tests and an in-app self-test to a debug bridge that lets an agent drive the running app and read its state, plus computer use for real clicks. Use when adding logic, fixing a bug, before a release, or when the user asks for tests,…"
+    },
+    "skills/start/app-brief": {
+      "name": "app-brief",
+      "description": "One-page brief (docs/BRIEF.md) for a new macOS app, written before any code. Use when the user has an app idea, wants to replace an app they pay for, or the research and clone skills are done."
+    },
+    "skills/start/bama": {
+      "name": "bama",
+      "description": "Build any Mac app. Start here to pick the next skill for a native macOS app."
+    },
+    "skills/start/new-mac-app": {
+      "name": "new-mac-app",
+      "description": "Create a native macOS SwiftUI app from a working template (Swift package, SwiftData, build script, icon script, snapshot mode, git), with no Xcode GUI. Use when the user wants to start a new Mac app or scaffold a macOS project."
+    }
+  }
+}

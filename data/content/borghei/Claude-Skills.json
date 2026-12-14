@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "business-growth/channel-economics": {
+      "name": "channel-economics",
+      "description": "Channel economics: model the net contribution of a deal per channel, check a partner tier ladder, and find over- or under-invested channels from revenue and cost data. Use when comparing direct vs reseller vs marketplace margin, designing partner tiers and rebates, rebalancing the channel mix, or…"
+    },
+    "business-growth/churn-prevention": {
+      "name": "churn-prevention",
+      "description": "SaaS churn reduction: cancel flow design, dynamic save offers, exit survey analysis, dunning sequences, payment recovery, win-back campaigns and churn impact modeling. Use when monthly churn is rising, when you have exit survey or failed-payment data to analyze, or when sizing the revenue value of…"
+    },
+    "business-growth/commercial-policy": {
+      "name": "commercial-policy",
+      "description": "Writes and audits commercial policy: the rules for what discounts, payment terms, liability caps and special terms sales can offer without approval. Use when drafting a policy charter from an org spec, auditing a deals CSV against a policy YAML, or finding which terms deviate most from standard."
+    },
+    "business-growth/competitive-teardown": {
+      "name": "competitive-teardown",
+      "description": "Systematic competitor analysis: 12-dimension evidence-backed scoring, feature comparison matrices, sales battle cards, SWOT, pricing deconstruction and UX audits. Use when you must compare your product against named competitors, check that a competitor scorecard is evidenced, or produce a battle…"
+    },
+    "business-growth/competitor-alternatives": {
+      "name": "competitor-alternatives",
+      "description": "Plan, write and check competitor comparison and alternative pages for SEO and sales enablement; includes a page planner, a profile freshness tracker and a page checker. Use when building alternative or vs pages, deciding which competitor pages to write first, auditing a draft comparison page, or…"
+    },
+    "business-growth/contract-and-proposal-writer": {
+      "name": "contract-and-proposal-writer",
+      "description": "Draft contracts, proposals, SOWs, NDAs and MSAs with jurisdiction-aware clauses (US, EU, UK, DACH), and check them with scripts: missing or unfilled clauses, risky changes between two versions, and a proposal price against a budget. Use when starting a client engagement, writing a proposal,…"
+    },
+    "business-growth/customer-success-manager": {
+      "name": "customer-success-manager",
+      "description": "Scores customer health, flags churn warning signals and ranks expansion opportunities from a JSON export of your accounts, quoting each input value with a concrete fix. Use when preparing a QBR or renewal review, triaging a customer portfolio for risk, or finding upsell and cross-sell targets."
+    },
+    "business-growth/deal-desk": {
+      "name": "deal-desk",
+      "description": "Deal desk: reviews, approves, and structures non-standard sales deals. Use when you need the required approvers for a specific deal, a deal-review packet built from a deal YAML, a velocity audit of a CRM export (time-to-decision, SLA breaches, bottleneck approvers), or when standing up a deal desk…"
+    },
+    "business-growth/form-cro": {
+      "name": "form-cro",
+      "description": "Audits a form config for conversion friction (required-field count, high-friction and enrichable fields, generic CTA, mobile, trust, validation), estimates the abandonment cost of each field, and sizes an A/B test. Use when optimizing a lead capture, contact, demo request, application or checkout…"
+    },
+    "business-growth/free-tool-strategy": {
+      "name": "free-tool-strategy",
+      "description": "Evaluates and plans free marketing tools (calculators, generators, checkers, graders): scores and ranks tool ideas, models ROI and break-even from your own numbers, and generates a dated launch checklist. Use when deciding which free tool to build, whether it will pay back, or how to launch it."
+    },
+    "business-growth/offer-design": {
+      "name": "offer-design",
+      "description": "Build an offer from the buyer's obstacles: component stack, value drivers, an affordable guarantee and honest urgency, scored before launch. Use when buyers say no, packaging bonuses, choosing a guarantee, or naming an offer."
+    },
+    "business-growth/onboarding-cro": {
+      "name": "onboarding-cro",
+      "description": "Post-signup onboarding optimization: audit an activation funnel for its biggest drop-off, estimate time-to-value, audit a checklist design, plus flow design, empty states and stalled-user recovery. Use when users sign up but do not activate, when you have funnel step counts, onboarding step timings…"
+    },
+    "business-growth/page-cro": {
+      "name": "page-cro",
+      "description": "Landing page and marketing page conversion rate optimization covering value proposition clarity, headline effectiveness, CTA hierarchy, visual flow, social proof placement, objection handling, and structured A/B testing. Use when auditing a landing page, homepage or pricing page, checking headline…"
+    },
+    "business-growth/partnerships-architect": {
+      "name": "partnerships-architect",
+      "description": "Design strategic partnerships (technology, channel, co-marketing) and the programs that scale them. Use when evaluating a partner from a filled-in spec (scores 6 dimensions, lists term-sheet conditions), modeling 3-year partnership ROI from your revenue and cost estimates, or designing a partner…"
+    },
+    "business-growth/paywall-upgrade-cro": {
+      "name": "paywall-upgrade-cro",
+      "description": "Audits in-app paywall and upgrade screens: checks trigger rules (cooldowns, frequency caps, value-first timing), paywall copy (headline, CTA, decline text, dark patterns) and upgrade-funnel drop-off from JSON files. Use when designing or reviewing a paywall, feature gate, usage-limit or…"
+    },
+    "business-growth/popup-cro": {
+      "name": "popup-cro",
+      "description": "Popup and modal optimization for conversion: format, trigger, frequency, targeting, consent compliance, A/B significance and ROI. Use when auditing an existing popup inventory (JSON), deciding whether a popup A/B test is ready to ship, estimating popup program ROI, or designing a new popup for lead…"
+    },
+    "business-growth/pricing-strategy": {
+      "name": "pricing-strategy",
+      "description": "SaaS pricing design and optimization: value metric, tier architecture, price point research, price increases, competitive pricing. Includes three tools that check a pricing model, compute a Van Westendorp range from survey data, and model a price increase against break-even retention. Use when…"
+    },
+    "business-growth/referral-program": {
+      "name": "referral-program",
+      "description": "Referral and affiliate program design: referral loop, incentive sizing, trigger moments, K-factor modeling, affiliate commission tiers, plus three scripts that check your own funnel, reward economics and commission tiers. Use when designing, launching or diagnosing a referral or affiliate program,…"
+    },
+    "business-growth/revenue-operations": {
+      "name": "revenue-operations",
+      "description": "Checks a sales pipeline export, forecast-vs-actual history and SaaS financials against coverage, aging, concentration, MAPE/bias and GTM-efficiency rules, and returns findings with the number to change. Use when reviewing pipeline health before a forecast call, measuring forecast accuracy, or…"
+    },
+    "business-growth/sales-engineer": {
+      "name": "sales-engineer",
+      "description": "Scores RFP/RFI requirement coverage with a bid/no-bid call, builds a competitive feature matrix with battlecard, and plans proof-of-concept engagements from a JSON brief. Use when a pre-sales engineer must answer an RFP, prepare for a competitive deal, or scope a POC with measurable success…"
+    },
+    "business-growth/signup-flow-cro": {
+      "name": "signup-flow-cro",
+      "description": "Audit and improve signup and registration flows: SSO strategy, field reduction, multi-step design, credit-card-required decision, post-submit and mobile patterns. Use when a signup or trial form converts poorly, when deciding which fields to cut, or when deciding whether a trial should ask for a…"
+    },
+    "business-operations/capacity-planner": {
+      "name": "capacity-planner",
+      "description": "Turns a team roster JSON into effective delivery hours, finds the cut line where a prioritised roadmap stops fitting, and compares hire/contract/defer scenarios over several quarters. Use when planning a quarter, sizing a hiring ask, or testing whether a roadmap fits; needs roster, estimate or…"
+    },
+    "business-operations/internal-comms": {
+      "name": "internal-comms",
+      "description": "Audits an internal announcement draft for the five required elements, jargon and reading level; sequences a change by audience and blast radius; ranks channels for a message profile. Use when announcing a reorg, policy or product change, before sending an all-hands or exec update, or when deciding…"
+    },
+    "business-operations/knowledge-ops": {
+      "name": "knowledge-ops",
+      "description": "Audit and repair an internal knowledge base — staleness, ownership gaps, orphans, duplication, and findability. Use when the wiki is untrusted, docs are out of date, nobody owns pages, or search returns the wrong answer."
+    },
+    "business-operations/process-mapper": {
+      "name": "process-mapper",
+      "description": "Map, measure and improve business processes — SIPOC and swimlane capture, cycle-time and bottleneck analysis, handoff diagnosis, and a payback-ranked improvement backlog. Use when a process is slow, error-prone, or crosses too many teams, when you have step timings in a JSON file, or before…"
+    },
+    "business-operations/procurement-optimizer": {
+      "name": "procurement-optimizer",
+      "description": "Cut software spend through seat-utilisation analysis, redundant-tool detection and renewal-timing leverage, from a JSON spend inventory. Use when auditing SaaS spend, preparing a renewal negotiation, sizing how much of a savings target is actually available this cycle, or hunting a budget-reduction…"
+    },
+    "business-operations/vendor-management": {
+      "name": "vendor-management",
+      "description": "Vendor lifecycle: weighted selection scorecards, risk tiering, renewal and notice-deadline tracking, spend concentration, and SLA credits, run on your own JSON. Use when selecting a vendor, finding notice deadlines before a renewal, reviewing a vendor portfolio, or claiming SLA credits."
+    },
+    "c-level-advisor/board-deck-builder": {
+      "name": "board-deck-builder",
+      "description": "Assembles board and investor update decks by pulling perspectives from all C-suite roles, and checks a deck's structure, metrics and prep timeline with three scripts. Use when preparing board meetings, investor updates, quarterly business reviews or fundraising narratives, or when reviewing a deck,…"
+    },
+    "c-level-advisor/board-meeting": {
+      "name": "board-meeting",
+      "description": "Multi-agent board meeting protocol running a structured 6-phase deliberation with isolated C-suite contributions to prevent groupthink. Includes scripts to score decision complexity, validate a meeting's roster, phases and contributions, and audit a decision log. Use when making major strategic or…"
+    },
+    "c-level-advisor/ceo-advisor": {
+      "name": "ceo-advisor",
+      "description": "Executive leadership guidance for strategic decisions, org development, and stakeholder management. Use when planning strategy, preparing board presentations, managing investors, or making executive decisions."
+    },
+    "c-level-advisor/cfo-advisor": {
+      "name": "cfo-advisor",
+      "description": "Financial leadership advisor with three calculators: SaaS health scorecard, burn and runway analysis, multi-scenario projections. Use when building a financial model, preparing for fundraising or a board pack, calculating unit economics, or checking cash runway from real figures."
+    },
+    "c-level-advisor/change-management": {
+      "name": "change-management",
+      "description": "Framework and three offline tools for rolling out organizational changes using ADKAR adapted for startups: readiness scoring, adoption-vs-compliance tracking and a dated communication plan. Use when announcing a reorg, switching tools, pivoting strategy, killing a product, or managing change…"
+    },
+    "c-level-advisor/chief-ai-officer-advisor": {
+      "name": "chief-ai-officer-advisor",
+      "description": "AI leadership advisor on AI strategy, governance, risk, investment, and org design, with three scripts that read your JSON (maturity score, budget allocation, seeded risk register). Use when defining an AI strategy, building an AI governance program, scoring AI maturity from a state file,…"
+    },
+    "c-level-advisor/chief-customer-officer-advisor": {
+      "name": "chief-customer-officer-advisor",
+      "description": "Scores CX maturity, ranks at-risk accounts with matched save actions, and assesses a voice-of-customer program from JSON you supply, with a 12-month rollout. Use when defining a CX strategy, scoring CX maturity, planning churn interventions for a portfolio, or designing a VoC program."
+    },
+    "c-level-advisor/chief-data-officer-advisor": {
+      "name": "chief-data-officer-advisor",
+      "description": "Data leadership advisor on data strategy, governance, quality, and platform decisions. Use when defining a data strategy, scoring data maturity from a self-reported JSON, auditing a governance program against 29 controls, ranking data platform options on your own 1-5 scores, or designing the data…"
+    },
+    "c-level-advisor/chief-of-staff": {
+      "name": "chief-of-staff",
+      "description": "C-suite orchestration that routes founder questions to the right advisor role(s), merges their answers into one decision frame and checks which roles are active. Use when coordinating executive decisions, routing a strategic question, synthesizing conflicting advisor views, or auditing advisor…"
+    },
+    "c-level-advisor/chro-advisor": {
+      "name": "chro-advisor",
+      "description": "People leadership for scaling companies: hiring, compensation, org structure, performance, and retention. Runs three offline tools on your JSON: retention risk scoring, comp band analysis, headcount cost planning. Use when building hiring plans, checking pay against bands, finding flight risks,…"
+    },
+    "c-level-advisor/ciso-advisor": {
+      "name": "ciso-advisor",
+      "description": "Security leadership for growth-stage companies. Use when building security programs, selecting compliance frameworks (SOC 2, ISO 27001, HIPAA, GDPR), managing incidents, or assessing vendor risk. Use when you have control maturities, a risk list or compliance control counts and need a scored…"
+    },
+    "c-level-advisor/cmo-advisor": {
+      "name": "cmo-advisor",
+      "description": "Fractional-CMO advisor with three offline tools: per-channel ROI/CAC/MER from your channel data, budget reallocation across channels, and brand-health checks on survey data. Use when you have channel spend and results to audit, need to move budget between channels, want to check brand metrics, or…"
+    },
+    "c-level-advisor/company-os": {
+      "name": "company-os",
+      "description": "Meta-framework for how a company runs -- the connective tissue between C-suite roles (EOS, Scaling Up, OKR-native). Use when setting up company operations, selecting a management framework, designing meeting rhythms, or implementing OKRs. Also audits your weekly scorecard, 90-day rocks and meeting…"
+    },
+    "c-level-advisor/competitive-intel": {
+      "name": "competitive-intel",
+      "description": "Systematic competitor tracking that feeds positioning, battlecards, and roadmap decisions, with three offline scripts that read your JSON: landscape tiers and gaps, snapshot-to-snapshot movement alerts, and SWOT ranking. Use when analyzing competitors, building battlecards, tracking market moves,…"
+    },
+    "c-level-advisor/coo-advisor": {
+      "name": "coo-advisor",
+      "description": "Operations leadership advisor with three checkers: KPIs against your targets, process bottlenecks and automation candidates, and quarterly headcount capacity. Use when designing operational processes, checking operational KPIs, planning headcount capacity, finding bottlenecks, or scaling…"
+    },
+    "c-level-advisor/cpo-advisor": {
+      "name": "cpo-advisor",
+      "description": "Strategic product leadership for scaling companies: product vision, portfolio strategy, and PMF measurement. Use when setting product vision, managing a product portfolio (BCG map, invest/maintain/harvest/kill), checking PMF from retention and Sean Ellis data, ranking a backlog with RICE/ICE, or…"
+    },
+    "c-level-advisor/cro-advisor": {
+      "name": "cro-advisor",
+      "description": "Revenue leadership for B2B SaaS: forecasting, sales model design, pricing, and net revenue retention, plus three scripts that check an ARR waterfall, a pipeline export and sales-efficiency numbers. Use when you have revenue, pipeline or sales data to diagnose (NRR, coverage, Magic Number, CAC…"
+    },
+    "c-level-advisor/cs-onboard": {
+      "name": "cs-onboard",
+      "description": "Structured C-suite onboarding via a founder interview that captures company context into a persistent file used by all advisory skills. Use when setting up advisory context, refreshing stale context, or onboarding a new executive."
+    },
+    "c-level-advisor/cto-advisor": {
+      "name": "cto-advisor",
+      "description": "Technical leadership guidance for engineering teams, architecture decisions, and technology strategy. Use when assessing technical debt, scaling engineering teams, evaluating technologies, or making architecture decisions."
+    },
+    "c-level-advisor/culture-architect": {
+      "name": "culture-architect",
+      "description": "Build, measure, and evolve company culture as operational behavior, not wall posters. Use when building company values, scoring a culture survey, comparing stated values with behavior, tracking eNPS and engagement over quarters, designing rituals, writing a culture code, or handling culture…"
+    },
+    "c-level-advisor/decision-logger": {
+      "name": "decision-logger",
+      "description": "Two-layer memory for executive decisions, separating raw deliberation from approved decisions to prevent hallucinated consensus. Use when logging decisions, reviewing past decisions, or checking overdue action items. Use when you have a decisions JSON log to audit for overdue actions, stale or…"
+    },
+    "c-level-advisor/executive-mentor": {
+      "name": "executive-mentor",
+      "description": "Adversarial thinking partner that stress-tests plans, prepares board meetings, and surfaces blind spots. Use when you need plan validation, board prep, hard-decision frameworks, or pre/post-mortem failure analysis."
+    },
+    "c-level-advisor/founder-coach": {
+      "name": "founder-coach",
+      "description": "Personal leadership development for founders and first-time CEOs, with three offline tools: a growth-ceiling assessor, a burnout screen and a milestone tracker. Use when a founder feels like the bottleneck, struggles to delegate, is burning out, is moving from IC to executive, or wants to check…"
+    },
+    "c-level-advisor/general-counsel-advisor": {
+      "name": "general-counsel-advisor",
+      "description": "Legal leadership advisor on legal strategy, risk, contract governance, and regulatory tracking, with three scripts that check your own risk, contract and deadline data. Use when defining a legal strategy, scoring legal risk, auditing the contract portfolio for uncapped liability, concentration or…"
+    },
+    "c-level-advisor/internal-narrative": {
+      "name": "internal-narrative",
+      "description": "Build and maintain one coherent company story across employees, investors, customers, candidates, and partners. Use when preparing all-hands meetings, investor updates, board presentations, recruiting narratives, or crisis communications."
+    },
+    "c-level-advisor/intl-expansion": {
+      "name": "intl-expansion",
+      "description": "International market expansion strategy for scaling companies. Use when expanding to new countries, evaluating international markets, planning localization, building regional teams, or assessing regulatory requirements by region."
+    },
+    "c-level-advisor/ma-playbook": {
+      "name": "ma-playbook",
+      "description": "M&A strategy for acquiring companies or being acquired. Use when evaluating acquisitions, preparing to be acquired, conducting due diligence, planning integration, or negotiating deal terms (valuation, LOI, earnout, deal structure)."
+    },
+    "c-level-advisor/org-health-diagnostic": {
+      "name": "org-health-diagnostic",
+      "description": "Weights 8 dimension scores (1-10, supplied by you) into a stage-adjusted traffic-light dashboard with cascade analysis, plus span-of-control and engagement-metric checks that quote your data. Use when assessing company health, preparing a board review, finding at-risk functions, checking manager…"
+    },
+    "c-level-advisor/scenario-war-room": {
+      "name": "scenario-war-room",
+      "description": "Cross-functional what-if modeling for compound adversity -- shows how one problem cascades into the next, with scripts that compute runway impact, compound risk and option expected value from your numbers. Use when facing complex risk scenarios, strategic decisions with major downside, or…"
+    },
+    "c-level-advisor/strategic-alignment": {
+      "name": "strategic-alignment",
+      "description": "Checks whether company strategy cascades into team OKRs: finds orphan goals, coverage gaps and likely cross-team conflicts, builds a balanced-scorecard strategy map, and scores alignment from five 1-10 self-ratings. Use when teams pull in different directions, OKRs don't connect, departments…"
+    },
+    "c-level-advisor/vpe-advisor": {
+      "name": "vpe-advisor",
+      "description": "VP of Engineering advisor with three offline tools: score engineering org health from your own state file, classify teams by DORA band, and project engineering capacity against demand. Use when a VPE or founder asks about org health, slowing delivery, hiring and capacity plans, attrition, org…"
+    },
+    "data-analytics/analytics-engineer": {
+      "name": "analytics-engineer",
+      "description": "Analytics engineering across data modeling, dbt, transformation, and semantic layers, with tools that check a dbt manifest/catalog (model quality, downstream impact, schema drift, model docs). Use when building dbt models, designing star schemas, writing staging or mart SQL, configuring data tests,…"
+    },
+    "data-analytics/business-intelligence": {
+      "name": "business-intelligence",
+      "description": "Score KPIs against targets, validate metric definitions, lay out dashboards and review a finished dashboard spec for overload, chart misuse and conflicting definitions. Use when designing, reviewing or automating BI dashboards and KPIs."
+    }
+  }
+}

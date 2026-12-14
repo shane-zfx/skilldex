@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "37signals-way": {
+      "name": "37signals-way",
+      "description": "Build lean, opinionated products using the 37signals philosophy from \"Getting Real\", \"Rework\", and \"Shape Up\". Use when the user mentions \"Getting Real\", \"Rework\", \"Shape Up\", \"37signals\", \"Basecamp method\", \"six-week cycles\", \"fixed time variable scope\", \"appetite vs estimates\", \"betting table\",…"
+    },
+    "architecture-optimization": {
+      "name": "architecture-optimization",
+      "description": "Guided journey from a working codebase grown slow and tangled to one measurably fast, cleanly bounded, and readable. Orchestrates eight skills phase by phase - working-with-legacy-code, clean-architecture, software-design-philosophy, refactoring-patterns, system-design, ddia-systems, release-it,…"
+    },
+    "blue-ocean-strategy": {
+      "name": "blue-ocean-strategy",
+      "description": "Create uncontested market space using value innovation instead of competing head-to-head. Use when the user mentions \"blue ocean\", \"red ocean\", \"strategy canvas\", \"ERRC framework\", \"value innovation\", \"non-customers\", \"buyer utility map\", \"the market is too crowded\", \"how do we stand out\", or…"
+    },
+    "clean-architecture": {
+      "name": "clean-architecture",
+      "description": "Structure software around the Dependency Rule: source code dependencies point inward from frameworks to use cases to entities. Use when the user mentions \"architecture layers\", \"dependency rule\", \"ports and adapters (hexagonal)\", \"onion architecture\", \"screaming architecture\", \"where should…"
+    },
+    "clean-code": {
+      "name": "clean-code",
+      "description": "Write readable, maintainable code through disciplined naming, small functions, and clean error handling. Use when the user mentions \"clean up this code\", \"this function is too long\", \"code smells\", \"naming conventions\", \"boy scout rule\", \"single responsibility\", or \"unit test quality\". Also trigger…"
+    },
+    "cold-start-problem": {
+      "name": "cold-start-problem",
+      "description": "Start and scale networked products using Andrew Chen''s \"The Cold Start Problem\" framework for network effects. Use when the user mentions \"network effects\", \"chicken and egg\", \"cold start\", \"two-sided marketplace\", \"atomic network\", \"hard side\", \"liquidity\", \"critical mass\", \"invite-only launch\",…"
+    },
+    "contagious": {
+      "name": "contagious",
+      "description": "Engineer word-of-mouth and virality using the STEPPS framework (Social Currency, Triggers, Emotion, Public, Practical Value, Stories). Use when the user mentions \"go viral\", \"word of mouth\", \"shareable content\", \"social currency\", \"why people share\", \"referral program\", \"nobody is sharing it\", or…"
+    },
+    "continuous-discovery": {
+      "name": "continuous-discovery",
+      "description": "Build a weekly cadence of customer touchpoints using Opportunity Solution Trees, assumption mapping, and interview snapshots. Use when the user mentions \"continuous discovery\", \"opportunity solution tree\", \"weekly interviews\", \"assumption testing\", \"discovery habits\", \"product trio\", \"outcome-based…"
+    },
+    "conversion-optimization": {
+      "name": "conversion-optimization",
+      "description": "Guided journey from a leaking conversion flow - landing page, signup, checkout, or in-app onboarding - to a measured, tested funnel. Orchestrates six skills phase by phase - lean-analytics, cro-methodology, storybrand-messaging, hundred-million-offers, influence-psychology, design-everyday-things -…"
+    },
+    "create-app": {
+      "name": "create-app",
+      "description": "Guided journey from a raw app idea to a validated, cleanly architected first version that ships on a sustainable cadence. Orchestrates ten skills phase by phase - lean-startup, design-sprint, clean-architecture, domain-driven-design, clean-code, pragmatic-programmer, system-design, ios-hig-design,…"
+    },
+    "create-business": {
+      "name": "create-business",
+      "description": "Guided journey from raw idea to a validated, positioned, priced business with a chosen beachhead. Orchestrates ten skills phase by phase - jobs-to-be-done, mom-test, design-sprint, lean-startup, good-strategy-bad-strategy, blue-ocean-strategy, obviously-awesome, hundred-million-offers,…"
+    },
+    "create-website": {
+      "name": "create-website",
+      "description": "Guided journey from a blank page to a live, high-converting website, built message-first, then design, then conversion. Orchestrates ten skills phase by phase - one-page-marketing, storybrand-messaging, made-to-stick, top-design, web-typography, refactoring-ui, ux-heuristics, cro-methodology,…"
+    },
+    "cro-methodology": {
+      "name": "cro-methodology",
+      "description": "Audit websites and landing pages for conversion issues and design evidence-based A/B tests. Use when the user mentions \"landing page isnt converting\", \"conversion rate\", \"A/B test\", \"why visitors leave\", \"objection handling\", \"bounce rate\", \"conversion funnel\", \"increase signups\", or \"people add to…"
+    },
+    "crossing-the-chasm": {
+      "name": "crossing-the-chasm",
+      "description": "Navigate the technology adoption lifecycle from early adopters to mainstream market. Use when the user mentions \"crossing the chasm\", \"beachhead segment\", \"whole product\", \"early adopters vs mainstream\", \"tech go-to-market\", \"bowling pin strategy\", \"technology adoption lifecycle\", \"pragmatist…"
+    },
+    "ddia-systems": {
+      "name": "ddia-systems",
+      "description": "Design data systems by understanding storage engines, replication, partitioning, transactions, and consistency models. Use when the user mentions \"database choice\", \"which database should I use\", \"SQL or NoSQL\", \"replication lag\", \"partitioning strategy\", \"consistency vs availability\", \"stream…"
+    },
+    "design-code-architecture": {
+      "name": "design-code-architecture",
+      "description": "Guided journey from an app idea to a deliberate architecture: boundaries, domain model, data decisions, and resilience, making only the expensive-to-reverse decisions and deferring the rest. Orchestrates eight skills phase by phase - clean-architecture, domain-driven-design, system-design,…"
+    },
+    "design-everyday-things": {
+      "name": "design-everyday-things",
+      "description": "Apply foundational design principles: affordances, signifiers, constraints, feedback, and conceptual models. Use when the user mentions \"why is this confusing\", \"affordance\", \"error prevention\", \"discoverability\", \"human-centered design\", \"mental model\", \"mapping\", \"seven stages of action\", \"users…"
+    },
+    "design-sprint": {
+      "name": "design-sprint",
+      "description": "Run a structured 5-day process to prototype, test, and validate product ideas with real users. Use when the user mentions \"design sprint\", \"validate before we build\", \"rapid prototype\", \"test with users\", or \"should we build this\". Also trigger when a team is stuck in endless debate over a…"
+    },
+    "domain-driven-design": {
+      "name": "domain-driven-design",
+      "description": "Model software around the business domain using bounded contexts, aggregates, and ubiquitous language. Use when the user mentions \"domain modeling\", \"bounded context\", \"aggregate root\", \"ubiquitous language\", \"anti-corruption layer\", \"context mapping\", \"domain events\", \"strategic design\", \"the code…"
+    },
+    "drive-motivation": {
+      "name": "drive-motivation",
+      "description": "Design motivation systems using Autonomy, Mastery, and Purpose (AMP) for products and teams. Use when the user mentions \"intrinsic motivation\", \"gamification isnt working\", \"rewards arent working\", \"autonomy\", \"mastery\", \"purpose-driven\", \"my team is disengaged\", or \"how do I motivate people\". Also…"
+    },
+    "good-strategy-bad-strategy": {
+      "name": "good-strategy-bad-strategy",
+      "description": "Formulate and audit real strategy using Richard Rumelt''s \"Good Strategy Bad Strategy\": an honest diagnosis, a guiding policy, and coherent action instead of goals, vision, and wishful thinking. Use when the user mentions \"good strategy bad strategy\", \"strategy kernel\", \"diagnosis guiding policy…"
+    },
+    "grow-app": {
+      "name": "grow-app",
+      "description": "Guided journey from an app people sign up for and then quietly abandon to a sealed retention engine with a habit loop, an activated first run, and one metric the whole team trusts. Orchestrates eight skills phase by phase - hooked-ux, improve-retention, continuous-discovery, lean-ux,…"
+    },
+    "grow-business": {
+      "name": "grow-business",
+      "description": "Guided journey from a business with lucky months to a repeatable growth engine that produces a forecast. Orchestrates nine skills phase by phase - one-page-marketing, hundred-million-offers, predictable-revenue, contagious, influence-psychology, crossing-the-chasm, cold-start-problem,…"
+    },
+    "grow-website": {
+      "name": "grow-website",
+      "description": "Guided journey from a website with traffic it under-converts to a research-driven growth engine that captures more leads, persuades more buyers, sells a sharper offer, and earns referrals. Orchestrates eight skills phase by phase - cro-methodology, scorecard-marketing, storybrand-messaging,…"
+    },
+    "harness-audit": {
+      "name": "harness-audit",
+      "description": "Audit and harden a repository''s AI coding agent harness across the 6 Software Factory Stations (Intent, Harness, Loop, Graph, Verification, Release) and place it on the Autonomy Ladder (Level 0–5). Use when you need to: (1) audit a repo''s readiness for Claude Code, Codex, or Cursor using…"
+    },
+    "high-output-management": {
+      "name": "high-output-management",
+      "description": "Manage for output using Grove''s \"High Output Management\": a manager''s output is their organization''s output, raised by high-leverage activities. Use when the user mentions \"high output management\", \"managerial leverage\", \"one-on-ones\", \"1:1 agenda\", \"OKRs\", \"performance review\", \"task-relevant…"
+    },
+    "high-perf-browser": {
+      "name": "high-perf-browser",
+      "description": "Optimize web performance through network protocols, resource loading, and browser rendering internals. Use when the user mentions \"my site is slow\", \"Core Web Vitals\", \"HTTP/2 or HTTP/3\", \"resource hints\", \"network latency\", \"render blocking\", \"TCP/TLS optimization\", \"service worker\",…"
+    },
+    "hooked-ux": {
+      "name": "hooked-ux",
+      "description": "Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions \"users arent coming back\", \"habit formation\", \"engagement loops\", \"habit zone\", or \"the manipulation matrix\". Also trigger when designing notification or re-engagement…"
+    },
+    "hundred-million-offers": {
+      "name": "hundred-million-offers",
+      "description": "Create irresistible offers using the Value Equation, bonus stacking, risk-reversing guarantees, and ethical scarcity. Use when the user mentions \"grand slam offer\", \"make my offer more compelling\", \"what bonuses should I add\", \"guarantee strategy\", \"offer naming\", or \"people say its too expensive\".…"
+    },
+    "improve-app": {
+      "name": "improve-app",
+      "description": "Guided journey from a shipped app that works but feels rough to a product that fits the job, flows without friction, reads clearly, and persuades honestly. Orchestrates nine skills phase by phase - jobs-to-be-done, ux-heuristics, design-everyday-things, refactoring-ui, microinteractions,…"
+    },
+    "improve-business": {
+      "name": "improve-business",
+      "description": "Guided journey from a stalled, plateaued business to one with an honest diagnosis, a working operating rhythm, and offers repriced to real value. Orchestrates eight skills phase by phase - good-strategy-bad-strategy, traction-eos, high-output-management, team-topologies, drive-motivation,…"
+    },
+    "improve-code-quality": {
+      "name": "improve-code-quality",
+      "description": "Guided journey from a working-but-untested vibe-coded prototype to a production-ready product with tests, clean structure, a business-rules boundary, and resilience at scale. Orchestrates nine skills phase by phase - working-with-legacy-code, clean-code, refactoring-patterns,…"
+    },
+    "improve-retention": {
+      "name": "improve-retention",
+      "description": "Diagnose and fix retention problems using behavior design (B=MAP). Use when the user mentions \"users sign up but dont stick around\", \"activation rate\", \"onboarding friction\", \"retention metrics\", \"why users dont complete\", \"churn analysis\", or \"aha moment\". Also trigger when analyzing cohort…"
+    },
+    "improve-website": {
+      "name": "improve-website",
+      "description": "Guided journey from a live website that underperforms to a prioritized, evidence-backed backlog of conversion, usability, message, and speed fixes - each shipped as a testable experiment. Orchestrates eight skills phase by phase - cro-methodology, ux-heuristics, refactoring-ui, web-typography,…"
+    },
+    "influence-psychology": {
+      "name": "influence-psychology",
+      "description": "Apply the seven principles of ethical persuasion (reciprocity, commitment, social proof, authority, liking, scarcity, unity) to product design, copy, and sales. Use when the user mentions \"social proof\", \"persuasive copy\", \"why users dont convert\", \"ethical persuasion\", \"reciprocity\", \"scarcity…"
+    },
+    "inspired-product": {
+      "name": "inspired-product",
+      "description": "Build empowered product teams using discovery and delivery dual-track. Use when the user mentions \"product discovery\", \"empowered teams\", \"feature factory\", \"opportunity assessment\", \"product vision\", \"product strategy\", \"what should we build\", or \"our roadmap is just a feature list\". Also trigger…"
+    },
+    "ios-hig-design": {
+      "name": "ios-hig-design",
+      "description": "Design native iOS interfaces following Apple Human Interface Guidelines. Use when the user mentions \"iPhone app\", \"iPad layout\", \"SwiftUI\", \"UIKit\", \"Dynamic Island\", \"safe areas\", \"HIG compliance\", \"SF Symbols\", \"haptic feedback\", \"iOS accessibility\", \"make my app feel native\", or \"follow Apple…"
+    },
+    "jobs-to-be-done": {
+      "name": "jobs-to-be-done",
+      "description": "Discover what customers truly need by analyzing the \"job\" they hire your product to do. Use when the user mentions \"customer discovery\", \"why customers churn\", \"what job does this solve\", \"competing against luck\", \"product-market fit\", \"switching behavior\", \"milkshake moment\", or \"functional vs…"
+    },
+    "lean-analytics": {
+      "name": "lean-analytics",
+      "description": "Choose and audit startup metrics using Croll and Yoskovitz''s \"Lean Analytics\". Use when the user mentions \"what metrics should we track\", \"KPIs\", \"north star metric\", \"One Metric That Matters (OMTM)\", \"vanity metrics\", \"analytics dashboard\", \"DAU/MAU\", \"churn benchmark\", or \"measure product-market…"
+    },
+    "lean-startup": {
+      "name": "lean-startup",
+      "description": "Design MVPs, validated learning experiments, and pivot-or-persevere decisions using Build-Measure-Learn. Use when the user mentions \"MVP scope\", \"validated learning\", \"pivot or persevere\", \"vanity metrics\", \"test assumptions\", \"innovation accounting\", \"build-measure-learn\", \"minimum viable…"
+    },
+    "lean-ux": {
+      "name": "lean-ux",
+      "description": "Apply lean thinking to UX: hypothesis-driven design, collaborative sketching, and rapid experiments instead of heavy deliverables. Use when the user mentions \"Lean UX\", \"design hypothesis\", \"outcome over output\", \"design studio method\", \"assumption mapping\", \"lightweight research\", \"too much design…"
+    },
+    "made-to-stick": {
+      "name": "made-to-stick",
+      "description": "Craft messages that are understood, remembered, and drive action using the SUCCESs checklist (Simple, Unexpected, Concrete, Credible, Emotional, Stories). Use when the user mentions \"make it memorable\", \"no one remembers our pitch\", \"tagline\", \"value proposition\", \"why the message isnt landing\",…"
+    },
+    "microinteractions": {
+      "name": "microinteractions",
+      "description": "Design the small details -- triggers, rules, feedback, loops and modes -- that separate good products from great ones. Use when the user mentions \"microinteraction\", \"button feedback\", \"loading state\", \"toggle design\", \"animation detail\", \"state transitions\", \"input feedback\", \"the interface feels…"
+    },
+    "mom-test": {
+      "name": "mom-test",
+      "description": "Talk to customers without leading them using Mom Test rules: discuss their life not your idea, ask about specifics in the past, and talk less. Use when the user mentions \"customer interviews\", \"validate my idea\", \"users say they want it but dont buy\", \"leading questions\", \"The Mom Test\", \"customer…"
+    },
+    "monetizing-innovation": {
+      "name": "monetizing-innovation",
+      "description": "Design products and pricing around validated willingness to pay, from Ramanujam & Tacke''s \"Monetizing Innovation\". Use when the user mentions \"pricing\", \"how much should we charge\", \"willingness to pay\", \"pricing page\", \"packaging\", \"freemium vs free trial\", \"are we leaving money on the table\",…"
+    },
+    "negotiation": {
+      "name": "negotiation",
+      "description": "Prepare and execute negotiations using tactical empathy, calibrated questions, and the Ackerman method. Use when the user mentions \"salary negotiation\", \"contract terms\", \"handling objections\", \"mirroring and labeling\", \"difficult conversation\", \"deal terms\", \"BATNA\", \"anchoring\", \"how do I ask for…"
+    },
+    "obviously-awesome": {
+      "name": "obviously-awesome",
+      "description": "Define product positioning by mapping competitive alternatives, unique attributes, and best-fit customers to the right market category. Use when the user mentions \"positioning\", \"competitive alternatives\", \"how to position\", \"market category\", \"positioning canvas\", \"repositioning\", \"category…"
+    },
+    "one-page-marketing": {
+      "name": "one-page-marketing",
+      "description": "Build a complete marketing plan covering the full customer journey from stranger to raving fan. Use when the user mentions \"marketing plan\", \"marketing strategy\", \"target market\", \"USP\", \"lead nurture\", \"customer lifetime value\", \"PVP Index\", or \"I dont know where to start with marketing\". Also…"
+    },
+    "pragmatic-programmer": {
+      "name": "pragmatic-programmer",
+      "description": "Apply meta-principles of software craftsmanship: DRY, orthogonality, tracer bullets, and design by contract. Use when the user mentions \"best practices\", \"pragmatic approach\", \"broken windows\", \"tracer bullet\", \"software craftsmanship\", \"avoid technical debt\", \"code ownership\", or \"how do I become…"
+    },
+    "predictable-revenue": {
+      "name": "predictable-revenue",
+      "description": "Build a scalable outbound B2B sales machine with specialized roles (SDR, AE, CSM). Use when the user mentions \"outbound sales\", \"Cold Calling 2.0\", \"cold email sequences\", \"sales pipeline\", \"SDR process\", \"sales development\", \"build an outbound sales team\", or \"fill my pipeline\". Also trigger when…"
+    },
+    "refactoring-patterns": {
+      "name": "refactoring-patterns",
+      "description": "Apply named refactoring transformations to improve code structure without changing behavior. Use when the user mentions \"refactor this\", \"code smells\", \"extract method\", \"replace conditional\", \"technical debt\", \"move method\", \"inline variable\", \"decompose conditional\", or \"clean up this messy…"
+    },
+    "refactoring-ui": {
+      "name": "refactoring-ui",
+      "description": "Audit and fix visual hierarchy, spacing, color, and depth in web UIs. Use when the user mentions \"my UI looks off\" (or amateur/unprofessional), \"fix the design\", \"Tailwind styling\", \"color palette\", \"visual hierarchy\", \"design system\", \"spacing scale\", or \"component styling\". Also trigger when…"
+    },
+    "release-it": {
+      "name": "release-it",
+      "description": "Build production-ready systems with stability patterns: circuit breakers, bulkheads, timeouts, and retry logic. Use when the user mentions \"production outage\", \"circuit breaker\", \"deployment pipeline\", \"chaos engineering\", \"retry storm\", \"health checks\", \"my service keeps crashing\", \"prevent…"
+    },
+    "remove-technical-debt": {
+      "name": "remove-technical-debt",
+      "description": "Guided journey from a large aged codebase everyone fears to touch to one that is safe to change, legible, bounded, and resilient - paid down in place without a rewrite. Orchestrates eight skills phase by phase - working-with-legacy-code, refactoring-patterns, clean-code, software-design-philosophy,…"
+    },
+    "scorecard-marketing": {
+      "name": "scorecard-marketing",
+      "description": "Build quiz and assessment funnels that generate qualified leads at 30-50% conversion. Use when the user mentions \"quiz funnel\", \"scorecard\", \"lead magnet\", \"score-based segmentation\", or \"lead qualification\". Also trigger when designing self-assessment tools, building calculators or graders for…"
+    },
+    "software-design-philosophy": {
+      "name": "software-design-philosophy",
+      "description": "Manage software complexity through deep modules, information hiding, and strategic programming. Use when the user mentions \"module design\", \"API too complex\", \"shallow class\", \"complexity budget\", \"strategic vs tactical\", \"deep module\", \"information leakage\", \"pass-through method\", \"this code is…"
+    },
+    "steve-jobs-design-review": {
+      "name": "steve-jobs-design-review",
+      "description": "Review designs, products, and features with Steve Jobs'' standards: ruthless simplicity, focus, and end-to-end excellence. Use when the user mentions \"Steve Jobs review\", \"design review\", \"product review\", \"what would Steve do\", \"insanely great\", \"this feels too complicated\", \"too many features\",…"
+    },
+    "storybrand-messaging": {
+      "name": "storybrand-messaging",
+      "description": "Clarify brand messaging using narrative structure that positions the customer as hero. Use when the user mentions \"brand message\", \"website copy\", \"elevator pitch\", \"one-liner\", \"brand script\", \"StoryBrand framework\", \"customer as hero\", or \"my messaging isnt resonating\". Also trigger when…"
+    },
+    "system-design": {
+      "name": "system-design",
+      "description": "Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues. Use when the user mentions \"system design\", \"scale this\", \"high availability\", \"rate limiter\", \"design a URL shortener\", \"design Twitter\", \"design Uber\", \"design a news…"
+    },
+    "team-topologies": {
+      "name": "team-topologies",
+      "description": "Organize business and technology teams for fast flow using Skelton & Pais''s \"Team Topologies\". Use when the user mentions \"team topologies\", \"Conway''s law\", \"platform team\", \"stream-aligned team\", \"team boundaries\", \"cognitive load\", \"how should we split teams\", \"who owns this service\", \"team…"
+    }
+  }
+}

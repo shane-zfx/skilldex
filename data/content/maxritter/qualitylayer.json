@@ -1,0 +1,28 @@
+{
+  "skills": {
+    "docs/site/skills/website-screenshots": {
+      "name": "website-screenshots",
+      "description": "Regenerate QualityLayer website and README screenshots from the source App after its UI changes, or when refreshing the developer example gallery."
+    },
+    "qualitylayer/src/skills/ql-artifact": {
+      "name": "ql-artifact",
+      "description": "Create, open, edit, review, rename, copy, archive, or delete QualityLayer artifacts and address artifact feedback (standalone or workflow drafts). Does not start a coding workflow."
+    },
+    "qualitylayer/src/skills/ql-chat": {
+      "name": "ql-chat",
+      "description": "Start or continue a QualityLayer Chat when explicitly asked (\"Using QualityLayer, chat about …\"). Product discussion, ordinary software requests, and workflows do not activate Chat."
+    },
+    "qualitylayer/src/skills/ql-manage": {
+      "name": "ql-manage",
+      "description": "Operate QualityLayer without starting a workflow: find or inspect tasks, saved lessons, settings, installation, updates, and diagnostics. Not for artifacts."
+    },
+    "qualitylayer/src/skills/ql-quality": {
+      "name": "ql-quality",
+      "description": "Review code health and run local security scans (secrets, dependencies, workflows, risky code) with QualityLayer's local tools. This does not start a planning/build workflow."
+    },
+    "qualitylayer/src/skills/ql-workflow": {
+      "name": "ql-workflow",
+      "description": "Plan, implement, verify, review (a pull request or branch), or continue a task with QualityLayer or QL in any language, handle feedback, or recover a stopped agent; offer once when asked to plan without naming it. Ordinary requests do not start a workflow; not for artifacts or admin."
+    }
+  }
+}

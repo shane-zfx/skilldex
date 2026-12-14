@@ -1,0 +1,112 @@
+{
+  "skills": {
+    ".agents/skills/cognee-cli": {
+      "name": "cognee-cli",
+      "description": "Use when the user wants to drive cognee from the terminal with cognee-cli — remember/recall/forget/improve memory commands, managing datasets and config, or database migrations."
+    },
+    ".agents/skills/cognee-community": {
+      "name": "cognee-community",
+      "description": "Use when the user needs something that ships outside cognee core — community database adapters (Qdrant, Milvus, Weaviate, Redis, Pinecone, FalkorDB, Memgraph, DuckDB, NetworkX, …), data-source connectors (Slack, Gmail, Notion, Confluence, Google Drive), custom tasks/pipelines/retrievers (Exa,…"
+    },
+    ".agents/skills/cognee-custom-graph-models": {
+      "name": "cognee-custom-graph-models",
+      "description": "Use when defining the shape of cognee's knowledge graph with graph_model= — writing DataPoint node classes, choosing identity and index fields so nodes merge and are searchable, declaring typed Edge fields and FromIdentity references, building a model from a JSON schema, or debugging duplicated…"
+    },
+    ".agents/skills/cognee-custom-pipelines": {
+      "name": "cognee-custom-pipelines",
+      "description": "Use when building your own cognee processing — writing custom tasks, chaining them into a pipeline with run_custom_pipeline or the lightweight run_pipeline (from cognee.pipelines import run_pipeline), storing custom DataPoints with add_data_points, running custom enrichment over the existing graph,…"
+    },
+    ".agents/skills/cognee-docker": {
+      "name": "cognee-docker",
+      "description": "Use when the user wants to run cognee with Docker or docker compose — trying it out from the prebuilt image, starting the API server in a container, or bringing up the full stack (UI, MCP, Postgres, Neo4j) with compose profiles."
+    },
+    ".agents/skills/cognee-forget": {
+      "name": "cognee-forget",
+      "description": "Use when removing data from cognee memory with forget() in the SDK, HTTP API, or CLI — finding which dataset and document hold the content to delete (listing datasets and data items, reading raw content), choosing between deleting one document, a whole dataset, or only the graph/vector memory, and…"
+    },
+    ".agents/skills/cognee-improve-sessions": {
+      "name": "cognee-improve-sessions",
+      "description": "Use when working with cognee's session memory or improve() — storing conversation turns, agent traces and feedback with session_id, bridging sessions into the permanent graph, reading an ImproveResult, understanding why an improve stage was skipped or already_completed, or tuning the IMPROVE_*…"
+    },
+    ".agents/skills/cognee-ingestion": {
+      "name": "cognee-ingestion",
+      "description": "Use when putting data into cognee memory with remember() — choosing inputs (text, files, folders, URLs, repos, databases), datasets and node_sets, loaders, ontologies, the graph extractor (LLM or GLiNER), chunking, dry-run cost estimates, or when remember() raises on a keyword argument."
+    },
+    ".agents/skills/cognee-install": {
+      "name": "cognee-install",
+      "description": "Use when the user wants to install cognee and run their first remember → recall flow with the Python SDK — fresh setup, virtual env, extras selection, or a minimal working example."
+    },
+    ".agents/skills/cognee-integrations": {
+      "name": "cognee-integrations",
+      "description": "Use when the user wants to connect cognee to external services — switching LLM or embedding providers (OpenAI, Azure, Gemini, Anthropic, Ollama, OpenRouter), changing databases (Postgres, PGVector, Neo4j, Neptune, Turso), S3 storage, or the MCP server for IDE integration."
+    },
+    ".agents/skills/cognee-migrations": {
+      "name": "cognee-migrations",
+      "description": "Use when dealing with cognee database migrations — understanding when they run automatically, checking or repairing migration state with cognee-cli upgrade/downgrade/stamp/current, a write blocked by a failed migration, authoring a new Alembic (relational schema) revision or a graph/vector data…"
+    },
+    ".agents/skills/cognee-performance": {
+      "name": "cognee-performance",
+      "description": "Use when cognee is slow, expensive, or hitting rate limits — speeding up or throttling ingestion (remember/cognify batching, chunk size, LLM and embedding rate limits, per-stage models), cutting read latency, estimating cost before ingesting, running work in the background, or planning how to scale…"
+    },
+    ".agents/skills/cognee-permissions": {
+      "name": "cognee-permissions",
+      "description": "Use when working with cognee's users, permissions, and multi-tenancy — creating users, tenants and roles, sharing datasets (read/write/delete/share grants), acting as a specific user in the SDK or authenticating over HTTP (login, API keys), turning access control on or off, debugging…"
+    },
+    ".agents/skills/cognee-recall": {
+      "name": "cognee-recall",
+      "description": "Use when querying cognee memory with recall() (or search()) — picking a search type, understanding auto-routing, scoping to datasets, node sets or sessions, getting context or citations instead of an answer, reading the results, or debugging empty or unexpected results."
+    },
+    ".agents/skills/cognee-server": {
+      "name": "cognee-server",
+      "description": "Use when the user wants to run the cognee API server (and optional UI) on their own machine — starting it, checking it's healthy, connecting the SDK or other clients to it, and choosing the right auth posture."
+    },
+    ".agents/skills/company-brain-company-qa": {
+      "name": "company-brain-company-qa",
+      "description": "Build one company memory from a SQL database, a support ticket export and a folder of documents, linked into one graph by cognee, then answer questions that need several of those sources together. Use when someone wants to connect their company's database, tickets and docs, or asks who owns,…"
+    },
+    ".agents/skills/company-brain-follow-up-agent": {
+      "name": "company-brain-follow-up-agent",
+      "description": "Turn your latest Granola call into next steps (owner, team, due date, and the Linear issue that already tracks each one) and post them to Slack, using cognee memory of your calls, Linear issues and Gmail inbox. Use when someone asks for the next steps or action items of their latest call. Runs…"
+    },
+    ".agents/skills/docstring-author": {
+      "name": "docstring-author",
+      "description": "Write or improve Python docstrings on the target file named in the prompt, making supported Cognee benefits and connections between capabilities explicit. Pass 1 of the docstring pilot; a separate critic verifies the patch and writes the claim ledger."
+    },
+    ".agents/skills/docstring-critic": {
+      "name": "docstring-critic",
+      "description": "Review a docstring-author patch in the Cognee pilot. Independently verify truthfulness and promotional tone, preserve supported positive framing, and write the claim ledger. Pass 2; corrects claims without expanding coverage."
+    },
+    ".agents/skills/google-workspace-memory": {
+      "name": "google-workspace-memory",
+      "description": "Remember a user's Google Calendar, Gmail and Drive in one cognee memory and answer questions across them, by default preparing their client meetings of the coming week (which orders are late or at risk, why, and what to say). Use when someone asks to connect, ingest or sync their Google Workspace,…"
+    },
+    ".agents/skills/multiagent-memory-setup": {
+      "name": "multiagent-memory-setup",
+      "description": "Import the user's own Claude Code and/or Codex session history (the prompts they typed and the agents' answers) into one cognee dataset, then answer questions over it, across every agent and per agent. Use when someone wants to load, import or backfill their previous coding-agent sessions into…"
+    },
+    ".agents/skills/personalized-email": {
+      "name": "personalized-email",
+      "description": "Draft a reply to your newest Gmail email that knows what you discussed in your Granola meetings, what you promised the sender, and how you write, using cognee memory. Use when someone asks to answer or reply to their latest email in their own tone. Runs locally; reads Gmail read-only; the draft is…"
+    },
+    ".agents/skills/self-hosted-companion": {
+      "name": "self-hosted-companion",
+      "description": "Chat with a companion that knows your notes folder (a journal, an Obsidian vault, any .md or .txt files) and every earlier chat, using cognee memory with local databases. Use when someone wants to ask questions about their own notes, or to talk with a companion that remembers past conversations.…"
+    },
+    "cognee": {
+      "name": "cognee",
+      "description": "Use this skill whenever the user asks about Cognee, AI memory, persistent agent memory, self-improving agents, agents learning from feedback, knowledge graphs, graph-based RAG, long-term memory for agents, short-term memory for agents, personalization, personas, temporal search, temporal knowledge…"
+    },
+    "examples/demos/feedback/skill_feedback_loop/skills/diff-risk-explainer": {
+      "name": "",
+      "description": "Use to briefly explain small code diffs."
+    },
+    "examples/demos/feedback/skill_feedback_loop/skills/pr-comment-evaluator": {
+      "name": "",
+      "description": "Use to judge whether a PR review comment sounds polite."
+    },
+    "examples/demos/feedback/skill_feedback_loop/skills/skill-feedback-writer": {
+      "name": "",
+      "description": "Use to identify missing instructions in another skill based on its output."
+    }
+  }
+}

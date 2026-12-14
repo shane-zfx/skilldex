@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".agents/skills/oma-academic-writing": {
+      "name": "oma-academic-writing",
+      "description": "Draft and revise academic prose against a rubric, evidence, and citation requirements. Use for essays, reports, literature reviews, or academic style audits."
+    },
+    ".agents/skills/oma-architecture": {
+      "name": "oma-architecture",
+      "description": "Evaluate system boundaries and architectural tradeoffs. Use for architecture decisions, design reviews, and ADRs."
+    },
+    ".agents/skills/oma-backend": {
+      "name": "oma-backend",
+      "description": "Implement server APIs, authentication, and application data access. Schema modeling and query tuning use oma-db."
+    },
+    ".agents/skills/oma-brainstorm": {
+      "name": "oma-brainstorm",
+      "description": "Explore goals, constraints, and alternative approaches before choosing a design. Use when the user requests ideation or design exploration."
+    },
+    ".agents/skills/oma-db": {
+      "name": "oma-db",
+      "description": "Design schemas and migrations, tune queries, or plan vector retrieval and database operations. Application API implementation uses oma-backend."
+    },
+    ".agents/skills/oma-debug": {
+      "name": "oma-debug",
+      "description": "Diagnose a reproducible failure, fix its cause, and verify the regression. Use for crashes, incorrect behavior, and failing tests."
+    },
+    ".agents/skills/oma-design": {
+      "name": "oma-design",
+      "description": "Define or review a visual system, DESIGN.md, or redesign direction."
+    },
+    ".agents/skills/oma-dev-workflow": {
+      "name": "oma-dev-workflow",
+      "description": "Configure development tasks, git hooks, CI/CD, or release automation. Use when creating or fixing a repository development workflow."
+    },
+    ".agents/skills/oma-docs": {
+      "name": "oma-docs",
+      "description": "Check documentation references, sync docs to code changes, and detect translation drift. Use for documentation maintenance in a repository."
+    },
+    ".agents/skills/oma-explanation": {
+      "name": "oma-explanation",
+      "description": "Create an offline HTML explanation of a code change (diff, PR, branch) or topic, or route codebase knowledge-graph, interactive dashboard, onboarding, domain-flow, and wiki-graph requests to Understand-Anything."
+    },
+    ".agents/skills/oma-frontend": {
+      "name": "oma-frontend",
+      "description": "Implement or modify web UI in React, Next.js, or Angular. Use for components, pages, styles, forms, and frontend state or data flows."
+    },
+    ".agents/skills/oma-hwp": {
+      "name": "oma-hwp",
+      "description": "Convert Hangul HWP, HWPX, or HWPML documents to Markdown with kordoc. Use for text, table, and image extraction from these formats."
+    },
+    ".agents/skills/oma-image": {
+      "name": "oma-image",
+      "description": "Generate raster images or reference-guided variations through the OMA image CLI. Use for image assets or explicit vendor comparisons; pixel editing uses an editor."
+    },
+    ".agents/skills/oma-market": {
+      "name": "oma-market",
+      "description": "Research customer pain points, trends, and competitors through the OMA market engine. Use for market discovery or voice-of-customer analysis."
+    },
+    ".agents/skills/oma-mobile": {
+      "name": "oma-mobile",
+      "description": "Implement Flutter, React Native, native Swift, or native Kotlin Android apps. Use for mobile screens, widgets, platform integrations, and application data flows."
+    },
+    ".agents/skills/oma-observability": {
+      "name": "oma-observability",
+      "description": "Design or troubleshoot telemetry, SLOs, and incident diagnostics. Route to the relevant signal, system boundary, or vendor guide."
+    },
+    ".agents/skills/oma-orchestration": {
+      "name": "oma-orchestration",
+      "description": "Dispatch and supervise parallel specialist agents with durable task state. Use for automated multi-agent execution, to coordinate agents step by step, or to hand a task to a named vendor or model."
+    },
+    ".agents/skills/oma-pdf": {
+      "name": "oma-pdf",
+      "description": "Extract PDF text, headings, tables, and images into Markdown using opendataloader-pdf. Use for PDF parsing, not PDF layout creation."
+    },
+    ".agents/skills/oma-pm": {
+      "name": "oma-pm",
+      "description": "Turn product requirements into scoped tasks with dependencies and acceptance criteria. Use for implementation planning and prioritization."
+    },
+    ".agents/skills/oma-qa": {
+      "name": "oma-qa",
+      "description": "Review changes for correctness, security, accessibility, and performance. Use for scoped quality reviews or verification plans; bug fixes use oma-debug."
+    },
+    ".agents/skills/oma-recap": {
+      "name": "oma-recap",
+      "description": "Summarize AI conversation histories for a specified date or period. Use for daily work recaps and cross-tool activity summaries."
+    },
+    ".agents/skills/oma-refactor": {
+      "name": "oma-refactor",
+      "description": "Restructure existing code while preserving observable behavior. Use for targeted technical debt or hotspot work with characterization tests."
+    },
+    ".agents/skills/oma-scholar": {
+      "name": "oma-scholar",
+      "description": "Search academic literature and generate, validate, or compare Knows paper sidecars. Use for claim/evidence analysis and literature synthesis."
+    },
+    ".agents/skills/oma-scm": {
+      "name": "oma-scm",
+      "description": "Manage Git branches, merges, conflicts, commits, and release baselines. Use for repository history and change-management operations."
+    },
+    ".agents/skills/oma-search": {
+      "name": "oma-search",
+      "description": "Find external documentation, web sources, or remote code with citations. Local code navigation uses the configured code tools."
+    },
+    ".agents/skills/oma-security": {
+      "name": "oma-security",
+      "description": "Scan application source, agent skills, and MCP components, validate findings, and configure scan gates. Penetration tests of a scoped web test deployment run only on a user-supplied, reviewed runtime platform. Use oma-qa for broad quality reviews and domain skills for remediation."
+    },
+    ".agents/skills/oma-skill-creation": {
+      "name": "oma-skill-creation",
+      "description": "Create or revise OMA skills and their references. Use for skill routing, execution contracts, conditional loading, and authoring validation."
+    },
+    "skills/oma-academic-writing": {
+      "name": "oma-academic-writing",
+      "description": "Draft and revise academic prose against a rubric, evidence, and"
+    },
+    "skills/oma-architecture": {
+      "name": "oma-architecture",
+      "description": "Evaluate system boundaries and architectural tradeoffs. Use for"
+    },
+    "skills/oma-backend": {
+      "name": "oma-backend",
+      "description": "Implement server APIs, authentication, and application data access."
+    },
+    "skills/oma-brainstorm": {
+      "name": "oma-brainstorm",
+      "description": "Explore goals, constraints, and alternative approaches before"
+    },
+    "skills/oma-db": {
+      "name": "oma-db",
+      "description": "Design schemas and migrations, tune queries, or plan vector"
+    },
+    "skills/oma-debug": {
+      "name": "oma-debug",
+      "description": "Diagnose a reproducible failure, fix its cause, and verify the"
+    },
+    "skills/oma-design": {
+      "name": "oma-design",
+      "description": "Define or review a visual system, DESIGN.md, or redesign direction."
+    },
+    "skills/oma-dev-workflow": {
+      "name": "oma-dev-workflow",
+      "description": "Configure development tasks, git hooks, CI/CD, or release"
+    },
+    "skills/oma-docs": {
+      "name": "oma-docs",
+      "description": "Check documentation references, sync docs to code changes, and"
+    },
+    "skills/oma-explanation": {
+      "name": "oma-explanation",
+      "description": "Create an offline HTML explanation of a code change (diff, PR,"
+    },
+    "skills/oma-frontend": {
+      "name": "oma-frontend",
+      "description": "Implement or modify web UI in React, Next.js, or Angular. Use for"
+    },
+    "skills/oma-hwp": {
+      "name": "oma-hwp",
+      "description": "Convert Hangul HWP, HWPX, or HWPML documents to Markdown with"
+    },
+    "skills/oma-image": {
+      "name": "oma-image",
+      "description": "Generate raster images or reference-guided variations through the"
+    },
+    "skills/oma-market": {
+      "name": "oma-market",
+      "description": "Research customer pain points, trends, and competitors through the"
+    },
+    "skills/oma-mobile": {
+      "name": "oma-mobile",
+      "description": "Implement Flutter, React Native, native Swift, or native Kotlin"
+    },
+    "skills/oma-observability": {
+      "name": "oma-observability",
+      "description": "Design or troubleshoot telemetry, SLOs, and incident diagnostics."
+    },
+    "skills/oma-orchestration": {
+      "name": "oma-orchestration",
+      "description": "Dispatch and supervise parallel specialist agents with durable task"
+    },
+    "skills/oma-pdf": {
+      "name": "oma-pdf",
+      "description": "Extract PDF text, headings, tables, and images into Markdown using"
+    },
+    "skills/oma-pm": {
+      "name": "oma-pm",
+      "description": "Turn product requirements into scoped tasks with dependencies and"
+    },
+    "skills/oma-qa": {
+      "name": "oma-qa",
+      "description": "Review changes for correctness, security, accessibility, and"
+    },
+    "skills/oma-recap": {
+      "name": "oma-recap",
+      "description": "Summarize AI conversation histories for a specified date or period."
+    },
+    "skills/oma-refactor": {
+      "name": "oma-refactor",
+      "description": "Restructure existing code while preserving observable behavior. Use"
+    },
+    "skills/oma-scholar": {
+      "name": "oma-scholar",
+      "description": "Search academic literature and generate, validate, or compare Knows"
+    },
+    "skills/oma-scm": {
+      "name": "oma-scm",
+      "description": "Manage Git branches, merges, conflicts, commits, and release"
+    },
+    "skills/oma-search": {
+      "name": "oma-search",
+      "description": "Find external documentation, web sources, or remote code with"
+    },
+    "skills/oma-security": {
+      "name": "oma-security",
+      "description": "Scan application source, agent skills, and MCP components, validate"
+    },
+    "skills/oma-skill-creation": {
+      "name": "oma-skill-creation",
+      "description": "Create or revise OMA skills and their references. Use for skill"
+    },
+    "skills/oma-slide": {
+      "name": "oma-slide",
+      "description": "Create, import, revise, or export presentation decks through the"
+    },
+    "skills/oma-tf-infra": {
+      "name": "oma-tf-infra",
+      "description": "Create or review Terraform infrastructure and plans. Use for cloud"
+    },
+    "skills/oma-translation": {
+      "name": "oma-translation",
+      "description": "Translate or revise localized UI strings and prose while preserving"
+    },
+    "skills/oma-unslop": {
+      "name": "oma-unslop",
+      "description": "Review or tighten copy for product screens, landing pages, and"
+    },
+    "skills/oma-video": {
+      "name": "oma-video",
+      "description": "Create videos through the OMA video CLI, or analyze and edit"
+    },
+    "skills/oma-voice": {
+      "name": "oma-voice",
+      "description": "Generate or transcribe speech with Voicebox or VoiceStudio, or"
+    }
+  }
+}

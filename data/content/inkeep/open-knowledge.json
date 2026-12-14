@@ -1,0 +1,76 @@
+{
+  "skills": {
+    "packages/server/assets/skills/discovery": {
+      "name": "open-knowledge-discovery",
+      "description": "Read when the user asks what OpenKnowledge is, wants to install it on a repository, wants to open or preview a single markdown file that is not part of an OpenKnowledge project, wants to share an OpenKnowledge project with collaborators, asks whether OpenKnowledge supports a particular capability,…"
+    },
+    "packages/server/assets/skills/packs/codebase-wiki": {
+      "name": "codebase-wiki",
+      "description": "How to work in a Codebase Wiki project (the `codebase-wiki` starter pack): an agent-authored, source-grounded wiki of the surrounding codebase. Read when the project has a `wiki/` knowledge base with `architecture/`, `modules/`, `flows/`, `concepts/`, and `guides/` sections plus `wiki/OVERVIEW.md`,…"
+    },
+    "packages/server/assets/skills/packs/entity-vault": {
+      "name": "personal-crm",
+      "description": "How to work in a Personal CRM project (the `entity-vault` starter pack, GBrain-compatible): a typed-entity vault of people, companies, meetings, and concepts, each a dossier with a rewritable summary plus an append-only timeline. Read when the project has these folders, OR when asked to capture…"
+    },
+    "packages/server/assets/skills/packs/knowledge-base": {
+      "name": "knowledge-base",
+      "description": "How to work in a Knowledge Base project (the `knowledge-base` starter pack). Read when the project has the three-layer source-grounded layout — `external-sources/` → `research/` → `articles/` — or when asked how this project is organized. Carries the layer model, per-folder rules, status flows, and…"
+    },
+    "packages/server/assets/skills/packs/knowledge-base/consolidate": {
+      "name": "consolidate-notes",
+      "description": "Promote existing research into a stable-status canonical article under `articles/` in a Knowledge Base project (the `knowledge-base` starter pack). Read when a decision has actually been made and the team wants the source-of-truth written down, or when asked to consolidate, canonicalize, promote…"
+    },
+    "packages/server/assets/skills/packs/knowledge-base/research": {
+      "name": "research-with-sources",
+      "description": "Investigate a topic against preserved sources and write a draft-status research article under `research/` in a Knowledge Base project (the `knowledge-base` starter pack). Read when asked to research a topic, compare options, synthesize sources, gather evidence, or extend an existing research doc.…"
+    },
+    "packages/server/assets/skills/packs/okf": {
+      "name": "okf-knowledge-base",
+      "description": "Open Knowledge Format (OKF) v0.2 guidance. Use when creating, reading, reviewing, or maintaining an OKF bundle; responding to OpenKnowledge `okf` plugin warnings; or choosing types, provenance, links, indexes, or logs."
+    },
+    "packages/server/assets/skills/packs/plain-notes": {
+      "name": "note-taking",
+      "description": "How to work in a Plain Notes project (the `plain-notes` starter pack): a flat notes/ folder plus a daily/ journal. The 'I just want to write' layout. Read when the project has these folders, OR when asked to jot a note, capture a quick thought, or write today's journal entry. Carries the linking…"
+    },
+    "packages/server/assets/skills/packs/software-lifecycle": {
+      "name": "software-lifecycle",
+      "description": "How to work in a Software Lifecycle project (the `software-lifecycle` starter pack): proposals → decisions → specs → postmortems, plus guides. Read when the project has these folders, or when asked how this project is organized. Carries the doc lifecycle, status flows, and per-folder agent…"
+    },
+    "packages/server/assets/skills/packs/software-lifecycle/frame-a-proposal": {
+      "name": "frame-a-proposal",
+      "description": "Frame a new design proposal (RFC-shape) under proposals/ — problem before solution, named beneficiary and observable change, real alternatives, honest drawbacks, and a live open-questions backlog. Read when asked to frame a proposal, write an RFC, propose a design, pitch a change, draft a PRD-style…"
+    },
+    "packages/server/assets/skills/packs/software-lifecycle/record-a-decision": {
+      "name": "record-a-decision",
+      "description": "Records an architecture decision as a Nygard/MADR-shaped ADR under decisions/ — capturing the context that forced the choice, the options weighed, the decision itself, and its consequences in both directions, plus the supersedes chain that keeps a decision log honest. Read when asked to record an…"
+    },
+    "packages/server/assets/skills/packs/software-lifecycle/review-a-design": {
+      "name": "review-a-design",
+      "description": "Reviews whether a design is SOUND — solving the right problem, derived from its stated goals and constraints — and emits ranked, evidence-backed findings, not edits. Read when asked to 'review this design', 'is this design sound', 'pressure-test this proposal', 'do a design review', 'does this…"
+    },
+    "packages/server/assets/skills/packs/software-lifecycle/write-a-postmortem": {
+      "name": "write-a-postmortem",
+      "description": "Write a blameless incident postmortem under postmortems/ following the Google SRE shape — evidence-based timeline, trigger vs root cause vs symptom, contributing factors, what went well, and owned+dated+verifiable action items. Read when asked to write a postmortem, do an incident review, run a…"
+    },
+    "packages/server/assets/skills/packs/software-lifecycle/write-a-spec": {
+      "name": "write-a-spec",
+      "description": "Scope a feature end to end and write an implementation spec under specs/ from an accepted proposal — current-system mapping, goals/non-goals, a Decision Log for one-way-door choices, a live Open Questions backlog, and a real migration + test plan. Read when asked to write a spec, scope this…"
+    },
+    "packages/server/assets/skills/packs/worldbuilding": {
+      "name": "worldbuilding",
+      "description": "How to work in a Worldbuilding project (the `worldbuilding` starter pack): a fiction encyclopedia of characters, settings, themes, factions, and lore. Read when the project has these folders, OR when asked to add a character, setting, faction, or piece of lore, or to check the world for internal…"
+    },
+    "packages/server/assets/skills/packs/writing-pipeline": {
+      "name": "writing-workflow",
+      "description": "How to work in a Writing Pipeline project (the `writing-pipeline` starter pack): a three-stage drafting flow, ideas → drafts → published. Read when the project has these folders, OR when asked to capture an idea, start or revise a draft, review a piece before it ships, or publish it. Carries the…"
+    },
+    "packages/server/assets/skills/project": {
+      "name": "open-knowledge",
+      "description": "Authoritative agent-runtime contract for working inside an OpenKnowledge project — a markdown-CRDT knowledge base exposed over MCP. Use whenever reading, listing, searching, editing, or linting any `.md` or `.mdx` file in the project, and before any `mcp__open-knowledge*` tool call (`exec`,…"
+    },
+    "packages/server/assets/skills/write-skill": {
+      "name": "open-knowledge-write-skill",
+      "description": "Use when the user wants to create, author, write, or design a new Agent Skill (a SKILL.md) — for OpenKnowledge or for their editors — including requests like 'help me write a skill', 'make a skill that…', 'turn this workflow into a skill', or improving an existing skill's triggering and discipline.…"
+    }
+  }
+}

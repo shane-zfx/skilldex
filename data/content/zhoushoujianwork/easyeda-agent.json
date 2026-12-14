@@ -1,0 +1,16 @@
+{
+  "skills": {
+    ".agents/skills/easyeda-agent": {
+      "name": "easyeda-agent",
+      "description": "通过本地 easyeda CLI、daemon 和连接器操作嘉立创EDA专业版（EasyEDA Pro）：依据需求与真实器件数据设计原理图、布局布线 PCB，并回读连接、几何、DRC 与保存结果。适用于已有工程操作及参数化电路设计。"
+    },
+    ".agents/skills/easyeda-repo-lookup": {
+      "name": "easyeda-repo-lookup",
+      "description": "只读查询 easyeda-agent 仓库的工具能力、实现、参数化样例与验证证据，适合在其他项目中复用 EDA 自动化经验。 Search the linked easyeda-agent checkout for capabilities, implementation, examples, and evidence; does not operate an EDA document."
+    },
+    ".agents/skills/easyeda-repo-maintain": {
+      "name": "easyeda-repo-maintain",
+      "description": "维护 easyeda-agent 仓库的 Skill、CLI、daemon、connector 与文档，补回可复用经验并组织验证和 Git 贡献。 Develop and contribute to the linked automation repository; use easyeda-agent for circuit design operations."
+    }
+  }
+}

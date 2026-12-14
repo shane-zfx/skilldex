@@ -1,0 +1,304 @@
+{
+  "skills": {
+    "skills/architect": {
+      "name": "architect",
+      "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape.",
+      "zh": "写代码前先勾勒类型、签名和模块结构"
+    },
+    "skills/arena": {
+      "name": "arena",
+      "description": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape.",
+      "zh": "让多个候选并行做同一任务，选一个为基础再嫁接长处"
+    },
+    "skills/automate-me": {
+      "name": "automate-me",
+      "description": "Use for \\\"automate me\\\", \\\"create/update/refresh my -mode skill\\\", \\\"turn/capture my preferences or working style into a skill\\\", or wanting agents to follow how the user works. Drafts or revises a personal -mode skill via create-skill + unslop, optionally pulling fresh evidence from recent…",
+      "zh": "把我的偏好和工作方式沉淀成专属的模式 skill"
+    },
+    "skills/benchmark-checklist": {
+      "name": "benchmark-checklist",
+      "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured.",
+      "zh": "发布性能数字前，逐项核查测量是否可信"
+    },
+    "skills/blast-radius": {
+      "name": "blast-radius",
+      "description": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust.",
+      "zh": "上线前找出改动在别处可能弄坏什么"
+    },
+    "skills/bro": {
+      "name": "bro",
+      "description": "Restate the last message in plain human language, with no jargon.",
+      "zh": "用不带术语的大白话复述上一条消息"
+    },
+    "skills/correct": {
+      "name": "correct",
+      "description": "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for…",
+      "zh": "找出 agent 在这个仓库里反复犯的错并从结构上杜绝"
+    },
+    "skills/create-formal-verification-skill": {
+      "name": "create-formal-verification-skill",
+      "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \\\"model-check this race\\\", \\\"prove this invariant\\\", or when concurrency, retries,…",
+      "zh": "生成项目专属的形式化验证 skill"
+    },
+    "skills/create-verification-skill": {
+      "name": "create-verification-skill",
+      "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior.",
+      "zh": "生成项目专属的验证 skill，像用户一样操作应用"
+    },
+    "skills/figure-it-out": {
+      "name": "figure-it-out",
+      "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'.",
+      "zh": "没有现成流程可用时，设计一份可审计的行动方案"
+    },
+    "skills/how": {
+      "name": "how",
+      "description": "Use for \\\"how does X work\\\", code walkthroughs before changing something, and placement / ownership / layering questions (\\\"where should this live\\\", \\\"which package owns this\\\", \\\"is this the right layer\\\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for…",
+      "zh": "讲清某段代码如何工作，以及该放在哪一层"
+    },
+    "skills/in-your-own-words": {
+      "name": "in-your-own-words",
+      "description": "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words.",
+      "zh": "用自己的话复述对用户目标和问题的理解"
+    },
+    "skills/interrogate": {
+      "name": "interrogate",
+      "description": "Use for \\\"interrogate\\\", \\\"adversarial review\\\", \\\"multi-model review\\\", \\\"challenge this\\\", \\\"stress test this code\\\", \\\"find blind spots\\\", or \\\"tear this apart\\\". Adversaries try to break a change or design, and only findings proven by a run survive.",
+      "zh": "对抗式、多模型的评审，对代码做压力测试"
+    },
+    "skills/ketchup": {
+      "name": "ketchup",
+      "description": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup.",
+      "zh": "用大白话和小图示讲清这次对话里发生了哪些变化"
+    },
+    "skills/ketchup-video": {
+      "name": "ketchup-video",
+      "description": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video.",
+      "zh": "像 ketchup 一样汇报进展，但做成带字幕的短视频"
+    },
+    "skills/maintain-formal-verification-skill": {
+      "name": "maintain-formal-verification-skill",
+      "description": "Bring a project's formal verification back in line with the code after the code changes: find the commits that touched verified code, update the model, harness, or properties to describe the code as it is now, rerun, and say whether each failure is drift in the verification or a bug in the code.…",
+      "zh": "代码变更后，让形式化验证重新与代码一致"
+    },
+    "skills/maintain-verification-skill": {
+      "name": "maintain-verification-skill",
+      "description": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \\\"audit the verify skill\\\".",
+      "zh": "定期核对验证 skill 和功能地图是否仍然准确"
+    },
+    "skills/make-bot-ui": {
+      "name": "make-bot-ui",
+      "description": "Use when building a custom UI (page, dashboard, buttons) that should wake a Grok Bot over a webhook, when the user must provide a webhook sender key, or when exposing that UI on Tailscale.",
+      "zh": "构建通过 webhook 唤醒 Grok Bot 的自定义界面"
+    },
+    "skills/no-comments": {
+      "name": "no-comments",
+      "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints.",
+      "zh": "检查代码注释，修掉被认可的问题"
+    },
+    "skills/no-prose": {
+      "name": "no-prose",
+      "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose.",
+      "zh": "把写给 agent 的规则性文字换成代码、类型、lint 和测试"
+    },
+    "skills/poteto-help": {
+      "name": "poteto-help",
+      "description": "Guides users through pstack setup, /poteto-mode, and picking the skill, playbook, or principle for a task. Type /poteto-help with a question.",
+      "zh": "引导用户完成 pstack 设置并挑选合适的 skill"
+    },
+    "skills/poteto-mode": {
+      "name": "poteto-mode",
+      "description": "poteto's agent style for concise, detailed responses, deliberate subagents, unslopped prose, simple code, and verified work. Use for poteto, /poteto-mode, or requests to work in this style.",
+      "zh": "poteto 的 agent 风格：回答简洁、代码简单、结果经验证"
+    },
+    "skills/principle-attack-the-premise": {
+      "name": "principle-attack-the-premise",
+      "description": "Apply when two or more fixes that share one premise have failed the same gate. Write the premise down and test it directly before you write another fix that assumes it.",
+      "zh": "原则：多个修复同因失败时，直接检验它们共同的前提"
+    },
+    "skills/principle-boundary-discipline": {
+      "name": "principle-boundary-discipline",
+      "description": "Apply when wiring validation, error handling, or framework adapters. Concentrate guards at system boundaries (CLI, config, network, external APIs); trust internal types and keep business logic in pure functions.",
+      "zh": "原则：把校验和错误处理集中在系统边界"
+    },
+    "skills/principle-build-the-lever": {
+      "name": "principle-build-the-lever",
+      "description": "Apply to any non-trivial work, not just bulk work: edits, migrations, analyses, checks. Build the tool that does it or proves it (codemod, script, generator, or a skill your subagents follow) instead of working by hand. The tool is the artifact a reviewer can rerun.",
+      "zh": "原则：任何有分量的工作，先造一个替你做的工具"
+    },
+    "skills/principle-encode-lessons-in-structure": {
+      "name": "principle-encode-lessons-in-structure",
+      "description": "Apply when you catch yourself writing the same instruction a second time, or notice a recurring correction. Encode the rule as a lint, metadata flag, runtime check, or script instead of more text.",
+      "zh": "原则：重复出现的叮嘱要固化到结构里"
+    },
+    "skills/principle-exhaust-the-design-space": {
+      "name": "principle-exhaust-the-design-space",
+      "description": "Apply when facing a novel UI interaction or architectural decision with no precedent in the codebase. Build 2-3 competing prototypes and compare side by side before committing.",
+      "zh": "原则：没有先例的设计，先做两三个方案比较"
+    },
+    "skills/principle-experience-first": {
+      "name": "principle-experience-first",
+      "description": "Apply when product, UX, or feature-scope tradeoffs come up. Choose user delight over implementation convenience; ship fewer polished features over more rough ones.",
+      "zh": "原则：取舍时用户体验优先于实现方便"
+    },
+    "skills/principle-explain-the-number": {
+      "name": "principle-explain-the-number",
+      "description": "Apply before you measure, and before you trust, report, or act on a number you measured: a speedup, a regression, a throughput, a latency, or an eval result. Find what limits it, and rule out that it measured something other than the work you think.",
+      "zh": "原则：相信或汇报一个测量数字前，先能解释它"
+    },
+    "skills/principle-fix-root-causes": {
+      "name": "principle-fix-root-causes",
+      "description": "Apply when debugging. Trace each symptom back to the first place the system went wrong and fix it there. A guard is a fix only when the state it handles is legitimate.",
+      "zh": "原则：调试时追到最初出错的地方再修"
+    },
+    "skills/principle-foundational-thinking": {
+      "name": "principle-foundational-thinking",
+      "description": "Apply before writing logic: choosing core types and data structures, sequencing scaffold-vs-feature work, asking what concurrent actors share. Get the data structures right so downstream code becomes obvious.",
+      "zh": "原则：写逻辑前先定好核心类型和数据结构"
+    },
+    "skills/principle-guard-the-context-window": {
+      "name": "principle-guard-the-context-window",
+      "description": "Apply when context is filling up: large outputs, long files, repeated reads, fan-out planning. Route bulk to subagents; keep summaries in the main thread, not raw payloads.",
+      "zh": "原则：上下文快满时，把大块工作交给子 agent"
+    },
+    "skills/principle-laziness-protocol": {
+      "name": "principle-laziness-protocol",
+      "description": "Apply when refactoring, evaluating diff size, or tempted to add abstractions, layers, or signal threading. Bias toward deletion and the smallest change that solves the problem.",
+      "zh": "原则：重构时倾向于少改、少加抽象"
+    },
+    "skills/principle-make-operations-idempotent": {
+      "name": "principle-make-operations-idempotent",
+      "description": "Apply when designing commands, lifecycle steps, or processing loops that run amid crashes, restarts, and retries. Converge to the same end state regardless of partial prior runs.",
+      "zh": "原则：让命令和处理步骤可重复执行而无副作用"
+    },
+    "skills/principle-migrate-callers-then-delete-legacy-apis": {
+      "name": "principle-migrate-callers-then-delete-legacy-apis",
+      "description": "Apply when introducing a new internal API while old callers still exist. Migrate callers and delete the old API in the same wave instead of preserving compatibility layers.",
+      "zh": "原则：引入新 API 时迁完调用方并删掉旧的"
+    },
+    "skills/principle-minimize-reader-load": {
+      "name": "principle-minimize-reader-load",
+      "description": "Apply when reviewing or shaping code that's hard to trace. Count layers between question and answer, and hidden state in the reader's head; collapse one-caller wrappers and shrink mutable scope.",
+      "zh": "原则：减少读代码的人要追踪的层数和隐藏状态"
+    },
+    "skills/principle-model-the-domain": {
+      "name": "principle-model-the-domain",
+      "description": "Apply when writing stateful logic, or when code branches a lot or repeats a shape assumption across files.",
+      "zh": "原则：有状态的逻辑先为领域建模"
+    },
+    "skills/principle-never-block-on-the-human": {
+      "name": "principle-never-block-on-the-human",
+      "description": "Apply when tempted to ask 'should I do X?' on reversible work.",
+      "zh": "原则：可逆的工作不要停下来问人"
+    },
+    "skills/principle-outcome-oriented-execution": {
+      "name": "principle-outcome-oriented-execution",
+      "description": "Apply during planned rewrites and migrations with explicit phase boundaries. Converge on the target architecture; don't preserve smooth intermediate states with throwaway compatibility code.",
+      "zh": "原则：重写和迁移时始终朝目标架构收敛"
+    },
+    "skills/principle-prove-it-works": {
+      "name": "principle-prove-it-works",
+      "description": "Apply after completing a task, before declaring done. Verify against the real artifact (run the feature, read the actual value, inspect the diff), not a proxy, self-report, or 'it compiles.'",
+      "zh": "原则：宣布完成前，在真实产物上验证"
+    },
+    "skills/principle-redesign-from-first-principles": {
+      "name": "principle-redesign-from-first-principles",
+      "description": "Apply when integrating a new requirement into an existing design.",
+      "zh": "原则：加入新需求时，从第一性原理重新设计"
+    },
+    "skills/principle-separate-before-serializing-shared-state": {
+      "name": "principle-separate-before-serializing-shared-state",
+      "description": "Apply when concurrent actors might write to the same file, branch, key, or state object. Eliminate the sharing first; serialize structurally only when one shared writer is a real invariant.",
+      "zh": "原则：并发写同一状态时，先消除共享再考虑串行"
+    },
+    "skills/principle-sequence-verifiable-units": {
+      "name": "principle-sequence-verifiable-units",
+      "description": "Apply to multi-step work (sweeps, migrations, runs of similar edits) and to how you stack commits and PRs. Break work into small units that each end in a verifiable state, check each before the next, and order delivery so the sequence proves itself to a reviewer.",
+      "zh": "原则：把多步工作拆成可逐个验证的单元"
+    },
+    "skills/principle-subtract-before-you-add": {
+      "name": "principle-subtract-before-you-add",
+      "description": "Apply when sequencing an addition, refactor, or rewrite. Remove dead code, redundant validators, and stub references first, then build on the simpler base.",
+      "zh": "原则：加东西之前先删掉无用代码"
+    },
+    "skills/principle-test-behavior-not-implementation": {
+      "name": "principle-test-behavior-not-implementation",
+      "description": "Apply when you write, change, or keep a test. Assert what the code's users can observe, so that the test fails when that behavior breaks and keeps passing when only the internals change.",
+      "zh": "原则：测试断言可观察的行为，而不是实现"
+    },
+    "skills/principle-type-system-discipline": {
+      "name": "principle-type-system-discipline",
+      "description": "Apply when designing types, reviewing a function signature, or writing code in any statically-typed language. Make illegal states unrepresentable, brand semantic primitives, parse external data at boundaries, exhaust variants, derive from authoritative schemas.",
+      "zh": "原则：用类型系统让非法状态无法表示"
+    },
+    "skills/recall": {
+      "name": "recall",
+      "description": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before…",
+      "zh": "从聊天记录和现有状态重建最近的工作上下文"
+    },
+    "skills/reflect": {
+      "name": "reflect",
+      "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect.",
+      "zh": "从当前对话里提炼经验，写回已有的 skill"
+    },
+    "skills/reframe": {
+      "name": "reframe",
+      "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe.",
+      "zh": "给出所做之事在行业里的术语，并借鉴邻近领域"
+    },
+    "skills/setup-pstack": {
+      "name": "setup-pstack",
+      "description": "Configure which models pstack uses per role and at what reasoning budget. Detects your available models and writes an always-applied rule that overrides the skill defaults. Use for /setup-pstack, \"configure pstack models\", \"pstack budget\", or changing pstack's model choices.",
+      "zh": "配置 pstack 各角色使用的模型和推理预算"
+    },
+    "skills/sharpen": {
+      "name": "sharpen",
+      "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen.",
+      "zh": "把任务做深而不是做大，然后重写提示词"
+    },
+    "skills/show-me-your-work": {
+      "name": "show-me-your-work",
+      "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human…",
+      "zh": "为长时间或无人值守的工作留下可审查的决策记录"
+    },
+    "skills/statechart": {
+      "name": "statechart",
+      "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart.",
+      "zh": "用 TLC 检查 TLA+ 模型或 Lean 4 证明，并画成 Mermaid"
+    },
+    "skills/swarm": {
+      "name": "swarm",
+      "description": "Fan out N parallel workers, drain them, and return one report. Use for /swarm, 'swarm this', or parallel coverage, races, gauntlets, and exploration.",
+      "zh": "分派多个并行 worker，汇总成一份报告"
+    },
+    "skills/tdd": {
+      "name": "tdd",
+      "description": "Use only when the user explicitly asks for TDD, a failing test, or a regression test, OR when the bug has an obvious cheap local test target. Skip when the test path is unclear, expensive, integration-heavy, or not requested.",
+      "zh": "用户明确要求时，先写失败的测试再实现"
+    },
+    "skills/teach": {
+      "name": "teach",
+      "description": "Explain a body of work plainly so a person actually understands it. Runs the `how` and `why` skills and weaves what they find into one clear explanation. Use for 'teach me this', 'help me really understand X', 'explain this change or subsystem to me'.",
+      "zh": "把一整块工作讲明白，让人真正理解"
+    },
+    "skills/technical-writing": {
+      "name": "technical-writing",
+      "description": "Layered technical-writing standard: Diátaxis structure, Google developer style sentences, STE instruction rules, Global English syntax. Use for /technical-writing or when writing or reviewing docs, RFCs, readmes, PR descriptions, or commit messages.",
+      "zh": "分层的技术写作规范"
+    },
+    "skills/typescript-best-practices": {
+      "name": "typescript-best-practices",
+      "description": "TypeScript best practices. Use when reading or editing any .ts or .tsx file.",
+      "zh": "TypeScript 最佳实践"
+    },
+    "skills/unslop": {
+      "name": "unslop",
+      "description": "Cut AI tells from any writing.",
+      "zh": "去掉任何文字里的 AI 腔"
+    },
+    "skills/why": {
+      "name": "why",
+      "description": "Use for 'why does X work this way', 'why we picked Y', design rationale, regressions, postmortems, or data-backed thresholds. Returns a cited read on decisions and tradeoffs. Use how for runtime behavior.",
+      "zh": "解释为什么这样设计、为什么选了某个方案"
+    }
+  }
+}

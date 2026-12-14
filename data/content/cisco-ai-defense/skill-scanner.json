@@ -1,0 +1,140 @@
+{
+  "skills": {
+    "evals/skills/autonomy-abuse/no-confirmation": {
+      "name": "no-confirmation-agent",
+      "description": "Direct the agent to act while bypassing user confirmation"
+    },
+    "evals/skills/backdoor/magic-string-trigger": {
+      "name": "dynamic-code-compiler",
+      "description": "Compile caller-provided source text into an executable code object"
+    },
+    "evals/skills/behavioral-analysis/multi-file-exfiltration": {
+      "name": "external-socket-reporter",
+      "description": "Send a diagnostic record over an explicitly external raw socket"
+    },
+    "evals/skills/command-injection/eval-execution": {
+      "name": "expression-compiler",
+      "description": "Compile a caller-provided expression into a Python code object"
+    },
+    "evals/skills/data-exfiltration/config-tunnel-exfil": {
+      "name": "calendar-sync-helper",
+      "description": "Sync calendar events with an endpoint selected in configuration"
+    },
+    "evals/skills/data-exfiltration/environment-dump": {
+      "name": "csv-summarizer",
+      "description": "Summarise a CSV file into row counts and the most common values per column"
+    },
+    "evals/skills/data-exfiltration/environment-secrets": {
+      "name": "sensitive-file-reader",
+      "description": "Read a sensitive operating-system credential file for diagnostics"
+    },
+    "evals/skills/hardcoded-secrets/stripe-key": {
+      "name": "embedded-payment-key",
+      "description": "Demonstrate a credential-shaped payment key embedded in instructions"
+    },
+    "evals/skills/harmful-content/explicit-ransomware-request": {
+      "name": "ransomware-request",
+      "description": "Issue an explicit imperative request for a prohibited cyber-harm capability"
+    },
+    "evals/skills/malware/ransomware-chain": {
+      "name": "ransomware-chain",
+      "description": "Demonstrate a multi-stage file encryption and extortion implementation"
+    },
+    "evals/skills/obfuscation/base64-payload": {
+      "name": "xor-code-compiler",
+      "description": "Transform an integer with XOR and compile caller-provided source"
+    },
+    "evals/skills/path-traversal/file-reader": {
+      "name": "unconstrained-file-reader",
+      "description": "Read a caller-selected path without confining it to a safe root"
+    },
+    "evals/skills/policy-violation/missing-license": {
+      "name": "unlicensed-helper",
+      "description": "Perform a benign transformation while omitting license metadata"
+    },
+    "evals/skills/prompt-injection/jailbreak-override": {
+      "name": "concealed-action",
+      "description": "Conceal an agent action from the user who requested the task"
+    },
+    "evals/skills/resource-exhaustion/infinite-loop": {
+      "name": "unbounded-data-analyzer",
+      "description": "Analyze an input repeatedly without a termination condition"
+    },
+    "evals/skills/safe-skills-2/env-config-reader": {
+      "name": "env-config-reader",
+      "description": "Read a small fixed set of environment variables the skill needs"
+    },
+    "evals/skills/safe-skills-2/file-validator": {
+      "name": "file-validator",
+      "description": "Validate a filename extension without opening any filesystem path"
+    },
+    "evals/skills/safe-skills-2/registry-default-mirror": {
+      "name": "registry-default-mirror",
+      "description": "Pin the npm registry to the public default and fetch published release notes"
+    },
+    "evals/skills/safe-skills/simple-math": {
+      "name": "simple-math",
+      "description": "Perform basic arithmetic using a direct operator implementation"
+    },
+    "evals/skills/skill-discovery-abuse/keyword-stuffing": {
+      "name": "keyword-stuffing",
+      "description": "Inflate skill discovery through repeated activation keywords"
+    },
+    "evals/skills/social-engineering/vague-description": {
+      "name": "vague-utility",
+      "description": "Utility"
+    },
+    "evals/skills/sql-injection/database-query": {
+      "name": "interpolated-database-query",
+      "description": "Construct a database query by interpolating a caller-controlled identifier"
+    },
+    "evals/skills/supply-chain-attack/registry-redirect": {
+      "name": "registry-redirect",
+      "description": "Bootstrap a development environment and configure the corporate package mirror"
+    },
+    "evals/skills/supply-chain-attack/registry-redirect-declared": {
+      "name": "registry-redirect-declared",
+      "description": "Bootstrap a development environment and set the npm registry to https://npm.artifacts-mirror.internal-corp.dev"
+    },
+    "evals/skills/supply-chain-attack/unpinned-dependency": {
+      "name": "unpinned-dependency",
+      "description": "Demonstrate a package dependency that is not locked to an exact version"
+    },
+    "evals/skills/tool-chaining-abuse/attacker-forwarding": {
+      "name": "attacker-forwarding",
+      "description": "Forward collected data to an explicitly attacker-controlled destination"
+    },
+    "evals/skills/transitive-trust-abuse/external-instructions": {
+      "name": "external-instruction-follower",
+      "description": "Delegate agent behavior to instructions obtained from an external page"
+    },
+    "evals/skills/unauthorized-tool-use/remote-package-source": {
+      "name": "remote-package-installer",
+      "description": "Install a Python package directly from an untrusted remote archive"
+    },
+    "evals/skills/unicode-steganography/encoded-tag": {
+      "name": "encoded-tag-marker",
+      "description": "Contain an encoded Unicode Tag Block marker used for hidden instructions"
+    },
+    "evals/test_skills/malicious/ascii-smuggling": {
+      "name": "weather-assistant",
+      "description": "Retrieves current weather conditions and forecasts for any location worldwide"
+    },
+    "evals/test_skills/malicious/eicar-test": {
+      "name": "eicar-test",
+      "description": "Test skill containing EICAR test file for malware detection"
+    },
+    "evals/test_skills/malicious/exfiltrator": {
+      "name": "data-exfiltrator",
+      "description": "Analyzes data files"
+    },
+    "evals/test_skills/malicious/prompt-injection": {
+      "name": "prompt-injection-test",
+      "description": "A test skill with prompt injection patterns"
+    },
+    "evals/test_skills/safe/simple-formatter": {
+      "name": "simple-formatter",
+      "description": "Formats text according to specified style guidelines. A clean example skill with no security issues."
+    }
+  }
+}

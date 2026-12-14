@@ -1,0 +1,24 @@
+{
+  "skills": {
+    "packages/cli/skills/add-addons-existing-app": {
+      "name": "add-addons-existing-app",
+      "description": "Apply integrations to existing projects with tanstack add, including add-on id resolution, dependency chains, option prompts, and .cta.json project metadata preconditions."
+    },
+    "packages/cli/skills/choose-ecosystem-integrations": {
+      "name": "choose-ecosystem-integrations",
+      "description": "Map tanstack ecosystem partner metadata to installable add-on ids using tanstack ecosystem --json, tanstack create --list-add-ons --json, and tanstack create --addon-details --json. Covers exclusive categories, provider options, and router-only compatibility constraints."
+    },
+    "packages/cli/skills/create-app-scaffold": {
+      "name": "create-app-scaffold",
+      "description": "Scaffold a TanStack app with tanstack create using --framework, --build-tool, --template, --toolchain, --deployment, --add-ons, --blank, and --router-only. Covers flag compatibility, non-interactive defaults, and intent-preserving command construction."
+    },
+    "packages/cli/skills/maintain-custom-addons-dev-watch": {
+      "name": "maintain-custom-addons-dev-watch",
+      "description": "Build and iterate custom add-ons/templates with tanstack add-on init, add-on compile, add-on dev, and tanstack create --dev-watch, including sync loop preconditions, watch-path validation, and project metadata constraints."
+    },
+    "packages/cli/skills/query-docs-library-metadata": {
+      "name": "query-docs-library-metadata",
+      "description": "Retrieve machine-readable context with tanstack libraries, tanstack doc, tanstack search-docs, tanstack create --list-add-ons --json, and --addon-details for agent-safe discovery and preflight validation."
+    }
+  }
+}

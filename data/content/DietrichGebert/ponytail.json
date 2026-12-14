@@ -1,0 +1,74 @@
+{
+  "skills": {
+    ".openclaw/skills/ponytail": {
+      "name": "ponytail",
+      "description": "Lazy senior dev mode for any coding task: the smallest change that fully solves it, and a reply a busy human understands in one read.",
+      "zh": "懒人资深开发模式：用最小改动彻底解决问题"
+    },
+    ".openclaw/skills/ponytail-audit": {
+      "name": "ponytail-audit",
+      "description": "Quality audit of the whole repo: bugs, security, real load, missing tests, speed, and what to delete. Most important first.",
+      "zh": "全仓库质量审计：bug、安全、负载、缺测试、该删的"
+    },
+    ".openclaw/skills/ponytail-debt": {
+      "name": "ponytail-debt",
+      "description": "Harvest every shortcut: comment into one debt ledger, so deferrals get tracked instead of forgotten. One-shot report.",
+      "zh": "把所有 shortcut 注释汇总成一份技术债清单"
+    },
+    ".openclaw/skills/ponytail-gain": {
+      "name": "ponytail-gain",
+      "description": "Show ponytail measured impact as a scoreboard: less code, less cost, more speed, from the agentic benchmark averages. One-shot display.",
+      "zh": "展示 ponytail 在代码量、成本和速度上的实测收益"
+    },
+    ".openclaw/skills/ponytail-help": {
+      "name": "ponytail-help",
+      "description": "Quick reference for ponytail's modes, skills, and commands. One-shot display.",
+      "zh": "ponytail 各模式、skill 和命令的速查"
+    },
+    ".openclaw/skills/ponytail-review": {
+      "name": "ponytail-review",
+      "description": "Quality review of a diff: bugs, security, real load, missing tests, speed, and what to delete. Each finding says what goes wrong and how to fix it.",
+      "zh": "评审一次改动：逻辑、安全、负载、测试、速度"
+    },
+    ".openclaw/skills/ponytail-task-to-pr": {
+      "name": "ponytail-task-to-pr",
+      "description": "A task in, a reviewed GitHub PR out: code, PR, then review rounds that fix every comment until nothing is left. Runs only when called.",
+      "zh": "把任务做成 GitHub PR，并反复评审修复到没有问题"
+    },
+    "skills/ponytail": {
+      "name": "ponytail",
+      "description": "Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. Use on any coding task (writing, fixing, refactoring, reviewing, choosing dependencies) and when the user says \"ponytail\", \"be lazy\", \"simplest solution\", \"yagni\", or complains…",
+      "zh": "懒人资深开发模式：用最小改动彻底解决问题"
+    },
+    "skills/ponytail-audit": {
+      "name": "ponytail-audit",
+      "description": "Quality audit of a whole repo: bugs, security holes, what breaks under real load, risky code without tests, slow paths, and what to delete, merge or split. Ranked, each finding explained in plain English. One-shot report, changes nothing. Use for \"audit this codebase\", \"review the whole repo\",…",
+      "zh": "全仓库质量审计：bug、安全、负载、缺测试、该删的"
+    },
+    "skills/ponytail-debt": {
+      "name": "ponytail-debt",
+      "description": "List every `shortcut:` comment (and older `ponytail:` ones) as a debt ledger. One-shot report, changes nothing. Use for \"ponytail debt\", \"what did ponytail defer\", \"list the shortcuts\", /ponytail-debt.",
+      "zh": "把所有 shortcut 注释汇总成一份技术债清单"
+    },
+    "skills/ponytail-gain": {
+      "name": "ponytail-gain",
+      "description": "Show ponytail's measured savings (code, cost, speed) from the benchmark. One-shot display. Use for /ponytail-gain, \"what does ponytail save\", \"ponytail impact\".",
+      "zh": "展示 ponytail 在代码量、成本和速度上的实测收益"
+    },
+    "skills/ponytail-help": {
+      "name": "ponytail-help",
+      "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\".",
+      "zh": "ponytail 各模式、skill 和命令的速查"
+    },
+    "skills/ponytail-review": {
+      "name": "ponytail-review",
+      "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"review this\", \"code review\", \"review the…",
+      "zh": "评审一次改动：逻辑、安全、负载、测试、速度"
+    },
+    "skills/ponytail-task-to-pr": {
+      "name": "ponytail-task-to-pr",
+      "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes and posts on GitHub, so run it only when…",
+      "zh": "把任务做成 GitHub PR，并反复评审修复到没有问题"
+    }
+  }
+}

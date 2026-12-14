@@ -1,0 +1,76 @@
+{
+  "skills": {
+    ".agents/skills/upgrading-core-dependencies": {
+      "name": "upgrading-core-dependencies",
+      "description": "Use when upgrading a ThinkRail core dependency, i.e. one the host works around and tracks in a compatibility registry (for example pi or Electrobun/Hutch), or when asked to update core dependencies without naming one. Not for routine bumps of other packages."
+    },
+    "packages/pi-thinkrail-workflow/skills/asking-user-questions": {
+      "name": "asking-user-questions",
+      "description": "Use when composing an ask_user_question round inside a workflow, or when a workflow skill names it at a question step. Shared norms for the tool — not a workflow, nothing to execute."
+    },
+    "packages/pi-thinkrail-workflow/skills/brainstorming": {
+      "name": "brainstorming",
+      "description": "Use before implementing a feature, a change in behavior, or a bug fix — however small. Not for questions, checks, or edits that change no behavior (typos, documentation or configuration only, mechanical refactors)."
+    },
+    "packages/pi-thinkrail-workflow/skills/choosing-a-workflow": {
+      "name": "choosing-a-workflow",
+      "description": "Use at the start of new project onboarding, PR lifecycle work including PR checks, reviewing a pull request you are not shipping, or any change to what the product does — a feature, a behavior change, or a bug fix. Not for continuing work already routed to a workflow, non-PR questions, checks,…"
+    },
+    "packages/pi-thinkrail-workflow/skills/importing-a-codebase": {
+      "name": "importing-a-codebase",
+      "description": "Use when asked to create the initial spec graph for an existing codebase that has source code but no specs. Normally reached via setting-up-a-project."
+    },
+    "packages/pi-thinkrail-workflow/skills/reviewing-a-pr": {
+      "name": "reviewing-a-pr",
+      "description": "Use when asked to review a pull request you are not shipping — by link, by number, or picked from a prompt's pull-request completion. Not for creating, syncing or fixing your own PR, and not for reviewing a plan step's change set."
+    },
+    "packages/pi-thinkrail-workflow/skills/setting-up-a-project": {
+      "name": "setting-up-a-project",
+      "description": "Use when asked to set up, onboard, initialize, or spec a project with no spec graph, or when invoked by the app's Set-up-project card. Not for ordinary work in an already-specced project."
+    },
+    "packages/pi-thinkrail-workflow/skills/shipping-a-pr": {
+      "name": "shipping-a-pr",
+      "description": "Use when finished work needs to ship as a pull request, or when creating, syncing, updating metadata, checking status, monitoring CI, or addressing review comments on a PR. Not for reviewing a PR you are not shipping."
+    },
+    "packages/pi-thinkrail-workflow/skills/starting-a-new-project": {
+      "name": "starting-a-new-project",
+      "description": "Use when the workspace is empty, has no code, and the user brings a raw project idea. Normally reached via setting-up-a-project; not for an existing project."
+    },
+    "packages/pi-thinkrail-workflow/skills/writing-specs": {
+      "name": "writing-specs",
+      "description": "Use when a workflow step drafts or revises a spec artifact — a goal-and-requirements, an architecture, or a module SPEC — or when a workflow skill names it at such a step. The shared quality bar for specs — not a workflow, nothing to execute."
+    },
+    "packages/pi-thinkrail-workflow/skills/writing-workflow-skills": {
+      "name": "writing-workflow-skills",
+      "description": "Use when adding a new workflow skill to pi-thinkrail-workflow, changing an existing workflow skill's role, trigger, handoff, or structure, or checking a workflow skill against the workflow system's rules. Not for authoring general-purpose skills outside this package."
+    },
+    "packages/pi-todos/skills/todos": {
+      "name": "todos",
+      "description": "Use when the user asks for a shared plan, a task needs at least three substantive execution steps, or a loose TODO is pending. Without an explicit plan request, not for one-shot answers or checks, or one- to two-step work that is not already in the list."
+    },
+    "packages/server/skills/about-thinkrail": {
+      "name": "about-thinkrail",
+      "description": "Use when the user asks what ThinkRail is, how ThinkRail or its features work (workspaces, worktrees, specs, artifacts, plans, review, PR review, session insights, subagents, voice input, extensions, pi packages, themes, fonts, languages), where a setting or UI control lives, keyboard shortcuts,…"
+    },
+    "packages/server/skills/configuring-thinkrail": {
+      "name": "configuring-thinkrail",
+      "description": "Use when the user asks to set up, configure, tune, or health-check ThinkRail itself — checking git, gh, JetBrains Central, providers, default and review models, skills from other agents, MCP servers, external editors, projects folder, voice input, appearance, or language — especially right after…"
+    },
+    "packages/server/skills/making-thinkrail-extensions": {
+      "name": "making-thinkrail-extensions",
+      "description": "Use when the user asks you to make, change, rebuild, switch off or remove a ThinkRail extension — agent tools with their own chat cards, settings or skills, added to ThinkRail as a package — or asks why one they made did not load. You write it to a local folder, build it with…"
+    },
+    "packages/server/skills/managing-mcp-servers": {
+      "name": "managing-mcp-servers",
+      "description": "Use when the user asks to add, change, remove, enable or disable an MCP server, or when an MCP tool is missing, needs sign-in, fails, or was blocked. ThinkRail runs pi in-process, so there is no `pi` command to call."
+    },
+    "packages/spec-graph/skills/spec-graph": {
+      "name": "spec-graph",
+      "description": "Use when locating, reading, creating, updating, or validating project specs, or when work is governed by or may alter a documented boundary, contract, invariant, behavior, or architecture decision."
+    },
+    "thinkrail-extensions/web-access/skills/librarian": {
+      "name": "librarian",
+      "description": "Research open-source libraries with evidence-backed answers and GitHub permalinks. Use when the user asks about library internals, needs implementation details with source code references, wants to understand why something was changed, or needs authoritative answers backed by actual code. Excels at…"
+    }
+  }
+}

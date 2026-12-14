@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "skills/branch-pr": {
+      "name": "gentle-ai-branch-pr",
+      "description": "Prepare pull requests using the target repository's contribution policy. Trigger: creating, opening, or preparing PRs for review."
+    },
+    "skills/chained-pr": {
+      "name": "gentle-ai-chained-pr",
+      "description": "Trigger: PRs over 400 lines, stacked PRs, review slices. Split oversized changes into chained PRs that protect review focus."
+    },
+    "skills/cognitive-doc-design": {
+      "name": "gentle-ai-cognitive-doc-design",
+      "description": "Design docs that reduce cognitive load. Trigger: writing guides, READMEs, RFCs, onboarding, architecture, or review-facing docs."
+    },
+    "skills/comment-writer": {
+      "name": "gentle-ai-comment-writer",
+      "description": "Write warm, direct collaboration comments. Trigger: PR feedback, issue replies, reviews, Slack messages, or GitHub comments."
+    },
+    "skills/design": {
+      "name": "gentle-design",
+      "description": "Trigger: design a screen or page, mockup, landing page, UI directions, artboards, try a different approach, design system sync. HTML design directions in design/<slug>/."
+    },
+    "skills/gentle-ai": {
+      "name": "gentle-ai",
+      "description": "Gentle AI harness discipline for Pi work: clarify first, track ODD work, applicable test-first by default, delegate when useful, protect review workload."
+    },
+    "skills/gentle-ui-design": {
+      "name": "gentle-ui-design",
+      "description": "Trigger: product interface design, web UI, design critique, browsing experience, responsive layout. Guide usable interfaces for the current project."
+    },
+    "skills/issue-creation": {
+      "name": "gentle-ai-issue-creation",
+      "description": "Create and triage GitHub issues from repository evidence. Trigger: issue creation, bug reports, feature requests, or issue approval."
+    },
+    "skills/judgment-day": {
+      "name": "gentle-ai-judgment-day",
+      "description": "Trigger: judgment day, judgement day, dual review, adversarial review, juzgar. Run explicit blind dual review with at most two scoped fix/re-judgment rounds."
+    },
+    "skills/provider-defect-report": {
+      "name": "gentle-ai-provider-defect-report",
+      "description": "Trigger: Gentle AI provider defect, report a gentle-ai defect, gentle-ai invocation failure or refusal, provider-defect consent handoff. Classify, ask consent, privacy-scrub, and report or comment on gentle-ai issues."
+    },
+    "skills/rdd-defect-workflow": {
+      "name": "gentle-ai-rdd-defect-workflow",
+      "description": "Trigger: fixing RDD defects (review authority, receipts/lineage, correction/recovery, delivery gate). Not for using or toggling RDD."
+    },
+    "skills/skill-creator": {
+      "name": "gentle-ai-skill-creator",
+      "description": "Trigger: /skill-creation, skill creation, skill creator, create skill, new skill. Create LLM-first skills with valid frontmatter."
+    },
+    "skills/skill-improver": {
+      "name": "gentle-ai-skill-improver",
+      "description": "Trigger: improve skills, audit skills, refactor skills, skill quality. Audit and upgrade existing LLM-first skills."
+    },
+    "skills/skill-registry": {
+      "name": "gentle-ai-skill-registry",
+      "description": "Trigger: update skills, skill registry, actualizar skills, after skill changes. Index available skills by trigger and path."
+    },
+    "skills/tui-design": {
+      "name": "gentle-ai-tui-design",
+      "description": "Trigger: terminal UI design, TUI redesign, Gentle Shell look, IDE in a terminal, sidebar/status bar polish, critique TUI. Refine terminal UIs with visual proof."
+    },
+    "skills/work-unit-commits": {
+      "name": "gentle-ai-work-unit-commits",
+      "description": "Trigger: commit splitting, chained PRs, keeping tests and docs with code. Plan commits as reviewable work units."
+    }
+  }
+}

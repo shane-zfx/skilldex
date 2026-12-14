@@ -1,0 +1,144 @@
+{
+  "skills": {
+    ".claude/skills/assimilate-popular-workflows": {
+      "name": "assimilate-popular-workflows",
+      "description": "This skill should be used when the user asks to \"find skills in the wild\", \"assimilate popular workflows\", \"discover SKILL.md files in repos\", \"research external skills\", \"find workflow patterns\", \"survey the skill landscape\", \"what skills exist out there\", or wants to investigate public…"
+    },
+    ".claude/skills/babysit-babysitter-issues": {
+      "name": "babysit-babysitter-issues",
+      "description": "This skill should be used when the user asks to \"babysit issues\", \"work on assigned issues\", \"check a5c-agent issues\", \"process babysitter issues\", or wants to find and work on open GitHub issues assigned to a5c-agent in the babysitter repo."
+    },
+    ".claude/skills/catalog-babysitter-users": {
+      "name": "catalog-babysitter-users",
+      "description": "Discover public GitHub repositories that import defineTask from @a5c-ai/babysitter-sdk and maintain a deduplicated catalog of those repositories in docs/repo-with-babysitter-processes.md. Excludes any repo named \"babysitter\" (to filter out forks of this monorepo). Invoke when asked to find,…"
+    },
+    ".claude/skills/fix-failing-pipelines": {
+      "name": "fix-failing-pipelines",
+      "description": "This skill should be used when the user asks to \"fix pipelines\", \"fix CI\", \"check staging pipelines\", \"fix failing workflows\", \"fix failing actions\", or wants to find and fix failing GitHub Actions workflows on the staging branch of the babysitter repo."
+    },
+    ".claude/skills/process-builder": {
+      "name": "process-builder",
+      "description": "Scaffold new babysitter process definitions following SDK patterns, proper structure, and best practices. Guides the 3-phase workflow from research to implementation."
+    },
+    ".claude/skills/retrospect-external-babysitter-run": {
+      "name": "retrospect-external-babysitter-run",
+      "description": "For a repository in the babysitter-users catalog, locate its babysitter processes and any committed runs (.a5c/runs/<runId>/) and perform a retrospective on a chosen run -- what went well, what failed, process suggestions, quality of effect design, breakpoint patterns -- mirroring the…"
+    },
+    ".codex/skills/babysit": {
+      "name": "babysit",
+      "description": "Orchestrate via @babysitter. Use this skill when asked to babysit a run, orchestrate a process or whenever it is called explicitly. (babysit, babysitter, orchestrate, orchestrate a run, workflow, etc.)"
+    },
+    "library/methodologies/cc10x/skills/architecture-patterns": {
+      "name": "architecture-patterns",
+      "description": "System and API design guidance covering component boundaries, data flow, integration patterns, and scalability considerations."
+    },
+    "library/methodologies/cc10x/skills/code-generation": {
+      "name": "code-generation",
+      "description": "Minimal, pattern-matching code output. Write the least code that satisfies requirements. Match existing project patterns. Use Write/Edit tools only."
+    },
+    "library/methodologies/cc10x/skills/code-review-patterns": {
+      "name": "code-review-patterns",
+      "description": "Multi-dimensional code assessment across security, quality, performance, and maintainability with confidence-gated reporting (>=80%) and Router Contract generation."
+    },
+    "library/methodologies/cc10x/skills/debugging-patterns": {
+      "name": "debugging-patterns",
+      "description": "Root cause analysis frameworks including log-first investigation, git bisect correlation, and pattern-based diagnosis with confidence scoring."
+    },
+    "library/methodologies/cc10x/skills/planning-patterns": {
+      "name": "planning-patterns",
+      "description": "Structured planning methodology with research, brainstorming, phased plan creation, risk assessment, and plan-to-build continuity."
+    },
+    "library/methodologies/cc10x/skills/session-memory": {
+      "name": "session-memory",
+      "description": "Mandatory memory persistence system across session resets using three markdown surfaces in .claude/cc10x/. Iron law - every workflow must load at start and update at end."
+    },
+    "library/methodologies/cc10x/skills/test-driven-development": {
+      "name": "test-driven-development",
+      "description": "Strict RED-GREEN-REFACTOR cycle enforcement. Tests are never skipped or deferred. Run mode only, never watch mode. Exit code evidence mandatory."
+    },
+    "library/methodologies/cc10x/skills/verification-before-completion": {
+      "name": "verification-before-completion",
+      "description": "Evidence requirement enforcement ensuring all claims are backed by logs, test results, or exit codes. Zero = success, non-zero = failure. No guessing allowed."
+    },
+    "library/methodologies/claudekit/skills/checkpoint-management": {
+      "name": "checkpoint-management",
+      "description": "Git-backed state management for safe rollback. Create and restore checkpoints with tagged commits and metadata tracking."
+    },
+    "library/methodologies/claudekit/skills/code-review-orchestration": {
+      "name": "code-review-orchestration",
+      "description": "6-agent parallel code review orchestration covering architecture, security, performance, testing, quality, and documentation dimensions with weighted scoring."
+    },
+    "library/methodologies/claudekit/skills/codebase-mapping": {
+      "name": "codebase-mapping",
+      "description": "Automatic codebase indexing for invisible context injection. Catalogs project structure, file types, entry points, dependencies, and test layout."
+    },
+    "library/methodologies/claudekit/skills/file-guard": {
+      "name": "file-guard",
+      "description": "PreToolUse protection blocking sensitive file access across 195+ patterns in 12 categories with bash pipeline analysis and multi-tool ignore support."
+    },
+    "library/methodologies/claudekit/skills/hook-management": {
+      "name": "hook-management",
+      "description": "Session-scoped hook lifecycle management with enable/disable/status controls, execution profiling, and color-coded performance alerts."
+    },
+    "library/methodologies/claudekit/skills/research-orchestration": {
+      "name": "research-orchestration",
+      "description": "Parallel research agent orchestration dispatching 5-10 concurrent agents for comprehensive multi-source research with synthesis and validation."
+    },
+    "library/methodologies/claudekit/skills/spec-creation": {
+      "name": "spec-creation",
+      "description": "Feature specification creation from codebase research. Produces requirements, acceptance criteria, architecture decisions, implementation plans, and risk analysis."
+    },
+    "library/methodologies/claudekit/skills/spec-execution": {
+      "name": "spec-execution",
+      "description": "6-phase iterative specification execution workflow covering implementation, testing, review, improvement, commit, and progress tracking with quality-gated convergence."
+    },
+    "library/methodologies/cog-second-brain/skills/braindump-capture": {
+      "name": "cog-braindump-capture",
+      "description": "Capture raw thoughts with automatic domain classification and vault routing"
+    },
+    "library/methodologies/cog-second-brain/skills/daily-intelligence": {
+      "name": "cog-daily-intelligence",
+      "description": "Generate personalized verified news briefs with 7-day freshness and 95%+ source accuracy"
+    },
+    "library/methodologies/cog-second-brain/skills/knowledge-consolidation": {
+      "name": "cog-knowledge-consolidation",
+      "description": "Build structured knowledge frameworks from scattered vault notes with source attribution"
+    },
+    "library/methodologies/cog-second-brain/skills/meeting-processing": {
+      "name": "cog-meeting-processing",
+      "description": "Process meeting recordings and transcripts into decisions, action items, and team dynamics"
+    },
+    "library/methodologies/cog-second-brain/skills/onboarding": {
+      "name": "cog-onboarding",
+      "description": "Personalize COG Second Brain workflow through role pack selection and vault initialization"
+    },
+    "library/methodologies/cog-second-brain/skills/team-intelligence": {
+      "name": "cog-team-intelligence",
+      "description": "Cross-reference GitHub, Linear, Slack, and PostHog with bidirectional sync for team briefs"
+    },
+    "library/methodologies/cog-second-brain/skills/url-extraction": {
+      "name": "cog-url-extraction",
+      "description": "Save URLs with auto-extracted insights, credibility scoring, and vault routing"
+    },
+    "library/methodologies/cog-second-brain/skills/weekly-reflection": {
+      "name": "cog-weekly-reflection",
+      "description": "Cross-domain pattern analysis with personal, professional, and project domain synthesis"
+    },
+    "packages/adapters/skills/integrate-harness": {
+      "name": "integrate-harness",
+      "description": "Use when adding a new agent harness (CLI-based coding agent) adapter to adapters. Covers capability audit, adapter scaffold, session parsing, auth detection, hooks/plugins wiring, tests, and docs."
+    },
+    "plugins/atlas-unified/skills/atlas": {
+      "name": "atlas",
+      "description": "Atlas turns your STATED NEED into a real systems atlas by SCANNING your actual sources (Azure via `az`, git repos, local dirs) and process/data mining them, THEN enriching against the Atlas knowledge graph. Use this skill when asked to inventory/map your real systems, scan your cloud + repos +…"
+    },
+    "plugins/atlas-unified/skills/atlas-graph-query": {
+      "name": "atlas-graph-query",
+      "description": "Reference for querying the Atlas knowledge graph through its MCP tools — the SECONDARY enrichment/comparison layer that adds best-practice context to systems you have ALREADY scanned from your real sources (`az`, repos, dirs). Use when you need to look up nodes, edges, kinds, clusters, stats, or…"
+    },
+    "plugins/babysitter-unified/skills/babysit": {
+      "name": "babysit",
+      "description": "Execute via @babysitter. Use this skill when asked to babysit a task, do anything that is structured process-driven (even a loop) or whenever it is called explicitly. (babysit, babysitter, with a process, orchestrate, orchestrate a run, workflow, loop until, etc.)"
+    }
+  }
+}

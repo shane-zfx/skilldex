@@ -1,0 +1,20 @@
+{
+  "skills": {
+    ".agents/skills/mariadb-operator-comment": {
+      "name": "mariadb-operator-comment",
+      "description": "Post a comment (or a formal PR review) to a GitHub issue or pull request in mariadb-operator/mariadb-operator. Use whenever the user wants to publish something to GitHub for this repo — \"comment on issue #123\", \"post this as a PR comment\", \"leave a note on #456\", \"reply on the PR\" — and especially…"
+    },
+    ".agents/skills/mariadb-operator-pr-review": {
+      "name": "mariadb-operator-pr-review",
+      "description": "Perform a structured maintainer-style PR review for the mariadb-operator repository. Gathers PR context, triages the change, and evaluates correctness, safety, pitfalls, backwards compatibility and code quality against the project conventions documented in AGENTS.md. Use whenever the user mentions…"
+    },
+    ".agents/skills/mariadb-operator-release-notes": {
+      "name": "mariadb-operator-release-notes",
+      "description": "Create the release notes and upgrade guide for a mariadb-operator release. Given the release PR whose body lists every PR included in the release, it gathers each PR, groups the changes by relevance, and produces `docs/releases/RELEASE_<version>_HEADER.md.gotmpl` and…"
+    },
+    ".agents/skills/mariadb-operator-test": {
+      "name": "mariadb-operator-test",
+      "description": "Conduct in-depth, end-to-end testing of a mariadb-operator/mariadb-operator pull request in a local KIND environment, hunting for corner cases and failure modes to make the feature as robust and polished as possible before it is released. Builds a test plan from the PR, runs happy-path,…"
+    }
+  }
+}

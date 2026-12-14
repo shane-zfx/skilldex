@@ -1,0 +1,139 @@
+{
+  "skills": {
+    ".agent/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".agents/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".claude/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".cursor/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".devin/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".dsh/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".gemini/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".github/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".grok/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".hermes/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".kiro/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".omp/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".opencode/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".pi/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".qoder/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".rovodev/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".trae-cn/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".trae/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".veto/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    ".vibe/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    "cursor-plugin/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    "plugin/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use to design, redesign, critique, audit, polish or animate a frontend: websites, landing pages, dashboards, app UI, components, native iOS/Android screens, or a design system (DESIGN.md).",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    },
+    "tests/oracle/workspaces/ctx-pin/.agents/skills/impeccable": {
+      "name": "impeccable",
+      "description": "fixture",
+      "zh": "测试用的示例文件"
+    },
+    "tests/oracle/workspaces/ctx-pin/.claude/skills/audit": {
+      "name": "audit",
+      "description": "a user-authored audit skill",
+      "zh": "测试用例里的示例审计 skill"
+    },
+    "tests/oracle/workspaces/ctx-pin/.claude/skills/impeccable": {
+      "name": "impeccable",
+      "description": "fixture",
+      "zh": "测试用的示例文件"
+    },
+    "tests/oracle/workspaces/ctx-pin/.cursor/skills/impeccable": {
+      "name": "impeccable",
+      "description": "fixture",
+      "zh": "测试用的示例文件"
+    },
+    "workspace/custom-skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
+      "zh": "设计、重做、评审、打磨前端界面并添加动效"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "experiments/src/skills/alfworld/alfworld-appliance-navigator": {
+      "name": "alfworld-appliance-navigator",
+      "description": "Navigates the agent to a target appliance (microwave, stove, fridge, or sinkbasin) needed for object processing. Use when you are holding an object that needs heating, cooling, or cleaning and must move to the correct appliance station. Identifies the required appliance from the task context and…"
+    },
+    "experiments/src/skills/alfworld/alfworld-appliance-preparer": {
+      "name": "alfworld-appliance-preparer",
+      "description": "Prepares a household appliance (microwave, oven, toaster, fridge) for use by ensuring it is in the correct open/closed state. Use when the agent needs to heat, cool, or cook an item and must first open or close the appliance before placing an object inside. Takes an appliance identifier as input…"
+    },
+    "experiments/src/skills/alfworld/alfworld-clean-object": {
+      "name": "alfworld-clean-object",
+      "description": "Cleans a specified object using an appropriate cleaning receptacle (e.g., sinkbasin). Use when a task requires an object to be in a clean state (e.g., \"clean potato\", \"wash apple\") before proceeding. Navigates to the cleaning location, performs the clean action, and confirms the object is now…"
+    },
+    "experiments/src/skills/alfworld/alfworld-device-operator": {
+      "name": "alfworld-device-operator",
+      "description": "Operates a device or appliance (like a desklamp, microwave, or fridge) to interact with another object. Use when the task requires using a tool on a target item (e.g., \"look at laptop under the desklamp\", \"heat potato with microwave\"). Locates both the device and target object, co-locates them, and…"
+    },
+    "experiments/src/skills/alfworld/alfworld-environment-scanner": {
+      "name": "alfworld-environment-scanner",
+      "description": "Performs an initial scan of the ALFWorld environment to identify all visible objects and receptacles. Use when you first enter an environment and need to build a mental map for task planning. Processes raw observation text into a structured list of entities, categorizing them as objects or…"
+    },
+    "experiments/src/skills/alfworld/alfworld-goal-interpreter": {
+      "name": "alfworld-goal-interpreter",
+      "description": "Parses the natural language task goal to extract actionable sub-objectives and required objects. Trigger this skill whenever a new task is assigned to break down complex instructions into clear, sequential targets. It interprets phrases like 'look at X under Y' to identify target objects (pillow),…"
+    },
+    "experiments/src/skills/alfworld/alfworld-heat-object-with-appliance": {
+      "name": "alfworld-heat-object-with-appliance",
+      "description": "Uses a heating appliance (microwave, stoveburner, oven) to apply heat to a specified object. Use when the task requires warming or cooking an item (e.g., \"heat some egg\", \"warm the mug\") and a heating appliance is available. Takes the object name and appliance name as input and outputs the object…"
+    },
+    "experiments/src/skills/alfworld/alfworld-inventory-management": {
+      "name": "alfworld-inventory-management",
+      "description": "Use when the agent must collect and track multiple instances of the same object type in ALFWorld (e.g., \"put two cellphone in bed\"). This skill maintains a count of collected versus needed objects, guides systematic searching through receptacles, and ensures each found object is placed at the…"
+    },
+    "experiments/src/skills/alfworld/alfworld-locate-target-object": {
+      "name": "alfworld-locate-target-object",
+      "description": "Navigates to a suspected location and identifies a target object. Use when your goal requires finding a specific object (e.g., \"potato\", \"plate\") and its location is not immediately known. Moves to a relevant receptacle (like a fridge or cabinet), checks its contents, and outputs the object's…"
+    },
+    "experiments/src/skills/alfworld/alfworld-location-navigator": {
+      "name": "alfworld-location-navigator",
+      "description": "Moves the agent to a specified receptacle or object location within the Alfworld environment. Use this skill when the agent needs to physically approach a target to inspect or interact with it, such as when checking an object's state or preparing for pickup. The skill takes a target location name…"
+    },
+    "experiments/src/skills/alfworld/alfworld-navigation-planner": {
+      "name": "alfworld-navigation-planner",
+      "description": "Plans a path to move the agent between receptacles to search for target objects. Use this when you need to traverse the environment to reach a specific location or systematically explore multiple areas. It takes the current location and destination receptacle as input, and outputs the next 'go to'…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-cooler": {
+      "name": "alfworld-object-cooler",
+      "description": "Cools a held object using an appropriate cooling appliance such as a fridge or freezer. Use when the task requires reducing the temperature of an object (e.g., \"cool some pot\", \"chill the mug\") and the agent is already holding the object. Performs the ALFWorld `cool` action and outputs the cooled…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-disposer": {
+      "name": "alfworld-object-disposer",
+      "description": "This skill disposes of an object by placing it into a disposal receptacle like a garbage can. It should be triggered when the task requires discarding an object (e.g., 'put it in garbagecan') and the agent is at the disposal location with the object in hand. The skill executes the 'put' action to…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-heater": {
+      "name": "alfworld-object-heater",
+      "description": "Heats a specified object using an available heating appliance (e.g., microwave, stoveburner). Use when you are holding an object that requires heating and need to navigate to and operate the heating appliance. Takes the object and appliance as inputs and results in the object being in a heated…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-locator": {
+      "name": "alfworld-object-locator",
+      "description": "Use when the agent needs to find a specific object in ALFWorld that is not currently in inventory and whose location is unknown. This skill parses the environment observation, ranks receptacles by likelihood of containing the target object using common-sense reasoning, and outputs a navigation…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-picker": {
+      "name": "alfworld-object-picker",
+      "description": "Picks up a specified object from a given receptacle. Use this skill when the agent has located a required object and needs to acquire it for later use, such as taking an item from a surface or container. The skill requires the object and source receptacle as inputs, executing a 'take' action to…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-placer": {
+      "name": "alfworld-object-placer",
+      "description": "Places a held object onto or into a target receptacle. Trigger this skill when the agent is carrying an object and needs to deposit it at a specific location to complete a task, such as installing an item on a holder or storing it in a container. It takes the object and destination receptacle as…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-retriever": {
+      "name": "alfworld-object-retriever",
+      "description": "This skill picks up a target object from a specified receptacle after the object has been visually confirmed. Use this skill when the agent has located an object in a receptacle and needs to acquire it. It requires the object and source receptacle as inputs and results in the object being added to…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-state-inspector": {
+      "name": "alfworld-object-state-inspector",
+      "description": "Inspects a receptacle's contents by navigating to it and reading the observation. Use when you need to check what is on or inside a receptacle (e.g., \"what's on the shelf\", \"is the holder empty\", \"check the table for items\"). Executes `go to {receptacle}`, parses the observation listing items…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-state-modifier": {
+      "name": "alfworld-object-state-modifier",
+      "description": "Uses an appliance to change the state of an object (cooling, heating, or cleaning). Use when the task requires altering an object's temperature or cleanliness using a specific device (e.g., cooling with a fridge, heating with a microwave, cleaning with a sinkbasin). Takes the object, target state,…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-storer": {
+      "name": "alfworld-object-storer",
+      "description": "Use when the agent is holding an object and needs to place it into a target receptacle in ALFWorld. This skill checks receptacle suitability, opens closed containers if needed, and executes the `put` command to store the object. It handles both open surfaces (countertops, beds) and closed…"
+    },
+    "experiments/src/skills/alfworld/alfworld-object-transporter": {
+      "name": "alfworld-object-transporter",
+      "description": "Picks up a target object from its current receptacle and moves it to a specified destination receptacle. Use when you have located an object and need to relocate it to complete a task (e.g., moving a laptop to a desk). Takes the object identifier, source receptacle, and destination receptacle as…"
+    },
+    "experiments/src/skills/alfworld/alfworld-open-receptacle": {
+      "name": "alfworld-open-receptacle",
+      "description": "This skill opens a closed receptacle to access its contents. It should be triggered when an agent needs to interact with items inside a closed container (e.g., fridge, microwave, drawer). The skill takes a receptacle identifier as input, performs the open action, and outputs the observation of the…"
+    },
+    "experiments/src/skills/alfworld/alfworld-receptacle-closer": {
+      "name": "alfworld-receptacle-closer",
+      "description": "Closes an open receptacle to maintain environment tidiness after inspection. Use when you have finished searching a container (drawer, cabinet, fridge) and no longer need it open. Takes a receptacle identifier as input and outputs confirmation that the receptacle is closed, preventing clutter…"
+    },
+    "experiments/src/skills/alfworld/alfworld-receptacle-finder": {
+      "name": "alfworld-receptacle-finder",
+      "description": "Searches for a suitable empty or appropriately occupied receptacle (like a shelf or table) to place an object. Use when you are holding an object that needs to be stored or placed and must find a receptacle that meets the placement criteria. Examines candidate receptacles by navigating to and…"
+    },
+    "experiments/src/skills/alfworld/alfworld-receptacle-navigator": {
+      "name": "alfworld-receptacle-navigator",
+      "description": "Plans and executes movement to a target receptacle within the ALFWorld environment. Use when the agent needs to reach a specific location before interacting with objects there (e.g., go to fridge to cool an item, go to garbagecan to dispose of an item). Takes a receptacle identifier as input,…"
+    },
+    "experiments/src/skills/alfworld/alfworld-receptacle-opener": {
+      "name": "alfworld-receptacle-opener",
+      "description": "This skill opens a closed receptacle to allow access to its contents or to enable interaction with it. It should be triggered when the agent encounters a closed receptacle (e.g., 'The fridge 1 is closed.') that must be opened to proceed with a task, such as cooling an item with a fridge or taking…"
+    },
+    "experiments/src/skills/alfworld/alfworld-receptacle-operator": {
+      "name": "alfworld-receptacle-operator",
+      "description": "This skill opens or closes a receptacle (like a fridge, cabinet, or microwave) to access its interior or secure it. It should be triggered when an object needs to be placed inside/retrieved from a closed container, or when an open container should be closed (e.g., for energy efficiency or task…"
+    },
+    "experiments/src/skills/alfworld/alfworld-receptacle-preparer": {
+      "name": "alfworld-receptacle-preparer",
+      "description": "This skill verifies and prepares a target receptacle for receiving an object. It is triggered before placing an item into a receptacle (e.g., a garbage can) to ensure the receptacle is accessible and suitable. The skill involves navigating to the receptacle, observing its state (e.g., open/closed,…"
+    },
+    "experiments/src/skills/alfworld/alfworld-receptacle-searcher": {
+      "name": "alfworld-receptacle-searcher",
+      "description": "This skill searches for a specific receptacle (e.g., garbage can, cabinet) by systematically exploring the environment, checking multiple locations until found. Trigger when the target receptacle is not initially visible, often after scanning nearby areas. It outputs the receptacle's location and…"
+    },
+    "experiments/src/skills/alfworld/alfworld-search-pattern-executor": {
+      "name": "alfworld-search-pattern-executor",
+      "description": "Systematically searches a sequence of likely locations for a target object based on common sense. Use when you need to find a specific object and know which receptacles to check but not which one contains it. Takes a list of candidate receptacles, orchestrates navigation and inspection, and outputs…"
+    },
+    "experiments/src/skills/alfworld/alfworld-search-verifier": {
+      "name": "alfworld-search-verifier",
+      "description": "Re-examines previously visited locations to confirm the absence of a target object or to check for overlooked items. Use when an initial search fails to find enough objects or when double-checking is required before concluding task failure. Systematically revisits receptacles, re-opens closed…"
+    },
+    "experiments/src/skills/alfworld/alfworld-storage-explorer": {
+      "name": "alfworld-storage-explorer",
+      "description": "Systematically explores storage receptacles (drawers, cabinets, shelves) to find an appropriate placement location for an object. Use when the agent needs to store an item but the exact target receptacle is unknown or ambiguous. Opens, inspects, and closes candidate receptacles to assess…"
+    },
+    "experiments/src/skills/alfworld/alfworld-task-verifier": {
+      "name": "alfworld-task-verifier",
+      "description": "Use when the agent needs to check whether an ALFWorld task objective has been met after completing a sub-action (e.g., placing an object). This skill parses the task goal, evaluates the latest environment observation, and outputs a verification decision — task complete, task incomplete, or action…"
+    },
+    "experiments/src/skills/alfworld/alfworld-temperature-regulator": {
+      "name": "alfworld-temperature-regulator",
+      "description": "Manages the temperature state of an object by placing it into an appropriate appliance (fridge for cooling, microwave for heating). Use when the task requires modifying an object's temperature property, such as \"cool some bread\" or \"heat some food\". Takes the object identifier,…"
+    },
+    "experiments/src/skills/alfworld/alfworld-tool-locator": {
+      "name": "alfworld-tool-locator",
+      "description": "Searches for a specified tool or device (e.g., a desklamp, knife, or sponge) within the ALFWorld environment by checking relevant surfaces. Use when you need a tool to interact with another object as part of a task but the tool is not in your inventory or immediate vicinity. Takes a tool name as…"
+    },
+    "experiments/src/skills/alfworld/alfworld-tool-user": {
+      "name": "alfworld-tool-user",
+      "description": "Use when the agent needs to apply a tool to a target object in ALFWorld to accomplish an interaction such as cleaning, heating, cooling, or examining. This skill handles locating both the tool and target object, then executing the correct environment action (e.g., `clean`, `heat`, `cool`, `use`) to…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-ambiguous-action-resolution": {
+      "name": "scienceworld-ambiguous-action-resolution",
+      "description": "Use when the ScienceWorld environment returns an \"Ambiguous request\" prompt with a numbered list of identical action options. This skill resolves the disambiguation by selecting the lowest available number (typically 0) to proceed, ensuring task progression when multiple identical object instances…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-animal-identifier": {
+      "name": "scienceworld-animal-identifier",
+      "description": "Use when the agent needs to locate, identify, and focus on a specific animal or biological entity in the ScienceWorld environment. This skill handles tasks involving animal comparison, examination, or interaction (such as determining lifespan extremes) by navigating to the correct location with…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-circuit-builder": {
+      "name": "scienceworld-circuit-builder",
+      "description": "This skill constructs a simple electrical circuit by connecting components like batteries, wires, and light bulbs. Use when the agent needs to test electrical conductivity or create a functional circuit for an experiment. The input is a set of available components, and the output is a fully…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-circuit-connector": {
+      "name": "scienceworld-circuit-connector",
+      "description": "This skill connects two electrical components (e.g., wires, batteries, devices) by their terminals to build or modify a circuit. Use when constructing electrical setups for testing, such as conductivity checks or device activation. The input includes two component identifiers and their connection…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-conditional-box-placer": {
+      "name": "scienceworld-conditional-box-placer",
+      "description": "Moves an object to one of two destination containers based on a numeric threshold check. Trigger after a measurement (e.g., temperature) is taken. Place object in 'green' box if value > threshold, or 'blue' box if value < threshold."
+    },
+    "experiments/src/skills/scienceworld/scienceworld-conditional-focus-executor": {
+      "name": "scienceworld-conditional-focus-executor",
+      "description": "Executes a 'focus on OBJ' action on a specific object based on the outcome of a prior conditional evaluation. Use when you have a measurement result and task instructions specify focusing on different objects (e.g., colored boxes) depending on whether the result meets a threshold."
+    },
+    "experiments/src/skills/scienceworld/scienceworld-conditional-placer": {
+      "name": "scienceworld-conditional-placer",
+      "description": "Places an object into one of several designated containers based on a measured condition, such as a temperature threshold. Use this skill when you have completed a measurement or assessment and the task requires sorting or storing the object into one of multiple containers according to a rule…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-conductivity-tester": {
+      "name": "scienceworld-conductivity-tester",
+      "description": "Determines if an object is electrically conductive by integrating it into a circuit and observing a light bulb. Triggered when classifying an object based on conductivity."
+    },
+    "experiments/src/skills/scienceworld/scienceworld-container-inspector": {
+      "name": "scienceworld-container-inspector",
+      "description": "Inspects the contents of a container or device using the 'look at' action. Use this skill when you need to verify what is inside a container (e.g., checking if lead is in the blast furnace), monitor the state of contents (e.g., solid vs. liquid phase changes), or confirm that a placement or process…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-container-item-retriever": {
+      "name": "scienceworld-container-item-retriever",
+      "description": "This skill retrieves a specified item from a container by using the 'pick up' action. It should be triggered when the agent has identified a needed item inside an open container (e.g., a jar, box, or hive) and must transfer it to inventory for later use. The skill handles the object transfer,…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-container-relocator": {
+      "name": "scienceworld-container-relocator",
+      "description": "Moves an object from inventory to a specified container in a target room. Use when the task requires placing an item into a particular receptacle (e.g., 'move it to the orange box')."
+    },
+    "experiments/src/skills/scienceworld/scienceworld-container-transfer": {
+      "name": "scienceworld-container-transfer",
+      "description": "Moves a substance or object from one container to another (e.g., moving lead to a metal pot). Use this skill when you need to prepare materials for processing, such as transferring a substance into a heat-resistant container before heating, or reorganizing materials between vessels for mixing or…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-controlled-waiting": {
+      "name": "controlled-waiting",
+      "description": "Executes timed waiting using 'wait' or 'wait1' actions to advance the simulation clock. Use when a time-dependent process like plant growth, chemical reaction, or mechanical cycle must progress before you can continue the task."
+    },
+    "experiments/src/skills/scienceworld/scienceworld-device-activator": {
+      "name": "scienceworld-device-activator",
+      "description": "Activates a device (e.g., blast furnace, stove) to initiate a process like heating. Use this skill when you have placed materials inside a device and need to start its operation. Takes a device name as input and outputs a confirmation of activation, enabling tasks that require energy input or…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-environment-isolation": {
+      "name": "scienceworld-environment-isolation",
+      "description": "Use when you need to isolate a space (like a greenhouse) by closing doors or openings to create a contained environment. Trigger before starting pollination, temperature-sensitive experiments, or other environmental-sensitive tasks that require controlled conditions. Modifies room connectivity to…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-environment-scanner": {
+      "name": "scienceworld-environment-scanner",
+      "description": "This skill performs an initial observation of the current location to identify available objects, containers, and connections to other rooms. Use this when starting a new task in ScienceWorld to gather situational awareness, especially when the agent needs to understand its surroundings before…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-growth-focuser": {
+      "name": "scienceworld-growth-focuser",
+      "description": "Use when you have planted a seed or need to track a plant's growth stage (sprouting, flowering, reproduction). Applies the 'focus on' action to a specific plant or biological entity to signal intent and monitor its development. Trigger after planting or when you need to observe life cycle…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-heating-apparatus-setup": {
+      "name": "scienceworld-heating-apparatus-setup",
+      "description": "This skill positions a container with a substance onto a heating device (stove, oven) and activates the device. It should be triggered when a task requires melting, boiling, or heating a substance. The skill moves the prepared container to the heating element and turns it on."
+    },
+    "experiments/src/skills/scienceworld/scienceworld-instruction-reader": {
+      "name": "scienceworld-instruction-reader",
+      "description": "Reads a recipe or note from the inventory using the 'read' action and extracts key information. Use this skill when you have acquired a recipe, note, or readable document in your inventory and need to extract explicit instructions, ingredient lists, or procedural steps before executing a task."
+    },
+    "experiments/src/skills/scienceworld/scienceworld-inventory-focus": {
+      "name": "scienceworld-inventory-focus",
+      "description": "Use when the agent needs to confirm and prepare a specific inventory item before using it in an experiment or task step. This \"focus on [ITEM] in inventory\" action verifies the correct item has been collected and signals intent, ensuring operational readiness for subsequent actions like…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-inventory-manager": {
+      "name": "scienceworld-inventory-manager",
+      "description": "Handles picking up objects from the environment into the agent's inventory or moving them out to containers. Use this skill when you need to acquire an object for later use (pick up) or place an object into a specific container as part of a task requirement (move). Takes an object name and location…"
+    },
+    "experiments/src/skills/scienceworld/scienceworld-item-fetcher": {
+      "name": "scienceworld-item-fetcher",
+      "description": "Picks up a specified object from the environment and moves it into the agent's inventory. Use this skill when you identify a required tool or material (e.g., thermometer, metal pot) that needs to be collected for later use in an experiment or task. Takes an object name as input and confirms the…"
+    },
+    "skills/skillnet": {
+      "name": "skillnet",
+      "description": "Search, download, create, evaluate, analyze and route reusable agent skills with SkillNet. Use when asked to find or reuse a skill, turn a repo/document/trace into a skill, assess skill quality, build a local skill graph, select skills for a task, or fill a clearly identified capability gap with a…"
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "skills": {
+    "skills/genoffice": {
+      "name": "genoffice",
+      "description": "Create, convert, read and edit Office documents locally with GenOffice's command line. Build a new presentation (pptx) from a brief through a checked outline, per-page spec and render pipeline, a new spreadsheet (xlsx) from CSV or JSON data with formulas, a new Word document (docx) from Markdown or…",
+      "zh": "用 GenOffice 命令行在本地创建、转换、读取和编辑 Office 文档"
+    },
+    "skills/recommended/brand-copy": {
+      "name": "brand-copy",
+      "description": "Turn product and audience information into multiple versions of taglines, selling points and brand story, delivered as Markdown",
+      "zh": "根据产品和受众写出多版广告语、卖点和品牌故事"
+    },
+    "skills/recommended/budget-planner": {
+      "name": "budget-planner",
+      "description": "Turn a business plan into an annual or project budget with account lines, monthly spread, summaries and a separate assumptions sheet, delivered as an Excel workbook",
+      "zh": "把商业计划变成带科目、月度分摊的年度或项目预算"
+    },
+    "skills/recommended/business-plan": {
+      "name": "business-plan",
+      "description": "Turn a project idea into a full business plan covering market, product, model, competition, financial projections and team, delivered as a Word document",
+      "zh": "把项目想法写成完整的商业计划书"
+    },
+    "skills/recommended/business-report": {
+      "name": "business-report",
+      "description": "Write a business report in Word with a fixed structure (executive summary, background, analysis, recommendations, appendix), sourced numbers and a consistent voice. Use when the user asks for a report, memo, review, assessment or analysis document, or to turn notes or data into one.",
+      "zh": "用固定结构撰写 Word 商业报告"
+    },
+    "skills/recommended/campaign-planner": {
+      "name": "campaign-planner",
+      "description": "Turn campaign goals and a budget into a complete campaign plan with run-of-show, materials, budget, KPIs and a retrospective template, delivered as a Word document",
+      "zh": "根据活动目标和预算做出完整的活动方案"
+    },
+    "skills/recommended/contract-drafter": {
+      "name": "contract-drafter",
+      "description": "Draft a complete contract or agreement with a pre-signing risk checklist, not legal advice, delivered as a Word document",
+      "zh": "起草完整的合同或协议，附签署前风险清单"
+    },
+    "skills/recommended/course-slides": {
+      "name": "course-slides",
+      "description": "Turn a handout or lesson plan into a slide outline, then after confirmation build the full courseware deck with key points on every slide and a teaching script in the notes, delivered as a PowerPoint deck",
+      "zh": "把讲义或教案做成课件幻灯片"
+    },
+    "skills/recommended/data-analyst": {
+      "name": "data-analyst",
+      "description": "Take raw data through cleaning, formulas and charts to plain-language conclusions, delivered as an Excel workbook",
+      "zh": "把原始数据清洗、计算、作图并得出结论，输出 Excel"
+    },
+    "skills/recommended/data-cleaning": {
+      "name": "data-cleaning",
+      "description": "Define cleaning rules, then deduplicate and standardise dirty data into a clean table with a line-by-line cleaning log, delivered as an Excel workbook",
+      "zh": "制定清洗规则，对脏数据去重和标准化"
+    },
+    "skills/recommended/deep-research": {
+      "name": "deep-research",
+      "description": "Run multi-round searches with cross-checking and produce a research report with cited sources, delivered as a Word document",
+      "zh": "多轮搜索并交叉核对，产出带来源的调研报告"
+    },
+    "skills/recommended/email-drafter": {
+      "name": "email-drafter",
+      "description": "Draft business e-mails and follow-up sequences in several tones from the intent, recipient and context, in the user's language and English, delivered as Markdown",
+      "zh": "根据意图和对象起草多种语气的商务邮件"
+    },
+    "skills/recommended/executive-deck": {
+      "name": "executive-deck",
+      "description": "Build a reporting or executive presentation where every slide title states a conclusion and the deck follows a pyramid, answer-first structure. Use when the user asks for a management update, board deck, status report, business review or a presentation that argues for a decision, including turning…",
+      "zh": "做汇报用演示文稿：每页标题即结论，金字塔结构"
+    },
+    "skills/recommended/expense-report": {
+      "name": "expense-report",
+      "description": "Turn a pile of receipts into an expense claim summary that flags missing receipts, over-limit items and duplicates, delivered as an Excel workbook",
+      "zh": "把一堆票据整理成报销汇总，标出缺票、超标和重复"
+    },
+    "skills/recommended/financial-statement-analysis": {
+      "name": "financial-statement-analysis",
+      "description": "Analyse the three financial statements for profitability, solvency, efficiency and cash-flow ratios and write an interpretation report, delivered as a Word document",
+      "zh": "分析三张财务报表的盈利、偿债、效率和现金流"
+    },
+    "skills/recommended/interview-coach": {
+      "name": "interview-coach",
+      "description": "Prepare likely interview questions, STAR answer scripts and mock follow-ups from a resume and target role, delivered as Markdown",
+      "zh": "根据简历和目标岗位准备面试题和 STAR 回答"
+    },
+    "skills/recommended/invoice-tax-checklist": {
+      "name": "invoice-tax-checklist",
+      "description": "Turn a transaction into an invoicing and tax checklist with rates left as placeholders and a reminder for professional review, delivered as a Word document",
+      "zh": "把一笔交易整理成开票和税务核对清单"
+    },
+    "skills/recommended/job-description": {
+      "name": "job-description",
+      "description": "Turn a hiring need into a complete job description with responsibilities, requirements, nice-to-haves and a resume screening rubric, delivered as a Word document",
+      "zh": "把招聘需求写成完整的职位描述"
+    },
+    "skills/recommended/kpi-dashboard": {
+      "name": "kpi-dashboard",
+      "description": "Turn operating data into a KPI dashboard workbook with metric definitions, target vs actual, attainment rates and trend charts, delivered as an Excel workbook",
+      "zh": "把经营数据做成 KPI 仪表盘工作簿"
+    },
+    "skills/recommended/labor-contract": {
+      "name": "labor-contract",
+      "description": "Draft an employment contract or offer letter for a given role and engagement type, with a signing checklist, not legal advice, delivered as a Word document",
+      "zh": "为指定岗位起草劳动合同或录用通知"
+    },
+    "skills/recommended/lesson-plan": {
+      "name": "lesson-plan",
+      "description": "Design a complete lesson plan from the topic and the class profile, with objectives, timed stages, activities, assessment and differentiated tasks, delivered as a Word document",
+      "zh": "根据主题和班级情况设计完整的教案"
+    },
+    "skills/recommended/meeting-minutes": {
+      "name": "meeting-minutes",
+      "description": "Turn a transcript, chat log or loose notes into structured meeting minutes with decisions and action items, delivered as a Word document",
+      "zh": "把录音稿、聊天记录或零散笔记整理成会议纪要"
+    },
+    "skills/recommended/nda-drafter": {
+      "name": "nda-drafter",
+      "description": "Draft a one-way or mutual NDA from the cooperation background, with clause notes and risk points, not legal advice, delivered as a Word document",
+      "zh": "根据合作背景起草单向或双向保密协议"
+    },
+    "skills/recommended/okr-planner": {
+      "name": "okr-planner",
+      "description": "Break team goals into a measurable Objectives and Key Results table with a review note, delivered as an Excel workbook",
+      "zh": "把团队目标拆成可衡量的 OKR 表"
+    },
+    "skills/recommended/onboarding-plan": {
+      "name": "onboarding-plan",
+      "description": "Build a 30/60/90-day onboarding plan with milestones, resources and role-by-role guidance from the role and team situation, delivered as an Excel workbook",
+      "zh": "制定 30/60/90 天的入职计划"
+    },
+    "skills/recommended/performance-review": {
+      "name": "performance-review",
+      "description": "Turn a period's goals and results into a quantified, evidence-based performance self-assessment or manager review, delivered as a Word document",
+      "zh": "把一个周期的目标和成果写成绩效自评或主管评语"
+    },
+    "skills/recommended/personal-finance": {
+      "name": "personal-finance",
+      "description": "Turn income, spending and goals into a monthly budget and savings plan with actionable adjustments, delivered as an Excel workbook",
+      "zh": "根据收入、支出和目标做月度预算和储蓄计划"
+    },
+    "skills/recommended/policy-compliance": {
+      "name": "policy-compliance",
+      "description": "Draft an internal compliance policy or privacy policy for a business scenario plus a tick-box compliance checklist, not legal advice, delivered as a Word document with an Excel workbook",
+      "zh": "为业务场景起草内部合规制度或隐私政策"
+    },
+    "skills/recommended/product-launch": {
+      "name": "product-launch",
+      "description": "Turn new-product information into a launch plan with timeline, channel checklist, press release and FAQ, delivered as a Word document",
+      "zh": "把新品信息做成发布计划：时间表、渠道、新闻稿"
+    },
+    "skills/recommended/proposal-writer": {
+      "name": "proposal-writer",
+      "description": "Turn a requirement or idea into a reviewable project or solution proposal covering goals, design, milestones, budget and risks, delivered as a Word document",
+      "zh": "把需求或想法写成可评审的项目方案"
+    },
+    "skills/recommended/quiz-maker": {
+      "name": "quiz-maker",
+      "description": "Write a complete test paper by knowledge point and difficulty with an answer key and explanations, optionally with a question-type distribution table, delivered as a Word document",
+      "zh": "按知识点和难度出一套试卷，附答案和解析"
+    },
+    "skills/recommended/resume-polisher": {
+      "name": "resume-polisher",
+      "description": "Rewrite a resume for a target role with quantified results and keyword alignment, delivered as a Word document",
+      "zh": "针对目标岗位改写简历，量化成果、对齐关键词"
+    },
+    "skills/recommended/sales-forecast": {
+      "name": "sales-forecast",
+      "description": "Forecast sales from historical data using trend and seasonality, with confidence bands, scenarios, sensitivity analysis and an assumptions note, delivered as an Excel workbook",
+      "zh": "基于历史数据的趋势和季节性预测销售额"
+    },
+    "skills/recommended/seo-content": {
+      "name": "seo-content",
+      "description": "Build a keyword-cluster table around a topic and write a search-friendly long-form article outline and body, delivered as an Excel workbook plus a Markdown document",
+      "zh": "围绕主题建关键词表，并写利于搜索的长文"
+    },
+    "skills/recommended/slide-planner": {
+      "name": "slide-planner",
+      "description": "Plan a presentation from a narrative outline first, then after confirmation build the full presentation, delivered as a PowerPoint deck",
+      "zh": "先定叙事大纲，确认后再做完整演示文稿"
+    },
+    "skills/recommended/social-media": {
+      "name": "social-media",
+      "description": "Produce a content calendar and a week of platform-specific copy from the account positioning, delivered as an Excel workbook plus a Markdown document",
+      "zh": "根据账号定位产出内容日历和一周的平台文案"
+    },
+    "skills/recommended/sop-writer": {
+      "name": "sop-writer",
+      "description": "Turn existing practice into an SOP or policy document with roles, steps, checkpoints, exception handling and version history, delivered as a Word document",
+      "zh": "把现有做法写成 SOP 或制度文档"
+    },
+    "skills/recommended/study-plan": {
+      "name": "study-plan",
+      "description": "Build a weekly and daily study schedule from the goal and the available time, with method notes and adjustment rules, delivered as an Excel workbook",
+      "zh": "根据目标和可用时间排出每周每日的学习计划"
+    },
+    "skills/recommended/survey-analyst": {
+      "name": "survey-analyst",
+      "description": "Clean raw survey responses, run cross-tabulations and charts, and produce an analysis workbook plus a findings report, delivered as an Excel workbook and a Word document",
+      "zh": "清洗问卷数据、做交叉分析和图表，并写出发现"
+    },
+    "skills/recommended/swot-strategy": {
+      "name": "swot-strategy",
+      "description": "Run SWOT, PEST and competitive-landscape analysis on a company or product and turn it into actionable recommendations, delivered as a Word document",
+      "zh": "对公司或产品做 SWOT、PEST 和竞争格局分析"
+    },
+    "skills/recommended/terms-of-service": {
+      "name": "terms-of-service",
+      "description": "Draft terms of service and a companion privacy notice matched to the product's form and feature modules, not legal advice, delivered as a Word document",
+      "zh": "按产品形态起草服务条款和配套的隐私声明"
+    },
+    "skills/recommended/thesis-advisor": {
+      "name": "thesis-advisor",
+      "description": "Build a thesis outline, chapter drafts and a literature-review framework from the topic and the user's own material, without writing data or conclusions for them, delivered as a Word document",
+      "zh": "根据题目和已有材料搭论文提纲、章节草稿和综述框架"
+    },
+    "skills/recommended/weekly-report": {
+      "name": "weekly-report",
+      "description": "Turn scattered work progress into a structured weekly or monthly report with results, data, risks and next week's plan, delivered as a Word document",
+      "zh": "把零散的工作进展整理成结构化的周报或月报"
+    }
+  }
+}

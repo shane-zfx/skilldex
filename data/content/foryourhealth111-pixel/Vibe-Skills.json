@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "bundled/skills/adaptyv": {
+      "name": "adaptyv",
+      "description": "Cloud laboratory platform for automated protein testing and validation. Use when designing proteins and needing experimental validation including binding assays, expression testing, thermostability measurements, enzyme activity assays, or protein sequence optimization. Also use for submitting…"
+    },
+    "bundled/skills/aeon": {
+      "name": "aeon",
+      "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working with temporal data, sequential patterns, or time-indexed observations requiring specialized…"
+    },
+    "bundled/skills/algorithmic-art": {
+      "name": "algorithmic-art",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to…"
+    },
+    "bundled/skills/alpha-vantage": {
+      "name": "alpha-vantage",
+      "description": "Access real-time and historical stock market data, forex rates, cryptocurrency prices, commodities, economic indicators, and 50+ technical indicators via the Alpha Vantage API. Use when fetching stock prices (OHLCV), company fundamentals (income statement, balance sheet, cash flow), earnings,…"
+    },
+    "bundled/skills/architecture-patterns": {
+      "name": "architecture-patterns",
+      "description": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use when architecting complex backend systems or refactoring existing applications for better maintainability."
+    },
+    "bundled/skills/astropy": {
+      "name": "astropy",
+      "description": "Comprehensive Python library for astronomy and astrophysics. This skill should be used when working with astronomical data including celestial coordinates, physical units, FITS files, cosmological calculations, time systems, tables, world coordinate systems (WCS), and astronomical data analysis.…"
+    },
+    "bundled/skills/autonomous-builder": {
+      "name": "autonomous-builder",
+      "description": "Full-stack software development agent for design, implementation, testing, and deployment. Use when the user explicitly asks for end-to-end project creation, feature development, bug fixing, or code refactoring."
+    },
+    "bundled/skills/bio-database-evidence": {
+      "name": "bio-database-evidence",
+      "description": "Unified biological database evidence owner. Use for gene annotation, variant clinical significance, cancer mutation evidence, GWAS trait associations, pathway mapping, target-disease evidence, protein structures, protein interaction networks, reference single-cell census queries, and cross-database…"
+    },
+    "bundled/skills/biopython": {
+      "name": "biopython",
+      "description": "Primary retained Python toolkit for molecular biology sequence work. Preferred for sequence manipulation, FASTA/FASTQ/GenBank parsing, Bio.Entrez, BLAST workflows, alignments, structures, and phylogenetics. For biological database evidence lookup, use bio-database-evidence. For single-cell…"
+    },
+    "bundled/skills/brainstorming": {
+      "name": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation."
+    },
+    "bundled/skills/cancel-ralph": {
+      "name": "cancel-ralph",
+      "description": "Codex-compatible cancel command for Ralph loop state, preserving the original command name."
+    },
+    "bundled/skills/chembl-database": {
+      "name": "chembl-database",
+      "description": "Query ChEMBL bioactive molecules and drug discovery data. Search compounds by structure/properties, retrieve bioactivity data (IC50, Ki), find inhibitors, perform SAR studies, for medicinal chemistry."
+    },
+    "bundled/skills/citation-management": {
+      "name": "citation-management",
+      "description": "Comprehensive citation management for academic research. Resolve bibliographic identifiers, extract accurate metadata, validate citations, deduplicate references, and generate properly formatted BibTeX entries. This skill should be used when you need to verify citation information, convert…"
+    },
+    "bundled/skills/claude-skills": {
+      "name": "claude-skills",
+      "description": "Claude Skills meta-skill: extract domain material (docs/APIs/code/specs) into a reusable Skill (SKILL.md + references/scripts/assets), and refactor existing Skills for clarity, activation reliability, and quality gates."
+    },
+    "bundled/skills/clinical-decision-support": {
+      "name": "clinical-decision-support",
+      "description": "Generate professional clinical decision support (CDS) documents for pharmaceutical and clinical research settings, including patient cohort analyses (biomarker-stratified with outcomes) and treatment recommendation reports (evidence-based guidelines with decision algorithms). Supports GRADE…"
+    },
+    "bundled/skills/clinical-reports": {
+      "name": "clinical-reports",
+      "description": "Write comprehensive clinical reports including case reports (CARE guidelines), diagnostic reports (radiology/pathology/lab), clinical trial reports (ICH-E3, SAE, CSR), and patient documentation (SOAP, H&P, discharge summaries). Full support with templates, regulatory compliance (HIPAA, FDA,…"
+    },
+    "bundled/skills/clinicaltrials-database": {
+      "name": "clinicaltrials-database",
+      "description": "Query ClinicalTrials.gov via API v2. Search trials by condition, drug, location, status, or phase. Retrieve trial details by NCT ID, export data, for clinical research and patient matching."
+    },
+    "bundled/skills/clinpgx-database": {
+      "name": "clinpgx-database",
+      "description": "Access ClinPGx pharmacogenomics data (successor to PharmGKB). Query gene-drug interactions, CPIC guidelines, allele functions, for precision medicine and genotype-guided dosing decisions."
+    },
+    "bundled/skills/code-reviewer": {
+      "name": "code-reviewer",
+      "description": "Default code-quality route for broad code review, PR review, maintainability, correctness, and regression-risk checks. Do not use as the primary route for dedicated OWASP/security audits, review-feedback handling, completion verification, AI-code cleanup, or TDD/test-first work."
+    },
+    "bundled/skills/coding-tutor": {
+      "name": "coding-tutor",
+      "description": "Personalized coding tutorials that build on your existing knowledge and use your actual codebase for examples. Creates a persistent learning trail that compounds over time using the power of AI, spaced repetition and quizes."
+    },
+    "bundled/skills/commit-with-reflection": {
+      "name": "commit-with-reflection",
+      "description": "Git提交与调试反思报告生成技能。用于分析开发过程中的错误、调试步骤和解决方案,生成结构化的中文反思报告,并创建包含报告引用的Git提交。显式请求词:反思提交、智能提交、生成调试报告、commit with reflection。"
+    },
+    "bundled/skills/comprehensive-research-agent": {
+      "name": "comprehensive-research-agent",
+      "description": "Ensure thorough validation, error recovery, and transparent reasoning in research tasks with multiple tool calls"
+    },
+    "bundled/skills/content-research-writer": {
+      "name": "content-research-writer",
+      "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership."
+    },
+    "bundled/skills/context-fundamentals": {
+      "name": "context-fundamentals",
+      "description": "This skill should be used when the user asks to \"understand context\", \"explain context windows\", \"design agent architecture\", \"debug context issues\", \"optimize context usage\", or discusses context components, attention mechanics, progressive disclosure, or context budgeting. Provides foundational…"
+    },
+    "bundled/skills/context-hunter": {
+      "name": "context-hunter",
+      "description": "Discover codebase patterns, conventions, and unwritten rules before making changes. Use when implementing features, fixing bugs, or refactoring code."
+    },
+    "bundled/skills/create-plan": {
+      "name": "create-plan",
+      "description": "Create a concise plan. Use when a user explicitly asks for a plan related to a coding task."
+    },
+    "bundled/skills/creating-data-visualizations": {
+      "name": "creating-data-visualizations",
+      "description": "Create analytical charts and plots from existing data. Use for exploratory or reporting visuals such as bars, lines, scatters, and dashboards; not for publication-grade scientific figures or AI-generated schematics."
+    },
+    "bundled/skills/cs-foundations": {
+      "name": "cs-foundations",
+      "description": "Master discrete mathematics, logic, formal proofs, and computational thinking. Build the mathematical foundation for all computer science."
+    },
+    "bundled/skills/dask": {
+      "name": "dask",
+      "description": "Parallel/distributed computing. Scale pandas/NumPy beyond memory, parallel DataFrames/Arrays, multi-file processing, task graphs, for larger-than-RAM datasets and parallel workflows."
+    },
+    "bundled/skills/data-artist": {
+      "name": "data-artist",
+      "description": "Create beautiful data visualizations with mathematical elegance, color theory, and narrative design - the \"Data is Beautiful\" aesthetic."
+    },
+    "bundled/skills/data-quality-frameworks": {
+      "name": "data-quality-frameworks",
+      "description": "Implement data quality validation with Great Expectations, dbt tests, and data contracts. Use when building data quality pipelines, implementing validation rules, or establishing data contracts."
+    },
+    "bundled/skills/data-storytelling": {
+      "name": "data-storytelling",
+      "description": "Transform data into compelling narratives using visualization, context, and persuasive structure. Use when presenting analytics to stakeholders, creating data reports, or building executive presentations."
+    },
+    "bundled/skills/datacommons-client": {
+      "name": "datacommons-client",
+      "description": "Work with Data Commons, a platform providing programmatic access to public statistical data from global sources. Use this skill when working with demographic data, economic indicators, health statistics, environmental data, or any public datasets available through Data Commons. Applicable for…"
+    },
+    "bundled/skills/datavis": {
+      "name": "datavis",
+      "description": "Comprehensive data visualization toolkit for creating beautiful, mathematically elegant visualizations with D3.js, Chart.js, and custom SVG. Use when (1) building interactive data visualizations, (2) designing color palettes for charts, (3) choosing scales and visual encodings, (4) creating data…"
+    },
+    "bundled/skills/denario": {
+      "name": "denario",
+      "description": "Multiagent AI system for scientific research assistance that automates research workflows from data analysis to publication. This skill should be used when generating research ideas from datasets, developing research methodologies, executing computational experiments, performing literature…"
+    },
+    "bundled/skills/designing-experiments": {
+      "name": "designing-experiments",
+      "description": "Design experiments and quasi-experiments before analysis. Use when choosing study design, treatment/control structure, outcomes, assumptions, validation plans after scientific experiment failure, or which of DiD, ITS, synthetic control, or regression discontinuity fits the research question. For…"
+    },
+    "bundled/skills/deslop": {
+      "name": "deslop",
+      "description": "Remove AI-generated code slop from a branch: unnecessary comments, redundant defensive checks, boilerplate, style drift, and type casts. Use for cleanup of AI-written code, not for broad code review, security audit, TDD, or final verification."
+    },
+    "bundled/skills/detecting-data-anomalies": {
+      "name": "detecting-data-anomalies",
+      "description": "Investigate outliers, rare events, spikes, and suspicious records in datasets. Use as an explicit anomaly-analysis helper when you want concrete anomaly-detection workflow guidance, not generic data validation or end-to-end ML ownership."
+    },
+    "bundled/skills/detecting-performance-regressions": {
+      "name": "detecting-performance-regressions",
+      "description": "Compare current benchmark results against historical baselines to spot performance regressions. Use as an explicit/manual helper for build-to-build degradation review, not for broad optimization strategy or low-level profiling ownership."
+    },
+    "bundled/skills/dialectic": {
+      "name": "dialectic",
+      "description": "Minimal compatibility wrapper for vibe Dialectic Mode (multi-perspective design analysis)."
+    },
+    "bundled/skills/digital-brain": {
+      "name": "digital-brain",
+      "description": "This skill should be used when the user asks to \"write a post\", \"check my voice\", \"look up contact\", \"prepare for meeting\", \"weekly review\", \"track goals\", or mentions personal brand, content creation, network management, or voice consistency."
+    },
+    "bundled/skills/dnanexus-integration": {
+      "name": "dnanexus-integration",
+      "description": "DNAnexus cloud genomics platform. Build apps/applets, manage data (upload/download), dxpy Python SDK, run workflows, FASTQ/BAM/VCF, for genomics pipeline development and execution."
+    },
+    "bundled/skills/doc": {
+      "name": "doc",
+      "description": "Use when the task involves reading, creating, or editing `.docx` documents, especially when formatting or layout fidelity matters; prefer `python-docx` plus the bundled `scripts/render_docx.py` for visual checks."
+    },
+    "bundled/skills/docs-review": {
+      "name": "docs-review",
+      "description": "Review documentation changes for compliance with the Metabase writing style guide. Use when reviewing pull requests, files, or diffs containing documentation markdown files."
+    },
+    "bundled/skills/docs-write": {
+      "name": "docs-write",
+      "description": "Write documentation following Metabase's conversational, clear, and user-focused style. Use when creating or editing documentation files (markdown, MDX, etc.)."
+    },
+    "bundled/skills/document-skills": {
+      "name": "document-skills",
+      "description": "Umbrella skill for document workflows (PDF/DOCX/XLSX/PPTX). Dispatches to the most specific document skill to reduce noise and improve routing precision."
+    },
+    "bundled/skills/documentation-lookup": {
+      "name": "documentation-lookup",
+      "description": "Use when the user needs current library, framework, or API documentation and version-specific code examples."
+    },
+    "bundled/skills/docx": {
+      "name": "docx",
+      "description": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with…"
+    },
+    "bundled/skills/docx-comment-reply": {
+      "name": "docx-comment-reply",
+      "description": "Reply to comments (批注) in Word .docx/.doc files: extract comment context, draft replies, write threaded replies back, and validate OOXML."
+    },
+    "bundled/skills/edgartools": {
+      "name": "edgartools",
+      "description": "Python library for accessing, analyzing, and extracting data from SEC EDGAR filings. Use when working with SEC filings, financial statements (income statement, balance sheet, cash flow), XBRL financial data, insider trading (Form 4), institutional holdings (13F), company financials,…"
+    },
+    "bundled/skills/embedding-strategies": {
+      "name": "embedding-strategies",
+      "description": "Select and optimize embedding models for semantic search and RAG applications. Use when choosing embedding models, implementing chunking strategies, or optimizing embedding quality for specific domains."
+    },
+    "bundled/skills/ena-database": {
+      "name": "ena-database",
+      "description": "Access European Nucleotide Archive via API/FTP. Retrieve DNA/RNA sequences, raw reads (FASTQ), genome assemblies by accession, for genomics and bioinformatics pipelines. Supports multiple formats."
+    },
+    "bundled/skills/error-resolver": {
+      "name": "Error Resolver",
+      "description": "Legacy error-resolution reference archive retained for migration. Do not route user tasks here; use systematic-debugging for active bug, stack-trace, and root-cause work."
+    },
+    "bundled/skills/etetoolkit": {
+      "name": "etetoolkit",
+      "description": "Phylogenetic tree toolkit (ETE). Tree manipulation (Newick/NHX), evolutionary event detection, orthology/paralogy, NCBI taxonomy, visualization (PDF/SVG), for phylogenomics."
+    },
+    "bundled/skills/evals-context": {
+      "name": "evals-context",
+      "description": "Provides context about the Roo Code evals system structure in this monorepo. Use when tasks mention \"evals\", \"evaluation\", \"eval runs\", \"eval exercises\", or working with the evals infrastructure. Helps distinguish between the evals execution system (packages/evals, apps/web-evals) and the public…"
+    },
+    "bundled/skills/evaluating-code-models": {
+      "name": "evaluating-code-models",
+      "description": "Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+ benchmarks with pass@k metrics. Use when benchmarking code models, comparing coding abilities, testing multi-language support, or measuring code generation quality. Industry standard from BigCode Project used by HuggingFace…"
+    },
+    "bundled/skills/evaluating-llms-harness": {
+      "name": "evaluating-llms-harness",
+      "description": "Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting academic results, or tracking training progress. Industry standard used by EleutherAI, HuggingFace, and major labs. Supports HuggingFace,…"
+    },
+    "bundled/skills/evaluating-machine-learning-models": {
+      "name": "evaluating-machine-learning-models",
+      "description": "Evaluate trained machine learning models with the right metrics and comparison logic. Use for benchmark review, threshold selection, calibration, validation, and model comparison; not for feature engineering or leakage auditing."
+    },
+    "bundled/skills/explaining-machine-learning-models": {
+      "name": "explaining-machine-learning-models",
+      "description": "Explain trained machine learning models through feature attribution, local explanations, and behavior summaries. Use as an explicit/manual helper once a model already exists, not for training ownership, leakage auditing, or general ML strategy selection."
+    },
+    "bundled/skills/exploratory-data-analysis": {
+      "name": "exploratory-data-analysis",
+      "description": "Perform comprehensive exploratory data analysis on scientific data files across 200+ file formats. This skill should be used when analyzing any scientific data file to understand its structure, content, quality, and characteristics. Automatically detects file type and generates detailed markdown…"
+    }
+  }
+}

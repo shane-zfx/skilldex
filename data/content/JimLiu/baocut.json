@@ -1,0 +1,112 @@
+{
+  "skills": {
+    ".agents/skills/bcut-release": {
+      "name": "bcut-release",
+      "description": "Release BaoCut Electron desktop apps through GitHub Actions tags by default; use local/manual packaging only when explicitly requested. Also handles App version bumps, release continuation and portable signing backups; excludes craft skills and legacy standalone CLI releases."
+    },
+    "packages/runtime-core/src/skills/testing/agent-skill-fixture/skills/baocut": {
+      "name": "baocut",
+      "description": "测试用的说明书：用 BaoCut 转录、翻译、剪辑与导出视频。"
+    },
+    "packages/runtime-core/src/skills/testing/agent-skill-fixture/skills/baocut/built-in-skills/demo-chapters": {
+      "name": "示例分章",
+      "description": "测试用的 craft：分章节。"
+    },
+    "packages/runtime-core/src/skills/testing/agent-skill-fixture/skills/baocut/built-in-skills/demo-polish": {
+      "name": "示例润色",
+      "description": "测试用的 craft：润色一份转写。只用于渲染器与同步脚本的测试。"
+    },
+    "skills/baocut": {
+      "name": "baocut",
+      "description": "用 BaoCut 处理视频与音频：转录、字幕、翻译、配音、剪口播、切短视频、分章、总结写稿、从链接下载、压缩转码、导出成片，或从零做一条成片。有媒体文件、视频链接、字幕文件或 BaoCut 视频时用；只翻译纯文本、与视频无关的写作或作图、别的剪辑器与 FFmpeg 的用法、BaoCut 源码开发不用。"
+    },
+    "skills/baocut/built-in-skills/character-animation": {
+      "name": "character-animation",
+      "description": "做角色演出来的动画片时用：每镜一个插画场景，角色走路、指向、拿东西、做反应，文字写在场景里的牌子和黑板上，科普、故事、历史、品牌小剧场都行。把生成的图抠成可动的部件，用代码绑定骨骼按旁白的字演出来。不用于：贴在实拍上的动效图形，图解为主没有角色的讲解片，只要一张插图。"
+    },
+    "skills/baocut/built-in-skills/clip-montage": {
+      "name": "clip-montage",
+      "description": "旁白、视频切片与文字动画混搭的成片：拿一条新闻、一件事、一段八卦、一个产品或人物的故事，从网上与用户的视频库里搜素材、切当事人的原声，配旁白剪成一条画面一直在动的片子，推文、引语、日期、数字做成压在画面上的卡片。题材不限；别的成片里要加一段这样的切片也用它。整段画面由代码画出来的讲解片走 explainer-video，剪已有的口播走 talking-head-cut。"
+    },
+    "skills/baocut/built-in-skills/cover-and-title": {
+      "name": "cover-and-title",
+      "description": "用户要给视频做封面、要封面大字，或要标题和封面一起出时用：读文稿提炼卖点，给几组标题与封面文案，用户挑定后按视频画幅生成封面图，放进这个视频的候选素材。每句都由视频兑现。只要标题或简介、不要封面时用起标题与写简介。需要视频的转写。"
+    },
+    "skills/baocut/built-in-skills/cross-video-qa": {
+      "name": "cross-video-qa",
+      "description": "用户问「我哪一期讲过 X」「这几部视频里谁说过 Y」「X 在我的视频里是怎么讲的」「有哪些讲 X 的视频」这类要在多部视频里找答案的问题时用：按意思检索、按视频去重、按当前版本重新定位，只凭找回来的原话回答，每条论断注明视频与时间，覆盖不全时说明。不用于总结或改写一部视频（那是总结、博客），也不改视频。"
+    },
+    "skills/baocut/built-in-skills/explainer-video": {
+      "name": "explainer-video",
+      "description": "做知识讲解、科普、教学类视频时读的手艺页：把一个概念、一条新闻、一篇论文或一份资料，讲成没有背景的人也看得懂、愿意看完、看完能复述。给的是判断与手法，不是模板与流程：从观众的疑问找讲法，给这期找一个贯穿全片、自己会讲道理的主体，画面与旁白由同一份事实驱动，核实事实，像审片人一样看一遍；每一版交付成片、封面图与发布稿。制作照 video-production 与 narration。分步操作教程、剪口播不用。"
+    },
+    "skills/baocut/built-in-skills/history-video": {
+      "name": "history-video",
+      "description": "把历史录音、演讲、访谈、广播或档案影像做成观众看得懂的成片：先用几分钟讲清这个人、那个时代、这次讲话为什么要紧，再放完整的原声（原文与译文字幕、分章节）。讲法与画面由手上的材料定（只有录音还是有影像、照片多少、单语还是双语），不套模板；当时的照片、新闻片、报刊、地图与当事人的原声优先，生成的图只画没有真人的示意。只给录音配字幕、排版面走 subtitle-workflow；讲一个历史话题、没有一段要完整放的原声时走 explainer-video 或 clip-montage。"
+    },
+    "skills/baocut/built-in-skills/motion-graphics": {
+      "name": "motion-graphics",
+      "description": "制作、保存和跨视频复用动效模板，例如按歌单批量放歌曲卡片、换封面或改一张卡片。也用于音频视频的内容背景与标题、下横栏、关键词字幕、大数字与图表、标注、品牌贴片与片尾、倒计时与进度。用自包含的 HTML 画面，打包成代码包导入后放上时间线。静态文字、贴纸和已有的文字动画预设不用本 skill。声波用内置元素，整条成片的规划看「从简报到成片」。"
+    },
+    "skills/baocut/built-in-skills/narration": {
+      "name": "narration",
+      "description": "做一条由旁白带着走的成片（资讯快评、知识讲解、产品介绍、步骤教程），或给已有画面配一段多句的旁白时用：先按实测语速算出稿子该有多少字、按句分行写稿，再选一个全片不变的音色、用同一套语气说明一次合成，量时长、查接缝、只重配不合格的句子，最后把画面剪到旁白上。不用于把视频配成另一种语言（翻译配音），也不用于只念一句话。"
+    },
+    "skills/baocut/built-in-skills/polish-transcript": {
+      "name": "polish-transcript",
+      "description": "视频的转写要校对或润色时用：改错字与误听，统一术语与专名，补正标点与分句，写回同一份转写，词的时间不变。做译文之前先做这一步；已经建好的原文字幕层写回时跟着改字。默认不改语法、不删口癖、不精简；去掉口癖与停顿是剪辑，不在这里做。不用于润色与视频无关的文章或纯文本。"
+    },
+    "skills/baocut/built-in-skills/production-scripts": {
+      "name": "production-scripts",
+      "description": "有命令行环境、旁白按段配、画面按段上时间线的片子（讲解、解说混剪、旁白片、歌词视频……）要跑脚本时用：配音、对齐字时间、把场景代码打成代码包、按段摆上时间线并处理变长变短的波纹、按稿子建字幕、剪实拍与水印叠上去或垫在底下、量画面占比。脚本是一条省事的路，不规定片子的形态；形态和它不合时用 baocut CLI 自己写。只是加一段动效图形或配一句旁白时不用。"
+    },
+    "skills/baocut/built-in-skills/shorts-segments": {
+      "name": "shorts-segments",
+      "description": "用户有一个长视频（访谈、讲座、直播回放、口播），想从中切出几支能单独发布的短视频时用：读转写找出最值得发的话题，每个话题从开头的钩子剪到讲完，建成可编辑的子视频，用户在编辑器里接着调；几支、每支多长可以交给你按话题定。需要视频的转写。不用于按主题从零做一个新的短视频，也不用于把整段口播剪干净（用剪口播）。"
+    },
+    "skills/baocut/built-in-skills/speaker-labeling": {
+      "name": "speaker-labeling",
+      "description": "视频里有几个人说话、要区分是谁在说或给说话人标名字时用：没区分说话人的文稿按声纹重新转录并区分，再从文稿与来源信息里找证据给每位起真名，写回转写的 speakers。只改说话人，不改正文的字。只有一个人说话、或用户只要校对错字时不用。"
+    },
+    "skills/baocut/built-in-skills/subtitle-workflow": {
+      "name": "subtitle-workflow",
+      "description": "用户给了视频链接或本机音视频，要转录、加字幕、做译文字幕或双语字幕时用：建可编辑视频并导入，转写、润色、给说话人实名，需要时翻译，把字幕层放到画面上，再按需导出字幕文件或成片。有媒体时「转录」「加字幕」「翻译成某种语言」都按这个流程。不用于与视频无关的文字翻译。"
+    },
+    "skills/baocut/built-in-skills/talking-head-cut": {
+      "name": "talking-head-cut",
+      "description": "一两个人对着镜头说话的录音要剪成能发布的视频时用：去掉口癖、长停顿、录废重来的部分和离题的话，在几遍重录里挑一遍，收紧句间停顿，把最有力的原话挪到开头，再按需要加放大强调、B-roll、竖屏取景和配乐闪避。需要视频的转写。只想从长视频里挑几段短视频时用切短视频。"
+    },
+    "skills/baocut/built-in-skills/titles-and-description": {
+      "name": "titles-and-description",
+      "description": "用户要为准备发布的视频起标题、要几个标题候选、再来一批或照某个再来几个，或要写视频简介（视频页标题下的说明文字、章节列表、标签）时用。写给发布视频的人：吸引人，并且每句都由视频兑现。需要视频的转写。不用于给文章起标题等与视频无关的写作。"
+    },
+    "skills/baocut/built-in-skills/translate-subtitles": {
+      "name": "translate-subtitles",
+      "description": "用户要把视频的转写或字幕翻译成另一种语言、做双语字幕，或更新原文改动后过期的译文时用：逐句翻译写成视频里的译文文档，再放到画面上、按需导出。有媒体时「翻译」默认指字幕翻译。不用于翻译与视频无关的文章、文档或一段纯文本；对话里没有视频或字幕、又看不出指的是什么时先问一次。"
+    },
+    "skills/baocut/built-in-skills/video-blog": {
+      "name": "video-blog",
+      "description": "用户要把一个视频写成博客文章、公众号或专栏文章、图文稿时用：一篇不看视频也能读明白的完整文章，分作者视角（用户自己的视频，以用户名义发布）与观众视角（别人的视频，带出处的转述）。需要视频的转写。不用于只要摘要要点（用视频内容总结），也不用于与视频无关的写作。"
+    },
+    "skills/baocut/built-in-skills/video-chapters": {
+      "name": "video-chapters",
+      "description": "用户要给视频分章节、加章节或时间轴目录、按作者给的时间大纲生成章节，或调整章节的粗细时用：在自然的话题转换处分章，每章一个标题和一句话摘要，写进视频的章节。需要视频的转写。不用于只想在简介里列出已有章节（用起标题与写简介），也不用于给文章分节。"
+    },
+    "skills/baocut/built-in-skills/video-production": {
+      "name": "video-production",
+      "description": "从零做一条完整成片时用：推广短片、知识讲解、故事短片、发布片、资讯快评、数据故事、排版动效、歌曲 MV 与歌词视频，或用户选了场景模板、作品示例说「做一条视频」。简报定下后，先写风格与角色设定、分镜与声音规划，再出参考图，逐镜用素材、生成图片或代码画面做出来，配旁白、混音、导出验收。只转录、加字幕、翻译、配音或剪已有视频时不用。"
+    },
+    "skills/baocut/built-in-skills/video-summary": {
+      "name": "video-summary",
+      "description": "用户要总结一个视频、提炼要点、写内容摘要或会议纪要式的回顾时用：挑出这一期最值得带走的两三件事，从读者关心的问题讲起、讲透，其余少说或不说；另附一组带视频时间的要点，方便跳回那一段。适用于访谈、播客、演讲、教程、评测、会议、圆桌等任何有转写的视频。不用于总结与视频无关的文章或纯文本，也不用于写博客文章（那是另一种产出）。"
+    },
+    "skills/baocut/built-in-skills/virtual-host": {
+      "name": "virtual-host",
+      "description": "做会说话的卡通虚拟主播时用：一个卡通角色（半身像）跟着旁白自动对口型，会眨眼、呼吸、点头转头、头发跟着晃，可以换表情，常驻在画面角落讲解或整镜出镜。用户没有自己的角色时从 BaoCut 自带的 19 个原创主播里推荐，要自己的形象时才生成正面像、改图拆成分层的角色包；口型按读音与音量算成动作轨；放上时间线是一个角色贴纸，预览与导出直接画，不用烘焙。不用于：真人照片或实拍视频对口型、换脸与写实数字人；角色走动、拿东西的表演（character-animation）；只要一张插图。"
+    },
+    "skills/baocut/built-in-skills/vlog-from-clips": {
+      "name": "vlog-from-clips",
+      "description": "用户把一堆原始片段（相机、手机、运动相机拍的多段素材，常在一个文件夹里）交给你，要剪成一条 vlog、旅拍、活动或生活记录时用：逐段转写、取帧看画面、记素材日志，以本人说的话为主线挑段，没人说话的好画面做 B-roll，剪到目标时长，再按需加字幕、配乐与封面。只有一条对着镜头的录音用剪口播；配旁白讲一件事用解说混剪。"
+    }
+  }
+}

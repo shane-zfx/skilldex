@@ -1,0 +1,19 @@
+{
+  "skills": {
+    ".github/dev-skills/ego-lite-simplify": {
+      "name": "ego-lite-simplify",
+      "description": "Find and implement evidence-backed simplifications in the ego-lite repository. Use when reviewing the codebase for dead code, duplicated state or APIs, speculative abstractions, unnecessary compatibility layers, hand-written infrastructure, excessive tests or documentation, or when the user asks to…",
+      "zh": "在 ego-lite 仓库里找出并实施有依据的简化"
+    },
+    "plugins/ego/skills/ego-browser": {
+      "name": "ego-browser",
+      "description": "When you need a browser, read this Skill by default. Use it to open and operate websites, fill forms, click buttons, take screenshots, extract page data, sign in, and perform other browser automation tasks, as well as web app testing, dogfooding, QA, bug investigation, and app-quality review.…",
+      "zh": "需要浏览器时默认使用：打开网站、填表、点击、截图"
+    },
+    "skills/ego-browser": {
+      "name": "ego-browser",
+      "description": "When you need a browser, read this Skill by default. Use it to open and operate websites, fill forms, click buttons, take screenshots, extract page data, sign in, and perform other browser automation tasks, as well as web app testing, dogfooding, QA, bug investigation, and app-quality review.…",
+      "zh": "需要浏览器时默认使用：打开网站、填表、点击、截图"
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "skills": {
+    "skills/rev-dex-dumper": {
+      "name": "rev-dex-dumper",
+      "description": "Dump DEX files from a running Android app for unpacking/deobfuscation. Activate when the user wants to unpack an Android APK, dump DEX from memory, extract decrypted DEX files, or defeat class-loading packing."
+    },
+    "skills/rev-frida": {
+      "name": "rev-frida",
+      "description": "Generate Frida hook scripts using modern Frida API. Activate when the user wants to write Frida scripts, hook functions at runtime, trace calls or arguments or return values, intercept native or ObjC or Java methods, dump memory or exports, or handle native module load timing for Android and other…"
+    },
+    "skills/rev-idapython": {
+      "name": "rev-idapython",
+      "description": "IDAPython and IDALib script reference for reverse engineering. Activate when the user needs to write IDAPython scripts in IDA, use IDALib for headless analysis, operate on IDB databases, debug with IDA, manipulate memory/registers, traverse functions/blocks/instructions, work with Hex-Rays…"
+    },
+    "skills/rev-ios-dump": {
+      "name": "rev-ios-dump",
+      "description": "Dump decrypted iOS app binaries (砸壳) from jailbroken devices using frida-ios-dump. Activate when the user wants to decrypt an iOS app, dump an IPA from a device, or extract a decrypted Mach-O binary for reverse engineering."
+    },
+    "skills/rev-struct": {
+      "name": "rev-struct",
+      "description": "Reconstruct data structures by analyzing memory access patterns across functions"
+    },
+    "skills/rev-symbol": {
+      "name": "rev-symbol",
+      "description": "Restore function symbols by analyzing code patterns, strings, constants, and cross-references"
+    },
+    "skills/rev-u3d-dump": {
+      "name": "rev-u3d-dump",
+      "description": "Dump Unity IL2CPP symbols from iOS/Android builds. Extract method names, addresses, and type info from IL2CPP binaries and global-metadata.dat, then generate IDA/Ghidra import scripts."
+    },
+    "skills/rev-unicorn-debug": {
+      "name": "rev-unicorn-debug",
+      "description": "Debug and emulate specific code fragments or functions using the Unicorn engine. Activate when the user wants to emulate a function with Unicorn, trace binary execution without running the full program, decrypt or decode data by emulating the algorithm, or bypass environment dependencies (JNI,…"
+    }
+  }
+}

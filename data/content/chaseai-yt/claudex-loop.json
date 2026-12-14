@@ -1,0 +1,28 @@
+{
+  "skills": {
+    "legacy/grill-me-codex": {
+      "name": "grill-me-codex",
+      "description": "SUPERSEDED by /claudex-loop (formerly /crucible; adds a Phase 0 research/recon pass + rebuilt interview) — prefer that skill unless you explicitly want this one. Two-act plan hardening. ACT 1 (you ↔ Claude) — Claude interviews you relentlessly about a plan or design, one question at a time,…"
+    },
+    "legacy/grill-with-docs-codex": {
+      "name": "grill-with-docs-codex",
+      "description": "SUPERSEDED by /claudex-loop (formerly /crucible; its docs-aware mode covers this variant) — prefer that skill unless you explicitly want this one. Two-act plan hardening with living documentation. ACT 1 (you ↔ Claude) — Claude interviews you relentlessly about a plan, one question at a time,…"
+    },
+    "skills/claudex-loop": {
+      "name": "claudex-loop",
+      "description": "Harden a plan with independent Claude/Codex review, then optionally build and cross-inspect it. Start in either Claude Code or Codex: the host plans and the other provider reviews. Use for claudex this plan, claudex-loop, or the legacy crucible trigger; not for trivial edits."
+    },
+    "skills/claudex-route": {
+      "name": "claudex-route",
+      "description": "Recommend a model and a scoped handoff for a task in Claude Code or Codex. Use when choosing who should handle a task, seeking a second opinion, getting unstuck, or delegating focused work; execute one handoff when requested."
+    },
+    "skills/codex-build": {
+      "name": "codex-build",
+      "description": "Have Codex implement a concrete work order and have Claude independently inspect the final changes. Preserves the explicit Codex builder choice; use claudex-loop for host-based planning and automatic reviewer selection."
+    },
+    "skills/codex-review": {
+      "name": "codex-review",
+      "description": "Have Codex independently review an existing implementation plan while Claude coordinates a bounded revision loop. For automatic reviewer selection from either host, use claudex-loop with mode=review."
+    }
+  }
+}

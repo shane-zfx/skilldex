@@ -1,0 +1,56 @@
+{
+  "skills": {
+    ".claude/skills/validate-skills": {
+      "name": "validate-skills",
+      "description": "Validates skills in this repo against agentskills.io spec and Claude Code best practices. Use via /validate-skills command."
+    },
+    "plugins/vendored/.agents/skills/agent-device": {
+      "name": "agent-device",
+      "description": "Automates interactions for Apple-platform apps (iOS, tvOS, macOS) and Android devices. Use when navigating apps, taking snapshots/screenshots, tapping, typing, scrolling, or extracting UI info across mobile, TV, and desktop targets."
+    },
+    "plugins/vendored/.agents/skills/dogfood": {
+      "name": "dogfood",
+      "description": "Systematically explore and test a mobile app on iOS/Android with agent-device to find bugs, UX issues, and other problems. Use when asked to \"dogfood\", \"QA\", \"exploratory test\", \"find issues\", \"bug hunt\", or \"test this app\" on mobile. Produces a structured report with reproducible evidence:…"
+    },
+    "plugins/vendored/.agents/skills/react-native-testing": {
+      "name": "react-native-testing",
+      "description": "Write tests using React Native Testing Library (RNTL) v13 and v14 (`@testing-library/react-native`). Use when writing, reviewing, or fixing React Native component tests. Covers: render, screen, queries (getBy/getAllBy/queryBy/findBy), Jest matchers, userEvent, fireEvent, waitFor, and async…"
+    },
+    "skills/assess-react-native-migration": {
+      "name": "assess-react-native-migration",
+      "description": "Assesses whether and how an existing mobile product should migrate to React Native. Use when auditing one or more product repositories for migration readiness, including products whose iOS, Android, and other clients live in separate directories or repositories; choosing brownfield, greenfield, or…"
+    },
+    "skills/create-react-native-library": {
+      "name": "create-react-native-library",
+      "description": "Scaffolds React Native libraries with create-react-native-library for standalone libraries or local native modules and views. Use when creating or working on React Native libraries or adding native functionality in an existing app."
+    },
+    "skills/github-actions": {
+      "name": "github-actions",
+      "description": "GitHub Actions workflow patterns for React Native iOS simulator and Android emulator cloud builds with downloadable artifacts. Use when setting up CI build pipelines or downloading GitHub Actions artifacts via gh CLI and GitHub API."
+    },
+    "skills/react-native-best-practices": {
+      "name": "react-native-best-practices",
+      "description": "Provides React Native performance optimization guidelines for FPS, TTI, bundle size, memory leaks, re-renders, and animations. Applies to tasks involving Hermes optimization, JS thread blocking, bridge overhead, FlashList, native modules, or debugging jank and frame drops."
+    },
+    "skills/react-native-brownfield-migration": {
+      "name": "react-native-brownfield-migration",
+      "description": "Implements an accepted incremental brownfield migration from native iOS or Android to React Native or Expo using @callstack/react-native-brownfield. Use after the brownfield path has been selected, when setting up the integration, packaging XCFramework or AAR artifacts, or adding React Native…"
+    },
+    "skills/react-native-tv-best-practices": {
+      "name": "react-native-tv-best-practices",
+      "description": "Reviews React Native TV apps for focus/D-pad navigation, 10-foot UI layout, TV playback/DRM integration, low-memory TV performance, and TV accessibility. Use when building, debugging, or reviewing react-native-tvos, Expo TV, Amazon Vega/Kepler, or React Native web TV targets where the issue depends…"
+    },
+    "skills/react-navigation": {
+      "name": "react-navigation",
+      "description": "Provides React Navigation UI patterns for stacks, tabs, drawers etc. Use when building navigation UIs with React Navigation, configuring headers, bottom sheets or handling safe areas and insets."
+    },
+    "skills/upgrading-react-native": {
+      "name": "upgrading-react-native",
+      "description": "Upgrades React Native apps to newer versions by applying rn-diff-purge template diffs, updating package.json dependencies, migrating native iOS and Android configuration, resolving CocoaPods and Gradle changes, and handling breaking API updates. Use when upgrading React Native, bumping RN version,…"
+    },
+    "skills/writing-user-docs": {
+      "name": "writing-user-docs",
+      "description": "House style for user-facing documentation — voice, scope, structure, and what to leave out. Use this skill whenever writing, editing, or reviewing anything a user reads to learn how to use a tool — help center articles, getting-started guides, tutorials, feature docs, README usage sections, in-app…"
+    }
+  }
+}

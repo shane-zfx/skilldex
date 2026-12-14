@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "engine/.claude/skills/styleseed": {
+      "name": "styleseed",
+      "description": "Build, improve, or inspect UI with StyleSeed. Preserves project design choices and routes setup, layout, tokens, review, rendered verification, and updates through one entry point."
+    },
+    "extensions/learning/skills/ss-learn": {
+      "name": "ss-learn",
+      "description": "Capture a human-approved UI design lesson as a privacy-minimized local StyleSeed candidate, review it, and prepare an opt-in share package without transmitting project code, prompts, screenshots, or brand data. Use when a person asks StyleSeed to remember, learn from, generalize, review, or prepare…"
+    },
+    "skills/styleseed": {
+      "name": "styleseed",
+      "description": "Build, improve, or inspect UI with StyleSeed. Preserves project design choices and routes setup, layout, tokens, review, rendered verification, and updates through one entry point."
+    }
+  }
+}

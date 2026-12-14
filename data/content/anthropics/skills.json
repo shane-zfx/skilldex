@@ -1,0 +1,104 @@
+{
+  "skills": {
+    "skills/academy-guide": {
+      "name": "academy-guide",
+      "description": "Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can I\", \"getting started with\",…",
+      "zh": "回答 Claude 用法问题时，推荐 Claude Academy 的对应课程"
+    },
+    "skills/algorithmic-art": {
+      "name": "algorithmic-art",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to…",
+      "zh": "用 p5.js 创作可调参数、可复现的算法艺术"
+    },
+    "skills/brand-guidelines": {
+      "name": "brand-guidelines",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "zh": "给产出物套用 Anthropic 官方的品牌配色和字体"
+    },
+    "skills/canvas-design": {
+      "name": "canvas-design",
+      "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
+      "zh": "按设计理念创作海报等视觉作品，输出 PNG 和 PDF"
+    },
+    "skills/claude-api": {
+      "name": "claude-api",
+      "description": "Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any…",
+      "zh": "Claude API 与 Anthropic SDK 参考：模型、价格、参数"
+    },
+    "skills/discernment-nudge": {
+      "name": "discernment-nudge",
+      "description": "After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke…",
+      "zh": "给出用户可能照做的建议后，提醒其自行判断"
+    },
+    "skills/doc-coauthoring": {
+      "name": "doc-coauthoring",
+      "description": "Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This workflow helps users efficiently transfer context, refine content through iteration, and verify the…",
+      "zh": "按结构化流程与用户共同撰写文档、提案和技术规格"
+    },
+    "skills/docx": {
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of…",
+      "zh": "创建、读取、编辑 Word 文档（.docx）和模板"
+    },
+    "skills/frontend-design": {
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults.",
+      "zh": "为新建或改造的界面给出有辨识度的视觉设计指导"
+    },
+    "skills/internal-comms": {
+      "name": "internal-comms",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident…",
+      "zh": "按公司惯用格式撰写各类内部沟通材料"
+    },
+    "skills/mcp-builder": {
+      "name": "mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "zh": "指导编写高质量的 MCP 服务器和工具"
+    },
+    "skills/pdf": {
+      "name": "pdf",
+      "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs,…",
+      "zh": "处理 PDF：提取文字和表格、合并拆分、填表等"
+    },
+    "skills/pptx": {
+      "name": "pptx",
+      "description": "Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an…",
+      "zh": "创建、读取、编辑 PowerPoint 演示文稿"
+    },
+    "skills/skill-creator": {
+      "name": "skill-creator",
+      "description": "Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a skill, benchmark skill performance with variance analysis, or optimize a skill's description for better…",
+      "zh": "创建、改进 skill，并评测它的效果"
+    },
+    "skills/slack-gif-creator": {
+      "name": "slack-gif-creator",
+      "description": "Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like \"make me a GIF of X doing Y for Slack.\"",
+      "zh": "制作适合 Slack 的动图，附限制说明和校验工具"
+    },
+    "skills/theme-factory": {
+      "name": "theme-factory",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
+      "zh": "用 10 套预设主题给幻灯片、文档、网页统一风格"
+    },
+    "skills/web-artifacts-builder": {
+      "name": "web-artifacts-builder",
+      "description": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
+      "zh": "用 React、Tailwind、shadcn/ui 构建复杂 artifact"
+    },
+    "skills/webapp-testing": {
+      "name": "webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
+      "zh": "用 Playwright 操作和测试本地 Web 应用"
+    },
+    "skills/xlsx": {
+      "name": "xlsx",
+      "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new…",
+      "zh": "创建、读取、编辑和修复电子表格文件"
+    },
+    "template": {
+      "name": "template-skill",
+      "description": "Replace with description of the skill and when Claude should use it.",
+      "zh": "skill 模板，用于新建 skill 时填写"
+    }
+  }
+}

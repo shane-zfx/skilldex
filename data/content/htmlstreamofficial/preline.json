@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/get-documentation": {
+      "name": "preline-documentation-guide",
+      "description": "Guides agent to check Preline documentation when markup or component patterns are needed that aren't available in standard components."
+    },
+    "skills/theme-generator": {
+      "name": "preline-theme-generator",
+      "description": "Generate, preview, save, or validate Preline theme CSS using the bundled local generator in this skill. Use when the user asks to create a new Preline theme, match a brand color, translate a mood into a theme, generate light and dark theme CSS, preview theme output without writing files, or review…"
+    }
+  }
+}

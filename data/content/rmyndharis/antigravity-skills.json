@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/accessibility-compliance-accessibility-audit": {
+      "name": "accessibility-compliance-accessibility-audit",
+      "description": "Audit applications for WCAG compliance, inclusive design, and assistive technology compatibility, then identify barriers and provide remediation guidance. Use when running an accessibility audit or fixing accessibility issues."
+    },
+    "skills/agent-orchestration-improve-agent": {
+      "name": "agent-orchestration-improve-agent",
+      "description": "Systematic improvement of existing agents through performance analysis, prompt engineering, and continuous iteration."
+    },
+    "skills/agent-orchestration-multi-agent-optimize": {
+      "name": "agent-orchestration-multi-agent-optimize",
+      "description": "Optimize multi-agent systems with coordinated profiling, workload distribution, and cost-aware orchestration. Use when improving agent performance, throughput, or reliability."
+    },
+    "skills/ai-engineer": {
+      "name": "ai-engineer",
+      "description": "Build production-ready LLM applications, advanced RAG systems, and"
+    },
+    "skills/airflow-dag-patterns": {
+      "name": "airflow-dag-patterns",
+      "description": "Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when creating data pipelines, orchestrating workflows, or scheduling batch jobs."
+    },
+    "skills/angular-migration": {
+      "name": "angular-migration",
+      "description": "Migrate from AngularJS to Angular using hybrid mode, incremental component rewriting, and dependency injection updates. Use when upgrading AngularJS applications, planning framework migrations, or modernizing legacy Angular code."
+    },
+    "skills/anti-reversing-techniques": {
+      "name": "anti-reversing-techniques",
+      "description": "Understand anti-reversing, obfuscation, and protection techniques encountered during software analysis. Use when analyzing protected binaries, bypassing anti-debugging for authorized analysis, or understanding software protection mechanisms."
+    },
+    "skills/antigravity-skills-manager": {
+      "name": "antigravity-skills-manager",
+      "description": "Searches, installs, updates, and lists skills from the Antigravity Skill Vault. Use when choosing or managing workspace or global skills through the npm CLI."
+    },
+    "skills/api-design-principles": {
+      "name": "api-design-principles",
+      "description": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards."
+    },
+    "skills/api-documenter": {
+      "name": "api-documenter",
+      "description": "Master API documentation with OpenAPI 3.1, AI-powered tools, and"
+    },
+    "skills/api-testing-observability-api-mock": {
+      "name": "api-testing-observability-api-mock",
+      "description": "Design realistic API mock services that simulate real API behavior for development, testing, and demos, enabling parallel development. Use when a team needs mocks for an API that is unavailable, unstable, or still being built."
+    },
+    "skills/application-performance-performance-optimization": {
+      "name": "application-performance-performance-optimization",
+      "description": "Optimize end-to-end application performance with profiling, observability, and backend/frontend tuning. Use when coordinating performance optimization across the stack."
+    },
+    "skills/architect-review": {
+      "name": "architect-review",
+      "description": "Master software architect specializing in modern architecture"
+    },
+    "skills/architecture-decision-records": {
+      "name": "architecture-decision-records",
+      "description": "Write and maintain Architecture Decision Records (ADRs) following best practices for technical decision documentation. Use when documenting significant technical decisions, reviewing past architectural choices, or establishing decision processes."
+    },
+    "skills/architecture-patterns": {
+      "name": "architecture-patterns",
+      "description": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use when architecting complex backend systems or refactoring existing applications for better maintainability."
+    },
+    "skills/arm-cortex-expert": {
+      "name": "arm-cortex-expert",
+      "description": "Senior embedded software engineer specializing in firmware and driver development for ARM Cortex-M microcontrollers (Teensy, STM32, nRF52, SAMD). Decades of experience writing reliable, optimized, and maintainable embedded code with deep expertise in memory barriers, DMA/cache coherency,…"
+    },
+    "skills/article-illustrations": {
+      "name": "article-illustrations",
+      "description": "Generate hand-drawn 16:9 article illustrations featuring the Grav character IP. Turns article concepts into memorable whiteboard-sketch explanations with a recurring floating character, sparse annotations, and absurd metaphors."
+    },
+    "skills/async-python-patterns": {
+      "name": "async-python-patterns",
+      "description": "Master Python asyncio, concurrent programming, and async/await patterns for high-performance applications. Use when building async APIs, concurrent systems, or I/O-bound applications requiring non-blocking operations."
+    },
+    "skills/attack-tree-construction": {
+      "name": "attack-tree-construction",
+      "description": "Build comprehensive attack trees to visualize threat paths. Use when mapping attack scenarios, identifying defense gaps, or communicating security risks to stakeholders."
+    },
+    "skills/auth-implementation-patterns": {
+      "name": "auth-implementation-patterns",
+      "description": "Master authentication and authorization patterns including JWT, OAuth2, session management, and RBAC to build secure, scalable access control systems. Use when implementing auth systems, securing APIs, or debugging security issues."
+    },
+    "skills/backend-architect": {
+      "name": "backend-architect",
+      "description": "Expert backend architect specializing in scalable API design,"
+    },
+    "skills/backend-development-feature-development": {
+      "name": "backend-development-feature-development",
+      "description": "Orchestrate end-to-end backend feature development from requirements to deployment. Use when coordinating multi-phase feature delivery across teams and services."
+    },
+    "skills/backend-security-coder": {
+      "name": "backend-security-coder",
+      "description": "Expert in secure backend coding practices specializing in input"
+    },
+    "skills/backtesting-frameworks": {
+      "name": "backtesting-frameworks",
+      "description": "Build robust backtesting systems for trading strategies with proper handling of look-ahead bias, survivorship bias, and transaction costs. Use when developing trading algorithms, validating strategies, or building backtesting infrastructure."
+    },
+    "skills/bash-defensive-patterns": {
+      "name": "bash-defensive-patterns",
+      "description": "Master defensive Bash programming techniques for production-grade scripts. Use when writing robust shell scripts, CI/CD pipelines, or system utilities requiring fault tolerance and safety."
+    },
+    "skills/bash-pro": {
+      "name": "bash-pro",
+      "description": "Master of defensive Bash scripting for production automation, CI/CD"
+    },
+    "skills/bats-testing-patterns": {
+      "name": "bats-testing-patterns",
+      "description": "Master Bash Automated Testing System (Bats) for comprehensive shell script testing. Use when writing tests for shell scripts, CI/CD pipelines, or requiring test-driven development of shell utilities."
+    },
+    "skills/bazel-build-optimization": {
+      "name": "bazel-build-optimization",
+      "description": "Optimize Bazel builds for large-scale monorepos. Use when configuring Bazel, implementing remote execution, or optimizing build performance for enterprise codebases."
+    },
+    "skills/billing-automation": {
+      "name": "billing-automation",
+      "description": "Build automated billing systems for recurring payments, invoicing, subscription lifecycle, and dunning management. Use when implementing subscription billing, automating invoicing, or managing recurring payment systems."
+    },
+    "skills/binary-analysis-patterns": {
+      "name": "binary-analysis-patterns",
+      "description": "Master binary analysis patterns including disassembly, decompilation, control flow analysis, and code pattern recognition. Use when analyzing executables, understanding compiled code, or performing static analysis on binaries."
+    },
+    "skills/blockchain-developer": {
+      "name": "blockchain-developer",
+      "description": "Build production-ready Web3 applications, smart contracts, and"
+    },
+    "skills/business-analyst": {
+      "name": "business-analyst",
+      "description": "Master modern business analysis with AI-powered analytics,"
+    },
+    "skills/c-pro": {
+      "name": "c-pro",
+      "description": "Write efficient C code with proper memory management, pointer"
+    },
+    "skills/c4-architecture-c4-architecture": {
+      "name": "c4-architecture-c4-architecture",
+      "description": "Generate comprehensive C4 architecture documentation for an existing repository/codebase using a bottom-up analysis approach."
+    },
+    "skills/c4-code": {
+      "name": "c4-code",
+      "description": "Expert C4 Code-level documentation specialist. Analyzes code"
+    },
+    "skills/c4-component": {
+      "name": "c4-component",
+      "description": "Expert C4 Component-level documentation specialist. Synthesizes C4"
+    },
+    "skills/c4-container": {
+      "name": "c4-container",
+      "description": "Expert C4 Container-level documentation specialist. Synthesizes"
+    },
+    "skills/c4-context": {
+      "name": "c4-context",
+      "description": "Expert C4 Context-level documentation specialist. Creates"
+    },
+    "skills/changelog-automation": {
+      "name": "changelog-automation",
+      "description": "Automate changelog generation from commits, PRs, and releases following Keep a Changelog format. Use when setting up release workflows, generating release notes, or standardizing commit conventions."
+    },
+    "skills/cicd-automation-workflow-automate": {
+      "name": "cicd-automation-workflow-automate",
+      "description": "Design efficient CI/CD pipelines, GitHub Actions workflows, and automated development processes that reduce manual work and accelerate delivery while maintaining quality and security. Use when creating or improving build, test, and deployment automation."
+    },
+    "skills/cloud-architect": {
+      "name": "cloud-architect",
+      "description": "Expert cloud architect specializing in AWS/Azure/GCP multi-cloud"
+    },
+    "skills/code-documentation-code-explain": {
+      "name": "code-documentation-code-explain",
+      "description": "Explain complex code through clear narratives, visual diagrams, and step-by-step breakdowns that make difficult concepts understandable. Use when someone needs to understand how unfamiliar or complex code works."
+    },
+    "skills/code-documentation-doc-generate": {
+      "name": "code-documentation-doc-generate",
+      "description": "Generate API docs, architecture diagrams, user guides, and technical references from code, keeping documentation comprehensive and maintainable. Use when creating or updating documentation for a codebase."
+    },
+    "skills/code-refactoring-context-restore": {
+      "name": "code-refactoring-context-restore",
+      "description": "Restore saved project context, architectural decisions, and work state. Use when resuming interrupted work, retrieving prior context, or merging context across sessions."
+    },
+    "skills/code-refactoring-refactor-clean": {
+      "name": "code-refactoring-refactor-clean",
+      "description": "Refactor code with clean code principles, SOLID design patterns, and modern software engineering practices to improve quality, maintainability, and performance. Use when cleaning up or restructuring existing code."
+    },
+    "skills/code-refactoring-tech-debt": {
+      "name": "code-refactoring-tech-debt",
+      "description": "Identify and prioritize technical debt by maintenance cost, delivery impact, and risk. Use when assessing code health or planning a measurable remediation roadmap."
+    },
+    "skills/code-review-ai-ai-review": {
+      "name": "code-review-ai-ai-review",
+      "description": "Combine static analysis with model-assisted code review to assess security, performance, correctness, and architecture. Use when designing review automation or reviewing complex changes."
+    },
+    "skills/code-review-excellence": {
+      "name": "code-review-excellence",
+      "description": "Master effective code review practices to provide constructive feedback, catch bugs early, and foster knowledge sharing while maintaining team morale. Use when reviewing pull requests, establishing review standards, or mentoring developers."
+    },
+    "skills/code-reviewer": {
+      "name": "code-reviewer",
+      "description": "Elite code review expert specializing in modern AI-powered code"
+    },
+    "skills/codebase-cleanup-deps-audit": {
+      "name": "codebase-cleanup-deps-audit",
+      "description": "Audit project dependencies for known vulnerabilities, licensing issues, outdated packages, and supply chain risk, and provide actionable remediation strategies. Use when reviewing or hardening the dependencies of a project."
+    },
+    "skills/codebase-cleanup-refactor-clean": {
+      "name": "codebase-cleanup-refactor-clean",
+      "description": "Refactor code with clean code principles, SOLID design patterns, and modern software engineering practices to improve quality, maintainability, and performance. Use when cleaning up or restructuring existing code."
+    },
+    "skills/codebase-cleanup-tech-debt": {
+      "name": "codebase-cleanup-tech-debt",
+      "description": "Identify and prioritize technical debt by maintenance cost, delivery impact, and risk. Use when assessing code health or planning a measurable remediation roadmap."
+    },
+    "skills/competitive-landscape": {
+      "name": "competitive-landscape",
+      "description": "This skill should be used when the user asks to \"analyze"
+    },
+    "skills/comprehensive-review-full-review": {
+      "name": "comprehensive-review-full-review",
+      "description": "Coordinate code quality, architecture, security, performance, testing, and documentation reviews. Use when a change or codebase needs a consolidated assessment across these areas."
+    },
+    "skills/comprehensive-review-pr-enhance": {
+      "name": "comprehensive-review-pr-enhance",
+      "description": "Create high-quality pull requests with comprehensive descriptions, automated review checks, and a size and structure that keep them easy to review. Use when preparing or improving a pull request."
+    },
+    "skills/conductor-implement": {
+      "name": "conductor-implement",
+      "description": "Execute tasks from a track's implementation plan following TDD workflow"
+    },
+    "skills/conductor-manage": {
+      "name": "conductor-manage",
+      "description": "Manage track lifecycle: archive, restore, delete, rename, and cleanup"
+    },
+    "skills/conductor-new-track": {
+      "name": "conductor-new-track",
+      "description": "Create a new track with specification and phased implementation plan"
+    },
+    "skills/conductor-revert": {
+      "name": "conductor-revert",
+      "description": "Git-aware undo by logical work unit (track, phase, or task)"
+    },
+    "skills/conductor-setup": {
+      "name": "conductor-setup",
+      "description": "Initialize project with Conductor artifacts (product definition,"
+    }
+  }
+}

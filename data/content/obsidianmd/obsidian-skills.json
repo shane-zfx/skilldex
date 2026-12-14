@@ -1,0 +1,39 @@
+{
+  "skills": {
+    "plugins/obsidian/skills/defuddle": {
+      "name": "defuddle",
+      "description": "Extract clean Markdown from HTML pages with Defuddle CLI.",
+      "zh": "用 Defuddle CLI 从网页提取干净的 Markdown"
+    },
+    "plugins/obsidian/skills/json-canvas": {
+      "name": "json-canvas",
+      "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.",
+      "zh": "创建和编辑 JSON Canvas 文件（.canvas）"
+    },
+    "plugins/obsidian/skills/knap": {
+      "name": "knap",
+      "description": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
+      "zh": "用 Knap CLI 把模板和结构化数据渲染成 Markdown"
+    },
+    "plugins/obsidian/skills/obsidian-bases": {
+      "name": "obsidian-bases",
+      "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian.",
+      "zh": "创建和编辑 Obsidian Bases（.base）：视图、筛选、公式"
+    },
+    "plugins/obsidian/skills/obsidian-cli": {
+      "name": "obsidian-cli",
+      "description": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to…",
+      "zh": "用 Obsidian CLI 读取、创建、搜索和管理笔记"
+    },
+    "plugins/obsidian/skills/obsidian-headless": {
+      "name": "obsidian-headless",
+      "description": "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings.",
+      "zh": "不开桌面应用，用命令行同步和发布 Obsidian 库"
+    },
+    "plugins/obsidian/skills/obsidian-markdown": {
+      "name": "obsidian-markdown",
+      "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
+      "zh": "编写 Obsidian 风格的 Markdown：双链、嵌入、标注、属性"
+    }
+  }
+}

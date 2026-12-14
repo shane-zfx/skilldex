@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "skills/agent-transcript": {
+      "name": "agent-transcript",
+      "description": "Requested GitHub PR/issue agent transcripts: redact, trim, preview, and insert safely."
+    },
+    "skills/autoreview": {
+      "name": "autoreview",
+      "description": "Structured code review when explicitly requested, preferring OpenAI/Codex before Claude."
+    },
+    "skills/beam": {
+      "name": "beam",
+      "description": "Share a redacted coding session or hand its logical conversation to an authenticated OpenClaw Gateway."
+    },
+    "skills/behavior-validator": {
+      "name": "behavior-validator",
+      "description": "Source-blind user behavior validation against a prewritten contract for apps, CLIs, APIs, and generated artifacts."
+    },
+    "skills/crabbox": {
+      "name": "crabbox",
+      "description": "Crabbox/Testbox remote proof: portable provider routing, untrusted isolation, Linux/macOS/Windows/WSL2, live E2E, diagnostics, cleanup."
+    },
+    "skills/handoff": {
+      "name": "handoff",
+      "description": "Clipboard-ready handoff prompt for another agent to investigate or continue a task."
+    },
+    "skills/readme-standard": {
+      "name": "readme-standard",
+      "description": "House README standard: structure, badge row, tone, per-archetype templates, and verification gates for steipete/openclaw repos."
+    },
+    "skills/session-viewer": {
+      "name": "session-viewer",
+      "description": "Render Codex, Claude Code, OpenClaw, or Pi session JSONL transcripts as a searchable, shareable single-file HTML viewer."
+    },
+    "skills/team-handoff": {
+      "name": "team-handoff",
+      "description": "Hand local work to a shared OpenClaw Gateway: start a worktree session there as yourself in one request, seeded with a handoff, and get the session URL back."
+    }
+  }
+}

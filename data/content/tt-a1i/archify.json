@@ -1,0 +1,34 @@
+{
+  "skills": {
+    ".agents/skills/archify-review": {
+      "name": "archify-review",
+      "description": "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.",
+      "zh": "从价值、成本、影响评审 Archify 的 issue、PR 和代码"
+    },
+    ".agents/skills/archify-tuning": {
+      "name": "archify-tuning",
+      "description": "Improve Archify diagram accuracy, visual quality and complete authoring speed with fewer repairs. Use for generation experiments or evaluating changes to layout, routing, diagnostics, authoring instructions and acceptance rules against actual diagrams and agent traces.",
+      "zh": "提高 Archify 出图的准确度、观感和速度"
+    },
+    ".agents/skills/simplify-codebase": {
+      "name": "simplify-codebase",
+      "description": "Simplification audit or authorized codebase simplification whose stated objective is to remove accidental complexity. Use for evidence-backed deletion or consolidation of dead code, duplicate state, redundant APIs or layers, ownerless abstractions, obsolete compatibility or design records, and…",
+      "zh": "审计并去除代码库里不必要的复杂度"
+    },
+    ".agents/skills/test-value": {
+      "name": "test-value",
+      "description": "Improve test value and feedback cost when auditing slow, flaky, redundant or brittle tests; choosing tests during implementation; or reviewing test changes before a commit or PR. Keep ordinary implementation and pre-commit use scoped to the affected behavior, not a repository-wide audit.",
+      "zh": "提高测试的价值，处理慢、不稳定、冗余的测试"
+    },
+    "archify": {
+      "name": "archify",
+      "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid and trace repository evidence for code-backed…",
+      "zh": "生成经校验的架构、流程、时序、数据流、ERD 等图"
+    },
+    "archify-pr": {
+      "name": "archify-pr",
+      "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and…",
+      "zh": "用架构图和流程图讲解分支改动、diff 和 PR"
+    }
+  }
+}

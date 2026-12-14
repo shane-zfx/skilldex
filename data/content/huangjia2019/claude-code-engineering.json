@@ -1,0 +1,72 @@
+{
+  "skills": {
+    "04-Skills/projects/00-basic-skill": {
+      "name": "code-reviewing",
+      "description": "Review code for quality, security, and best practices. Use when the user asks for code review, wants feedback on their code, mentions reviewing changes, or asks about code quality."
+    },
+    "04-Skills/projects/00-basic-skill/.claude/skills/code-reviewing": {
+      "name": "code-reviewing",
+      "description": "Review code for quality, security, and best practices. Use when the user asks for code review, wants feedback on their code, mentions reviewing changes, or asks about code quality."
+    },
+    "04-Skills/projects/01-reference-skill/.claude/skills/api-conventions": {
+      "name": "api-conventions",
+      "description": "API design patterns and conventions for this project. Covers RESTful URL naming, response format standards, error handling, and authentication requirements. Use when writing or reviewing API endpoints, designing new APIs, or making decisions about request/response formats."
+    },
+    "04-Skills/projects/02-progressive-skill": {
+      "name": "api-documenting",
+      "description": "Generate API documentation from code. Use when the user wants to document APIs, create API reference, generate endpoint documentation, or needs help with OpenAPI/Swagger specs."
+    },
+    "04-Skills/projects/02-progressive-skill/.claude/skills/api-documenting": {
+      "name": "api-documenting",
+      "description": "Generate API documentation from code. Use when the user wants to document APIs, create API reference, generate endpoint documentation, or needs help with OpenAPI/Swagger specs."
+    },
+    "04-Skills/projects/03-financial-skill": {
+      "name": "financial-analyzing",
+      "description": "Analyze financial data, calculate financial ratios, and generate analysis reports. Use when the user asks about revenue, costs, profits, margins, ROI, financial metrics, or needs financial analysis of a company or project."
+    },
+    "04-Skills/projects/03-financial-skill/.claude/skills/financial-analyzing": {
+      "name": "financial-analyzing",
+      "description": "Analyze financial data, calculate financial ratios, and generate analysis reports. Use when the user asks about revenue, costs, profits, margins, ROI, financial metrics, or needs financial analysis of a company or project."
+    },
+    "04-Skills/projects/04-codebase-visualizer": {
+      "name": "codebase-visualizer",
+      "description": "Generate an interactive tree visualization of your codebase. Use when exploring a new repo or understanding project structure."
+    },
+    "04-Skills/projects/04-codebase-visualizer/.claude/skills/codebase-visualizer": {
+      "name": "codebase-visualizer",
+      "description": "Generate an interactive tree visualization of your codebase. Use when exploring a new repo or understanding project structure."
+    },
+    "04-Skills/projects/05-api-generator": {
+      "name": "api-generating",
+      "description": "Generate API endpoint code and documentation from specifications. Use when the user wants to create new API endpoints, generate route handlers, scaffold REST APIs, or produce OpenAPI/Swagger specs from code."
+    },
+    "04-Skills/projects/05-api-generator/.claude/skills/api-generating": {
+      "name": "api-generating",
+      "description": "Generate API endpoint code and documentation from specifications. Use when the user wants to create new API endpoints, generate route handlers, scaffold REST APIs, or produce OpenAPI/Swagger specs from code."
+    },
+    "04-Skills/projects/06-agent-skill-combo/.claude/skills/api-generating": {
+      "name": "api-generating",
+      "description": "Generate API endpoint documentation from Express route files. Use when the user asks to generate, update, or review API docs for Express.js routes."
+    },
+    "04-Skills/projects/07-skill-fork-demo/.claude/skills/code-health-check": {
+      "name": "code-health-check",
+      "description": "Perform a comprehensive code health check on a directory. Use when the user asks to analyze code quality, find issues, or get a health report."
+    },
+    "04-Skills/projects/08-skill-pipeline/.claude/skills/doc-writing": {
+      "name": "doc-writing",
+      "description": "Generate API documentation from a route manifest. Use when you have a list of discovered routes and need to produce markdown documentation."
+    },
+    "04-Skills/projects/08-skill-pipeline/.claude/skills/quality-checking": {
+      "name": "quality-checking",
+      "description": "Validate API documentation against quality standards. Use when you need to verify generated docs are complete and correct."
+    },
+    "04-Skills/projects/08-skill-pipeline/.claude/skills/route-scanning": {
+      "name": "route-scanning",
+      "description": "Scan Express.js source files to discover all API route definitions."
+    },
+    "10-Plugins/projects/03-team-toolkit/skills/react-patterns": {
+      "name": "React 最佳实践",
+      "description": "React 组件设计模式、Hooks 使用指南、性能优化技巧"
+    }
+  }
+}

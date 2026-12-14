@@ -1,0 +1,44 @@
+{
+  "skills": {
+    ".agents/skills/career-ops": {
+      "name": "career-ops",
+      "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+      "zh": "开源求职 agent：评估 offer、生成简历、扫描职位、跟踪投递"
+    },
+    "antigravity-directory/skills/career-ops": {
+      "name": "career-ops",
+      "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+      "zh": "开源求职 agent：评估 offer、生成简历、扫描职位、跟踪投递"
+    },
+    "claude-directory/skills/career-ops": {
+      "name": "career-ops",
+      "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+      "zh": "开源求职 agent：评估 offer、生成简历、扫描职位、跟踪投递"
+    },
+    "cursor-directory/skills/career-ops": {
+      "name": "career-ops",
+      "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+      "zh": "开源求职 agent：评估 offer、生成简历、扫描职位、跟踪投递"
+    },
+    "openai-directory/skills/career-ops": {
+      "name": "career-ops",
+      "description": "Open-source AI job search agent -- evaluate offers, generate CVs, scan portals, track applications. Use when the user pastes a job URL or JD, asks to scan portals, generate a CV/PDF, track applications, prepare for interviews, draft outreach/emails, or run any career-ops mode.",
+      "zh": "开源求职 agent：评估 offer、生成简历、扫描职位、跟踪投递"
+    },
+    "plugins/apify": {
+      "name": "career-ops-plugin-apify",
+      "description": "How to scan a job source through an Apify actor as a keyed provider.",
+      "zh": "通过 Apify actor 扫描职位来源"
+    },
+    "plugins/gmail": {
+      "name": "career-ops-plugin-gmail",
+      "description": "How to pull job leads from a Gmail label into the career-ops pipeline.",
+      "zh": "把 Gmail 某个标签下的职位线索拉进流程"
+    },
+    "plugins/notion": {
+      "name": "career-ops-plugin-notion",
+      "description": "How to mirror the career-ops tracker to a Notion database and read records back as job leads.",
+      "zh": "把求职跟踪表同步到 Notion 数据库"
+    }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "skills": {
+    ".agents/skills/captions-overlay": {
+      "name": "captions-overlay",
+      "description": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video,…",
+      "zh": "HyperFrames 视频里字幕叠加的模型和规则"
+    },
+    ".agents/skills/changelog-video": {
+      "name": "changelog-video",
+      "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained —…",
+      "zh": "把每周更新日志做成带品牌风格的更新视频"
+    },
+    ".agents/skills/cut-the-curve": {
+      "name": "cut-the-curve",
+      "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow…",
+      "zh": "转场技法目录：五种速度匹配的镜头衔接"
+    },
+    ".agents/skills/motion-doctrine": {
+      "name": "motion-doctrine",
+      "description": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z…",
+      "zh": "做任何 HyperFrames 动画前先读的总体动效法则"
+    },
+    ".agents/skills/oversized-cursor": {
+      "name": "oversized-cursor",
+      "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap…",
+      "zh": "发布视频里特大号 macOS 光标的做法"
+    },
+    ".agents/skills/seam-craft": {
+      "name": "seam-craft",
+      "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark…",
+      "zh": "保证场景之间转场渲染正确的前提条件"
+    },
+    ".claude/skills/captions-overlay": {
+      "name": "captions-overlay",
+      "description": "Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions are an OVERLAY composited on top of the film, never a reserved bottom band you shift content up to avoid. Load when adding captions/subtitles to a talking-head or launch video,…",
+      "zh": "HyperFrames 视频里字幕叠加的模型和规则"
+    },
+    ".claude/skills/changelog-video": {
+      "name": "changelog-video",
+      "description": "Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand background, mock-UI visualizations, lowkey captions). Use when the user provides a changelog/digest markdown and wants the weekly video, or says \"changelog video\". Self-contained —…",
+      "zh": "把每周更新日志做成带品牌风格的更新视频"
+    },
+    ".claude/skills/cut-the-curve": {
+      "name": "cut-the-curve",
+      "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow…",
+      "zh": "转场技法目录：五种速度匹配的镜头衔接"
+    },
+    ".claude/skills/motion-doctrine": {
+      "name": "motion-doctrine",
+      "description": "GATEWAY — load FIRST before composing any HyperFrames animation or video. The high-level motion law that makes a multi-scene video feel like ONE continuous camera move instead of a stack of independently-animated slides. Covers the vector law (how you exit determines how you enter, incl. the Z…",
+      "zh": "做任何 HyperFrames 动画前先读的总体动效法则"
+    },
+    ".claude/skills/oversized-cursor": {
+      "name": "oversized-cursor",
+      "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap…",
+      "zh": "发布视频里特大号 macOS 光标的做法"
+    },
+    ".claude/skills/seam-craft": {
+      "name": "seam-craft",
+      "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark…",
+      "zh": "保证场景之间转场渲染正确的前提条件"
+    },
+    "registry/blocks/canopy-part-title": {
+      "name": "canopy-part-title",
+      "description": "Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.",
+      "zh": "区块：树叶扫过画面后分开，露出标题"
+    },
+    "registry/blocks/code-slice-hero": {
+      "name": "code-slice-hero",
+      "description": "A tiled headline surface flips cell by cell under a sweeping depth field to reveal the rear headline. HyperFrames block, 1920×1080, 8s, 18 variables.",
+      "zh": "区块：拼贴标题面逐格翻转，露出背后的标题"
+    },
+    "registry/blocks/cuboid-carousel": {
+      "name": "cuboid-carousel",
+      "description": "A chain of bevelled cuboids rides a travelling wave as a content carousel. HyperFrames block, 1920×1080, 6.666666666666667s, 40 variables.",
+      "zh": "区块：一串倒角方块随波浪起伏的内容轮播"
+    },
+    "registry/blocks/frost-sequence-camera-orbit": {
+      "name": "frost-sequence-camera-orbit",
+      "description": "An orbiting camera follows an ice logo as it breaks apart, reforms into two text moments, and fades. HyperFrames block, 1920×1080, 22.5s, 216 variables.",
+      "zh": "区块：镜头环绕冰质 logo，碎裂后重组成文字"
+    },
+    "registry/blocks/glass-shard-title": {
+      "name": "glass-shard-title",
+      "description": "Glass shards fly in through fog and tile themselves into the headline. HyperFrames block, 1920×1080, 12.16s, 19 variables.",
+      "zh": "区块：玻璃碎片穿雾飞入，拼成标题"
+    },
+    "registry/blocks/orbit-card": {
+      "name": "orbit-card",
+      "description": "A single feature card orbits a dot sphere on approved Blender camera motion. HyperFrames block, 1920×1080, 10s, 4 variables.",
+      "zh": "区块：一张功能卡片绕点阵球体旋转"
+    },
+    "registry/blocks/wireframe-portal-title": {
+      "name": "wireframe-portal-title",
+      "description": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase. HyperFrames block, 1920×1080, 8s, 9 variables.",
+      "zh": "区块：线框传送门打开，标题穿出并换成第二句"
+    },
+    "skills/figma": {
+      "name": "figma",
+      "description": "Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com…",
+      "zh": "把 Figma 的素材、品牌令牌和组件带进 HyperFrames 视频"
+    },
+    "skills/hyperframes": {
+      "name": "hyperframes",
+      "description": "Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.",
+      "zh": "用 HyperFrames 制作、编辑、渲染视频前先读"
+    },
+    "skills/hyperframes-cli": {
+      "name": "hyperframes-cli",
+      "description": "HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.",
+      "zh": "HyperFrames 命令行：建项目、检查帧、预览、渲染"
+    },
+    "skills/hyperframes-registry": {
+      "name": "hyperframes-registry",
+      "description": "About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add…",
+      "zh": "约 450 个现成的 HyperFrames 区块和组件"
+    },
+    "skills/media-use": {
+      "name": "media-use",
+      "description": "Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be…",
+      "zh": "为视频获取或生成音乐、音效、图片、配音等素材"
+    },
+    "skills/remotion-to-hyperframes": {
+      "name": "remotion-to-hyperframes",
+      "description": "Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work…",
+      "zh": "把 Remotion 等现有视频代码迁到 HyperFrames 并逐帧核对"
+    },
+    "skills/reverse-any-video": {
+      "name": "reverse-any-video",
+      "description": "Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」."
+    },
+    "skills/slideshow": {
+      "name": "slideshow",
+      "description": "Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by `hyperframes present` - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.",
+      "zh": "做可现场演示的 HyperFrames 幻灯片，带演讲者模式"
+    },
+    "skills/style-sampling": {
+      "name": "style-sampling",
+      "description": "Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for \"an episode of\", \"in the style of\", \"sample this style\", 「用这个风格做一集」. One video to copy is reverse-any-video."
+    }
+  }
+}

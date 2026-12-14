@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "agent-message": {
+      "name": "agent-message",
+      "description": "Bridges local Claude Code, Codex, and Antigravity (agy) sessions when native tools can't reach the target (replaces peer-message). Supports local DSH inboxes. Use for 跨产品通信 / 脚本回帖 / 送达排查: reply/wait/inbox, delivery verification (Held included), shared-work ownership, or inbound peer assertions. Not…"
+    },
+    "ai-quota-calibrator": {
+      "name": "ai-quota-calibrator",
+      "description": "Calibrates black-box AI subscription quotas into API dollars, runway, and top burning sessions by reconciling tokscale spend against live provider fractions (Antigravity, Codex, custom caps). Use when asked how big a 5h/weekly quota is, why a pool hit rate limit, or 额度相当于多少钱/反推配额/谁烧光了额度. Not for…"
+    },
+    "app-evolver": {
+      "name": "app-evolver",
+      "description": "Improves an existing application using its code, product contract, authorized work history and competitor evidence. Use for 取长补短、取其精华去其糟粕、参考竞品优化应用 or evolving an app from successful and failed work. Carries authorized changes through implementation and user-result verification, including REA and…"
+    },
+    "auto-repo-setup": {
+      "name": "auto-repo-setup",
+      "description": "Diagnoses and repairs repository setup and guarded Git workflows for Claude Code or Codex — environment repair, startup sync, hook auditing, collaborator handoff. Use when a repo won't run, a teammate onboards, hook output duplicates, or commit/push/conflict needs guarding. Not for lost-commit…"
+    },
+    "bilibili-source": {
+      "name": "bilibili-source",
+      "description": "Fetches real, citable Bilibili (B站) video data — stats, metadata, tags, and full danmaku text — via login-free API calls, never hand-typed or estimated. Use when citing view/like/favorite counts, analyzing why a video performed, or archiving a Bilibili source into a knowledge base. Accepts BVID, av…"
+    },
+    "cli-demo-generator": {
+      "name": "cli-demo-generator",
+      "description": "Generates professional animated CLI demos as GIFs using VHS terminal recordings. Use to create terminal demos, record CLI workflows as GIFs, generate animated documentation, build demo tapes for README files, or showcase any command-line tool visually: record terminal / VHS tape / demo GIF /…"
+    },
+    "cloudflare-troubleshooting": {
+      "name": "cloudflare-troubleshooting",
+      "description": "Investigate and resolve Cloudflare configuration issues using API-driven evidence gathering. Use when troubleshooting ERR_TOO_MANY_REDIRECTS, SSL errors, DNS issues, or any Cloudflare-related problems. Focus on systematic investigation using Cloudflare API to examine actual configuration rather…"
+    },
+    "competitors-analysis": {
+      "name": "competitors-analysis",
+      "description": "Clones and audits competitor repositories into evidence-based intelligence with file:line citations. Use to track competitors, add a competitor repo, review competitor code, compare capabilities, build a competitor landscape, or check for code updates: 竞品分析 / 竞品 / competitor scan / analyze…"
+    },
+    "cookie-copy": {
+      "name": "cookie-copy",
+      "description": "Copies selected-site cookies between local profiles of the same macOS Chrome. Use for cookie copy, 复制 Cookie, 搬登录态 or reusing an existing ChatGPT session in an isolated profile. Supports Google and ChatGPT/OpenAI site selections, destination backups and restore, and expected-account verification…"
+    },
+    "data-analysis-discipline": {
+      "name": "data-analysis-discipline",
+      "description": "Analytical judgment SSOT — load before analyzing CSVs, exports, funnels, or diagnosing spikes/drops (\"分析数据/排查异常/复盘数据\"). Enforces North-Star anchoring, raw archival, full baselines, right-censoring/scale controls, unknown-aware rates, and primary-source checks. Not for charts…"
+    },
+    "data-visualization-discipline": {
+      "name": "data-visualization-discipline",
+      "description": "数据可视化的判断层 SSOT——画任何图表、dashboard、看板之前先加载它，不是画完之后。管\"该不该这么画\"：这张图想让读者得出什么结论、用均值还是中位数、能不能聚合、堆叠还是折线、能不能上双轴、配色与颜色数量、同一实体跨图是否同色同位、表格该留几列。介质无关：HTML 报告页、React/Vue dashboard、PPT 原生图表、matplotlib/plotly/ECharts/D3、渲染成 PNG 的图，一律适用。Use when 动手画图之前，或评审既有图表（\"这几张图有什么问题\"、\"图例为什么不一致\"）。Not for 报告页的排版/组件/交互（用…"
+    },
+    "debugging-network-issues": {
+      "name": "debugging-network-issues",
+      "description": "Investigates network, streaming and protocol failures with falsification-first layered experiments, the general fallback for unknown root causes. Use for ECONNRESET / RST_STREAM / SSE stalls, CDN/CGNAT timeouts or certificate errors, throughput collapse where everything returns 200 but transfers…"
+    },
+    "deep-research": {
+      "name": "deep-research",
+      "description": "Creates reusable, source-traced research reports and coordinates provider/mode lanes with original exports. Use for 深度研究, 调研报告, literature reviews, market or company research, and ChatGPT/Kimi/UniFuncs research routes. Technology choice uses tech-selection; competitor code uses…"
+    },
+    "douban-skill": {
+      "name": "douban-skill",
+      "description": "Export and sync Douban (豆瓣) book/movie/music/game collections to local CSV files via Frodo API. Supports full export (all history) and RSS incremental sync (recent items). Use when the user wants to export Douban reading/watching/listening/gaming history, back up their Douban data, set up…"
+    },
+    "download-gemini-images": {
+      "name": "download-gemini-images",
+      "description": "Download, export, save, or package images from a Google Gemini conversation/chat/app page, especially uploaded images or generated image previews visible in a Gemini thread. Use when the task needs logged-in Chrome/Gemini state, opening Gemini image lightboxes, downloading the larger displayed…"
+    },
+    "excalidraw-use": {
+      "name": "excalidraw-use",
+      "description": "Places existing images onto an Excalidraw whiteboard, turns a slide deck into clean per-slide images, and inspects a .excalidraw file. Use whenever someone mentions Excalidraw, a whiteboard/canvas, .excalidraw, 白板 or 画板 — e.g. \"put these screenshots on my board\" — or a workshop delivered by…"
+    },
+    "fact-checker": {
+      "name": "fact-checker",
+      "description": "Verifies factual claims in documents using web search and official sources, then proposes corrections with user confirmation. Use when the user asks to fact-check, verify information, validate claims, check accuracy, or update outdated information in documents. Supports AI model specs, technical…"
+    },
+    "feishu-doc-scraper": {
+      "name": "feishu-doc-scraper",
+      "description": "Extracts Feishu/Lark Docs, Wiki, Sheets, and Minutes (妙记) transcripts into faithful local Markdown via the lark-cli API — no LLM paraphrasing, browser-DOM fallback when lark-cli can't reach content. Use whenever the source is a Feishu/Lark URL and fidelity matters — 导出飞书文档/合集/妙记转写, 把飞书 wiki 转…"
+    },
+    "floorplan-finder": {
+      "name": "floorplan-finder",
+      "description": "Finds existing residential floor plans online and checks layout, entrance orientation, and source identity. Use for 找户型图、按楼栋房号找原图、核对同款或镜像户型. Not for designing, generating, or certifying architectural drawings."
+    },
+    "frontend-visual-qa": {
+      "name": "frontend-visual-qa",
+      "description": "Audits rendered UI, whole-site route censuses and task/object-link handoffs in web apps, decks, dashboards, design systems, Markdown/Obsidian and Electron. Uses real-browser journeys and Playwright for typography, overflow, responsive, routing, data-viz, browser-output or native-shell defects and…"
+    },
+    "gemini-history-analyzer": {
+      "name": "gemini-history-analyzer",
+      "description": "Analyze Google Takeout exports of Gemini conversation history. Use when the user mentions Gemini takeout, Gemini export, Gemini history, Gemini conversation analysis, Google Takeout zip analysis, or drags a takeout zip into the project. Also use when the user asks to \"analyze my Gemini data\", \"what…"
+    },
+    "ghostty-use": {
+      "name": "ghostty-use",
+      "description": "Backs up Codex/Claude/agy sessions across terminals, restores IDs in Ghostty and locates open tabs (保存会话/重启前备份/恢复窗口/会话找不到). Lists, attaches, saves and moves UU Remote sessions to ordinary Ghostty tabs (网易 UU). Audits survivors and takes automatic change-only snapshots (定期增量快照). Switches unmanaged…"
+    },
+    "git-safety-net": {
+      "name": "git-safety-net",
+      "description": "Audits, preserves and recovers local Git state before cleanup: unpushed or wrong-branch commits, dirty worktrees, duplicate clones, stashes, dangling commits, squash-merge uncertainty. Use when the user fears lost work, wants to recover a commit, asks if a branch is actually merged, asks whether a…"
+    },
+    "github-contributor": {
+      "name": "github-contributor",
+      "description": "Ships pull requests to open-source projects you don't maintain — CONTRIBUTING compliance, PR-size/scope checks, minimal-diff implementation, AI-disclosure PR descriptions, and rebase or bot-review replies. Use for 提 PR / 上游 PR / 贡献代码, \"open a PR\", \"fix this upstream\", \"rebase against main\",…"
+    },
+    "github-ops": {
+      "name": "github-ops",
+      "description": "Operates GitHub via gh CLI and REST/GraphQL — PRs, issues, Actions, self-hosted Runner inventory/capacity, repos, collaborators, org permissions, 2FA — with explicit target, authorization, and independent readback. Use when a write reports success but state didn't change, or choosing…"
+    },
+    "github-repo-rescue": {
+      "name": "github-repo-rescue",
+      "description": "Rescues deleted, wiped, or takedown-threatened GitHub repos from verified forks into offline Git bundles and independent private non-fork backups with all branches, tags, and submodules. Use for 抢救仓库, 从 Fork 备份, 上游删库, 私有非 fork 归档, or rescue repo from forks. Not for local Git recovery…"
+    },
+    "github-review-pr": {
+      "name": "github-review-pr",
+      "description": "Reviews PRs against the live base with immutable objects and three-way merges. Use for PR review/merge readiness, main changed, closed-PR reconsideration, open-PR sweeps, review-led repair, or explicitly requested independent review of your own contribution. Not for GitHub CRUD (use github-ops),…"
+    },
+    "github-sensitive-data-cleanup": {
+      "name": "github-sensitive-data-cleanup",
+      "description": "Scans and removes sensitive data (secrets, API keys, private domains/IPs, PII) from GitHub repository history, then verifies and force-pushes safely. Use for 清理敏感数据 / 历史重写 / 泄露, \"scan sensitive data\", \"clean git history\", \"remove secrets from repo\", or before any force push to a public repo. Not…"
+    },
+    "i18n-expert": {
+      "name": "i18n-expert",
+      "description": "This skill should be used when setting up, auditing, or enforcing internationalization/localization in UI codebases (React/TS, i18next or similar, JSON locales), including installing/configuring the i18n framework, replacing hard-coded strings, ensuring en-US/zh-CN coverage, mapping error codes to…"
+    },
+    "ima-copilot": {
+      "name": "ima-copilot",
+      "description": "Installs, diagnoses, repairs, and personalizes the official Tencent IMA skill (a wrapper around upstream ima-skill, not a replacement), including fan-out search across IMA knowledge bases with priority boosting. Use when the user mentions IMA / 腾讯 IMA / ima-skill, needs IMA API key setup, 知识库搜索 /…"
+    },
+    "kimi-use": {
+      "name": "kimi-use",
+      "description": "Two scopes: (1) drives Kimi.app via computer-use for Work/Agent data-plugin queries (天眼查、同花顺 iFinD、SEC、IMF etc.) and Chat's built-in 深度研究 report; (2) kimi-cu macOS desktop-automation playbook — AX set_value / keyboard / click channel selection, foregrounding, AX-tree recovery, form & dialog…"
+    },
+    "lark-cli-router": {
+      "name": "lark-cli-router",
+      "description": "Routes any Feishu/Lark/Doubao operation, including recording lookup by date (按日期找会议录音), through the version-matched lark-cli domain guide embedded in the installed CLI, then executes and verifies the task. Use for 飞书/Lark/Doubao docs, drive, sheets, Base, wiki, minutes, meetings, calendar, IM,…"
+    },
+    "llm-eval-harness": {
+      "name": "llm-eval-harness",
+      "description": "Tests/benchmarks a third-party LLM endpoint (OpenAI- or Anthropic-compatible): availability, fidelity, speed, concurrency, protocol compliance, quality regression. Use before hand-rolling a curl loop, when onboarding a provider, or debugging \"system prompt 不生效\" / a tok/s claim — 测评/压测一个模型或渠道. Not…"
+    },
+    "llm-icon-finder": {
+      "name": "llm-icon-finder",
+      "description": "Finding and accessing AI/LLM model brand icons from lobe-icons library. Use when users need icon URLs, want to download brand logos for AI models/providers/applications (Claude, GPT, Gemini, etc.), or request icons in SVG/PNG/WEBP formats."
+    },
+    "llm-wiki-setup": {
+      "name": "llm-wiki-setup",
+      "description": "Co-creates a personal investment-research LLM Wiki (Karpathy's pattern) by interviewing the user for THEIR OWN analysis framework, not a template — a living CLAUDE.md of pure markdown + wikilinks, no RAG in place of compilation. Use to build a compounding 投研第二大脑 / 投研知识库 / 个人投研 wiki, ingest research…"
+    },
+    "marketplace-health-check": {
+      "name": "marketplace-health-check",
+      "description": "Runs an evidence-based health audit of this skills marketplace repo — code safety, docs/SSOT, security/PII, PR/issue triage, manifest integrity — via a parallel workflow, then verifies findings by priority. Use for 全面体检 / 检查仓库状态 / 审计一下仓库, a pre-release sweep, or \"is this repo OK\" even without…"
+    },
+    "meme-creator": {
+      "name": "meme-creator",
+      "description": "Creates video/GIF memes by overlaying images (logos, avatars, stickers) onto moving objects in a clip with frame-accurate tracking, then exports MP4 + GIF. Use whenever the user wants a meme, 梗图, 表情包, or reaction GIF from footage; to cover faces in a video; or asks to 把 logo/头像贴到视频里跟着动. Not for…"
+    },
+    "notify-wecom": {
+      "name": "notify-wecom",
+      "description": "Send a single one-off message to a WeCom (Enterprise WeChat) group bot. Use this skill whenever the user says \"/notify-wecom\", \"send a quick WeCom message\", \"企微通知一下\", \"临时发一条企业微信\", or any one-shot notification that does not need a reusable template or setup workflow."
+    },
+    "openclaw": {
+      "name": "openclaw",
+      "description": "Audits, diffs, copies, and lists providers/models, adds models, and switches the default model in local openclaw.json configs; diagnoses gateway/plugin failures (down, parked, broken, or out of date after an upgrade). Use for 虾/龙虾 config audits. Not for model-error repair (use…"
+    },
+    "openclaw-model-switch": {
+      "name": "openclaw-model-switch",
+      "description": "Switches or repairs an OpenClaw instance's model config: changes the default model, adds model definitions, and fixes 401 \"Invalid token\", \"No available channel / model not found\", \"Thinking level X is not supported\", or a config edit that doesn't take effect. Use for 切换模型/换模型/升级模型 or 模型配的错了. Not…"
+    },
+    "peer-message": {
+      "name": "peer-message",
+      "description": "Deprecated compatibility alias for agent-message (replaces peer-message). Local Claude Code, Codex, and Antigravity messaging and coordination now live in agent-message; scripts in this package forward to agent-message when installed. The cross-machine network preview is retired (use Agent Use:…"
+    },
+    "product-analysis": {
+      "name": "product-analysis",
+      "description": "Multi-path parallel product analysis with cross-model test-time compute scaling. Spawns parallel agents (Claude Code agent teams + Codex CLI) to explore product from multiple perspectives, then synthesizes findings into actionable optimization plans. Can invoke competitors-analysis for competitive…"
+    },
+    "product-growth": {
+      "name": "product-growth",
+      "description": "Diagnoses product growth using business data and actively discovered customer feedback, separates attribution from causal effects, and turns findings into measurable actions. Use for organic growth sources, missing channels or metrics, activation/retention/revenue problems, ecosystem adoption, or a…"
+    },
+    "prompt-optimizer": {
+      "name": "prompt-optimizer",
+      "description": "Transforms vague prompts or feature requests into precise, testable specifications using EARS (Easy Approach to Requirements Syntax) grounded in relevant domain theories (GTD, BJ Fogg, Gestalt). Use when requirements lack triggers or measurable outcomes, or the user asks to \"optimize my prompt\" /…"
+    },
+    "promptfoo-evaluation": {
+      "name": "promptfoo-evaluation",
+      "description": "Configures and runs LLM evaluation using Promptfoo framework. Use when setting up prompt testing, creating evaluation configs (promptfooconfig.yaml), writing Python custom assertions, implementing llm-rubric for LLM-as-judge, or managing few-shot examples in prompts. Triggers on keywords like…"
+    },
+    "qa-expert": {
+      "name": "qa-expert",
+      "description": "Sets up QA testing processes: test strategies, Google Testing Standards test cases, P0-P4 bug tracking, quality metrics, progress reports, autonomous execution via master prompts, and OWASP security testing, with third-party QA handoff docs. Use when establishing QA infrastructure, writing test…"
+    },
+    "repomix-safe-mixer": {
+      "name": "repomix-safe-mixer",
+      "description": "Safely package codebases with repomix by automatically detecting and removing hardcoded credentials before packing. Use when packaging code for distribution, creating reference packages, or when the user mentions security concerns about sharing code with repomix."
+    },
+    "repomix-unmixer": {
+      "name": "repomix-unmixer",
+      "description": "Extracts files from repomix-packed repositories, restoring original directory structures from XML/Markdown/JSON formats. Activates when users need to unmix repomix files, extract packed repositories, restore file structures from repomix output, or reverse the repomix packing process."
+    },
+    "report-with-html": {
+      "name": "report-with-html",
+      "description": "Produces standalone reader-facing HTML reports/dashboards and review workbenches — evidence-backed, browser-verified. Use for a visual HTML report or requests for “可视化报告”“图表报告” or a standalone HTML dashboard; load data-visualization-discipline before charts. Not for product UI, chat or Markdown…"
+    },
+    "scrapling-skill": {
+      "name": "scrapling-skill",
+      "description": "Install, troubleshoot, and use Scrapling CLI to extract HTML, Markdown, or text from webpages. Use this skill whenever the user mentions Scrapling, `uv tool install scrapling`, `scrapling extract`, WeChat/mp.weixin articles, browser-backed page fetching, or needs help deciding between static and…"
+    },
+    "setup-notifications-via-wecom": {
+      "name": "setup-notifications-via-wecom",
+      "description": "Set up and send technical status notifications through WeCom (Enterprise WeChat) webhooks. Use this skill whenever the user needs to send notifications, alerts, backup completion reports, or status updates via WeCom; when they mention 企业微信, 企微机器人, webhook, or alerting; or when a message needs to be…"
+    },
+    "skill-evolver": {
+      "name": "skill-evolver",
+      "description": "Researches and improves a specified existing Skill using successful/failed work and competitor evidence. Use for 优化这个Skill, 从成功和失败经验改进Skill, or 研究竞品后优化指定技能. Routine creation and editing use skill-creator."
+    },
+    "slides-creator": {
+      "name": "slides-creator",
+      "description": "Deprecated slide-creation entry retained as a compatibility notice. Use to check the retirement status of slides-creator or identify a legacy installation. This package does not generate slides or delegate presentation creation."
+    },
+    "sol-orchestrator": {
+      "name": "sol-orchestrator",
+      "description": "Coordinates local Codex CLI workers from WorkBuddy, Claude Code, or Antigravity CLI. Use for parallel implementation, independent Git review, resuming workers with feedback, or the Antigravity /swarm bridge. If asked to install or use this Skill inside Codex itself, explain the host choice and skip…"
+    },
+    "teams-channel-post-writer": {
+      "name": "teams-channel-post-writer",
+      "description": "Writes educational Teams channel posts about Claude Code features and best practices, using templates emphasizing concrete examples and underlying principles (e.g. context engineering). Use when writing a Teams post or announcement to teach colleagues Claude Code usage, announce a feature, share a…"
+    },
+    "terraform-skill": {
+      "name": "terraform-skill",
+      "description": "Diagnoses and designs safe Terraform releases, provisioners (remote-exec/local-exec/file, cloud-init, Compose, Caddy), multi-environment isolation, and fresh-host bootstrap. Use when writing or reviewing plan/apply wrappers or provisioners; when staging/production config may differ; when a rollout…"
+    },
+    "tibo-reset-codex": {
+      "name": "tibo-reset-codex",
+      "description": "查询 ChatGPT/Codex 重置公告及多个 Pro 账号的剩余额度、备用 Full reset；复用 Google 登录逐个核实并恢复网页账号，换算北京时间。区分 Tibo 官宣、未官宣的平台静默重置、banked reset 与账户级周期重置。Use when 用户问「什么时候重置」「额度什么时候恢复」「下次全员重置几点」 「banked reset 到了吗」「Tibo 说了什么」「usage limit when reset」，或说「额度突然回到…"
+    },
+    "tunnel-doctor": {
+      "name": "tunnel-doctor",
+      "description": "MUST be used first for tunnel / proxy-path connectivity failures or slow throughput (网络故障 / 连不上 / 代理或隧道下超时). Diagnoses Tailscale, proxy, TUN, DNS and SSH-tunnel problems on macOS and Windows/WSL, e.g. Tailscale ping works but SSH fails, curl works but browser gets 503, Git/Docker fails behind the…"
+    },
+    "twitter-reader": {
+      "name": "twitter-reader",
+      "description": "Fetches Twitter/X post and Article content — text, author, engagement metrics and embedded media — downloading images locally and generating complete Markdown with image references. Use when retrieving a tweet's text or an X Article with images, or pulling post metadata for a Markdown/PKM record.…"
+    },
+    "ui-designer": {
+      "name": "ui-designer",
+      "description": "Extract design systems from reference UI images and generate implementation-ready UI design prompts. Use when users provide UI screenshots/mockups and want to create consistent designs, generate design systems, or build MVP UIs matching reference aesthetics."
+    }
+  }
+}

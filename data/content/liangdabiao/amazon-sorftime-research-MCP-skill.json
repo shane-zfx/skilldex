@@ -1,0 +1,44 @@
+{
+  "skills": {
+    "SKILLS/skills/1688-xuanpin-sourcing": {
+      "name": "1688-xuanpin-sourcing",
+      "description": "亚马逊×1688 跨境选品寻源编排技能。用卖家精灵 MCP（v2）做市场调研（核心词趋势/ASIN 商品池/头部评论）， 四维度看词（流量等级/蓝海度/ABA前三垄断度/相关性），本地算账（毛利率/保本ACoS/CPC上限）， 再编排本机已装的 1688 技能族：product-find 找货（文字搜/图搜）、source-suppliers 找工厂、 sourcing-inquiry 批量询盘，最后出图案设计简报。对应「查词→看词→算利润→找货→询盘→出图→下单」全链路， 下单/付钱等资金动作由人拍板。…"
+    },
+    "SKILLS/skills/amazon-analyse": {
+      "name": "amazon-analyse",
+      "description": "对亚马逊竞品Listing进行全维度穿透分析，包括文案逻辑、评论分析、关键词分析、市场动态等。分析完成后自动保存为Markdown报告文档到reports/目录。Invoke when user uses /amazon-analyse command with a product ASIN."
+    },
+    "SKILLS/skills/amazon-listing-builder": {
+      "name": "amazon-listing-builder",
+      "description": "亚马逊爆款 Listing 打造助手（基于 Cosmo 语义算法 + Alexa/Rufus 对话式购物趋势，适配 2026-07 标题新规：Item Name 75 字符 + Item Highlights 商品亮点 125 字符双字段结构）。通过\"先分析、再生成、最后校验\"的 AI 工程化流程，把 Listing 从\"关键词堆砌\"升级为\"语义覆盖 + 需求证据 + 答案型内容\"。提供八步工作流（关键词分层词库 → 用户问题库 → 卖点证据库 → 标题+亮点分层 → 五点 → 描述A+ → Search Terms → QA）、给 Codex 的可复用提示词、真实案例（抗 UV…"
+    },
+    "SKILLS/skills/category-selection": {
+      "name": "category-selection",
+      "description": "亚马逊品类自动化选品分析技能。通过五维评分模型对亚马逊品类进行深度市场调研，生成Markdown分析报告。当用户使用 /category-selection 命令或提出'分析XX品类'、'XX品类市场调研'、'XX品类选品'等需求时触发此技能。支持配置分析数量，默认Top20。"
+    },
+    "SKILLS/skills/keyword-research": {
+      "name": "keyword-research",
+      "description": "亚马逊关键词深度调研与智能分类分析。基于 Sorftime MCP 数据采集 2000+ 关键词，通过 LLM Agent 按 8 维度智能分类（否定词、品牌词、材质词、场景词、属性词、功能词、核心词、其他），生成 Markdown 报告、CSV 词库和 HTML 仪表板。触发方式：/keyword-research {ASIN} {SITE}"
+    },
+    "SKILLS/skills/product-research": {
+      "name": "product-research",
+      "description": "基于Sorftime MCP的深度选品调研。通过LLM Agent执行多维度分析：数据采集→属性标注→交叉分析→竞品VOC→壁垒评估→选品决策评估。交互式执行，输出Markdown报告和Dashboard看板。"
+    },
+    "SKILLS/skills/review-analysis": {
+      "name": "review-analysis",
+      "description": "对亚马逊商品评论进行深度分析，自动识别产品痛点、分析退货原因，生成改进建议和客服回复模板。Invoke when user uses /review-analysis command with a product ASIN."
+    },
+    "SKILLS/skills/sellersprite-amazon-research": {
+      "name": "sellersprite-amazon-research",
+      "description": "卖家精灵 Amazon 全链路数据调研 Skill。通过 31 个 MCP v2 数据工具完成选品分析、关键词研究、竞品监控、市场分析、定价策略、评论分析、广告优化、流量分析、Listing 优化和蓝海机会挖掘。触发场景：(1) 用户询问 Amazon 选品/市场/竞品分析 (2) 用户输入 /product-research, /market-analysis, /competitor-analysis, /keyword-research, /listing-optimizer, /traffic-analysis, /opportunity-finder,…"
+    },
+    "SKILLS/skills/sif-amazon-research": {
+      "name": "sif-amazon-research",
+      "description": "Use this skill for Amazon e-commerce research, market validation, competitor analysis, traffic diagnosis, keyword strategy, advertising review, launch evaluation, and growth optimization using the Sif MCP server and Sif's real marketplace, traffic, keyword, sales, and ad data. Trigger when users…"
+    },
+    "SKILLS/skills/xiyou-insight": {
+      "name": "xiyou-insight",
+      "description": "基于西柚洞察MCP的亚马逊竞品分析与广告策略工具。提供7大核心工作场景：实时监控广告投放效果、快速找到高性价比流量缺口、快速拆解对标竞对打法、提升新品推广效率、精准拆解竞品流量以及广告策略、透视竞品广告策略和预算、高效搭建关键词库。适用于亚马逊卖家进行竞品分析、广告优化和关键词研究。"
+    }
+  }
+}

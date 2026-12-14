@@ -1,0 +1,104 @@
+{
+  "skills": {
+    "skills/extract-design": {
+      "name": "extract-design",
+      "description": "Extract the full design language from any website URL. Produces 8 output files including AI-optimized markdown, visual HTML preview, Tailwind config, React theme, shadcn/ui theme, Figma variables, W3C design tokens, and CSS variables. Also runs WCAG accessibility scoring. Use when user says…"
+    },
+    "website/public/gallery/cal-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for cal.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/clerk-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for clerk.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/coinbase-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for coinbase.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/discord-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for discord.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/duolingo-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for duolingo.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/framer-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for framer.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/loom-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for loom.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/mintlify-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for mintlify.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/netflix-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for netflix.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/perplexity-ai/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for perplexity.ai — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/planetscale-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for planetscale.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/posthog-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for posthog.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/postman-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for postman.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/railway-app/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for railway.app — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/ramp-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for ramp.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/raycast-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for raycast.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/render-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for render.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/replit-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for replit.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/resend-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for resend.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/retool-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for retool.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/sentry-io/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for sentry.io — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/supabase-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for supabase.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/v0-dev/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for v0.dev — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    },
+    "website/public/gallery/webflow-com/.claude/skills/designlang": {
+      "name": "designlang-tokens",
+      "description": "Use when styling UI for webflow.com — references the extracted design system tokens instead of inventing colors, spacing, or typography."
+    }
+  }
+}

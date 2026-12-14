@@ -1,0 +1,88 @@
+{
+  "skills": {
+    "be-ambitious": {
+      "name": "be-ambitious",
+      "description": "Turn a task or prompt into a deeper version of itself, not a bigger one. Before rewriting, names what a top pro would add, the rawest source material, specific methods/tools, and an external check proving it's right, then rewrites the prompt and stops. USE WHEN: /be-ambitious, \"be ambitious\", \"make…"
+    },
+    "be-delusional": {
+      "name": "be-delusional",
+      "description": "Push any task or improvement by an order of magnitude—turning tame prompts into bold, verifiable asks inspired by @poteto. Names the tame ceiling, escalates 10x–100x (metric leap, radical subtraction, total systematization, or formal proof) with a hard invariant and objective proof bar, rewrites…"
+    },
+    "be-superintelligent": {
+      "name": "be-superintelligent",
+      "description": "Break dual conservatism on any project, task, roadmap, or backlog by modeling your agent as a superintelligence with a 4-layer anti-slop harness. Runs Addy Osmani's ÷30 constraint triage, picks a 10x–100x play with kill criteria, emits an unscripted prompt, and logs/reruns ceilings in…"
+    },
+    "codex-dynamic-workflows": {
+      "name": "codex-dynamic-workflows",
+      "description": "Design a multi-agent workflow for a complex task when the user requests dynamic orchestration."
+    },
+    "codex-relay": {
+      "name": "codex-relay",
+      "description": "Open one new native Codex task with a compact handoff, end this turn, and receive a single completion or blocker message back. Use when the user invokes $codex-relay and asks to open a new task, optionally naming a model or reasoning effort."
+    },
+    "earn-your-tokens": {
+      "name": "earn-your-tokens",
+      "description": "Audit agent-facing prose in a repo, replace enforceable rules with code, lints, and tests, and run a blinded ablation eval to prune whatever fails to earn its context window."
+    },
+    "explain-this": {
+      "name": "explain-this",
+      "description": "Explain any digital artifact (paper, PDF, article, diff, or codebase) so you truly understand it, shaped by a persistent learner profile, comprehension quizzes, and spaced-repetition review. USE WHEN: explain this, explain this paper/PDF/article/diff/repo, help me understand, break this down, quiz…"
+    },
+    "fable-5-2-prompt-audit": {
+      "name": "fable-5-2-prompt-audit",
+      "description": "Audit project prompts and instructions for lines written for earlier Claude models that Anthropic says to reconsider on Claude Fable 5.2 (delegation rules, prompt token budgets, turn-editing harnesses, think-less lines, hard style caps). Reports file, line, rationale, and proposed edit without…"
+    },
+    "harness-audit": {
+      "name": "harness-audit",
+      "description": "Audit any agent harness (loop mechanics, tools, sub-agent orchestration, context management, resource signals, and request settings) for anti-patterns and stale workarounds written for older models, across any LLM provider or framework. Reports findings with file:line, provenance, and confidence…"
+    },
+    "modsmith": {
+      "name": "modsmith",
+      "description": "Patterns, templates, prompt-cache/token-cost review, vetting, and composition rules for Claude Mods (function-hook plugins): quiz-after, assumption ledger, supervisor, mode registry, effort modes, and shared Kanban state. USE WHEN: build/vet a Claude mod, mod templates, per-turn cache cost of a…"
+    },
+    "move-37": {
+      "name": "move-37",
+      "description": "Step back from a proposed solution to the real problem, ban obvious high-prior answers, search five orthogonal structural axes, and filter for a grounded \"Move 37\" that beats the baseline. Stops for you to choose before executing. USE WHEN: /move-37, \"give me a Move 37\", \"reframe this problem\",…"
+    },
+    "prompt-audit": {
+      "name": "prompt-audit",
+      "description": "Audit prompts, tool descriptions, and agent instruction files (AGENTS.md, CLAUDE.md, GEMINI.md, .cursorrules, skills, rules, subagent definitions, and system prompts in code) for dated prompting patterns, stale facts, and contradictions across any LLM provider or coding harness. Reports findings…"
+    },
+    "slop-editor/skills/slop-cold-read": {
+      "name": "slop-cold-read",
+      "description": "Critique a draft as a cold first reader in a fresh context without rewriting it."
+    },
+    "slop-editor/skills/slop-cut": {
+      "name": "slop-cut",
+      "description": "Audit a draft against Stephen King's -10% rule, flagging hedges, filler, and dead weight."
+    },
+    "slop-editor/skills/slop-editor": {
+      "name": "slop-editor",
+      "description": "Route a writing piece to the right slop-editor stage."
+    },
+    "slop-editor/skills/slop-outline": {
+      "name": "slop-outline",
+      "description": "Explore 3-4 distinct structural outlines before writing a throwaway draft."
+    },
+    "slop-editor/skills/slop-play": {
+      "name": "slop-play",
+      "description": "Run playful literary lenses on a passage to break elevator-music sameness."
+    },
+    "slop-editor/skills/slop-short": {
+      "name": "slop-short",
+      "description": "Edit a tweet, Substack Note, or short post for clarity, scroll-stop pull, compression, and voice."
+    },
+    "slop-editor/skills/slop-think": {
+      "name": "slop-think",
+      "description": "Clarify what you are trying to say, to whom, and why before writing prose."
+    },
+    "slop-editor/skills/slop-variations": {
+      "name": "slop-variations",
+      "description": "Generate five distinct variations of one clunky sentence or paragraph."
+    },
+    "worldview-eval": {
+      "name": "worldview-eval",
+      "description": "Run a reproducible, audit-hardened Attention Heads Observatory evaluation (PI-18 Primal World Beliefs, Worldview-42, Epistemic Backbone v0.2, or Behavioral Fuzzer) against a frontier model, export immutable JSONL logs, verify negative controls, and compile an RPG portrait or Fault-Line Atlas. USE…"
+    }
+  }
+}

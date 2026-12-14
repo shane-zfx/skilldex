@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".agents/skills/add-byok-provider": {
+      "name": "add-byok-provider",
+      "description": "Add or maintain a built-in BYOK media provider in the OpenMotion repository, including official API research, credentials, model discovery, generation adapters, editor configuration, provider references and verification. Use for contributor requests to integrate a supplier; ordinary media…"
+    },
+    ".agents/skills/odui-apply": {
+      "name": "odui-apply",
+      "description": "Apply an existing Open Design UI component in OpenMotion Studio. Use when wiring a shared control into a Studio feature, replacing a native button or range input, or reviewing whether a call site reuses the component library."
+    },
+    ".agents/skills/odui-build": {
+      "name": "odui-build",
+      "description": "Create or evolve an Open Design UI component and its catalogue entry. Use when a designer or developer adds a control, changes its API, states, tokens, examples or adoption status."
+    },
+    ".agents/skills/odui-check": {
+      "name": "odui-check",
+      "description": "Audit Open Design UI usage and component contributions before review. Use when checking design tokens, component boundaries, native controls, registry adoption, theme parity or a component PR."
+    },
+    ".agents/skills/odui-dev": {
+      "name": "odui-dev",
+      "description": "Run and use the local Open Design UI catalogue while designing or reviewing components. Use when a designer or developer needs live previews, tokens, states, examples, code, HMR or screenshots."
+    },
+    ".agents/skills/opengame-original-remake": {
+      "name": "opengame-original-remake",
+      "description": "Thin entry router for OpenGame Clean-Room Original Remake: transforms a built-in template copy or reference genre into a detached, scratch-authored, store-ready original game backed by provenance.json and server-side compliance verification (`openmotion_game_compliance_audit` /…"
+    },
+    ".agents/skills/opengame-prop-kit": {
+      "name": "opengame-prop-kit",
+      "description": "Create, compile, validate, preview, and contribute parametric 3D white-box prop kits with Forma into OpenGame's built-in catalog (`templates/game-kits/props/`). Use when teammates or contributors want to author new `.forma` blueprints, compile semantic `.glb` props + 4-view previews, test parameter…"
+    },
+    ".agents/skills/opengame-template-cover": {
+      "name": "opengame-template-cover",
+      "description": "Create, upgrade, or audit commercial box-art covers for OpenGame Game Studio templates (for both repository `templates/games/<id>/cover.webp` assets and standalone CMS/CDN cover uploads). Use when designing new game template covers, upgrading legacy screenshots or mismatched aspect crops, checking…"
+    },
+    ".agents/skills/web-perf-review": {
+      "name": "web-perf-review",
+      "description": "Audit and optimize frontend page, modal, motion, and bundle performance for a PR, branch, or URL with restrained, evidence-backed recommendations and before/after measurements. Use when reviewing or optimizing page load speed, LCP, CLS, TBT, modal or animation jank, idle rAF or CPU usage, media…"
+    },
+    ".codex-plugin/onboarding": {
+      "name": "openmotion-onboarding",
+      "description": "Show the welcome and three embedded project-preview cards; accept automatic MCP activation separately."
+    },
+    "library/skills/openmotion-ad-script": {
+      "name": "openmotion-ad-script",
+      "description": "OpenMotion — Write a short product video script that plays like content rather than an ad: one angle, a concrete hook, the problem, on-screen proof, a payoff and one call to action, each beat mapped to a visual. Use before producing a product promo or creator-style ad."
+    },
+    "library/skills/openmotion-adaptive-layout": {
+      "name": "openmotion-adaptive-layout",
+      "description": "OpenMotion — Make a product promo where one set of selling points re-flows between desktop, tablet and phone layouts on a dark grid, after a stretched-type opener. Use for design systems, responsive tools, multi-platform apps and any product that promises to fit every screen."
+    },
+    "library/skills/openmotion-ai-assistant-tour": {
+      "name": "openmotion-ai-assistant-tour",
+      "description": "OpenMotion — Make an AI assistant feature tour: orb intro, a prompt that types a real request, a tilted answer card that streams in, and quick result actions. Use for chatbot, copilot and AI feature launches."
+    },
+    "library/skills/openmotion-archive-collage": {
+      "name": "openmotion-archive-collage",
+      "description": "OpenMotion — Make a retro biography explainer from paper-puppet cutouts, archive photos, op-art backdrops, big condensed numbers and taped notes on blueprint paper. Use for a person's life story, a founder story or a company history."
+    },
+    "library/skills/openmotion-article-illustrations": {
+      "name": "openmotion-article-illustrations",
+      "description": "OpenMotion — Turn the key ideas of an article into hand-drawn line-illustration cards with a small mascot and handwritten captions. Use for blog posts, newsletters and method write-ups that need a short visual summary."
+    },
+    "library/skills/openmotion-aurora-gradient": {
+      "name": "openmotion-aurora-gradient",
+      "description": "OpenMotion — Make a SaaS hero film on a dark ground with slow, glowing aurora blobs, a short headline and a product dashboard that tilts into view. Use for app and dashboard launches that want a premium landing-page feel."
+    },
+    "library/skills/openmotion-before-after": {
+      "name": "openmotion-before-after",
+      "description": "OpenMotion — Make a before-and-after product video: show the problem, the product being used, then the visible result with a split wipe and clear labels. Use for cleaning, beauty, haircare, tools and fix-it products."
+    },
+    "library/skills/openmotion-bilingual-captions": {
+      "name": "openmotion-bilingual-captions",
+      "description": "OpenMotion — Add two-line bilingual captions to a talking video: the spoken line on top, its translation underneath, timed and styled as one readable pair. Use for interviews, tutorials and talks published to two language audiences."
+    },
+    "library/skills/openmotion-bold-type-poster": {
+      "name": "openmotion-bold-type-poster",
+      "description": "OpenMotion — Make a promotion poster built on one oversized word or number with the product overlapping it, plus a matching 3–6 second animated version. Use for launches, offers and benefit highlights."
+    },
+    "library/skills/openmotion-brandkit": {
+      "name": "openmotion-brandkit",
+      "description": "OpenMotion — Prepare a reusable Brandkit and motion-design brief from user-supplied brand facts, assets and references. Use when organizing brand context for a video, not for rendering or editing a project."
+    },
+    "library/skills/openmotion-bubble-field": {
+      "name": "openmotion-bubble-field",
+      "description": "OpenMotion — Make a playful brand promo on a full field of bobbing gradient bubbles that clear for heavy serif headlines, with one hero bubble that rolls across the type and floods the screen for the brand word. Use for consumer apps, audio and wellness products, and launches that want a bold,…"
+    },
+    "library/skills/openmotion-caption-styling": {
+      "name": "openmotion-caption-styling",
+      "description": "OpenMotion — Restyle the word-timed captions on a talking video and let the user compare a few looks, such as clean sentence captions, bold pop words or a marker box on key words. Use when a talking video needs captions or a new caption look."
+    },
+    "library/skills/openmotion-card-carousel": {
+      "name": "openmotion-card-carousel",
+      "description": "OpenMotion — Slide a row of bright benefit cards sideways like a carousel, each card one colour, one icon or object and two or three words. Use for product promos that list features, plans or use cases."
+    },
+    "library/skills/openmotion-cards-and-text": {
+      "name": "openmotion-cards-and-text",
+      "description": "OpenMotion — Make a two-colour product promo that alternates bold short lines with stacks of duotone photo cards: cards fan in, gather, frame a big number, then line up under the closing line. Use for app launches, offers and feature lists that have a few strong images."
+    },
+    "library/skills/openmotion-chalk-blueprint": {
+      "name": "openmotion-chalk-blueprint",
+      "description": "OpenMotion — Sketch the product in thin chalk-white lines on a dark blue grid, then light the key parts in cyan and resolve to the logo. Use for developer tools, APIs and technical product promos."
+    },
+    "library/skills/openmotion-cinematic-logo": {
+      "name": "openmotion-cinematic-logo",
+      "description": "OpenMotion — Reveal a logo like a film studio ident: dark set, warm light rays, drifting dust, a metallic mark drawn in light and a slow camera pull. Use for channel intros, brand openers and premium launch stings."
+    },
+    "library/skills/openmotion-clay-explainer": {
+      "name": "openmotion-clay-explainer",
+      "description": "OpenMotion — Tell a simple science or story idea with plasticine characters, soft studio light and stop-motion timing. Use for kids' lessons, science basics and friendly brand stories."
+    },
+    "library/skills/openmotion-color-pop-poster": {
+      "name": "openmotion-color-pop-poster",
+      "description": "OpenMotion — Animate a colour-pop promo poster: two high-contrast saturated colours, a huge headline that slams in, the product in the centre and callout arrows. Use for sales, drinks, snacks and launch promos that need to stop the scroll."
+    },
+    "library/skills/openmotion-content-cover": {
+      "name": "openmotion-content-cover",
+      "description": "OpenMotion — Read a video or article, pull its strongest line, and lay out a set of cover options in bold and safe styles, then pick and finish one. Use for video thumbnails, social covers and article headers."
+    },
+    "library/skills/openmotion-coral-title-cards": {
+      "name": "openmotion-coral-title-cards",
+      "description": "OpenMotion — Make an app launch video that alternates full-screen coral title cards with phone mockups of the real app. Use for mobile app launches and app store videos."
+    },
+    "library/skills/openmotion-corner-frames": {
+      "name": "openmotion-corner-frames",
+      "description": "OpenMotion — Make a clean tech promo where four corner brackets glide from target to target: headline, product card, key number, logo. Use for developer tools, analytics and other technical SaaS."
+    },
+    "library/skills/openmotion-dark-premium-poster": {
+      "name": "openmotion-dark-premium-poster",
+      "description": "OpenMotion — Animate a dark premium product poster: near-black stage, one spotlight, slow reveal of the product with a light sweep and refined condensed type. Use for perfume, drinks, audio gear and launch teasers that should feel expensive."
+    },
+    "library/skills/openmotion-design-remix": {
+      "name": "openmotion-design-remix",
+      "description": "OpenMotion — Adapt one of six bundled motion compositions using its MOTION_DESIGN.md, preserving timing and movement while replacing the user's copy. Use for these source-backed examples or as a concrete pattern for a reusable motion design package."
+    },
+    "library/skills/openmotion-design-styles": {
+      "name": "openmotion-design-styles",
+      "description": "OpenMotion — Apply a named design style to a short video: pick one of 21 style cards (Bauhaus, Swiss, Constructivism, Memphis, Pop Art, Risograph, Neo-Brutalism, Art Deco, Liquid Glass, Ink Wash, New Wave and more) or two layouts (Bento Grid, Masonry), each with a palette, open-licensed typefaces,…"
+    },
+    "library/skills/openmotion-digital-human-presenter": {
+      "name": "openmotion-digital-human-presenter",
+      "description": "OpenMotion — Plan and produce a digital-human or talking-head presenter video: lock a reusable presenter identity in Workspace Assets, generate sentence-paced narration, drive lip-sync when available (or frame native cutaways and B-roll cleanly when lip-sync is coming soon), overlay editable…"
+    },
+    "library/skills/openmotion-doc-promo": {
+      "name": "openmotion-doc-promo",
+      "description": "OpenMotion — Tell a short documentary-style brand story: one real person, a specific moment, honest subtitles, a cut to the product doing its job, and a quiet end card. Use for app and service promos that show a moment instead of listing features."
+    },
+    "library/skills/openmotion-echo-stack-type": {
+      "name": "openmotion-echo-stack-type",
+      "description": "OpenMotion — Stack one word many times in solid and outline rows that echo, offset and collapse to a beat, then resolve to a calm logo end card. Use for punchy product promos, manifestos and feature teasers."
+    },
+    "library/skills/openmotion-edit-to-script": {
+      "name": "openmotion-edit-to-script",
+      "description": "OpenMotion — Assemble a rough cut from the creator's takes by following their target script line by line, then play it back for review. Use when someone has a script and a folder of recorded takes."
+    },
+    "library/skills/openmotion-editorial-explainer": {
+      "name": "openmotion-editorial-explainer",
+      "description": "OpenMotion — Package a presenter video as a calm news explainer: lined-notebook agenda pages, grey-paper data charts with serif figures and one yellow accent. Use for current affairs, money explainers and data stories recorded by the creator."
+    },
+    "library/skills/openmotion-editorial-poster": {
+      "name": "openmotion-editorial-poster",
+      "description": "OpenMotion — Make a calm magazine-style poster with generous white space, one object, a large serif word and small grid type, then animate it as a short series. Use for product drops, issue announcements and quiet brand campaigns."
+    },
+    "library/skills/openmotion-editorial-webinar": {
+      "name": "openmotion-editorial-webinar",
+      "description": "OpenMotion — Build calm paper-textured course slides with typewriter type, staged timelines, comparisons and checklists, plus a round presenter bubble. Use for lessons, webinars and framework explainers."
+    },
+    "library/skills/openmotion-electric-impact-type": {
+      "name": "openmotion-electric-impact-type",
+      "description": "OpenMotion — Add electric big-number graphics to a presenter video: deep navy backdrop, giant condensed figures that glow white then red, growth bars and one punchline card. Use for startup stories, growth recaps and strong opinions recorded by the creator."
+    },
+    "library/skills/openmotion-felt-stop-motion": {
+      "name": "openmotion-felt-stop-motion",
+      "description": "OpenMotion — Make warm handmade felt scenes with stitched edges, cosy props and stop-motion wobble. Use for gentle brand spots, seasonal greetings and small product stories."
+    },
+    "library/skills/openmotion-flat-beat": {
+      "name": "openmotion-flat-beat",
+      "description": "OpenMotion — Make a punchy product promo that hard-cuts full-screen solid colours on the music beat, one rounded word or simple shape per cut, ending on a big wordmark. Use for consumer apps, courses and launches with an upbeat track and a short, chantable message."
+    },
+    "library/skills/openmotion-flat-card-explainer": {
+      "name": "openmotion-flat-card-explainer",
+      "description": "OpenMotion — Make a SaaS explainer from flat UI cards: scattered windows show the problem, a cursor tidies them, a simple board shows the product working. Use for workflow, task and collaboration tools."
+    },
+    "skills-v2/brand": {
+      "name": "brand",
+      "description": "Extract a brand identity from a live website, screenshots, or existing project, and enforce unified brand colors, typography, tone, and visual tokens across multi-artifact creation (such as Game to PPT/Poster/Video or Website to Logo/Voiceover). Do NOT trigger for standalone single-deliverable…"
+    },
+    "skills-v2/game": {
+      "name": "game",
+      "description": "Build, remix, tune, verify, and deliver playable 2D, 3D, portrait, or playable-ad browser games, clean-room original remakes, or named game/template consultations and free game asset catalog lookups. For game-themed promo films, standalone posters, or individual images, use video, poster, or media…"
+    },
+    "skills-v2/media": {
+      "name": "media",
+      "description": "Generate and atomically edit standalone images (text-to-image, image-edit, transparent cutout, studio relight), standalone raw video clips (text-to-video, image-to-video), audio (music, SFX, speech/voiceover), and 3D assets (GLB props, 3D worlds). Do NOT trigger for editable motion films (video),…"
+    },
+    "skills-v2/poster": {
+      "name": "poster",
+      "description": "Create single-frame promotional posters, campaign key visuals, game/app store covers (16:9, 3:4, 1:1, 9:16), product banners, and social visual cards (Xiaohongshu, X/Twitter, ad creatives), standalone or from a game/brand. Do NOT trigger for slide decks (ppt), web prototypes (prototype), motion…"
+    },
+    "skills-v2/ppt": {
+      "name": "ppt",
+      "description": "Design, author, iterate, verify, and export 16:9 interactive HTML presentation decks (PPT / pitch decks / keynote slides with speaker notes and PPTX/PDF export). Use for standalone slide decks or cross-artifact decks derived from an existing game, prototype, or brief. Do NOT trigger for interactive…"
+    },
+    "skills-v2/prototype": {
+      "name": "prototype",
+      "description": "Design, author, iterate, and verify interactive HTML/CSS/JS web prototypes, brand landing pages, mobile app prototypes, data-backed live dashboards, print-ready HTML documents, website clones, and WebGL2 demos. Do NOT trigger for 16:9 slide decks (use ppt), playable games (use game), standalone…"
+    },
+    "skills-v2/publish": {
+      "name": "publish",
+      "description": "Prepare, adapt, validate, and hand off playable games or web projects for external distribution channels: WeChat Minigame, Xiaohongshu Mini Tool, TapTap H5, CrazyGames, Playgama, SUD OpenPaaS Runtime 3, or public web publishing. Use ONLY when the user explicitly requests channel porting, store…"
+    },
+    "skills-v2/video": {
+      "name": "video",
+      "description": "Plan, create, edit, template-adapt, recreate, preview, and export editable motion videos and MG films (MP4), including game/product promo trailers, educational MG, and subtitle-synced vertical videos. Do NOT trigger for standalone raw AI video clips (media), slide decks (ppt), or playable games…"
+    },
+    "skills/opendesign": {
+      "name": "opendesign",
+      "description": "Unified OpenDesign creative workspace across 4 studios via the 15-tool opendesign_* MCP kernel: (1) Game Studio — build, remix, iterate, validate, playtest, and publish playable 2D/3D/9:16 browser games, playable ads, WeChat/TapTap releases, and 2D sprite / 3D model sourcing; (2) Design Studio —…"
+    },
+    "skills/opengame": {
+      "name": "opengame",
+      "description": "Build, remix, validate, playtest, and publish playable 2D, 3D, and 9:16 browser games with OpenGame. Search for reusable 2D sprites and 3D models, or retrieve models from a local game. Preview existing game assets in Studio conversations, including models, animations, sprite atlases, maps and…"
+    },
+    "skills/openmotion": {
+      "name": "openmotion",
+      "description": "Connect, set up, and route to OpenMotion's local Studio and MCP workflows across video, games, HTML design, and multimodal media. Use for OpenMotion installation, onboarding, and first-use discovery; an already-selected domain Skill (openmotion-video, openmotion-game, openmotion-design,…"
+    },
+    "skills/openmotion-design": {
+      "name": "openmotion-design",
+      "description": "Create, revise, verify, version, annotate, import and export HTML Design Studio projects (interactive web/app prototypes, 16:9 slide decks with speaker notes, print-ready documents, website clones, data-backed live artifacts and WebGL2 experiences) through openmotion_design_catalog,…"
+    },
+    "skills/openmotion-game": {
+      "name": "openmotion-game",
+      "description": "Find/preview game assets and build, remix, validate, and publish single-player browser games via OpenMotion tools and multimodal media."
+    },
+    "skills/openmotion-media": {
+      "name": "openmotion-media",
+      "description": "Discover and run atomic media capabilities (remove-background, relight, image-blend, camera-control, multi-shot, native-audio, speech, music, sound-effects, 3d-asset, 3d-world, asr-transcribe) and standalone image, video, audio or 3D generation through the Unified Capability Center…"
+    },
+    "skills/openmotion-video": {
+      "name": "openmotion-video",
+      "description": "Plan, create, edit, recreate, template-adapt, preview, and export editable motion videos and motion graphics in OpenMotion. Covers original films and creative direction (director), scoped edits and exports on existing projects (production), reference-video recreation (recreate), catalog template…"
+    }
+  }
+}

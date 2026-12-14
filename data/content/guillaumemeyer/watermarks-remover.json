@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/clean-user-facing-text": {
+      "name": "clean-user-facing-text",
+      "description": "Clean and finalize authorized natural-language text intended for readers by auditing suspicious invisible Unicode and rewriting prose while preserving facts, meaning, and the writer's voice. Use when the user asks to clean, humanize, polish, or finalize articles, manuscripts, reports,…"
+    },
+    "skills/remove-ai-marks": {
+      "name": "remove-ai-marks",
+      "description": "Remove multi-vendor AI provenance marks: invisible Unicode (Layer A), statistical text watermarks via rewrite (Layer B, always offer), and C2PA/EXIF/XMP/container metadata on PNG/JPEG/WebP/SVG/PDF/DOCX/ODT/HTML/MD/TEX. Covers Claude, Gemini/SynthID-class, Mistral/Keyrings, OpenAI provenance, and…"
+    }
+  }
+}

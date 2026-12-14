@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/appllama-app-design-skill": {
+      "name": "appllama-app-design-skill",
+      "description": "Build native-feeling, benchmark-quality mobile app screens (Expo / React Native). Use when designing or implementing any mobile UI — screens, flows, onboarding, paywalls, tab bars, sheets, settings, empty states — or when polishing motion, navigation, typography, dark mode, or perceived…"
+    },
+    "skills/appllama-usage": {
+      "name": "appllama-usage",
+      "description": "Use the Appllama MCP (mcp.appllama.io) well — research real top-grossing mobile apps, their screens, flows, and UI elements, then build from what you learn. Load when the Appllama MCP is connected and the task involves building a mobile app or screen, researching app design patterns, studying…"
+    }
+  }
+}

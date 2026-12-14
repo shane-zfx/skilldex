@@ -1,0 +1,192 @@
+{
+  "skills": {
+    "antigravity-desktop/skills/connect-chatcut-desktop": {
+      "name": "connect-chatcut-desktop",
+      "description": "Install, open or connect ChatCut Desktop in Antigravity (安装 ChatCut), or start editing or recreating a video with it: edit or cut a video, add captions or subtitles, clean up a talking-head recording, add B-roll, music or motion graphics, or recreate a viral or reference video with the user's own…"
+    },
+    "antigravity/skills/asset-import": {
+      "name": "asset-import",
+      "description": "Import local or downloaded media, or relink missing media to an existing ChatCut asset, through the hosted Antigravity plugin. Use the editor loopback bridge when the editor and files are on the same machine; use the upload helper for imports otherwise. Desktop MCP sessions use their own built-in…"
+    },
+    "antigravity/skills/chatcut-plugin-basics": {
+      "name": "chatcut-plugin-basics",
+      "description": "Use for installing ChatCut (安装 ChatCut), recreating a viral or reference video with the user's own footage (recreate, clone, remake, 复刻爆款, 复刻视频, 做同款), and MANDATORY before hosted ChatCut video editing in Antigravity. Also use whenever video editing should stay editable in ChatCut, even if the user…"
+    },
+    "antigravity/skills/create-motion-graphics": {
+      "name": "create-motion-graphics",
+      "description": "Use when Antigravity uses the ChatCut plugin (chatcut MCP server) to add, create, hand-author, patch, or place Motion Graphic JSX assets. Covers reference browsing, direct inline JSX authoring, editable properties, asset binding, timeline placement, and composed verification."
+    },
+    "antigravity/skills/digital-human": {
+      "name": "digital-human",
+      "description": "Create script- or audio-driven talking-head videos with a user's saved character, portrait, or a representative still from video. Use for 数字人、角色口播、数字分身、 照片开口说话、人像口播, AI avatar, talking photo, AI presenter, or digital twin. Choose between direct-to-camera speech and short character performances by…"
+    },
+    "antigravity/skills/export": {
+      "name": "export",
+      "description": "Hosted ChatCut plugin sessions only (the `chatcut` MCP server). If the conversation is driving ChatCut Desktop (a `chatcut_desktop*` MCP server), load this skill only when the user explicitly chooses the plugin/web surface — desktop sessions otherwise ship their own instructions and tools. Export…"
+    },
+    "antigravity/skills/known-errors": {
+      "name": "known-errors",
+      "description": "Diagnose ChatCut plugin tool failures, rejected mutations, unexpected response shapes, and blocked import, generation, or render operations."
+    },
+    "antigravity/skills/multicam-sync": {
+      "name": "multicam-sync",
+      "description": "Synchronize footage from a multi-camera / multi-recorder shoot — several cameras plus separate audio recorders covering one session, imported as loose clips — and make a speaker-follow draft by default unless the user explicitly asks for sync only. Use when a user drops in multiple clips from the…"
+    },
+    "antigravity/skills/music": {
+      "name": "music",
+      "description": "Shared ChatCut entry point for newly generated music, soundtrack, theme music, 配乐, background music, an intro theme, a music bed, BGM, or vocal songs. If vocals are unspecified, ask whether the user wants a vocal song or instrumental music before choosing a generator. Use `submit_music` for either…"
+    },
+    "antigravity/skills/product-help": {
+      "name": "product-help",
+      "description": "Answer current ChatCut product questions using the latest official Docs, Releases, and Changelog. Use for how ChatCut works; UI layout, buttons, and feature instructions; troubleshooting; feature or fix availability on Web, Desktop, or Agent Plugin and minimum version requirements; credits…"
+    },
+    "antigravity/skills/shader-gen": {
+      "name": "shader-gen",
+      "description": "AI shader generator for WebGL video effects, transitions, masks, and color grading (LUT / 调色 / 电影感 / film look). Use when the user wants a video effect (滤镜 / 特效), a transition (转场 / crossfade / wipe / cube / 3d), a mask (蒙版 / 遮罩 / reveal), a zoom / push-in (推近 / 推镜头), or a color grade — try the…"
+    },
+    "antigravity/skills/talking-head-guide": {
+      "name": "talking-head-guide",
+      "description": "Guide for editing speech-led videos where spoken delivery or conversation drives the cut — single-speaker talking-head / 口播, two- or multi-speaker interview / 访谈, video podcast, lecture, tutorial, course, and similar formats. Load before analyzing, planning, or performing non-trivial edits of those…"
+    },
+    "antigravity/skills/transcription": {
+      "name": "transcription",
+      "description": "Hosted ChatCut plugin sessions only (the `chatcut` MCP server). If the conversation is driving ChatCut Desktop (a `chatcut_desktop*` MCP server), load this skill only when the user explicitly chooses the plugin/web surface — desktop sessions otherwise ship their own instructions and tools. Use when…"
+    },
+    "antigravity/skills/verification": {
+      "name": "verification",
+      "description": "Hosted ChatCut plugin sessions only (the `chatcut` MCP server). If the conversation is driving ChatCut Desktop (a `chatcut_desktop*` MCP server), load this skill only when the user explicitly chooses the plugin/web surface — desktop sessions otherwise ship their own instructions and tools. Verify…"
+    },
+    "antigravity/skills/video-gen": {
+      "name": "video-gen",
+      "description": "AI video generation via Seedance, Kling, Gemini Omni, MiniMax H3, and MiniMax H3 Max. Use when the user wants to generate a video clip — text-to-video, image-to-video, first/last-frame transitions, reference-guided generation — or wants to modify / edit / extend an existing generated clip."
+    },
+    "antigravity/skills/video-remake": {
+      "name": "video-remake",
+      "description": "Remake or clone a reference video's motion, poses, camera and shot timing while swapping people, products, clothing, place or look in ChatCut (视频复刻、爆款复刻、做同款、换人、换脸、换装、换商品、换背景). Use whenever the user wants to recreate a source video with their own reference images or a new look via…"
+    },
+    "antigravity/skills/video-translation": {
+      "name": "video-translation",
+      "description": "Translate, dub, and localize speech in an existing video while optionally preserving speaker voices, generating translated captions, or synchronizing the speaker's lip movements. Use when the user asks for 视频译制、多语言配音、 把视频里的中文变成英文、让视频里的人说另一种语言、保留原音色、翻译声音、 口型同步、translated video, video dubbing, voice…"
+    },
+    "antigravity/skills/visual-analysis": {
+      "name": "visual-analysis",
+      "description": "Verify composed ChatCut edits, compare source frames, locate visual changes, and build labeled contact sheets using the hosted plugin's actual frame delivery."
+    },
+    "antigravity/skills/voice": {
+      "name": "voice",
+      "description": "Text-to-Speech (TTS), voice cloning, voiceover, narration placement/sync, and custom sound effects (SFX) generator. Use when the user wants generated speech from text, wants to clone a consented voice from uploaded reference audio, wants to correct a misspoken word or short phrase in recorded…"
+    },
+    "antigravity/skills/widget-forms": {
+      "name": "widget-forms",
+      "description": "Adapt ChatCut questions and previews to the media and interaction surfaces that Antigravity reliably supports."
+    },
+    "chatcut-desktop-codex-plugin/skills/connect-chatcut-desktop": {
+      "name": "connect-chatcut-desktop",
+      "description": "Install, download, open or connect ChatCut Desktop (安装 ChatCut), or start editing or recreating a video with it: edit or cut a video, add captions or subtitles, clean up a talking-head recording, or recreate a viral or reference video with the user's own footage (剪视频、加字幕、剪口播、复刻爆款、复刻视频、做同款). Reuse…"
+    },
+    "claude-directory/skills/chatcut-editing-basics": {
+      "name": "chatcut-editing-basics",
+      "description": "Start here for any ChatCut video editing task with the ChatCut connector (the `chatcut` MCP server). Covers signing in, finding or creating a project, getting the user's media in through an upload link, the edit-and-verify loop, previewing in chat, exporting, and what to do when a tool fails. Load…"
+    },
+    "claude-directory/skills/create-motion-graphics": {
+      "name": "create-motion-graphics",
+      "description": "Use when Claude uses the ChatCut connector (chatcut MCP server) to add, create, hand-author, patch, or place Motion Graphic JSX assets. Covers reference browsing, direct inline JSX authoring, editable properties, asset binding, timeline placement, and composed verification."
+    },
+    "claude-directory/skills/multicam-sync": {
+      "name": "multicam-sync",
+      "description": "Synchronize footage from a multi-camera / multi-recorder shoot — several cameras plus separate audio recorders covering one session, imported as loose clips — and make a speaker-follow draft by default unless the user explicitly asks for sync only. Use when a user drops in multiple clips from the…"
+    },
+    "claude-directory/skills/talking-head-guide": {
+      "name": "talking-head-guide",
+      "description": "Guide for editing speech-led videos where spoken delivery or conversation drives the cut — single-speaker talking-head / 口播, two- or multi-speaker interview / 访谈, video podcast, lecture, tutorial, course, and similar formats. Load before analyzing, planning, or performing non-trivial edits of those…"
+    },
+    "claude-directory/skills/transcription": {
+      "name": "transcription",
+      "description": "Use with the ChatCut connector (the `chatcut` MCP server) when the user wants to add captions or subtitles to a video (加字幕、字幕), transcribe speech, or clean filler words; covers ChatCut transcription, transcript readiness, captions, subtitles, transcript repair, filler removal, and speech-led…"
+    },
+    "claude-directory/skills/verification": {
+      "name": "verification",
+      "description": "Use with the ChatCut connector (the `chatcut` MCP server). Verify that ChatCut plugin edits are reflected in project structure and visible timeline output before reporting success."
+    },
+    "claude-directory/skills/visual-analysis": {
+      "name": "visual-analysis",
+      "description": "Verify composed ChatCut edits, compare source frames, locate visual changes, and build labeled contact sheets using the hosted plugin's actual frame delivery."
+    },
+    "claude/skills/asset-import": {
+      "name": "asset-import",
+      "description": "Import local or downloaded media, or relink missing media to an existing ChatCut asset, through the hosted Claude plugin. Use the editor loopback bridge when the editor and files are on the same machine; use the upload helper for imports otherwise. Desktop MCP sessions use their own built-in import…"
+    },
+    "claude/skills/chatcut-plugin-basics-claude": {
+      "name": "chatcut-plugin-basics-claude",
+      "description": "Use for installing ChatCut (安装 ChatCut), recreating a viral or reference video with the user's own footage (recreate, clone, remake, 复刻爆款, 复刻视频, 做同款), and MANDATORY before hosted ChatCut video editing in Claude Code. Also use whenever video editing should stay editable in ChatCut, even if the user…"
+    },
+    "claude/skills/image-gen": {
+      "name": "image-gen",
+      "description": "AI image generation and reference-image editing via GPT Image 2.5 Flare/Sunburst, GPT Image 2, and Nano Banana. Use when the user wants to generate or create an image / picture / still through the backend image-generation jobs."
+    },
+    "claude/skills/shader-gen": {
+      "name": "shader-gen",
+      "description": "AI shader generator for WebGL video effects, transitions, masks, and color grading (LUT / 调色 / 电影感 / film look). Use when the user wants a video effect (滤镜 / 特效), a transition (转场 / crossfade / wipe / cube / 3d), a mask (蒙版 / 遮罩 / reveal), a zoom / push-in (推近 / 推镜头), or a color grade — try the…"
+    },
+    "claude/skills/video-gen": {
+      "name": "video-gen",
+      "description": "AI video generation via Seedance, Kling, Gemini Omni, MiniMax H3, and MiniMax H3 Max. Use when the user wants to generate a video clip — text-to-video, image-to-video, first/last-frame transitions, reference-guided generation — or wants to modify / edit / extend an existing generated clip."
+    },
+    "claude/skills/video-translation": {
+      "name": "video-translation",
+      "description": "Translate, dub, and localize speech in an existing video while optionally preserving speaker voices, generating translated captions, or synchronizing the speaker's lip movements. Use when the user asks for 视频译制、多语言配音、 把视频里的中文变成英文、让视频里的人说另一种语言、保留原音色、翻译声音、 口型同步、translated video, video dubbing, voice…"
+    },
+    "claude/skills/voice": {
+      "name": "voice",
+      "description": "Text-to-Speech (TTS), voice cloning, voiceover, narration placement/sync, and custom sound effects (SFX) generator. Use when the user wants generated speech from text, wants to clone a consented voice from uploaded reference audio, wants to correct a misspoken word or short phrase in recorded…"
+    },
+    "codex/skills/asset-import": {
+      "name": "asset-import",
+      "description": "Import local or downloaded media, or relink missing media to an existing ChatCut asset, through the hosted Codex plugin. Use the editor loopback bridge when the editor and files are on the same machine; use the upload helper for imports otherwise. Desktop MCP sessions use their own built-in import…"
+    },
+    "codex/skills/chatcut-plugin-basics": {
+      "name": "chatcut-plugin-basics",
+      "description": "Use for installing ChatCut (安装 ChatCut), recreating a viral or reference video with the user's own footage (recreate, clone, remake, 复刻爆款, 复刻视频, 做同款), and MANDATORY before hosted ChatCut video editing in Codex. Also use whenever video editing should stay editable in ChatCut, even if the user does…"
+    },
+    "codex/skills/create-motion-graphics": {
+      "name": "create-motion-graphics",
+      "description": "Use when Codex uses the ChatCut plugin (chatcut MCP server) to add, create, hand-author, patch, or place Motion Graphic JSX assets. Covers reference browsing, direct inline JSX authoring, editable properties, asset binding, timeline placement, and composed verification."
+    },
+    "codex/skills/digital-human": {
+      "name": "digital-human",
+      "description": "Create script- or audio-driven talking-head videos with a user's saved character, portrait, or a representative still from video. Use for 数字人、角色口播、数字分身、 照片开口说话、人像口播, AI avatar, talking photo, AI presenter, or digital twin. Choose between direct-to-camera speech and short character performances by…"
+    },
+    "codex/skills/export": {
+      "name": "export",
+      "description": "Hosted ChatCut plugin sessions only (the `chatcut` MCP server). If the conversation is driving ChatCut Desktop (a `chatcut_desktop*` MCP server), load this skill only when the user explicitly chooses the plugin/web surface — desktop sessions otherwise ship their own instructions and tools. Export…"
+    },
+    "codex/skills/get-started": {
+      "name": "get-started",
+      "description": "Welcome a new ChatCut user in one short message: what ChatCut does, three starter tasks to pick from, and a request for their video. Use when the user chooses Set up for ChatCut, or asks how to get started with ChatCut or what to try first. Feature, plan and troubleshooting questions use…"
+    },
+    "codex/skills/known-errors": {
+      "name": "known-errors",
+      "description": "Diagnose ChatCut plugin tool failures, rejected mutations, unexpected response shapes, and blocked import, generation, or render operations."
+    },
+    "codex/skills/multicam-sync": {
+      "name": "multicam-sync",
+      "description": "Synchronize footage from a multi-camera / multi-recorder shoot — several cameras plus separate audio recorders covering one session, imported as loose clips — and make a speaker-follow draft by default unless the user explicitly asks for sync only. Use when a user drops in multiple clips from the…"
+    },
+    "codex/skills/music": {
+      "name": "music",
+      "description": "Shared ChatCut entry point for newly generated music, soundtrack, theme music, 配乐, background music, an intro theme, a music bed, BGM, or vocal songs. If vocals are unspecified, ask whether the user wants a vocal song or instrumental music before choosing a generator. Use `submit_music` for either…"
+    },
+    "codex/skills/product-help": {
+      "name": "product-help",
+      "description": "Answer current ChatCut product questions using the latest official Docs, Releases, and Changelog. Use for how ChatCut works; UI layout, buttons, and feature instructions; troubleshooting; feature or fix availability on Web, Desktop, or Agent Plugin and minimum version requirements; credits…"
+    },
+    "codex/skills/shader-gen": {
+      "name": "shader-gen",
+      "description": "AI shader generator for WebGL video effects, transitions, masks, and color grading (LUT / 调色 / 电影感 / film look). Use when the user wants a video effect (滤镜 / 特效), a transition (转场 / crossfade / wipe / cube / 3d), a mask (蒙版 / 遮罩 / reveal), a zoom / push-in (推近 / 推镜头), or a color grade — try the…"
+    },
+    "codex/skills/talking-head-guide": {
+      "name": "talking-head-guide",
+      "description": "Guide for editing speech-led videos where spoken delivery or conversation drives the cut — single-speaker talking-head / 口播, two- or multi-speaker interview / 访谈, video podcast, lecture, tutorial, course, and similar formats. Load before analyzing, planning, or performing non-trivial edits of those…"
+    }
+  }
+}

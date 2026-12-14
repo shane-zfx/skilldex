@@ -1,0 +1,132 @@
+{
+  "skills": {
+    ".agents/skills/adding-a-command": {
+      "name": "adding-a-command",
+      "description": "Creates a new CLI command following the Commander.js pattern in src/commands/. Handles command registration in src/cli.ts, telemetry tracking via tracked() wrapper, and option parsing. Use when user says add command, new CLI command, create subcommand, or adds files to src/commands/. Do NOT use for…"
+    },
+    ".agents/skills/caliber-testing": {
+      "name": "caliber-testing",
+      "description": "Writes Vitest tests following project patterns: __tests__/ directories, vi.mock() for module mocking with vi.hoisted() for test-time factories, global LLM mock from src/test/setup.ts, environment variable save/restore in beforeEach/afterEach, vi.clearAllMocks() lifecycle, and test file…"
+    },
+    ".agents/skills/find-skills": {
+      "name": "find-skills",
+      "description": "Discovers and installs community skills from the public registry. Use when the user mentions a technology, framework, or task that could benefit from specialized skills not yet installed, asks 'how do I do X', 'find a skill for X', or starts work in a new technology area. Proactively suggest when…"
+    },
+    ".agents/skills/llm-provider": {
+      "name": "llm-provider",
+      "description": "Adds a new LLM provider implementing LLMProvider interface with call() and stream() methods. Integrates with provider factory in src/llm/index.ts, config detection in src/llm/config.ts, and error handling via tracking and recovery. Use when adding a new model backend, integrating a third-party LLM…"
+    },
+    ".agents/skills/save-learning": {
+      "name": "save-learning",
+      "description": "Saves user instructions as persistent learnings for future sessions. Use when the user says 'remember this', 'always do X', 'from now on', 'never do Y', or gives any instruction they want persisted across sessions. Proactively suggest when the user states a preference, convention, or rule they…"
+    },
+    ".agents/skills/scoring-checks": {
+      "name": "scoring-checks",
+      "description": "Add a new deterministic scoring check in src/scoring/checks/ that evaluates config quality. Follows the Check[] return pattern, uses point constants from src/scoring/constants.ts, and integrates via filterChecksForTarget() in src/scoring/index.ts. Use when user says 'add scoring check', 'new…"
+    },
+    ".agents/skills/setup-caliber": {
+      "name": "setup-caliber",
+      "description": "Sets up Caliber for automatic AI agent context sync. Installs pre-commit hooks so CLAUDE.md, Cursor rules, and Copilot instructions update automatically on every commit. Use when Caliber hooks are not yet installed or when the user asks about keeping agent configs in sync."
+    },
+    ".agents/skills/writers-pattern": {
+      "name": "writers-pattern",
+      "description": "Add a new platform writer module in src/writers/ that generates and writes agent config files for a supported platform. Each writer exports a function that accepts a config interface, creates directories (rules/, skills/, mcp configs), writes files with proper formatting and frontmatter, and…"
+    },
+    ".claude/skills/adding-a-command": {
+      "name": "adding-a-command",
+      "description": "Creates a new CLI command following the Commander.js pattern in src/commands/. Handles command registration in src/cli.ts, telemetry tracking via tracked() wrapper, and option parsing. Use when user says add command, new CLI command, create subcommand, or adds files to src/commands/. Do NOT use for…"
+    },
+    ".claude/skills/caliber-testing": {
+      "name": "caliber-testing",
+      "description": "Writes Vitest tests following project patterns: __tests__/ directories, vi.mock() for module mocking with vi.hoisted() for test-time factories, global LLM mock from src/test/setup.ts, environment variable save/restore in beforeEach/afterEach, vi.clearAllMocks() lifecycle, and test file…"
+    },
+    ".claude/skills/find-skills": {
+      "name": "find-skills",
+      "description": "Discovers and installs community skills from the public registry. Use when the user mentions a technology, framework, or task that could benefit from specialized skills not yet installed, asks 'how do I do X', 'find a skill for X', or starts work in a new technology area. Proactively suggest when…"
+    },
+    ".claude/skills/llm-provider": {
+      "name": "llm-provider",
+      "description": "Adds a new LLM provider implementing LLMProvider interface with call() and stream() methods. Integrates with provider factory in src/llm/index.ts, config detection in src/llm/config.ts, and error handling via tracking and recovery. Use when adding a new model backend, integrating a third-party LLM…"
+    },
+    ".claude/skills/save-learning": {
+      "name": "save-learning",
+      "description": "Saves user instructions as persistent learnings for future sessions. Use when the user says 'remember this', 'always do X', 'from now on', 'never do Y', or gives any instruction they want persisted across sessions. Proactively suggest when the user states a preference, convention, or rule they…"
+    },
+    ".claude/skills/scoring-checks": {
+      "name": "scoring-checks",
+      "description": "Add a new deterministic scoring check in src/scoring/checks/ that evaluates config quality. Follows the Check[] return pattern, uses point constants from src/scoring/constants.ts, and integrates via filterChecksForTarget() in src/scoring/index.ts. Use when user says 'add scoring check', 'new…"
+    },
+    ".claude/skills/setup-caliber": {
+      "name": "setup-caliber",
+      "description": "Sets up Caliber for automatic AI agent context sync. Installs pre-commit hooks so CLAUDE.md, Cursor rules, and Copilot instructions update automatically on every commit. Use when Caliber hooks are not yet installed or when the user asks about keeping agent configs in sync."
+    },
+    ".claude/skills/writers-pattern": {
+      "name": "writers-pattern",
+      "description": "Add a new platform writer module in src/writers/ that generates and writes agent config files for a supported platform. Each writer exports a function that accepts a config interface, creates directories (rules/, skills/, mcp configs), writes files with proper formatting and frontmatter, and…"
+    },
+    ".cursor/skills/adding-a-command": {
+      "name": "adding-a-command",
+      "description": "Creates a new CLI command following the Commander.js pattern in src/commands/. Handles command registration in src/cli.ts, telemetry tracking via tracked() wrapper, and option parsing. Use when user says add command, new CLI command, create subcommand, or adds files to src/commands/. Do NOT use for…"
+    },
+    ".cursor/skills/caliber-testing": {
+      "name": "caliber-testing",
+      "description": "Writes Vitest tests following project patterns: __tests__/ directories, vi.mock() for module mocking with vi.hoisted() for test-time factories, global LLM mock from src/test/setup.ts, environment variable save/restore in beforeEach/afterEach, vi.clearAllMocks() lifecycle, and test file…"
+    },
+    ".cursor/skills/find-skills": {
+      "name": "find-skills",
+      "description": "Discovers and installs community skills from the public registry. Use when the user mentions a technology, framework, or task that could benefit from specialized skills not yet installed, asks 'how do I do X', 'find a skill for X', or starts work in a new technology area. Proactively suggest when…"
+    },
+    ".cursor/skills/llm-provider": {
+      "name": "llm-provider",
+      "description": "Adds a new LLM provider implementing LLMProvider interface with call() and stream() methods. Integrates with provider factory in src/llm/index.ts, config detection in src/llm/config.ts, and error handling via tracking and recovery. Use when adding a new model backend, integrating a third-party LLM…"
+    },
+    ".cursor/skills/save-learning": {
+      "name": "save-learning",
+      "description": "Saves user instructions as persistent learnings for future sessions. Use when the user says 'remember this', 'always do X', 'from now on', 'never do Y', or gives any instruction they want persisted across sessions. Proactively suggest when the user states a preference, convention, or rule they…"
+    },
+    ".cursor/skills/scoring-checks": {
+      "name": "scoring-checks",
+      "description": "Add a new deterministic scoring check in src/scoring/checks/ that evaluates config quality. Follows the Check[] return pattern, uses point constants from src/scoring/constants.ts, and integrates via filterChecksForTarget() in src/scoring/index.ts. Use when user says 'add scoring check', 'new…"
+    },
+    ".cursor/skills/setup-caliber": {
+      "name": "setup-caliber",
+      "description": "Sets up Caliber for automatic AI agent context sync. Installs pre-commit hooks so CLAUDE.md, Cursor rules, and Copilot instructions update automatically on every commit. Use when Caliber hooks are not yet installed or when the user asks about keeping agent configs in sync."
+    },
+    ".cursor/skills/writers-pattern": {
+      "name": "writers-pattern",
+      "description": "Add a new platform writer module in src/writers/ that generates and writes agent config files for a supported platform. Each writer exports a function that accepts a config interface, creates directories (rules/, skills/, mcp configs), writes files with proper formatting and frontmatter, and…"
+    },
+    "skills/adding-a-command": {
+      "name": "adding-a-command",
+      "description": "Creates a new CLI command following the Commander.js pattern in src/commands/. Handles command registration in src/cli.ts, telemetry tracking via tracked() wrapper, and option parsing. Use when user says add command, new CLI command, create subcommand, or adds files to src/commands/. Do NOT use for…"
+    },
+    "skills/caliber-testing": {
+      "name": "caliber-testing",
+      "description": "Writes Vitest tests following project patterns: __tests__/ directories, vi.mock() for module mocking with vi.hoisted() for test-time factories, global LLM mock from src/test/setup.ts, environment variable save/restore in beforeEach/afterEach, vi.clearAllMocks() lifecycle, and test file…"
+    },
+    "skills/find-skills": {
+      "name": "find-skills",
+      "description": "Discovers and installs community skills from the public registry. Use when the user mentions a technology, framework, or task that could benefit from specialized skills not yet installed, asks 'how do I do X', 'find a skill for X', or starts work in a new technology area. Proactively suggest when…"
+    },
+    "skills/llm-provider": {
+      "name": "llm-provider",
+      "description": "Adds a new LLM provider implementing LLMProvider interface with call() and stream() methods. Integrates with provider factory in src/llm/index.ts, config detection in src/llm/config.ts, and error handling via tracking and recovery. Use when adding a new model backend, integrating a third-party LLM…"
+    },
+    "skills/save-learning": {
+      "name": "save-learning",
+      "description": "Saves user instructions as persistent learnings for future sessions. Use when the user says 'remember this', 'always do X', 'from now on', 'never do Y', or gives any instruction they want persisted across sessions. Proactively suggest when the user states a preference, convention, or rule they…"
+    },
+    "skills/scoring-checks": {
+      "name": "scoring-checks",
+      "description": "Add a new deterministic scoring check in src/scoring/checks/ that evaluates config quality. Follows the Check[] return pattern, uses point constants from src/scoring/constants.ts, and integrates via filterChecksForTarget() in src/scoring/index.ts. Use when user says 'add scoring check', 'new…"
+    },
+    "skills/setup-caliber": {
+      "name": "setup-caliber",
+      "description": "Sets up Caliber for automatic AI agent context sync. Installs pre-commit hooks so CLAUDE.md, Cursor rules, and Copilot instructions update automatically on every commit. Use when Caliber hooks are not yet installed or when the user asks about keeping agent configs in sync."
+    },
+    "skills/writers-pattern": {
+      "name": "writers-pattern",
+      "description": "Add a new platform writer module in src/writers/ that generates and writes agent config files for a supported platform. Each writer exports a function that accepts a config interface, creates directories (rules/, skills/, mcp configs), writes files with proper formatting and frontmatter, and…"
+    }
+  }
+}

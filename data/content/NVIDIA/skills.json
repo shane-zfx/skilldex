@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/accelerated-computing-cudf": {
+      "name": "accelerated-computing-cudf",
+      "description": "Official NVIDIA-authored guidance for NVIDIA cuDF GPU DataFrames, pandas acceleration, dask-cuDF, ETL, joins, groupby, CSV/Parquet I/O, nullable semantics, and multi-GPU DataFrame workloads."
+    },
+    "skills/accelerated-computing-cugraph": {
+      "name": "accelerated-computing-cugraph",
+      "description": "Accelerate existing graph analytics workflows with NVIDIA cuGraph and pylibcugraph, preserving graph semantics and validating GPU results. Use for PageRank, traversal, community detection, centrality, similarity, and single- or multi-node GPU graph analytics; route GNN training requests to the…"
+    },
+    "skills/aisim-deployment-search": {
+      "name": "aisim-deployment-search",
+      "description": "Ranks serving configs for one model on a GPU type and budget already chosen, simulated on CPU with AISim. Not for sizing (how many GPUs a load needs, or whether a GPU count can carry it); use aisim-gpu-selection-and-sizing. Not for published recipes or running deployments."
+    },
+    "skills/aisim-gpu-selection-and-sizing": {
+      "name": "aisim-gpu-selection-and-sizing",
+      "description": "Sizes how many GPUs of which type serve a model's inference request rate within a latency SLA (AISim on CPU). Not for tuning a GPU budget already chosen (use aisim-deployment-search) and not for training jobs."
+    },
+    "skills/ambient-healthcare-agent-with-nemotron-voice-agent": {
+      "name": "ambient-healthcare-agent-with-nemotron-voice-agent",
+      "description": "Customize NVIDIA Nemotron Voice Agent's Generic Pipecat example for healthcare appointment, five-field patient intake, or custom tool-calling workflows without a separate backend."
+    },
+    "skills/amc-run-rtsp-calibration": {
+      "name": "amc-run-rtsp-calibration",
+      "description": "Calibrate a new dataset from live RTSP camera streams via the AutoMagicCalib REST API. Use when the user provides RTSP URLs or asks to calibrate live cameras; VIOS records clips, AMC ingests them, then runs calibration."
+    },
+    "skills/amc-run-sample-calibration": {
+      "name": "amc-run-sample-calibration",
+      "description": "Run end-to-end calibration on the shipped sample dataset (sdg_08_2_sample_data_010926.zip) against a running AMC microservice. Use when user says 'test sample dataset', 'run sample calibration', 'verify AMC install', or 'launch and test'."
+    },
+    "skills/amc-run-video-calibration": {
+      "name": "amc-run-video-calibration",
+      "description": "Calibrates pre-recorded `cam_*.mp4` datasets through the AutoMagicCalib REST API. Use for user-supplied local MP4s; route live RTSP streams to `amc-run-rtsp-calibration`."
+    },
+    "skills/amc-setup-calibration-stack": {
+      "name": "amc-setup-calibration-stack",
+      "description": "Launch AutoMagicCalib microservice and web UI from NGC release images via Docker Compose. Use when user says 'deploy auto calibration', 'launch auto calibration', 'launch AMC', 'start MS+UI', or 'set up auto-magic-calib'. Requires NGC API key."
+    },
+    "skills/bioir-bench-perf-oss": {
+      "name": "bench-perf-oss",
+      "description": "Compare BioIR vs OSS folding performance: model.forward() latency, GPU use, lDDT and DockQ with matched inputs. Use for benchmark setup, execution or audits; excludes affinity heads and Ray throughput."
+    },
+    "skills/bioir-make-data-pipeline": {
+      "name": "make-data-pipeline",
+      "description": "Port an open-source bioinformatics data pipeline into the BioIR pipeline architecture. Use when the user asks to create, port, convert, or write a new data pipeline from OSS code, or add a new model's data processing to the BioIR system. Level 2 is one full build_workflow run of the sample…"
+    },
+    "skills/bioir-model-onboard": {
+      "name": "model-onboard",
+      "description": "Implement an upstream pretrained model natively in BioIR using its optimized components, with checkpoint conversion and numerical validation. Use when adding a new model or architecture to BioIR; includes data pipeline integration when requested."
+    },
+    "skills/bionemo-boltz2-nim": {
+      "name": "boltz2-nim",
+      "description": "Use Boltz2 NIM for biomolecular structure prediction and binding affinity. Invoke for Boltz2, protein structures, protein-ligand/DNA/RNA complexes, SMILES or CCD ligands, pIC50/IC50 affinity scoring, mmCIF output, hosted NVIDIA API calls, or local Docker deployment."
+    },
+    "skills/bionemo-codonfm-embed": {
+      "name": "codonfm-embed",
+      "description": "Validate coding-sequence CSVs, extract public CodonFM/Encodon embeddings, and choose checkpoints for downstream property modeling."
+    },
+    "skills/bionemo-codonfm-finetune": {
+      "name": "codonfm-finetune",
+      "description": "Fine-tune public CodonFM Encodon checkpoints on labeled coding-sequence or coding-variant data using LoRA, head-only, or full fine-tuning. Use when a user explicitly asks to fine-tune CodonFM or Encodon for regression or classification. Support generic public-v1 Encodon workflows only; reject…"
+    },
+    "skills/bionemo-codonfm-score": {
+      "name": "codonfm-score",
+      "description": "Validate, prepare, or run public CodonFM Encodon masked-codon variant scoring and review compatibility of its scoring workflows. Use only when the user explicitly requests CodonFM or Encodon, or that context is already established in the conversation. Do not select this skill for a generic…"
+    },
+    "skills/bionemo-codonfm-setup": {
+      "name": "codonfm-setup",
+      "description": "Set up the public CodonFM v1 repository and download public Encodon checkpoints. Use for requests to build or launch the CodonFM development container, configure local data/checkpoint mounts, verify GPU access, or download public Encodon 80M, 600M, 1B, or Cdwt-1B weights. Do not use for Decodon,…"
+    },
+    "skills/bionemo-complexa-evaluate-pdbs": {
+      "name": "complexa-evaluate-pdbs",
+      "description": "Agent runbook for evaluating an existing PDB directory through the separately installed first-party Proteina-Complexa CLI. Use to refold or score designs, compute interface pAE, i_pLDDT, scRMSD, motif RMSD, or designability, run complexa analysis, or assess third-party BindCraft, AlphaProteo, or…"
+    },
+    "skills/bionemo-complexa-sweep": {
+      "name": "complexa-sweep",
+      "description": "Agent runbook for Proteina-Complexa parameter sweeps through the separately installed first-party CLI and config generator. Use for cartesian-product hyperparameter scans, sweeper YAML authoring, configuration comparisons, ablations, tuning, success-rate ranking, or Pareto searches over quality and…"
+    },
+    "skills/bionemo-complexa-target": {
+      "name": "complexa-target",
+      "description": "Add, edit, inspect, or validate Proteina-Complexa target definitions for protein binders, ligand binders, and AME motif scaffolding. Use for target registries, chain/residue selectors, hotspots, ligand fields, and incomplete motif inputs. Covers direct YAML edits and complexa target/validate target…"
+    },
+    "skills/bionemo-cuequivariance": {
+      "name": "cuequivariance",
+      "description": "Use when defining cuEquivariance groups and irreps, building equivariant tensor products, or validating segmented polynomials with NumPy."
+    },
+    "skills/bionemo-cuequivariance-jax": {
+      "name": "cuequivariance-jax",
+      "description": "Use when writing or debugging cuEquivariance JAX polynomials, irrep dictionaries, Flax NNX layers, or CPU/CUDA execution and layouts."
+    },
+    "skills/bionemo-cuequivariance-torch": {
+      "name": "cuequivariance-torch",
+      "description": "Use when building or debugging cuEquivariance PyTorch tensor products or equivariant GNNs, especially CPU references, layouts, indexing, and gradients."
+    },
+    "skills/bionemo-cupotential-benchmark": {
+      "name": "cupotential-benchmark",
+      "description": "Benchmark cuPotential against stock OpenMM on a user's molecular system while checking accuracy and matching simulation settings. Use for speedup measurements, startup overhead, performance regressions, or diagnosing unexpectedly slow cuPotential simulations."
+    },
+    "skills/bionemo-cupotential-custom-potentials": {
+      "name": "cupotential-custom-potentials",
+      "description": "Build and validate cuPotential custom pair potentials through its OpenMM expression API, including WCA, LJ fusion, soft-core interactions and live globals. Review path-specific support for alchemical estimators and analytic energy-parameter derivatives."
+    },
+    "skills/bionemo-cupotential-install": {
+      "name": "cupotential-install",
+      "description": "Install cuPotential's OpenMM plugin in a selected Python environment, verify CUDA execution, and diagnose driver, package, or shared-library loading problems. Use for installation, upgrade planning, missing nv_openmm_plugin, or a plugin that imports but cannot run."
+    },
+    "skills/bionemo-cupotential-openmm": {
+      "name": "cupotential-openmm",
+      "description": "Adapt an OpenMM simulation to cuPotential, run NVT or NPT, and save or resume checkpoints while preserving the supplied force field and simulation settings. Use for nv_openmm_plugin force replacement, simulation setup, parameter changes, and restart problems."
+    },
+    "skills/bionemo-cupotential-validate": {
+      "name": "cupotential-validate",
+      "description": "Investigate cuPotential energy or force differences, validate a converted simulation, and assess numerical or physical simulation failures. Use for comparison with OpenMM, custom-force finite differences, cutoff artifacts, energy drift, or questionable simulation results."
+    },
+    "skills/bionemo-diffdock-nim": {
+      "name": "diffdock-nim",
+      "description": "Run DiffDock molecular docking via NVIDIA NIM to predict small-molecule binding poses against protein targets. Use for DiffDock, molecular docking, ligand docking, blind docking, SMILES or SDF ligands, ranked poses, confidence scores, hosted NVIDIA API, or local Docker deployment."
+    },
+    "skills/bionemo-drug-discovery-pipeline": {
+      "name": "drug-discovery-pipeline",
+      "description": "NOTE: molecule and target inputs and your NGC_API_KEY are transmitted to external NVIDIA-hosted API endpoints on every call. Use local NIM containers for confidential or proprietary data. Run a complete computational drug discovery pipeline using NVIDIA BioNeMo NIMs: generate drug-like molecules…"
+    },
+    "skills/bionemo-evo2-nim": {
+      "name": "evo2-nim",
+      "description": "Generate and analyze DNA sequences using NVIDIA's Evo 2 BioNeMo NIM microservice. Use for Evo2/Evo 2, DNA generation, genomic sequence generation, hosted generation, local Docker deployment, local forward passes, layer outputs, logits, sampled probabilities, and BioNeMo NIM workflows."
+    },
+    "skills/bionemo-genmol-nim": {
+      "name": "genmol-nim",
+      "description": "Generate novel drug-like molecules using the GenMol NIM microservice. Use for de novo generation, scaffold decoration, motif extension, lead optimization, SAFE notation, QED or LogP ranking, hosted NVIDIA API calls, or local Docker deployment. GenMol takes SAFE notation in the smiles field, not…"
+    },
+    "skills/bionemo-genomics-workflow-acceleration": {
+      "name": "genomics-workflow-acceleration",
+      "description": "Use when accelerating existing genomics workflows with NVIDIA Parabricks, improving runtime or price/performance, converting pipeline steps to GPUs, or comparing CPU and GPU workflow outputs. Adds optional GPU steps in-place with runtime toggles (default off). Do NOT use for individual pbrun…"
+    },
+    "skills/bionemo-kermt-add-cmim-pretrain": {
+      "name": "kermt-add-cmim-pretrain",
+      "description": "Convert a grover_base checkpoint (encoder-only or encoder + vocab heads) into a hybrid checkpoint by adding a randomly-initialized cMIM decoder + latent_dist, then continue pretraining on the user's corpus as hybrid (vocab + contrast). Effectively kermt-continue-pretrain with a one-time…"
+    },
+    "skills/bionemo-kermt-continue-pretrain": {
+      "name": "kermt-continue-pretrain",
+      "description": "Continue KERMT pretraining on a custom SMILES corpus with a grover_base, cmim, or hybrid checkpoint. Use a local checkpoint or optionally download a pinned Hugging Face model bundle using HF_TOKEN if configured. Run containerized training and write model bundles, prepared data, logs, and…"
+    },
+    "skills/bionemo-kermt-embed": {
+      "name": "kermt-embed",
+      "description": "Extract per-molecule embeddings from any encoder-bearing KERMT checkpoint. Use a local checkpoint or optionally download a pinned Hugging Face model bundle using HF_TOKEN if configured. Run containerized embedding extraction and write model bundles, per-readout .npy embeddings, canonical SMILES,…"
+    },
+    "skills/bionemo-kermt-finetune": {
+      "name": "kermt-finetune",
+      "description": "Finetune a pretrained KERMT encoder on a labeled CSV. Validate the checkpoint and data, prepare features, and run containerized training. Use a local checkpoint or optionally download a pinned Hugging Face model bundle using HF_TOKEN if configured. Write model bundles, prepared data, logs, and…"
+    },
+    "skills/bionemo-kermt-infer": {
+      "name": "kermt-infer",
+      "description": "Run predictions with a finetuned KERMT checkpoint on a SMILES-only CSV. The skill validates that the input ckpt has task FFN heads (refuses pretrain ckpts with a redirect to kermt-finetune), validates the CSV, prepares the data (clean + rdkit_2d features), then launches main.py predict inside the…"
+    },
+    "skills/bionemo-kermt-monitor": {
+      "name": "kermt-monitor",
+      "description": "Check progress for a detached KERMT run (pretrain, finetune, or any kermt_run_detached invocation). Reads run.json, queries docker for container state, tails the pretrain/finetune log, and parses progress lines (epoch, step, val loss)."
+    },
+    "skills/bionemo-kermt-pretrain-scratch": {
+      "name": "kermt-pretrain-scratch",
+      "description": "Pretrain a fresh KERMT model from scratch on a user-provided corpus. Builds a new vocabulary from the corpus, instantiates the model architecture from defaults, and launches pretrain_ddp.py inside the kermt container (detached for long runs). Unlike kermt-continue-pretrain, no starting checkpoint…"
+    },
+    "skills/bionemo-kermt-setup": {
+      "name": "kermt-setup",
+      "description": "Bootstrap the KERMT agent environment — verify host docker + nvidia-container-toolkit, build the kermt:latest image from the repo's Dockerfile if it doesn't yet exist, and run a GPU smoke test inside the container. Every other kermt-* skill depends on this; invoke it first."
+    },
+    "skills/bionemo-molmim-nim": {
+      "name": "molmim-nim",
+      "description": "Use this skill for MolMIM, NVIDIA's BioNeMo NIM microservice for small-molecule latent-space generation and optimization. Invoke for MolMIM, molecular embeddings, hidden states, latent decoding, sampling around a seed SMILES, CMA-ES guided molecule generation, QED or plogP optimization, hosted…"
+    },
+    "skills/bionemo-msa-search-nim": {
+      "name": "msa-search-nim",
+      "description": "Generate multiple sequence alignments (MSAs) for protein sequences using the ColabFold MSA-Search NIM. Use for homolog search, UniRef30/ColabFold env searches, A3M or FASTA alignments, paired MSA search for complexes, PDB70 structural templates, hosted NVIDIA API calls, or local Docker deployment.…"
+    },
+    "skills/bionemo-msa-structure-prediction-pipeline": {
+      "name": "msa-structure-prediction-pipeline",
+      "description": "NOTE: your protein sequence and the retrieved MSA alignment are transmitted to external NVIDIA-hosted APIs (health.api.nvidia.com) on every call. Use local NIM containers for confidential or proprietary sequences. Run a complete protein structure prediction pipeline using NVIDIA BioNeMo NIMs:…"
+    },
+    "skills/bionemo-nvmolkit-usage": {
+      "name": "nvmolkit-usage",
+      "description": "Use when writing or debugging nvMolKit Python code for GPU-accelerated RDKit fingerprints, similarity, conformers, clustering, and molecular searches."
+    },
+    "skills/bionemo-openfold2-nim": {
+      "name": "openfold2-nim",
+      "description": "Use this skill for OpenFold2, NVIDIA's BioNeMo NIM microservice for monomer protein structure prediction. Invoke whenever the user mentions OpenFold2, AlphaFold2-like monomer folding, protein sequence-to-structure prediction, A3M MSAs, mmCIF templates, hosted NVIDIA API calls, or local Docker…"
+    },
+    "skills/bionemo-openfold3-nim": {
+      "name": "openfold3-nim",
+      "description": "Use this skill for OpenFold3, NVIDIA's BioNeMo NIM microservice for biomolecular structure prediction. Invoke whenever the user mentions OpenFold3 or needs protein, protein-ligand, protein-DNA/RNA, or multi-chain complex prediction with the hosted NVIDIA API or local Docker NIM. Covers endpoint…"
+    },
+    "skills/bionemo-parabricks": {
+      "name": "parabricks",
+      "description": "Plan NVIDIA Parabricks pbrun commands, translate CPU options and check runtime readiness. Use for individual tools, including planning-only questions."
+    },
+    "skills/bionemo-proteinmpnn-nim": {
+      "name": "proteinmpnn-nim",
+      "description": "Run ProteinMPNN inverse folding via NVIDIA NIM to design protein sequences for a target backbone. Sends user-provided PDB files and design parameters to NVIDIA's hosted API, authenticated with an environment API key, or to a user-selected local NIM. Use for sequence design, backbone redesign, fixed…"
+    },
+    "skills/bionemo-rfd4-proteina-nim": {
+      "name": "rfd4-proteina-nim",
+      "description": "Run RFD4-Proteina NIM for joint protein structure and sequence design, conditioned generation, and reward-guided search using the NVIDIA hosted API or a self-hosted NIM. Not for the older RFdiffusion contigs API."
+    },
+    "skills/bionemo-rfdiffusion-nim": {
+      "name": "rfdiffusion-nim",
+      "description": "Run RFDiffusion protein backbone design via NVIDIA NIM. Use for de novo protein backbones, motif scaffolding, binder design, hotspot residues, contigs syntax, diffusion steps, hosted NVIDIA API calls, local Docker deployment, and PDB backbone outputs for ProteinMPNN sequence design."
+    },
+    "skills/cccl": {
+      "name": "cccl",
+      "description": "Use for CUDA C++ work. Use when asked to \"write a kernel that ...\". Use before hand-writing a CUDA kernel for something CCCL provides or can be composed of: sum/min/max/argmax reductions, prefix sums, sorting, top-k, histograms, stream compaction, per-segment or per-key reductions, search, merge,…"
+    },
+    "skills/cdf-anomalygen": {
+      "name": "cdf-anomalygen",
+      "description": "Use when running the CDF AnomalyGen pipeline over a defect dataset — mask placement, fine-tuning, synthetic defect-image generation (SDG), evaluation, quality refinement, and pseudo-labeling — even when the user names only one stage."
+    },
+    "skills/cdf-augmentation": {
+      "name": "cdf-augmentation",
+      "description": "Use when authoring or validating Cosmos Data Factory (CDF) augmentation YAML configs, or running remote Cosmos Transfer (including Cosmos3 WSM controls), Cosmos Predict, image-edit, or image-to-video inference."
+    },
+    "skills/cdf-auto-labeling": {
+      "name": "cdf-auto-labeling",
+      "description": "Use when a user needs to get started with CDF Auto-Labeling, plan a scenario, run or debug a shipped cookbook, author prompts or cookbooks, migrate a pipeline, configure a stage, or pull the prebuilt stage containers from NGC (nvcr.io). Confirm critical inputs (data path, output path, endpoints)…"
+    },
+    "skills/cdf-autonomous-vehicle-dataset-generation": {
+      "name": "cdf-autonomous-vehicle-dataset-generation",
+      "description": "Prepare payloads, run and monitor the Autonomous Vehicle Dataset Generation Airflow workflow, and inspect results for driving-clip retrieval and Cosmos3-Nano variants. Existing clips with no retrieval use cdf-video-data-augmentation; seed-image event or anomaly generation uses…"
+    },
+    "skills/cdf-curation-and-retrieval": {
+      "name": "cdf-curation-and-retrieval",
+      "description": "NVIDIA CDF curation and retrieval. Cosmos Curator video and image pipelines (split, dedup, shard, annotate) with filtering, captioning, and embedding. Cosmos Dataset Search ingest, search, and capability qualification. TAO data mining embeddings and neighbor matching. Ships domain event catalogs,…"
+    },
+    "skills/cdf-defect-image-generation": {
+      "name": "cdf-defect-image-generation",
+      "description": "Generate synthetic PCB inspection images on Kubernetes with the SMT Defect Image Generation (DIG) DAG in CDF Orchestration. The DAG renders components in simulation, turns the renders into realistic golden images (sim2real), and uses AnomalyGen to add texture defects such as solder bridges, excess…"
+    },
+    "skills/cdf-event-video-generation": {
+      "name": "cdf-event-video-generation",
+      "description": "Run the CDF Orchestration Event Video Generation DAG on Kubernetes or OSMO - image-to-video anomaly generation, auto-labeling, and anomaly dataset generation. Select for requests about event video generation, anomaly video generation, image-to-video synthesis, Cosmos3 image2video, anomaly dataset…"
+    },
+    "skills/cdf-image-attribute-augmentation": {
+      "name": "cdf-image-attribute-augmentation",
+      "description": "Run the CDF Orchestration Image Attribute Augmentation DAG on Kubernetes - person-crop clothing augmentation, attribute search, and augmented dataset generation. Select for requests about image attribute augmentation, person attribute search, person re-identification data, clothing augmentation,…"
+    }
+  }
+}

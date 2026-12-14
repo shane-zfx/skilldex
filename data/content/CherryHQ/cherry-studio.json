@@ -1,0 +1,172 @@
+{
+  "skills": {
+    ".agents/skills/agent-notes": {
+      "name": "agent-notes",
+      "description": "Use when deciding whether a Cherry Studio change needs an Agent Note, authoring or reviewing a Spec, recording a durable bug-fix decision, moving a note between proposed/implemented/rejected, or checking supersession and stacked Spec approval."
+    },
+    ".agents/skills/cherry-electron-dev": {
+      "name": "cherry-electron-dev",
+      "description": "Develop, fix, profile, and test PRs in a tracked Cherry Studio Electron instance. Use for implementation, UI and interaction work, runtime debugging, DevTools inspection, performance analysis, and interactive PR verification with a test report. Reuse a verified workspace instance and manage its…"
+    },
+    ".agents/skills/cherry-regression-test": {
+      "name": "cherry-regression-test",
+      "description": "Run Cherry Studio critical-path system regression tasks through the repository-owned Playwright E2E workflow. Use for full regression, release acceptance, development-branch system validation, or a named cherry-regression-test task on GitHub-hosted macOS and Windows runners."
+    },
+    ".agents/skills/cherry-settings-ui": {
+      "name": "cherry-settings-ui",
+      "description": "Standardize layout, alignment, dividers, spacing, and control sizes on Cherry Studio settings pages and settings lists. Resource detail pages follow their own UI guidelines."
+    },
+    ".agents/skills/create-skill": {
+      "name": "create-skill",
+      "description": "Create a new skill in the current repository. Use when the user wants to create/add a new skill, or mentions creating a skill from scratch. This skill follows the workflow defined in .agents/skills/README.md and helps scaffold, validate, and sync new skills."
+    },
+    ".agents/skills/docs-governance": {
+      "name": "docs-governance",
+      "description": "Use when writing, restructuring, auditing, or reviewing Cherry Studio repository documentation, READMEs, JSDoc, comments, Agent instructions, or paired English/Chinese docs, including source-linked documentation impact checks."
+    },
+    ".agents/skills/find-simplifications": {
+      "name": "find-simplifications",
+      "description": "Use when asked to find or plan Cherry Studio cleanup, simplification, refactoring, dead-code removal, duplicated state removal, unnecessary APIs, speculative generality, or library replacements, especially when the result should become evidence-backed proposed Agent Notes."
+    },
+    ".agents/skills/gh-attach": {
+      "name": "gh-attach",
+      "description": "Attach local images or videos (screenshots, recordings) to GitHub issues, pull requests, and comments with `gh --attach`. Use before any `gh issue` or `gh pr` create, edit, or comment that carries a screenshot or recording."
+    },
+    ".agents/skills/gh-create-issue": {
+      "name": "gh-create-issue",
+      "description": "Use when user wants to create a GitHub issue for the current repository. Must read and follow the repository's issue template format."
+    },
+    ".agents/skills/gh-create-pr": {
+      "name": "gh-create-pr",
+      "description": "Create or update GitHub pull requests using the repository-required workflow and template compliance. Use when asked to create/open/update a PR so the assistant reads `.github/pull_request_template.md`, fills every template section, preserves markdown structure exactly, and marks missing data as…"
+    },
+    ".agents/skills/gh-pr-review": {
+      "name": "gh-pr-review",
+      "description": "Automated Cherry Studio review for local branches, PRs, commits, files, architecture docs, and repository skills. Use for code or documentation reviews that need project-specific naming, main/renderer/shared placement and dependency rules, IpcApi and DataApi boundaries, lifecycle/service ownership,…"
+    },
+    ".agents/skills/gh-stack": {
+      "name": "gh-stack",
+      "description": "Manage Cherry Studio stacked branches and pull requests with the GitHub gh-stack extension. Use for planning, creating, inspecting, rebasing, syncing, linking, or recovering a stack of dependent PRs."
+    },
+    ".agents/skills/prepare-release": {
+      "name": "prepare-release",
+      "description": "Prepare a new release by collecting commits, generating bilingual release notes, updating version files, and creating a release branch. Use when asked to prepare/create a release, bump version, or run `/prepare-release`."
+    },
+    ".agents/skills/product-guide": {
+      "name": "product-guide",
+      "description": "Design, build, or review a one-time in-app guide in Cherry Studio — a spotlight coachmark on a moved entry point, a changed default, or a capability users would not find, or a dialog that introduces newly unlocked content. Use when a change moves UI, changes a default users rely on, or ships…"
+    },
+    ".agents/skills/translate-docs": {
+      "name": "translate-docs",
+      "description": "Use when explicitly asked to translate, backfill, reconcile, rename, or delete paired Cherry Studio repository documentation in English and Simplified Chinese, including Phase 3 domain-by-domain translation work."
+    },
+    ".agents/skills/vercel-react-best-practices": {
+      "name": "vercel-react-best-practices",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle…"
+    },
+    ".agents/skills/verification": {
+      "name": "verification",
+      "description": "Verify a Cherry Studio change from a reproducible scenario through evidence a reviewer can rerun. Use when reproducing a bug, validating an implementation or PR claim, checking an affected contract, capturing a screenshot or recording, diagnosing a performance symptom, or measuring a performance…"
+    },
+    "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-assistant-guide": {
+      "name": "cherry-assistant-guide",
+      "description": "从当前安装包查询 Cherry Studio 产品信息并排查运行问题。当用户询问功能、路由、快捷键、Provider、语言、Agent、频道、定时任务、Code CLI、当前版本，或报告运行错误、连接失败、配置异常并需要诊断时触发。"
+    },
+    "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-skill-marketplace": {
+      "name": "cherry-skill-marketplace",
+      "description": "用户要求搜索、安装、查看或卸载 Skill，或内置能力不足时使用：先 search_skills，再 install_skill；无结果用 skill-creator 创建。"
+    },
+    "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-studio-feedback": {
+      "name": "cherry-studio-feedback",
+      "description": "Use when Cherry Studio 用户希望报告、提交或整理 BUG、UI/UX 问题或功能建议，但未明确要求创建 GitHub Issue。"
+    },
+    "resources/builtin-agents/cherry-assistant/.claude/skills/claude-automation-recommender": {
+      "name": "claude-automation-recommender",
+      "description": "Recommend Claude Code automations (hooks, subagents, skills, plugins, MCP) and review an existing setup."
+    },
+    "resources/builtin-agents/cherry-assistant/.claude/skills/faq-collector": {
+      "name": "faq-collector",
+      "description": "将成功解决的用户问题收录到 FAQ 知识库。问题解决后自动判断是否收录。也可以在用户说\"收录到 FAQ\"、\"记录这个问题\"、\"add to FAQ\"时手动触发。"
+    },
+    "resources/builtin-agents/cherry-assistant/.claude/skills/issue-reporter": {
+      "name": "issue-reporter",
+      "description": "仅在用户点名 GitHub Issue、Bug Report 或 Feature Request 时使用；未点名 GitHub 的反馈改用 cherry-studio-feedback。"
+    },
+    "resources/builtin-agents/cherry-assistant/.claude/skills/skills-manager": {
+      "name": "skills-manager",
+      "description": "搜索、安装或创建 Agent Skill；用户说“find a skill”“搜索技能”“帮我做个 skill”或想扩展能力时使用。"
+    },
+    "resources/code-cli-skills/code-mate-antigravity": {
+      "name": "code-mate-antigravity",
+      "description": "Run Antigravity CLI non-interactively for coding tasks. Use when the user asks to delegate work to Antigravity."
+    },
+    "resources/code-cli-skills/code-mate-deepseek-harness": {
+      "name": "code-mate-deepseek-harness",
+      "description": "Run DeepSeek Harness non-interactively for coding tasks. Use when the user asks to delegate work to it."
+    },
+    "resources/code-cli-skills/code-mate-github-copilot": {
+      "name": "code-mate-github-copilot",
+      "description": "Run GitHub Copilot CLI non-interactively for coding tasks. Use when the user asks to delegate work to Copilot."
+    },
+    "resources/code-cli-skills/code-mate-hermes": {
+      "name": "code-mate-hermes",
+      "description": "Run Hermes Agent non-interactively for local coding tasks. Use when the user asks to delegate work to Hermes."
+    },
+    "resources/code-cli-skills/code-mate-kimi-code": {
+      "name": "code-mate-kimi-code",
+      "description": "Run Kimi Code non-interactively for coding tasks. Use when the user asks to delegate work to Kimi Code."
+    },
+    "resources/code-cli-skills/code-mate-minimax-code": {
+      "name": "code-mate-minimax-code",
+      "description": "Run MiniMax Code non-interactively for coding tasks. Use when the user asks to delegate work to MiniMax Code."
+    },
+    "resources/code-cli-skills/code-mate-omp": {
+      "name": "code-mate-omp",
+      "description": "Run OMP non-interactively for repository tasks. Use when the user asks to delegate analysis or implementation to OMP."
+    },
+    "resources/code-cli-skills/code-mate-openclaw": {
+      "name": "code-mate-openclaw",
+      "description": "Run the local OpenClaw agent non-interactively. Use when the user asks to delegate a bounded task to OpenClaw."
+    },
+    "resources/code-cli-skills/code-mate-pi": {
+      "name": "code-mate-pi",
+      "description": "Run Pi non-interactively for repository tasks. Use when the user asks to delegate analysis or implementation to Pi."
+    },
+    "resources/code-cli-skills/code-mate-qoder": {
+      "name": "code-mate-qoder",
+      "description": "Run the Qoder CLI non-interactively with structured output. Use when the user asks to delegate a coding task to Qoder."
+    },
+    "resources/code-cli-skills/code-mate-qwen-code": {
+      "name": "code-mate-qwen-code",
+      "description": "Run Qwen Code non-interactively for coding tasks. Use when the user asks to delegate work to Qwen Code."
+    },
+    "resources/skills/cherry-browser": {
+      "name": "cherry-browser",
+      "description": "Control the user''s visible Agent browser: navigate, click, type, screenshot, debug. Needs the Browser setting."
+    },
+    "resources/skills/cherry-computer": {
+      "name": "cherry-computer",
+      "description": "Drive native apps via Computer Use: open, inspect, type, click, screenshot. Needs OS permissions; respect user stop."
+    },
+    "resources/skills/cherry-tool-guide": {
+      "name": "cherry-tool-guide",
+      "description": "Cherry tool routing: bun, uv, rg, knowledge, memory, schedules, skills, MCP, web. Read before shell workarounds."
+    },
+    "resources/skills/find-skills": {
+      "name": "find-skills",
+      "description": "Find and install agent skills when the user asks for a capability that may already exist as a skill."
+    },
+    "resources/skills/office-transform": {
+      "name": "office-transform",
+      "description": "Extract or edit a selection from xlsx, docx, pdf, or pptx into a new file; the source is never modified."
+    },
+    "resources/skills/skill-creator": {
+      "name": "skill-creator",
+      "description": "Create, edit, evaluate, and optimize skills, including benchmarking and description tuning for better triggering."
+    },
+    "tests/e2e/regression/fixtures/skill-sample": {
+      "name": "skill-sample",
+      "description": "A QA sample skill. Use when the user asks to use skill-sample."
+    }
+  }
+}

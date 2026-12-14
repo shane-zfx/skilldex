@@ -1,0 +1,36 @@
+{
+  "skills": {
+    "apps/daemon/runtime/opencreator-runtime": {
+      "name": "opencreator-runtime",
+      "description": "OpenCreator 内部 Creator Agent 的稳定运行规则，仅由应用自动安装和激活。"
+    },
+    "skills/krillinai-cli": {
+      "name": "krillinai-cli",
+      "description": "Use when an agent needs to build or operate the embedded KrillinAI CLI, choose a supported command, or interpret its JSON, manifest, subtitle, dubbing, render, cover, speech, and voice outputs."
+    },
+    "skills/krillinai-cover": {
+      "name": "krillinai-cover",
+      "description": "Use when generating a cover image with the KrillinAI CLI from a complete image prompt, including validating image-provider configuration and inspecting the generated image and saved prompt."
+    },
+    "skills/krillinai-pipeline": {
+      "name": "krillinai-pipeline",
+      "description": "Use when validating or documenting a multi-stage KrillinAI CLI output plan; the current pipeline command supports dry-run planning only, not end-to-end execution."
+    },
+    "skills/krillinai-render-horizontal": {
+      "name": "krillinai-render-horizontal",
+      "description": "Use when rendering landscape videos with KrillinAI CLI, including original video plus bilingual subtitles or dubbed video plus target-language subtitles."
+    },
+    "skills/krillinai-render-vertical": {
+      "name": "krillinai-render-vertical",
+      "description": "Use when rendering portrait videos with KrillinAI CLI, including converting source video to vertical format, adding short bilingual subtitles, rendering dubbed vertical videos, and checking vertical subtitle readability."
+    },
+    "skills/krillinai-subtitle": {
+      "name": "krillinai-subtitle",
+      "description": "Use when generating subtitles with KrillinAI CLI from a YouTube link, Bilibili/local video, or existing media, including platform caption download, Whisper fallback, translation, bilingual SRT, and short vertical subtitle output."
+    },
+    "skills/krillinai-tts": {
+      "name": "krillinai-tts",
+      "description": "Use when generating target-language dubbing with KrillinAI CLI from SRT subtitles, including TTS audio creation and optional dubbed video generation."
+    }
+  }
+}

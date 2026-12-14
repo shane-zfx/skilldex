@@ -1,0 +1,52 @@
+{
+  "skills": {
+    ".claude/skills/jira-driven-planning": {
+      "name": "jira-driven-planning",
+      "description": "Jiraチケットの要件とConfluenceの関連ドキュメントを基に、Frontend/Backend/Infrastructureに分割した実装計画を策定するプランニングスキル。Jiraチケット情報とConfluence検索結果が前段で取得済みであることを前提とし、構造化された実装計画を出力する。「プランニング」「実装計画策定」「タスク分割」などの文脈で使用。"
+    },
+    ".claude/skills/next-idea": {
+      "name": "next-idea",
+      "description": "Run one unattended IDEATION iteration of the autonomous value-creation loop — invent improvements a user of cc-wf-studio would notice, judge them against the value bar, and file the winners as locked `idea` issues. Never implements anything; the next-task skill builds from the queue this skill…"
+    },
+    ".claude/skills/next-qa": {
+      "name": "next-qa",
+      "description": "Run one unattended iteration of the QUALITY-ASSURANCE loop — steward any in-flight QA PR, then build ONE queued `qa` issue (test infrastructure, unit tests, regression tests for known bugs) on a branch off auto-qa and open a PR that squash-merges on green CI. Adds tests and tooling only; never…"
+    },
+    ".claude/skills/next-qa-idea": {
+      "name": "next-qa-idea",
+      "description": "Run one unattended IDEATION iteration of the quality-assurance loop — find the highest-value untested behavior in the codebase, judge it against the QA value bar, and file ONE locked `qa` issue specifying the test to write. Never writes code or tests; the next-qa skill builds from the queue this…"
+    },
+    ".claude/skills/next-task": {
+      "name": "next-task",
+      "description": "Run one unattended IMPLEMENTATION iteration of the autonomous value-creation loop — steward any in-flight PR, fix interrupts (red CI / security / human bugs), or else build ONE queued `idea` issue on a branch off auto-dev and open a PR that squash-merges on green CI. Ideation lives in the next-idea…"
+    },
+    ".claude/skills/pr-review-analysis": {
+      "name": "pr-review-analysis",
+      "description": "Analyze PR review comments from a GitHub PR URL. Fetch review comments, verify each finding against the actual codebase, assess validity (correct/incorrect/partial), present a structured summary with recommended actions, and optionally reply to each comment on GitHub. Use when given a PR review URL…"
+    },
+    ".claude/skills/pr-to-main": {
+      "name": "pr-to-main",
+      "description": "Create a PR to the main branch for feature/fix changes in this pnpm + Changesets monorepo. Use when the user says \"PRを作成\", \"mainにPR\", or wants to submit changes for review. Always run this in the monorepo-aware way — identify the affected package(s) and make sure a changeset exists, because the…"
+    },
+    ".claude/skills/pr-to-main-cleanup": {
+      "name": "pr-to-main-cleanup",
+      "description": "Clean up merged feature branches after PR to main is merged. Use when the user says \"ブランチ削除\", \"cleanup\", \"マージ後の片付け\", or wants to delete a merged branch."
+    },
+    ".claude/skills/workflow-schema-tuning": {
+      "name": "workflow-schema-tuning",
+      "description": "Use when modifying `resources/workflow-schema.json` in cc-wf-studio to influence how AI agents generate workflows via the cc-workflow-ai-editor skill. Triggers include \"AIが特定のノードタイプを選んでくれない\", \"ワークフロー生成のバイアスを調整したい\", \"スキーマの description を変えたい\", \"新しいノードタイプを追加したい\", \"嘘の制約がスキーマに混じっていないか確認したい\". Covers what…"
+    },
+    ".github/skills/cc-workflow-ai-editor": {
+      "name": "cc-workflow-ai-editor",
+      "description": "AI workflow editor for CC Workflow Studio. Create and edit visual AI agent workflows through interactive conversation using MCP tools (get_workflow_schema, get_current_workflow, apply_workflow, update_nodes). Use when the user wants to create a new workflow, modify an existing workflow, or edit the…"
+    },
+    ".roo/skills/cc-workflow-ai-editor": {
+      "name": "cc-workflow-ai-editor",
+      "description": "AI workflow editor for CC Workflow Studio. Create and edit visual AI agent workflows through interactive conversation using MCP tools (get_workflow_schema, get_current_workflow, apply_workflow, update_nodes). Use when the user wants to create a new workflow, modify an existing workflow, or edit the…"
+    },
+    "packages/cli/skills/ccwf-cli": {
+      "name": "ccwf-cli",
+      "description": "Use the `ccwf` CLI (from @cc-wf-studio/cli) to render, validate, preview, export, or run cc-wf-studio workflow JSON files from the terminal. Apply whenever the user mentions viewing, visualizing, checking, executing, or converting a workflow under `.vscode/workflows/` (or any `*workflow*.json`),…"
+    }
+  }
+}

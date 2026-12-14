@@ -1,0 +1,44 @@
+{
+  "skills": {
+    ".claude/skills/run-claude-osint": {
+      "name": "run-claude-osint",
+      "description": "Build, validate, and run the claude-osint skills repo — check SKILL.md frontmatter, run the secret_scan.py and h1_reference.py helpers, run sync-skill-content.sh, run the smoke test. Use when asked to run, build, test, validate, or smoke-test claude-osint or its OSINT skills/scripts."
+    },
+    "skills/cloud-saas-exposure": {
+      "name": "cloud-saas-exposure",
+      "description": "Organization-grade cloud and supply-chain attack-surface discovery: S3/GCS/Azure Blob bucket discovery via observed-name mining (CNAME/cert-SAN/Wayback) and bounded two-class permutation (6 prefixes x 15 suffixes on trusted tokens, bounded target-bound expansion on subdomain stems), existence…"
+    },
+    "skills/continuous-exposure-monitoring": {
+      "name": "continuous-exposure-monitoring",
+      "description": "Turns one-shot external recon into a continuous monitoring program. Covers the scheduled re-scan-and-diff loop (baseline snapshot -> interval sleep -> re-scan -> asset/finding delta -> threshold-gated webhook alert), the scan-to-scan diff engine (new/removed/changed assets by a tracked-attribute…"
+    },
+    "skills/email-domain-security": {
+      "name": "email-domain-security",
+      "description": "Rigorous, defensible email-spoofability verdict and SPF supply-chain risk analysis computed from published DNS alone. Deepens the record-level SPF/DMARC/DKIM/BIMI/MTA-STS/DNSSEC fetch recipes in the offensive-osint arsenal (§16.14) with the reasoning that section doesn't do: a priority-ordered…"
+    },
+    "skills/exposure-risk-quantification": {
+      "name": "exposure-risk-quantification",
+      "description": "FAIR-aligned exposure quantification: turns a pile of recon findings into a defensible 0-100 + A-F org risk score (Likelihood x Impact, three ownership-aware factors: exposure/threat/impact), an ownership + proof demotion cap so unproven or weakly-owned findings can't inflate the number, a…"
+    },
+    "skills/identity-provider-recon": {
+      "name": "identity-provider-recon",
+      "description": "Organization-grade identity-fabric mapping: tenant/federation fingerprinting and the pre-auth user-ENUMERATION oracle methodology — enumeration and fingerprint only, never credential submission. Covers domain-to-tenant resolution (Microsoft getuserrealm.srf Managed/Federated namespace check, Entra…"
+    },
+    "skills/offensive-osint": {
+      "name": "offensive-osint",
+      "description": "Operational arsenal for external red-team and bug-bounty reconnaissance. Concrete wordlists (28 Swagger paths, 13 GraphQL paths, 35 high-risk ports, 6 missing-header findings, 15 always-on HTTP checks, 5 SAML paths, cloud bucket permutations, JS guess-paths, vendor product fingerprints for…"
+    },
+    "skills/org-attack-surface": {
+      "name": "org-attack-surface",
+      "description": "Org-grade attack-surface mapping: given a company's legal identity, discover its ENTIRE owned internet footprint — corporate family -> owned domains -> owned netblocks/ASN -> live assets — with attribution discipline, not just DNS breadth. The org-first attribution pyramid (legal entity ->…"
+    },
+    "skills/osint-autopilot": {
+      "name": "osint-autopilot",
+      "description": "End-to-end external OSINT engagement autopilot. Run the FULL osint-methodology pipeline to completion in ONE go for an authorized domain — engagement folder, Stages 1-5 (seed, expansion, enrichment, exposure, convergence), multi-agent per-host content+JS fan-out, headline verification,…"
+    },
+    "skills/osint-methodology": {
+      "name": "osint-methodology",
+      "description": "Comprehensive OSINT methodology for external red-team operations and authorized attack-surface assessments. Covers the 6-stage recon pipeline (seed → asset expansion → enrichment → exposure analysis → convergence → operator-armed active validation) with connector-resilience and stage-vs-gating…"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "skills": {
+    "skills/planning-with-files": {
+      "name": "planning-with-files",
+      "description": "Transforms workflow to use Manus-style persistent markdown files for planning, progress tracking, and knowledge storage. Use when starting complex tasks, multi-step projects, research tasks, or when the user mentions planning, organizing work, tracking progress, or wants structured output."
+    },
+    "skills/react-useeffect": {
+      "name": "react-useeffect",
+      "description": "React useEffect best practices from official docs. Use when writing/reviewing useEffect, useState for derived values, data fetching, or state synchronization. Teaches when NOT to use Effect and better alternatives."
+    },
+    "skills/rigorous-coding": {
+      "name": "rigorous-coding",
+      "description": "Apply rigorous coding standards. Use when writing, implementing, or reviewing code."
+    },
+    "skills/vercel-react-best-practices": {
+      "name": "vercel-react-best-practices",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle…"
+    },
+    "skills/web-design-guidelines": {
+      "name": "web-design-guidelines",
+      "description": "Review UI code for Web Interface Guidelines compliance. Use when asked to \"review my UI\", \"check accessibility\", \"audit design\", \"review UX\", or \"check my site against best practices\"."
+    }
+  }
+}

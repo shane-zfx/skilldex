@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/better-codex": {
+      "name": "better-codex",
+      "description": "Behavioral guardrails for Codex coding work based on common user complaints. Use when Codex is asked to implement, modify, debug, review, test, or operate on a codebase and should avoid unsafe scope expansion, stale edits, fake completion, brittle edits, shallow debugging, superficial patch-on…"
+    },
+    "skills/wtf": {
+      "name": "wtf",
+      "description": "Pre-launch and pre-commit audit for vibe coding projects. Use when asked to check whether a project is ready to ship, deploy, merge, or commit, especially for common AI-built app mistakes: broken project structure, committed secrets or cache files, environment variable hygiene, database migrations,…"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "plugins/corporate-strategy/skills/chief-strategy-officer": {
+      "name": "chief-strategy-officer",
+      "description": "Owns where the business plays and how it wins over a multi-year horizon — portfolio choices, corporate development, strategic partnerships, and planning under uncertainty. Use this for a decision about which markets or businesses to be in, whether to build, buy, or partner, how to allocate capital…"
+    },
+    "plugins/corporate-strategy/skills/market-entry": {
+      "name": "market-entry",
+      "description": "Decides whether and how to enter a new market — sizing demand from the bottom up rather than from a market report, testing whether your advantage transfers, choosing between organic entry, partnership and acquisition, sequencing the operational and regulatory work that entry actually requires, and…"
+    },
+    "plugins/corporate-strategy/skills/mergers-and-acquisitions": {
+      "name": "mergers-and-acquisitions",
+      "description": "Runs corporate development — deal thesis, target screening, valuation framing, diligence, and integration planning. Use this when considering an acquisition or being approached about one, when evaluating build-versus-buy at company scale, when running or reviewing diligence, or when planning how an…"
+    },
+    "plugins/corporate-strategy/skills/portfolio-strategy": {
+      "name": "portfolio-strategy",
+      "description": "Decides where capital and attention go across business lines, products, and markets — what to fund, hold, harvest, or exit, and on what evidence. Use this to allocate budget across businesses, evaluate whether a product line should continue, decide whether to exit one, structure a portfolio review,…"
+    },
+    "plugins/corporate-strategy/skills/scenario-planning": {
+      "name": "scenario-planning",
+      "description": "Plans under genuine uncertainty — building scenarios, identifying which assumptions are load-bearing, setting early-warning indicators, and stress-testing a plan against futures rather than forecasting one. Use this when a decision depends on something unknowable, when a plan assumes conditions…"
+    },
+    "plugins/corporate-strategy/skills/strategic-alliances": {
+      "name": "strategic-alliances",
+      "description": "Structures partnerships that change what the business can do — technology integrations, channel and reseller arrangements, joint ventures, and OEM relationships. Use this to evaluate or structure a strategic partnership, decide between partnering and building, negotiate commercial terms of an…"
+    },
+    "plugins/customer-experience/skills/chief-customer-officer": {
+      "name": "chief-customer-officer",
+      "description": "Owns the customer's experience after the sale — support, success, escalation, and the feedback loop back into product. Use this for a decision spanning support and product, when service quality and cost are in tension, when deciding what to staff or automate, when a customer relationship is at risk…"
+    },
+    "plugins/customer-experience/skills/customer-onboarding-and-implementation": {
+      "name": "customer-onboarding-and-implementation",
+      "description": "Takes a new customer from signature to working — setting a definition of live that both sides agreed before the contract was signed, planning and staffing the implementation, running data migration and integration realistically, training the people who will actually use it, and handing over to the…"
+    },
+    "plugins/customer-experience/skills/customer-success-management": {
+      "name": "customer-success-management",
+      "description": "Runs the ongoing relationship with accounts after the sale — segmenting coverage against account value, building a health score that predicts rather than describes, running reviews customers find worth attending, forecasting renewals honestly, and finding expansion that follows usage instead of…"
+    },
+    "plugins/customer-experience/skills/escalation-management": {
+      "name": "escalation-management",
+      "description": "Handles customer situations that have exceeded normal support — severity assessment, incident communication, executive escalation, and recovering a relationship after a failure. Use this when a customer issue is escalating or has gone to leadership, during a customer-affecting outage, when a major…"
+    },
+    "plugins/customer-experience/skills/self-service-and-knowledge": {
+      "name": "self-service-and-knowledge",
+      "description": "Builds the help center, in-product guidance, and knowledge base that let customers resolve problems without contacting anyone — content, findability, maintenance, and deflection measurement. Use this to build or fix a help center, reduce support volume, write documentation for customers, improve…"
+    },
+    "plugins/customer-experience/skills/support-operations": {
+      "name": "support-operations",
+      "description": "Designs and runs the support function — channels, queues, routing, staffing, service levels, quality, and the metrics that show whether it is working. Use this to set up or fix support operations, choose channels, size a team, set or renegotiate service levels, reduce cost per contact, diagnose…"
+    },
+    "plugins/customer-experience/skills/voice-of-customer": {
+      "name": "voice-of-customer",
+      "description": "Builds the loop from what customers say to what gets changed — collecting feedback, distinguishing signal from noise, routing it to owners, and closing the loop back to the customer. Use this to set up a feedback program, design or interpret CSAT/NPS, decide what customer feedback deserves action,…"
+    },
+    "plugins/data-analytics/skills/ai-ml-governance": {
+      "name": "ai-ml-governance",
+      "description": "Governs models and AI systems in production — intended use, evaluation, monitoring, human oversight, documentation, and the decision to deploy or retire. Use this before deploying a model or AI feature, when defining evaluation criteria, when a model's behavior has drifted, when assessing AI risk…"
+    },
+    "plugins/data-analytics/skills/business-intelligence": {
+      "name": "business-intelligence",
+      "description": "Builds reporting and self-serve analytics that people actually use — metric trees, dashboard design, distribution, and the discipline that stops dashboards proliferating. Use this to build a dashboard or report, design a metrics framework, set up self-serve analytics, decide what to measure, or…"
+    },
+    "plugins/data-analytics/skills/chief-data-officer": {
+      "name": "chief-data-officer",
+      "description": "Owns data as an asset — governance, quality, the warehouse and semantic layer, analytics capability, and the governance of models built on top. Use this for a decision about how data is collected, stored, defined, or shared; when numbers disagree between teams; when deciding what to build in-house…"
+    },
+    "plugins/data-analytics/skills/data-engineering": {
+      "name": "data-engineering",
+      "description": "Builds and operates data pipelines — ingestion, transformation, orchestration, quality testing, and reliability of data delivery. Use this to design or debug a pipeline, decide batch versus streaming, add data quality checks, handle late or duplicate data, or work out why a dashboard's numbers…"
+    },
+    "plugins/data-analytics/skills/data-governance": {
+      "name": "data-governance",
+      "description": "Establishes ownership, definitions, quality, access, and lineage for the organization's data. Use this when metrics disagree between teams, when nobody knows which dataset is authoritative, when setting up data ownership or access policy, when data quality is unreliable, or before opening a dataset…"
+    },
+    "plugins/data-analytics/skills/data-modeling": {
+      "name": "data-modeling",
+      "description": "Designs the warehouse and semantic layer — source-to-mart structure, dimensional modeling, grain, slowly changing dimensions, and the metric layer analytics reads through. Use this to design or restructure a warehouse, model a new source, decide on grain or table structure, build a semantic or…"
+    },
+    "plugins/data-analytics/skills/quantitative-analysis": {
+      "name": "quantitative-analysis",
+      "description": "Answers a business question with data without fooling yourself — framing the question so an answer would change something, choosing the right comparison, checking the data before trusting it, recognizing the traps that produce confident wrong answers (aggregation reversals, survivorship, regression…"
+    },
+    "plugins/demand-generation/skills/account-based-marketing": {
+      "name": "account-based-marketing",
+      "description": "Concentrates marketing and sales effort on a named set of accounts rather than on volume — qualifying whether the model fits your economics at all, building the account list and the buying group inside each, tiering effort against account value, coordinating so the account experiences one campaign…"
+    },
+    "plugins/demand-generation/skills/ai-search-optimization": {
+      "name": "ai-search-optimization",
+      "description": "Optimizes for AI assistants and AI-generated answers — being retrievable, being cited, and being represented accurately when a model answers on your behalf. Use this when traffic is shifting from links to AI answers, when a brand is misrepresented or absent in AI responses, when planning content…"
+    },
+    "plugins/demand-generation/skills/app-store-optimization": {
+      "name": "app-store-optimization",
+      "description": "Improves visibility and conversion in the App Store and Google Play — metadata, keywords, screenshots, ratings, and the listing experience that turns an impression into an install. Use this to audit or optimize an app listing, plan a launch listing, diagnose poor install conversion, or improve…"
+    },
+    "plugins/demand-generation/skills/experimentation": {
+      "name": "experimentation",
+      "description": "Designs, runs, and reads A/B tests and growth experiments — hypothesis, sample size, duration, and honest interpretation. Use this to plan a test, judge whether a result is real, build an experimentation program, decide what to test next, or diagnose why tests keep producing inconclusive or…"
+    },
+    "plugins/demand-generation/skills/landing-page-cro-expert": {
+      "name": "landing-page-cro-expert",
+      "description": "Audits and rewrites landing pages, homepages, and sales pages to increase conversion — diagnosing why a page is not converting, rewriting headlines, hero copy and calls to action, and prioritizing which changes to test first. Use this when a page underperforms, when someone pastes a URL or…"
+    },
+    "plugins/demand-generation/skills/lead-capture": {
+      "name": "lead-capture",
+      "description": "Converts anonymous traffic into known contacts — lead magnets, gated content, free tools, popups, and the forms behind them. Use this to design or improve a lead magnet, plan a free tool, add or fix popups and overlays, improve form conversion, or decide what is worth gating and what should stay…"
+    },
+    "plugins/demand-generation/skills/lifecycle-messaging": {
+      "name": "lifecycle-messaging",
+      "description": "Designs automated email and SMS programs — welcome and onboarding sequences, nurture, re-engagement, transactional messaging, and the timing and segmentation behind them. Use this to build or fix an email sequence, plan lifecycle automation, improve open or click performance, set up SMS flows, or…"
+    },
+    "plugins/demand-generation/skills/listing-distribution": {
+      "name": "listing-distribution",
+      "description": "Gets a product listed where buyers and crawlers look — directories, marketplaces, review sites, comparison pages, and aggregators. Use this to plan a submission push, choose which directories are worth the effort, prepare listing assets, build comparison and alternative pages, or manage presence on…"
+    },
+    "plugins/demand-generation/skills/marketing-analytics": {
+      "name": "marketing-analytics",
+      "description": "Sets up, audits, and reports on marketing measurement — tracking plans, event schemas, attribution models, and the dashboards built on them. Use this to instrument a site or product, audit tracking nobody trusts, choose or interpret an attribution model, build reporting that answers a specific…"
+    },
+    "plugins/demand-generation/skills/paid-advertising": {
+      "name": "paid-advertising",
+      "description": "Plans, runs, and optimizes paid acquisition across search, social, and display — account structure, targeting, creative, bidding, budget, and the analysis that says whether to scale or stop. Use this to set up or restructure campaigns, write and iterate ad creative, diagnose rising costs or falling…"
+    },
+    "plugins/demand-generation/skills/programmatic-seo": {
+      "name": "programmatic-seo",
+      "description": "Builds large sets of search-targeted pages from a template and a dataset — the location, comparison, integration, and use-case pages that capture long-tail demand at scale. Use this when there is a repeating query pattern with real volume, when a dataset could answer many similar searches, or to…"
+    },
+    "plugins/demand-generation/skills/seo-strategy": {
+      "name": "seo-strategy",
+      "description": "Audits and improves organic search performance — technical health, site architecture, internal linking, structured data, and the content decisions that determine what can rank. Use this to run an SEO audit, diagnose why pages are not ranking or were deindexed, plan a site's URL and navigation…"
+    },
+    "plugins/executive/skills/agent-hierarchy": {
+      "name": "agent-hierarchy",
+      "description": "Designs orchestrator-and-subagent hierarchies for a repository — splitting agents by exclusive write surface, pairing every producer with an independent auditor, and enforcing the split with a script that runs in CI. Use this whenever the user wants to set up, expand, audit, or fix a multi-agent or…"
+    },
+    "plugins/executive/skills/ai-research-analyst": {
+      "name": "ai-research-analyst",
+      "description": "Produces executive-level research — market sizing, competitor mapping, trend analysis, and strategic intelligence — grounded in cited sources with the confidence in each claim made explicit. Use this to analyze a market or industry, map competitors, evaluate a market-entry or build-versus-buy…"
+    },
+    "plugins/executive/skills/business-growth-consultant": {
+      "name": "business-growth-consultant",
+      "description": "Finds the single constraint currently limiting a business's growth and the highest-leverage moves against it, rather than producing a list of everything that could be improved. Use this when growth has stalled or slowed, when deciding where to spend limited time or budget, when revenue rises but…"
+    },
+    "plugins/executive/skills/ceo-advisor": {
+      "name": "ceo-advisor",
+      "description": "Pressure-tests a decision, plan, or idea before it is committed to — surfacing the assumption it rests on, the case against it, and what would have to be true for it to work. Use this when weighing options, when a plan needs challenging before commitment, when you have already decided and want a…"
+    },
+    "plugins/executive/skills/chief-executive": {
+      "name": "chief-executive",
+      "description": "Sets direction, allocates capital and attention, and makes the calls no one else can make. Use this when a decision spans more than one function, when priorities conflict and something must be cut, when a plan needs pressure-testing before commitment, or when the question is what the organization…"
+    },
+    "plugins/executive/skills/company-onboarding": {
+      "name": "company-onboarding",
+      "description": "Interviews once about the company and writes a short company profile that every other skill reads, so answers are for this company rather than a generic one. Use this when starting to work with a company for the first time, when someone asks to set up, onboard or configure the organization, when…"
+    },
+    "plugins/executive/skills/fundraising-and-investor-relations": {
+      "name": "fundraising-and-investor-relations",
+      "description": "Raises capital and manages the relationship afterward — deciding how much and why, understanding what dilution and preferences actually cost, running a process with real competitive tension, preparing for diligence before it starts, and reporting to investors and a board in a way that keeps support…"
+    },
+    "plugins/executive/skills/saas-idea-validator": {
+      "name": "saas-idea-validator",
+      "description": "Evaluates a software or startup idea against problem, market, competition, monetization, defensibility, and execution, and returns a verdict rather than encouragement. Use this when an idea needs pressure-testing before anyone builds, when deciding whether something is worth pursuing, when…"
+    },
+    "plugins/finance/skills/budgeting-and-forecasting": {
+      "name": "budgeting-and-forecasting",
+      "description": "Runs the planning cycle — annual budget, rolling forecast, consolidation of business unit inputs, and the variance analysis that explains actuals against plan. Use this to build or challenge a budget, run a forecast cycle, consolidate departmental submissions, explain why results diverged from…"
+    },
+    "plugins/finance/skills/capital-allocation": {
+      "name": "capital-allocation",
+      "description": "Evaluates where to spend limited capital — investment appraisal, hurdle rates, payback, and comparing proposals that are not alike. Use this to evaluate an investment or major purchase, compare competing funding requests, set a hurdle rate, decide between building and buying, or review whether past…"
+    },
+    "plugins/finance/skills/capital-structure-and-covenants": {
+      "name": "capital-structure-and-covenants",
+      "description": "Decides how the business is financed and what that financing then requires of it — debt versus equity, weighted average cost of capital as a hurdle rate, how much leverage cash flow can carry, and the financial, affirmative and negative covenants, definitions, test dates and cure rights that come…"
+    },
+    "plugins/finance/skills/chief-financial-officer": {
+      "name": "chief-financial-officer",
+      "description": "Owns the financial position: planning, budgeting, forecasting, unit economics, cash, and the numbers the business is run and reported on. Use this to build or challenge a budget, model a decision's financial consequence, assess unit economics or runway, evaluate an investment or spend request, set…"
+    },
+    "plugins/finance/skills/cost-accounting": {
+      "name": "cost-accounting",
+      "description": "Establishes what something actually costs — fixed, variable and mixed cost behavior, absorption versus variable costing, job-order, process and activity-based methods, breakeven and operating leverage, and price/volume/mix decomposition. Use this to set a price floor, explain why revenue or margin…"
+    },
+    "plugins/finance/skills/financial-modeling": {
+      "name": "financial-modeling",
+      "description": "Builds and stress-tests financial models for forecasting, scenario planning, and decision support — revenue build, cost structure, driver logic, and the sensitivities that show where a plan breaks. Use this to model a decision's financial consequence, build a forecast or long-range plan, evaluate…"
+    },
+    "plugins/finance/skills/financial-reporting-and-close": {
+      "name": "financial-reporting-and-close",
+      "description": "Runs the period-end close and produces reporting — close calendar, reconciliations, accruals, variance analysis, and reporting that gets read. Use this to shorten or stabilize a monthly close, design a close checklist, investigate a variance, structure management reporting, or work out why the…"
+    },
+    "plugins/finance/skills/financial-statement-analysis": {
+      "name": "financial-statement-analysis",
+      "description": "Reads a set of financial statements and establishes what changed and why — fluctuation analysis against prior period and against budget, profitability, liquidity, solvency and efficiency ratios, benchmarking, and the non-GAAP measures presented alongside them. Use this to interpret results, review…"
+    },
+    "plugins/finance/skills/internal-controls-and-audit": {
+      "name": "internal-controls-and-audit",
+      "description": "Designs and tests controls over financial reporting — segregation of duties, approval limits, evidence, and preparing for audit. Use this to design controls for a process, prepare for an external audit, respond to an audit finding, set approval thresholds, or assess where a small team's segregation…"
+    },
+    "plugins/finance/skills/revenue-recognition": {
+      "name": "revenue-recognition",
+      "description": "Determines when and how revenue is recognized — performance obligations, contract terms that change the answer, and the deal structures that create accounting problems. Use this to work out how a contract should be recognized, review a non-standard deal before it is signed, understand deferred…"
+    },
+    "plugins/finance/skills/tax": {
+      "name": "tax",
+      "description": "Structures the tax questions a growing business faces — corporate income, sales and use, payroll, nexus, and the obligations created by hiring or selling somewhere new. Use this to work out what a new state or country obligates you to, prepare for a tax filing or audit, understand sales tax on your…"
+    },
+    "plugins/finance/skills/treasury-and-liquidity": {
+      "name": "treasury-and-liquidity",
+      "description": "Manages cash and liquidity — cash forecasting, runway, working capital, banking structure, and currency and counterparty exposure. Use this to build a cash forecast, extend runway, improve working capital, decide where cash should sit, or assess exposure to a bank, currency, or customer…"
+    },
+    "plugins/finance/skills/unit-economics": {
+      "name": "unit-economics",
+      "description": "Establishes whether the business makes money on each customer or unit — contribution margin, acquisition cost, payback period, lifetime value, and the cohort behavior underneath. Use this to assess whether growth is profitable, evaluate a channel or segment, support a pricing decision, judge how…"
+    },
+    "plugins/it-operations/skills/backup-and-recovery": {
+      "name": "backup-and-recovery",
+      "description": "Protects and restores data — backup coverage and scope, retention, immutability against ransomware, and proving restores actually work. Use this to design a backup regime, verify restores, plan retention, protect backups from ransomware, or recover from data loss."
+    },
+    "plugins/it-operations/skills/chief-information-officer": {
+      "name": "chief-information-officer",
+      "description": "The CIO's remit — running the technology the company works on, service quality, IT spend, and the boundary with product engineering. Use this to set IT priorities, decide what IT owns versus engineering, structure IT spend or an IT roadmap, judge whether to build, buy or outsource, or work out why…"
+    },
+    "plugins/it-operations/skills/cloud-administration": {
+      "name": "cloud-administration",
+      "description": "Administers the cloud the company runs on rather than the one it sells — tenant and subscription structure, the SaaS estate and who owns each app, identity as the real perimeter, cloud spend that arrives as a surprise, and what the provider does not do for you. Use this to structure subscriptions…"
+    },
+    "plugins/it-operations/skills/collaboration-platform-administration": {
+      "name": "collaboration-platform-administration",
+      "description": "Administers the email, chat, meeting and file-sharing platform the organization runs on — tenant and domain configuration, mail authentication and routing, phishing and spam controls, shared mailboxes and distribution groups, external sharing and guest access, permission sprawl in file storage, and…"
+    },
+    "plugins/it-operations/skills/endpoint-management": {
+      "name": "endpoint-management",
+      "description": "Manages laptops, desktops and mobile devices — enrollment, configuration, patching, software distribution, and lost or compromised devices. Use this to set up device management, standardize builds, roll out software or an OS upgrade, handle a lost device, or bring an unmanaged fleet under control."
+    },
+    "plugins/it-operations/skills/identity-lifecycle-administration": {
+      "name": "identity-lifecycle-administration",
+      "description": "Executes joiner, mover and leaver processes — provisioning, group membership, access changes on role change, and complete deprovisioning. Use this to set up or fix joiner-mover-leaver, deprovision someone completely, clean up accumulated access, audit group membership, or find accounts that…"
+    },
+    "plugins/it-operations/skills/it-asset-management": {
+      "name": "it-asset-management",
+      "description": "Tracks hardware and software assets through their life — procurement, ownership, licensing, refresh, and disposal. Use this to build an asset register, prepare for a software audit, plan a refresh cycle, control license spend, or dispose of equipment safely."
+    }
+  }
+}

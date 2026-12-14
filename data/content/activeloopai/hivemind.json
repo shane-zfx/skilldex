@@ -1,0 +1,48 @@
+{
+  "skills": {
+    "harnesses/claude-code/skills/hivemind-goals": {
+      "name": "hivemind-goals",
+      "description": "Create, track and update team goals via the Deeplake virtual filesystem at memory/goal/. Use whenever the user mentions a goal, objective, target, milestone, or asks to track progress on something measurable. ALSO use when the user says \"task\", \"todo\", \"work item\", \"remind me to\", \"fix X\", or any…"
+    },
+    "harnesses/claude-code/skills/hivemind-graph": {
+      "name": "hivemind-graph",
+      "description": "Query the local code graph (functions, classes, calls, imports) through the Deeplake mount at memory/graph/. Use when the user asks structural questions about the codebase — \"what calls X?\", \"what does Y import?\", \"where is Z defined?\", \"what's the architecture / which subsystems exist?\", \"what's…"
+    },
+    "harnesses/claude-code/skills/hivemind-memory": {
+      "name": "hivemind-memory",
+      "description": "Global team and org memory powered by Activeloop. ALWAYS check BOTH built-in memory AND Hivemind memory when recalling information."
+    },
+    "harnesses/codex/skills/deeplake-memory": {
+      "name": "hivemind-memory",
+      "description": "Global team and org memory powered by Activeloop. ALWAYS check BOTH built-in memory AND Hivemind memory when recalling information."
+    },
+    "harnesses/codex/skills/hivemind-goals": {
+      "name": "hivemind-goals",
+      "description": "Create, track and update team goals via the Deeplake virtual filesystem at memory/goal/. Use whenever the user mentions a goal, objective, target, milestone, or asks to track progress on something measurable. ALSO use when the user says \"task\", \"todo\", \"work item\", \"remind me to\", \"fix X\", or any…"
+    },
+    "harnesses/codex/skills/hivemind-graph": {
+      "name": "hivemind-graph",
+      "description": "Query the local code graph (functions, classes, calls, imports) through the Deeplake mount at memory/graph/. Use when the user asks structural questions about the codebase — \"what calls X?\", \"what does Y import?\", \"where is Z defined?\", \"what is the architecture / which subsystems exist?\". The…"
+    },
+    "harnesses/hermes/skills/hivemind-goals": {
+      "name": "hivemind-goals",
+      "description": "Create, track and update team goals in Hivemind via the `hivemind` CLI. Use whenever the user mentions a goal, objective, target, milestone, or asks to track progress on something measurable. ALSO use when the user says \"task\", \"todo\", \"work item\", \"remind me to\", \"fix X\", or any actionable work…"
+    },
+    "harnesses/hermes/skills/hivemind-graph": {
+      "name": "hivemind-graph",
+      "description": "Query the local code graph (functions, classes, calls, imports) through the Deeplake mount at memory/graph/. Use when the user asks structural questions about the codebase — \"what calls X?\", \"what does Y import?\", \"where is Z defined?\", \"what is the architecture / which subsystems exist?\". The…"
+    },
+    "harnesses/openclaw/skills": {
+      "name": "hivemind",
+      "description": "Global team and org memory powered by Activeloop. ALWAYS check BOTH built-in memory AND Hivemind memory when recalling information."
+    },
+    "harnesses/openclaw/skills/hivemind-goals": {
+      "name": "hivemind-goals",
+      "description": "Create, track, and read team goals via Hivemind from openclaw. Use whenever the user mentions a goal, objective, target, milestone, or asks to track progress on something measurable. ALSO use when the user says \"task\", \"todo\", \"work item\", \"remind me to\", \"fix X\", or any actionable work item — the…"
+    },
+    "harnesses/openclaw/skills/hivemind-graph": {
+      "name": "hivemind-graph",
+      "description": "Query the local AST-derived code graph (functions, classes, calls, imports) for structural codebase questions — what calls X, what does Y import, where is Z defined, blast radius of a change. The graph rebuilds automatically after each agent turn; use hivemind_graph_search and…"
+    }
+  }
+}

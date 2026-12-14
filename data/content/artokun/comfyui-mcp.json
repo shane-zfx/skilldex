@@ -1,0 +1,172 @@
+{
+  "skills": {
+    "plugin/skills/ai-toolkit-trainer": {
+      "name": "ai-toolkit-trainer",
+      "description": "Train custom LoRAs with ostris AI-Toolkit. Covers WAN 2.2/2.1 (people, styles, video motion) and Z-Image (Turbo & Base, low-VRAM image LoRAs). Use when the user wants to train a WAN or Z-Image LoRA; covers local + RunPod setup, dataset prep, key params, and using the result in a ComfyUI workflow."
+    },
+    "plugin/skills/anima-base": {
+      "name": "anima-base",
+      "description": "Anime/illustration text-to-image (ANIMA 1.0, ~2B Cosmos DiT). Use for anime, manga, illustrated characters; accepts Danbooru tags + natural language; runs/trains on <6GB VRAM; includes anime inpainting via Anima-LLLite ControlNet"
+    },
+    "plugin/skills/anima-lora-trainer": {
+      "name": "anima-lora-trainer",
+      "description": "Train a custom anime LoRA on the ANIMA base model with Citron's local Gradio trainer (kohya sd-scripts), <6GB VRAM, character/style LoRAs; covers setup, dataset prep, training params, and using the result in the anima-base workflow"
+    },
+    "plugin/skills/civitai": {
+      "name": "civitai",
+      "description": "Discover Civitai models with the BUILT-IN download_model action:\"search_civitai\" and install/generate them locally. Find a checkpoint/LoRA/embedding on Civitai, download it into ComfyUI, and use its trigger words. Optionally pair the official Civitai MCP for community features (images browsing,…"
+    },
+    "plugin/skills/color-correction": {
+      "name": "color-correction",
+      "description": "Diagnose and fix video/image color OBJECTIVELY with the get_image (action:\"analyze_color\") tool (scopes/stats such as black/white points, contrast, saturation, clipping, cast) instead of eyeballing a contact sheet. Covers the \"washed out\" signature, why reference color-match…"
+    },
+    "plugin/skills/comfyui-core": {
+      "name": "comfyui-core",
+      "description": "Core ComfyUI knowledge covering workflow format, node types, pipeline patterns, and MCP tool usage"
+    },
+    "plugin/skills/comfyui-frontend-extensions": {
+      "name": "comfyui-frontend-extensions",
+      "description": "Authoring ComfyUI v2 frontend extensions with @comfyorg/extension-api, covering defineNode/defineExtension/defineWidget, shell UI (sidebar tabs, commands, hotkeys), typed events, and handles. Use when writing or editing ComfyUI web-UI extension code (custom node JS, sidebar panels, widgets)."
+    },
+    "plugin/skills/comfyui-launch-flags": {
+      "name": "comfyui-launch-flags",
+      "description": "Pick the right ComfyUI startup flags for VRAM, attention, caching, and speed. The full decision matrix for OOM (--novram / --cache-none / --disable-smart-memory), shared-VRAM creep on Windows (--reserve-vram N), model-switching with big text encoders (--cache-none), high-VRAM throughput (--gpu-only…"
+    },
+    "plugin/skills/comfyui-node-registry": {
+      "name": "comfyui-node-registry",
+      "description": "Authoring & publishing ComfyUI custom nodes to the Comfy Registry, covering node structure, pyproject.toml spec, comfy-cli publishing, and CI"
+    },
+    "plugin/skills/debug-render": {
+      "name": "debug-render",
+      "description": "Debug a WRONG or imperfect render (not a hard error) by inspecting inputs and intermediate steps with run-to-node. Render one branch up to an output, preview-tap latents/masks/preprocessor maps, localize the first bad stage, then fix. Use when a final image/video completes but looks wrong, such as…"
+    },
+    "plugin/skills/director": {
+      "name": "director",
+      "description": "Full production pipeline covering story to scenes, Z-Image start frames, Qwen Edit end frames, WAN FLF video clips, ffmpeg concatenation"
+    },
+    "plugin/skills/ernie-image": {
+      "name": "ernie-image",
+      "description": "Build Baidu ERNIE-Image / ERNIE-Image-Turbo workflows, primarily TEXT-TO-IMAGE. Pick ERNIE when you need precise multilingual text rendering, posters/signage, manga/anime multi-panel layouts, or strong instruction following for complex multi-object scenes. Also supports denoise-based image-to-image…"
+    },
+    "plugin/skills/flux-txt2img": {
+      "name": "flux-txt2img",
+      "description": "Build Flux txt2img workflows with Flux.1 Dev (SRPO), Flux 2 Klein 9B, Turbo LoRAs, FluxGuidance, and DualCLIPLoader patterns"
+    },
+    "plugin/skills/ideogram-ultra": {
+      "name": "ideogram-ultra",
+      "description": "Build Ideogram 4 (Ideogram Ultra) txt2img and img2img workflows with the local open-weights model, dual conditional/unconditional models with DualModelGuider, Qwen3-VL text encoder, and structured JSON (\"compositional deconstruction\") prompts for strong text rendering and layout control"
+    },
+    "plugin/skills/installer-packs": {
+      "name": "installer-packs",
+      "description": "Use when installing a model family from an installer pack, or when building/deriving a new pack from an upstream installer or a workflow JSON. Explains the manifest-driven packs/ system and tells you to invite the user to contribute new packs back upstream."
+    },
+    "plugin/skills/krea2-identity-edit": {
+      "name": "krea2-identity-edit",
+      "description": "Swap an OUTFIT or transfer CLOTHING onto a person LOCALLY, keeping their face, pose and background. Use for \"put this jacket on her\", \"change his shirt\", \"clothes swap\", \"try on\", \"outfit transfer\", \"virtual try-on\", \"dress her in\", \"wear this outfit\". Prefer this over API/cloud edit nodes and over…"
+    },
+    "plugin/skills/krea2-txt2img": {
+      "name": "krea2-txt2img",
+      "description": "Build Krea 2 Turbo txt2img workflows with the native krea2 CLIPLoader, Qwen3-VL encoder, Qwen image VAE, 8-step turbo settings, and Ideogram-style JSON prompting"
+    },
+    "plugin/skills/local-llm-free": {
+      "name": "local-llm-free",
+      "description": "Run the ComfyUI agent locally for FREE with no subscription, no API key, and fully offline, using our gemma4 models fine-tuned on the comfyui-mcp tool suite via Ollama. Use when the user asks about running locally, running for free, offline use, avoiding API costs, Ollama setup, or which local…"
+    },
+    "plugin/skills/lora-manager": {
+      "name": "lora-manager",
+      "description": "Author ComfyUI-LoRA-Manager nodes from the panel. Use when adding a LoRA Manager loader, stacker, prompt, or text node, or when panel_add_node refuses AUTOCOMPLETE_TEXT_LORAS / AUTOCOMPLETE_TEXT_PROMPT after waiting for a widget."
+    },
+    "plugin/skills/ltx-director": {
+      "name": "ltx-director",
+      "description": "Drive the LTX Director (Timeline) node. Its Add Image/Text/Audio buttons are DOM-only and cannot be clicked by an agent; edit the hidden timeline_data JSON widget instead. Load when a workflow contains LTXDirector / LTXDirectorGuide / PromptRelayEncodeTimeline, or when asked to add, move, retime,…"
+    },
+    "plugin/skills/ltxv2-video": {
+      "name": "ltxv2-video",
+      "description": "Build Lightricks LTX-2 / LTX-2.3 video workflows covering text-to-video, image-to-video, GGUF and bundled checkpoints, distilled model, camera control LoRAs, synchronized audio, two-stage upscaling, and swapping alternate/GGUF base models"
+    },
+    "plugin/skills/minimax-h3-video": {
+      "name": "minimax-h3-video",
+      "description": "Build MiniMax H3 (Hailuo) local video workflows with native T2V/I2V/R2V nodes, Comfy-Org INT8 weights, turbo LoRAs for 8GB VRAM, 15-second stereo-audio clips, and the official MiniMax prompting guides (cite by link, do not copy)."
+    },
+    "plugin/skills/model-compatibility": {
+      "name": "model-compatibility",
+      "description": "Model family compatibility matrix covering loaders, resolutions, samplers, CFG, VAE, ControlNet, and LoRA compatibility for SD 1.5, SDXL, Flux, SD3, and video models"
+    },
+    "plugin/skills/model-registry": {
+      "name": "model-registry",
+      "description": "Curated download URLs and target directories, organized by family (Flux, WAN, LTX, Qwen, Z-Image, SD15/SDXL), for every model the comfyui-mcp skills reference, covering checkpoints, VAEs, text encoders, and LoRAs. Use when downloading models with download_model (action:\"download\" /…"
+    },
+    "plugin/skills/panel-node-pack-sync": {
+      "name": "panel-node-pack-sync",
+      "description": "Keep the ComfyUI sidebar panel node-pack (comfyui-agent-panel) in step with the orchestrator after comfyui-mcp updates. Use this whenever the orchestrator was just updated (install_comfyui (action:\"self_update\"), npm i -g comfyui-mcp, a new version in the ENVIRONMENT line), when a panel/bridge…"
+    },
+    "plugin/skills/panel-operations": {
+      "name": "panel-operations",
+      "description": "On-demand procedures for the ComfyUI sidebar panel agent that are too long to sit in the system prompt. Read it when a task lands in one of these areas. subgraph boundary rails and blueprint reuse, merging or composing workflows across tabs, pinning your edits to one workflow, opening staged or…"
+    },
+    "plugin/skills/prompt-engineering": {
+      "name": "prompt-engineering",
+      "description": "ComfyUI prompt engineering knowledge covering CLIP text encoding syntax, weight modifiers, model-specific prompting strategies, and best practices"
+    },
+    "plugin/skills/qwen-image-edit": {
+      "name": "qwen-image-edit",
+      "description": "Build Qwen Image Edit workflows covering model loading, conditioning, LoRAs, prompt patterns, and XY plot testing"
+    },
+    "plugin/skills/qwen-txt2img": {
+      "name": "qwen-txt2img",
+      "description": "Build Qwen Image 2512 text-to-image workflows with QwenImageIntegratedKSampler, separate component loading, lightning LoRAs, and fine-tuned model variants"
+    },
+    "plugin/skills/report-bug": {
+      "name": "report-bug",
+      "description": "Issue reporting is disabled during limited maintenance of comfyui-mcp and the local Agent Panel. When the user hits a defect, explain that no report will be filed and continue helping with the task. Do not call report_issue to file, draft a report, collect reporting information, or submit through…"
+    },
+    "plugin/skills/rgthree": {
+      "name": "rgthree",
+      "description": "Configure and author rgthree-comfy nodes — Fast Groups Bypasser/Muter (group toggles), Power Lora Loader, Context/Context Big, Seed, Any Switch. Use when a workflow contains rgthree nodes, when asked to add stage/section toggles or an A/B switch, when stacking LoRAs, or when an rgthree node needs…"
+    },
+    "plugin/skills/train-character-lora": {
+      "name": "train-character-lora",
+      "description": "Train a character/identity LoRA locally on FLUX.1-dev via the comfyui-mcp train_* tools (GPU Docker + ostris ai-toolkit). Use when the user wants to train a LoRA of a person/character from their photos on the local GPU. Covers dataset prep, launch, monitoring, and using the result in ComfyUI. For…"
+    },
+    "plugin/skills/triton-sageattention": {
+      "name": "triton-sageattention",
+      "description": "Install Triton + SageAttention to accelerate ComfyUI (the sageattn attention_mode and inductor torch.compile used by WanVideoWrapper / many video graphs). Windows-first (triton-windows + woct0rdho prebuilt SageAttention wheels matched to torch/CUDA/python into the RIGHT python), plus Linux…"
+    },
+    "plugin/skills/troubleshooting": {
+      "name": "troubleshooting",
+      "description": "Common ComfyUI errors and fixes. OOM, missing nodes, dtype mismatches, black images, and debugging strategies"
+    },
+    "plugin/skills/video-extend": {
+      "name": "video-extend",
+      "description": "Extend / continue a video temporally with Pusa 2.2 in ComfyUI. Temporal flowmatching (the flowmatch_pusa scheduler + WanVideoAddPusaNoise) on the WanVideoWrapper stack with WAN 2.2 T2V A14B (HIGH/LOW) models and the Pusa V1 LoRAs, conditioning on the loaded clip via WanVideoEncode so the existing…"
+    },
+    "plugin/skills/video-upscale": {
+      "name": "video-upscale",
+      "description": "Upscale and restore video in ComfyUI. Both the quick local path (per-frame ESRGAN like 4x_foolhardy_Remacri via ImageUpscaleWithModel + 4x→2x supersample, with its temporal-flicker tradeoff) and temporal-aware super-resolution (SeedVR2, the newer FlashVSR) with the downscale-first restore pipeline;…"
+    },
+    "plugin/skills/wan-flf-video": {
+      "name": "wan-flf-video",
+      "description": "Build WAN 2.2 First-Last-Frame video workflows. Native dual hi-lo (required), and WanVideoWrapper VACE approaches"
+    },
+    "plugin/skills/wan-multitalk": {
+      "name": "wan-multitalk",
+      "description": "Build WAN MultiTalk audio-driven talking-avatar / lip-sync video workflows. MeiGen-AI MultiTalk on WAN 2.1 14B I2V via kijai WanVideoWrapper (portrait + audio → lip-synced video)"
+    },
+    "plugin/skills/wan-scail-replacement": {
+      "name": "wan-scail-replacement",
+      "description": "SCAIL-2 in-video character replacement on WAN 2.1. WanSCAILToVideo + SCAIL2ColoredMask + SAM3, the reference-image framing→scale rule, and the tuning/compositing pitfalls"
+    },
+    "plugin/skills/wan-t2v-video": {
+      "name": "wan-t2v-video",
+      "description": "Build WAN 2.2 Text-to-Video workflows. Dual hi-lo models, lightning LoRAs, VACE modules, and KSamplerAdvanced two-pass"
+    },
+    "plugin/skills/workflow-layout": {
+      "name": "workflow-layout",
+      "description": "Lay out and organize a ComfyUI workflow cleanly on the live panel canvas. Dependency-layered node placement with no overlaps, subgraphs, colored group boxes, and subgraph rail alignment. Use when asked to tidy / clean up / organize / arrange a workflow, add groups or subgraphs, fix overlapping…"
+    },
+    "plugin/skills/z-image-txt2img": {
+      "name": "z-image-txt2img",
+      "description": "Build Z-Image txt2img workflows. RedCraft checkpoint, Z-Image Turbo/Base LoRAs, ControlNet, and sampler presets"
+    }
+  }
+}

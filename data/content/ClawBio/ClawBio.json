@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/affinity-proteomics": {
+      "name": "affinity-proteomics",
+      "description": "Unified analysis pipeline for affinity-based proteomics platforms — Olink (PEA, NPX) and SomaLogic SomaScan (SOMAmer,"
+    },
+    "skills/analyze-fasta": {
+      "name": "analyze-fasta",
+      "description": "Analyze a single FASTA file (nucleotide or protein), compute sequence-level metrics (GC, ORFs, MW, pI, GRAVY, secondary-structure fractions) with Biopython, and write a Markdown report plus structured JSON for downstream chaining."
+    },
+    "skills/ancestry-risk-profiler": {
+      "name": "ancestry-risk-profiler",
+      "description": "Infers genetic super-population ancestry from a 23andMe/AncestryDNA file and computes ancestry-stratified odds ratios with an exploratory Ancestry Elevation Score (AES) showing where ancestry-specific GWAS effect sizes diverge from European reference estimates. The bundled demo panel requires…"
+    },
+    "skills/archaic-introgression": {
+      "name": "archaic-introgression",
+      "description": "Detect Neanderthal and Denisovan introgression segments from modern human genomes"
+    },
+    "skills/arrayexpress-fetch": {
+      "name": "arrayexpress-fetch",
+      "description": "Query metadata and download data from ArrayExpress, EMBL-EBI's functional genomics collection, now hosted inside BioStudies. Fetch study metadata by E-MTAB accession, list and classify files (IDF/SDRF MAGE-TAB, raw, processed), print the SDRF experimental design, download data by category, write a…"
+    },
+    "skills/article-data-fetcher": {
+      "name": "article-data-fetcher",
+      "description": "Given an article DOI or PubMed ID, discover and download the genomics data files deposited by the authors (VCF, FASTA, H5AD, CSV, JSON, BAM, etc.) from public repositories such as GEO, ENA, Zenodo, Figshare, Dryad, and OSF."
+    },
+    "skills/bgpt-mcp": {
+      "name": "bgpt-mcp",
+      "description": "Search scientific papers via the BGPT MCP server and retrieve structured experimental data — methods, results,"
+    },
+    "skills/bigquery-public": {
+      "name": "bigquery-public",
+      "description": "Run read-only SQL against BigQuery public datasets with local result capture, cost safeguards, and reproducibility"
+    },
+    "skills/bio-orchestrator": {
+      "name": "bio-orchestrator",
+      "description": "Meta-agent that routes bioinformatics requests to specialised sub-skills. Handles file type detection, analysis"
+    },
+    "skills/bioconductor-bridge": {
+      "name": "bioconductor-bridge",
+      "description": "Bioconductor package discovery, workflow recommendation, setup inspection, and starter code generation grounded"
+    },
+    "skills/bioqc-mcp": {
+      "name": "bioqc-mcp",
+      "description": "Automated sequencing quality control and advanced visualization wrapping FastQC, MultiQC, and custom chart generation. Exposes an MCP stdio server for live AI integration alongside a ClawBio CLI runner."
+    },
+    "skills/biostudies-fetch": {
+      "name": "biostudies-fetch",
+      "description": "Query metadata and download data from EMBL-EBI BioStudies, the database that describes biological studies and links their data across collections (ArrayExpress, BioImages, BioModels, EGA-linked studies and standalone submissions). Fetch study metadata by accession, list and download attached files,…"
+    },
+    "skills/busco-assessor": {
+      "name": "busco-assessor",
+      "description": "Genome, transcriptome, and protein completeness assessment via BUSCO v6. Agentic lineage routing from organism description, all three BUSCO modes, auto-lineage support, and full demo mode without the BUSCO binary."
+    },
+    "skills/cell-detection": {
+      "name": "cell-detection",
+      "description": "Cell segmentation in fluorescence microscopy images. Supports Cellpose/cpsam (Cellpose 4.0) with additional backends"
+    },
+    "skills/celltype-specificity-profiler": {
+      "name": "celltype-specificity-profiler",
+      "description": "Given a gene and a single-cell atlas, compute how cell-type-specific its expression is — the tau specificity index, Sarle's expression bimodality coefficient, and the cell types that drive the signal; a pure analytic transform that chains downstream of scrna-embedding."
+    },
+    "skills/claw-amplicon-qc": {
+      "name": "claw-amplicon-qc",
+      "description": "16S/18S rRNA amplicon preprocessing — from raw paired-end FASTQ files through N removal and primer trimming, producing outputs ready for DADA2 quality filtering and denoising. Deliberately stops before quality-filtering decisions that require researcher judgment."
+    },
+    "skills/claw-ancestry-pca": {
+      "name": "claw-ancestry-pca",
+      "description": "Ancestry decomposition PCA against the Simons Genome Diversity Project"
+    },
+    "skills/claw-metagenomics": {
+      "name": "claw-metagenomics",
+      "description": "Shotgun metagenomics profiling — taxonomy, resistome, and functional pathways"
+    },
+    "skills/claw-methylation-cycle": {
+      "name": "claw-methylation-cycle",
+      "description": "Methylation cycle analysis — enzymatic activity profiles, Net Methylation Capacity, BH4 axis estimates, compound heterozygosity detection from SNP genotype data."
+    },
+    "skills/claw-semantic-sim": {
+      "name": "claw-semantic-sim",
+      "description": "Semantic Similarity Index for disease research literature using PubMedBERT embeddings"
+    },
+    "skills/clawpathy-autoresearch": {
+      "name": "clawpathy-autoresearch",
+      "description": "'Eval-driven skill tuning. Given a task and an LLM-judge rubric, iteratively rewrites a SKILL.md until a downstream executor agent performs well against the judge. Low-code: all evaluation"
+    },
+    "skills/clinical-trial-finder": {
+      "name": "clinical-trial-finder",
+      "description": "Find clinical trials for a gene, variant, or condition from ClinicalTrials.gov + EUCTR, with FHIR R4 output"
+    },
+    "skills/clinical-variant-prioritizer": {
+      "name": "clinical-variant-prioritizer",
+      "description": "Screen a genotype set (array or WGS-derived) against OMIM-morbid, ACMG-SF and Hereditary-Cancer gene panels and prioritise carried variants by ClinVar significance, gnomAD frequency, inheritance model and zygosity, following the pathogenicity-screening method of Corpas et al. 2021 (Whole Genome…"
+    },
+    "skills/clinical-variant-reporter": {
+      "name": "clinical-variant-reporter",
+      "description": "Classify germline variants from VCF/BCF files according to the ACMG/AMP 2015 28-criteria evidence framework and"
+    },
+    "skills/clinpgx": {
+      "name": "clinpgx",
+      "description": "Query the ClinPGx API for pharmacogenomic gene-drug data, clinical annotations, CPIC guidelines, and FDA drug"
+    },
+    "skills/cnv-acmg-classifier": {
+      "name": "cnv-acmg-classifier",
+      "description": "Classify structural variants / copy-number variants (deletions and duplications) using the ClinGen / ACMG 2019 (Riggs et al. 2020) point framework and return a five-tier classification with a per-section evidence trail. Germline CNV interpretation, not SNV/indel."
+    },
+    "skills/crispr-screen-triage": {
+      "name": "crispr-screen-triage",
+      "description": "Deterministic CRISPR screen hit ranking from local guide-level count tables"
+    },
+    "skills/data-extractor": {
+      "name": "data-extractor",
+      "description": "Extract numerical data from scientific figure images using Claude vision + OpenCV calibration. Supports 26+ plot"
+    },
+    "skills/de-summary": {
+      "name": "de-summary",
+      "description": "Summarise pre-computed differential expression results with ranked gene lists, biological themes, and publication-ready"
+    },
+    "skills/deepspot-m": {
+      "name": "deepspot-m",
+      "description": "Transcriptome-wide virtual spatial transcriptomics from H&E histology with DeepSpot-M. Scores a 224x224 tile and returns per-gene log1p-CPM values for any HGNC symbols you ask for, with a CSV, a report and a reproducibility bundle."
+    },
+    "skills/diff-visualizer": {
+      "name": "diff-visualizer",
+      "description": "Rich downstream visualisation and reporting for bulk RNA-seq differential expression and scRNA marker/contrast"
+    },
+    "skills/dnasp": {
+      "name": "dnasp",
+      "description": "Population genetics of pre-aligned DNA sequences or multi-sample VCFs"
+    },
+    "skills/drug-photo": {
+      "name": "drug-photo",
+      "description": "Medication photo to personalised PGx dosage card via Claude vision — snap a pill, get genotype-informed guidance"
+    },
+    "skills/drug-repurposing-screen": {
+      "name": "drug-repurposing-screen",
+      "description": "Objective-driven pooled viability screen analysis: QC, hit calling, context-selectivity, biomarker sweep, and ranked repurposing candidates. Format-agnostic via schema.yaml + objective.yaml; includes offline demo."
+    },
+    "skills/ena-fetch": {
+      "name": "ena-fetch",
+      "description": "Query metadata and download sequencing data from the European Nucleotide Archive (ENA) via the Portal and Browser APIs. Works with ENA/SRA accessions (PRJEB/PRJNA studies, ERR/SRR/DRR runs, ERX/SRX experiments, SAMEA/SAMN samples), listing runs and FASTQ links, building custom file reports, running…"
+    },
+    "skills/eqtl-catalogue-region-fetch": {
+      "name": "eqtl-catalogue-region-fetch",
+      "description": "Fetch a region of cis-eQTL summary statistics from EBI eQTL Catalogue v7+ via tabix-on-FTP. Use when an agent needs eQTL beta / SE / p-value for every variant in a window around a gene's TSS for one specific dataset (study × tissue × quantification method). Input: dataset_id, chromosome, start,…"
+    },
+    "skills/equity-scorer": {
+      "name": "equity-scorer",
+      "description": "Compute HEIM diversity and equity metrics from VCF or ancestry data. Generates heterozygosity, FST, PCA plots,"
+    },
+    "skills/fastreer": {
+      "name": "fastreer",
+      "description": "Phylogenetic distance matrices and trees from VCF or FASTA data using the fastreeR hybrid Java/Python toolkit (VCF2TREE, VCF2DIST, DIST2TREE, FASTA2DIST)."
+    },
+    "skills/fine-mapping": {
+      "name": "fine-mapping",
+      "description": "Statistical fine-mapping of GWAS loci using SuSiE and Approximate Bayes Factors to identify credible sets"
+    },
+    "skills/flow-bio": {
+      "name": "flow-bio",
+      "description": "Flow.bio API bridge — authenticate, browse pipelines/samples/projects, search, upload data, launch pipeline executions,"
+    },
+    "skills/galaxy-bridge": {
+      "name": "galaxy-bridge",
+      "description": "Galaxy tool discovery, intelligent recommendation, and execution — 8,000+ bioinformatics tools from usegalaxy.org"
+    },
+    "skills/genome-build-check": {
+      "name": "genome-build-check",
+      "description": "Tell whether a human VCF is on GRCh37 or GRCh38 from its contig lengths, positions and header text, show the evidence, and refuse to guess when it is missing or contradictory."
+    },
+    "skills/genome-compare": {
+      "name": "genome-compare",
+      "description": "Compare your genome to George Church (PGP-1) and estimate ancestry composition via IBS and EM admixture"
+    },
+    "skills/genome-match": {
+      "name": "genome-match",
+      "description": "Score genetic compatibility across all male-female pairings in a Genomebook generation"
+    },
+    "skills/geo-fetch": {
+      "name": "geo-fetch",
+      "description": "Query metadata and download data from the NCBI Gene Expression Omnibus (GEO). Works with GEO accessions (GSE series, GSM samples, GPL platforms, GDS datasets) to search GEO DataSets, fetch series and sample metadata, list and download series matrix / SOFT / MINiML / supplementary files, fetch the…"
+    },
+    "skills/gi-annotation": {
+      "name": "gi-annotation",
+      "description": "Predict gene and transcript structure (intervals, exons, strand) from a DNA sequence using the Genomic Intelligence DNA Annotation model, via the hosted /v1/tasks/annotation/predict API. Submitted asynchronously"
+    },
+    "skills/gi-chromatin": {
+      "name": "gi-chromatin",
+      "description": "Predict chromatin state — histone marks, DNase, TF binding — across 919 tracks (DeepSEA-style) for DNA sequences, via the hosted Genomic Intelligence /v1/tasks/chromatin/predict API."
+    },
+    "skills/gi-enhancer": {
+      "name": "gi-enhancer",
+      "description": "Predict enhancer activity in DNA sequences using the Genomic Intelligence G0 DeepSTARR model, via the hosted /v1/tasks/enhancer/predict API. Returns per-window activity scores."
+    },
+    "skills/gi-expression": {
+      "name": "gi-expression",
+      "description": "Predict tissue / cell-type expression (log TPM + TPM) from 9,198–500,000 bp of DNA around a TSS, at least 4,599 bp each side (anything but exactly 9,198 bp needs --tss-index) using the Genomic Intelligence G0 Expression model, via the hosted /v1/tasks/expression/predict"
+    },
+    "skills/gi-promoter": {
+      "name": "gi-promoter",
+      "description": "Detect promoter regions in DNA sequences using the Genomic Intelligence G0 transformer (GENA-LM BERT Large), via the hosted /v1/tasks/promoter/predict API. Returns per-window promoter probabilities"
+    },
+    "skills/gi-splice": {
+      "name": "gi-splice",
+      "description": "Detect splice donor and acceptor sites in DNA sequences using the Genomic Intelligence G0 BigBird transformer, via the hosted /v1/tasks/splice/predict API. Returns per-position site probabilities"
+    },
+    "skills/gwas-catalog-region-fetch": {
+      "name": "gwas-catalog-region-fetch",
+      "description": "Fetch a region of GWAS summary statistics from the NHGRI-EBI GWAS Catalog harmonised collection via tabix-on-FTP. Use when an agent needs GWAS beta / SE / p-value for every variant in a window for one specific study (GCST accession). Input: accession, chromosome, start, end. Output: harmonised TSV…"
+    },
+    "skills/gwas-lookup": {
+      "name": "gwas-lookup",
+      "description": "Federated variant lookup across 8 genomic databases — GWAS Catalog, Open Targets, PheWeb (UKB, FinnGen, BBJ),"
+    },
+    "skills/gwas-pipeline": {
+      "name": "gwas-pipeline",
+      "description": "End-to-end GWAS automation wrapping PLINK2 for genotype QC and REGENIE for two-step whole-genome regression association"
+    },
+    "skills/gwas-prs": {
+      "name": "gwas-prs",
+      "description": "Calculate polygenic risk scores from DTC genetic data using the PGS Catalog"
+    },
+    "skills/gwas-sumstats-harmonize": {
+      "name": "gwas-sumstats-harmonize",
+      "description": "Harmonize GWAS summary statistics from any common format (GWAS-Catalog SSF, PLINK 1.9/2, REGENIE, METAL, BOLT, SAIGE) to one canonical table (SNP CHR BP EA NEA EAF BETA SE P N): column detection, BETA/SE/P derivation, QC with drop reasons, and allele alignment to a reference panel, run as a…"
+    },
+    "skills/hla-typing": {
+      "name": "hla-typing",
+      "description": "HLA allele typing from WGS/WES VCF data"
+    },
+    "skills/igv-validator": {
+      "name": "igv-validator",
+      "description": "Read-level validation of variant calls from any VCF, tumor/normal or tumor-only: counts read support in the BAMs (SNVs, indels, SV breakpoints), compares it with the caller's reported counts, flags artifact patterns, takes one IGV screenshot per variant and writes a report."
+    },
+    "skills/illumina-bridge": {
+      "name": "illumina-bridge",
+      "description": "Import DRAGEN-exported Illumina result bundles into ClawBio for local tertiary analysis and downstream routing."
+    },
+    "skills/just-prs-mcp": {
+      "name": "just-prs-mcp",
+      "description": "Compute evidence-aware polygenic risk scores from a local VCF or WGS file through the validated just-prs engine and a pinned local just-prs MCP server."
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "skills": {
+    "plugins/evo/npm/skills/discover": {
+      "name": "discover",
+      "description": "Initialize evo for the current repository by exploring the codebase, proposing unexplored optimization dimensions, constructing the benchmark inside a baseline worktree, and running the first experiment. Use when the user invokes /evo:discover, mentions setting up evo, wants to instrument a…"
+    },
+    "plugins/evo/npm/skills/infra-setup": {
+      "name": "infra-setup",
+      "description": "Non-user-invocable provider/setup reference for evo backend switching, prerequisite checks, and auth/install guidance."
+    },
+    "plugins/evo/npm/skills/optimize": {
+      "name": "optimize",
+      "description": "Drive structured autoresearch iteration after evo:discover and the baseline commit. Use when the user invokes /evo:optimize or asks to try ideas, try variants, run experiments, use available GPUs, improve the current best/frontier, continue an evo search, or compare candidate changes in an evo…"
+    },
+    "plugins/evo/npm/skills/report": {
+      "name": "report",
+      "description": "Read-only evo run reporting. Use when the user invokes /evo:report, asks what happened overnight, asks what improved recently, asks for the best/frontier candidates, asks for a quick score chart without opening the dashboard, or wants the scatter plot in chat output. Never run benchmarks, gates,…"
+    },
+    "plugins/evo/npm/skills/ship": {
+      "name": "ship",
+      "description": "Land the winning experiment from an evo run as a clean, mergeable change -- open a PR when the repo has a remote, otherwise merge into the working branch. Distills the best-scoring experiment down to the minimal diff that reproduces its behaviour, shaped for the qualities a maintainer merges on…"
+    },
+    "plugins/evo/npm/skills/subagent": {
+      "name": "subagent",
+      "description": "Protocol that evo optimization subagents follow when dispatched from /optimize. Auto-loaded by spawned subagents via their host's skill loader. The orchestrator may also invoke this skill to understand the brief shape its dispatched subagents expect + what they're required to emit -- useful when…"
+    },
+    "plugins/evo/skills/discover": {
+      "name": "discover",
+      "description": "Initialize evo for the current repository by exploring the codebase, proposing unexplored optimization dimensions, constructing the benchmark inside a baseline worktree, and running the first experiment. Use when the user invokes /evo:discover, mentions setting up evo, wants to instrument a…"
+    },
+    "plugins/evo/skills/finetuning": {
+      "name": "finetuning",
+      "description": "This skill should be used when picking or diagnosing a training move (SFT, LoRA, DPO/KTO/ORPO, RFT, GRPO/PPO/RLOO, RLHF), or when the user mentions fine-tuning, post-training, training recipe, reward design, or weight updates. Decision tree by reward shape, smoke-run gate, three failure…"
+    },
+    "plugins/evo/skills/infra-setup": {
+      "name": "infra-setup",
+      "description": "Non-user-invocable provider/setup reference for evo backend switching, prerequisite checks, and auth/install guidance."
+    },
+    "plugins/evo/skills/optimize": {
+      "name": "optimize",
+      "description": "Drive structured autoresearch iteration after evo:discover and the baseline commit. Use when the user invokes /evo:optimize or asks to try ideas, try variants, run experiments, use available GPUs, improve the current best/frontier, continue an evo search, or compare candidate changes in an evo…"
+    },
+    "plugins/evo/skills/report": {
+      "name": "report",
+      "description": "Read-only evo run reporting. Use when the user invokes /evo:report, asks what happened overnight, asks what improved recently, asks for the best/frontier candidates, asks for a quick score chart without opening the dashboard, or wants the scatter plot in chat output. Never run benchmarks, gates,…"
+    },
+    "plugins/evo/skills/ship": {
+      "name": "ship",
+      "description": "Land the winning experiment from an evo run as a clean, mergeable change -- open a PR when the repo has a remote, otherwise merge into the working branch. Distills the best-scoring experiment down to the minimal diff that reproduces its behaviour, shaped for the qualities a maintainer merges on…"
+    },
+    "plugins/evo/skills/subagent": {
+      "name": "subagent",
+      "description": "Protocol that evo optimization subagents follow when dispatched from /optimize. Auto-loaded by spawned subagents via their host's skill loader. The orchestrator may also invoke this skill to understand the brief shape its dispatched subagents expect + what they're required to emit -- useful when…"
+    }
+  }
+}

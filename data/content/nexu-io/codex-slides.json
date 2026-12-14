@@ -1,0 +1,32 @@
+{
+  "skills": {
+    "skills/codex-slides": {
+      "name": "codex-slides",
+      "description": "Create, research, revise, restyle, present, inspect, and export Codex Slides slide decks from Codex, including scenario workflows, project Design Files, and always-on brand design systems. Use when the user asks for a presentation, PPT/PPTX, slide deck, research brief converted into slides, an…"
+    },
+    "skills/codex-slides-browser": {
+      "name": "codex-slides-browser",
+      "description": "Compatibility entry point for opening and operating Codex Slides in Codex's in-editor Browser, including scenario selection, Design Files, brand systems, decks, and Play mode. Use when the user asks to open, launch, preview, view, play, inspect, or directly manipulate Codex Slides or a deck without…"
+    },
+    "skills/codex-slides-deck": {
+      "name": "codex-slides-deck",
+      "description": "Compatibility entry point for scenario-led creation, Design Files, brand systems, inspecting, revising, restyling, and exporting Codex Slides slide decks. Use when a user asks Codex to make a presentation, use project files, edit an existing deck, manage slide structure, apply brand or template…"
+    },
+    "skills/codex-slides-known-errors": {
+      "name": "codex-slides-known-errors",
+      "description": "Diagnose and recover from Codex Slides plugin, MCP, Browser handoff, local runtime, durable run, project resume, rendering, Design Files, export, and version-contract failures. Use when a tool fails, a run stalls, a project appears stale, or Codex and the Browser disagree."
+    },
+    "skills/codex-slides-research": {
+      "name": "codex-slides-research",
+      "description": "Compatibility entry point for researching a current topic into a source-backed Markdown brief and turning it into a Codex Slides outline or rendered deck. Use for market, competitive, policy, technical, academic, or other presentation requests that need current facts, figures, comparisons, or…"
+    },
+    "skills/codex-slides-structured-intake": {
+      "name": "codex-slides-structured-intake",
+      "description": "Collect and persist structured presentation requirements for Codex Slides, including scenario choice, audience, page count, language, format, research mode, visual direction, source-file roles, and clarification checkpoints. Use when a new deck request is ambiguous or scenario-led."
+    },
+    "skills/codex-slides-verification": {
+      "name": "codex-slides-verification",
+      "description": "Verify that Codex Slides changes are durably reflected in project state and visibly reflected in the exact Codex Browser slide, panel, version, checkpoint, or presentation surface. Use after creation, rendering, editing, restyling, mark edits, speaker-note changes, version restores, or export."
+    }
+  }
+}

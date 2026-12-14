@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "shared/skills/meta-ad-builder": {
+      "name": "meta-ad-builder",
+      "description": "Publish finished creatives as live Meta (Facebook/Instagram) ads via the Meta Marketing API, plus research and ad-copy support. Uploads an image or video, builds a multi-variant TEXT_LIQUIDITY creative, and creates a PAUSED ad in an existing ad set. Also pulls top-performing ads (ranked by ROAS)…"
+    },
+    "skills/arcads-3d-explainer": {
+      "name": "arcads-3d-explainer",
+      "description": "Plan, storyboard, produce or test original vertical 3D explainer Shorts and product ads with Arcads HappyWan. Use for Zack D. Films-style how-it-works videos, experiments, visual puzzles and ads that need a cutaway to show what happens inside."
+    },
+    "skills/arcads-external-api": {
+      "name": "arcads-external-api",
+      "description": "Creates and retrieves AI video and image-related assets via the Arcads external API (Seedance 2.0, Sora 2, Veo 3.1, Kling, Grok Video, Nano Banana, b-roll, scene, script/actor flows). Loads prompts from the bundled prompting guide and model library, respects HTTP Basic auth from ARCADS_API_KEY, and…"
+    },
+    "skills/arcads-external-api/prompting/analyze-video": {
+      "name": "analyze-video",
+      "description": "Analyze a reference video and reverse-engineer its style into a reusable Seedance 2.0 prompting template. The output is a new skill/formula (like seedance-2-ugc.md) that captures the video's structure, pacing, camera work, edit style, and tone so it can be recreated with any product, any person, in…"
+    },
+    "skills/arcads-external-api/prompting/clone-ad": {
+      "name": "clone-ad",
+      "description": "Clone an existing video ad for a different product or offer. Analyzes the source video's style, pacing, camera work, dialogue, and tone, then adapts and generates a new Seedance 2.0 video customized for the user's product. End-to-end workflow: input video → analysis → adapted prompt → generation →…"
+    },
+    "skills/chatgpt-image-ad": {
+      "name": "chatgpt-image-ad",
+      "description": "Generate one or more standalone Meta image-ad creatives via ChatGPT Image 2 (gpt-image-2) through the Arcads external API. Locks the model, auto-strips platform chrome, enforces edge-safe layouts and glyph-safety inside body text. Use when the user asks for a \"gpt-image-2 ad\", \"ChatGPT Image ad\",…"
+    },
+    "skills/generate-youtube-thumbnail": {
+      "name": "generate-youtube-thumbnail",
+      "description": "Generate high-CTR YouTube thumbnails using Nano Banana 2 via the Arcads external API. Handles reference image upload, character likeness alignment, proven CTR-tested prompt formulas, and parallel batch generation. Use when the user asks to create a YouTube thumbnail, video thumbnail, A/B test…"
+    },
+    "skills/image-ad-clone": {
+      "name": "image-ad-clone",
+      "description": "Use when the user wants to reverse-engineer an existing image ad into a reusable prompt template. Validates via Arcads — picks gpt-image-2 or Nano Banana at Phase 1. Triggers on \"clone this ad as a template\", \"reverse engineer this ad\", \"turn this ad into a prompt\", \"extract a template\", \"make this…"
+    },
+    "skills/nano-banana-image-ad": {
+      "name": "nano-banana-image-ad",
+      "description": "Generate one or more standalone Meta image-ad creatives via Nano Banana 2 / Nano Banana Pro (Gemini Flash Image family) through the Arcads external API. Locks the model family, auto-strips platform chrome, enforces edge-safe layouts. Use when the user asks for a \"Nano Banana ad\", \"Gemini image ad\",…"
+    }
+  }
+}

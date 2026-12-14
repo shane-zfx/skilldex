@@ -1,0 +1,156 @@
+{
+  "skills": {
+    "agent-harness/skills/agent-instructions": {
+      "name": "agent-instructions",
+      "description": "Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule ('remember this'), or after an agent ignored a rule it had: make each rule get met when it applies."
+    },
+    "agent-harness/skills/flight-deck": {
+      "name": "flight-deck",
+      "description": "'What's the status', 'where were we', a progress report or status deck; long work that must survive compaction: a delegated build and its reviews, multi-hour runs, background jobs, waiting on a decision."
+    },
+    "agent-harness/skills/guardrail-hooks": {
+      "name": "guardrail-hooks",
+      "description": "An agent keeps breaking a rule ('it did it again', 'make this impossible', 'add a hook', 'my hook didn't fire'): make it a hook, permission rule or script."
+    },
+    "agent-harness/skills/handover": {
+      "name": "handover",
+      "description": "Write the handover a fresh session starts from: the objective, what is true now, the evidence actually obtained, what is left, the open decisions and the next concrete action, reconciled with the disk first. Started by name only: /agent-harness:handover in Claude Code, $agent-harness:handover in…"
+    },
+    "agent-harness/skills/retro": {
+      "name": "retro",
+      "description": "Build a session's learnings into the setup: its friction, what went wrong and why, then an improved instruction, route, hook or script, verified, or 'no setup change warranted'. Started by name only: /agent-harness:retro in Claude Code, $agent-harness:retro in Codex."
+    },
+    "agent-harness/skills/windows-agent-shell": {
+      "name": "windows-agent-shell",
+      "description": "A coding agent on Windows: Git Bash path rewriting, PowerShell quoting and encoding, CRLF. Use when output comes back garbled, or it works here and breaks there."
+    },
+    "agent-teams/skills/delegation": {
+      "name": "delegation",
+      "description": "'Spawn a subagent', 'delegate this build, review or research', 'can I trust its report?', 'ask Codex, Claude, Grok or Gemini', 'check with Codex', 'have Codex build or review this', or stuck between two framings: choose and brief the delegate, drive its CLI, and verify the handoff."
+    },
+    "ai-shipping/skills/code-review": {
+      "name": "code-review",
+      "description": "'Review this', 'find bugs', 'is this fix safe': review code for defects that matter, correctness first, each finding refuted before it's reported."
+    },
+    "ai-shipping/skills/derive-tests": {
+      "name": "derive-tests",
+      "description": "'What should we test' or a coverage map: derive the coverage map and missing tests from docs and code; check mode reports staleness."
+    },
+    "ai-shipping/skills/document-app": {
+      "name": "document-app",
+      "description": "'Document the app': write or refresh an app's system docs from its code. 'Are the docs right?': check mode, which only reports where docs and code disagree."
+    },
+    "ai-shipping/skills/independent-review": {
+      "name": "independent-review",
+      "description": "Before 'ship it', a deploy or release, for 'an independent review', and after each fix until a round is clean: a fresh reviewer that never saw the build."
+    },
+    "ai-shipping/skills/intended-vs-implemented": {
+      "name": "intended-vs-implemented",
+      "description": "Auditing AI-built code against its docs: where it does what the docs or permissions don't say, access control against documented roles, cited both sides."
+    },
+    "ai-shipping/skills/release-gate": {
+      "name": "release-gate",
+      "description": "Before 'push it', 'ship it', a deploy, release or go-live, or calling a stage done: the gate, the owner's preview, go/no-go, promote, prove it serves, roll back."
+    },
+    "ai-shipping/skills/ship-check": {
+      "name": "ship-check",
+      "description": "Is this safe to ship? Documents the app, wires the agent's context, runs the correctness, security and performance reviews and an independent unsteered pass, maps test coverage, and compiles one reviewer-ready shipping packet. Started by name only: /ai-shipping:ship-check in Claude Code,…"
+    },
+    "ai-shipping/skills/shipping-artifacts": {
+      "name": "shipping-artifacts",
+      "description": "Documenting an AI-built app for handoff, review or audit: the docs that make it reviewable (architecture, flows, permissions, variables, coverage)."
+    },
+    "ai-shipping/skills/static-audit": {
+      "name": "static-audit",
+      "description": "Only when a security, performance or legal audit is asked for, or at a product's first release: check trust boundaries, scaling risks or legal claims against the code."
+    },
+    "ai-shipping/skills/test-harness": {
+      "name": "test-harness",
+      "description": "Writing or running tests, proving a fix, a red or flaky run, a fix that didn't land, 'is it verified', 'run the gate': tests where green means something."
+    },
+    "app-stack/skills/app-lifecycle": {
+      "name": "app-lifecycle",
+      "description": "Planning a SaaS stage, 'what's next', 'where are we', calling a stage done: the detailed path from an idea to production, each stage with its done-when."
+    },
+    "app-stack/skills/clerk-production": {
+      "name": "clerk-production",
+      "description": "Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that does nothing or lands wrong: Clerk in production."
+    },
+    "app-stack/skills/embedded-agents": {
+      "name": "embedded-agents",
+      "description": "'Add an agent', 'an AI assistant in the app', 'what may it do', 'agents that call agents', building, adding or wiring up an agent or agent chat in Next.js, 'Agent SDK', 'Managed Agents', 'hosted sandbox': design and build embedded Claude agents."
+    },
+    "app-stack/skills/environments": {
+      "name": "environments",
+      "description": "Adding a variable or secret, 'set up production', a domain or a provider token, 'which database is this', a leaked key: dev and production for an AI-built app, backups, incidents."
+    },
+    "app-stack/skills/legal-pages": {
+      "name": "legal-pages",
+      "description": "Privacy policy, terms, a cookie banner, consent at sign-up, a public front door: legal pages drafted from what the code does, held to it by a test, with the owner's facts and sign-off."
+    },
+    "app-stack/skills/mcp-server": {
+      "name": "mcp-server",
+      "description": "Before adding a remote MCP server or tool to a web product, adding OAuth to it, listing it in a directory, or building, submitting or changing a ChatGPT plugin or Apps SDK app: ship it right the first time, tests included, and through OpenAI's directory review."
+    },
+    "app-stack/skills/product-analytics": {
+      "name": "product-analytics",
+      "description": "Adding analytics, session recordings, heatmaps, 'what did users do', Clarity or PostHog: behaviour analytics without analytics cookies, read back by the agent."
+    },
+    "app-stack/skills/saas-authorization": {
+      "name": "saas-authorization",
+      "description": "Adding sign-in, a role, a route that touches data, API tokens, a webhook or job, or 'is this secure': who may do what in a multi-tenant SaaS."
+    },
+    "app-stack/skills/supabase-production": {
+      "name": "supabase-production",
+      "description": "A Supabase query, RPC or migration, 'db push', 'supabase link', RLS or grants, a Supabase error: server-only keys, deny-all RLS, migrations via the CLI."
+    },
+    "app-stack/skills/transactional-email": {
+      "name": "transactional-email",
+      "description": "Adding transactional or alert email, choosing a provider, 'sent twice', 'never arrived': app email sent once, never lost, with one-click unsubscribe."
+    },
+    "app-stack/skills/ui-design": {
+      "name": "ui-design",
+      "description": "Mandatory for any product's screens, a builder's too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look."
+    },
+    "app-stack/skills/uptime-monitoring": {
+      "name": "uptime-monitoring",
+      "description": "Publishing an app, adding /health or a cron job, 'set up monitoring', 'is it down': content checks, a second location, heartbeats, a tested alert route; Staygreen, the author's, by default."
+    },
+    "product/skills/beachhead-segment": {
+      "name": "beachhead-segment",
+      "description": "Choosing the first market or customer segment to win, scored on burning pain, willingness to pay, winnable share and referrals."
+    },
+    "product/skills/competitor-analysis": {
+      "name": "competitor-analysis",
+      "description": "Competitive research or a competitive brief: competitors and substitutes, their strengths and weaknesses, where to differentiate."
+    },
+    "product/skills/growth-loops": {
+      "name": "growth-loops",
+      "description": "Designing how a product grows: loops that compound (viral, usage, collaboration, user-generated, referral)."
+    },
+    "product/skills/market-segments": {
+      "name": "market-segments",
+      "description": "Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and product fit."
+    },
+    "product/skills/propose": {
+      "name": "propose",
+      "description": "'I have an idea', 'is this worth building', 'what next': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs."
+    },
+    "product/skills/start-here": {
+      "name": "start-here",
+      "description": "Where to start, and what comes next, along the product lifecycle: from a new idea, new evidence, an agreed change, a bug or a release to the next step and the skill that does it. Started by name only: /product:start-here in Claude Code, $product:start-here in Codex."
+    },
+    "product/skills/value-curve": {
+      "name": "value-curve",
+      "description": "Comparing a product with competitors or choosing what to be best at: a value curve on one segment's top needs, plus price."
+    },
+    "product/skills/value-proposition": {
+      "name": "value-proposition",
+      "description": "Creating or testing a value proposition: the 6-part form (Who, Why, What before, How, What after, Alternatives)."
+    },
+    "work-humanizer/skills/work-humanizer": {
+      "name": "work-humanizer",
+      "description": "'Make this sound human', 'less AI': edit AI-sounding work writing so a careful person could have written it, without changing what it says."
+    }
+  }
+}

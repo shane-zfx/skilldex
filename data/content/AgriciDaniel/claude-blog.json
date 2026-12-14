@@ -1,0 +1,136 @@
+{
+  "skills": {
+    "brain": {
+      "name": "claude-blog-brain",
+      "description": "Scaffold and operate Claude Blog Brain, a source-cited Obsidian brain for blog content creation, optimization, and management dual-optimized for Google rankings (E-E-A-T, the 2026 core updates) and AI citations (GEO/AEO), spanning writing, rewriting and freshness, SERP-informed briefs and outlines,…"
+    },
+    "skills/blog": {
+      "name": "blog",
+      "description": "Full-lifecycle blog engine with 31 sub-skills, 12 templates, 100-point scoring, and 5 agents. Routes requests to the right sub-skill: writing, rewriting, analysis, outlines, audits, schema, charts, images, repurposing, AI citation SEO, FLOW prompts, topic clusters, and multilingual publishing.…"
+    },
+    "skills/blog-analyze": {
+      "name": "blog-analyze",
+      "description": "Score one blog post (or a folder of posts) on a 5-category 100-point scale covering content quality, SEO, E-E-A-T, technical elements, and AI citation readiness. Runs the deterministic analyzer first, then adds judgment and prioritized Critical/High/Medium/Low fixes. Advisory style diagnostics…"
+    },
+    "skills/blog-audio": {
+      "name": "blog-audio",
+      "description": "Paid Gemini TTS audio for a finished blog post: summary, full read-aloud, or two-speaker dialogue, with an MP3 and an HTML5 embed. Asks for explicit consent before the first paid call. Runs only on an explicit request: /blog audio, \"generate audio for this blog post\", \"narrate this blog post\",…"
+    },
+    "skills/blog-audit": {
+      "name": "blog-audit",
+      "description": "Full-site blog health assessment scanning all blog files for quality scores, orphan pages, topic cannibalization, stale content, and AI citation readiness. Runs canonical batch analysis before site-wide checks. Produces per-post scores and a prioritized action queue. Use when the user asks for a…"
+    },
+    "skills/blog-brand": {
+      "name": "blog-brand",
+      "description": "Establish durable brand and voice context for cross-skill consumption. Generates BRAND.md (audience, positioning, do/don't editorial rules, taboo phrases, competitor differentiation) and VOICE.md (existing persona JSON re-expressed as readable prose), both written to the project root. When present,…"
+    },
+    "skills/blog-brief": {
+      "name": "blog-brief",
+      "description": "Create a content brief for ONE planned post: target and secondary keywords, search intent, template choice, competitor gaps from the live SERP, sourced statistics to include, section plan, internal-link targets, and distribution ideas. Use when the user says \"content brief\", \"blog brief\", \"SEO…"
+    },
+    "skills/blog-calendar": {
+      "name": "blog-calendar",
+      "description": "Build a dated monthly or quarterly editorial calendar: which posts to publish or review when, content mix, templates, distribution timing, and a material-change review queue. Use when the user says \"editorial calendar\", \"content calendar\", \"publishing schedule\", \"what should I write this month\".…"
+    },
+    "skills/blog-cannibalization": {
+      "name": "blog-cannibalization",
+      "description": "Detect keyword cannibalization across blog posts by extracting primary keywords from titles and headings, clustering semantically similar targets, and flagging posts competing for the same search intent. Supports a free local mode (file analysis) and a paid DataForSEO API mode that runs only after…"
+    },
+    "skills/blog-chart": {
+      "name": "blog-chart",
+      "description": "Internal capability, not user-invocable: the orchestrator calls it while running blog-write or blog-rewrite to turn research data into dark-mode compatible inline SVG charts (horizontal bar, grouped bar, donut, line, lollipop, area, radar) for HTML or MDX. Produces accessible markup (role=img,…"
+    },
+    "skills/blog-cluster": {
+      "name": "blog-cluster",
+      "description": "Semantic topic cluster planning and automated execution engine for claude-blog. Performs SERP-based keyword research, groups keywords by search intent and SERP overlap, builds a hub-and-spoke cluster architecture, generates an interactive SVG cluster map, and executes the full cluster by…"
+    },
+    "skills/blog-decay": {
+      "name": "blog-decay",
+      "description": "Compare two Google Search Console page exports (current vs previous period) to flag pages whose clicks or impressions fell by a chosen threshold, with a triage hint (refresh, query shift, consolidate, prune). The 20% default is a screening heuristic, not proof of decay. Use for \"/blog decay\",…"
+    },
+    "skills/blog-discourse": {
+      "name": "blog-discourse",
+      "description": "Research what people are actually saying about a topic in the last 30 days across Reddit, X / Twitter, YouTube, Hacker News, dev.to, Medium, and other public discourse platforms. API-free; uses WebSearch with platform-targeted site operators plus recency filters. Produces DISCOURSE.md (a structured…"
+    },
+    "skills/blog-factcheck": {
+      "name": "blog-factcheck",
+      "description": "Verify statistics and claims in blog posts by fetching cited source URLs and checking if the claimed data actually appears on the page. Extracts all load-bearing claims (statistics, product or policy claims, ranking and comparative claims, named sources), validates cited URLs before fetching, and…"
+    },
+    "skills/blog-flow": {
+      "name": "blog-flow",
+      "description": "FLOW framework integration for bloggers. Evidence-led content workflow using the Find, Optimize, Win loop with stage-specific AI prompts from the FLOW knowledge base (30 blog-applicable prompts, adapted from FLOW under CC BY 4.0). Use when user says \"FLOW framework\", \"blog flow\", \"/blog flow\",…"
+    },
+    "skills/blog-geo": {
+      "name": "blog-geo",
+      "description": "Audit one blog post file for AI-citation readiness (self-contained, sourced passages, entity clarity, structure, crawler access) and score it with an internal 0-100 heuristic plus per-surface notes for AI Overviews, AI Mode, ChatGPT, Perplexity, Claude, Gemini, and Copilot. Use when the user says…"
+    },
+    "skills/blog-google": {
+      "name": "blog-google",
+      "description": "Credentialed Google API calls for a blog: PageSpeed Insights, CrUX history, Search Console performance and URL Inspection, GA4 organic traffic, Cloud NLP entities, YouTube video search, Google Ads Keyword Planner, and the Indexing API (job and livestream pages only). Uses the user's Google…"
+    },
+    "skills/blog-image": {
+      "name": "blog-image",
+      "description": "Paid Gemini image generation for blog heroes, inline illustrations, and OG cards (direct API by default, optional MCP for edits). Asks for explicit consent before the first paid call. Runs only on an explicit request: /blog image, \"generate a blog hero image\", \"blog illustration\", \"edit this blog…"
+    },
+    "skills/blog-locale-audit": {
+      "name": "blog-locale-audit",
+      "description": "Read-only audit of a folder of existing multilingual blog posts: translation coverage, parity, hreflang and canonical consistency, meta-tag parity, and stale translations, with a prioritized report. Use when the user says \"locale audit\", \"check translations\", \"multilingual audit\", \"hreflang check\",…"
+    },
+    "skills/blog-localize": {
+      "name": "blog-localize",
+      "description": "Deep cultural adaptation of an already translated blog post for one target market: local examples, CTAs, legal references, statistic sources, and formality (Sie/du, tu/vous). Built-in profiles for DACH, Francophone, Hispanic, and Japanese markets. Use when the user says \"localize blog\", \"cultural…"
+    },
+    "skills/blog-multilingual": {
+      "name": "blog-multilingual",
+      "description": "One-command multilingual blog creation. Writes a blog post, translates it into user-specified languages, applies cultural adaptation, and emits hreflang tags, sitemap entries, and a CMS-ready language map. The complete write-to-publish pipeline for international content. Orchestrates blog-write,…"
+    },
+    "skills/blog-notebooklm": {
+      "name": "blog-notebooklm",
+      "description": "Query a user's Gemini Notebook (formerly NotebookLM) for source-grounded answers through a logged-in browser session on their Google account. Uses the account's usage limits and writes browser state. Runs only on an explicit request: /blog notebooklm, \"ask my Gemini Notebook\", \"ask my NotebookLM…"
+    },
+    "skills/blog-outline": {
+      "name": "blog-outline",
+      "description": "SERP-informed outline generation with H2/H3 heading hierarchy, competitive content gap analysis, section-by-section word count targets, chart and image placement markers, optional FAQ question planning, and internal linking zones. Skeleton only: structure, H2/H3 hierarchy, word counts, optional FAQ…"
+    },
+    "skills/blog-persona": {
+      "name": "blog-persona",
+      "description": "Create and manage writing personas with NNGroup 4-dimension tone framework (Funny-Serious, Formal-Casual, Respectful-Irreverent, Enthusiastic-Matter-of-fact). Personas define readability targets, sentence length distribution, vocabulary tier, contraction frequency, and summary box label. blog-write…"
+    },
+    "skills/blog-repurpose": {
+      "name": "blog-repurpose",
+      "description": "Turn an existing blog post into draft text for other channels: X threads, LinkedIn posts, Threads/Bluesky, short-video scripts, YouTube scripts, Reddit posts, newsletter excerpts, podcast scripts. Saves drafts to files; it never posts anywhere. Never invents personal stories or results: first-hand…"
+    },
+    "skills/blog-rewrite": {
+      "name": "blog-rewrite",
+      "description": "Rewrite and optimize existing blog posts for Google SEO (E-E-A-T, helpful content) and AI citation visibility as one SEO discipline. For AI-citation-only audit (no Google work), use blog-geo instead. Replaces fabricated statistics with sourced data, applies answer-first formatting, adds images,…"
+    },
+    "skills/blog-schema": {
+      "name": "blog-schema",
+      "description": "Generate JSON-LD for ONE blog post (BlogPosting with Person, Organization, BreadcrumbList, ImageObject, VideoObject; FAQPage only as optional entity markup) in a single @graph, and check it against Google's current structured data support. Use when the user says \"generate schema\", \"json-ld for this…"
+    },
+    "skills/blog-seo-check": {
+      "name": "blog-seo-check",
+      "description": "Post-writing SEO validation with pass/fail checklist covering title tag clarity and uniqueness, meta description quality, heading hierarchy, internal/external link audit with anchor text analysis, canonical URL verification, Open Graph meta tags (og:title, og:description, og:image), Twitter Card…"
+    },
+    "skills/blog-strategy": {
+      "name": "blog-strategy",
+      "description": "Build a blog-level strategy for a niche or business: audience segments, 3-5 content pillars with hub-and-spoke clusters, competitive gaps, measurement plan, and a 90-day roadmap. Use when the user says \"blog strategy\", \"content strategy\", \"blog positioning\", \"content pillars\", \"what should I blog…"
+    },
+    "skills/blog-style": {
+      "name": "blog-style",
+      "description": "Measure writing-style statistics (sentence length, vocabulary, transitions, phrasing) from 5 to 10 posts you or your client wrote, and produce a voice profile for VOICE.md, blog-persona, and blog-write. Use for \"learn my style\", \"build a writing baseline\". It describes style; it does not detect or…"
+    },
+    "skills/blog-taxonomy": {
+      "name": "blog-taxonomy",
+      "description": "Suggest tags and categories for a blog post from its content, audit a site's tag and category health, and, only after the user approves a shown plan, sync tags and categories to WordPress, Shopify, Ghost, Strapi, or Sanity. suggest and audit are read-only; sync is dry-run by default and never…"
+    },
+    "skills/blog-translate": {
+      "name": "blog-translate",
+      "description": "Translate existing blog posts into one or more target languages with SEO-optimized localization. Produces native-quality translations that preserve markdown structure, frontmatter, schema JSON-LD, image and chart embeds, and evidence-backed explanations. Localizes keywords, meta tags, numbers,…"
+    },
+    "skills/blog-write": {
+      "name": "blog-write",
+      "description": "Write a new blog article from scratch for Google rankings and AI citations, then take it through the delivery gates. Generates the full article with template selection, answer-first formatting, Key Takeaways box, sourced statistics, licensed images, built-in SVG charts, optional FAQ and internal…"
+    }
+  }
+}

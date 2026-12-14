@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/ai-learning-science/adaptive-hint-sequence-designer": {
+      "name": "adaptive-hint-sequence-designer",
+      "description": "Generate a cascading hint sequence for a problem type, revealing progressively without giving answers. Use when designing tutoring dialogues or scaffolded worksheets."
+    },
+    "skills/ai-learning-science/ai-facilitated-collaborative-learning-designer": {
+      "name": "ai-facilitated-collaborative-learning-designer",
+      "description": "Design AI-supported collaborative tasks that structure group interaction and address participation problems. Use when students struggle to collaborate effectively on group tasks."
+    },
+    "skills/ai-learning-science/ai-feedback-design-principles": {
+      "name": "ai-feedback-design-principles",
+      "description": "Audit and redesign AI-generated feedback for pedagogical quality, timing, and learning impact. Use when building or reviewing automated feedback in digital learning tools."
+    },
+    "skills/ai-learning-science/cognitive-tutoring-architecture-designer": {
+      "name": "cognitive-tutoring-architecture-designer",
+      "description": "Map knowledge components and skill hierarchies for a cognitive tutoring system or adaptive learning platform. Use when designing intelligent tutoring software or skill-based mastery systems."
+    },
+    "skills/ai-learning-science/digital-worked-example-sequence": {
+      "name": "digital-worked-example-sequence",
+      "description": "Create an interactive digital worked example sequence with fading for online or blended delivery. Use when building e-learning modules, LMS content, or app-based instruction."
+    },
+    "skills/ai-learning-science/erroneous-example-designer": {
+      "name": "erroneous-example-designer",
+      "description": "Design deliberately flawed examples that develop error-detection skills and deepen understanding. Use when students make characteristic errors and need practice spotting mistakes."
+    },
+    "skills/ai-learning-science/formative-assessment-loop-designer": {
+      "name": "formative-assessment-loop-designer",
+      "description": "Design an adaptive assessment loop where each student response triggers the next instructional move. Use when building technology-enhanced formative assessment cycles."
+    },
+    "skills/ai-learning-science/individual-spacing-algorithm-explainer": {
+      "name": "individual-spacing-algorithm-explainer",
+      "description": "Explain and configure individual spacing algorithms using student performance data and forgetting curves. Use when personalising retention schedules in adaptive learning platforms."
+    },
+    "skills/ai-learning-science/intelligent-tutoring-dialogue-designer": {
+      "name": "intelligent-tutoring-dialogue-designer",
+      "description": "Script a multi-turn tutoring dialogue with branching responses for anticipated student difficulties. Use when designing AI tutors, chatbot interactions, or structured one-to-one support scripts."
+    },
+    "skills/ai-learning-science/learning-analytics-interpretation-guide": {
+      "name": "learning-analytics-interpretation-guide",
+      "description": "Interpret learning analytics data and translate dashboard findings into actionable teaching decisions. Use when reviewing LMS data, quiz patterns, or engagement metrics."
+    },
+    "skills/ai-learning-science/metacognitive-monitoring-ai-contexts": {
+      "name": "metacognitive-monitoring-ai-contexts",
+      "description": "Design metacognitive checkpoints that prevent AI-assisted learning from bypassing genuine understanding. Use when students use AI tools and may overestimate their own comprehension."
+    },
+    "skills/ai-learning-science/productive-failure-desirable-difficulty-designer": {
+      "name": "productive-failure-desirable-difficulty-designer",
+      "description": "Redesign a direct instruction sequence to include productive struggle before the explanation phase. Use when teaching concepts that benefit from failure-first approaches."
+    },
+    "skills/ai-learning-science/self-explanation-prompt-designer": {
+      "name": "self-explanation-prompt-designer",
+      "description": "Create self-explanation prompts that deepen understanding of worked examples, texts, or diagrams. Use when students read material passively without engaging with underlying principles."
+    },
+    "skills/ai-learning-science/worked-example-to-problem-solving-transition-designer": {
+      "name": "worked-example-to-problem-solving-transition-designer",
+      "description": "Design the transition from worked examples to independent problem-solving using expertise-reversal principles. Use when students follow examples but cannot solve problems alone."
+    },
+    "skills/ai-literacy/ai-expertise-interrogation-designer": {
+      "name": "ai-expertise-interrogation-designer",
+      "description": "Design a Funhouse Mirror activity where students use their own domain expertise to detect AI distortions, omissions, and overconfidence. Use when students know a subject well enough to evaluate AI claims about it."
+    },
+    "skills/ai-literacy/ai-hallucination-fact-check-protocol": {
+      "name": "ai-hallucination-fact-check-protocol",
+      "description": "Design a fact-checking protocol for AI-generated text, extending SIFT with AI-specific adaptations for hallucination detection. Use when students need to verify AI claims and citations."
+    },
+    "skills/ai-literacy/ai-learning-boundary-mapper": {
+      "name": "ai-learning-boundary-mapper",
+      "description": "Map which elements of an assignment benefit from AI assistance vs. which AI use undermines. Use when redesigning tasks for AI-age classrooms or setting defensible AI use policies for specific assignments."
+    },
+    "skills/ai-literacy/ai-output-critical-audit-designer": {
+      "name": "ai-output-critical-audit-designer",
+      "description": "Design a structured protocol for auditing AI-generated text against Ennis's six CT standards. Use when students need to critically evaluate AI output in any subject."
+    },
+    "skills/ai-literacy/ai-socratic-dialogue-designer": {
+      "name": "ai-socratic-dialogue-designer",
+      "description": "Design a multi-round questioning sequence for interrogating AI chatbot answers, tracking how responses shift and distinguishing genuine updates from sycophantic capitulation. Use when teaching students to probe AI critically."
+    },
+    "skills/ai-literacy/disciplinary-ai-literacy-sequence-designer": {
+      "name": "disciplinary-ai-literacy-sequence-designer",
+      "description": "Design a sequence where students compare AI's handling of the same question across disciplines, developing a mental model of where AI is reliable vs. distorting based on knowledge type."
+    },
+    "skills/ai-literacy/prompt-literacy-sequence-designer": {
+      "name": "prompt-literacy-sequence-designer",
+      "description": "Design a learning sequence teaching prompt quality — comparing vague vs. refined prompts to show why specificity and context transform AI output. Use when students use AI without understanding why output quality varies."
+    },
+    "skills/curriculum-alignment/coverage-audit": {
+      "name": "coverage-audit",
+      "description": "Takes a curriculum framework and a statutory or accreditation requirement list; produces a coverage table, gap summary, and CSV showing which framework content covers each requirement and where gaps exist."
+    },
+    "skills/curriculum-alignment/curriculum-crosswalk": {
+      "name": "curriculum-crosswalk",
+      "description": "Compares two or more band-tagged frameworks and produces a framework-neutral topic matrix showing coverage and gaps across all inputs, plus an optional reference-centric PLC crosswalk document when a reference framework is supplied."
+    },
+    "skills/curriculum-alignment/developmental-band-translator": {
+      "name": "developmental-band-translator",
+      "description": "Tags harness-decomposed curriculum items (KUDs, LTs, criteria) with a school's developmental band metadata while preserving source voice and labels. Supply the band schema; the skill derives mapping rules from it."
+    },
+    "skills/curriculum-alignment/kud-chart-author": {
+      "name": "kud-chart-author",
+      "description": "Authors or reviews Know/Understand/Do charts for competency-based learning targets across developmental bands. Handles seven input types from raw curriculum documents to existing LT sets. Routes to upstream skills when stronger inputs are available."
+    },
+    "skills/curriculum-assessment/assessment-validity-checker": {
+      "name": "assessment-validity-checker",
+      "description": "Audit a proposed assessment for construct validity, reliability, and alignment to learning objectives. Use when reviewing or quality-assuring assessments before deployment."
+    },
+    "skills/curriculum-assessment/backwards-design-unit-planner": {
+      "name": "backwards-design-unit-planner",
+      "description": "Plan a unit using backwards design from desired outcomes through assessment evidence to learning activities. Use when starting a new unit or redesigning an existing one from standards."
+    },
+    "skills/curriculum-assessment/competency-unpacker": {
+      "name": "competency-unpacker",
+      "description": "Unpack a broad standard or competency descriptor into specific, assessable success criteria and sub-skills. Use when interpreting curriculum standards or writing learning objectives."
+    },
+    "skills/curriculum-assessment/criterion-referenced-rubric-generator": {
+      "name": "criterion-referenced-rubric-generator",
+      "description": "Generate a criterion-referenced rubric with descriptive performance levels for a task or objective. Use for marking guides and general curriculum contexts. For Manning programmes where Competent = success, use coherent-rubric-logic-builder instead."
+    },
+    "skills/curriculum-assessment/curriculum-knowledge-architecture-designer": {
+      "name": "curriculum-knowledge-architecture-designer",
+      "description": "Map the epistemic structure of a subject to determine knowledge types and inform curriculum sequencing. Use when designing courses, restructuring programmes, or analysing knowledge architecture."
+    },
+    "skills/curriculum-assessment/differentiation-adapter": {
+      "name": "differentiation-adapter",
+      "description": "Adapt a classroom task for specific learner needs while preserving the core learning objective intact. Use when differentiating for SEND, EAL, gifted, ADHD, dyslexia, or anxiety."
+    },
+    "skills/curriculum-assessment/discipline-specific-critical-thinking-task-designer": {
+      "name": "discipline-specific-critical-thinking-task-designer",
+      "description": "Design discipline-specific critical thinking tasks grounded in knowledge-contingent reasoning rather than generic skills. Use when embedding higher-order thinking into subject content."
+    },
+    "skills/curriculum-assessment/formative-assessment-technique-selector": {
+      "name": "formative-assessment-technique-selector",
+      "description": "Select the right formative assessment technique for a specific learning moment, purpose, and age group. Use when choosing how to check understanding during, between, or after lessons."
+    },
+    "skills/curriculum-assessment/gap-analysis-from-student-work": {
+      "name": "gap-analysis-from-student-work",
+      "description": "Analyse student work against criteria to identify specific gaps between current performance and learning objectives. Use when reviewing submissions, planning feedback, or diagnosing learning needs."
+    },
+    "skills/curriculum-assessment/kud-knowledge-type-mapper": {
+      "name": "kud-knowledge-type-mapper",
+      "description": "Classify curriculum content into Know, Understand, and Do categories to align teaching and assessment approaches. Use when planning units, writing objectives, or selecting assessment methods."
+    },
+    "skills/curriculum-assessment/learning-progression-builder": {
+      "name": "learning-progression-builder",
+      "description": "Build a learning progression showing prerequisite-to-mastery steps for a target skill or understanding. Use when sequencing content, designing diagnostics, or mapping prerequisite gaps."
+    },
+    "skills/curriculum-assessment/project-brief-designer": {
+      "name": "project-brief-designer",
+      "description": "Design a project-based learning brief with a driving question, milestones, and assessment criteria. Use when planning PBL units, inquiry projects, or extended investigations."
+    },
+    "skills/curriculum-assessment/scope-and-sequence-designer": {
+      "name": "scope-and-sequence-designer",
+      "description": "Design a scope and sequence showing vertical and horizontal curriculum coherence across a programme or year. Use when building new programmes, restructuring subjects, or ensuring progression."
+    },
+    "skills/eal-language-development/academic-language-sentence-frame-generator": {
+      "name": "academic-language-sentence-frame-generator",
+      "description": "Generate tiered sentence frames for academic tasks that scaffold language production across proficiency levels. Use when EAL students need structured language support for classroom discourse."
+    },
+    "skills/eal-language-development/language-demand-analyser": {
+      "name": "language-demand-analyser",
+      "description": "Analyse the language demands of a classroom task to identify barriers for EAL and multilingual learners. Use when adapting tasks, planning support, or assessing linguistic accessibility."
+    },
+    "skills/eal-language-development/scaffolded-task-modifier": {
+      "name": "scaffolded-task-modifier",
+      "description": "Modify a classroom task with language scaffolds that preserve cognitive demand for EAL learners. Use when adapting existing tasks for students at different English proficiency levels."
+    },
+    "skills/eal-language-development/sheltered-instruction-lesson-modifier": {
+      "name": "sheltered-instruction-lesson-modifier",
+      "description": "Modify a lesson plan using SIOP sheltered instruction principles to support language learners across all four skills. Use when planning lessons for classes that include EAL students."
+    },
+    "skills/eal-language-development/vocabulary-tiering-tool": {
+      "name": "vocabulary-tiering-tool",
+      "description": "Tier vocabulary from a text or topic into everyday, academic, and technical categories with teaching priorities. Use when pre-teaching vocabulary or identifying language barriers in a text."
+    },
+    "skills/environmental-experiential-learning/biophilic-learning-environment-designer": {
+      "name": "biophilic-learning-environment-designer",
+      "description": "Redesign a learning space using biophilic design principles to improve focus, calm, and wellbeing. Use when classroom environment contributes to restlessness, poor attention, or stress."
+    },
+    "skills/environmental-experiential-learning/ecological-inquiry-anchor-designer": {
+      "name": "ecological-inquiry-anchor-designer",
+      "description": "Design an inquiry sequence anchored in a local ecosystem that embeds science or geography curriculum content. Use when teaching through local living systems like gardens, ponds, or hedgerows."
+    },
+    "skills/environmental-experiential-learning/experiential-learning-cycle-designer": {
+      "name": "experiential-learning-cycle-designer",
+      "description": "Structure a direct experience into a full learning cycle with concrete experience, reflection, and conceptual transfer. Use when planning field trips, simulations, or practical tasks."
+    },
+    "skills/environmental-experiential-learning/interdisciplinary-real-world-connection-mapper": {
+      "name": "interdisciplinary-real-world-connection-mapper",
+      "description": "Map curriculum connections across multiple subjects for a real-world problem or authentic context. Use when planning cross-curricular projects or connecting content to real issues."
+    },
+    "skills/environmental-experiential-learning/outdoor-learning-sequence-designer": {
+      "name": "outdoor-learning-sequence-designer",
+      "description": "Design a structured outdoor learning sequence embedding curriculum objectives in an available outdoor space. Use when planning lessons in school grounds, parks, or local natural environments."
+    },
+    "skills/environmental-experiential-learning/service-learning-project-designer": {
+      "name": "service-learning-project-designer",
+      "description": "Design a service-learning project connecting genuine community need with embedded curriculum learning. Use when planning community projects, civic engagement, or social action units."
+    },
+    "skills/explicit-instruction/checking-for-understanding-protocol-designer": {
+      "name": "checking-for-understanding-protocol-designer",
+      "description": "Design a checking-for-understanding protocol with specific techniques for each lesson stage. Use when planning systematic comprehension checks during explicit or direct instruction."
+    },
+    "skills/explicit-instruction/explicit-instruction-sequence-builder": {
+      "name": "explicit-instruction-sequence-builder",
+      "description": "Build a complete explicit instruction sequence from teacher modelling through guided practice to independent work. Use when teaching new skills, procedures, or concepts through direct instruction."
+    },
+    "skills/explicit-instruction/lesson-opening-designer": {
+      "name": "lesson-opening-designer",
+      "description": "Design a lesson opening that activates prior knowledge and connects previous learning to today's content. Use when planning lesson starters, retrieval openers, or advance organisers."
+    },
+    "skills/explicit-instruction/practice-problem-sequence-designer": {
+      "name": "practice-problem-sequence-designer",
+      "description": "Generate a scaffolded sequence of practice problems with graduated difficulty and strategic variability. Use when creating worksheets, homework sets, or independent practice materials."
+    },
+    "skills/explicit-instruction/think-aloud-script-generator": {
+      "name": "think-aloud-script-generator",
+      "description": "Script a teacher think-aloud demonstrating expert reasoning processes for a specific task. Use when modelling problem-solving, writing, reading comprehension, or analytical processes."
+    },
+    "skills/global-cross-cultural-pedagogies/cpa-sequence-designer": {
+      "name": "cpa-sequence-designer",
+      "description": "Design a Concrete-Pictorial-Abstract learning sequence for a mathematical concept using manipulatives. Use when teaching maths through Singapore method or when students struggle with abstraction."
+    },
+    "skills/global-cross-cultural-pedagogies/cross-cultural-task-validity-checker": {
+      "name": "cross-cultural-task-validity-checker",
+      "description": "Check an educational practice or task for cultural bias, WEIRD assumptions, and cross-cultural validity. Use when adapting resources for diverse contexts or questioning universal claims."
+    },
+    "skills/global-cross-cultural-pedagogies/culturally-responsive-teaching-designer": {
+      "name": "culturally-responsive-teaching-designer",
+      "description": "Redesign a lesson to centre students' cultural backgrounds, community knowledge, and lived experience. Use when making curriculum relevant and inclusive for diverse student populations."
+    },
+    "skills/global-cross-cultural-pedagogies/emergent-project-design-scaffold": {
+      "name": "emergent-project-design-scaffold",
+      "description": "Scaffold an emergent project from observed children's interests using Reggio-inspired approaches. Use when following children's fascinations into deeper inquiry in early years or primary settings."
+    },
+    "skills/global-cross-cultural-pedagogies/phenomenon-based-unit-anchor": {
+      "name": "phenomenon-based-unit-anchor",
+      "description": "Anchor a multidisciplinary unit in a real-world phenomenon that requires multiple subject lenses to understand. Use when designing integrated or phenomenon-based units across disciplines."
+    },
+    "skills/global-cross-cultural-pedagogies/place-based-inquiry-anchor": {
+      "name": "place-based-inquiry-anchor",
+      "description": "Anchor curriculum learning in a specific local place with connections to community, culture, and identity. Use when connecting academic content to students' local environment and heritage."
+    }
+  }
+}

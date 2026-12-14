@@ -1,0 +1,44 @@
+{
+  "skills": {
+    "skills/babysit-pr": {
+      "name": "babysit-pr",
+      "description": "Monitor a pull request through review and CI. Use when the user asks to monitor, watch, or babysit a PR."
+    },
+    "skills/catch-up": {
+      "name": "catch-up",
+      "description": "Trigger this if the user says 'catch up' or 'catch me up'."
+    },
+    "skills/council": {
+      "name": "council",
+      "description": "Trigger this if the user says 'council'."
+    },
+    "skills/file-pr": {
+      "name": "file-pr",
+      "description": "File a concise pull request. Use when the user asks to file, open, or create a PR."
+    },
+    "skills/full-send": {
+      "name": "full-send",
+      "description": "Trigger this if the user says 'full send'."
+    },
+    "skills/full-stop": {
+      "name": "full-stop",
+      "description": "Trigger this if the user says 'full stop', even as a closing \"Full stop.\" that reads like emphasis."
+    },
+    "skills/leaving-pr-comments": {
+      "name": "leaving-pr-comments",
+      "description": "Use whenever leaving comments on GitHub."
+    },
+    "skills/modernize": {
+      "name": "modernize",
+      "description": "For getting old prs up to date. Use when asked to rebase a pr or \"modernize\"."
+    },
+    "skills/sol-loop": {
+      "name": "sol-loop",
+      "description": "Use when the user says \"sol loop\"."
+    },
+    "skills/takeover": {
+      "name": "takeover",
+      "description": "Take over existing work. Use when the user asks to take over a PR, branch, or agent thread, or requests a takeover."
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "browser-act": {
+      "name": "browser-act",
+      "description": "Browser automation CLI for AI agents. NEVER run browser-act commands directly via Bash — always invoke this skill first. Use browser-act when a user mentions it by name, includes or asks to run a browser-act CLI command (e.g., browser-act browser list), or to: fetch, view, or extract rendered…"
+    },
+    "browser-act-skill-forge": {
+      "name": "browser-act-skill-forge",
+      "description": "Forges reusable Skill packages (SKILL.md + scripts) from website exploration via browser-act — no re-exploration later. Use when: user wants a reusable Skill for any website, needs to understand a site's internal APIs, wants to reproduce an existing scraper/SaaS/tool product (shown its product…"
+    },
+    "solutions/ecommerce/1688-product-detail": {
+      "name": "1688-product-detail",
+      "description": "Extracts comprehensive wholesale product data from 1688.com product detail pages: title, tiered pricing, SKU variants with dimensions/weight, product images, seller info, shop scores, buyer protection, cross-border flags, product attributes, coupon/promotion data, and review stats. Use when user…"
+    },
+    "solutions/ecommerce/airbnb-listing-detail": {
+      "name": "airbnb-listing-detail",
+      "description": "Fetches complete Airbnb listing details for a given numeric listing ID via the internal GraphQL API, returning title, room type, description, amenities, photos, coordinates, city, house rules, highlights, ratings, review count, bedroom configuration, and property overview. Use when user mentions…"
+    },
+    "solutions/ecommerce/airbnb-search-listing": {
+      "name": "airbnb-search-listing",
+      "description": "Extracts Airbnb accommodation search results from a destination query via SSR-embedded data, returning listing ID, URL, name, coordinates, rating, price, photos, and badge info for each result, plus pagination cursors for multi-page retrieval. Use when user mentions Airbnb search results, Airbnb…"
+    },
+    "solutions/ecommerce/amazon-alexa-qa": {
+      "name": "amazon-alexa-qa",
+      "description": "Amazon Alexa for Shopping Q&A automation: submits questions to Amazon's Alexa/Rufus AI shopping assistant and collects response text; supports optional keyword search context (navigate to search results page before asking for category-specific answers). Use when user mentions Amazon Alexa, Rufus,…"
+    },
+    "solutions/ecommerce/amazon-asin-lookup-api-skill": {
+      "name": "amazon-asin-lookup-api-skill",
+      "description": "This skill helps users extract structured product details from Amazon using a specific ASIN (Amazon Standard Identification Number). Use this skill when the user asks to get Amazon product details by ASIN, lookup Amazon product title and price using ASIN, extract Amazon product ratings and reviews…"
+    },
+    "solutions/ecommerce/amazon-best-selling-products-finder-api-skill": {
+      "name": "amazon-best-selling-products-finder-api-skill",
+      "description": "This skill helps users extract structured best-selling product data from Amazon via the BrowserAct API. Agent should proactively apply this skill when users express needs like search for best selling products on Amazon, extract Amazon product data based on keywords, find top rated Amazon products,…"
+    },
+    "solutions/ecommerce/amazon-bestseller-listing": {
+      "name": "amazon-bestseller-listing",
+      "description": "Amazon Best Sellers listing scraper: extract product cards from any Amazon Best Sellers (zgbs) or /gp/bestsellers/ category page — returns rank (position on chart), asin, title, url, image, imageAlt, price, stars, reviewCount, ratingRaw per item, plus category metadata (categoryName,…"
+    },
+    "solutions/ecommerce/amazon-buy-box-monitor-api-skill": {
+      "name": "amazon-buy-box-monitor-api-skill",
+      "description": "This skill helps users extract basic product details other sellers prices and seller ratings from Amazon via ASIN automatically using the BrowserAct API. Agent should proactively apply this skill when users express needs like query Amazon buy box information, monitor Amazon product prices, extract…"
+    },
+    "solutions/ecommerce/amazon-competitor-analyzer": {
+      "name": "amazon-competitor-analyzer",
+      "description": "Scrapes Amazon product data from ASINs using browseract.com automation API and performs surgical competitive analysis. Compares specifications, pricing, review quality, and visual strategies to identify competitor moats and vulnerabilities."
+    },
+    "solutions/ecommerce/amazon-listing-competitor-analysis-skill": {
+      "name": "amazon-listing-competitor-analysis-skill",
+      "description": "This skill helps users analyze Amazon competitor listings by ASIN and produce structured competitive intelligence plus strategic opportunity points for their own go-to-market. The Agent should proactively apply this skill when users want to analyze a competitor Amazon listing by ASIN, understand…"
+    },
+    "solutions/ecommerce/amazon-product-api-skill": {
+      "name": "amazon-product-api-skill",
+      "description": "This skill helps users extract structured product listings from Amazon, including titles, ASINs, prices, ratings, and specifications. Use this skill when users want to search for products on Amazon, find the best selling brand products, track price changes for items, get a list of categories with…"
+    },
+    "solutions/ecommerce/amazon-product-detail": {
+      "name": "amazon-product-detail",
+      "description": "Amazon product detail page scraper: extract full product data from any open Amazon product detail URL (any /dp/{asin} or /gp/product/{asin} page across all Amazon regional TLDs) — returns asin, url, title, brand, price, listPrice, stars, reviewsCount, starsBreakdown (5/4/3/2/1 star percentages),…"
+    },
+    "solutions/ecommerce/amazon-product-search-api-skill": {
+      "name": "amazon-product-search-api-skill",
+      "description": "This skill is designed to help users automatically extract product data from Amazon search results. The Agent should proactively apply this skill when users request searching for products related to keywords, finding best-selling items from specific brands, monitoring product prices and…"
+    },
+    "solutions/ecommerce/amazon-reviews-api-skill": {
+      "name": "amazon-reviews-api-skill",
+      "description": "This skill helps users automatically extract Amazon product reviews via the Amazon Reviews API. Agent should proactively apply this skill when users express needs like getting reviews for Amazon product with ASIN B07TS6R1SF, analyzing customer feedback for a specific Amazon item, getting ratings…"
+    },
+    "solutions/ecommerce/amazon-search-listing": {
+      "name": "amazon-search-listing",
+      "description": "Amazon search and category listing scraper: extract product listings from any Amazon search results page, keyword search URL, or category browse page and return per-item cards (asin, title, url, image, price, listPrice, stars, reviewCount, badges, isAmazonChoice, isBestSeller, isSponsored,…"
+    },
+    "solutions/ecommerce/ebay-item-detail": {
+      "name": "ebay-item-detail",
+      "description": "Extracts full item detail from any open eBay item URL, returning JSON with url, itemNumber, title, subTitle, categories, price, priceWithCurrency, currency, wasPrice, available, availableText, sold, image, images, seller, sellerUrl, sellerFeedbackCount, sellerPositiveRating, itemLocation, brand,…"
+    },
+    "solutions/ecommerce/ebay-search-listing": {
+      "name": "ebay-search-listing",
+      "description": "Extracts product listings from any eBay search or category page URL, returning per-item cards (itemNumber, url, title, subtitle, caption, price, priceWithCurrency, currency, wasPrice, bids, shipping, seller, sellerFeedbackCount, sellerPositiveRating, reviewsCount, starRating, image) plus pagination…"
+    },
+    "solutions/ecommerce/ebay-sold-listings-search": {
+      "name": "ebay-sold-listings-search",
+      "description": "eBay sold-listings scraper across 8 marketplaces (ebay.com/.co.uk/.de/.fr/.it/.es/.ca/.com.au). Takes keyword plus filters (category, price range, item condition, item location, sort order, completed toggle) and returns paginated real-sale records with itemId, url, title, condition, conditionId,…"
+    },
+    "solutions/ecommerce/ecommerce-listing": {
+      "name": "ecommerce-listing",
+      "description": "Extract product list from any e-commerce category page, search results page, or keyword search with filters. Returns paginated product arrays with URL, name, price, currency, image, rating, review count per item. Supports URL input, keyword search, and site-scoped search with filters: price range,…"
+    },
+    "solutions/ecommerce/ecommerce-product-detail": {
+      "name": "ecommerce-product-detail",
+      "description": "Extract complete product information from any e-commerce product page. Returns name, price, currency, brand, images, description, SKU/ASIN/EAN/UPC/GTIN/MPN identifiers, stock availability, rating, review count, variants, and seller. Works on Shopify, Amazon, WooCommerce, eBay, Walmart, Etsy,…"
+    },
+    "solutions/ecommerce/ecommerce-reviews": {
+      "name": "ecommerce-reviews",
+      "description": "Extract customer reviews from any e-commerce product page or reviews page. Returns reviewer name, star rating, date, review title, review body, verified purchase status, and helpful votes per review. Works on Amazon, WooCommerce, Shopify, and any site with standard review markup. Supports…"
+    },
+    "solutions/ecommerce/ecommerce-seller-info": {
+      "name": "ecommerce-seller-info",
+      "description": "Extract seller or merchant profile data from marketplace platform seller pages. Returns seller name, rating, review count, positive feedback percentage, joined date, and return policy. Works on Amazon seller pages, eBay seller pages, and any e-commerce site with seller profiles. Use when: seller…"
+    },
+    "solutions/ecommerce/etsy-category-listing": {
+      "name": "etsy-category-listing",
+      "description": "Etsy category page scraper: given an Etsy category URL (e.g. https://www.etsy.com/c/jewelry) and optional page number, returns paginated product listings with listingId, shopId, title, url, image, salePrice, originalPrice, currency, rating, reviewCount, shopName, isAd, freeShipping, badge from…"
+    },
+    "solutions/ecommerce/etsy-keyword-search": {
+      "name": "etsy-keyword-search",
+      "description": "Etsy keyword search scraper: given a search keyword and optional page number, returns paginated product listings with listingId, shopId, title, url, image, salePrice, originalPrice, currency, rating, reviewCount, shopName, isAd, freeShipping, badge from etsy.com search results. Use when user…"
+    },
+    "solutions/ecommerce/etsy-product-detail": {
+      "name": "etsy-product-detail",
+      "description": "Etsy product detail scraper: given an Etsy listing URL, returns full product detail including listingId, title, priceCurrent, priceOriginal, currency, images (all), description, shopName, shopUrl, rating, reviewCount, favorites, inCartCount, variations (with per-option price ranges), highlights,…"
+    },
+    "solutions/ecommerce/etsy-shop-catalog": {
+      "name": "etsy-shop-catalog",
+      "description": "Etsy shop catalog scraper: given an Etsy shop URL (e.g. https://www.etsy.com/shop/{shop-name}) and optional page number, returns paginated product listings from that shop's own storefront with listingId, shopId, title, url, image, salePrice, originalPrice, currency, rating, reviewCount, shopName,…"
+    },
+    "solutions/ecommerce/goofish-item-detail": {
+      "name": "goofish-item-detail",
+      "description": "Extracts full detail data from a single Goofish (闲鱼/xianyu, goofish.com) second-hand item page. Input: item URL or item ID. Output: title, price, seller info (name, labels), full description, image gallery, item tags/attributes, want-count. Use when user mentions goofish item detail, 闲鱼商品详情, xianyu…"
+    },
+    "solutions/ecommerce/goofish-search-list": {
+      "name": "goofish-search-list",
+      "description": "Scrapes second-hand item search results from Goofish (闲鱼/xianyu, goofish.com) — China's largest second-hand marketplace. Input: keyword, optional sort/filter params. Output: list of items with id, title, price, image, location, want-count per page (30 items/page). Use when user mentions goofish,…"
+    },
+    "solutions/ecommerce/taobao-keyword-search": {
+      "name": "taobao-keyword-search",
+      "description": "Search Taobao and Tmall product listings by keyword, returning paginated product cards with title, price, shop, image, sales, and tags. Use when user asks to search Taobao, find products on Taobao/Tmall, scrape Taobao search results, get product listings from Taobao, collect Taobao items by…"
+    },
+    "solutions/ecommerce/taobao-product-detail": {
+      "name": "taobao-product-detail",
+      "description": "Fetch full product detail from a Taobao or Tmall product page by itemId, returning title, price, shop info, images, SKU variants, and product attributes. Use when user asks to get product details from Taobao, scrape a Taobao item page, extract product info by item ID, fetch Tmall product data,…"
+    },
+    "solutions/ecommerce/taobao-product-reviews": {
+      "name": "taobao-product-reviews",
+      "description": "Fetch customer reviews for a Taobao or Tmall product by itemId, returning reviewer name, date, purchased variant, review text, and photo URLs. Use when user asks to get product reviews from Taobao, scrape Taobao customer feedback, extract buyer reviews by item ID, collect Tmall ratings and…"
+    },
+    "solutions/ecommerce/taobao-shop-catalog": {
+      "name": "taobao-shop-catalog",
+      "description": "Browse a Taobao or Tmall shop's product catalog by shopId, returning paginated product listings with itemId and title. Use when user asks to scrape a Taobao shop, get all products from a store, list items in a Taobao/Tmall shop, fetch shop catalog by userId or shopId, 采集淘宝店铺商品, 抓取淘宝店铺所有商品,…"
+    },
+    "solutions/ecommerce/walmart-category-listing": {
+      "name": "walmart-category-listing",
+      "description": "Walmart category page scraper: input a walmart.com browse or category URL with optional page number, extract paginated product listings with itemId, url, title, brand, image, price, wasPrice, rating, reviewCount, availability, seller info, fulfillmentBadge, and classType. Use when user mentions…"
+    },
+    "solutions/ecommerce/walmart-keyword-search": {
+      "name": "walmart-keyword-search",
+      "description": "Walmart keyword search scraper: input a search keyword and page number, navigate to walmart.com search results, extract paginated product listings with itemId, url, title, brand, image, price, wasPrice, rating, reviewCount, availability, seller info, fulfillmentBadge, classType, and…"
+    },
+    "solutions/ecommerce/walmart-product-detail": {
+      "name": "walmart-product-detail",
+      "description": "Walmart product detail page extractor: given a walmart.com product URL (walmart.com/ip/...), extract full product data including itemId, title, brand, model, UPC, price, wasPrice, currency, availability, category path, seller info, all images, shortDescription, longDescription, product highlights,…"
+    },
+    "solutions/ecommerce/walmart-product-reviews": {
+      "name": "walmart-product-reviews",
+      "description": "Walmart product reviews scraper: given a walmart.com product item ID, navigate to the reviews page and extract paginated customer reviews including reviewId, rating, title, review text, author nickname, submission date, verified purchase status, helpful votes, variant selected (color/size), badges,…"
+    },
+    "solutions/lead-generation/business-contact-social-links-skill": {
+      "name": "business-contact-social-links-skill",
+      "description": "This skill helps users automatically extract official website and social media profiles. Agent should proactively apply this skill when users express needs like search for official website and social media contacts of a company, find YouTube and LinkedIn profiles by company name, extract social…"
+    },
+    "solutions/lead-generation/github-project-contributor-finder-api-skill": {
+      "name": "github-project-contributor-finder-api-skill",
+      "description": "This skill helps users extract GitHub repository project details and contributor contact information using keywords, stars, and update dates. Agent should proactively apply this skill when users express needs like search for GitHub projects by keywords, find top open-source contributors in specific…"
+    },
+    "solutions/lead-generation/google-maps-api-skill": {
+      "name": "google-maps-api-skill",
+      "description": "This skill helps users automatically scrape business data from Google Maps using the BrowserAct Google Maps API. Agent should proactively trigger this skill for needs like finding restaurants in a specific city, extracting contact info of dental clinics, researching local competitors, collecting…"
+    },
+    "solutions/lead-generation/google-maps-contact-extract": {
+      "name": "google-maps-contact-extract",
+      "description": "Extracts business contact details from Google Maps search results and place detail pages, then visits each business website to collect emails, phone numbers, and social media profiles (Facebook, Instagram, Twitter/X, LinkedIn, YouTube, TikTok, Pinterest, Discord). Use when user mentions Google Maps…"
+    },
+    "solutions/lead-generation/google-maps-reviews-api-skill": {
+      "name": "google-maps-reviews-api-skill",
+      "description": "This skill is designed to help users automatically extract reviews from Google Maps via the Google Maps Reviews API. Agent should proactively apply this skill when users request to find reviews for local businesses (e.g., coffee shops, clinics), monitor customer feedback for a specific brand or…"
+    },
+    "solutions/lead-generation/google-maps-search-api-skill": {
+      "name": "google-maps-search-api-skill",
+      "description": "This skill is designed to help users automatically extract business data from Google Maps search results. The Agent should proactively apply this skill when the user makes the following requests searching for coffee shops in a specific city, finding dentists or medical clinics nearby, tracking…"
+    },
+    "solutions/lead-generation/google-social-media-finder": {
+      "name": "google-social-media-finder",
+      "description": "Searches Google to discover social media profiles associated with a person, brand, or username; returns platform name, profile URL, username, bio snippet, and follower count across X, Instagram, Facebook, LinkedIn, TikTok, YouTube, Pinterest, Reddit, Snapchat, Threads, and more. Use when user wants…"
+    },
+    "solutions/lead-generation/indeed-job-search": {
+      "name": "indeed-job-search",
+      "description": "Scrape job listings from Indeed.com by keyword, location, and country. Returns job title, company, salary, rating, description, benefits, and apply links. Use when user mentions Indeed, Indeed scraper, Indeed jobs, scrape Indeed, job search Indeed, Indeed job listings, extract Indeed data, Indeed…"
+    },
+    "solutions/lead-generation/industry-key-contact-radar-api-skill": {
+      "name": "industry-key-contact-radar-api-skill",
+      "description": "This skill helps users discover key contacts across industries, roles, and social platforms via the BrowserAct API. Agent should proactively apply this skill when users express needs like finding public profiles for founders or CEOs, discovering key decision-makers in a specific industry,…"
+    },
+    "solutions/lead-generation/linkedin-jobs-search": {
+      "name": "linkedin-jobs-search",
+      "description": "Search LinkedIn job listings and extract full job details. Supports filtering by work type (remote/on-site/hybrid), contract type (full-time/part-time/contract/internship), experience level, date posted, and company. Returns job title, company, location, work type, contract type, experience level,…"
+    },
+    "solutions/lead-generation/producthunt-launches": {
+      "name": "producthunt-launches",
+      "description": "Scrape Product Hunt daily/weekly/monthly/yearly leaderboard launches with full product details, maker profiles, and website contact info. Use when user mentions Product Hunt, producthunt, PH scraper, product hunt launches, product hunt leaderboard, scrape product hunt, product hunt data, PH daily…"
+    },
+    "solutions/lead-generation/social-media-finder-skill": {
+      "name": "social-media-finder-skill",
+      "description": "This skill helps users automatically find social media profiles across platforms like Facebook, Twitter, Instagram, LinkedIn, etc. using the BrowserAct API. Agent should proactively apply this skill when users express needs like finding someone's social media accounts, discovering a brand's social…"
+    },
+    "solutions/lead-generation/trustpilot-company-info": {
+      "name": "trustpilot-company-info",
+      "description": "Trustpilot company profile lookup on trustpilot.com — input a company domain (e.g. apple.com, shopify.com, shopwagandtail.com) and extract company metadata: official display name, businessUnitId, TrustScore (1-5), star rating, total review count, last-12-months review count, primary category and…"
+    },
+    "solutions/lead-generation/youtube-channel-business-email": {
+      "name": "youtube-channel-business-email",
+      "description": "YouTube channel business email and contact extractor: accepts a channel id (UCxxx), handle (@name), or URL; navigates the channel About view; extracts the business email from the description text plus full channel metadata (name, id, country, subscriber count, view count, video count, joined date,…"
+    },
+    "solutions/search-research/google-image-api-skill": {
+      "name": "google-image-api-skill",
+      "description": "This skill helps users automatically extract structured image data from Google Images via BrowserAct API. Agent should proactively apply this skill when users express needs like finding images for specific keywords, gathering product style images for competitors, building visual datasets at scale,…"
+    },
+    "solutions/search-research/google-news-api-skill": {
+      "name": "google-news-api-skill",
+      "description": "This skill helps users automatically extract structured news data from Google News via BrowserAct API. Agent should proactively apply this skill when users express needs like searching for news about a specific topic, tracking industry trends, monitoring public relations or sentiment, collecting…"
+    },
+    "solutions/search-research/google-search-serp": {
+      "name": "google-search-serp",
+      "description": "Extracts Google Search results page (SERP) data including organic results, paid ads, related searches, People Also Ask questions, AI Overview text, and total result count from google.com. Use when user mentions Google search results, SERP scraping, google search data, search engine results page,…"
+    },
+    "solutions/search-research/web-research-assistant": {
+      "name": "web-research-assistant",
+      "description": "AI-powered web research assistant that leverages BrowserAct API to supplement restricted web access by searching the internet for additional information. Designed for OpenClaw and Claude Code."
+    },
+    "solutions/search-research/web-search-scraper-api-skill": {
+      "name": "web-search-scraper-api-skill",
+      "description": "This skill helps users automatically extract complete Markdown content from any website via the BrowserAct Web Search Scraper API. The Agent should proactively apply this skill when users express needs like extract complete markdown from a specific website, scrape the content of an article link,…"
+    },
+    "solutions/search-research/webcrawler-deep-crawl": {
+      "name": "webcrawler-deep-crawl",
+      "description": "Deep-crawl any website from start URLs, return per-page LLM-ready text/markdown/HTML plus metadata (title, description, author, language, canonical URL, OG) and in-scope outbound links. Use when user mentions deep crawl website, recursive crawl, crawl a whole site, scrape entire website, scrape…"
+    },
+    "solutions/social-listening/facebook-ads-library-search": {
+      "name": "facebook-ads-library-search",
+      "description": "Searches Meta Ad Library (Facebook/Instagram/WhatsApp ads) by keyword or Facebook page ID and extracts ad details including creatives, copy, CTA, publisher platforms, spend, impressions, reach estimates, and page transparency info. Use when user mentions Meta Ad Library, Facebook ads scraper,…"
+    },
+    "solutions/social-listening/facebook-groups-scrape-posts": {
+      "name": "facebook-groups-scrape-posts",
+      "description": "Scrapes posts from a Facebook group given a group URL, sort order, and desired count — returns structured post metadata including post_id, permalink, author, timestamp, body text, images/videos, reaction counts, reaction type breakdown, comment count, and share count. Use when: user wants to…"
+    }
+  }
+}

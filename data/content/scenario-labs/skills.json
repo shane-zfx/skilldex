@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/scenario": {
+      "name": "scenario",
+      "description": "Use when connecting an AI agent to Scenario (scenario.com) through MCP, or when a task involves generating images, video, 3D, audio, sprites, textures, or game assets. Also when picking a Scenario model, running a LoRA, refining a generation prompt, uploading reference images, waiting on generation…"
+    },
+    "skills/scenario-3d": {
+      "name": "scenario-3d",
+      "description": "Use when generating or handling 3D assets through the Scenario MCP server, including text-to-3D or image-to-3D meshes, editable meshes with named parts, GLB, FBX, OBJ, STL, or VOX files, PBR-textured or game-ready models, voxel models, multi-view reconstruction, editing a mesh by prompt, retexture,…"
+    },
+    "skills/scenario-3d-worlds": {
+      "name": "scenario-3d-worlds",
+      "description": "Use when generating navigable 3D worlds or Gaussian splat scenes on Scenario via MCP: text-to-world, image-to-world, a 360 panorama or skybox turned into a walkable splat, multi-view photos or a video walkthrough reconstructed as a splat, or one object photo to splat. Keywords: World Labs Marble…"
+    },
+    "skills/scenario-ace-step": {
+      "name": "scenario-ace-step",
+      "description": "Use when creating or editing music with ACE-Step models on Scenario via MCP: text-to-music songs with sung vocals from a lyric sheet, instrumental tracks, covering or restyling an existing song, repainting one section in place, changing sung lyrics, adding an instrument layer, completing a partial…"
+    },
+    "skills/scenario-ad-variants": {
+      "name": "scenario-ad-variants",
+      "description": "Use when making multiple independent ad or campaign edits from existing footage with Scenario: hook, CTA, copy, end-card, placement, or targeted visual variants. Also for revising one variant or resuming a partially completed batch. Not for a new commercial from a still image, ordinary single-clip…"
+    },
+    "skills/scenario-admin-analytics": {
+      "name": "scenario-admin-analytics",
+      "description": "Use when answering Scenario admin analytics questions about Creative Unit consumption, most-used models, usage by user or project, AI adoption observability, cached usage data, CSV exports, enterprise PDF reports with charts, or a local analytics dashboard. Keywords: usage API, CU, analytics,…"
+    },
+    "skills/scenario-asset-analysis": {
+      "name": "scenario-asset-analysis",
+      "description": "Use when finished Scenario assets have to give something back: a caption for a dataset or alt text, a reusable style description, a verdict against a brief, a canny, depth, pose, or segmentation control map for the next model, or the asset itself found again by text, tags, or visual similarity and…"
+    },
+    "skills/scenario-audio": {
+      "name": "scenario-audio",
+      "description": "Use when generating or handling audio on Scenario via MCP. Triggers include music tracks, full-length songs with vocals written from lyrics, background scores, soundtracks, game sound effects, SFX, foley, ambience, looping audio, voiceover, narration, speech, TTS, text-to-speech, dialogue, voice…"
+    },
+    "skills/scenario-blender": {
+      "name": "scenario-blender",
+      "description": "Use when an agent works in an open Blender scene through the Scenario for Blender extension's local MCP server (scenario-blender on 127.0.0.1:9876): connecting Claude Code, Cursor, Claude Desktop or Codex to Blender, the headless scenario_blender command, quoting and generating Scenario images, PBR…"
+    },
+    "skills/scenario-blender-2d-animation": {
+      "name": "scenario-blender-2d-animation",
+      "description": "Use when a 2D side-scroller shot, platformer cutscene, game trailer or parallax animation has to be built in Blender from Scenario-generated pictures (flat image cards, an orthographic camera, keyed jumps, rigid-body props), or when a finished shot needs a new theme or look without re-animating.…"
+    },
+    "skills/scenario-brand-kit": {
+      "name": "scenario-brand-kit",
+      "description": "Use when building a visual identity or brand kit with Scenario: a logo, wordmark, or icon as editable SVG, a color palette and typography spec, logo variants (mono, reversed, favicon), and brand applications like social templates, avatars, banners, or merchandise mockups. Also for a rebrand or…"
+    },
+    "skills/scenario-caption-studio": {
+      "name": "scenario-caption-studio",
+      "description": "Use when a video needs its spoken words on screen through Scenario via MCP: burned-in styled captions for a TikTok, Reels, or Shorts cut, ad captions for sound-off feeds, YouTube subtitles, an SRT sidecar, transcription of a clip's audio, captions translated into another language, karaoke or…"
+    },
+    "skills/scenario-chatgpt-pet-create": {
+      "name": "scenario-chatgpt-pet-create",
+      "description": "Use when creating a ChatGPT pet or Codex pet with Scenario: hatching an animated companion from a text idea, a character, mascot or brand cue, or reference photos and art; making the 1536x2288 v2 pet sprite sheet with nine animation states and sixteen look directions, the 1536x1872 v1 sheet ChatGPT…"
+    },
+    "skills/scenario-chatgpt-pet-update": {
+      "name": "scenario-chatgpt-pet-update",
+      "description": "Use when changing an existing ChatGPT pet or Codex pet sprite sheet with Scenario: fixing a broken row, frame, jump or edge, regenerating one animation state, adding the sixteen look directions to a 1536x1872 v1 sheet, giving the pet a new outfit, color or accessory, renaming it in its pet.json, or…"
+    },
+    "skills/scenario-comic-creator": {
+      "name": "scenario-comic-creator",
+      "description": "Use when a user wants to make their own comic, manga, BD, graphic novel or illustrated book with Scenario, from an idea, a script, photos or a video clip: a personalized gift, a branded or training comic, an album, a book adapted from a text, or changes to a finished one (reletter, recast,…"
+    },
+    "skills/scenario-consistency": {
+      "name": "scenario-consistency",
+      "description": "Use when one look must hold across Scenario generations: one character across scenes, a turnaround, or a video animated from its references, one product across angles, one style across icon sets, a character from an uploaded drawing, a variant off an approved baseline, or deciding when references…"
+    },
+    "skills/scenario-delete-restore": {
+      "name": "scenario-delete-restore",
+      "description": "Use when deleting Scenario assets, models, or collections through MCP, or undoing a deletion: restoring images, videos, or LoRAs deleted by mistake, finding something a user says they deleted, listing what was deleted recently, or cleaning up a project before a bulk delete. Keywords: delete,…"
+    },
+    "skills/scenario-elevenlabs": {
+      "name": "scenario-elevenlabs",
+      "description": "Use when generating or transforming audio with ElevenLabs models on Scenario via MCP: text-to-speech with inline emotion tags, music from a prompt or sectioned songs, sound effects and loops, dubbing audio or video into another language, re-voicing a recording with a preset or cloned voice, or…"
+    },
+    "skills/scenario-fan-cam": {
+      "name": "scenario-fan-cam",
+      "description": "Use when putting a person from a photo into live-broadcast crowd footage with Scenario: a stadium or arena fan-cam reaction, a jumbotron or kiss-cam moment, a spectator cutaway at a match or concert, a courtside or front-row sighting, or a personalized sports-TV still that then animates into video.…"
+    },
+    "skills/scenario-formats": {
+      "name": "scenario-formats",
+      "description": "Use when one approved visual, image or video, must ship at many sizes or placements through Scenario: adapting a master to 1:1, 4:5, 9:16, or 16:9, social formats for feeds and stories, YouTube thumbnails, storefront capsules and app store graphics, marketplace product images, link previews,…"
+    },
+    "skills/scenario-game-assets": {
+      "name": "scenario-game-assets",
+      "description": "Use when creating game art through Scenario MCP: sprites, sprite sheets, icons, props, loot, tilesets and autotile terrain transitions, seamless tiles, isometric buildings, top-down maps, pixel art, UI buttons and panels, parallax background layers or depth planes for side-scrollers, and character…"
+    },
+    "skills/scenario-game-ua-ads": {
+      "name": "scenario-game-ua-ads",
+      "description": "Use when making a finished mobile game user-acquisition (UA) video ad with Scenario at an exact length for TikTok, Reels, Stories, Meta feed, YouTube Shorts, or ad networks: from a one-line concept or the game's own screenshots, screen recording, gameplay video, characters, icon, or UI kit.…"
+    },
+    "skills/scenario-gemini-image": {
+      "name": "scenario-gemini-image",
+      "description": "Use when generating or editing images with Google's Gemini image models (Nano Banana) on Scenario via MCP: text-to-image, natural-language instruction editing, identity locking or style transfer from reference images, multi-image fusion, pulling stills from a video clip, Google Search grounding,…"
+    },
+    "skills/scenario-gemini-omni": {
+      "name": "scenario-gemini-omni",
+      "description": "Use when generating, extending, editing, or upscaling video with Gemini Omni models on Scenario via MCP: text-to-video, image-to-video from first and last frames, reference-to-video keeping a character, product, or place consistent, appending footage to a clip, restyling footage by prompt, native…"
+    },
+    "skills/scenario-gpt-image": {
+      "name": "scenario-gpt-image",
+      "description": "Use when generating or editing images with OpenAI's GPT Image models on Scenario via MCP: text-to-image, edits from reference images, inpainting with an alpha mask, in-image text for logos and infographics, transparent cutouts, pixel sizing up to 4K, quality tiers up to xhigh and max, input…"
+    },
+    "skills/scenario-grok-imagine-image": {
+      "name": "scenario-grok-imagine-image",
+      "description": "Use when generating or editing images with Grok Imagine models on Scenario via MCP: text-to-image, instruction editing with up to three reference images, posters, packaging, ads, or infographics with exact in-image text, photoreal shots from camera and lighting cues, extended aspect ratios up to…"
+    },
+    "skills/scenario-grok-imagine-video": {
+      "name": "scenario-grok-imagine-video",
+      "description": "Use when generating or editing video with Grok Imagine models on Scenario via MCP: text-to-video, image-to-video from a first frame, reference-to-video with @image tags for consistent people, products, or clothing, prompt-based editing, extending a clip from its last frame, native audio with…"
+    },
+    "skills/scenario-happywan-films": {
+      "name": "scenario-happywan-films",
+      "description": "Use when making a long single-pass video, short film, animation, or music video with Alibaba's HappyWan or HappyWan Prime on Scenario via MCP: 15 to 45 second multi-shot clips with native sound and dialogue, many reference images, a blockout or playblast as video reference, a song as audio…"
+    },
+    "skills/scenario-identity-library": {
+      "name": "scenario-identity-library",
+      "description": "Use when a named character or prop must become a reusable identity in Scenario: creating a character or prop from a brief or interview, building its approved image collection (character: <name> or props: <name>), assembling a character sheet or turnaround, or generating new images of an established…"
+    },
+    "skills/scenario-ideogram": {
+      "name": "scenario-ideogram",
+      "description": "Use when generating or editing images with Ideogram models on Scenario via MCP: posters, logos, menus, packaging, or signage with exact in-image text, editing an image in place while keeping its exact size, transparent PNG generation, background removal that keeps hair and glass edges, editable…"
+    },
+    "skills/scenario-image": {
+      "name": "scenario-image",
+      "description": "Use when generating or editing images with Scenario through MCP: text-to-image, image-to-image, instruction editing, inpainting or outpainting with a mask, background control, aspect ratio or resolution sizing, several outputs per run, or choosing between Scenario image models. Also when a run…"
+    },
+    "skills/scenario-image-editing": {
+      "name": "scenario-image-editing",
+      "description": "Use when editing an existing image on Scenario through MCP with a tool model, not a new generation: upscale or enhance to 2x, 4K, 8K, super resolution, 3D LUT color grade, color correction, posterize, solarize, vignette, film grain, blur, sharpen, glow, chromatic aberration, oilify, cubism,…"
+    },
+    "skills/scenario-inspiration": {
+      "name": "scenario-inspiration",
+      "description": "Use when a creative task has no direction yet: finding inspiration, exploring looks or styles, proposing concept directions to pick between, building a moodboard or reference board, doing visual research, mining existing assets for a style, or escaping generic AI-looking output. Also when a saved…"
+    },
+    "skills/scenario-kinetic-film": {
+      "name": "scenario-kinetic-film",
+      "description": "Use when making a launch film, game teaser, trailer, product promo or brand film from a brief in kinetic typography: huge type on every beat, whip pans, 3D letters, key art cut in, beat sync to generated music and sound effects, a 1080p or 4K render with motion blur. Not for a song the user already…"
+    },
+    "skills/scenario-kinetic-music-video": {
+      "name": "scenario-kinetic-music-video",
+      "description": "Use when turning a song into a kinetic-typography or motion-design music video, lyric video, visualizer or K-pop style MV with Scenario, landscape or vertical 9:16 for TikTok, Reels and Shorts: a generated subject sheet, style frames and footage, plus a deterministic JavaScript/three.js engine for…"
+    },
+    "skills/scenario-kling": {
+      "name": "scenario-kling",
+      "description": "Use when generating or editing video with Kling models on Scenario via MCP: text-to-video, image-to-video with start and end frames, multi-shot scenes, reference-to-video with elements, images, and clips, prompt-based video editing, motion control, lipsync, talking avatars, native audio and…"
+    },
+    "skills/scenario-luma-image": {
+      "name": "scenario-luma-image",
+      "description": "Use when generating or editing images with Luma Uni-1 models on Scenario via MCP: text-to-image, prompt-based editing of an existing image, style or character reference images with named roles, web search grounding for real-world subjects, rendering exact title text into posters, aspect ratio…"
+    },
+    "skills/scenario-luma-video": {
+      "name": "scenario-luma-video",
+      "description": "Use when generating or editing video with Luma Ray models on Scenario via MCP: cinematic text-to-video, image-to-video from a start frame, start plus end frame anchors, seamless looping clips, HDR output, restyling footage while preserving motion with edit strengths and face, pose, depth, or…"
+    },
+    "skills/scenario-mai-image": {
+      "name": "scenario-mai-image",
+      "description": "Use when generating or editing images with Microsoft MAI Image models on Scenario via MCP: photoreal or stylized text-to-image with legible in-image typography, posters, packaging, magazine covers, ads, key art, or instruction-based editing such as text swaps, recoloring, object removal or…"
+    },
+    "skills/scenario-mangaka": {
+      "name": "scenario-mangaka",
+      "description": "Use when a comic must read and look like manga, made with Scenario: a manga one-shot or chapter, right-to-left pages and spreads, screentone, speed lines and focus lines, Japanese or localized lettering and sound effects, a 4-koma strip, a shonen, shojo, seinen, josei, sports, horror or gag look,…"
+    },
+    "skills/scenario-meshy": {
+      "name": "scenario-meshy",
+      "description": "Use when creating or refining 3D assets with Meshy models on Scenario via MCP: image-to-3D from one photo or 1-4 angles, text-to-3D, retexturing a GLB, remeshing to a target polycount, UV unwrapping, auto-rigging a humanoid or four-legged character (dog, horse), or applying a library animation…"
+    },
+    "skills/scenario-minimax-music": {
+      "name": "scenario-minimax-music",
+      "description": "Use when generating music with MiniMax models on Scenario via MCP: full songs with vocals from a lyric sheet, structure tags like [Verse] and [Chorus], auto-written lyrics from a plain-language brief, instrumental tracks from a style prompt, or covering an uploaded MP3 or WAV in a new genre while…"
+    },
+    "skills/scenario-minimax-video": {
+      "name": "scenario-minimax-video",
+      "description": "Use when generating or editing video with MiniMax Hailuo models on Scenario via MCP: text-to-video, image-to-video, first and last frame anchors, reference images, videos, or audio, native stereo audio, bracketed camera commands, extending a clip, inserting a new scene into one, or recasting the…"
+    },
+    "skills/scenario-model-comparison": {
+      "name": "scenario-model-comparison",
+      "description": "Use when comparing Scenario models on the same brief through MCP: a bake-off with shared prompts and inputs, cost, generation time and quality measured side by side, choosing a default model, testing a new release against the incumbent, or finding which model handles a style, edit, or reference…"
+    },
+    "skills/scenario-model-training": {
+      "name": "scenario-model-training",
+      "description": "Use when generated assets must keep a consistent style, character, or product look and references stop scaling, or when a user asks to train a custom model through the Scenario MCP, fine-tune an image or video LoRA (MiniMax H3), clone a voice, curate a training dataset, choose a base model, set…"
+    },
+    "skills/scenario-moderation": {
+      "name": "scenario-moderation",
+      "description": "Use when a Scenario generation is blocked, refused, or returns a moderation or sensitive-content error, when a video is rejected after rendering or its audio track is flagged, when an output is flagged for likeness to a real person or for IP and copyright detection, when the same prompt passes on…"
+    },
+    "skills/scenario-motion-loops": {
+      "name": "scenario-motion-loops",
+      "description": "Use when someone wants seamless looping motion graphics for video in their own brand colors: animated backgrounds behind titles, filler for the dead seconds between AI shots, bumpers, transitions or shape animations, built as code and rendered to MP4, optionally with their mascot, product or…"
+    },
+    "skills/scenario-multi-reference": {
+      "name": "scenario-multi-reference",
+      "description": "Use when one image must be composed from several reference pictures through the Scenario MCP server, each lending one thing: the character from one, the place, pose, style, light, palette, material, outfit, or layout from others. Also when a reference leaks into the result (its object, colors, or…"
+    },
+    "skills/scenario-orbit-views": {
+      "name": "scenario-orbit-views",
+      "description": "Use when a single image of a character, creature, prop, vehicle, or building must be seen from new camera angles through the Scenario MCP server: turnarounds, a 360 orbit, views from behind, above, below, or straight down, consistent multi-angle renders on the same grounded background or on…"
+    },
+    "skills/scenario-patina-retexture": {
+      "name": "scenario-patina-retexture",
+      "description": "Use when retexturing an existing 3D asset with PATINA PBR materials through the Scenario MCP server: a GLB or Blender scene (an image-to-3D result with flat colors, a prop, a diorama) whose surfaces need basecolor, normal, roughness, metalness, and height maps per material family with geometry…"
+    },
+    "skills/scenario-playable-ads": {
+      "name": "scenario-playable-ads",
+      "description": "Use when a mobile game's gameplay recording, screenshots, existing art and sound, or only an idea or a genre name should become a playable ad: an HTML5 interactive ad or end card for Meta, Google Ads App campaigns, AppLovin, Unity Ads, Mintegral, Moloco, Liftoff, TikTok Pangle or any MRAID network.…"
+    },
+    "skills/scenario-product-shots": {
+      "name": "scenario-product-shots",
+      "description": "Use when producing product photography with Scenario from a real product photo: e-commerce packshots on white, transparent, or brand backgrounds, lifestyle scenes placing the product in an environment, hero shots for a landing page or marketplace listing, angle and colorway sets, relighting or…"
+    },
+    "skills/scenario-quality-gate": {
+      "name": "scenario-quality-gate",
+      "description": "Use when a generated Scenario image needs a quality check or a brand-brief compliance verdict before it ships: pass/warn/fail scoring, on-brand review against a configured brief, QA gating a batch, pricing or refreshing a stored verdict, or iterating a generation until it clears the gate. Keywords:…"
+    },
+    "skills/scenario-reel-recast": {
+      "name": "scenario-reel-recast",
+      "description": "Use when recreating a trending reel, TikTok or Short with a different performer: the same dance, moves, timing and camera, performed by the user's own character from a reference sheet, optionally in another outfit or a redecorated room, keeping the original song in sync. Keywords: reel recast,…"
+    },
+    "skills/scenario-refine-loop": {
+      "name": "scenario-refine-loop",
+      "description": "Use when a Scenario output must be checked and improved rather than accepted first roll: iterating a generation until it matches the brief, fixing a batch that came back off-brief, retrying failed shots methodically, wiring an automated generate, review, revise loop, or deciding whether to…"
+    },
+    "skills/scenario-report": {
+      "name": "scenario-report",
+      "description": "Use when a Scenario user wants to report a bug or request a change, on the public tracker at github.com/scenario-labs/skills or by email to support@scenario.com: turning a failed generation, MCP tool error, or unclear skill into a reproducible report, collecting trace ids with diagnostics_run,…"
+    },
+    "skills/scenario-reve": {
+      "name": "scenario-reve",
+      "description": "Use when generating or editing images with Reve models on Scenario via MCP: text-to-image from a prompt alone, instruction edits (swap poster text, recolor a product, change materials, relight or restyle a scene), merging references with consistent subjects, blending up to 6 images into one…"
+    },
+    "skills/scenario-rodin": {
+      "name": "scenario-rodin",
+      "description": "Use when generating 3D assets with Rodin Hyper3D models on Scenario via MCP: image-to-3D from up to five multiview stills, text-to-3D from a prompt, fast prototyping versus full quality tiers, quad or triangle topology, PBR materials, HighPack 4K textures, T-pose or A-pose characters for rigging,…"
+    },
+    "skills/scenario-runway": {
+      "name": "scenario-runway",
+      "description": "Use when generating or editing video with Runway models on Scenario via MCP: text-to-video or image-to-video from a first frame with Gen4.5 (cinematic motion, sequenced actions, camera choreography), or video-to-video editing of real footage with Aleph 2 (remove objects, swap products, restyle or…"
+    },
+    "skills/scenario-seedance": {
+      "name": "scenario-seedance",
+      "description": "Use when generating or editing video with Seedance models on Scenario via MCP: text-to-video, image-to-video, first and last frame anchors, reference-to-video from identity, product, or world references, prompt-based editing, extending a clip, audio-conditioned motion or voice, shot sound without…"
+    }
+  }
+}

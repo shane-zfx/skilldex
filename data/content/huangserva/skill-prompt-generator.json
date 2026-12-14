@@ -1,0 +1,100 @@
+{
+  "skills": {
+    ".claude/skills/art-master": {
+      "name": "art-master",
+      "description": "艺术风格主控 - 自动生成艺术风格提示词，支持水墨画、油画、超现实、插画等多种艺术风格"
+    },
+    ".claude/skills/design-master": {
+      "name": "design-master",
+      "description": "平面设计主控 - 自动生成平面设计提示词，支持海报、logo、插画等多种设计类型"
+    },
+    ".claude/skills/domain-classifier": {
+      "name": "domain-classifier",
+      "description": "AI领域分类器 - 智能分析提示词内容，准确判断所属领域（人像/艺术/设计/产品/视频）"
+    },
+    ".claude/skills/intelligent-prompt-generator": {
+      "name": "intelligent-prompt-generator",
+      "description": "智能提示词生成器 v2.0 - 支持人像/跨domain/设计三种模式，语义理解、常识推理、一致性检查"
+    },
+    ".claude/skills/product-master": {
+      "name": "product-master",
+      "description": "产品摄影主控 - 自动生成产品摄影提示词，支持商业拍摄、电商图片等场景"
+    },
+    ".claude/skills/prompt-analyzer": {
+      "name": "prompt-analyzer",
+      "description": "提示词分析与洞察 - 查看Prompt详情、对比差异、推荐相似提示词、元素库统计"
+    },
+    ".claude/skills/prompt-extractor": {
+      "name": "prompt-extractor",
+      "description": "自动化提取AI绘画提示词的模块化结构，从海量提示词中提炼可复用的模块组件"
+    },
+    ".claude/skills/prompt-generator": {
+      "name": "prompt-generator",
+      "description": "提示词生成器 - 根据用户主题描述智能生成完整的AI图像提示词，基于元素数据库"
+    },
+    ".claude/skills/prompt-master": {
+      "name": "prompt-master",
+      "description": "提示词主控 - 智能选择合适的领域skill并生成提示词，支持自动领域分类和调度"
+    },
+    ".claude/skills/prompt-xray": {
+      "name": "prompt-xray",
+      "description": "提示词X光透视 - 从优秀提示词中逆向提取\"如何做X\"的知识，让黑盒变透明"
+    },
+    ".claude/skills/universal-learner": {
+      "name": "universal-learner",
+      "description": "通用学习器 - 从任何领域的Prompt中自动提取可复用元素，持续学习和积累知识"
+    },
+    ".claude/skills/video-master": {
+      "name": "video-master",
+      "description": "视频生成主控 - 自动生成视频场景提示词，支持动态效果、转场、运镜等"
+    },
+    ".codex/skills/art-master": {
+      "name": "art-master",
+      "description": "艺术风格主控 - 自动生成艺术风格提示词，支持水墨画、油画、超现实、插画等多种艺术风格"
+    },
+    ".codex/skills/design-master": {
+      "name": "design-master",
+      "description": "平面设计主控 - 自动生成平面设计提示词，支持海报、logo、插画等多种设计类型"
+    },
+    ".codex/skills/domain-classifier": {
+      "name": "domain-classifier",
+      "description": "AI领域分类器 - 智能分析提示词内容，准确判断所属领域（人像/艺术/设计/产品/视频）"
+    },
+    ".codex/skills/intelligent-prompt-generator": {
+      "name": "intelligent-prompt-generator",
+      "description": "智能提示词生成器 v2.0 - 支持人像/跨domain/设计三种模式，语义理解、常识推理、一致性检查"
+    },
+    ".codex/skills/product-master": {
+      "name": "product-master",
+      "description": "产品摄影主控 - 自动生成产品摄影提示词，支持商业拍摄、电商图片等场景"
+    },
+    ".codex/skills/prompt-analyzer": {
+      "name": "prompt-analyzer",
+      "description": "提示词分析与洞察 - 查看Prompt详情、对比差异、推荐相似提示词、元素库统计"
+    },
+    ".codex/skills/prompt-extractor": {
+      "name": "prompt-extractor",
+      "description": "自动化提取AI绘画提示词的模块化结构，从海量提示词中提炼可复用的模块组件"
+    },
+    ".codex/skills/prompt-generator": {
+      "name": "prompt-generator",
+      "description": "提示词生成器 - 根据用户主题描述智能生成完整的AI图像提示词，基于元素数据库"
+    },
+    ".codex/skills/prompt-master": {
+      "name": "prompt-master",
+      "description": "提示词主控 - 智能选择合适的领域skill并生成提示词，支持自动领域分类和调度"
+    },
+    ".codex/skills/prompt-xray": {
+      "name": "prompt-xray",
+      "description": "提示词X光透视 - 从优秀提示词中逆向提取\"如何做X\"的知识，让黑盒变透明"
+    },
+    ".codex/skills/universal-learner": {
+      "name": "universal-learner",
+      "description": "通用学习器 - 从任何领域的Prompt中自动提取可复用元素，持续学习和积累知识"
+    },
+    ".codex/skills/video-master": {
+      "name": "video-master",
+      "description": "视频生成主控 - 自动生成视频场景提示词，支持动态效果、转场、运镜等"
+    }
+  }
+}

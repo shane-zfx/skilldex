@@ -1,0 +1,176 @@
+{
+  "skills": {
+    ".claude/skills/aesthetic": {
+      "name": "aesthetic",
+      "description": "Create aesthetically beautiful interfaces following proven design principles. Use when building UI/UX, analyzing designs from inspiration sites, generating design images with ai-multimodal, implementing visual hierarchy and color theory, adding micro-interactions, or creating design documentation.…"
+    },
+    ".claude/skills/ai-multimodal": {
+      "name": "ai-multimodal",
+      "description": "Process and generate multimedia content using Google Gemini API. Capabilities include analyze audio files (transcription with timestamps, summarization, speech understanding, music/sound analysis up to 9.5 hours), understand images (captioning, object detection, OCR, visual Q&A, segmentation),…"
+    },
+    ".claude/skills/backend-development": {
+      "name": "backend-development",
+      "description": "Build robust backend systems with modern technologies (Node.js, Python, Go, Rust), frameworks (NestJS, FastAPI, Django), databases (PostgreSQL, MongoDB, Redis), APIs (REST, GraphQL, gRPC), authentication (OAuth 2.1, JWT), testing strategies, security best practices (OWASP Top 10), performance…"
+    },
+    ".claude/skills/better-auth": {
+      "name": "better-auth",
+      "description": "Implement authentication and authorization with Better Auth - a framework-agnostic TypeScript authentication framework. Features include email/password authentication with verification, OAuth providers (Google, GitHub, Discord, etc.), two-factor authentication (TOTP, SMS), passkeys/WebAuthn…"
+    },
+    ".claude/skills/bunny": {
+      "name": "bunny",
+      "description": "Integrate Bunny.net services (CDN, Storage, Stream, DNS, Edge Scripting, Shield, Magic Containers, Optimizer, Database). Use when building with Bunny.net APIs, deploying to Bunny CDN, uploading files to Edge Storage, managing video streaming, configuring DNS zones, writing edge scripts, setting up…"
+    },
+    ".claude/skills/chrome-devtools": {
+      "name": "chrome-devtools",
+      "description": "Browser automation, debugging, and performance analysis using Puppeteer CLI scripts. Use for automating browsers, taking screenshots, analyzing performance, monitoring network traffic, web scraping, form automation, and JavaScript debugging."
+    },
+    ".claude/skills/code-review": {
+      "name": "code-review",
+      "description": "Use when receiving code review feedback (especially if unclear or technically questionable), when completing tasks or major features requiring review before proceeding, or before making any completion/success claims. Covers three practices - receiving feedback with technical rigor over performative…"
+    },
+    ".claude/skills/context-engineering": {
+      "name": "context-engineering",
+      "description": "Master context engineering for AI agent systems. Use when designing agent architectures, debugging context failures, optimizing token usage, implementing memory systems, building multi-agent coordination, evaluating agent performance, or developing LLM-powered pipelines. Covers context…"
+    },
+    ".claude/skills/databases": {
+      "name": "databases",
+      "description": "Work with MongoDB (document database, BSON documents, aggregation pipelines, Atlas cloud) and PostgreSQL (relational database, SQL queries, psql CLI, pgAdmin). Use when designing database schemas, writing queries and aggregations, optimizing indexes for performance, performing database migrations,…"
+    },
+    ".claude/skills/debugging": {
+      "name": "debugging",
+      "description": "Systematic debugging frameworks for finding and fixing bugs - includes root cause analysis, defense-in-depth validation, and verification protocols"
+    },
+    ".claude/skills/debugging/defense-in-depth": {
+      "name": "Defense-in-Depth Validation",
+      "description": "Validate at every layer data passes through to make bugs impossible"
+    },
+    ".claude/skills/debugging/root-cause-tracing": {
+      "name": "Root Cause Tracing",
+      "description": "Systematically trace bugs backward through call stack to find original trigger"
+    },
+    ".claude/skills/debugging/systematic-debugging": {
+      "name": "Systematic Debugging",
+      "description": "Four-phase debugging framework that ensures root cause investigation before attempting fixes. Never jump to solutions."
+    },
+    ".claude/skills/debugging/verification-before-completion": {
+      "name": "Verification Before Completion",
+      "description": "Run verification commands and confirm output before claiming success"
+    },
+    ".claude/skills/devops": {
+      "name": "devops",
+      "description": "Deploy to Cloudflare (Workers, R2, D1), Docker, GCP (Cloud Run, GKE), Kubernetes (kubectl, Helm). Use for serverless, containers, CI/CD, GitOps, security audit."
+    },
+    ".claude/skills/docs-seeker": {
+      "name": "docs-seeker",
+      "description": "Searching internet for technical documentation using llms.txt standard, GitHub repositories via Repomix, and parallel exploration. Use when user needs: (1) Latest documentation for libraries/frameworks, (2) Documentation in llms.txt format, (3) GitHub repository analysis, (4) Documentation without…"
+    },
+    ".claude/skills/document-skills/docx": {
+      "name": "docx",
+      "description": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with…"
+    },
+    ".claude/skills/document-skills/pdf": {
+      "name": "pdf",
+      "description": "Comprehensive PDF manipulation toolkit for extracting text and tables, creating new PDFs, merging/splitting documents, and handling forms. When Claude needs to fill in a PDF form or programmatically process, generate, or analyze PDF documents at scale."
+    },
+    ".claude/skills/document-skills/pptx": {
+      "name": "pptx",
+      "description": "Presentation creation, editing, and analysis. When Claude needs to work with presentations (.pptx files) for: (1) Creating new presentations, (2) Modifying or editing content, (3) Working with layouts, (4) Adding comments or speaker notes, or any other presentation tasks"
+    },
+    ".claude/skills/document-skills/xlsx": {
+      "name": "xlsx",
+      "description": "Comprehensive spreadsheet creation, editing, and analysis with support for formulas, formatting, data analysis, and visualization. When Claude needs to work with spreadsheets (.xlsx, .xlsm, .csv, .tsv, etc) for: (1) Creating new spreadsheets with formulas and formatting, (2) Reading or analyzing…"
+    },
+    ".claude/skills/frontend-design": {
+      "name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics."
+    },
+    ".claude/skills/frontend-development": {
+      "name": "frontend-dev-guidelines",
+      "description": "Frontend development guidelines for React/TypeScript applications. Modern patterns including Suspense, lazy loading, useSuspenseQuery, file organization with features directory, MUI v7 styling, TanStack Router, performance optimization, and TypeScript best practices. Use when creating components,…"
+    },
+    ".claude/skills/mcp-builder": {
+      "name": "mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK)."
+    },
+    ".claude/skills/mcp-management": {
+      "name": "mcp-management",
+      "description": "Manage Model Context Protocol (MCP) servers - discover, analyze, and execute tools/prompts/resources from configured MCP servers. Use when working with MCP integrations, need to discover available MCP capabilities, filter MCP tools for specific tasks, execute MCP tools programmatically, access MCP…"
+    },
+    ".claude/skills/media-processing": {
+      "name": "media-processing",
+      "description": "Process multimedia files with FFmpeg (video/audio encoding, conversion, streaming, filtering, hardware acceleration) and ImageMagick (image manipulation, format conversion, batch processing, effects, composition). Use when converting media formats, encoding videos with specific codecs (H.264,…"
+    },
+    ".claude/skills/mermaidjs-v11": {
+      "name": "mermaidjs-v11",
+      "description": "Create diagrams and visualizations using Mermaid.js v11 syntax. Use when generating flowcharts, sequence diagrams, class diagrams, state diagrams, ER diagrams, Gantt charts, user journeys, timelines, architecture diagrams, or any of 24+ diagram types. Supports JavaScript API integration, CLI…"
+    },
+    ".claude/skills/payment-integration": {
+      "name": "payment-integration",
+      "description": "Integrate payments with SePay (VietQR), Polar, Stripe, Paddle (MoR subscriptions), Creem.io (licensing). Checkout, webhooks, subscriptions, QR codes, multi-provider orders."
+    },
+    ".claude/skills/problem-solving": {
+      "name": "problem-solving",
+      "description": "Creative problem-solving techniques for breaking through stuck points - includes collision-zone thinking, inversion, pattern recognition, and simplification"
+    },
+    ".claude/skills/problem-solving/collision-zone-thinking": {
+      "name": "Collision-Zone Thinking",
+      "description": "Force unrelated concepts together to discover emergent properties - \"What if we treated X like Y?\""
+    },
+    ".claude/skills/problem-solving/inversion-exercise": {
+      "name": "Inversion Exercise",
+      "description": "Flip core assumptions to reveal hidden constraints and alternative approaches - \"what if the opposite were true?\""
+    },
+    ".claude/skills/problem-solving/meta-pattern-recognition": {
+      "name": "Meta-Pattern Recognition",
+      "description": "Spot patterns appearing in 3+ domains to find universal principles"
+    },
+    ".claude/skills/problem-solving/scale-game": {
+      "name": "Scale Game",
+      "description": "Test at extremes (1000x bigger/smaller, instant/year-long) to expose fundamental truths hidden at normal scales"
+    },
+    ".claude/skills/problem-solving/simplification-cascades": {
+      "name": "Simplification Cascades",
+      "description": "Find one insight that eliminates multiple components - \"if this is true, we don't need X, Y, or Z\""
+    },
+    ".claude/skills/problem-solving/when-stuck": {
+      "name": "When Stuck - Problem-Solving Dispatch",
+      "description": "Dispatch to the right problem-solving technique based on how you're stuck"
+    },
+    ".claude/skills/repomix": {
+      "name": "repomix",
+      "description": "Package entire code repositories into single AI-friendly files using Repomix. Capabilities include pack codebases with customizable include/exclude patterns, generate multiple output formats (XML, Markdown, plain text), preserve file structure and context, optimize for AI consumption with token…"
+    },
+    ".claude/skills/sequential-thinking": {
+      "name": "sequential-thinking",
+      "description": "Use when complex problems require systematic step-by-step reasoning with ability to revise thoughts, branch into alternative approaches, or dynamically adjust scope. Ideal for multi-stage analysis, design planning, problem decomposition, or tasks with initially unclear scope."
+    },
+    ".claude/skills/shopify": {
+      "name": "shopify",
+      "description": "Build Shopify applications, extensions, and themes using GraphQL/REST APIs, Shopify CLI, Polaris UI components, and Liquid templating. Capabilities include app development with OAuth authentication, checkout UI extensions for customizing checkout flow, admin UI extensions for dashboard integration,…"
+    },
+    ".claude/skills/skill-creator": {
+      "name": "skill-creator",
+      "description": "Create or update Claude skills. Use for new skills, skill references, skill scripts, optimizing existing skills, extending Claude's capabilities."
+    },
+    ".claude/skills/template-skill": {
+      "name": "template-skill",
+      "description": "Replace with description of the skill and when Claude should use it."
+    },
+    ".claude/skills/threejs": {
+      "name": "threejs",
+      "description": "Build 3D web apps with Three.js (WebGL/WebGPU). Use for 3D scenes, animations, custom shaders, PBR materials, VR/XR experiences, games, data visualizations, product configurators."
+    },
+    ".claude/skills/ui-styling": {
+      "name": "ui-styling",
+      "description": "Create beautiful, accessible user interfaces with shadcn/ui components (built on Radix UI + Tailwind), Tailwind CSS utility-first styling, and canvas-based visual designs. Use when building user interfaces, implementing design systems, creating responsive layouts, adding accessible components…"
+    },
+    ".claude/skills/web-frameworks": {
+      "name": "web-frameworks",
+      "description": "Build modern full-stack web applications with Next.js (App Router, Server Components, RSC, PPR, SSR, SSG, ISR), Turborepo (monorepo management, task pipelines, remote caching, parallel execution), and RemixIcon (3100+ SVG icons in outlined/filled styles). Use when creating React applications,…"
+    },
+    ".claude/skills/web-testing": {
+      "name": "web-testing",
+      "description": "Web testing with Playwright, Vitest, k6. E2E/unit/integration/load/security/visual/a11y testing. Use for test automation, flakiness, Core Web Vitals, mobile gestures, cross-browser."
+    }
+  }
+}

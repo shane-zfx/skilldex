@@ -1,0 +1,20 @@
+{
+  "skills": {
+    ".claude/skills/brainstorming": {
+      "name": "brainstorming",
+      "description": "IMMEDIATELY USE THIS SKILL before answering any task - internal design thinking that identifies the question type, selects applicable skills, and converges on the best approach before implementation"
+    },
+    ".claude/skills/skill-creator": {
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations."
+    },
+    "examples/officeqa/.claude/skills/brainstorming": {
+      "name": "brainstorming",
+      "description": "IMMEDIATELY USE THIS SKILL before answering any task - internal design thinking that identifies the question type, selects applicable skills, and converges on the best approach before implementation"
+    },
+    "examples/officeqa/.claude/skills/skill-creator": {
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations."
+    }
+  }
+}

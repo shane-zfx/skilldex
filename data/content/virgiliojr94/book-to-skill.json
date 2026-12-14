@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "docs/articles/fixtures/fidelity-gate/skill": {
+      "name": "synthetic-net",
+      "description": "Synthetic fixture."
+    }
+  }
+}

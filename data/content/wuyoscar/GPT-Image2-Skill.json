@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/get-prompt-from-image": {
+      "name": "get-prompt-from-image",
+      "description": "Extract image-generation prompts from reference images to recreate a whole image, borrow its style or composition for a new subject, or refine a prompt by comparing a generated image with its reference. Use with photographs, illustrations, renders, and graphic designs. Excludes standalone OCR and…"
+    },
+    "skills/gpt-image": {
+      "name": "gpt-image",
+      "description": "Find a gallery style and generate or edit images with GPT Image. Also generates stills via OpenRouter with Nano Banana 3, Seedream 5.5, FLUX 3.1 Image, Qwen Image 3 Pro or MiniMax H3 Image. Use for posters, typography, reference edits, inpainting, native GIFs, sprite animation, image-led websites,…"
+    }
+  }
+}

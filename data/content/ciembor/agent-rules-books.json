@@ -1,0 +1,60 @@
+{
+  "skills": {
+    "a-philosophy-of-software-design": {
+      "name": "a-philosophy-of-software-design",
+      "description": "Apply John Ousterhout-inspired software design rules when reducing complexity, designing module boundaries, or reviewing APIs and abstractions."
+    },
+    "clean-architecture": {
+      "name": "clean-architecture",
+      "description": "Apply Robert C. Martin-inspired architecture rules when separating business policy from frameworks, databases, UI, or infrastructure details."
+    },
+    "clean-code": {
+      "name": "clean-code",
+      "description": "Apply Robert C. Martin-inspired clean code rules when improving readability, naming, function design, responsibilities, or testable everyday code."
+    },
+    "code-complete": {
+      "name": "code-complete",
+      "description": "Apply Steve McConnell-inspired construction rules when implementing routines, variables, classes, control flow, defensive code, or tests."
+    },
+    "designing-data-intensive-applications": {
+      "name": "designing-data-intensive-applications",
+      "description": "Apply Martin Kleppmann-inspired data-system rules when designing reliability, scalability, consistency, replication, transactions, streams, or schema evolution."
+    },
+    "domain-driven-design": {
+      "name": "domain-driven-design",
+      "description": "Apply Eric Evans-inspired DDD rules when modeling a complex domain, defining bounded contexts, protecting ubiquitous language, or designing aggregates."
+    },
+    "domain-driven-design-distilled": {
+      "name": "domain-driven-design-distilled",
+      "description": "Apply Vaughn Vernon-inspired lightweight DDD rules when using bounded contexts, subdomains, context maps, and tactical modeling without excess ceremony."
+    },
+    "implementing-domain-driven-design": {
+      "name": "implementing-domain-driven-design",
+      "description": "Apply Vaughn Vernon-inspired implementation DDD rules when building aggregates, domain events, repositories, application services, or context integrations."
+    },
+    "patterns-of-enterprise-application-architecture": {
+      "name": "patterns-of-enterprise-application-architecture",
+      "description": "Apply Martin Fowler-inspired enterprise architecture rules when choosing layers, service layers, transaction scripts, domain models, repositories, mappers, or DTOs."
+    },
+    "refactoring": {
+      "name": "refactoring",
+      "description": "Apply Martin Fowler-inspired refactoring rules when improving existing code structure while preserving observable behavior."
+    },
+    "refactoring-guru": {
+      "name": "refactoring-guru",
+      "description": "Apply Refactoring.Guru-inspired rules when diagnosing code smells, choosing refactoring techniques, and stopping cleanup before uncontrolled redesign."
+    },
+    "release-it": {
+      "name": "release-it",
+      "description": "Apply Michael T. Nygard-inspired production reliability rules when designing failure handling, timeouts, retries, circuit breakers, observability, or deployment behavior."
+    },
+    "the-pragmatic-programmer": {
+      "name": "the-pragmatic-programmer",
+      "description": "Apply Hunt and Thomas-inspired pragmatic programming rules when improving engineering judgment, feedback loops, DRY knowledge, orthogonality, automation, or adaptability."
+    },
+    "working-effectively-with-legacy-code": {
+      "name": "working-effectively-with-legacy-code",
+      "description": "Apply Michael Feathers-inspired legacy-code rules when changing hard-to-test code safely with characterization tests, seams, sprout methods, or wrap methods."
+    }
+  }
+}

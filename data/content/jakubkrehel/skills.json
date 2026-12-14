@@ -1,0 +1,72 @@
+{
+  "skills": {
+    "skills/afk": {
+      "name": "afk",
+      "description": "Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're back."
+    },
+    "skills/better-accessibility": {
+      "name": "better-accessibility",
+      "description": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2."
+    },
+    "skills/better-colors": {
+      "name": "better-colors",
+      "description": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast."
+    },
+    "skills/better-interface": {
+      "name": "better-interface",
+      "description": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report."
+    },
+    "skills/better-layout": {
+      "name": "better-layout",
+      "description": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored."
+    },
+    "skills/better-motion": {
+      "name": "better-motion",
+      "description": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag."
+    },
+    "skills/better-typography": {
+      "name": "better-typography",
+      "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation."
+    },
+    "skills/better-ui": {
+      "name": "better-ui",
+      "description": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states."
+    },
+    "skills/better-writing": {
+      "name": "better-writing",
+      "description": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next."
+    },
+    "skills/break": {
+      "name": "break",
+      "description": "Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it."
+    },
+    "skills/build-design": {
+      "name": "build-design",
+      "description": "Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components."
+    },
+    "skills/explain-interface": {
+      "name": "explain-interface",
+      "description": "Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot."
+    },
+    "skills/interface-review": {
+      "name": "interface-review",
+      "description": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion."
+    },
+    "skills/state-machine": {
+      "name": "state-machine",
+      "description": "Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state."
+    },
+    "skills/upskill": {
+      "name": "upskill",
+      "description": "Studies a project and your past agent sessions on it, proposes the skills, hooks and automations that would have saved you the most time, then builds the ones you pick."
+    },
+    "skills/variant": {
+      "name": "variant",
+      "description": "Builds multiple variants of a component you're working on and helps you iterate and pick one."
+    },
+    "skills/viewport-audit": {
+      "name": "viewport-audit",
+      "description": "Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop."
+    }
+  }
+}

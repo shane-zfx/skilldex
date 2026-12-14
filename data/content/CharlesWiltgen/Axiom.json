@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "axiom-codex/skills/axiom-accessibility": {
+      "name": "axiom-accessibility",
+      "description": "Use when fixing or auditing ANY accessibility issue — VoiceOver, Dynamic Type, color contrast, touch targets, WCAG compliance, App Store accessibility review."
+    },
+    "axiom-codex/skills/axiom-ai": {
+      "name": "axiom-ai",
+      "description": "Use when implementing, testing, or evaluating ANY Apple Intelligence, on-device AI, or speech-to-text feature. Covers Foundation Models, @Generable, LanguageModelSession, Tool protocol, eval suites, model-as-judge scoring, SpeechTranscriber, CoreML."
+    },
+    "axiom-codex/skills/axiom-analyze-crash": {
+      "name": "axiom-analyze-crash",
+      "description": "Use when the user has a crash log (.ips, MetricKit JSON, legacy .crash text, .xccrashpoint bundle, or pasted text) that needs analysis."
+    },
+    "axiom-codex/skills/axiom-analyze-swift-performance": {
+      "name": "axiom-analyze-swift-performance",
+      "description": "Use when the user mentions Swift performance audit, code optimization, or performance review — ARC issues, allocation patterns, and generic specialization."
+    },
+    "axiom-codex/skills/axiom-analyze-swiftui-performance": {
+      "name": "axiom-analyze-swiftui-performance",
+      "description": "Use when the user mentions SwiftUI performance, janky scrolling, slow animations, or view update issues and wants the code scanned — expensive bodies, formatters, whole-collection dependencies, and missing lazy containers."
+    },
+    "axiom-codex/skills/axiom-analyze-test-failures": {
+      "name": "axiom-analyze-test-failures",
+      "description": "Use when the user mentions flaky tests, tests that pass locally but fail in CI, race conditions in tests, or needs to diagnose WHY a specific test fails."
+    },
+    "axiom-codex/skills/axiom-analyze-triage": {
+      "name": "axiom-analyze-triage",
+      "description": "Use when the user wants to triage a CORPUS of production crashes/hangs from an aggregator (Sentry, App Store Connect) — grouped, counted issues — rather than a single crash file."
+    },
+    "axiom-codex/skills/axiom-apple-docs": {
+      "name": "axiom-apple-docs",
+      "description": "Use when you need Apple's own documentation or a Swift compiler diagnostic explained rather than recalled."
+    },
+    "axiom-codex/skills/axiom-audit-accessibility": {
+      "name": "axiom-audit-accessibility",
+      "description": "Use when the user mentions accessibility checking, App Store submission, code review, or WCAG compliance."
+    },
+    "axiom-codex/skills/axiom-audit-camera": {
+      "name": "axiom-audit-camera",
+      "description": "Use to scan Swift code for camera, video, and audio capture issues including deprecated APIs, missing interruption handlers, threading violations, and permission anti-patterns."
+    },
+    "axiom-codex/skills/axiom-audit-codable": {
+      "name": "axiom-audit-codable",
+      "description": "Use when the user mentions Codable review, JSON encoding/decoding issues, data serialization audit, or modernizing legacy code."
+    },
+    "axiom-codex/skills/axiom-audit-concurrency": {
+      "name": "axiom-audit-concurrency",
+      "description": "Use when the user mentions concurrency checking, Swift 6 compliance, data race prevention, or async code review."
+    },
+    "axiom-codex/skills/axiom-audit-core-data": {
+      "name": "axiom-audit-core-data",
+      "description": "Use when the user mentions Core Data review, schema migration, production crashes, or data safety checking."
+    },
+    "axiom-codex/skills/axiom-audit-database-schema": {
+      "name": "axiom-audit-database-schema",
+      "description": "Use when the user mentions database schema review, migration safety, GRDB migration audit, or SQLite schema checking."
+    },
+    "axiom-codex/skills/axiom-audit-energy": {
+      "name": "axiom-audit-energy",
+      "description": "Use when the user mentions battery drain, energy optimization, power consumption audit, or pre-release energy check — timer abuse, polling patterns, continuous location, animation leaks, and background mode misuse."
+    },
+    "axiom-codex/skills/axiom-audit-foundation-models": {
+      "name": "axiom-audit-foundation-models",
+      "description": "Use when the user mentions Foundation Models review, on-device AI audit, LanguageModelSession issues, or @Generable/guardrail problems — including missing availability checks, manual JSON parsing, and guardrail handling."
+    },
+    "axiom-codex/skills/axiom-audit-grdb-performance": {
+      "name": "axiom-audit-grdb-performance",
+      "description": "Use when the user mentions GRDB performance review, slow GRDB queries, app-group database setup audit, a ValueObservation that stopped updating, or pre-release GRDB scan."
+    },
+    "axiom-codex/skills/axiom-audit-iap": {
+      "name": "axiom-audit-iap",
+      "description": "Use when the user mentions in-app purchase review, IAP audit, StoreKit issues, purchase bugs, transaction problems, or subscription management."
+    },
+    "axiom-codex/skills/axiom-audit-icloud": {
+      "name": "axiom-audit-icloud",
+      "description": "Use when the user mentions iCloud sync issues, CloudKit errors, ubiquitous container problems, or asks to audit cloud sync."
+    },
+    "axiom-codex/skills/axiom-audit-liquid-glass": {
+      "name": "axiom-audit-liquid-glass",
+      "description": "Use when the user mentions Liquid Glass review, iOS 26 UI updates, toolbar improvements, or visual effect migration."
+    },
+    "axiom-codex/skills/axiom-audit-memory": {
+      "name": "axiom-audit-memory",
+      "description": "Use when the user mentions memory leak prevention, code review for memory issues, or proactive leak checking — retain cycles, leaks, and Timer/observer patterns."
+    },
+    "axiom-codex/skills/axiom-audit-networking": {
+      "name": "axiom-audit-networking",
+      "description": "Use when the user mentions networking review, deprecated APIs, connection issues, or App Store submission prep."
+    },
+    "axiom-codex/skills/axiom-audit-resize": {
+      "name": "axiom-audit-resize",
+      "description": "Use when the user mentions window resizing support, resizable-window readiness, iPhone Mirroring compatibility, iPhone Duo readiness, scene-lifecycle migration checking, or preparing an app for the 27-cycle resizing model."
+    },
+    "axiom-codex/skills/axiom-audit-siri-ai": {
+      "name": "axiom-audit-siri-ai",
+      "description": "Use when the user mentions Siri AI readiness, tool intents, or App Skills."
+    },
+    "axiom-codex/skills/axiom-audit-spritekit": {
+      "name": "axiom-audit-spritekit",
+      "description": "Use when the user wants to audit SpriteKit game code for common issues — physics bitmask issues, draw call waste, node accumulation, and action leaks."
+    },
+    "axiom-codex/skills/axiom-audit-storage": {
+      "name": "axiom-audit-storage",
+      "description": "Use when the user mentions file storage issues, data loss, backup bloat, or asks to audit storage usage."
+    },
+    "axiom-codex/skills/axiom-audit-swiftdata": {
+      "name": "axiom-audit-swiftdata",
+      "description": "Use when the user mentions SwiftData review, @Model issues, SwiftData migration safety, or SwiftData performance checking."
+    },
+    "axiom-codex/skills/axiom-audit-swiftui-architecture": {
+      "name": "axiom-audit-swiftui-architecture",
+      "description": "Use when the user mentions SwiftUI architecture review, separation of concerns, testability issues, or \"logic in view\" problems."
+    },
+    "axiom-codex/skills/axiom-audit-swiftui-layout": {
+      "name": "axiom-audit-swiftui-layout",
+      "description": "Use when the user mentions SwiftUI layout review, adaptive layout issues, GeometryReader problems, or multi-device layout checking."
+    },
+    "axiom-codex/skills/axiom-audit-swiftui-nav": {
+      "name": "axiom-audit-swiftui-nav",
+      "description": "Use when the user mentions SwiftUI navigation issues, deep linking problems, state restoration bugs, or navigation architecture review."
+    },
+    "axiom-codex/skills/axiom-audit-testing": {
+      "name": "axiom-audit-testing",
+      "description": "Use when the user wants to audit test quality, find flaky test patterns, speed up test execution, or prepare for Swift Testing migration."
+    },
+    "axiom-codex/skills/axiom-audit-textkit": {
+      "name": "axiom-audit-textkit",
+      "description": "Use when the user mentions TextKit review, text layout issues, Writing Tools integration, or UITextView/NSTextView code review."
+    },
+    "axiom-codex/skills/axiom-audit-touch": {
+      "name": "axiom-audit-touch",
+      "description": "Use when the user mentions touch support on the Mac, touchscreen MacBook readiness, Sidecar touch, mouseDown or tracking-loop migration, or wants to audit a macOS app for touch."
+    },
+    "axiom-codex/skills/axiom-audit-ux-flow": {
+      "name": "axiom-audit-ux-flow",
+      "description": "Use when the user mentions UX flow issues, dead-end views, dismiss traps, missing empty states, broken user journeys, or wants a UX audit of their iOS app."
+    },
+    "axiom-codex/skills/axiom-build": {
+      "name": "axiom-build",
+      "description": "Use when ANY iOS or macOS build fails, a crash log needs diagnosing, a test run crashes, Xcode misbehaves, or an environment issue blocks work before code is the suspect. Covers build failures, dependency conflicts, simulator diagnostics."
+    },
+    "axiom-codex/skills/axiom-concurrency": {
+      "name": "axiom-concurrency",
+      "description": "Use when writing ANY async code, actors, or threads in an Apple-platform app, or seeing ANY concurrency error. Covers Swift 6 concurrency, @MainActor, Sendable, data races, async/await patterns."
+    },
+    "axiom-codex/skills/axiom-data": {
+      "name": "axiom-data",
+      "description": "Use when working with ANY data persistence, database, storage, CloudKit, migration, or serialization in an Apple app. Covers SwiftData, Core Data, GRDB, SQLite, Realm, CloudKit sync, file storage, Codable, migrations."
+    },
+    "axiom-codex/skills/axiom-debug-tests": {
+      "name": "axiom-debug-tests",
+      "description": "Use for closed-loop test debugging - automatically analyzes test failures, suggests fixes, and re-runs tests, up to 3 tries."
+    },
+    "axiom-codex/skills/axiom-design": {
+      "name": "axiom-design",
+      "description": "Use when making visual or interaction design decisions for an Apple app — HIG patterns, Liquid Glass, SF Symbols, typography, app entry-point and auth-flow structure."
+    },
+    "axiom-codex/skills/axiom-fix-build": {
+      "name": "axiom-fix-build",
+      "description": "Use when the user mentions Xcode build failures, build errors, or environment issues."
+    },
+    "axiom-codex/skills/axiom-games": {
+      "name": "axiom-games",
+      "description": "Use when building ANY 2D or 3D game with SpriteKit, SceneKit, or RealityKit, or adding touch controls or game controller support. Covers scene graphs, ECS, physics, actions, game loops, rendering, TouchController, GCController."
+    },
+    "axiom-codex/skills/axiom-graphics": {
+      "name": "axiom-graphics",
+      "description": "Use when working with ANY GPU rendering, Metal, OpenGL migration, shaders, 3D content, RealityKit, AR, USD/USDZ files, or display performance. Covers Metal migration, shader conversion, RealityKit ECS, RealityView, USDKit, ProMotion."
+    },
+    "axiom-codex/skills/axiom-health": {
+      "name": "axiom-health",
+      "description": "Use when working with HealthKit, WorkoutKit, health data, workouts, or fitness features on iOS or watchOS. Covers permissions, queries, background delivery, custom workouts, multidevice coordination."
+    },
+    "axiom-codex/skills/axiom-health-check": {
+      "name": "axiom-health-check",
+      "description": "Use when the user wants a comprehensive project-wide audit, full health check, or scan across all domains."
+    },
+    "axiom-codex/skills/axiom-implement-iap": {
+      "name": "axiom-implement-iap",
+      "description": "Use when the user wants to add in-app purchases, implement StoreKit 2, or set up subscriptions."
+    },
+    "axiom-codex/skills/axiom-integration": {
+      "name": "axiom-integration",
+      "description": "Use when work crosses into Apple's system surfaces rather than your own UI or data — Siri and Shortcuts, widgets, Live Activities, in-app purchase, localization, privacy prompts, alarms, timers, calendar, reminders, contacts, SharePlay, VoIP and CallKit, accessory pairing, weather, Spotlight…"
+    },
+    "axiom-codex/skills/axiom-location": {
+      "name": "axiom-location",
+      "description": "Use when implementing location services, maps, geofencing, or debugging location/MapKit issues. Covers Core Location, CLMonitor, MapKit, annotations, directions."
+    },
+    "axiom-codex/skills/axiom-macos": {
+      "name": "axiom-macos",
+      "description": "Use when building ANY macOS app — windows, menus, sandboxing, distribution, AppKit bridging or modernization (control events, state restoration, concentric corners), touch input, or macOS-specific SwiftUI patterns."
+    },
+    "axiom-codex/skills/axiom-media": {
+      "name": "axiom-media",
+      "description": "Use when working with camera, photos, audio, haptics, ShazamKit, on-device music analysis, face grouping and video highlights, screen recording, casting to non-AirPlay routes, SharePlay playback, the user's Apple Music library, lock-screen metadata, or CarPlay app design, templates, and navigation.…"
+    },
+    "axiom-codex/skills/axiom-modernize": {
+      "name": "axiom-modernize",
+      "description": "Use when the user wants to modernize iOS code, migrate from ObservableObject to @Observable, update @StateObject to @State, or adopt modern SwiftUI APIs."
+    },
+    "axiom-codex/skills/axiom-networking": {
+      "name": "axiom-networking",
+      "description": "Use when implementing or debugging ANY network connection, API call, or socket in an Apple app. Covers URLSession, Network.framework, NetworkConnection, connection diagnostics."
+    },
+    "axiom-codex/skills/axiom-optimize-build": {
+      "name": "axiom-optimize-build",
+      "description": "Use when the user mentions slow builds, build performance, or build time optimization."
+    },
+    "axiom-codex/skills/axiom-payments": {
+      "name": "axiom-payments",
+      "description": "Use when accepting ANY real-world payment — Apple Pay, Wallet passes, Tap to Pay, Orders in Wallet. NOT in-app purchase / digital content (use axiom-integration). Covers entitlements, certs, signing, App Review payment rules."
+    },
+    "axiom-codex/skills/axiom-performance": {
+      "name": "axiom-performance",
+      "description": "Use when an Apple-platform app feels slow, memory grows, battery drains, or ANY performance issue needs diagnosing. Covers memory leaks, profiling, Instruments workflows, retain cycles, optimization."
+    },
+    "axiom-codex/skills/axiom-profile-performance": {
+      "name": "axiom-profile-performance",
+      "description": "Use when the user wants automated performance profiling, headless Instruments analysis, or CLI-based trace collection, including measuring slow SwiftUI views."
+    },
+    "axiom-codex/skills/axiom-resolve-spm": {
+      "name": "axiom-resolve-spm",
+      "description": "Use when the user mentions SPM resolution failures, \"no such module\" errors, duplicate symbol linker errors, version conflicts between packages, or Swift 6 package compatibility issues."
+    },
+    "axiom-codex/skills/axiom-run-tests": {
+      "name": "axiom-run-tests",
+      "description": "Use when the user wants to run XCUITests, parse test results, view test failures, or export test attachments."
+    },
+    "axiom-codex/skills/axiom-scan-security-privacy": {
+      "name": "axiom-scan-security-privacy",
+      "description": "Use when the user mentions security review, App Store submission prep, Privacy Manifest requirements, hardcoded credentials, or sensitive data storage."
+    },
+    "axiom-codex/skills/axiom-security": {
+      "name": "axiom-security",
+      "description": "Use when storing credentials securely, encrypting data, implementing passkeys, securing AI/agentic features against prompt injection, code signing, or managing certificates and provisioning profiles."
+    },
+    "axiom-codex/skills/axiom-shipping": {
+      "name": "axiom-shipping",
+      "description": "Use when preparing an app for App Store submission, handling rejections or appeals, managing App Store Connect and Xcode Cloud, or triaging TestFlight/Sentry crash corpora. Covers checklists, metadata, privacy manifests, age ratings, export compliance."
+    }
+  }
+}

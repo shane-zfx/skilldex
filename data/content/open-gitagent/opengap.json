@@ -1,0 +1,76 @@
+{
+  "skills": {
+    "examples/full/skills/document-review": {
+      "name": "document-review",
+      "description": "Reviews financial documents (prospectuses, ADVs, marketing materials) for FINRA 2210 compliance, required disclosures, and balanced presentation. Use when reviewing financial statements, audit documents, regulatory filings, or when the user mentions compliance checks, financial audits, or document…"
+    },
+    "examples/full/skills/regulatory-analysis": {
+      "name": "regulatory-analysis",
+      "description": "Analyzes documents and processes against FINRA, SEC, Federal Reserve, and CFPB regulatory frameworks. Identifies compliance gaps, classifies findings by severity, and recommends remediation. Use when performing compliance audits, regulatory reviews, gap analyses, or verifying policy adherence to…"
+    },
+    "examples/gitagent-helper/skills/create-agent": {
+      "name": "create-agent",
+      "description": "Creates and configures agent.yaml files, writes SOUL.md personality definitions, and sets up agent directory structures with skills, tools, and knowledge. Use when the user wants to configure an agent, create agent.yaml, write SOUL.md, set up agent directory structure, or customize agent settings."
+    },
+    "examples/gitagent-helper/skills/export-agent": {
+      "name": "export-agent",
+      "description": "Converts agent definitions between frameworks — exports to Claude Code, OpenAI, CrewAI, Lyzr, and GitHub Models formats, and imports from Claude, Cursor, and CrewAI projects. Use when the user wants to convert an agent, migrate to another framework, export to LangChain/AutoGen/CrewAI, or import…"
+    },
+    "examples/gitagent-helper/skills/get-started": {
+      "name": "get-started",
+      "description": "Guides installation of gitagent and creation of first agent with scaffolding, configuration, and validation. Use when the user is new to gitagent, asks how to get started, wants to install gitagent, set up their first agent, or says 'how do I start?'"
+    },
+    "examples/gitagent-helper/skills/manage-skills": {
+      "name": "manage-skills",
+      "description": "Searches the SkillsMP registry, installs skills locally or globally, creates custom skills with SKILL.md frontmatter, and manages the skill lifecycle. Use when the user wants to find skills, add new capabilities, install a skill, browse available skills, create a custom skill, or manage the skills…"
+    },
+    "examples/gitagent-helper/skills/run-agent": {
+      "name": "run-agent",
+      "description": "Configures and runs agents with different adapters including Claude, OpenAI, CrewAI, Lyzr, and GitHub Models. Supports local execution, remote git repos, and one-shot prompts. Use when the user wants to run an agent, switch LLM providers, configure adapter settings, or launch agents from git…"
+    },
+    "examples/jason-my-claw-is-the-law-deebee-4567b4/skills/compute-ladder": {
+      "name": "compute-ladder",
+      "description": "Model selection by provider health, not task complexity. Tier 0 (local) handles most tasks. Paid models are break-glass only. Fallbacks activate on 429 or timeout — never on perceived task difficulty."
+    },
+    "examples/jason-my-claw-is-the-law-deebee-4567b4/skills/narco-check": {
+      "name": "narco-check",
+      "description": "Memory integrity audit. Detects hallucinations, circular confirmations, and state poisoning. Runs automatically after 2 consecutive failures or at nightly deep dive. Uses Opus 4.6 as the auditor model."
+    },
+    "examples/jason-my-claw-is-the-law-deebee-4567b4/skills/packet-factory": {
+      "name": "packet-factory",
+      "description": "Creates, reviews, and dispatches atomic work packets. Every task with a side effect requires an APPROVED packet before execution. Scope is immutable after approval — expansion requires a new packet."
+    },
+    "examples/llm-wiki/skills/wiki-ingest": {
+      "name": "wiki-ingest",
+      "description": "Ingest a raw source document into the wiki. Reads the source, extracts key information, creates or updates wiki pages, maintains cross-references, and logs the operation. Use when the user adds a new source or says 'ingest this'."
+    },
+    "examples/llm-wiki/skills/wiki-lint": {
+      "name": "wiki-lint",
+      "description": "Health-check the wiki for contradictions, stale claims, orphan pages, missing cross-references, and knowledge gaps. Use periodically or when the user says 'lint the wiki' or 'check wiki health'."
+    },
+    "examples/llm-wiki/skills/wiki-query": {
+      "name": "wiki-query",
+      "description": "Query the wiki to answer questions. Searches wiki pages, synthesizes answers with citations, and optionally files valuable answers back as new wiki pages. Use when the user asks a question about the knowledge base."
+    },
+    "examples/lyzr-agent/skills/research": {
+      "name": "research",
+      "description": "Researches a topic by breaking it into subtopics, gathering factual information with reasoning, and producing a structured summary with key findings and open questions. Use when the user asks to research, investigate, look up, summarize a topic, or says 'what is known about...' or 'learn about...'"
+    },
+    "examples/nvidia-deep-researcher/skills/knowledge-retrieval": {
+      "name": "knowledge-retrieval",
+      "description": "Semantic search over ingested documents using RAG (LlamaIndex/ChromaDB or Foundational RAG)"
+    },
+    "examples/nvidia-deep-researcher/skills/paper-search": {
+      "name": "paper-search",
+      "description": "Academic paper search via Google Scholar using Serper API"
+    },
+    "examples/nvidia-deep-researcher/skills/web-search": {
+      "name": "web-search",
+      "description": "Advanced web search using Tavily API for current information retrieval"
+    },
+    "examples/standard/skills/code-review": {
+      "name": "code-review",
+      "description": "Reviews code diffs and files for security vulnerabilities (OWASP Top 10), error handling, complexity, naming conventions, and performance issues. Use when the user asks to review a PR, pull request, diff, merge request, or code changes."
+    }
+  }
+}

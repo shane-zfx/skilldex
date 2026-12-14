@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".agents/skills/article-magazine": {
+      "name": "article-magazine",
+      "description": "Magazine Article (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/card-twitter": {
+      "name": "card-twitter",
+      "description": "Twitter Share Card (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/card-xiaohongshu": {
+      "name": "card-xiaohongshu",
+      "description": "Xiaohongshu Card (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/data-report": {
+      "name": "data-report",
+      "description": "Data Visualization Report (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/deck-guizang-editorial": {
+      "name": "deck-guizang-editorial",
+      "description": "Guizang Editorial E-Ink Deck (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/deck-open-slide-canvas": {
+      "name": "deck-open-slide-canvas",
+      "description": "Open-Slide 1920 Canvas Deck (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/deck-swiss-international": {
+      "name": "deck-swiss-international",
+      "description": "Swiss International Deck (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/doc-kami-parchment": {
+      "name": "doc-kami-parchment",
+      "description": "Kami Parchment Document (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/feima-design": {
+      "name": "feima-design",
+      "description": "Make designs in the chat (posters and flyers, social posts and carousels, slide decks, landing pages, prototypes, dashboards, components) using Feima Design's bundled design skills and ready-made design systems, then check them and export PDF, PNG or PowerPoint. Use whenever the user asks to…"
+    },
+    ".agents/skills/feima-design-campaign": {
+      "name": "feima-design-campaign",
+      "description": "Turn one brief into a whole campaign — one master design exported to every channel size (social, link previews, banners, display ads), plus an optional landing page and email, in every language you need, checked and shown on one campaign sheet — use whenever the user wants a campaign, a launch kit,…"
+    },
+    ".agents/skills/feima-design-critique": {
+      "name": "feima-design-critique",
+      "description": "Get a second opinion on a Feima Design artifact from a design critic, judged from its latest check screenshots, the brief and the design system against a fixed rubric, with one verdict (ship, polish or rework) and at most five fixes — use before telling the user a design is done (the feima-design…"
+    },
+    ".agents/skills/feima-design-dashboard": {
+      "name": "feima-design-dashboard",
+      "description": "Build a dashboard or KPI report from real data (a CSV, spreadsheet or JSON file), shaped for who reads it and where it goes, with charts the kit draws from the data, checked, and exported as PDF, slides, a link or an app screen — use whenever the user wants a dashboard, KPI page, metrics report,…"
+    },
+    ".agents/skills/feima-design-deck-from-source": {
+      "name": "feima-design-deck-from-source",
+      "description": "Turn a document (a report, spec, spreadsheet, PDF, existing deck, or repository files such as a CHANGELOG) into a deck or one-pager, storyline first, with every number traced back to the source — use whenever the user wants slides, a deck, a presentation or a one-pager made from an existing…"
+    },
+    ".agents/skills/feima-design-design-system-from-url": {
+      "name": "feima-design-design-system-from-url",
+      "description": "Make a design system from a website, a Figma file or a Canva design — measure its real colours, fonts, spacing and button states, write DESIGN.md and tokens.css that agree, and check the result side by side with the source before saving — use whenever the user wants a design system, brand kit,…"
+    },
+    ".agents/skills/feima-design-docs": {
+      "name": "feima-design-docs",
+      "description": "Turn a folder of Markdown documents (ADRs, RFCs, runbooks, notes) into designed HTML pages, one per file, all in one style, and keep them in step when the Markdown changes — use whenever the user wants several Markdown files (a docs folder, ADRs, RFCs, runbooks, meeting notes) turned into HTML…"
+    },
+    ".agents/skills/feima-design-edit": {
+      "name": "feima-design-edit",
+      "description": "Steer one part of an existing design in one direction — bolder, quieter, denser, roomier, simpler, more polished, sturdier, or calmer, snappier or smoother in motion — and change nothing else, with a check that proves only that part changed and a before and after to show — use whenever the user…"
+    },
+    ".agents/skills/feima-design-explore": {
+      "name": "feima-design-explore",
+      "description": "Explore 2–4 deliberately different design directions for one brief, compare them side by side, then build out the one you pick — use whenever the user explicitly asks for several options, directions, alternatives or versions of a design to compare (\"show me three directions for…\", \"a few different…"
+    },
+    ".agents/skills/feima-design-integrations": {
+      "name": "feima-design-integrations",
+      "description": "Show which services Feima Design can use directly (Canva, Figma, Notion, Google Drive, Slack, social posting), whether each is connected, and how to set one up — use whenever the user asks which integrations, connectors or services Feima Design can use, what's connected, or how to connect Canva,…"
+    },
+    ".agents/skills/feima-design-new": {
+      "name": "feima-design-new",
+      "description": "Start a new design by picking what to make (prototype, app screens, mobile app, slides, document, wireframe, animation, résumé, research, data report, poster, social post, diagram), then build it with the right recipe"
+    },
+    ".agents/skills/feima-design-portfolio": {
+      "name": "feima-design-portfolio",
+      "description": "Build a designer's portfolio from their real work — a work library of projects, facts and images (screenshots, Figma frames, live pages, kit designs) entered once, with privacy levels, redaction and alt text, then a portfolio site or interview deck from it — use whenever the user wants to build,…"
+    },
+    ".agents/skills/feima-design-poster": {
+      "name": "feima-design-poster",
+      "description": "Design a poster or flyer for print or screen, check it, and export print-ready PDFs or upload-ready images, including other sizes and one version per row of a spreadsheet — use whenever the user wants a poster, flyer, event or gig poster, print piece, handout, certificate or name card set, or wants…"
+    },
+    ".agents/skills/feima-design-preview": {
+      "name": "feima-design-preview",
+      "description": "Open a Feima Design artifact in a live browser preview, where you can see it update as it changes, click elements to comment on them, and compare check screenshots before and after — use whenever the user asks to see, show, preview or open a Feima Design artifact, or wants to comment on one…"
+    },
+    ".agents/skills/feima-design-publish": {
+      "name": "feima-design-publish",
+      "description": "Share a Feima Design artifact as a live link (a temporary no-account link, or your own Netlify, Vercel, Cloudflare Pages or GitHub Pages), or as one self-contained HTML file — use whenever the user wants to share, publish, deploy or host a Feima Design artifact, or get a link to send to teammates…"
+    },
+    ".agents/skills/feima-design-recurring": {
+      "name": "feima-design-recurring",
+      "description": "Set up a design that rebuilds itself on a schedule (a weekly report deck, next week's social posts, a refreshed one-pager), or run one such job — one job file, one supervised run, then a one-line prompt for the scheduler — use whenever the user wants a design made again every day, every week or…"
+    },
+    ".agents/skills/feima-design-redesign": {
+      "name": "feima-design-redesign",
+      "description": "Redesign a live website — audit it, take its brand and its real words, photos, hours and prices, and design a new home page and up to 3 inner pages as one linked site that fixes the problems found, marked as a concept until the owner agrees — use whenever the user wants an existing website…"
+    },
+    ".agents/skills/feima-design-site-audit": {
+      "name": "feima-design-site-audit",
+      "description": "Audit a live website with Feima Design's own checks — contrast, tap targets, phone layout, larger text, broken images, page weight and template looks — and get a short, plain-language report of the biggest problems with marked screenshots — use whenever the user wants a website audited, checked or…"
+    },
+    ".agents/skills/feima-design-social-post": {
+      "name": "feima-design-social-post",
+      "description": "Design a social media post (X, Instagram, LinkedIn, Xiaohongshu, Stories/Reels, YouTube thumbnail or video) and export upload-ready files — use whenever the user wants something to post on social media (an X/Twitter image, Instagram or LinkedIn post or carousel, Xiaohongshu cards, a Story/Reels…"
+    },
+    ".agents/skills/frame-data-chart-nyt": {
+      "name": "frame-data-chart-nyt",
+      "description": "NYT-Style Data Chart Frame (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/frame-flowchart-sticky": {
+      "name": "frame-flowchart-sticky",
+      "description": "Sticky Flowchart Frame (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/frame-glitch-title": {
+      "name": "frame-glitch-title",
+      "description": "Glitch Title Frame (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/frame-light-leak-cinema": {
+      "name": "frame-light-leak-cinema",
+      "description": "Light-Leak Cinematic Frame (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/frame-liquid-bg-hero": {
+      "name": "frame-liquid-bg-hero",
+      "description": "Liquid Background Hero (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/frame-logo-outro": {
+      "name": "frame-logo-outro",
+      "description": "Logo Outro Frame (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/frame-macos-notification": {
+      "name": "frame-macos-notification",
+      "description": "macOS Notification Banner (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/guizang-ppt": {
+      "name": "guizang-ppt",
+      "description": "Write a Brand-to-Revenue Story like a Growth Strategy Lead (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/mockup-device-3d": {
+      "name": "mockup-device-3d",
+      "description": "Device 3D Showcase (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/poster-hero": {
+      "name": "poster-hero",
+      "description": "Marketing Poster (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/ppt-keynote": {
+      "name": "ppt-keynote",
+      "description": "Keynote-style Slides (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/resume-modern": {
+      "name": "resume-modern",
+      "description": "Modern Resume (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/social-carousel": {
+      "name": "social-carousel",
+      "description": "social-carousel (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/social-reddit-card": {
+      "name": "social-reddit-card",
+      "description": "Reddit Post Card (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/social-spotify-card": {
+      "name": "social-spotify-card",
+      "description": "Spotify Now-Playing Card (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/social-x-post-card": {
+      "name": "social-x-post-card",
+      "description": "X / Twitter Post Card (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/social-youtube-thumbnail": {
+      "name": "social-youtube-thumbnail",
+      "description": "YouTube Thumbnail (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/vfx-text-cursor": {
+      "name": "vfx-text-cursor",
+      "description": "VFX Text Cursor (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".agents/skills/video-hyperframes": {
+      "name": "video-hyperframes",
+      "description": "Hyperframes Video (Feima Design) — use only when explicitly invoked, not for general design requests"
+    },
+    ".claude/skills/openspec-apply-change": {
+      "name": "openspec-apply-change",
+      "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks."
+    },
+    ".claude/skills/openspec-archive-change": {
+      "name": "openspec-archive-change",
+      "description": "Archive a completed change in the experimental workflow. Use when the user wants to finalize and archive a change after implementation is complete."
+    },
+    ".claude/skills/openspec-explore": {
+      "name": "openspec-explore",
+      "description": "Enter explore mode - a thinking partner for exploring ideas, investigating problems, and clarifying requirements. Use when the user wants to think through something before or during a change."
+    },
+    ".claude/skills/openspec-ff-change": {
+      "name": "openspec-ff-change",
+      "description": "Fast-forward through OpenSpec artifact creation. Use when the user wants to quickly create all artifacts needed for implementation without stepping through each one individually."
+    },
+    ".claude/skills/openspec-onboard": {
+      "name": "openspec-onboard",
+      "description": "Guided onboarding for OpenSpec - walk through a complete workflow cycle with narration and real codebase work."
+    },
+    ".claude/skills/openspec-propose": {
+      "name": "openspec-propose",
+      "description": "Propose a new change with all artifacts generated in one step. Use when the user wants to quickly describe what they want to build and get a complete proposal with design, specs, and tasks ready for implementation."
+    },
+    ".claude/skills/openspec-sync-specs": {
+      "name": "openspec-sync-specs",
+      "description": "Sync delta specs from a change to main specs. Use when the user wants to update main specs with changes from a delta spec, without archiving the change."
+    },
+    "packages/claude-plugin-local/skills/feima-design": {
+      "name": "feima-design",
+      "description": "Make designs in the chat (posters and flyers, social posts and carousels, slide decks, landing pages, prototypes, dashboards, components) using Feima Design's bundled design skills and ready-made design systems, then check them and export PDF, PNG or PowerPoint. Use whenever the user asks to…"
+    },
+    "packages/claude-plugin-local/skills/feima-design-campaign": {
+      "name": "feima-design-campaign",
+      "description": "Turn one brief into a whole campaign — one master design exported to every channel size (social, link previews, banners, display ads), plus an optional landing page and email, in every language you need, checked and shown on one campaign sheet — use whenever the user wants a campaign, a launch kit,…"
+    },
+    "packages/claude-plugin-local/skills/feima-design-critique": {
+      "name": "feima-design-critique",
+      "description": "Get a second opinion on a Feima Design artifact from a design critic, judged from its latest check screenshots, the brief and the design system against a fixed rubric, with one verdict (ship, polish or rework) and at most five fixes — use before telling the user a design is done (the feima-design…"
+    },
+    "packages/claude-plugin-local/skills/feima-design-dashboard": {
+      "name": "feima-design-dashboard",
+      "description": "Build a dashboard or KPI report from real data (a CSV, spreadsheet or JSON file), shaped for who reads it and where it goes, with charts the kit draws from the data, checked, and exported as PDF, slides, a link or an app screen — use whenever the user wants a dashboard, KPI page, metrics report,…"
+    },
+    "packages/claude-plugin-local/skills/feima-design-deck-from-source": {
+      "name": "feima-design-deck-from-source",
+      "description": "Turn a document (a report, spec, spreadsheet, PDF, existing deck, or repository files such as a CHANGELOG) into a deck or one-pager, storyline first, with every number traced back to the source — use whenever the user wants slides, a deck, a presentation or a one-pager made from an existing…"
+    },
+    "packages/claude-plugin-local/skills/feima-design-design-system-from-url": {
+      "name": "feima-design-design-system-from-url",
+      "description": "Make a design system from a website, a Figma file or a Canva design — measure its real colours, fonts, spacing and button states, write DESIGN.md and tokens.css that agree, and check the result side by side with the source before saving — use whenever the user wants a design system, brand kit,…"
+    },
+    "packages/claude-plugin-local/skills/feima-design-docs": {
+      "name": "feima-design-docs",
+      "description": "Turn a folder of Markdown documents (ADRs, RFCs, runbooks, notes) into designed HTML pages, one per file, all in one style, and keep them in step when the Markdown changes — use whenever the user wants several Markdown files (a docs folder, ADRs, RFCs, runbooks, meeting notes) turned into HTML…"
+    }
+  }
+}

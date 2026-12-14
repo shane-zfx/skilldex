@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".github/plugins/aks-skills/skills/aks-cost-optimization": {
+      "name": "aks-cost-optimization",
+      "description": "Analyze advanced AKS cost efficiency. WHEN: \\\"AKS NAP readiness\\\", \\\"AKS bin packing\\\", \\\"AKS node scaling bottleneck\\\", \\\"AKS blocked scale-down\\\", \\\"AKS storage cost\\\". DO NOT USE AS DIRECT ENTRY FOR: overall AKS cost assessments or rightsizing/VPA/CAS/Spot (azure-kubernetes);…"
+    },
+    ".github/plugins/aks-skills/skills/aks-gpu-inference": {
+      "name": "aks-gpu-inference",
+      "description": "Diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence. WHEN: 'Insufficient nvidia.com/gpu', GPU pod Pending, model-load OOM, DCGM/VRAM, KAITO Workspace not ready, or GPU autoscaling. DO NOT USE FOR: setup (airunway-aks-setup), non-GPU incidents (aks-troubleshooting),…"
+    },
+    ".github/plugins/aks-skills/skills/aks-known-issues": {
+      "name": "aks-known-issues",
+      "description": "Lookup documented AKS fixes only when the prompt includes an exact catalog signature and all of its qualifiers: VMCannotFitEphemeralOSDisk; NodePoolMcVersionIncompatible; 'NodeImageVersion is not accepted'; AKS SkuNotAvailable with size, location, and zone; ZonalAllocationFailed with insufficient…"
+    },
+    ".github/plugins/aks-skills/skills/aks-network-capture": {
+      "name": "aks-network-capture",
+      "description": "Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: \\\"capture packets on an AKS node\\\", \\\"take a pcap\\\", \\\"run tcpdump on AKS\\\", \\\"prove where packets drop\\\". Use for explicit packet-capture intent after read-only diagnostics, not general…"
+    },
+    ".github/plugins/aks-skills/skills/aks-troubleshooting": {
+      "name": "aks-troubleshooting",
+      "description": "Debug live Azure Kubernetes Service (AKS) incidents with a read-only, evidence-first investigation. WHEN: pod crashes or Pending, CrashLoopBackOff, OOMKilled, ImagePullBackOff, node NotReady, DNS or ingress failure, connectivity timeout, network policy, SNAT exhaustion, node-pool scaling blocked by…"
+    },
+    ".github/plugins/aks-skills/skills/azure-search-nav": {
+      "name": "azure-search-nav",
+      "description": "Builds an Azure portal deep link to a specific blade/menu item for supported Microsoft.ContainerService, Microsoft.Kubernetes, and Microsoft.Compute resources using the aks-search-direct-mid semantic search API. WHEN: 'find where in the Azure portal to do something', 'search the portal for an…"
+    },
+    ".github/plugins/azure-advisor/skills/azure-advisor": {
+      "name": "azure-advisor",
+      "description": "Use Azure Advisor. WHEN: \\\"show recommendations\\\", \\\"top Advisor actions\\\", \\\"prioritize recommendations\\\", \\\"service retirements\\\", \\\"update status\\\". Unused-resource discovery and Cost/IdleResources requests use azure-advisor-cost-optimization; generic Cost and cross-category requests stay here.…"
+    },
+    ".github/plugins/azure-advisor/skills/azure-advisor-actionability": {
+      "name": "azure-advisor-actionability",
+      "description": "Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT USE FOR: unused-resource discovery, savings or deletion prevalidation (use azure-advisor-cost-optimization)."
+    },
+    ".github/plugins/azure-advisor/skills/azure-advisor-cost-optimization": {
+      "name": "azure-advisor-cost-optimization",
+      "description": "Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: \\\"find unused Azure resources\\\", \\\"what resources am I paying for but no longer using\\\", \\\"idle-resource savings\\\", \\\"historical idle-resource savings\\\", \\\"are these idle resources…"
+    },
+    ".github/plugins/azure-cost/skills/cost-analysis": {
+      "name": "cost-analysis",
+      "description": "Analyze actual Azure spend, bill changes, and AKS or AI costs. WHEN: \\\"Azure cost breakdown\\\", \\\"most expensive resources\\\", \\\"why did my bill increase\\\", \\\"cost spike\\\", \\\"unexpected charge\\\", \\\"Cosmos DB charges\\\", \\\"Foundry model costs\\\", \\\"AKS cluster cost\\\", \\\"namespace cost\\\", \\\"enable AKS…"
+    },
+    ".github/plugins/azure-cost/skills/cost-estimation": {
+      "name": "cost-estimation",
+      "description": "Forecast Azure spend and price planned resources or workloads. WHEN: \\\"forecast Azure spending\\\", \\\"project next month cost\\\", \\\"compare forecast to my planning target\\\", \\\"how much will Azure cost\\\", \\\"estimate VM cost\\\", \\\"compare storage tiers\\\", \\\"compare Azure regions\\\", \\\"retail price\\\", \\\"EA…"
+    },
+    ".github/plugins/azure-cost/skills/cost-governance": {
+      "name": "cost-governance",
+      "description": "Govern Azure costs with budgets, alerts, tags, and policy restrictions. WHEN: \\\"Azure budget health\\\", \\\"configured budget overrun\\\", \\\"list Azure budgets\\\", \\\"create Azure budget\\\", \\\"budget alerts\\\", \\\"budget coverage\\\", \\\"missing CostCenter tags\\\", \\\"allowed VM SKUs\\\", \\\"allowed Azure regions\\\",…"
+    },
+    ".github/plugins/azure-cost/skills/cost-optimization": {
+      "name": "cost-optimization",
+      "description": "Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: \\\"optimize Azure costs\\\", \\\"reduce cloud spending\\\", \\\"rightsize resources\\\", \\\"find idle resources\\\", \\\"orphaned disk\\\", \\\"deleted VM still charged\\\", \\\"public IP still charging\\\", \\\"reservation utilization\\\",…"
+    },
+    ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-graph": {
+      "name": "azure-kusto-graph",
+      "description": "Build and query Kusto graphs from natural language. Covers transient graphs (make-graph), persistent graph models/snapshots, pattern matching (graph-match), shortest paths, connected components, and graph-to-table export. Generates the edges-first thinking: define edges, define node lookups, union,…"
+    },
+    ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql": {
+      "name": "azure-kusto-irql",
+      "description": "Compose IRQL (Incident Response Query Language) queries for Kusto cybersecurity investigations. Translates natural language hunting questions into composable IRQL pipelines using Get_*, Extract_*, and Enrich_* functions. WHEN: IRQL query, security hunt, threat hunting KQL, incident response query,…"
+    },
+    ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql-graph": {
+      "name": "azure-kusto-irql-graph",
+      "description": "Apply IRQL graph functions to KQL or IRQL query results for Kusto Explorer visualization. Generates Lift_To_Graph mappings and composes Graph_Render_View, Graph_Fold_By_Property, Extract_Node_*, Enrich_Node_*, and Enrich_Graph_* calls. Accepts a supplied query or limited basic natural-language…"
+    },
+    ".github/plugins/azure-local-skills/skills/azure-local": {
+      "name": "azure-local",
+      "description": "Plan, deploy, operate, and troubleshoot Azure Local (formerly Azure Stack HCI): sizing and prerequisites, Arc registration, lifecycle updates, workloads (Azure Local VMs, AKS on Azure Local, images, disks, logical networks), SDN and network security, and failure triage — starting read-only and…"
+    },
+    ".github/plugins/azure-local-skills/skills/azure-local-multi-rack": {
+      "name": "azure-local-multi-rack",
+      "description": "Plan, deploy, operate, and troubleshoot multi-rack (rack scale) deployments of Azure Local — preintegrated racks scaling to hundreds of machines, built on Network Fabric Controller, Cluster Manager, SAN storage, and managed network fabric. Use for the Microsoft.NetworkCloud and…"
+    },
+    ".github/plugins/azure-observability/skills/assess-observability-health": {
+      "name": "assess-observability-health",
+      "description": "Assess operational Azure application/resource or Foundry-agent health from supplied evidence or authorized telemetry: failed requests, runtime/tool errors and application latency. Return ranked findings and gaps read-only. Not resource creation, general coding fixes or deployment readiness. Direct…"
+    },
+    ".github/plugins/azure-observability/skills/connect-observability": {
+      "name": "connect-observability",
+      "description": "Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring, alerting, health or operational diagnosis request. Confirm source scope and task-specific telemetry access; not generic app connection, resource creation or deployment readiness.…"
+    },
+    ".github/plugins/azure-observability/skills/troubleshoot-observability": {
+      "name": "troubleshoot-observability",
+      "description": "Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational latency, telemetry, monitoring, alerts, evidence-backed fixes and recovery. Use for an end-to-end observability investigation or explicit instrumentation, collection or alerting guidance.…"
+    },
+    ".github/plugins/azure-observability/skills/verify-observability-fix": {
+      "name": "verify-observability-fix",
+      "description": "Verify operational incident recovery for Azure web/API or Foundry agents after an actual approved change, using supplied original/post-change evidence and agreed symptom/guardrail thresholds. Not generic code-fix validation, deployment readiness or resource creation. Conceptual questions need no…"
+    },
+    ".github/plugins/azure-skills/skills/airunway-aks-setup": {
+      "name": "airunway-aks-setup",
+      "description": "Set up AI Runway on AKS — from bare cluster to running model. Covers cluster verification, controller install, GPU assessment, provider setup, and first deployment. WHEN: \\\"setup AI Runway\\\", \\\"onboard AKS cluster\\\", \\\"install AI Runway\\\", \\\"airunway setup\\\", \\\"deploy model to AKS\\\", \\\"GPU…"
+    },
+    ".github/plugins/azure-skills/skills/appinsights-instrumentation": {
+      "name": "appinsights-instrumentation",
+      "description": "Guidance for instrumenting webapps with Azure Application Insights. Provides telemetry patterns, SDK setup, and configuration references. WHEN: how to instrument app, App Insights SDK, telemetry patterns, what is App Insights, Application Insights guidance, instrumentation examples, APM best…"
+    },
+    ".github/plugins/azure-skills/skills/azure-ai": {
+      "name": "azure-ai",
+      "description": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Language, Vision, Face, Content Safety, and OpenAI apps. WHEN: vector/hybrid/semantic search, indexer, Speech SDK logs, session/result ID, transcription, TTS, OCR, CU/DI 401/RBAC, translation,…"
+    },
+    ".github/plugins/azure-skills/skills/azure-aigateway": {
+      "name": "azure-aigateway",
+      "description": "Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token limit, content safety, load balancing, AI model governance, MCP rate limiting, jailbreak detection, add Azure OpenAI backend, add AI Foundry model, test AI gateway, LLM policies,…"
+    },
+    ".github/plugins/azure-skills/skills/azure-app-onboard": {
+      "name": "azure-app-onboard",
+      "description": "End-to-end orchestrator: from a business idea, app idea, or existing app to running Azure deployment with cost estimates and pre-deploy approval. Analyzes your app, auto-detects the right Azure services, scaffolds infrastructure code, and deploys — tailored to your app, not a template. Handles…"
+    },
+    ".github/plugins/azure-skills/skills/azure-app-onboard-prereq": {
+      "name": "azure-app-onboard-prereq",
+      "description": "Assess whether source code is ready to deploy to Azure — the check BEFORE infrastructure work. Evaluates build health, app completeness, dependencies and local services, stack compatibility, and deployment feasibility. Answers questions about what your app needs before it can be deployed —…"
+    },
+    "skills/airunway-aks-setup": {
+      "name": "airunway-aks-setup",
+      "description": "Set up AI Runway on AKS — from bare cluster to running model. Covers cluster verification, controller install, GPU assessment, provider setup, and first deployment. WHEN: \\\"setup AI Runway\\\", \\\"onboard AKS cluster\\\", \\\"install AI Runway\\\", \\\"airunway setup\\\", \\\"deploy model to AKS\\\", \\\"GPU…"
+    },
+    "skills/appinsights-instrumentation": {
+      "name": "appinsights-instrumentation",
+      "description": "Guidance for instrumenting webapps with Azure Application Insights. Provides telemetry patterns, SDK setup, and configuration references. WHEN: how to instrument app, App Insights SDK, telemetry patterns, what is App Insights, Application Insights guidance, instrumentation examples, APM best…"
+    },
+    "skills/azure-ai": {
+      "name": "azure-ai",
+      "description": "Build and troubleshoot Azure AI Search, Speech, Document Intelligence, Content Understanding, Translator, Language, Vision, Face, Content Safety, and OpenAI apps. WHEN: vector/hybrid/semantic search, indexer, Speech SDK logs, session/result ID, transcription, TTS, OCR, CU/DI 401/RBAC, translation,…"
+    },
+    "skills/azure-aigateway": {
+      "name": "azure-aigateway",
+      "description": "Configure Azure API Management as an AI Gateway for AI models, MCP tools, and agents. WHEN: semantic caching, token limit, content safety, load balancing, AI model governance, MCP rate limiting, jailbreak detection, add Azure OpenAI backend, add AI Foundry model, test AI gateway, LLM policies,…"
+    },
+    "skills/azure-app-onboard": {
+      "name": "azure-app-onboard",
+      "description": "End-to-end orchestrator: from a business idea, app idea, or existing app to running Azure deployment with cost estimates and pre-deploy approval. Analyzes your app, auto-detects the right Azure services, scaffolds infrastructure code, and deploys — tailored to your app, not a template. Handles…"
+    },
+    "skills/azure-app-onboard-prereq": {
+      "name": "azure-app-onboard-prereq",
+      "description": "Assess whether source code is ready to deploy to Azure — the check BEFORE infrastructure work. Evaluates build health, app completeness, dependencies and local services, stack compatibility, and deployment feasibility. Answers questions about what your app needs before it can be deployed —…"
+    },
+    "skills/azure-appservice-deploy": {
+      "name": "azure-appservice-deploy",
+      "description": "Code-only deploy to Linux Azure App Service: Python, Node.js, .NET, Java, PHP. WHEN: Flask, Django, FastAPI, Express, ASP.NET Core, Spring Boot, Laravel, Symfony. DO NOT USE FOR: Bicep, Terraform, IaC."
+    },
+    "skills/azure-cloud-migrate": {
+      "name": "azure-cloud-migrate",
+      "description": "Assess and migrate cross-cloud workloads to Azure with reports and code conversion. Supports Lambda→Functions, Beanstalk/Heroku/App Engine→App Service, Fargate/Kubernetes/Cloud Run/Spring Boot→Container Apps. WHEN: migrate Lambda to Functions, AWS to Azure, migrate Beanstalk, migrate Heroku,…"
+    },
+    "skills/azure-compliance": {
+      "name": "azure-compliance",
+      "description": "Run Azure compliance and security audits with azqr plus Key Vault expiration checks. Covers best-practice assessment, resource review, policy/compliance validation, and security posture checks. WHEN: compliance scan, security audit, BEFORE running azqr (compliance cli tool), Azure best practices,…"
+    },
+    "skills/azure-compute": {
+      "name": "azure-compute",
+      "description": "Azure VM/VMSS router. WHEN: create / provision / deploy / spin-up VM, recommend VM size, compare VM pricing, VMSS, scale set, autoscale, burstable, lightweight server, website, backend, GPU, machine learning, HPC simulation, dev/test, workload, family, load balancer, Flexible orchestration, Uniform…"
+    },
+    "skills/azure-deploy": {
+      "name": "azure-deploy",
+      "description": "Execute Azure deployments for ALREADY-PREPARED applications that have existing .azure/deployment-plan.md and infrastructure files. DO NOT use this skill when the user asks to CREATE a new application — use azure-prepare instead. This skill runs azd up, azd deploy, terraform apply, and az deployment…"
+    },
+    "skills/azure-diagnostics": {
+      "name": "azure-diagnostics",
+      "description": "Debug Azure production issues using AppLens, Azure Monitor, resource health, and safe triage, including evidence-only diagnosis without live access. WHEN: debug production issues, troubleshoot app service, app service high CPU, app service deployment failure, troubleshoot container apps, container…"
+    },
+    "skills/azure-enterprise-infra-planner": {
+      "name": "azure-enterprise-infra-planner",
+      "description": "Architect and provision enterprise Azure infrastructure from workload descriptions. For cloud architects and platform engineers planning networking, identity, security, compliance, and multi-resource topologies with WAF alignment. Generates Bicep or Terraform directly (no azd). WHEN: 'plan Azure…"
+    },
+    "skills/azure-kubernetes": {
+      "name": "azure-kubernetes",
+      "description": "Plan, create, and configure production-ready Azure Kubernetes Service (AKS) clusters. Covers Day-0 checklist, SKU selection (Automatic vs Standard), networking options (private API server, Azure CNI Overlay, egress configuration), security, and operations (autoscaling, upgrade strategy, cost…"
+    },
+    "skills/azure-kubernetes/azure-kubernetes-app-deploy": {
+      "name": "azure-kubernetes-app-deploy",
+      "description": "Use when deploying an existing web application or API to an already-running Azure Kubernetes Service cluster. Detects the framework, generates a Dockerfile and Kubernetes manifests, validates against AKS Deployment Safeguards, and deploys with verification. WHEN: deploy app to AKS, deploy to…"
+    },
+    "skills/azure-kubernetes/azure-kubernetes-automatic-readiness": {
+      "name": "azure-kubernetes-automatic-readiness",
+      "description": "Assess Kubernetes workloads and cluster configuration for AKS Automatic compatibility. Identifies incompatibilities, generates fixes, and guides migration from AKS Standard to AKS Automatic. WHEN: migrate to AKS Automatic, check AKS Automatic readiness, validate manifests for Automatic, assess…"
+    },
+    "skills/azure-kusto": {
+      "name": "azure-kusto",
+      "description": "Query and analyze data in Azure Data Explorer (Kusto/ADX) using KQL for log analytics, telemetry, and time series analysis. WHEN: KQL queries, Kusto database queries, Azure Data Explorer, ADX clusters, log analytics, time series data, IoT telemetry, anomaly detection."
+    },
+    "skills/azure-messaging": {
+      "name": "azure-messaging",
+      "description": "Troubleshoot and resolve issues with Azure Messaging SDKs for Event Hubs and Service Bus. Covers connection failures, authentication errors, message processing issues, and SDK configuration problems. WHEN: event hub SDK error, service bus SDK issue, messaging connection failure, AMQP error, event…"
+    },
+    "skills/azure-prepare": {
+      "name": "azure-prepare",
+      "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd) workflow. USE ONLY when the user explicitly wants to use azd as the deployment tool, or the project already has an azure.yaml file. DO NOT USE…"
+    },
+    "skills/azure-quotas": {
+      "name": "azure-quotas",
+      "description": "Check/manage Azure quotas and usage across providers. For deployment planning, capacity validation, region selection. WHEN: \\\"check quotas\\\", \\\"service limits\\\", \\\"current usage\\\", \\\"request quota increase\\\", \\\"quota exceeded\\\", \\\"validate capacity\\\", \\\"regional availability\\\", \\\"provisioning…"
+    },
+    "skills/azure-reliability": {
+      "name": "azure-reliability",
+      "description": "Assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service). Scans deployed resources for zone redundancy, ZRS storage, health probes, and multi-region failover. Presents a feature-pivoted checklist, then drives staged remediation (CLI or IaC patches)…"
+    },
+    "skills/azure-resource-lookup": {
+      "name": "azure-resource-lookup",
+      "description": "List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like \\\"list the websites in my subscription\\\", \\\"list my web apps\\\", \\\"show my app services\\\", \\\"list virtual machines\\\", \\\"list my VMs\\\", \\\"show storage accounts\\\", \\\"find container apps\\\", and \\\"what…"
+    },
+    "skills/azure-resource-visualizer": {
+      "name": "azure-resource-visualizer",
+      "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. WHEN: create architecture diagram, visualize Azure resources, show resource relationships, generate Mermaid diagram, analyze resource group, diagram my…"
+    },
+    "skills/azure-storage": {
+      "name": "azure-storage",
+      "description": "Azure Storage Services including Blob Storage, File Shares, Queue Storage, Table Storage, and Data Lake. Answers questions about storage access tiers (hot, cool, cold, archive), when to use each tier, and tier comparison. Provides object storage, SMB file shares, async messaging, NoSQL key-value,…"
+    },
+    "skills/azure-upgrade": {
+      "name": "azure-upgrade",
+      "description": "Assess and upgrade Azure workloads between plans, tiers, or SKUs, or modernize Azure SDK dependencies in source code. WHEN: upgrade Consumption to Flex Consumption, upgrade Azure Functions plan, change hosting plan, function app SKU, migrate App Service to Container Apps, modernize legacy Azure…"
+    },
+    "skills/azure-validate": {
+      "name": "azure-validate",
+      "description": "Pre-deployment validation for Azure readiness. Run deep checks on configuration, infrastructure (Bicep or Terraform), RBAC role assignments, managed identity permissions, and prerequisites before deploying. WHEN: validate my app, check deployment readiness, run preflight checks, verify…"
+    },
+    "skills/discover-azure-skills": {
+      "name": "discover-azure-skills",
+      "description": "Searches the Azure skills catalog and recommends installable agent skills by matching an Azure task to skill metadata and plugin installation guidance. WHEN: before starting any task that involves an Azure or Microsoft-cloud service, product, or data source, when no currently loaded skill or tool…"
+    },
+    "skills/entra-agent-id": {
+      "name": "entra-agent-id",
+      "description": "Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Microsoft Graph, and configure OAuth 2.0 token exchange (fmi_path, OBO, cross-tenant) including the Microsoft Entra SDK for AgentID sidecar. USE FOR: Agent Identity Blueprint,…"
+    },
+    "skills/entra-app-registration": {
+      "name": "entra-app-registration",
+      "description": "Guides Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration. USE FOR: create app registration, register Azure AD app, configure OAuth, set up authentication, add API permissions, generate service principal, MSAL example, console app auth, Entra ID setup, Azure AD…"
+    },
+    "skills/microsoft-foundry": {
+      "name": "microsoft-foundry",
+      "description": "Build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry agents, models, and resources end to end. USE FOR: foundry, azd ai agent, azd provision/deploy, hosted agent scaffold/develop/run/deploy/troubleshoot, prompt agent, managed harness agent, Copilot harness, voice agent,…"
+    },
+    "skills/microsoft-foundry/finetuning": {
+      "name": "finetuning",
+      "description": "Fine-tune models on Microsoft Foundry using SFT (supervised), DPO (preference), or RFT (reinforcement with graders). Covers dataset preparation, training job submission, deployment, and evaluation. USE FOR: fine-tune, SFT, DPO, RFT, training data, grader, distillation, fine-tuned model, training…"
+    },
+    "skills/microsoft-foundry/models/deploy-model": {
+      "name": "deploy-model",
+      "description": "Unified Azure OpenAI model deployment skill with intelligent intent-based routing. Handles quick preset deployments, fully customized deployments (version/SKU/capacity/RAI policy), and capacity discovery across regions and projects. USE FOR: deploy model, deploy gpt, create deployment, model…"
+    }
+  }
+}

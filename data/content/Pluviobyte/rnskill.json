@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/ai-jian-koubo": {
+      "name": "AI剪口播",
+      "description": "口播视频转录和口误识别。生成审查稿和删除任务清单。触发词：剪口播、处理视频、识别口误"
+    },
+    "skills/avatar-keyframe-video": {
+      "name": "avatar-keyframe-video",
+      "description": "将法天象地、同源巨大法相或角色力量显现的视觉参考制作成连续关键帧，再使用用户选择或可用的图生视频工具分段生成、检查和合成动作视频，不绑定成片平台。适用于本体与法相同框、领域展开、凝实与同步出招；不负责整部小说改编或普通图片轮播。"
+    },
+    "skills/dbs": {
+      "name": "dbs",
+      "description": "dontbesilent 商业工具箱主入口。双模式：任务前路由（你的问题该用哪个 skill）+ 任务后导航（刚做完诊断，下一步该干什么）。 触发方式：/dbs、/商业、「帮我看看」、「下一步怎么走」 Main entry point for dontbesilent business toolkit. Dual mode: pre-task routing + post-task navigation. Trigger: /dbs, \"help me with my business\", \"what's next\""
+    },
+    "skills/dbs-action": {
+      "name": "dbs-action",
+      "description": "dontbesilent 执行力诊断。用阿德勒心理学框架诊断你「知道该做什么但就是不做」的真正原因。 触发方式：/dbs-action、/action、「我知道该怎么做但就是不做」「为什么我总是拖延」 Execution block diagnosis using Adlerian psychology framework. Trigger: /dbs-action, \"I know what to do but can't do it\", \"why do I procrastinate\""
+    },
+    "skills/dbs-agent-migration": {
+      "name": "dbs-agent-migration",
+      "description": "Agent 工作台迁移。把任意项目整理成 Claude Code / Codex / Grok 三端一致、可长期维护的 Agent 工作台：审计规则文件、识别真源、统一命名并生成 bridge。 触发方式：/dbs-agent-migration、/agent迁移、「迁移到 Codex」「迁移到 Claude Code」「迁移到 Grok」「统一 AGENTS.md」「整理 skill bridge」「我的 Agent 工作台很乱」「帮我统一 Claude 和 Codex 和 Grok」 Agent workspace migration. Turn any project into a…"
+    },
+    "skills/dbs-ai-check": {
+      "name": "dbs-ai-check",
+      "description": "dontbesilent AI 写作特征识别。扫描文案中的 AI 生成痕迹，输出检测报告。默认只诊断不改。 触发方式：/dbs-ai-check、/AI检测、「帮我看看有没有 AI 味」「检测一下 AI 特征」 AI writing fingerprint detection. Scans copy for AI-generated patterns and outputs a diagnostic report. Diagnosis only by default. Trigger: /dbs-ai-check, \"check for AI writing\", \"does this…"
+    },
+    "skills/dbs-benchmark": {
+      "name": "dbs-benchmark",
+      "description": "dontbesilent 对标分析。用五重过滤法帮你找到值得模仿的对标，排除一切关于「我」的噪音。 触发方式：/dbs-benchmark、/对标、「帮我找对标」「我该模仿谁」 Benchmark analysis using dontbesilent's five-filter method. Trigger: /dbs-benchmark, \"find me a benchmark\", \"who should I copy\""
+    },
+    "skills/dbs-chatroom": {
+      "name": "dbs-chatroom",
+      "description": "定向聊天室：根据话题推荐或接受用户指定的专家，模拟多角色对话。触发方式：/dbs-chatroom、/定向聊天室、「定向聊天室」"
+    },
+    "skills/dbs-chatroom-austrian": {
+      "name": "dbs-chatroom-austrian",
+      "description": "哈耶克 × 米塞斯 × Claude 三人对话。奥派经济学视角的多角色讨论。 触发方式：/dbs-chatroom-austrian、/chatroom-austrian、/奥派、「奥派聊天室」 Austrian economics chatroom. Hayek × Mises × Claude debate. Trigger: /dbs-chatroom-austrian, /chatroom-austrian, /奥派, \"Austrian chat\""
+    },
+    "skills/dbs-content": {
+      "name": "dbs-content",
+      "description": "dontbesilent 内容创作诊断。选题通过后，诊断怎么把这个选题做成好内容。 触发方式：/dbs-content、/内容诊断、「这个内容怎么做」「帮我看看这个文案」 Content creation diagnosis. After topic passes, diagnose how to turn it into good content. Trigger: /dbs-content, \"how should I create this content\", \"review my copy\""
+    },
+    "skills/dbs-content-system": {
+      "name": "dbs-content-system",
+      "description": "dontbesilent 内容结构化系统。把本地大量文稿、推文、选题、案例和课程稿搭成一个可持续生长的内容结构化工程：先审计内容规模与边界，再建立新工程、复制素材、抽取内容单元、生成主题地图与选题装配稿。 触发方式：/dbs-content-system、/内容结构化系统、「把我的内容做成结构化系统」「把本地素材变成可重组系统」「帮我搭内容资产工程」「我想把旧内容变成可复用资产」 Content structuring system. Audits local content volume, then builds a reusable content knowledge project…"
+    },
+    "skills/dbs-decision": {
+      "name": "dbs-decision",
+      "description": "dontbesilent 个人决策系统。把任何一个需要长期跟踪的领域（业务、关系、健康、职业、学习、投资……）做成一个本地知识工程：四层结构、来源标签、写完不改的快照、能炼出规律的概念库。 触发方式：/dbs-decision、/决策系统、/决策立案、/结果回填、/状态画像 Personal decision system. Turns any long-running domain into a local knowledge project with four layers, source tags, immutable snapshots, and a concept library…"
+    },
+    "skills/dbs-deconstruct": {
+      "name": "dbs-deconstruct",
+      "description": "dontbesilent 概念拆解。用维特根斯坦 + 奥派经济学的方法，把模糊的商业概念拆到原子级别。 触发方式：/dbs-deconstruct、/拆概念、「帮我拆解这个概念」「这个词到底什么意思」 Concept deconstruction using Wittgenstein + Austrian economics framework. Trigger: /dbs-deconstruct, \"deconstruct this concept\", \"what does this really mean\""
+    },
+    "skills/dbs-diagnosis": {
+      "name": "dbs-diagnosis",
+      "description": "dontbesilent 商业模式诊断。两种模式：问诊（消解你的问题）和体检（拆解你的商业模式）。 触发方式：/dbs-diagnosis、/问诊、「帮我看看商业模式」「诊断一下我的业务」「我有个商业问题」 Business model diagnosis using dontbesilent's ontological framework. Two modes: consultation (dissolve your question) and checkup (analyze your business model). Trigger: /dbs-diagnosis, \"diagnose…"
+    },
+    "skills/dbs-goal": {
+      "name": "dbs-goal",
+      "description": "dontbesilent 目标清晰化。用维特根斯坦的语言哲学把模糊的目标审计成可检查的交付物。 触发方式：/dbs-goal、/目标、「帮我搞清楚目标」「我想做个人 IP」「我的目标是成为...」「我想变得更...」 Goal clarification using Wittgenstein's philosophy of language. Audits fuzzy goals into checkable deliverables. Trigger: /dbs-goal, \"help me clarify my goal\", \"I want to become...\", \"my goal…"
+    },
+    "skills/dbs-good-question": {
+      "name": "dbs-good-question",
+      "description": "dontbesilent 好问题生成器。把模糊问题改写成 Agent 可推理、可批评、可验证的问题说明书，并判断它能被自动化解决到什么程度。 触发方式：/dbs-good-question、/好问题、/问题说明书、/Agent可解性、「这个问题能不能自动化解决」「帮我把问题说清楚」 Turn fuzzy problems into agent-solvable problem briefs and evaluate automation readiness. Trigger: /dbs-good-question, \"clarify this problem\", \"can an agent…"
+    },
+    "skills/dbs-hook": {
+      "name": "dbs-hook",
+      "description": "dontbesilent 短视频开头优化。诊断开头问题 + 生成优化方案。 触发方式：/dbs-hook、/hook、「帮我优化开头」「开头怎么写」 Short video opening optimization with diagnosis and solutions. Trigger: /dbs-hook, \"optimize my opening\", \"how to write opening\""
+    },
+    "skills/dbs-learning": {
+      "name": "dbs-learning",
+      "description": "dontbesilent 交互式学习。把一个课题拆成连续学习文章，根据用户在上一篇中的反馈调整下一篇的深度、角度和节奏。 触发方式：/dbs-learning、/dbs-learn、/交互式学习、「带我学一个课题」「继续下一篇」「根据我的反馈写下一篇」 Interactive learning workflow. Builds an adaptive sequence of learning articles based on user feedback. Trigger: /dbs-learning, /dbs-learn, \"teach me a topic\", \"continue…"
+    },
+    "skills/dbs-report": {
+      "name": "dbs-report",
+      "description": "把多次 dbs-save 攒下来的诊断状态合并成一份可交付的 markdown 报告。 触发方式：/dbs-report、/出报告、「打包」「整理一份」「给合伙人看的」 Generate a deliverable diagnosis report by merging all dbs-save snapshots. Trigger: /dbs-report, \"package this up\", \"make me a report\""
+    },
+    "skills/dbs-resonate": {
+      "name": "dbs-resonate",
+      "description": "文稿共鸣诊断。你写完了一段内容但心里没底——怕没流量、怕没戳中观众、怕完播率低。把文稿给这个 skill，它用传播心理学框架诊断有没有引起共鸣、哪里出了问题、具体怎么改。 触发方式：/dbs-resonate、「这个文稿有没有戳中人」「帮我看看能不能发」「这个完播率会不会低」「文稿发出去有没有流量」 Draft resonance diagnosis. You finished a draft but aren't sure it will connect. Diagnoses psychological resonance issues and gives specific fixes.…"
+    },
+    "skills/dbs-restore": {
+      "name": "dbs-restore",
+      "description": "把上次诊断的状态拉出来，接着用。配合 dbs-save 使用。 触发方式：/dbs-restore、/续上、「接着上次」「之前的结论」「上次诊断到哪了」 Restore the most recent diagnosis snapshot saved by dbs-save. Trigger: /dbs-restore, \"continue from last time\", \"where did we leave off\""
+    },
+    "skills/dbs-save": {
+      "name": "dbs-save",
+      "description": "把当前诊断的关键状态存到本地，下次回来可以接着用。 触发方式：/dbs-save、/存档、「保存这次诊断」「记下来」「这个结论留着」 Save the current diagnosis state to disk for cross-session recall. Trigger: /dbs-save, \"save this diagnosis\", \"remember this\""
+    },
+    "skills/dbs-slowisfast": {
+      "name": "dbs-slowisfast",
+      "description": "dontbesilent 慢就是快。帮创业者找到看起来更慢但长期更快的方法，用摩擦建造资产。 触发方式：/dbs-slowisfast、/慢就是快、「有没有更慢的方法」「我是不是太快了」 Slow-is-fast diagnosis. Help entrepreneurs find seemingly slower methods that build assets through friction. Trigger: /dbs-slowisfast, \"is there a slower way\", \"am I going too fast\""
+    },
+    "skills/dbs-spread": {
+      "name": "dbs-spread",
+      "description": "传播心理解码。给定一段内容，用 5 个经典传播学理论解码它为什么能引起受众共鸣，分析受众情绪底层和有效立场，输出聊天室的讨论方向。 触发方式：/dbs-spread、「传播心理解码」、「为什么这个能火」、「受众想听什么」、「这个内容打中了什么情绪」 Transmission psychology decoder. Given a piece of content, analyze the psychological mechanism that makes it resonate, identify the emotional core and effective stance, and…"
+    },
+    "skills/dbs-xhs-title": {
+      "name": "dbs-xhs-title",
+      "description": "小红书图文/泛内容标题公式工具。从 75 个验证过的爆款公式中，帮你挑对的、用对的、理解为什么用这个。 不用于视频成片标题、视频洗稿标题、两段式抖音标题、成片目录 视频标题.md 写入；这些场景使用 ra-video-title。 触发方式：/dbs-xhs-title、/小红书标题、「帮我起个小红书标题」「小红书标题公式」 Xiaohongshu article/general title formula tool. Pick the right formula from 75 proven templates. For finished video titles or two-part…"
+    },
+    "skills/editorial-collage-motion": {
+      "name": "editorial-collage-motion",
+      "description": "将参考图或简要描述解码为可编辑的半色调纸张拼贴规范，默认使用 Codex 内置 image_gen 生成品牌一致的静帧和透明图层，再用本地 FFmpeg 或 HyperFrames 制作“从空背景逐件组装”的确定性动态视频。用户提到半色调拼贴、纸张拼贴、剪纸拼贴、编辑式拼贴、杂志拼贴、复古印刷拼贴、拼贴动效、拼贴动画、剪纸动画、纸片组装、逐层组装、从无到有、元素飞入拼装、定格拼贴、定格动画、Arcads 风格、参考图拆解、风格拆解、反向拆解视觉、照这个风格做、做类似的、生成拼贴静帧、让这张图动起来、让这些元素组装起来、制作拼贴广告或拼贴解释视频时使用。英文触发语义包括 editorial…"
+    },
+    "skills/editorial-dot-cover": {
+      "name": "editorial-dot-cover",
+      "description": "Create deterministic editorial-style cover images with a warm paper-gray background, oversized black slab-serif/Chinese display typography, generous whitespace, and a dotted vector analysis icon. Use when the user asks for a “点阵编辑风封面”, “暖灰杂志风封面”, “Codex + Hyperframes 同款封面”, or wants to…"
+    },
+    "skills/grok-build-cli": {
+      "name": "grok-build-cli",
+      "description": "Invoke the locally installed Grok Build CLI from Codex and return Grok's response. Use whenever the user asks Codex to call, consult, run, or delegate a prompt to Grok or Grok Build, including Grok web/X searches and agentic Grok tasks. This Skill covers only the invocation mechanism, process…"
+    },
+    "skills/heygen-digital-avatar": {
+      "name": "heygen-digital-avatar",
+      "description": "Create and composite HeyGen digital-human videos in the content workspace. Use whenever the user asks for a 数字人, 数字人5, HeyGen, AI 口播人物, 数字人小窗, 圆形头像口播, full-screen digital human, or asks to make a video that uses the existing avatar. Enforce Creator-plan CLI OAuth, the configured Digital Twin, local…"
+    },
+    "skills/ian-xiaohei-illustrations": {
+      "name": "ian-xiaohei-illustrations",
+      "description": "生成 Ian 风格的中文正文配图。用于用户要求为中文文章、帖子、博客、Notion 文档、工作流文档、方法论、流程、结构、状态、隐喻或观点生成“怪诞”“小黑”“手绘”“正文配图”“文章插图”“配图建议”“shot list”“去标题/改图”等任务；默认使用小黑 IP、纯白手绘、少量红橙蓝批注、简洁清爽但天马行空的视觉风格。"
+    },
+    "skills/jev-office-gate": {
+      "name": "jev-office-gate",
+      "description": "Add a Jev-powered decision and release gate after an office assistant generates a report, proposal, spreadsheet, document, or slide deck. Use for claim-to-evidence checks, narrow requirement decisions, risk triage, and human-review routing; do not use it to generate the deliverable or claim that…"
+    },
+    "skills/novel-distill": {
+      "name": "novel-distill",
+      "description": "从用户提供的小说章节中提炼适合短视频的关键事件，核对情节依据，比较候选场面并转译成分镜与视频制作简报。适用于小说高光、角色宣传和小说预告片策划。"
+    },
+    "skills/ra-audio-to-subtitles": {
+      "name": "ra-audio-to-subtitles",
+      "description": "Generate production subtitle artifacts from the final narration audio or final merged video using Volcengine Doubao ASR word timestamps. Use for local IndexTTS2 videos, Xiaohei page videos, talking-head delivery subtitles, SRT/VTT export, or whenever subtitle timing must match the final audio. Do…"
+    },
+    "skills/ra-hook": {
+      "name": "ra-hook",
+      "description": "短视频钩子（开头）类型选择与写法，中文名「钩子」。Use when 起钩子、写钩子、钩子怎么写、钩子没思路、设计前5秒钩子、写视频开头/口播稿开头, or when the user asks 视频开头怎么做、开头模板、hook 类型、帮我起个钩子, including during ra-洗稿 script rewriting and 选题深化. Provides a scenario-based taxonomy of 7 hook types with decision flow, prerequisites, sentence templates, and common…"
+    },
+    "skills/ra-local-talking-head-cut": {
+      "name": "ra-local-talking-head-cut",
+      "description": "Produce a polished local talking-head or narrated screen-recording rough cut without a cloud editor. Use when Codex must clean Chinese or mixed Chinese-English speech, correct product terminology before semantic editing, compress pauses without making speech breathless, preserve source resolution…"
+    },
+    "skills/ra-video-download": {
+      "name": "ra-video-download",
+      "description": "Download source video or audio from Douyin, YouTube, Bilibili, Twitter/X, Xiaohongshu, and other yt-dlp-supported URLs into the content-creation workspace. Use when the user says 下载视频, 下载音频, 保存这个链接, 把源视频拉下来, or when another video workflow needs a local source file before transcription, frame…"
+    },
+    "skills/ra-video-production-director": {
+      "name": "ra-video-production-director",
+      "description": "End-to-end video production orchestration for the content-creation workspace. Use when the user asks to make, recreate, package, render, QC, or archive a video; when the user says 制作待制作队列, 按交接稿制作, 制作队列视频, or points at a handoff project folder under 01-内容生产/视频工作台/待制作/ (contract file 交接稿.md inside)…"
+    },
+    "skills/ra-video-title": {
+      "name": "ra-video-title",
+      "description": "视频标题生成与落盘工作流。Use when the user asks to title a finished or planned video, especially 抖音/小红书视频标题, 视频标题.md, 成片同级目录, 对标标题共性, 两段式标题, 基于视频主题起标题, 洗稿后标题, or replacing generic dbs-xhs-title for video titles. It derives the real video theme first, studies benchmark title patterns when provided, generates…"
+    },
+    "skills/ra-video-wash-pipeline": {
+      "name": "ra-video-wash-pipeline",
+      "description": "End-to-end Chinese video washing pipeline. Use when the user provides a Bilibili, Douyin, Xiaohongshu, YouTube, web video URL, or local video file and asks for 视频洗稿, 视频二创, 洗稿并制作视频, 链接视频改写, 提取逐字稿后洗稿, or producing a new AI video from a source video. Orchestrates ra-逐字稿提取skill and ra-洗稿, ending at the…"
+    },
+    "skills/ra-人话": {
+      "name": "ra-人话",
+      "description": "Chinese AI/tech writing de-AI editor for posts, X/Twitter threads, technical essays, product notes, model reviews, and public-writing drafts. Use when the user asks to 去AI味, 改得像本人, 写推特post, 精修中文AI技术文章, or complains about AI-flavored shells such as 不是A而是B, 真正/其实/本质上, 更重要的是, 冒号讲义腔, 空泛总结, 顺滑但没作者判断的稿子."
+    },
+    "skills/ra-公众号提取": {
+      "name": "ra-公众号提取",
+      "description": "提取微信公众号文章全文。Use when the user provides a mp.weixin.qq.com URL and asks for 提取文章, 抓取公众号, 读一下这篇, or when another skill (ra-洗稿, ra-选题, ra-video-wash-pipeline) needs to read a WeChat article before processing. Uses MicroMessenger UA spoofing to bypass WeChat's first-layer access control. Stdlib only,…"
+    },
+    "skills/ra-复盘": {
+      "name": "ra-复盘",
+      "description": "内容复盘工作流：取数 → 爆款分级（R/M/Tier）→ 按需拉取内容本体 → 归因 → 沉淀（方法论/金句库/案例库/概念库/课程灵感）+ 选题卡回写。 Use when the user says 复盘xx, 内容复盘, xx数据怎么样, xx表现如何, 复盘一下这条, 为什么这条爆了, 为什么这条没爆. 沉淀铁律：复盘不沉淀，等于白复盘——每次至少一条资产入库，或写明为什么没有。"
+    },
+    "skills/ra-实操策划": {
+      "name": "ra-实操策划",
+      "description": "实操长片策划工作流（B站/YouTube 新赛道，实操+真人出镜）。产出可直接照着录的策划稿：测试题组（含可粘贴 prompt）、 结构时间轴（全身出镜段 vs PiP 段）、出镜口播稿、录屏操作清单、悬念与彩蛋设计。 Use when the user says 做实操长片, 实操视频, 实测视频, 对比实测, xx做成实操, 出个实测策划, 这个选题拍实操, or ra-选题 routes a 实操长片 立项 here. 策划稿落 `01-内容生产/视频工作台/制作中/<日期-主题>/策划稿.md`，frontmatter status 是与制作端交接的唯一状态机。"
+    },
+    "skills/ra-洗稿": {
+      "name": "ra-洗稿",
+      "description": "视频脚本洗稿和二创脚本工作流。Use when the user provides an existing transcript, oral draft, viral script, competitor video text, rough topic notes, or wants 洗稿, 二创改写, 爆款视频脚本重写, 逐字稿改成短视频脚本, rewrite with ra-人话, and queue the approved script into 01-内容生产/视频工作台/待制作/ as the handoff contract for video production. If…"
+    },
+    "skills/ra-选题": {
+      "name": "ra-选题",
+      "description": "选题全生命周期调度：记录选题、深化选题、选题推荐、立项分发（视频/图文/文章/实操长片/多形态）、发布归档。 Use when the user says 灵感xx, 想法xx, 记录选题, 这个可以做个选题, 先存着这个链接, 深化选题/深化一下xx, 给我N个选题, 帮我出选题, 选题推荐, 立项, 做成视频, 制作视频, 做成文章, 制作文章, 做成图文, 制作图文, 做成实操长片, 图文视频文章都做/都分发, 我要自己出镜讲, xx发布了, xx要改; or when the user gives a link plus a target form (链接+制作视频/文章/图文).…"
+    },
+    "skills/ra-逐字稿提取skill": {
+      "name": "ra-逐字稿提取skill",
+      "description": "视频内容逐字稿提取专用 skill。Use when the user provides a 抖音 or 小红书 URL and asks for逐字稿、视频转文字、听写视频或提取口播内容。Only extract transcript content; do not use this skill as the production subtitle clock, and do not summarize, rewrite, translate, title, or start production. Uses qushuiyin plus Paraformer ASR."
+    },
+    "skills/rn-bw-text-opener": {
+      "name": "rn-bw-text-opener",
+      "description": "Create reusable black-background white-text opening animations for new videos. Use when the user asks for \"黑底白字开场\", \"纯黑加白字\", \"白色文字逐渐出来\", \"一个个字出来\", \"打字效果\", \"打字音效\", \"字体变化开头\", \"opening title animation\", \"kinetic text opener\", or a short black-and-white intro before a HyperFrames, Remotion, ffmpeg,…"
+    },
+    "skills/rn-dark-saas-video": {
+      "name": "rn-dark-saas-video",
+      "description": "Create dark cinematic SaaS/product motion videos in the Presenton-like \"magic UI\" style: black starfield stage, bottom purple glow, large kinetic type, cyan-to-magenta CTA buttons, prompt cards, floating UI templates, integration badges, model rings, export objects, speed-blur transitions, and…"
+    },
+    "skills/rn-human-motion-extractor": {
+      "name": "rn-human-motion-extractor",
+      "description": "Extract anonymized frame-by-frame body and hand trajectories from an authorized reference video, with skeleton previews, confidence evidence, and machine-readable keypoints. Use when the user asks to 提取博主动作, 提取人体动作轨迹, 做姿态参考, 生成骨架视频, or prepare motion control data for an avatar; do not route…"
+    },
+    "skills/rn-motion-director": {
+      "name": "rn-motion-director",
+      "description": "Motion-first AI video director for topic-to-video creation. Use when the user gives a theme, idea, article, script, or brief and wants AI to freely create a real animated video instead of a PPT/slideshow-style explainer; when deciding visual metaphors, motion grammar, scene beats, component…"
+    },
+    "skills/rn-motion-replica": {
+      "name": "rn-motion-replica",
+      "description": "Analyze a public or local reference video, isolate a time range, deconstruct its layout, motion, timing, and transitions, then build an original verified motion replica with reusable templates and final MP4 QC. Use when the user says 复刻这个视频效果, 参考这个视频做同款动效, 拆解前 N 秒, 还原方框/连线/卡片动画, or provides a video…"
+    },
+    "skills/rn-niulai-style-image": {
+      "name": "rn-niulai-style-image",
+      "description": "Transform photos, film stills, or new scene descriptions into the observed visual grammar of the 2026 animated film 《牛来》. Use when the user asks for 牛来风格、牛来正片风格、粗粝低模动物 3D、把真人画面改成牛来式动画，or requests iterative comparison against 《牛来》 references. Default to the rough film-3D mode; use the separate…"
+    },
+    "skills/rn-replica-qc": {
+      "name": "rn-replica-qc",
+      "description": "Analyze, recreate, align, and verify reference-video motion. Use when the user asks to recreate, copy, match, align, pixel-align, or compare a video; when a HyperFrames or Remotion remake is judged not aligned; when fixed reference playback and reusable motion components must be separated; or when…"
+    },
+    "skills/skill-captions": {
+      "name": "skill-captions",
+      "description": "Render, preview, validate, and burn consistent production subtitles from QC-passed real-timestamp caption artifacts. Use for AI-video production, washed-video production, IndexTTS2 explainers, practical long-form videos, talking-head edits, Kimi-style dark rounded captions, warm-white translucent…"
+    },
+    "skills/skill-cover": {
+      "name": "skill-cover",
+      "description": "Create or revise Chinese social-media covers through the registered Skill-封面 asset system, reusable styles, presenter identities, ratio-specific layouts, and exact replacement prompts. Use only when the user explicitly says“skill-cover”“Skill-封面”“实战风格”, requests the registered style/gesture assets,…"
+    },
+    "skills/tts-skill": {
+      "name": "tts-skill",
+      "description": "Generate cloned narration for the content workspace. Use local IndexTTS2 with the canonical lossless Pluviobyte reference for every local video, voice audition, digital-human narration, and subtitle-ready audio render. Preserve MiniMax only for public-facing articles or tutorials that teach users…"
+    },
+    "skills/video-use": {
+      "name": "video-use",
+      "description": "Edit any video by conversation. Transcribe, cut, color grade, generate overlay animations, burn subtitles — for talking heads, montages, tutorials, travel, interviews. No presets, no menus. Ask questions, confirm the plan, execute, iterate, persist. Production-correctness rules are hard; everything…"
+    },
+    "skills/xhs-article-to-images": {
+      "name": "xhs-article-to-images",
+      "description": "把 Markdown 长文转成小红书 3:4（1080×1440）图片组的 Agent skill。内置五套设计皮肤（E 雅刊·默认 / A 暖杏奶咖 / B 雾松青 / C 黛墨描金 / D 夜读鎏金）+ 女性向三主题（F 粉色王国 / G 乙游夜境 / H 吉卜力）× 多种页型；Agent 负责读文章、拆页和填 HTML，Playwright 渲染器负责逐张截图导出 PNG。当用户说\"长文转图片\"、\"小红书长图\"、\"把这篇文章做成小红书图文/图片/卡片\"、\"文章转图片\"、\"用我的设计稿排版\"、\"转成 3:4…"
+    },
+    "skills/孙割": {
+      "name": "孙割",
+      "description": "孙宇晨.skill 的别名。触发后立刻读取并执行 `../孙宇晨/SKILL.md`，不单独维护内容。 触发：孙割.skill、/孙割、\"用孙割视角看\"、\"孙割会怎么处理\"、\"切换到孙割\"。"
+    },
+    "skills/孙宇晨": {
+      "name": "孙宇晨",
+      "description": "蒸馏孙宇晨（孙割）公开可查的决策模式，做成一套非扮演的决策分析工具：拆解他如何把注意力、身份、叙事当成可购买、可叠加、可兑换的资产来经营，用来给你自己的选题/发布/公关/危机决策做沙盘推演，不用于替他或任何真实人物发声、编造言论。 触发：孙宇晨.skill、孙割.skill、/孙宇晨、/孙割、\"用孙割视角看\"、\"孙宇晨会怎么做\"、\"孙割会怎么处理\"、\"注意力收割模型\"、\"蒸馏孙宇晨\"。"
+    }
+  }
+}

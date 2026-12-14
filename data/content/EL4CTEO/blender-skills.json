@@ -1,0 +1,132 @@
+{
+  "skills": {
+    "skills/blender-addon-development": {
+      "name": "blender-addon-development",
+      "description": "Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. Use for registration errors, manifest validation, package builds, bundled wheels and reload tests."
+    },
+    "skills/blender-animation": {
+      "name": "blender-animation",
+      "description": "Animate Blender objects and rigs with keyframes, F-curves, action slots and NLA clips. Retarget Mixamo or BVH mocap, bake a control rig to a game skeleton, extract root motion or check a walk cycle for pops and hitches."
+    },
+    "skills/blender-asset-qa": {
+      "name": "blender-asset-qa",
+      "description": "Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and missing textures. Use to review geometry or produce multi-angle visual checks before delivery."
+    },
+    "skills/blender-camera-framing": {
+      "name": "blender-camera-framing",
+      "description": "Fit a new Blender camera or check shot framing across animation frames. Use for cropped subjects, safe areas, copy space, portrait or orthographic layouts, lens shift and near/far clipping."
+    },
+    "skills/blender-character-rigging": {
+      "name": "blender-character-rigging",
+      "description": "Build and fit Blender armatures, Rigify metarigs and game skeletons. Use for IK/FK, skinning, weight painting, deform bones and stress poses when a mesh collapses at the joints."
+    },
+    "skills/blender-clothing": {
+      "name": "blender-clothing",
+      "description": "Make Blender clothing follow a character through poses and body morphs. Use for a shirt, pants or layered outfit, transfer skin weights, hide covered faces and check body clipping or poke-through."
+    },
+    "skills/blender-compositing": {
+      "name": "blender-compositing",
+      "description": "Finish a Blender render in the compositor. Inspect scene effects, composite a still background plate with alpha, adjust scene-linear exposure and saturation, add bloom, and debug differences between Viewer and final renders."
+    },
+    "skills/blender-core": {
+      "name": "blender-core",
+      "description": "Run bpy in Blender 5.2 LTS or 5.3 through live MCP or a headless CLI. Inspect a .blend, find installed tools, resolve context and API errors, or route a Blender task to a specialist."
+    },
+    "skills/blender-environment-kits": {
+      "name": "blender-environment-kits",
+      "description": "Build Blender terrain from noise or a heightmap, scatter trees and rocks by slope and height, export biome masks, or check modular wall and floor kit pieces against a snap grid."
+    },
+    "skills/blender-export-pipelines": {
+      "name": "blender-export-pipelines",
+      "description": "Export Blender assets to Unity, Unreal Engine, Roblox, Godot or the web using FBX, glTF/GLB and USD presets. Use for axes, scale, skeletal meshes, animation clips, R15 attachments and layered clothing cages."
+    },
+    "skills/blender-facial-shapekeys": {
+      "name": "blender-facial-shapekeys",
+      "description": "Set up Blender shape keys and facial rigs. Use for ARKit blendshapes, lip-sync visemes, mirrored expressions, corrective morphs and drivers. Check whether keys actually deform the mesh."
+    },
+    "skills/blender-game-optimization": {
+      "name": "blender-game-optimization",
+      "description": "Reduce triangle count, draw calls and texture memory for Blender game assets. Measure mobile, web, VR or desktop budgets, clean meshes, make LODs, or plan collision proxies and instancing."
+    },
+    "skills/blender-gaussian-splats": {
+      "name": "blender-gaussian-splats",
+      "description": "Inspect and import 3D Gaussian splat scans from PLY or SPZ in Blender. Check point budgets, opacity, rotation and spherical harmonics, then preview a local crop or create a filtered copy. Native editing needs Blender 5.3."
+    },
+    "skills/blender-geometry-nodes": {
+      "name": "blender-geometry-nodes",
+      "description": "Build or debug Blender Geometry Nodes tools, procedural modifiers, fields and attributes. Use to inspect sockets, wire a node tree from JSON, instance geometry, or work with repeat and simulation zones."
+    },
+    "skills/blender-hair-grooming": {
+      "name": "blender-hair-grooming",
+      "description": "Groom hair, fur or a beard on a Blender surface. Use for scalp masks, guide curves, interpolated children, curl, clumping, strand materials or game hair cards and their texture atlas."
+    },
+    "skills/blender-hardsurface-modeling": {
+      "name": "blender-hardsurface-modeling",
+      "description": "Model hard-surface props, furniture, vehicles and mechanical parts in Blender. Choose a bevel, boolean, subdivision and weighted normals stack, tune the silhouette and resolve pinching or shading seams."
+    },
+    "skills/blender-interchange-qa": {
+      "name": "blender-interchange-qa",
+      "description": "Re-import a delivered GLB, FBX, USDZ or other mesh export in a clean Blender process. Compare dimensions, triangles, UVs, materials, skin, morph targets and animated vertex positions with the source or a specification. Diagnose round-trip losses or broken deformation."
+    },
+    "skills/blender-lighting-lookdev": {
+      "name": "blender-lighting-lookdev",
+      "description": "Set up Blender studio lighting, HDRI environments, three-point rigs, product backdrops and looping turntables. Use to judge materials under controlled light or present a finished asset."
+    },
+    "skills/blender-pbr-materials": {
+      "name": "blender-pbr-materials",
+      "description": "Wire a PBR material from texture maps or a measured preset in Blender. Use for Principled BSDF, metal and roughness values, ORM packing, color spaces, normal conventions, transparency and displacement."
+    },
+    "skills/blender-pipeline-automation": {
+      "name": "blender-pipeline-automation",
+      "description": "Batch convert a folder of FBX, GLB, OBJ, USD or .blend files in headless Blender. Inventory a library, run a skill over multiple files, shard a job or diagnose CLI and CI automation."
+    },
+    "skills/blender-rendering": {
+      "name": "blender-rendering",
+      "description": "Render stills, animation frames or previews in Blender Cycles, EEVEE or Workbench. Use for GPU selection, denoising, samples, color management, multi-camera jobs, EXR passes and MP4 output."
+    },
+    "skills/blender-retopology-uv": {
+      "name": "blender-retopology-uv",
+      "description": "Retopologize a Blender sculpt or scan, unwrap UVs, pack islands, set texel density in px/m or prepare a lightmap. Choose manual edge flow, Quadriflow, Decimate or planar reduction."
+    },
+    "skills/blender-scene-setup": {
+      "name": "blender-scene-setup",
+      "description": "Organize a Blender scene by units, naming conventions, origins and collections. Audit transforms and missing files, append or link libraries, manage overrides and build asset library catalogs."
+    },
+    "skills/blender-sculpting": {
+      "name": "blender-sculpting",
+      "description": "Sculpt organic forms and creatures in Blender. Use for multires detail, voxel remesh, dyntopo, masks, face sets and procedural sculpt operations before retopology or high-to-low baking."
+    },
+    "skills/blender-simulation": {
+      "name": "blender-simulation",
+      "description": "Simulate Blender cloth draping, rigid body collisions, soft fabric, hair dynamics, fluids or smoke. Use for pinning, colliders, cache baking, Geometry Nodes physics and converting motion to keys."
+    },
+    "skills/blender-stylized-npr": {
+      "name": "blender-stylized-npr",
+      "description": "Create anime, cartoon or cel shading in Blender. Use for toon bands, rim lighting, ink outlines, inverted hulls, Line Art, Grease Pencil and stylized rendering for games."
+    },
+    "skills/blender-texture-baking": {
+      "name": "blender-texture-baking",
+      "description": "Bake a normal map, AO, curvature, thickness, ID or PBR texture set in Blender Cycles. Transfer high-poly sculpt detail to a low-poly mesh or flatten a procedural material for export."
+    },
+    "skills/blender-texturing": {
+      "name": "blender-texturing",
+      "description": "Add wear, grime, dust, rust or roughness variation to Blender materials. Place a decal or sticker, build trim sheets and tileable surfaces, blend with vertex colors or prepare a painted finish for baking."
+    },
+    "skills/blender-time-of-day": {
+      "name": "blender-time-of-day",
+      "description": "Light a Blender scene for dawn, golden hour, sunset, a moonlit night with stars, or overcast skies. Set sun and sky, exposure, volumetric fog, city glow and atmospheric mood."
+    },
+    "skills/blender-video-editing": {
+      "name": "blender-video-editing",
+      "description": "Edit rendered shots, footage, music, titles and crossfades into an MP4 or image sequence in Blender's VSE. Track features and solve a camera in a live Clip Editor for a VFX match move."
+    },
+    "skills/blender-weather-fx": {
+      "name": "blender-weather-fx",
+      "description": "Create looping rain, falling snow, ash or embers in Blender. Add wet surfaces, puddles, ripples, snow cover and storm lightning, with geometry or masks for real-time use."
+    },
+    "skills/blender-workflow-recipes": {
+      "name": "blender-workflow-recipes",
+      "description": "Plan complete multi-stage Blender projects such as a game-ready character from an AI generated mesh, a baked prop with LODs, a Roblox accessory, a procedural environment, or a finished product shot. Sequence specialist tools and verify handoffs."
+    }
+  }
+}

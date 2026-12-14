@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/analytics/seo/google-search-console": {
+      "name": "google-search-console",
+      "description": "Compatibility pointer for Search Console performance and indexing analysis; maintained in Open Analytics."
+    },
+    "skills/analytics/seo/seo-monitoring": {
+      "name": "seo-monitoring",
+      "description": "Compatibility pointer for recurring SEO monitoring; maintained in Open Analytics."
+    },
+    "skills/analytics/sources/ai-traffic": {
+      "name": "ai-traffic-tracking",
+      "description": "Compatibility pointer for AI assistant referrals and generative search visibility; maintained in Open Analytics."
+    },
+    "skills/analytics/sources/traffic": {
+      "name": "traffic-analysis",
+      "description": "Compatibility pointer for source, UTM and direct-traffic analysis; maintained in Open Analytics."
+    },
+    "skills/analytics/tracking": {
+      "name": "analytics-tracking",
+      "description": "Compatibility pointer for GA4 event, key-event and User-ID tracking; maintained in Open Analytics."
+    },
+    "skills/channels/community/community-forum": {
+      "name": "community-forum",
+      "description": "Plans authentic multi-forum launches and value-first technical engagement across Hacker News, Indie Hackers, Slack/Discord, and vertical forums. Use for Show HN framing, forum teardowns, and disclosure-compliant outreach; use reddit-posts for Reddit copy."
+    },
+    "skills/channels/community/directory-submission": {
+      "name": "directory-submission",
+      "description": "Plans and drafts tailored software, SaaS, and AI directory submissions with canonical consistency and UTM attribution. Use when listing on launch sites, review platforms, or niche catalogs. For Product Hunt launch-day tactics, use product-hunt-launch."
+    },
+    "skills/channels/community/product-hunt-launch": {
+      "name": "product-hunt-launch",
+      "description": "Plans and executes compliant Product Hunt launches, covering asset specs, maker comments, launch-day triage, and badge capture. Use when preparing or running a PH submission. For multi-directory listings beyond PH, use directory-submission."
+    },
+    "skills/channels/distribution/distribution-channels": {
+      "name": "distribution-channels",
+      "description": "Triages owned, earned, paid, and marketplace distribution channels by product ACV and buying cycle, and builds repeatable distribution loops. Use when selecting or sequencing channels; use integrated-marketing for cross-channel campaign orchestration."
+    },
+    "skills/channels/owned/email-marketing": {
+      "name": "email-marketing",
+      "description": "Audits, designs, and implements lifecycle email, newsletters, deliverability (SPF/DKIM/DMARC), and cold-email compliance boundaries. For signup forms use Bricks; for email attribution use Open Analytics."
+    },
+    "skills/channels/owned/employee-generated-content": {
+      "name": "employee-generated-content",
+      "description": "Plans and structures founder and employee-generated content (EGC) advocacy programs across LinkedIn and X, covering editorial enablement, proof banks, Thought Leader Ads, and disclosure compliance. For post-level LinkedIn copywriting, use linkedin-posts."
+    },
+    "skills/channels/partnerships/affiliate-marketing": {
+      "name": "affiliate-marketing",
+      "description": "Designs SaaS and ecommerce affiliate programs, covering commissions, S2S tracking, brand-bidding guards, partner activation, and FTC disclosures. Use for paid-on-conversion partner channels; for user referrals, use referral-program."
+    },
+    "skills/channels/partnerships/creator-program": {
+      "name": "creator-program",
+      "description": "Plans and operates ongoing ambassador and UGC creator cohorts, including recruiting, tiered retainers vs. performance bounties, content QA, Spark Ads/Partnership Ads whitelisting, and matrix testing. For one-off influencer buys, use influencer-marketing."
+    },
+    "skills/channels/partnerships/education-program": {
+      "name": "education-program",
+      "description": "Designs student, educator, and campus growth programs covering eligibility verification, abuse controls, classroom adoption, and graduation conversion. Use for .edu, SheerID, or UNiDAYS flows. For general promo guardrails, use discount-marketing-strategy."
+    },
+    "skills/channels/partnerships/influencer-marketing": {
+      "name": "influencer-marketing",
+      "description": "Plans, vets, briefs, and audits creator partnerships with compliant #ad disclosures and paid whitelisting rights. Use for influencer campaigns, seeding, or sponsored posts; use creator-program for ongoing co-creation or affiliate-marketing for pure CPS."
+    },
+    "skills/channels/partnerships/public-relations": {
+      "name": "public-relations",
+      "description": "Plans digital PR, founder commentary, journalist pitches, embargoes, reactive quotes, and data studies for earned media and newsrooms. Use when planning announcements or media outreach. For on-site press or media-kit pages, use Pagina."
+    },
+    "skills/channels/partnerships/referral-program": {
+      "name": "referral-program",
+      "description": "Designs two-sided customer referral loops, incentive unit economics, attribution links, and fraud guardrails. Use for refer-a-friend flows, aha-moment triggers, and deep links. For creator commissions, use affiliate-marketing; for page copy, use Pagina."
+    },
+    "skills/components/branding/brand-visual": {
+      "name": "brand-visual-generator",
+      "description": "Defines and audits visual identity specifications—color tokens, typography pairing, logo clearspace, contrast accessibility, dark/light surfaces, and asset handoff—across web and slide/doc touchpoints. For brand positioning and voice, use branding."
+    },
+    "skills/components/branding/favicon": {
+      "name": "favicon-generator",
+      "description": "Generates and audits multi-platform favicons, touch icons, and web manifest icons. Use when implementing browser tab, iOS home screen, PWA, or Google Search icons. For brand mark creation, use brand-visual-generator; for logo components, use Bricks."
+    },
+    "skills/components/branding/hero": {
+      "name": "hero-generator",
+      "description": "Deprecated compatibility entry for Hero construction. This component is now maintained in Bricks; install and use component-builder to build a new Hero."
+    },
+    "skills/components/branding/logo": {
+      "name": "logo-generator",
+      "description": "Deprecated compatibility entry for Logo construction. This component is now maintained in Bricks; install and use component-builder to build a new Logo."
+    },
+    "skills/components/content/comparison-table": {
+      "name": "comparison-table-generator",
+      "description": "Deprecated compatibility entry for Comparison Table construction. This component is now maintained in Bricks; install and use component-builder to build a new Comparison Table."
+    },
+    "skills/components/content/howto-section": {
+      "name": "howto-section-generator",
+      "description": "Deprecated compatibility entry for How-to Section construction. This component is now maintained in Bricks; install and use component-builder to build a new How-to Section."
+    },
+    "skills/components/content/tab-accordion": {
+      "name": "tab-accordion",
+      "description": "Deprecated compatibility entry for Tabs and Accordion construction. This component is now maintained in Bricks; install and use component-builder to build a new Tabs and Accordion."
+    },
+    "skills/components/conversion/cta": {
+      "name": "cta-generator",
+      "description": "Deprecated compatibility entry for Call to Action construction. This component is now maintained in Bricks; install and use component-builder to build a new Call to Action."
+    },
+    "skills/components/conversion/newsletter-signup": {
+      "name": "newsletter-signup-generator",
+      "description": "Deprecated compatibility entry for Newsletter Signup construction. This component is now maintained in Bricks; install and use component-builder to build a new Newsletter Signup."
+    },
+    "skills/components/conversion/popup": {
+      "name": "popup-generator",
+      "description": "Deprecated compatibility entry for Modal construction. This component is now maintained in Bricks; install and use component-builder to build a new Modal."
+    },
+    "skills/components/conversion/testimonials": {
+      "name": "testimonials-generator",
+      "description": "Deprecated compatibility entry for Testimonials construction. This component is now maintained in Bricks; install and use component-builder to build a new Testimonials."
+    },
+    "skills/components/conversion/trust-badges": {
+      "name": "trust-badges-generator",
+      "description": "Deprecated compatibility entry for Trust Signals construction. This component is now maintained in Bricks; install and use component-builder to build a new Trust Signals."
+    },
+    "skills/components/layout/card": {
+      "name": "card",
+      "description": "Deprecated compatibility entry for Card construction. This component is now maintained in Bricks; install and use component-builder to build a new Card."
+    },
+    "skills/components/layout/carousel": {
+      "name": "carousel",
+      "description": "Deprecated compatibility entry for Carousel construction. This component is now maintained in Bricks; install and use component-builder to build a new Carousel."
+    },
+    "skills/components/layout/grid": {
+      "name": "grid",
+      "description": "Deprecated compatibility entry for Grid construction. This component is now maintained in Bricks; install and use component-builder to build a new Grid."
+    },
+    "skills/components/layout/list": {
+      "name": "list",
+      "description": "Deprecated compatibility entry for List construction. This component is now maintained in Bricks; install and use component-builder to build a new List."
+    },
+    "skills/components/layout/masonry": {
+      "name": "masonry",
+      "description": "Deprecated compatibility entry for Masonry construction. This component is now maintained in Bricks; install and use component-builder to build a new Masonry."
+    },
+    "skills/components/navigation/breadcrumb": {
+      "name": "breadcrumb-generator",
+      "description": "Deprecated compatibility entry for Breadcrumb construction. This component is now maintained in Bricks; install and use component-builder to build a new Breadcrumb."
+    },
+    "skills/content/article": {
+      "name": "article-content",
+      "description": "Drafts net-new article bodies with anti-template structure, primary proof, answer-first scannability, and conversion bridges. Use for blog posts, guides, and long-form drafts; for SEO tuning use content-optimization; for Article schema use schema-markup."
+    },
+    "skills/content/copywriting": {
+      "name": "copywriting",
+      "description": "Writes conversion-focused short-form copy (headlines, value propositions, CTAs, ads, emails) aligned with brand voice and verified proof. Use for persuasive messaging; use article-content for long-form guides or Pagina for page layouts."
+    },
+    "skills/content/podcast": {
+      "name": "podcast-marketing",
+      "description": "Plans owned podcast launches, guest pitching tours, show-note SEO, transcripts, video clip repurposing, and listener attribution. Use for podcast growth, RSS distribution, or sponsorship compliance; for long-form companion articles, use article-content."
+    },
+    "skills/content/translation": {
+      "name": "translation",
+      "description": "Translate, transcreate, review, or maintain multilingual product and marketing content, including source locking, glossary decisions, language style, machine-assisted workflows, legal-content safeguards, QA, and source-change synchronization. Use localization-strategy for market scope, locale…"
+    },
+    "skills/content/video": {
+      "name": "video-marketing",
+      "description": "Plans multi-format video content strategy, scripting, short-form hooks, long-to-short repurposing, and caption accessibility. Use youtube-seo for YouTube metadata, tiktok-captions for TikTok SEO, or video-optimization for site embeds."
+    },
+    "skills/content/visual-content": {
+      "name": "visual-content",
+      "description": "Plan cross-channel visual systems—UI annotations, comparison diagrams, carousels, aspect ratios, and safe zones—for web, social, and email. For web image SEO, use image-optimization; for link-preview rendering, use Social Cards Skills."
+    },
+    "skills/platforms/github": {
+      "name": "github",
+      "description": "Guides GitHub repo SEO, first-screen README clarity, profile hubs, topics, releases, and awesome-list distribution. Use when optimizing public repos or GitHub discovery. For OSS business models, use open-source-strategy."
+    },
+    "skills/platforms/grokipedia": {
+      "name": "grokipedia-recommendations",
+      "description": "Drafts neutral factual corrections, error reports, and encyclopedic topic suggestions for Grokipedia using verifiable third-party sources. For third-party host risk and strategy use parasite-seo; for brand entity signals use entity-seo."
+    },
+    "skills/platforms/linkedin": {
+      "name": "linkedin-posts",
+      "description": "Creates and optimizes organic LinkedIn posts, PDF document carousels, and profile-vs-page strategies for B2B reach. Use when drafting LinkedIn copy, hooks, or carousel outlines. For paid campaigns or Thought Leader Ads, use linkedin-ads."
+    },
+    "skills/platforms/medium": {
+      "name": "medium-posts",
+      "description": "Guides writing, syndicating, and distributing posts on Medium, covering canonical links, publications, topics, and Boost criteria. Use for Medium stories, cross-posting, or AI disclosure. For non-Medium third-party authority plays, use parasite-seo."
+    },
+    "skills/platforms/pinterest": {
+      "name": "pinterest-posts",
+      "description": "Creates and optimizes organic Pinterest Pins, board taxonomy, Rich Pin metadata readiness, and seasonal schedules for visual search. For asset specs use visual-content; for paid Promoted Pins and channel mix use paid-ads-strategy or display-ads."
+    },
+    "skills/platforms/reddit": {
+      "name": "reddit-posts",
+      "description": "Drafts organic Reddit posts, comments, and launch stories following subreddit rules, affiliation disclosure, and community norms. Use for r/ copy, karma-building, or AMAs. For paid ads use reddit-ads; for non-Reddit forums use community-forum."
+    },
+    "skills/platforms/tiktok": {
+      "name": "tiktok-captions",
+      "description": "Creates TikTok video scripts, SEO captions, 9:16 safe-zone layouts, and organic-to-Spark-Ads hooks when optimizing For You discovery or search intent. For paid campaign budgets and ad bidding, use tiktok-ads."
+    },
+    "skills/platforms/x": {
+      "name": "twitter-x-posts",
+      "description": "Creates and optimizes organic X (Twitter) posts, threads, X Articles, and build-in-public updates. Use when drafting X copy or reply hooks for For You distribution; use paid-ads-strategy for paid X ads and twitter-cards for link card meta tags."
+    },
+    "skills/platforms/youtube": {
+      "name": "youtube-seo",
+      "description": "Optimizes YouTube titles, thumbnails, descriptions, chapters, and Shorts funnels for Search and Suggested discovery. Use for channel metadata, CTR packaging, and retention hooks; use video-optimization for site embeds or youtube-ads for paid campaigns."
+    },
+    "skills/research/competitor-research": {
+      "name": "competitor-research",
+      "description": "Analyzes competitors and substitutes across positioning, keywords, content gaps, backlinks, and pricing. For keyword discovery use keyword-research; for backlink audits use backlink-analysis; for roadmaps use content-strategy."
+    },
+    "skills/research/keyword-clustering": {
+      "name": "keyword-clustering",
+      "description": "Groups candidate keywords by user task and tests whether one page can satisfy them. Use for same-page decisions, mixed intent and adjacent queries."
+    },
+    "skills/research/keyword-discovery": {
+      "name": "keyword-discovery",
+      "description": "Finds long-tail search expressions from a seed, competitor sites, search suggestions and customer language. Use for keyword expansion and demand discovery."
+    },
+    "skills/research/keyword-mapping": {
+      "name": "keyword-mapping",
+      "description": "Maps keyword clusters to existing website assets and recommends reuse, improvement, consolidation review or a new page."
+    },
+    "skills/research/keyword-opportunity": {
+      "name": "keyword-opportunity",
+      "description": "Prioritizes keyword clusters for a stated business goal using demand evidence, product fit, competition and delivery cost."
+    },
+    "skills/research/keyword-research": {
+      "name": "keyword-research",
+      "description": "Coordinates keyword research from a seed or existing keyword data through discovery, intent clustering, opportunity assessment and page mapping."
+    },
+    "skills/seo/entity-seo": {
+      "name": "entity-seo",
+      "description": "Audits and strengthens brand, product, and author entity recognition via Entity Home alignment, reciprocal sameAs corroboration, and Knowledge Panel hygiene. For JSON-LD code use schema-markup; for multi-domain brands use multi-domain-brand-seo."
+    },
+    "skills/seo/local": {
+      "name": "local-seo",
+      "description": "Audits and optimizes local search visibility, Google Business Profile compliance, NAP consistency, reviews, and citations. For LocalBusiness JSON-LD use schema-markup; for location pages use programmatic-seo; for SaaS directories use directory-submission."
+    },
+    "skills/seo/parasite-seo": {
+      "name": "parasite-seo",
+      "description": "Evaluates and plans third-party hosted publishing where pages rank or earn citations on external host domains, while avoiding Google Site Reputation Abuse. For earning backlinks to your own domain, use link-building."
+    },
+    "skills/seo/programmatic-seo": {
+      "name": "programmatic-seo",
+      "description": "Audits, designs, and scales programmatic SEO page systems from structured data. Use for data-tier evaluation, Scaled Content Abuse and Doorway compliance, anti-templating gates, pilot rollouts, and GSC pruning. For page construction use Pagina."
+    }
+  }
+}

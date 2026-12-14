@@ -1,0 +1,56 @@
+{
+  "skills": {
+    "skills/bb-access": {
+      "name": "bb-access",
+      "description": "Phase 1 of the bug bounty hunting pack. Orchestrates researcher-owned test account setup on an authorized target, proves authenticated access, walks the authenticated surface with subagents, builds the resource graph, and sets ACCESS MODE (RICH, PARTIAL or UNAUTH) for the sweep. Use after recon on…"
+    },
+    "skills/bb-browser-walk": {
+      "name": "bb-browser-walk",
+      "description": "Phase 4 of the bug bounty hunting pack, an optional goal cycle. Loads the full program scope, then walks an authorized target in one logged-in Chrome session end to end, hunting browser-driven bugs (UI-reachable IDOR and access control, OAuth/SAML/SSO flows, DOM XSS, postMessage, CSRF, uploads) and…"
+    },
+    "skills/bb-closeout": {
+      "name": "bb-closeout",
+      "description": "Phase 3 of the bug bounty hunting pack. Audits sweep coverage against the class matrix, checks that sweep reports are well-formed, confirms or reruns the chaining stage, writes RECON-NOTES.md and the close-out ledger for later goal cycles, and releases browser profiles and listeners. Use right…"
+    },
+    "skills/bb-critical-hunt": {
+      "name": "bb-critical-hunt",
+      "description": "Phase 5 of the bug bounty hunting pack, the critical-impact goal cycle. Loads the full program scope, then hunts an authorized target for new critical bugs. One serial authenticated browser walk drives discovery while up to 3-4 background subagents dig stateless server-side leads (SSRF, injection,…"
+    },
+    "skills/bb-duplicate-check": {
+      "name": "bb-duplicate-check",
+      "description": "Phase 10 of the bug bounty hunting pack. Read-only strict duplicate triage of one gate-passed report against every candidate in a manifest (earlier submissions to the same program and higher-ranked same-run reports). Judges vulnerability identity and remediation, not wording, and writes a…"
+    },
+    "skills/bb-hunt": {
+      "name": "bb-hunt",
+      "description": "Entry point for the evidence-first web bug bounty hunting pack. Explains the phase sequence, picks the right phase skill for where a hunt currently stands, and runs the adaptation preflight before any live work. Use when starting or resuming a hunt on an authorized bug bounty target, or when asked…"
+    },
+    "skills/bb-pre-gate-escalation": {
+      "name": "bb-pre-gate-escalation",
+      "description": "Phase 8a of the bug bounty hunting pack. One independent, read-only escalation pass over a verified report before the triage gate. Never edits the report. Tests missed non-destructive angles that could raise severity or scope and writes a private assessment plus a structured JSON result for the…"
+    },
+    "skills/bb-recon": {
+      "name": "bb-recon",
+      "description": "Phase 0 of the bug bounty hunting pack. Builds a small, accurate unauthenticated surface map of an authorized in-scope target (live hosts, auth surface, technology stack, JS and API operation inventory) and writes the handoff that account setup and the sweep consume. Use when starting a new target…"
+    },
+    "skills/bb-sweep": {
+      "name": "bb-sweep",
+      "description": "Phase 2 of the bug bounty hunting pack. Breadth-first coverage sweep of an authorized target that gives every eligible endpoint shape a relevant verdict across the vulnerability-class matrix (infrastructure, SSRF, access control, auth, business logic, client-side, injection), routed by ACCESS MODE,…"
+    },
+    "skills/bb-triage": {
+      "name": "bb-triage",
+      "description": "Phase 6 of the bug bounty hunting pack. Strict first-line triage of every unprefixed REPORT-*.md a hunt produced. Applies the So-What test and the prerequisite-resolution gate, dedupes on root cause, recovers stray findings from hunt logs, classifies each report DIG, CANDIDATE, NA or MERGED, and…"
+    },
+    "skills/bb-triage-gate": {
+      "name": "bb-triage-gate",
+      "description": "Brutally honest bug bounty triage gate for one of the researcher's own finding reports, deciding PASS, REJECTED or NEEDS-EVIDENCE. Applies researcher submission floors, prerequisite and attacker-delivery proof, business-intent research, exact platform classification and severity, fresh live…"
+    },
+    "skills/bb-validate-escalate": {
+      "name": "bb-validate-escalate",
+      "description": "Phase 7 of the bug bounty hunting pack. Orchestrates one subagent per dig finding (max 6 concurrent, scheduled around account mutation) to re-validate each DIG finding, settle each CANDIDATE's named prerequisite first, escalate non-destructively to maximum proven impact, and write a triage-ready v2…"
+    },
+    "skills/bb-verify-escalate": {
+      "name": "bb-verify-escalate",
+      "description": "Phase 8 of the bug bounty hunting pack. Owns one finished finding report. Checks scope, re-proves the finding live, pushes it to maximum demonstrable impact through non-destructive escalation subagents, then updates the report, manual, screenshots and severity folder. Use on a proven v2-or-later…"
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "skills": {
+    ".claude/skills/before-refactor": {
+      "name": "before-refactor",
+      "description": "Safety check before refactoring - shows callers, callees, and impact analysis"
+    },
+    ".claude/skills/explore": {
+      "name": "explore",
+      "description": "Explore codebase semantically - find relevant code and documents using natural language search"
+    },
+    ".claude/skills/gitkb": {
+      "name": "gitkb",
+      "description": "Manage GitKB knowledge base for project documentation, tasks, and context. Use when working with KB documents, viewing tasks, updating progress, or managing project knowledge."
+    },
+    ".claude/skills/understand": {
+      "name": "understand",
+      "description": "Understand a file or symbol's structure and dependencies using code intelligence tools"
+    },
+    "claude-plugin/skills/meta-exec": {
+      "name": "meta-exec",
+      "description": "Execute commands across all repos — parallel, filtered, dry-run modes. Use only in a meta workspace (a .meta.yaml at or above the current folder)."
+    },
+    "claude-plugin/skills/meta-git": {
+      "name": "meta-git",
+      "description": "Git operations across multiple repositories — status, commit, push, pull, multi-commit. Use only in a meta workspace (a .meta.yaml at or above the current folder)."
+    },
+    "claude-plugin/skills/meta-plugins": {
+      "name": "meta-plugins",
+      "description": "How the meta plugin system intercepts and enhances commands. Use only in a meta workspace (a .meta.yaml at or above the current folder)."
+    },
+    "claude-plugin/skills/meta-safety": {
+      "name": "meta-safety",
+      "description": "Multi-repo safety discipline — precision operations, dependency checking, and efficiency tips. Use only in a meta workspace (a .meta.yaml at or above the current folder)."
+    },
+    "claude-plugin/skills/meta-workspace": {
+      "name": "meta-workspace",
+      "description": "Understanding and operating in meta repository workspaces with .meta.yaml configuration. Use only in a meta workspace (a .meta.yaml at or above the current folder)."
+    },
+    "claude-plugin/skills/meta-worktree": {
+      "name": "meta-worktree",
+      "description": "Create, use and remove isolated multi-repo git worktree sets with `meta git worktree`. Use only in a meta workspace (a .meta.yaml at or above the current folder), before changing code, to continue a PR, or to test a tag or SHA in isolation."
+    }
+  }
+}

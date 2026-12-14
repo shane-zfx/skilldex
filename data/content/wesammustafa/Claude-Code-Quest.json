@@ -1,0 +1,152 @@
+{
+  "skills": {
+    ".github/scripts/fixtures/example-not-yet-tested-on-edition-tag/tree/examples/intermediate/01-first-skill/dot-claude/skills/tdd": {
+      "name": "tdd",
+      "description": "Unfinished test-first skill."
+    },
+    ".github/scripts/fixtures/renamed-marketplace-under-examples/tree/examples/advanced/06-share-your-setup/plugins/team-kit/skills/onboard": {
+      "name": "onboard",
+      "description": "Explains the team's shared Claude Code setup"
+    },
+    ".github/scripts/fixtures/valid-example-kit/tree/examples/intermediate/01-first-skill/dot-claude/skills/five-whys": {
+      "name": "",
+      "description": "Find the root cause of a bug by asking why five times"
+    },
+    "courses/real-world/practice-template/lessons/a-1/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-2/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-3/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-4/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-5/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-6/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-7/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-8/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-9/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/a-capstone/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/i-3/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/i-3/project/dot-claude/skills/changelog": {
+      "name": "changelog",
+      "description": "Writes one line in CHANGELOG.md for the change in the diff. Run it with /changelog before a commit."
+    },
+    "courses/real-world/practice-template/lessons/i-4/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu, such as a seasonal loaf, with its price, allergens, label and test. Use when asked to add an item to the menu or put one on it. Not for changing an existing price, fixing an order total or changing how the back office looks."
+    },
+    "courses/real-world/practice-template/lessons/i-5/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/i-6/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu, such as a seasonal loaf, with its price, allergens, label and test. Use when asked to add an item to the menu or put one on it. Not for changing an existing price, fixing an order total or changing how the back office looks."
+    },
+    "courses/real-world/practice-template/lessons/i-7/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu, such as a seasonal loaf, with its price, allergens, label and test. Use when asked to add an item to the menu or put one on it. Not for changing an existing price, fixing an order total or changing how the back office looks."
+    },
+    "courses/real-world/practice-template/lessons/i-8/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "courses/real-world/practice-template/lessons/i-capstone/project/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu, such as a seasonal loaf, with its price, allergens, label and test. Use when asked to add an item to the menu or put one on it. Not for changing an existing price, fixing an order total or changing how the back office looks."
+    },
+    "courses/real-world/solutions/i-1/description-first": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu, such as a seasonal loaf, with its price, allergens, label and test. Use when asked to add an item to the menu or put one on it. Not for changing an existing price, fixing an order total or changing how the back office looks."
+    },
+    "courses/real-world/solutions/i-1/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu, such as a seasonal loaf, with its price, allergens, label and test. Use when asked to add an item to the menu or put one on it. Not for changing an existing price, fixing an order total or changing how the back office looks."
+    },
+    "courses/real-world/solutions/i-3/dot-claude/skills/changelog": {
+      "name": "changelog",
+      "description": "Writes one line in CHANGELOG.md for the change in the diff. Run it with /changelog before a commit."
+    },
+    "courses/real-world/solutions/i-6/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu, such as a seasonal loaf, with its price, allergens, label and test. Use when asked to add an item to the menu or put one on it. Not for changing an existing price, fixing an order total or changing how the back office looks."
+    },
+    "courses/real-world/solutions/i-7/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu, such as a seasonal loaf, with its price, allergens, label and test. Use when asked to add an item to the menu or put one on it. Not for changing an existing price, fixing an order total or changing how the back office looks."
+    },
+    "courses/real-world/solutions/i-capstone/dot-claude/skills/add-menu-item": {
+      "name": "add-menu-item",
+      "description": "Adds a new item to the bakery's menu with its price, allergens, label and test, including a gift box made of other items. Use when asked to add, put on or bring back an item on the menu, such as a seasonal loaf or a gift box. Not for changing an existing price, fixing an order total or changing how…"
+    },
+    "examples/advanced/06-share-your-setup/plugins/team-kit/skills/onboard": {
+      "name": "onboard",
+      "description": "Explains this repository's shared Claude Code setup to a new teammate, covering what is committed and shared, what stays personal, and what the team-kit plugin adds. Use when someone asks how the team's Claude Code setup works or what they get by cloning the repository."
+    },
+    "examples/intermediate/01-first-skill/dot-claude/skills/five-whys": {
+      "name": "five-whys",
+      "description": "Finds the root cause of a bug, failure or recurring problem by asking \"why\" until the answer is a cause you can fix. Use when the user asks why something keeps happening, or wants the root cause rather than a quick fix."
+    },
+    "examples/intermediate/01-first-skill/dot-claude/skills/tdd": {
+      "name": "tdd",
+      "description": "TODO"
+    },
+    "solutions/a-6/team-marketplace/plugins/team-kit/skills/onboard": {
+      "name": "onboard",
+      "description": "Explains this repository's shared Claude Code setup to a new teammate, covering what is committed and shared, what stays personal, and what the team-kit plugin adds. Use when someone asks how the team's Claude Code setup works or what they get by cloning the repository."
+    },
+    "solutions/a-6/team-marketplace/plugins/team-kit/skills/review-checklist": {
+      "name": "review-checklist",
+      "description": "The team's checklist for reviewing a change to linkcheck. Use before you commit or open a pull request."
+    },
+    "solutions/a-capstone/dot-claude/skills/team-review": {
+      "name": "team-review",
+      "description": "The team's review of a change to linkcheck, run the same way on a laptop and in CI. Use on a staged diff or a pull request."
+    },
+    "solutions/i-1/dot-claude/skills/five-whys": {
+      "name": "five-whys",
+      "description": "Finds the root cause of a bug, failure or recurring problem by asking \"why\" until the answer is a cause you can fix. Use when the user asks why something keeps happening, or wants the root cause rather than a quick fix."
+    },
+    "solutions/i-1/dot-claude/skills/tdd": {
+      "name": "tdd",
+      "description": "Builds a requested feature test-first, one behavior at a time, and stops at a diff for review. Use when the user asks for a new function or feature, or says test-first or TDD."
+    },
+    "solutions/i-3/dot-claude/skills/changelog": {
+      "name": "changelog",
+      "description": "Adds a one-line entry for the staged changes to CHANGELOG.md. Use when the user asks for a changelog entry."
+    },
+    "solutions/i-capstone/dot-claude/skills/check-links": {
+      "name": "check-links",
+      "description": "Runs the link checker on a folder and explains each broken link it finds, with the file, the line and a likely fix. Use when someone asks to check links or find broken links in the docs."
+    }
+  }
+}

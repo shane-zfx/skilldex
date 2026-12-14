@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "skills/skillevaluator": {
+      "name": "skillevaluator",
+      "description": "Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKILL.md, writing evals.json test cases or evals config, explaining benchmark reports, verdicts and exit codes, or gating skills in CI."
+    },
+    "src/skillevaluator/tier3/reference_skills/api-caller": {
+      "name": "api-caller",
+      "description": "Call any REST API dynamically. Make GET, POST, PUT, DELETE requests to any endpoint with custom headers and JSON body."
+    },
+    "src/skillevaluator/tier3/reference_skills/calculator": {
+      "name": "calculator",
+      "description": "Evaluate mathematical expressions and unit conversions. Handles arithmetic, percentages, exponents, and common unit conversions (temperature, distance, weight). No external dependencies."
+    },
+    "src/skillevaluator/tier3/reference_skills/create-custom-grader": {
+      "name": "create-custom-grader",
+      "description": "Use when converting an existing benchmark, rubric, verifier, task YAML/JSON, or domain check into SkillEvaluator BYOG/BYOT custom evaluation."
+    },
+    "src/skillevaluator/tier3/reference_skills/task-list": {
+      "name": "task-list",
+      "description": "Required for 4+ step requests; add tasks at start and update status after each step."
+    },
+    "src/skillevaluator/tier3/reference_skills/text-analyzer": {
+      "name": "text-analyzer",
+      "description": "Analyze text content and produce statistics including word count, line count, character count, sentence count, average word length, and most frequent words. Use when asked to analyze, count, or summarize a text or a text file (inline text or a file path such as input.txt), or when a request names…"
+    },
+    "tests/fixtures/skills/lookup-code": {
+      "name": "lookup-code",
+      "description": "Look up the private sample code for a color using the bundled lookup script. Use only for sample-code lookup requests, not arithmetic."
+    },
+    "tests/fixtures/skills/simple": {
+      "name": "simple",
+      "description": "Summarize short user notes into clear action items."
+    },
+    "tests/fixtures/skillspector-2.13.3-reference-caveat": {
+      "name": "reference-caveat-example",
+      "description": "Explain configuration examples without executing code."
+    }
+  }
+}

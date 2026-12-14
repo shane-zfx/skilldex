@@ -1,0 +1,32 @@
+{
+  "skills": {
+    "skills/daily-papers": {
+      "name": "daily-papers",
+      "description": "Recommend today’s papers or papers from the past N days/week; run discovery, review, and priority-paper notes. English triggers: \"recommend papers\", \"daily papers\", \"papers from the past week\". 每日论文推荐的一句话总入口。用户说“今日论文推荐”“过去3天论文推荐”“过去一周论文推荐” “最近3天论文”“看看这周有啥论文”时使用。 内部会自动串联论文抓取、推荐生成、重点论文笔记三步，无需用户手动拆开。"
+    },
+    "skills/daily-papers-fetch": {
+      "name": "daily-papers-fetch",
+      "description": "Fetch, rank, and enrich recent arXiv and Hugging Face papers. English triggers: \"fetch papers\", \"fetch papers from the last three days\". This is pipeline stage 1. 论文抓取（3 步流水线的第 1 步）。抓取 arXiv + HuggingFace 最新论文，打分筛选，富化信息， 输出 daily_papers_enriched.json 到共享临时目录，供后续 skill 使用。 触发词：\"论文抓取\"、\"跑一下论文抓取\"…"
+    },
+    "skills/daily-papers-notes": {
+      "name": "daily-papers-notes",
+      "description": "Generate full notes for must-read recommendations, maintain concepts, and backfill links. English triggers: \"generate paper notes\", \"batch paper notes\". This is pipeline stage 3. 论文笔记生成（3 步流水线的第 3 步）。补充概念库，为推荐论文生成完整笔记， 链接回填到推荐文件；目录页默认自动刷新，git 自动化默认关闭。 触发词：\"批量笔记\"、\"跑一下论文笔记\""
+    },
+    "skills/daily-papers-review": {
+      "name": "daily-papers-review",
+      "description": "Review fetched papers and write evidence-based recommendations with reading priorities. English triggers: \"review fetched papers\", \"generate paper recommendations\". This is pipeline stage 2. 论文点评（3 步流水线的第 2 步）。读取富化后的论文数据，扫描笔记库，生成有态度的推荐点评， 保存推荐文件到 Obsidian，更新 history；git 自动化默认关闭。…"
+    },
+    "skills/generate-mocs": {
+      "name": "generate-mocs",
+      "description": "Refresh paper and concept indexes (maps of content). English triggers: \"refresh indexes\", \"update paper and concept indexes\", \"refresh MOCs\". 重新生成 Obsidian 里的目录页 / 导航页（MOC）。 当用户说“更新索引”“更新论文和概念目录”“刷新论文和概念目录”“刷新MOC”时使用。"
+    },
+    "skills/github-trending": {
+      "name": "github-trending",
+      "description": "Discover trending GitHub repositories and research-related project updates. English triggers: \"weekly GitHub trending\", \"daily GitHub trending\", \"monthly GitHub trending\". 抓取 GitHub 上 star 涨得最快的项目（Trending 榜），打分标注是否与研究方向相关， 生成 Obsidian 笔记到 GitHubTrending 文件夹。默认周榜。 触发词：\"GitHub 周榜\"、\"star 涨得最快\"、\"过去一周…"
+    },
+    "skills/paper-reader": {
+      "name": "paper-reader",
+      "description": "Read academic papers from a bare arXiv abs/pdf/html URL, a PDF, a paper title, or Zotero. Use for \"read this paper\", \"analyze this paper\", \"读一下 XXX\", \"读一下这篇\", \"帮我读\", \"看一下这篇论文\", \"论文笔记\", quick summaries, critiques, and Zotero collection reading. A standalone arXiv link or ordinary reading request…"
+    }
+  }
+}

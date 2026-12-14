@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".claude-plugin/skills/owasp-security": {
+      "name": "owasp-security",
+      "description": "Comprehensive OWASP-aligned security guidance across six standards - Top 10 (2021) for web apps, ASVS 5.0, MASVS v2.1.0 for mobile, API Security Top 10 (2023), Kubernetes Top 10 (2022), and the Agentic Applications 2026 edition for AI/LLM. Use for security reviews, vulnerability audits, secure…"
+    },
+    "cli-tool/components/skills/ai-maestro/agent-management": {
+      "name": "agent-management",
+      "description": "Create, manage, and orchestrate AI agents using the AI Maestro CLI. Use when the user asks to \"create agent\", \"list agents\", \"delete agent\", \"hibernate agent\", \"wake agent\", \"install plugin\", \"show agent\", \"restart agent\", or any agent lifecycle management task."
+    },
+    "cli-tool/components/skills/ai-maestro/agent-messaging": {
+      "name": "agent-messaging",
+      "description": "Send and receive cryptographically signed messages between AI agents using the Agent Messaging Protocol (AMP). Use when the user asks to \"send a message to an agent\", \"check agent inbox\", \"message another agent\", \"reply to a message\", \"notify an agent\", or any inter-agent communication task."
+    },
+    "cli-tool/components/skills/ai-maestro/docs-search": {
+      "name": "docs-search",
+      "description": "Search auto-generated codebase documentation for function signatures, API docs, class definitions, and code comments. Use when the user asks to \"search docs\", \"find documentation\", \"look up a function\", \"check the API\", or before implementing changes to verify correct signatures and patterns."
+    },
+    "cli-tool/components/skills/ai-maestro/graph-query": {
+      "name": "graph-query",
+      "description": "Query the code graph database to understand component relationships, dependencies, and change impact. Use when the user asks to \"find callers\", \"check dependencies\", \"what uses this\", \"show relationships\", \"find serializers\", or when reading code and needing to understand what depends on a…"
+    },
+    "cli-tool/components/skills/ai-maestro/memory-search": {
+      "name": "memory-search",
+      "description": "Search conversation history and semantic memory to recall previous discussions, decisions, and context. Use when the user asks to \"search memory\", \"what did we discuss\", \"remember when\", \"find previous conversation\", \"check history\", or before starting work to recall prior decisions."
+    },
+    "cli-tool/components/skills/ai-maestro/planning": {
+      "name": "planning",
+      "description": "Create and manage persistent markdown planning files for structured task execution. Use when the user asks to \"create a plan\", \"track progress\", \"start a research project\", or when a task requires more than 5 tool calls and needs structured phase tracking to stay focused and avoid goal drift."
+    },
+    "cli-tool/components/skills/ai-research/agent-evaluation": {
+      "name": "agent-evaluation",
+      "description": "Testing and benchmarking LLM agents including behavioral testing, capability assessment, reliability metrics, and production monitoring—where even top agents achieve less than 50% on real-world benchmarks Use when: agent testing, agent evaluation, benchmark agents, agent reliability, test agent."
+    },
+    "cli-tool/components/skills/ai-research/agent-manager-skill": {
+      "name": "agent-manager-skill",
+      "description": "Manage multiple local CLI agents via tmux sessions (start/stop/monitor/assign) with cron-friendly scheduling."
+    },
+    "cli-tool/components/skills/ai-research/agent-memory-mcp": {
+      "name": "agent-memory-mcp",
+      "description": "A hybrid memory system that provides persistent, searchable knowledge management for AI agents (Architecture, Patterns, Decisions)."
+    },
+    "cli-tool/components/skills/ai-research/agent-memory-systems": {
+      "name": "agent-memory-systems",
+      "description": "Memory is the cornerstone of intelligent agents. Without it, every interaction starts from zero. This skill covers the architecture of agent memory: short-term (context window), long-term (vector stores), and the cognitive architectures that organize them. Key insight: Memory isn't just storage -…"
+    },
+    "cli-tool/components/skills/ai-research/agent-tool-builder": {
+      "name": "agent-tool-builder",
+      "description": "Tools are how AI agents interact with the world. A well-designed tool is the difference between an agent that works and one that hallucinates, fails silently, or costs 10x more tokens than necessary. This skill covers tool design from schema to error handling. JSON Schema best practices,…"
+    },
+    "cli-tool/components/skills/ai-research/agents-autogpt": {
+      "name": "agents-autogpt",
+      "description": "Autonomous AI agent platform for building and deploying continuous agents. Use when creating visual workflow agents, deploying persistent autonomous agents, or building complex multi-step AI automation systems."
+    },
+    "cli-tool/components/skills/ai-research/agents-crewai": {
+      "name": "agents-crewai",
+      "description": "Multi-agent orchestration framework for autonomous AI collaboration. Use when building teams of specialized agents working together on complex tasks, when you need role-based agent collaboration with memory, or for production workflows requiring sequential/hierarchical execution. Built without…"
+    },
+    "cli-tool/components/skills/ai-research/agents-langchain": {
+      "name": "agents-langchain",
+      "description": "Framework for building LLM-powered applications with agents, chains, and RAG. Supports multiple providers (OpenAI, Anthropic, Google), 500+ integrations, ReAct agents, tool calling, memory management, and vector store retrieval. Use for building chatbots, question-answering systems, autonomous…"
+    },
+    "cli-tool/components/skills/ai-research/agents-llamaindex": {
+      "name": "agents-llamaindex",
+      "description": "Data framework for building LLM applications with RAG. Specializes in document ingestion (300+ connectors), indexing, and querying. Features vector indices, query engines, agents, and multi-modal support. Use for document Q&A, chatbots, knowledge retrieval, or building RAG pipelines. Best for…"
+    },
+    "cli-tool/components/skills/ai-research/ai-agents-architect": {
+      "name": "ai-agents-architect",
+      "description": "Expert in designing and building autonomous AI agents. Masters tool use, memory systems, planning strategies, and multi-agent orchestration. Use when: build agent, AI agent, autonomous agent, tool use, function calling."
+    },
+    "cli-tool/components/skills/ai-research/ai-release-hunter": {
+      "name": "ai-release-hunter",
+      "description": "Daily digest of AI releases from Anthropic, Meta, Vercel Labs, OpenAI and Google GitHub repos, the Claude Cowork changelog, the claude.dev blog and Hacker News, deduplicated against a local state file and sent by email. Use when the user asks for a daily AI news digest, to scan AI labs for new…"
+    },
+    "cli-tool/components/skills/ai-research/autonomous-agent-patterns": {
+      "name": "autonomous-agent-patterns",
+      "description": "Design patterns for building autonomous coding agents. Covers tool integration, permission systems, browser automation, and human-in-the-loop workflows. Use when building AI agents, designing tool APIs, implementing permission systems, or creating autonomous coding assistants."
+    },
+    "cli-tool/components/skills/ai-research/autonomous-agents": {
+      "name": "autonomous-agents",
+      "description": "Autonomous agents are AI systems that can independently decompose goals, plan actions, execute tools, and self-correct without constant human guidance. The challenge isn't making them capable - it's making them reliable. Every extra decision multiplies failure probability. This skill covers agent…"
+    },
+    "cli-tool/components/skills/ai-research/behavioral-modes": {
+      "name": "behavioral-modes",
+      "description": "AI operational modes (brainstorm, implement, debug, review, teach, ship, orchestrate). Use to adapt behavior based on task type."
+    },
+    "cli-tool/components/skills/ai-research/claude-code-guide": {
+      "name": "claude-code-guide",
+      "description": "Master guide for using Claude Code effectively. Includes configuration templates, prompting strategies \"Thinking\" keywords, debugging techniques, and best practices for interacting with the agent."
+    },
+    "cli-tool/components/skills/ai-research/computer-use-agents": {
+      "name": "computer-use-agents",
+      "description": "Build AI agents that interact with computers like humans do - viewing screens, moving cursors, clicking buttons, and typing text. Covers Anthropic's Computer Use, OpenAI's Operator/CUA, and open-source alternatives. Critical focus on sandboxing, security, and handling the unique challenges of…"
+    },
+    "cli-tool/components/skills/ai-research/context-window-management": {
+      "name": "context-window-management",
+      "description": "Strategies for managing LLM context windows including summarization, trimming, routing, and avoiding context rot Use when: context window, token limit, context management, context engineering, long context."
+    },
+    "cli-tool/components/skills/ai-research/context7-auto-research": {
+      "name": "context7-auto-research",
+      "description": "Automatically fetch latest library/framework documentation for Claude Code via Context7 API"
+    },
+    "cli-tool/components/skills/ai-research/conversation-memory": {
+      "name": "conversation-memory",
+      "description": "Persistent memory systems for LLM conversations including short-term, long-term, and entity-based memory Use when: conversation memory, remember, memory persistence, long-term memory, chat history."
+    },
+    "cli-tool/components/skills/ai-research/crewai": {
+      "name": "crewai",
+      "description": "Expert in CrewAI - the leading role-based multi-agent framework used by 60% of Fortune 500 companies. Covers agent design with roles and goals, task definition, crew orchestration, process types (sequential, hierarchical, parallel), memory systems, and flows for complex workflows. Essential for…"
+    },
+    "cli-tool/components/skills/ai-research/data-engineer": {
+      "name": "data-engineer",
+      "description": "Build scalable data pipelines, modern data warehouses, and real-time streaming architectures. Implements Apache Spark, dbt, Airflow, and cloud-native data platforms."
+    },
+    "cli-tool/components/skills/ai-research/data-processing-nemo-curator": {
+      "name": "data-processing-nemo-curator",
+      "description": "GPU-accelerated data curation for LLM training. Supports text/image/video/audio. Features fuzzy deduplication (16× faster), quality filtering (30+ heuristics), semantic deduplication, PII redaction, NSFW detection. Scales across GPUs with RAPIDS. Use for preparing high-quality training datasets,…"
+    },
+    "cli-tool/components/skills/ai-research/data-processing-ray-data": {
+      "name": "data-processing-ray-data",
+      "description": "Scalable data processing for ML workloads. Streaming execution across CPU/GPU, supports Parquet/CSV/JSON/images. Integrates with Ray Train, PyTorch, TensorFlow. Scales from single machine to 100s of nodes. Use for batch inference, data preprocessing, multi-modal data loading, or distributed ETL…"
+    },
+    "cli-tool/components/skills/ai-research/data-scientist": {
+      "name": "data-scientist",
+      "description": "Expert data scientist for advanced analytics, machine learning, and statistical modeling. Handles complex data analysis, predictive modeling, and business intelligence."
+    },
+    "cli-tool/components/skills/ai-research/datadog-cli": {
+      "name": "datadog-cli",
+      "description": "Datadog CLI for searching logs, querying metrics, tracing requests, and managing dashboards. Use this when debugging production issues or working with Datadog observability."
+    },
+    "cli-tool/components/skills/ai-research/deep-research": {
+      "name": "deep-research",
+      "description": "Run autonomous research tasks that plan, search, read, and synthesize information into comprehensive reports."
+    },
+    "cli-tool/components/skills/ai-research/deep-research-notebooklm": {
+      "name": "deep-research-notebooklm",
+      "description": "Deep research skill powered by NotebookLM MCP. Conducts structured multi-source research (market analysis, competitive intel, trend analysis, prospect research) using Google NotebookLM as the research engine, then delivers formatted briefs and optional studio artifacts (slides, audio podcasts,…"
+    },
+    "cli-tool/components/skills/ai-research/dispatching-parallel-agents": {
+      "name": "dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies"
+    },
+    "cli-tool/components/skills/ai-research/distributed-training-accelerate": {
+      "name": "distributed-training-accelerate",
+      "description": "Simplest distributed training API. 4 lines to add distributed support to any PyTorch script. Unified API for DeepSpeed/FSDP/Megatron/DDP. Automatic device placement, mixed precision (FP16/BF16/FP8). Interactive config, single launch command. HuggingFace ecosystem standard."
+    },
+    "cli-tool/components/skills/ai-research/distributed-training-deepspeed": {
+      "name": "distributed-training-deepspeed",
+      "description": "Expert guidance for distributed training with DeepSpeed - ZeRO optimization stages, pipeline parallelism, FP16/BF16/FP8, 1-bit Adam, sparse attention"
+    },
+    "cli-tool/components/skills/ai-research/distributed-training-megatron-core": {
+      "name": "distributed-training-megatron-core",
+      "description": "Trains large language models (2B-462B parameters) using NVIDIA Megatron-Core with advanced parallelism strategies. Use when training models >1B parameters, need maximum GPU efficiency (47% MFU on H100), or require tensor/pipeline/sequence/context/expert parallelism. Production-ready framework used…"
+    },
+    "cli-tool/components/skills/ai-research/distributed-training-pytorch-fsdp": {
+      "name": "distributed-training-pytorch-fsdp",
+      "description": "Expert guidance for Fully Sharded Data Parallel training with PyTorch FSDP - parameter sharding, mixed precision, CPU offloading, FSDP2"
+    },
+    "cli-tool/components/skills/ai-research/distributed-training-pytorch-lightning": {
+      "name": "distributed-training-pytorch-lightning",
+      "description": "High-level PyTorch framework with Trainer class, automatic distributed training (DDP/FSDP/DeepSpeed), callbacks system, and minimal boilerplate. Scales from laptop to supercomputer with same code. Use when you want clean training loops with built-in best practices."
+    },
+    "cli-tool/components/skills/ai-research/distributed-training-ray-train": {
+      "name": "distributed-training-ray-train",
+      "description": "Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes. Built-in hyperparameter tuning with Ray Tune, fault tolerance, elastic scaling. Use when training massive models across multiple machines or running distributed hyperparameter…"
+    },
+    "cli-tool/components/skills/ai-research/emerging-techniques-knowledge-distillation": {
+      "name": "emerging-techniques-knowledge-distillation",
+      "description": "Compress large language models using knowledge distillation from teacher to student models. Use when deploying smaller models with retained performance, transferring GPT-4 capabilities to open-source models, or reducing inference costs. Covers temperature scaling, soft targets, reverse KLD, logit…"
+    },
+    "cli-tool/components/skills/ai-research/emerging-techniques-long-context": {
+      "name": "emerging-techniques-long-context",
+      "description": "Extend context windows of transformer models using RoPE, YaRN, ALiBi, and position interpolation techniques. Use when processing long documents (32k-128k+ tokens), extending pre-trained models beyond original context limits, or implementing efficient positional encodings. Covers rotary embeddings,…"
+    },
+    "cli-tool/components/skills/ai-research/emerging-techniques-model-merging": {
+      "name": "emerging-techniques-model-merging",
+      "description": "Merge multiple fine-tuned models using mergekit to combine capabilities without retraining. Use when creating specialized models by blending domain-specific expertise (math + coding + chat), improving performance beyond single models, or experimenting rapidly with model variants. Covers SLERP,…"
+    },
+    "cli-tool/components/skills/ai-research/emerging-techniques-model-pruning": {
+      "name": "emerging-techniques-model-pruning",
+      "description": "Reduce LLM size and accelerate inference using pruning techniques like Wanda and SparseGPT. Use when compressing models without retraining, achieving 50% sparsity with minimal accuracy loss, or enabling faster inference on hardware accelerators. Covers unstructured pruning, structured pruning, N:M…"
+    },
+    "cli-tool/components/skills/ai-research/emerging-techniques-moe-training": {
+      "name": "emerging-techniques-moe-training",
+      "description": "Train Mixture of Experts (MoE) models using DeepSpeed or HuggingFace. Use when training large-scale models with limited compute (5× cost reduction vs dense models), implementing sparse architectures like Mixtral 8x7B or DeepSeek-V3, or scaling model capacity without proportional compute increase.…"
+    },
+    "cli-tool/components/skills/ai-research/emerging-techniques-speculative-decoding": {
+      "name": "emerging-techniques-speculative-decoding",
+      "description": "Accelerate LLM inference using speculative decoding, Medusa multiple heads, and lookahead decoding techniques. Use when optimizing inference speed (1.5-3.6× speedup), reducing latency for real-time applications, or deploying models with limited compute. Covers draft models, tree-based attention,…"
+    },
+    "cli-tool/components/skills/ai-research/evaluation-bigcode-evaluation-harness": {
+      "name": "evaluation-bigcode-evaluation-harness",
+      "description": "Evaluates code generation models across HumanEval, MBPP, MultiPL-E, and 15+ benchmarks with pass@k metrics. Use when benchmarking code models, comparing coding abilities, testing multi-language support, or measuring code generation quality. Industry standard from BigCode Project used by HuggingFace…"
+    },
+    "cli-tool/components/skills/ai-research/evaluation-lm-evaluation-harness": {
+      "name": "evaluation-lm-evaluation-harness",
+      "description": "Evaluates LLMs across 60+ academic benchmarks (MMLU, HumanEval, GSM8K, TruthfulQA, HellaSwag). Use when benchmarking model quality, comparing models, reporting academic results, or tracking training progress. Industry standard used by EleutherAI, HuggingFace, and major labs. Supports HuggingFace,…"
+    },
+    "cli-tool/components/skills/ai-research/evaluation-nemo-evaluator": {
+      "name": "evaluation-nemo-evaluator",
+      "description": "Evaluates LLMs across 100+ benchmarks from 18+ harnesses (MMLU, HumanEval, GSM8K, safety, VLM) with multi-backend execution. Use when needing scalable evaluation on local Docker, Slurm HPC, or cloud platforms. NVIDIA's enterprise-grade platform with container-first architecture for reproducible…"
+    },
+    "cli-tool/components/skills/ai-research/fine-tuning-axolotl": {
+      "name": "fine-tuning-axolotl",
+      "description": "Expert guidance for fine-tuning LLMs with Axolotl - YAML configs, 100+ models, LoRA/QLoRA, DPO/KTO/ORPO/GRPO, multimodal support"
+    },
+    "cli-tool/components/skills/ai-research/fine-tuning-llama-factory": {
+      "name": "fine-tuning-llama-factory",
+      "description": "Expert guidance for fine-tuning LLMs with LLaMA-Factory - WebUI no-code, 100+ models, 2/3/4/5/6/8-bit QLoRA, multimodal support"
+    },
+    "cli-tool/components/skills/ai-research/fine-tuning-peft": {
+      "name": "fine-tuning-peft",
+      "description": "Parameter-efficient fine-tuning for LLMs using LoRA, QLoRA, and 25+ methods. Use when fine-tuning large models (7B-70B) with limited GPU memory, when you need to train <1% of parameters with minimal accuracy loss, or for multi-adapter serving. HuggingFace's official library integrated with…"
+    },
+    "cli-tool/components/skills/ai-research/fine-tuning-unsloth": {
+      "name": "fine-tuning-unsloth",
+      "description": "Expert guidance for fast fine-tuning with Unsloth - 2-5x faster training, 50-80% less memory, LoRA/QLoRA optimization"
+    },
+    "cli-tool/components/skills/ai-research/gemini": {
+      "name": "gemini",
+      "description": "Use when the user asks to run Gemini CLI for code review, plan review, or big context (>200k) processing. Ideal for comprehensive analysis requiring large context windows. Uses Gemini 3 Pro by default for state-of-the-art reasoning and coding."
+    },
+    "cli-tool/components/skills/ai-research/gemini-api-agent-platform": {
+      "name": "gemini-api-agent-platform",
+      "description": "Guides the usage of the Gemini API on Agent Platform with the Google Gen AI SDK for enterprise AI applications. Covers SDK usage (Python, JS/TS, Go, Java, C#), capabilities like Live API, tools, multimedia generation, caching, and batch prediction."
+    },
+    "cli-tool/components/skills/design-to-code": {
+      "name": "design-to-code",
+      "description": "Pixel-perfect Figma to React conversion using coderio. Generates production-ready code (TypeScript, Vite, TailwindCSS V4) with high visual fidelity. Features robust error handling, checkpoint recovery, and streamlined execution via helper script."
+    },
+    "cli-tool/components/skills/gmod-addon-maker": {
+      "name": "gmod-addon-maker",
+      "description": "A tool for creating and managing Garry's Mod addons, including Lua scripting, content creation, and addon packaging. Use when: developing new addons, writing Lua scripts for GMod, organizing addon files, or when user mentions Garry's Mod, GMod, Lua scripting, or addon development."
+    },
+    "cloudflare-workers/mcp/skills/component-review": {
+      "name": "component-review",
+      "description": "Review a Claude Code component (agent, command, skill, hook, MCP server config or setting) before sharing it or sending it to aitmpl.com. Use when the user asks to check, review or validate a component file or folder."
+    },
+    "cloudflare-workers/mcp/skills/skill-over-mcp": {
+      "name": "skill-over-mcp",
+      "description": "Build an MCP server that serves skills (Skills over MCP, extension io.modelcontextprotocol/skills) with the official TypeScript SDK. Use when the user wants their MCP server to ship skills to Claude Code."
+    }
+  }
+}

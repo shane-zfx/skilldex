@@ -1,0 +1,48 @@
+{
+  "skills": {
+    "apps/mem-claude/skills/sno-mem-claude": {
+      "name": "sno-mem-claude",
+      "description": "Use Sno memory from Claude through four explicit commands."
+    },
+    "apps/mem-codex/skills/sno-mem-codex": {
+      "name": "sno-mem-codex",
+      "description": "Use Sno memory from Codex through four explicit commands."
+    },
+    "apps/mem-cursor/skills/sno-mem-cursor": {
+      "name": "sno-mem-cursor",
+      "description": "Use Sno memory from Cursor through four explicit commands."
+    },
+    "apps/mem-gemini/skills/sno-mem-gemini": {
+      "name": "sno-mem-gemini",
+      "description": "Use Sno memory from Gemini (Antigravity CLI or Gemini CLI) through four explicit commands."
+    },
+    "packages/memory/skills/extract-atomic-memory": {
+      "name": "extract-atomic-memory",
+      "description": "Read one conversation window and return every independently mutable claim it states, one record each, with who or what it is about, whether it happened or stands, and the words that carry its time. Used by the memory extraction model on every conversation window; the engine resolves dates,…"
+    },
+    "packages/memory/skills/judge-rem-memory-updates": {
+      "name": "judge-rem-memory-updates",
+      "description": "Verify that a memory rewrite preserves the meaning of its sources."
+    },
+    "packages/memory/skills/judge-retired-position": {
+      "name": "judge-retired-position",
+      "description": "Judge whether one stored row states a retired profile position as current."
+    },
+    "packages/memory/skills/judge-task-lifecycle": {
+      "name": "judge-task-lifecycle",
+      "description": "Judge how a memory changes active-task state and whether it refers to an existing task. Use for mem-claw task-lifecycle model calls."
+    },
+    "packages/memory/skills/key-state-attribute": {
+      "name": "key-state-attribute",
+      "description": "Choose one offered state attribute for a stored statement about a named thing."
+    },
+    "packages/memory/skills/resolve-entity-identity": {
+      "name": "resolve-entity-identity",
+      "description": "Resolve a new entity display name to an existing entity id or to a new entity."
+    },
+    "packages/memory/skills/resolve-relative-time": {
+      "name": "resolve-relative-time",
+      "description": "Understand temporal meaning in context without performing calendar arithmetic."
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "project/aitoearn-backend/.agents/skills/caveman": {
+      "name": "caveman",
+      "description": "Ultra-compressed communication mode. Cuts token usage ~75% by dropping filler, articles, and pleasantries while keeping full technical accuracy. Use when user says \"caveman mode\", \"talk like caveman\", \"use caveman\", \"less tokens\", \"be brief\", or invokes /caveman."
+    },
+    "project/aitoearn-backend/.agents/skills/diagnose": {
+      "name": "diagnose",
+      "description": "Disciplined diagnosis loop for hard bugs and performance regressions. Reproduce → minimise → hypothesise → instrument → fix → regression-test. Use when user says \"diagnose this\" / \"debug this\", reports a bug, says something is broken/throwing/failing, or describes a performance regression."
+    },
+    "project/aitoearn-backend/.agents/skills/grill-me": {
+      "name": "grill-me",
+      "description": "Interview the user relentlessly about a plan or design until reaching shared understanding, resolving each branch of the decision tree. Use when user wants to stress-test a plan, get grilled on their design, or mentions \"grill me\"."
+    },
+    "project/aitoearn-backend/.agents/skills/grill-with-docs": {
+      "name": "grill-with-docs",
+      "description": "Grilling session that challenges your plan against the existing domain model, sharpens terminology, and updates documentation (CONTEXT.md, ADRs) inline as decisions crystallise. Use when user wants to stress-test a plan against their project's language and documented decisions."
+    },
+    "project/aitoearn-backend/.agents/skills/handoff": {
+      "name": "handoff",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up."
+    },
+    "project/aitoearn-backend/.agents/skills/improve-codebase-architecture": {
+      "name": "improve-codebase-architecture",
+      "description": "Find deepening opportunities in a codebase, informed by the domain language in CONTEXT.md and the decisions in docs/adr/. Use when the user wants to improve architecture, find refactoring opportunities, consolidate tightly-coupled modules, or make a codebase more testable and AI-navigable."
+    },
+    "project/aitoearn-backend/.agents/skills/prototype": {
+      "name": "prototype",
+      "description": "Build a throwaway prototype to flesh out a design before committing to it. Routes between two branches — a runnable terminal app for state/business-logic questions, or several radically different UI variations toggleable from one route. Use when the user wants to prototype, sanity-check a data…"
+    },
+    "project/aitoearn-backend/.agents/skills/setup-matt-pocock-skills": {
+      "name": "setup-matt-pocock-skills",
+      "description": "Sets up an `## Agent skills` block in AGENTS.md/CLAUDE.md and `docs/agents/` so the engineering skills know this repo's issue tracker (GitHub or local markdown), triage label vocabulary, and domain doc layout. Run before first use of `to-issues`, `to-prd`, `triage`, `diagnose`, `tdd`,…"
+    },
+    "project/aitoearn-backend/.agents/skills/tdd": {
+      "name": "tdd",
+      "description": "Test-driven development with red-green-refactor loop. Use when user wants to build features or fix bugs using TDD, mentions \"red-green-refactor\", wants integration tests, or asks for test-first development."
+    },
+    "project/aitoearn-backend/.agents/skills/to-issues": {
+      "name": "to-issues",
+      "description": "Break a plan, spec, or PRD into independently-grabbable issues on the project issue tracker using tracer-bullet vertical slices. Use when user wants to convert a plan into issues, create implementation tickets, or break down work into issues."
+    },
+    "project/aitoearn-backend/.agents/skills/to-prd": {
+      "name": "to-prd",
+      "description": "Turn the current conversation context into a PRD and publish it to the project issue tracker. Use when user wants to create a PRD from the current context."
+    },
+    "project/aitoearn-backend/.agents/skills/triage": {
+      "name": "triage",
+      "description": "Triage issues through a state machine driven by triage roles. Use when user wants to create an issue, triage issues, review incoming bugs or feature requests, prepare issues for an AFK agent, or manage issue workflow."
+    },
+    "project/aitoearn-backend/.agents/skills/write-a-skill": {
+      "name": "write-a-skill",
+      "description": "Create new agent skills with proper structure, progressive disclosure, and bundled resources. Use when user wants to create, write, or build a new skill."
+    },
+    "project/aitoearn-backend/.agents/skills/zoom-out": {
+      "name": "zoom-out",
+      "description": "Tell the agent to zoom out and give broader context or a higher-level perspective. Use when you're unfamiliar with a section of code or need to understand how it fits into the bigger picture."
+    },
+    "project/aitoearn-web/.agents/skills/imagegen-frontend-web": {
+      "name": "imagegen-frontend-web",
+      "description": "Elite frontend image-direction skill for generating premium, conversion-aware website design references. CRITICAL OUTPUT RULE — generate ONE separate horizontal image FOR EVERY section. A landing page with 8 sections produces 8 images. Never compress multiple sections into one image. Enforces…"
+    },
+    "project/aitoearn-web/.agents/skills/impeccable": {
+      "name": "impeccable",
+      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, clarify, distill, harden, optimize, adapt, animate, colorize, extract, or otherwise improve a frontend interface. Covers websites, landing pages, dashboards, product UI, app shells, components, forms, settings, onboarding,…"
+    },
+    "project/aitoearn-web/.agents/skills/karpathy-guidelines": {
+      "name": "karpathy-guidelines",
+      "description": "Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria."
+    },
+    "project/aitoearn-web/.agents/skills/taste-skill": {
+      "name": "design-taste-frontend",
+      "description": "Anti-slop frontend skill for landing pages, portfolios, and redesigns. The agent reads the brief, infers the right design direction, and ships interfaces that do not look templated. Real design systems when applicable, audit-first on redesigns, strict pre-flight check."
+    },
+    "project/aitoearn-web/.agents/skills/vercel-react-best-practices": {
+      "name": "vercel-react-best-practices",
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle…"
+    },
+    "skills/aitoearn": {
+      "name": "aitoearn",
+      "description": "全域内容运营助手（AiToEarn）：生成文章、短视频、图文与海报，并一键分发到抖音、快手、小红书、微信视频号、Facebook、TikTok 等海内外全平台，覆盖起号、涨粉、带货与变现全链路。当用户想要创作或发布内容、生成/编辑图片、生成/剪辑/续写视频、提取字幕或语音转写、生成配音与音效、多平台一键发布或定时发布、给内容做变现规划时使用此技能。安装或更新 AiToEarn、切换站点、连接器或授权异常时也使用此技能。生成与发布依赖 AiToEarn MCP，不虚构工具调用。覆盖素材上传与草稿、矩阵发布、DramaBox 短剧、任务广场和推广；处理同一 AiToEarn MCP…"
+    },
+    "skills/claude-plugin-aitoearn/skills/aitoearn": {
+      "name": "aitoearn",
+      "description": "全域内容运营助手（AiToEarn）：生成文章、短视频、图文与海报，并一键分发到抖音、快手、小红书、微信视频号、Facebook、TikTok 等海内外全平台，覆盖起号、涨粉、带货与变现全链路。 当用户想要创作或发布内容、生成/编辑图片、生成/剪辑/续写视频、提取字幕或语音转写、生成配音与音效、多平台一键发布或定时发布、给内容做变现规划时使用此技能。 依赖 AiToEarn MCP 提供生成与发布工具；工具未连接时如实告知用户配置方法，不虚构工具调用。 也用于安装、更新、切换站点及连接授权排查。 覆盖素材上传与草稿、矩阵发布、DramaBox 短剧、任务广场和推广；处理同一 AiToEarn…"
+    },
+    "skills/claude-plugin-aitoearn/skills/browser-operations": {
+      "name": "browser-operations",
+      "description": "Drive the user's Cloud Space browser - start or stop the space, navigate, click, type, and extract web content with natural-language actions. Use when the user asks to open a website, operate or automate a browser, fill in web forms, post via a web page, or read/collect information from live web…"
+    },
+    "skills/claude-plugin-aitoearn/skills/byted-asset-preparation": {
+      "name": "byted-asset-preparation",
+      "description": "Determine how to make media suitable for a planned use: retain it, extract components, separate mixed sound, remove unsuitable burned-in captions, adapt its format, or source replacement or additional media through search or generation. Use when these needs arise during planning or editing, even…"
+    },
+    "skills/claude-plugin-aitoearn/skills/byted-audio-continuity": {
+      "name": "byted-audio-continuity",
+      "description": "Check and repair audio continuity after trimming, splitting, reordering, or retiming audible clips, when cuts produce clicks, abrupt noise changes, or distracting gaps, or when source audio overlaps background music and needs balancing. Use for affected audio boundaries even when smoothing was not…"
+    },
+    "skills/claude-plugin-aitoearn/skills/byted-basic-working-principles": {
+      "name": "byted-basic-working-principles",
+      "description": "Read before starting or continuing a video creation or editing task: reviewing source material, planning a script or storyboard, preparing visuals, assembling or revising a cut, adjusting captions or sound, checking results, or exporting. Use even for a small correction or when a scenario skill is…"
+    },
+    "skills/claude-plugin-aitoearn/skills/byted-mediakit-asr": {
+      "name": "byted-mediakit-asr",
+      "description": "Extract speech subtitles from videos via MediaKit MCP. Only for full transcripts, use voice separation followed by Doubao ASR through call-maas-proxy on audio or video. Use for subtitle extraction, SRT/VTT, recording-to-text and timestamped transcripts. Not for speech synthesis, visual OCR or…"
+    },
+    "skills/claude-plugin-aitoearn/skills/byted-mediakit-audiogen": {
+      "name": "byted-mediakit-audiogen",
+      "description": "Generate audio with Seed Audio through MediaKit MCP. Use for speech, narration, character dialogue, sound effects, ambience, and audio scenes from text, preset voices, reference audio, or an image. Supports voice selection, delivery instructions, and optional word timestamps. Do not use for…"
+    },
+    "skills/claude-plugin-aitoearn/skills/byted-mediakit-cloudedit-basic": {
+      "name": "byted-mediakit-cloudedit-basic",
+      "description": "Read this skill before using CloudEdit, a cloud-based video editor, to inspect, create, edit, or export video projects. Use it for importing media, trimming or combining clips, adjusting timelines, adding subtitles or text, changing canvas layouts, and applying transitions or effects. This applies…"
+    },
+    "skills/claude-plugin-aitoearn/skills/byted-mediakit-cloudedit-planner": {
+      "name": "byted-mediakit-cloudedit-planner",
+      "description": "Turn editing intent and video, audio, or image sources into an evidence-backed, executable CloudEdit plan. Use whenever an edit needs decisions about selection, story, ordering, pacing, sound, composition, or necessary media processing, even when the user simply says to make a video. Understand…"
+    },
+    "skills/claude-plugin-aitoearn/skills/byted-mediakit-media-understand": {
+      "name": "byted-mediakit-media-understand",
+      "description": "Understand videos, audio and images with MediaKit MCP tools. Use for media summaries, visual event searches, dialogue analysis, sound descriptions, and timestamped evidence for editing. Use sampled-image understanding, ASR and audio understanding; submit video to an understanding model only when…"
+    },
+    "skills/claude-plugin-aitoearn/skills/channel-publish": {
+      "name": "channel-publish",
+      "description": "Publish content to the user's bound Channel Accounts, schedule or change Publish At, cancel an unfinished Publish Task, or update already published content. Use when the user wants to post, schedule, cancel, or update social content on a connected platform."
+    },
+    "skills/claude-plugin-aitoearn/skills/image-creation": {
+      "name": "image-creation",
+      "description": "Generate or edit raster images for social posts, product shots, covers, mockups, and variants. Use when the user asks to create, edit, restyle, adapt, or redesign images based on provided images, or batch-generate bitmap images, or mentions posters, covers, product photos, illustrations, or…"
+    },
+    "skills/claude-plugin-aitoearn/skills/image-edit": {
+      "name": "image-edit",
+      "description": "Edit an existing image with deterministic pixel operations via image_edit — rotate, flip, crop (free/ratio/circle), resize, compress/format-convert, adjust brightness/saturation/contrast, sharpen, blur, mosaic, rounded corners, negate, overlay, and image watermark. Use when the user asks to…"
+    },
+    "skills/claude-plugin-aitoearn/skills/video-generation": {
+      "name": "video-generation",
+      "description": "Generate, edit, or extend videos with available video models via list_video_generation_models and generate_video; optimizes prompts per model's conventions. Use when user asks to create, edit, extend, or storyboard a video, or mentions seedance / text-to-video / image-to-video / video-to-video."
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn": {
+      "name": "aitoearn",
+      "description": "全域内容运营助手（AiToEarn）：生成文章、短视频、图文与海报，并一键分发到抖音、快手、小红书、微信视频号、Facebook、TikTok 等海内外全平台，覆盖起号、涨粉、带货与变现全链路。 当用户想要创作或发布内容、生成/编辑图片、生成/剪辑/续写视频、提取字幕或语音转写、生成配音与音效、多平台一键发布或定时发布、给内容做变现规划时使用此技能。 依赖 AiToEarn MCP 提供生成与发布工具。当工具缺失、连接未注册或授权失效，或用户要求安装、重装、切换中国版/国际版时也使用此技能；不得虚构工具调用。 覆盖素材上传与草稿、矩阵发布、DramaBox 短剧、任务广场和推广；处理同一…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/browser-operations": {
+      "name": "browser-operations",
+      "description": "Drive the user's Cloud Space browser - start or stop the space, navigate, click, type, and extract web content with natural-language actions. Use when the user asks to open a website, operate or automate a browser, fill in web forms, post via a web page, or read/collect information from live web…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/byted-asset-preparation": {
+      "name": "byted-asset-preparation",
+      "description": "Determine how to make media suitable for a planned use: retain it, extract components, separate mixed sound, remove unsuitable burned-in captions, adapt its format, or source replacement or additional media through search or generation. Use when these needs arise during planning or editing, even…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/byted-audio-continuity": {
+      "name": "byted-audio-continuity",
+      "description": "Check and repair audio continuity after trimming, splitting, reordering, or retiming audible clips, when cuts produce clicks, abrupt noise changes, or distracting gaps, or when source audio overlaps background music and needs balancing. Use for affected audio boundaries even when smoothing was not…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/byted-basic-working-principles": {
+      "name": "byted-basic-working-principles",
+      "description": "Read before starting or continuing a video creation or editing task: reviewing source material, planning a script or storyboard, preparing visuals, assembling or revising a cut, adjusting captions or sound, checking results, or exporting. Use even for a small correction or when a scenario skill is…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-asr": {
+      "name": "byted-mediakit-asr",
+      "description": "Extract speech subtitles from videos via MediaKit MCP. Only for full transcripts, use voice separation followed by Doubao ASR through call-maas-proxy on audio or video. Use for subtitle extraction, SRT/VTT, recording-to-text and timestamped transcripts. Not for speech synthesis, visual OCR or…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-audiogen": {
+      "name": "byted-mediakit-audiogen",
+      "description": "Generate audio with Seed Audio through MediaKit MCP. Use for speech, narration, character dialogue, sound effects, ambience, and audio scenes from text, preset voices, reference audio, or an image. Supports voice selection, delivery instructions, and optional word timestamps. Do not use for…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-cloudedit-basic": {
+      "name": "byted-mediakit-cloudedit-basic",
+      "description": "Read this skill before using CloudEdit, a cloud-based video editor, to inspect, create, edit, or export video projects. Use it for importing media, trimming or combining clips, adjusting timelines, adding subtitles or text, changing canvas layouts, and applying transitions or effects. This applies…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-cloudedit-planner": {
+      "name": "byted-mediakit-cloudedit-planner",
+      "description": "Turn editing intent and video, audio, or image sources into an evidence-backed, executable CloudEdit plan. Use whenever an edit needs decisions about selection, story, ordering, pacing, sound, composition, or necessary media processing, even when the user simply says to make a video. Understand…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-media-understand": {
+      "name": "byted-mediakit-media-understand",
+      "description": "Understand videos, audio and images with MediaKit MCP tools. Use for media summaries, visual event searches, dialogue analysis, sound descriptions, and timestamped evidence for editing. Use sampled-image understanding, ASR and audio understanding; submit video to an understanding model only when…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/channel-publish": {
+      "name": "channel-publish",
+      "description": "Publish content to the user's bound Channel Accounts, schedule or change Publish At, cancel an unfinished Publish Task, or update already published content. Use when the user wants to post, schedule, cancel, or update social content on a connected platform."
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/image-creation": {
+      "name": "image-creation",
+      "description": "Generate or edit raster images for social posts, product shots, covers, mockups, and variants. Use when the user asks to create, edit, restyle, adapt, or redesign images based on provided images, or batch-generate bitmap images, or mentions posters, covers, product photos, illustrations, or…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/image-edit": {
+      "name": "image-edit",
+      "description": "Edit an existing image with deterministic pixel operations via image_edit — rotate, flip, crop (free/ratio/circle), resize, compress/format-convert, adjust brightness/saturation/contrast, sharpen, blur, mosaic, rounded corners, negate, overlay, and image watermark. Use when the user asks to…"
+    },
+    "skills/codex-plugin-aitoearn/skills/aitoearn/references/video-generation": {
+      "name": "video-generation",
+      "description": "Generate, edit, or extend videos with available video models via list_video_generation_models and generate_video; optimizes prompts per model's conventions. Use when user asks to create, edit, extend, or storyboard a video, or mentions seedance / text-to-video / image-to-video / video-to-video."
+    },
+    "skills/codex-plugin-aitoearn/skills/setup": {
+      "name": "aitoearn-setup",
+      "description": "安装 AiToEarn Codex 插件后，完成所选站点的 OAuth 授权并验证发布渠道。"
+    },
+    "skills/doubao-skill-aitoearn": {
+      "name": "aitoearn",
+      "description": "全域内容运营助手（AiToEarn）：生成文案、图片、短视频与配音，一键分发到抖音、快手、小红书、微信视频号、Bilibili、Facebook、TikTok 等海内外平台，覆盖起号、涨粉、带货、变现，以及素材上传与草稿、矩阵发布、DramaBox 短剧、任务广场与推广。当用户需要创作或分发内容、生成或编辑图片、生成/剪辑/续写视频、提取字幕或语音转写、合成配音与音效、多平台发布或定时发布、管理素材与草稿、做内容变现规划，或排查 AiToEarn 连接与授权时使用。"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn": {
+      "name": "aitoearn",
+      "description": "全域内容运营助手（AiToEarn）：生成文章、短视频、图文与海报，并一键分发到抖音、快手、小红书、微信视频号、Facebook、TikTok 等海内外全平台，覆盖起号、涨粉、带货与变现全链路。 当用户想要创作或发布内容、生成/编辑图片、生成/剪辑/续写视频、提取字幕或语音转写、生成配音与音效、多平台一键发布或定时发布、给内容做变现规划时使用此技能。 通过 OAuth（设备码或授权码 + PKCE）授权后依赖 AiToEarn MCP 提供生成与发布工具；工具未连接时如实告知用户完成 OAuth 授权的方法，不虚构工具调用。 也用于安装、更新、切换站点及连接授权排查。…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/browser-operations": {
+      "name": "browser-operations",
+      "description": "Drive the user's Cloud Space browser - start or stop the space, navigate, click, type, and extract web content with natural-language actions. Use when the user asks to open a website, operate or automate a browser, fill in web forms, post via a web page, or read/collect information from live web…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/byted-asset-preparation": {
+      "name": "byted-asset-preparation",
+      "description": "Determine how to make media suitable for a planned use: retain it, extract components, separate mixed sound, remove unsuitable burned-in captions, adapt its format, or source replacement or additional media through search or generation. Use when these needs arise during planning or editing, even…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/byted-audio-continuity": {
+      "name": "byted-audio-continuity",
+      "description": "Check and repair audio continuity after trimming, splitting, reordering, or retiming audible clips, when cuts produce clicks, abrupt noise changes, or distracting gaps, or when source audio overlaps background music and needs balancing. Use for affected audio boundaries even when smoothing was not…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/byted-basic-working-principles": {
+      "name": "byted-basic-working-principles",
+      "description": "Read before starting or continuing a video creation or editing task: reviewing source material, planning a script or storyboard, preparing visuals, assembling or revising a cut, adjusting captions or sound, checking results, or exporting. Use even for a small correction or when a scenario skill is…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-asr": {
+      "name": "byted-mediakit-asr",
+      "description": "Extract speech subtitles from videos via MediaKit MCP. Only for full transcripts, use voice separation followed by Doubao ASR through call-maas-proxy on audio or video. Use for subtitle extraction, SRT/VTT, recording-to-text and timestamped transcripts. Not for speech synthesis, visual OCR or…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-audiogen": {
+      "name": "byted-mediakit-audiogen",
+      "description": "Generate audio with Seed Audio through MediaKit MCP. Use for speech, narration, character dialogue, sound effects, ambience, and audio scenes from text, preset voices, reference audio, or an image. Supports voice selection, delivery instructions, and optional word timestamps. Do not use for…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-cloudedit-basic": {
+      "name": "byted-mediakit-cloudedit-basic",
+      "description": "Read this skill before using CloudEdit, a cloud-based video editor, to inspect, create, edit, or export video projects. Use it for importing media, trimming or combining clips, adjusting timelines, adding subtitles or text, changing canvas layouts, and applying transitions or effects. This applies…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-cloudedit-planner": {
+      "name": "byted-mediakit-cloudedit-planner",
+      "description": "Turn editing intent and video, audio, or image sources into an evidence-backed, executable CloudEdit plan. Use whenever an edit needs decisions about selection, story, ordering, pacing, sound, composition, or necessary media processing, even when the user simply says to make a video. Understand…"
+    },
+    "skills/dsh-plugin-aitoearn/skills/aitoearn/references/byted-mediakit-media-understand": {
+      "name": "byted-mediakit-media-understand",
+      "description": "Understand videos, audio and images with MediaKit MCP tools. Use for media summaries, visual event searches, dialogue analysis, sound descriptions, and timestamped evidence for editing. Use sampled-image understanding, ASR and audio understanding; submit video to an understanding model only when…"
+    }
+  }
+}

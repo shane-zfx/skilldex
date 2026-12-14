@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/ai-teardown": {
+      "name": "ai-teardown",
+      "description": "「AI 拆机课」系列课工作室：输入一个主题（AI 产品、开源项目/书、人物历史、软件教程），产出由浅入深、每句话有出处的中文讲解视频系列 + 每节互动版 + 课程总页。流水线：收集资料 → 确认对象与课时 → 大纲 → 逐节旁白（MiMo 克隆音色 + 逐字对齐）→ scenes.json 画面编排（Notion 极简手绘引擎 / 马卡龙模板引擎，IconPark 图标与插画、Noto 动态 emoji、AntV X6 流程图、像素讲解小人、截图圈注、终端录屏）或 film.js 代码成片（cine 引擎：Three.js、粒子、着色器、真片段叠加、曲库配乐）→ Hyperframes /…"
+    },
+    "skills/vibe-knowledge": {
+      "name": "vibe-knowledge",
+      "description": "「Vibe知识大赏」精品知识短片工作室：一个知识点 → 一条 45 秒～5 分钟、有旁白、每句有出处的精品知识短片（抖音 #Vibe知识大赏 / 知识区）。从 15 条爆款反推出的 6 种脚本母版（猜谜概念片、两难选择片、痛点原理片、一条主线片、闯关片、六面轮转片）→ 带出处的事实清单 → 旁白稿 + 对抗审查 → 用户本人克隆音色配音（小米 MiMo，限免）→ 两档画面：基础档 0 积分（Opus 手写 SVG 分层插画、粒子、数据组件、默认 BGM 按片长裁剪）/ 增强档按镜头挑用 Renoise（Midjourney/GPT Image 配图、Wan 3.0/Seedance 2.5…"
+    }
+  }
+}

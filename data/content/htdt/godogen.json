@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/asset-gen": {
+      "name": "asset-gen",
+      "description": "Generate assets for a game, a video or any other project: images, transparent sprites and animated GIF sprites (GPT-Image-2.6, batched at half price), textured GLB models, rigged humanoids with generated moves and lip-synced speech, sound effects and voice lines (local and free with…"
+    },
+    "skills/engine-guide": {
+      "name": "engine-guide",
+      "description": "Building on Godot 4 (C# or GDScript), Bevy, Babylon.js, three.js or HTML: which to choose, installing its toolchain, the project sketch, build commands, headless capture to screenshots and video, and the traps that fail silently. Use when starting or working on a game, a video made in an engine…"
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "skills": {
+    ".claude/skills/community-sweep": {
+      "name": "community-sweep",
+      "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community issue, triages each against the owner's merge philosophy and the cmem.ai…",
+      "zh": "合入社区 PR 并回复 claude-mem 的社区 issue"
+    },
+    "claude-mem-cursor/skills/agent-cost-report": {
+      "name": "agent-cost-report",
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus…",
+      "zh": "按实测 token 生成可信的 agent 成本报告"
+    },
+    "claude-mem-cursor/skills/install": {
+      "name": "claude-mem-install",
+      "description": "Use this when setting up claude-mem on Cursor: local or remote worker, local host-login observer or remote cmem.ai inference.",
+      "zh": "在当前宿主上安装和配置 claude-mem"
+    },
+    "claude-mem-cursor/skills/mem-search": {
+      "name": "mem-search",
+      "description": "Use this when the user asks to search memory, \"did we already solve this?\", \"how did we do X last time?\", or wants work from previous sessions.",
+      "zh": "搜索跨会话的记忆：以前是怎么解决的"
+    },
+    "claude-mem-grok-bot/skills/agent-cost-report": {
+      "name": "agent-cost-report",
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus…",
+      "zh": "按实测 token 生成可信的 agent 成本报告"
+    },
+    "claude-mem-grok-bot/skills/host-observer": {
+      "name": "host-observer",
+      "description": "Use this when fulfilling claude-mem observer jobs on Grok Bot: reply only skip_summary or one full observation XML, never prose.",
+      "zh": "在 Grok Bot 上完成 claude-mem 的观察任务"
+    },
+    "claude-mem-grok-bot/skills/install": {
+      "name": "claude-mem-install",
+      "description": "Use this when setting up claude-mem on Grok Bot: local worker plus CMEM Pro observer (default), optional host-login observer, or remote cmem.ai. No Cursor required.",
+      "zh": "在当前宿主上安装和配置 claude-mem"
+    },
+    "claude-mem-grok-bot/skills/mem-search": {
+      "name": "mem-search",
+      "description": "Use this when the user asks to search memory, \"did we already solve this?\", \"how did we do X last time?\", or wants work from previous sessions.",
+      "zh": "搜索跨会话的记忆：以前是怎么解决的"
+    },
+    "cowork/skills/agent-cost-report": {
+      "name": "agent-cost-report",
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus…",
+      "zh": "按实测 token 生成可信的 agent 成本报告"
+    },
+    "cowork/skills/mem-search": {
+      "name": "mem-search",
+      "description": "This skill should be used when the user asks to \"search memory\", \"what do you remember about X\", \"check claude-mem\", \"mem search\", \"find past observations\", \"what did we do last session\", or wants prior-session context about a project, decision, file, or task. Searches the user's Claude-Mem…",
+      "zh": "搜索跨会话的记忆：以前是怎么解决的"
+    },
+    "cowork/skills/mem-setup": {
+      "name": "mem-setup",
+      "description": "This skill should be used when the user asks to \"set up claude-mem\", \"pair claude-mem\", \"connect cmem\", \"add my cmem key\", \"set up cloud sync in Cowork\" or in the Claude app, or provides cmem.ai Connect values (sync token, user id, SyncHub URL) for this plugin. Configures the CMEM Pro plugin…",
+      "zh": "在 Cowork 里设置 claude-mem 并配对云同步"
+    },
+    "integrations/eve/template/.agents/skills/dashboard-chat-best-practices": {
+      "name": "dashboard-chat-best-practices",
+      "description": "Apply dashboard-grade chat UX patterns in the Eve chat template. Use when changing Next.js Cache Components/PPR behavior, static shell layout, Suspense bootstrap boundaries, theme hydration, auth display hydration, signed-in/signed-out static shell behavior, optimistic messages, streaming row…",
+      "zh": "在 Eve 聊天模板里应用仪表盘级的聊天交互做法"
+    },
+    "integrations/eve/template/.agents/skills/eve-chat-template-eve": {
+      "name": "eve-chat-template-eve",
+      "description": "Work safely on Eve-specific internals in the Eve chat template. Use when changing the Eve agent, withEve routes, eveChannel auth, useEveAgent, ClientSession/SessionState, persisted event logs, stream/resume behavior, connection authorization, Vercel Connect MCP connections, local Eve tools, or…",
+      "zh": "安全地修改 Eve 聊天模板里 Eve 专属的内部实现"
+    },
+    "openclaw/skills/agent-cost-report": {
+      "name": "agent-cost-report",
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus…",
+      "zh": "按实测 token 生成可信的 agent 成本报告"
+    },
+    "plugin/skills/agent-cost-report": {
+      "name": "agent-cost-report",
+      "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus…",
+      "zh": "按实测 token 生成可信的 agent 成本报告"
+    },
+    "plugin/skills/babysit": {
+      "name": "babysit",
+      "description": "Watch a pull request or review cycle until it is ready to merge. Use when asked to babysit, monitor, or keep checking PR comments, reviews, and CI until all actionable issues are resolved.",
+      "zh": "盯着 PR 的评论、评审和 CI，直到可以合并"
+    },
+    "plugin/skills/backup-setup": {
+      "name": "backup-setup",
+      "description": "Set up, check, or restore local claude-mem database snapshots. Use when the user says \"set up backups\", \"back up my memories\", \"backup status\", or \"restore my database\".",
+      "zh": "设置、检查或恢复 claude-mem 数据库的本地快照"
+    },
+    "plugin/skills/build": {
+      "name": "build",
+      "description": "Fully automate a coding task with make-plan, do, and babysit.",
+      "zh": "用 make-plan、do、babysit 全自动完成一个编码任务"
+    },
+    "plugin/skills/build-and-release": {
+      "name": "build-and-release",
+      "description": "Fully automate building and releasing a coding task.",
+      "zh": "全自动构建并发布一个编码任务"
+    },
+    "plugin/skills/ccs-align": {
+      "name": "ccs-align",
+      "description": "Run the CCS Align seat's hourly breathing cycle — prove the local claude-mem worker is healthy, pull needle observations through search → timeline → get_observations, land them in a seat-owned middle cache via atomic grab → append → filter exclude-marks → replace, manage exclude marks, and walk…",
+      "zh": "运行 CCS Align 的每小时巡检，确认本地 worker 正常"
+    },
+    "plugin/skills/childhood": {
+      "name": "childhood",
+      "description": "Babysit a shipped release after merge, publication, or deployment. Verify published packages, production behavior, installed plugins, and late CI or user reports until the observation window is clean; use babysit for PR readiness before release.",
+      "zh": "发布后继续照看：核实已发布的包和线上表现"
+    },
+    "plugin/skills/cloud-sync": {
+      "name": "cloud-sync",
+      "description": "Set up or check claude-mem cloud sync with cmem.ai Pro. Use when the user says \"set up cloud sync\", \"sync my memories\", \"cmem pro\", \"cloud backup\", \"sync status\", or wants their memory database backed up or synced to their cmem.ai account.",
+      "zh": "设置或检查 claude-mem 的 cmem.ai 云同步"
+    },
+    "plugin/skills/codex-setup": {
+      "name": "codex-setup",
+      "description": "Verify Claude-Mem in Codex Desktop after installation or when the user asks whether this Codex checkout captures and recalls memory. Run a synthetic capture check and guide a separate fresh-chat recall check.",
+      "zh": "核实 claude-mem 在 Codex Desktop 里能记录和回忆"
+    },
+    "plugin/skills/design-is": {
+      "name": "design-is",
+      "description": "Audit a design against Dieter Rams' ten \"Good design is...\" principles, then hand off a /make-plan prompt for one of three outcomes — new design, refine design, or redesign. Use when the user says \"audit this design\", \"design review\", \"check this UI against Rams\", \"is this UI good\", \"critique this…",
+      "zh": "按 Dieter Rams 的十条好设计原则审计设计"
+    },
+    "plugin/skills/do": {
+      "name": "do",
+      "description": "Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan.",
+      "zh": "用子 agent 执行分阶段的实施计划"
+    },
+    "plugin/skills/handoff": {
+      "name": "handoff",
+      "description": "Generate a HANDOFF.md that captures goal, current state, files touched, failed attempts, and next steps — so a fresh Claude session can continue exactly where this one left off. Use when sessions are getting long, Claude keeps retrying the same broken solution, or the user wants to step away and…",
+      "zh": "生成 HANDOFF.md，让新会话能接着做"
+    },
+    "plugin/skills/how-it-works": {
+      "name": "how-it-works",
+      "description": "Explain how claude-mem captures observations, when memory injection kicks in, and where data lives. Use when the user asks \"how does claude-mem work?\" or \"what is this thing doing?\".",
+      "zh": "解释 claude-mem 如何记录、何时注入、数据存在哪"
+    },
+    "plugin/skills/knowledge-agent": {
+      "name": "knowledge-agent",
+      "description": "Build and query AI-powered knowledge bases from claude-mem observations. Use when users want to create focused \"brains\" from their observation history, ask questions about past work patterns, or compile expertise on specific topics.",
+      "zh": "用 claude-mem 的观察记录构建并查询知识库"
+    },
+    "plugin/skills/learn-codebase": {
+      "name": "learn-codebase",
+      "description": "Prime a codebase by reading every source file in full. Use when starting work on a new or unfamiliar project, or when the user asks to \"learn the codebase\", \"read the codebase\", \"prime\", or \"get up to speed\".",
+      "zh": "通读全部源文件，熟悉一个陌生的代码库"
+    },
+    "plugin/skills/make-plan": {
+      "name": "make-plan",
+      "description": "Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with do.",
+      "zh": "先查文档，再写出详细的分阶段实施计划"
+    },
+    "plugin/skills/mem-search": {
+      "name": "mem-search",
+      "description": "Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use when user asks \"did we already solve this?\", \"how did we do X last time?\", or needs work from previous sessions.",
+      "zh": "搜索跨会话的记忆：以前是怎么解决的"
+    },
+    "plugin/skills/mode-creator": {
+      "name": "mode-creator",
+      "description": "Interactively create, install, activate, and verify custom claude-mem modes, including domain-specific observation types, concept tags, optional Telegram alerts, bot setup, worker restart, and startup-context verification. Use this whenever someone asks to customize what claude-mem remembers,…",
+      "zh": "交互式创建、安装并验证自定义的 claude-mem 模式"
+    },
+    "plugin/skills/oh-my-issues": {
+      "name": "oh-my-issues",
+      "description": "Cluster a GitHub issue backlog by root cause into a small set of plan-master issues, redirect children with a standardized comment, and bundle architectural-fix PRs that close clusters atomically. Use when an issue tracker has accumulated dozens of reports that share underlying defects, when asked…",
+      "zh": "按根因把积压的 GitHub issue 归并成少数几个主 issue"
+    },
+    "plugin/skills/owner-goals": {
+      "name": "owner-goals",
+      "description": "Map what the owner wants from the prompts they typed themselves (prompts an agent wrote are left out), then sort it into focus areas, asks and rules, each with dated quotes, and save them to My Work (areas as My Focus suggestions, rules as My Rules suggestions). Use when asked for \"owner goals\",…",
+      "zh": "从所有者亲手写的提示里整理出关注点、要求和规则"
+    },
+    "plugin/skills/pathfinder": {
+      "name": "pathfinder",
+      "description": "Map a codebase into feature-grouped flowcharts, identify duplicated concerns across features, and propose a unified architecture. Use when asked to \"find the ideal path,\" unify duplicated systems, or audit architecture before a refactor. Emits a proposed unified flowchart plus per-system /make-plan…",
+      "zh": "把代码库画成按功能分组的流程图，并提出统一架构"
+    },
+    "plugin/skills/release": {
+      "name": "release",
+      "description": "Fully automate a release with version-bump and childhood.",
+      "zh": "用 version-bump 和 childhood 全自动完成发布"
+    },
+    "plugin/skills/request-progress": {
+      "name": "request-progress",
+      "description": "Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focuses, and write the build story, so My Work shows progress meters, shipping velocity and learned working preferences.…",
+      "zh": "把近期对话归并成几项请求，并回顾各自进展"
+    },
+    "plugin/skills/screenpipe": {
+      "name": "screenpipe",
+      "description": "Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or something seen in another app through Screenpipe.",
+      "zh": "搜索 Screenpipe 录下的屏幕和音频历史"
+    },
+    "plugin/skills/smart-explore": {
+      "name": "smart-explore",
+      "description": "Token-optimized structural code search using tree-sitter AST parsing. Use instead of reading full files when you need to understand code structure, find functions, or explore a codebase efficiently.",
+      "zh": "用 tree-sitter 做省 token 的代码结构搜索"
+    },
+    "plugin/skills/standup": {
+      "name": "standup",
+      "description": "Facilitate a read-only standup across git worktrees, branches, or PRs to compare changes and produce one consolidation plan.",
+      "zh": "跨 worktree、分支或 PR 做只读站会并给出合并计划"
+    },
+    "plugin/skills/timeline-report": {
+      "name": "timeline-report",
+      "description": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analysis, development journey, or full project report.",
+      "zh": "根据 claude-mem 时间线写一份项目开发历程报告"
+    },
+    "plugin/skills/version-bump": {
+      "name": "version-bump",
+      "description": "Maintainer release workflow for the thedotmack/claude-mem repository only. Handles version increments across package.json, marketplace.json, plugin.json manifests, build verification, git tagging, GitHub releases, and changelog generation. npm publishing is done by the tag-triggered GitHub Actions…",
+      "zh": "claude-mem 仓库维护者专用的版本号递增流程"
+    },
+    "plugin/skills/weekly-digests": {
+      "name": "weekly-digests",
+      "description": "Generate a serial week-by-week narrative digest of a project's full claude-mem timeline. Splits the timeline into per-ISO-week files, then runs one consecutive subagent per week — each receiving the prior week's carry-forward block — to produce one chapter per ISO week of data. Use when asked for…",
+      "zh": "按周把项目时间线写成连续的叙述摘要"
+    },
+    "plugin/skills/what-the": {
+      "name": "what-the",
+      "description": "What the? Use when the user wants a plain-English breakdown of something technical — the who, what, where, why, and when.",
+      "zh": "用大白话拆解一件技术上的事"
+    },
+    "plugin/skills/wowerpoint": {
+      "name": "wowerpoint",
+      "description": "Turn one document into a kawaii NotebookLM slide deck. Use for \"wowerpoint this\", \"make a deck about <file>\", \"turn this report into slides\", or any request to render a single document as shareable narrative slides.",
+      "zh": "把一份文档变成可爱风格的 NotebookLM 幻灯片"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "skills": {
+    "skills/pinme": {
+      "name": "pinme",
+      "description": "Use this skill when the user mentions \"pinme\", or needs to upload files, store to IPFS, create/publish/deploy websites or full-stack services (including frontend pages, backend APIs, database storage, email sending, etc.), or any feature requiring backend database/server support."
+    },
+    "skills/pinme-auth": {
+      "name": "pinme-auth",
+      "description": "Use when a PinMe project (Worker TypeScript) needs to integrate user authentication — creating email/password users, verifying id_tokens, querying user info, or listing users via Identity Platform auth proxy APIs."
+    },
+    "skills/pinme-email": {
+      "name": "pinme-email",
+      "description": "Use this skill when a PinMe project (Worker TypeScript) needs to integrate email sending (send_email). Guides AI to generate correct Worker TS code."
+    },
+    "skills/pinme-llm": {
+      "name": "pinme-llm",
+      "description": "Use this skill when a PinMe project (Worker TypeScript) needs to call OpenRouter-backed LLM APIs, including models, chat/completions, streaming, or OpenRouter web search. Guides AI to generate correct Worker TS code."
+    },
+    "skills/pinme-r2": {
+      "name": "pinme-r2",
+      "description": "Use when a PinMe Cloudflare Worker needs R2 object storage, including secure file or image upload, streaming download, metadata lookup, deletion, listing, Range requests, or R2+D1 coordination. Guides AI to use PinMe's automatically injected env.R2 binding without R2 credentials or manual Wrangler…"
+    },
+    "skills/pinme-share": {
+      "name": "pinme-share",
+      "description": "Use this skill when the user wants to share, publish, or upload a static result through PinMe, especially by generating a static HTML share page for a PinMe project link, deployed full-stack app, Codex conversation summary, report, file, demo, or any 分享/发布/上传分享页 request that should end with `pinme…"
+    },
+    "skills/pinme-uniwebpay": {
+      "name": "pinme-uniwebpay",
+      "description": "Use when generating, modifying, or reviewing PinMe Worker (Cloudflare Worker TypeScript) code that accepts payments through UniwebPay — payment links, products/prices, checkout sessions, payment status reads, refunds, subscriptions, or handling UniwebPay webhooks with @uniwebpay/sdk in a PinMe…"
+    }
+  }
+}

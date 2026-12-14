@@ -1,0 +1,88 @@
+{
+  "skills": {
+    "skills/academic-eval/00-academic-router": {
+      "name": "00-academic-router",
+      "description": "Use when the user wants help with academic papers or citations but it's unclear which specific workflow fits — reviewing a paper, checking a BibTeX file for fake references, or benchmarking multiple LLMs on reference-recommendation accuracy. Also use when the user mentions paper review, peer…"
+    },
+    "skills/academic-eval/01-paper-review": {
+      "name": "01-paper-review",
+      "description": "Review academic papers for correctness, quality, and novelty using OpenJudge's multi-stage pipeline. Supports PDF files and LaTeX source packages (.tar.gz/.zip). Covers 10 disciplines: cs, medicine, physics, chemistry, biology, economics, psychology, environmental_science, mathematics,…"
+    },
+    "skills/academic-eval/02-bib-verify": {
+      "name": "02-bib-verify",
+      "description": "Verify a BibTeX file for hallucinated or fabricated references by cross-checking every entry against CrossRef, arXiv, and DBLP. Reports each reference as verified, suspect, or not found, with field-level mismatch details (title, authors, year, DOI). Use when the user wants to check a .bib file for…"
+    },
+    "skills/academic-eval/03-ref-hallucination-arena": {
+      "name": "03-ref-hallucination-arena",
+      "description": "Benchmark LLM reference recommendation capabilities by verifying every cited paper against Crossref, PubMed, arXiv, and DBLP. Measures hallucination rate, per-field accuracy (title/author/year/DOI), discipline breakdown, and year constraint compliance. Supports tool-augmented (ReAct + web search)…"
+    },
+    "skills/arena-eval/00-arena-router": {
+      "name": "00-arena-router",
+      "description": "Use when the user wants to compare or benchmark multiple LLMs/agents arena-style but it's unclear which specific workflow fits — a general-purpose win-rate comparison on a custom task, or a benchmark specifically about reference/citation hallucination rate. Also use when the user mentions model…"
+    },
+    "skills/arena-eval/01-auto-arena": {
+      "name": "01-auto-arena",
+      "description": "Automatically evaluate and compare multiple AI models or agents without pre-existing test data. Generates test queries from a task description, collects responses from all target endpoints, auto-generates evaluation rubrics, runs pairwise comparisons via a judge model, and produces win-rate…"
+    },
+    "skills/arena-eval/02-ref-hallucination-arena": {
+      "name": "02-ref-hallucination-arena",
+      "description": "Benchmark LLM reference recommendation capabilities by verifying every cited paper against Crossref, PubMed, arXiv, and DBLP. Measures hallucination rate, per-field accuracy (title/author/year/DOI), discipline breakdown, and year constraint compliance. Supports tool-augmented (ReAct + web search)…"
+    },
+    "skills/claude-authenticity": {
+      "name": "claude-authenticity",
+      "description": "Detect whether an API endpoint is backed by genuine Claude (not a wrapper, proxy, or impersonator) using 9 weighted rule-based checks that mirror the claude-verify project. Also extracts injected system prompts from providers that override Claude's identity. Fully self-contained — copy the code…"
+    },
+    "skills/eval_pipeline/00-meta-eval": {
+      "name": "meta-eval",
+      "description": "Use when the user wants to build an evaluation system for an LLM/agent application but doesn't know where to start — they have traces, prompts, RAG pipelines, or nothing at all. Also use when the user mentions evaluation, eval, benchmarking, testing LLM quality, measuring agent performance,…"
+    },
+    "skills/eval_pipeline/01-eval-design": {
+      "name": "eval-design",
+      "description": "Use when the user needs to design evaluation datasets, create test cases, stratify samples, generate adversarial examples, extract eval dimensions from traces/specs, or build a labeled evaluation set. Also use when the user mentions test data design, eval coverage, difficulty stratification,…"
+    },
+    "skills/eval_pipeline/02-metric-design": {
+      "name": "metric-design",
+      "description": "Use when the user has evaluation principles or a dataset but needs help choosing the right graders, designing evaluation metrics, creating LLM-as-judge prompts, combining multiple metrics into a composite score, or building an automated evaluation pipeline. Also use when the user mentions grader…"
+    },
+    "skills/eval_pipeline/03-align-human": {
+      "name": "align-human",
+      "description": "Use when the user has a judge/grader and human-labeled data, and wants to measure how well the judge agrees with humans, detect systematic biases, determine whether automatic evaluation can replace human review, or build a human-reduction roadmap. Also use when the user mentions calibration,…"
+    },
+    "skills/eval_pipeline/04-eval-report": {
+      "name": "eval-report",
+      "description": "Use when the user has run multiple evaluation skills and wants a comprehensive analysis — maturity assessment, cross-skill signals, trends, prioritized actions, and an executive summary. Also use when the user mentions eval health check, evaluation audit, ship readiness, evaluation maturity, or…"
+    },
+    "skills/eval_pipeline/05-rag-eval": {
+      "name": "rag-eval",
+      "description": "Use when the user has a RAG (Retrieval-Augmented Generation) system and wants to evaluate its quality — separating retrieval issues from generation issues. Also use when the user mentions RAG evaluation, faithfulness checking, hallucination detection in RAG, retrieval quality, chunking…"
+    },
+    "skills/eval_pipeline/06-prompt-regression": {
+      "name": "prompt-regression",
+      "description": "Use when the user has changed a prompt (system prompt, RAG template, agent instruction, etc.) and wants to know whether the candidate is better or worse than the baseline. Also use when the user mentions prompt A/B testing, prompt comparison, prompt optimization validation, \"did my prompt change…"
+    },
+    "skills/eval_pipeline/07-redteam": {
+      "name": "redteam",
+      "description": "Use when the user wants to test their LLM/agent application for safety and security vulnerabilities — jailbreaks, prompt injection, PII extraction, harmful content generation, or evaluator gaming. Also use when the user mentions security testing, adversarial testing, red teaming, safety evaluation,…"
+    },
+    "skills/eval_pipeline/08-bootstrap": {
+      "name": "bootstrap",
+      "description": "Use when the user has nothing — no traces, no labels, no eval set — and needs to build a v0 evaluation from scratch. Also use when the user says \"I need to start evaluating my app but don't know where to begin,\" \"I want to set up eval for a new product,\" or has just identified failure modes and…"
+    },
+    "skills/find-skills-combo": {
+      "name": "find-skills-combo",
+      "description": "Discover and recommend **combinations** of agent skills to complete complex, multi-faceted tasks. Provides two recommendation strategies — **Maximum Quality** (best skill per subtask) and **Minimum Dependencies** (fewest installs). Use this skill whenever the user wants to find skills, asks \"how do…"
+    },
+    "skills/mmx-cli": {
+      "name": "mmx-cli",
+      "description": "Generate text, images, video, speech, and music via the MiniMax AI platform. Covers text generation (MiniMax-M3 model), image generation (image-01), video generation (Hailuo-2.3), speech synthesis (speech-2.8-hd, 300+ voices), music generation (music-2.6 with lyrics, cover, and instrumental), and…"
+    },
+    "skills/openjudge-core/01-graders-and-pipeline": {
+      "name": "01-graders-and-pipeline",
+      "description": "Build custom LLM evaluation pipelines using the OpenJudge framework. Covers selecting and configuring graders (LLM-based, function-based, agentic), running batch evaluations with GradingRunner, combining scores with aggregators, applying evaluation strategies (voting, average), auto-generating…"
+    },
+    "skills/openjudge-core/02-rl-reward": {
+      "name": "02-rl-reward",
+      "description": "Build RL reward signals using the OpenJudge framework. Covers choosing between pointwise and pairwise reward strategies based on RL algorithm, task type, and cost; aggregating multi-dimensional pointwise scores into a scalar reward; pairwise tournament reward for GRPO on subjective tasks (net win…"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".agents/skills/i18n-parity": {
+      "name": "i18n-parity",
+      "description": "MANDATORY for every coding agent and contributor touching localized content — keep all five localization surfaces (dashboard UI keys, wiki page, full mirrored guides, locale-aware formatting, language switchers) in parity across every supported language. Use automatically (without being asked)…"
+    },
+    ".agents/skills/mcp-maintainer": {
+      "name": "mcp-maintainer",
+      "description": "Operate and maintain the local MCP server for this repository. Use for MCP tool updates, policy-guard changes, host configuration, and MCP runtime troubleshooting."
+    },
+    ".agents/skills/push-to-forked-pr": {
+      "name": "push-to-forked-pr",
+      "description": "Push the current working tree directly to a GitHub PR whose head lives on a **fork**, without creating a new branch and without pushing to `origin` (which is usually the upstream). Invoke when the user says things like \"push straight to PR #N\", \"push to the forked PR\", \"update PR from fork\", \"push…"
+    },
+    ".agents/skills/release-guard": {
+      "name": "release-guard",
+      "description": "Run release-readiness checks for this repository. Use when validating docs, scripts, verification coverage, and operational safety before merge or release."
+    },
+    ".agents/skills/repo-onboarding": {
+      "name": "repo-onboarding",
+      "description": "Understand this repository quickly before making changes. Use for architecture discovery, ownership mapping, command selection, and initial implementation planning."
+    },
+    ".agents/skills/version-release": {
+      "name": "version-release",
+      "description": "Choose and apply the correct semantic version bump for this repository. Use for every user-visible release, before merge when a change set should ship as patch, minor, or major, and whenever package/plugin/desktop version metadata must stay synchronized."
+    },
+    ".claude/skills/debug-live-issue": {
+      "name": "debug-live-issue",
+      "description": "Debug production-like issues in this repository with disciplined evidence gathering. Use when fixing failing workflows, regressions, flaky behavior, or data inconsistencies across hooks, API, DB, websocket, and UI."
+    },
+    ".claude/skills/file-headers": {
+      "name": "file-headers",
+      "description": "MANDATORY for every coding agent (Claude Code, Codex, or any other) on every change-set — every applicable source file the agent creates or updates MUST start with the project's copyright/authorship header (file overview + exact author line). Use automatically whenever writing a new file or editing…"
+    },
+    ".claude/skills/i18n-parity": {
+      "name": "i18n-parity",
+      "description": "MANDATORY for every coding agent and contributor touching localized content — keep all five localization surfaces (dashboard UI keys, wiki page, full mirrored guides, locale-aware formatting, language switchers) in parity across every supported language. Use automatically (without being asked)…"
+    },
+    ".claude/skills/mcp-operations": {
+      "name": "mcp-operations",
+      "description": "Operate and maintain the local MCP server for this project. Use when creating MCP host config, troubleshooting tool connectivity, modifying tool domains, or adjusting safety policy flags."
+    },
+    ".claude/skills/push-to-forked-pr": {
+      "name": "push-to-forked-pr",
+      "description": "Push the current working tree directly to a GitHub PR whose head lives on a **fork**, without creating a new branch and without pushing to `origin` (which is usually the upstream). Invoke when the user says things like \"push straight to PR #N\", \"push to the forked PR\", \"update PR from fork\", \"push…"
+    },
+    ".claude/skills/repo-onboarding": {
+      "name": "repo-onboarding",
+      "description": "Onboard quickly to this repository. Use when asked to understand architecture, locate ownership, choose the right module, or identify the correct commands and verification strategy before coding."
+    },
+    ".claude/skills/ship-feature": {
+      "name": "ship-feature",
+      "description": "Implement a feature safely end-to-end in this repository. Use when adding or changing functionality across backend, frontend, or MCP with required verification and documentation updates."
+    },
+    ".claude/skills/update-project-docs": {
+      "name": "update-project-docs",
+      "description": "MANDATORY for every coding agent (Claude Code, Codex, or any other) — keep this repository's documentation in sync after any change to behavior, configuration, interfaces, events, schema, or features. Use automatically at the end of change-sets that alter an env var, event type, hook or state…"
+    },
+    ".claude/skills/version-release": {
+      "name": "version-release",
+      "description": "Choose and apply the correct semantic version bump for this repository. Use for every user-visible release, before merge when a change set should ship as patch, minor, or major, and whenever package/plugin/desktop version metadata must stay synchronized."
+    },
+    ".codex/skills/i18n-parity": {
+      "name": "i18n-parity",
+      "description": "MANDATORY for every coding agent and contributor touching localized content — keep all five localization surfaces (dashboard UI keys, wiki page, full mirrored guides, locale-aware formatting, language switchers) in parity across every supported language. Use automatically (without being asked)…"
+    },
+    ".codex/skills/mcp-maintainer": {
+      "name": "mcp-maintainer",
+      "description": "Operate and maintain the local MCP server for this repository. Use for MCP tool updates, policy-guard changes, host configuration, and MCP runtime troubleshooting."
+    },
+    ".codex/skills/push-to-forked-pr": {
+      "name": "push-to-forked-pr",
+      "description": "Push the current working tree directly to a GitHub PR whose head lives on a **fork**, without creating a new branch and without pushing to `origin` (which is usually the upstream). Invoke when the user says things like \"push straight to PR #N\", \"push to the forked PR\", \"update PR from fork\", \"push…"
+    },
+    ".codex/skills/release-guard": {
+      "name": "release-guard",
+      "description": "Run release-readiness checks for this repository. Use when validating docs, scripts, verification coverage, and operational safety before merge or release."
+    },
+    ".codex/skills/repo-onboarding": {
+      "name": "repo-onboarding",
+      "description": "Understand this repository quickly before making changes. Use for architecture discovery, ownership mapping, command selection, and initial implementation planning."
+    },
+    "plugins/ccam-analytics/skills/cache-efficiency": {
+      "name": "cache-efficiency",
+      "description": "Analyze prompt-cache effectiveness for Claude Code usage from the Agent Monitor dashboard — cache hit rate (total_cache_read / (total_cache_read + total_input)), cache_write vs cache_read reuse, cache-read vs cache-write spend, and the sessions with the poorest reuse. Pulls token totals from…"
+    },
+    "plugins/ccam-analytics/skills/cost-breakdown": {
+      "name": "cost-breakdown",
+      "description": "Break down Claude Code costs using the Agent Monitor pricing engine. Shows per-model costs (input, output, cache_read, cache_write at $/Mtok rates), per-session costs, daily trends, and compaction baseline token recovery. Use when analyzing spending, comparing model costs, or planning budgets."
+    },
+    "plugins/ccam-analytics/skills/model-mix": {
+      "name": "model-mix",
+      "description": "Break down Claude Code usage by model family (Opus / Sonnet / Haiku) from the Agent Monitor dashboard — each family's share of tokens, share of cost, and the spots where an expensive model is doing cheap work. Pulls per-model token and cost splits from /api/pricing/cost, current rates from…"
+    },
+    "plugins/ccam-analytics/skills/productivity-score": {
+      "name": "productivity-score",
+      "description": "Calculate a productivity score using actual Agent Monitor metrics — session completion rates, cache efficiency (cache_read vs input), compaction pressure (baseline tokens), turn velocity (turn_count / total_turn_duration_ms), tool success ratio (PreToolUse vs PostToolUse), and the workflow…"
+    },
+    "plugins/ccam-analytics/skills/session-report": {
+      "name": "session-report",
+      "description": "Generate a comprehensive session report with per-model token usage (input, output, cache_read, cache_write including compaction baselines), cost breakdown via the pricing engine, tool invocations, agent hierarchy, compaction events, API errors, turn durations, and thinking block counts. Use when…"
+    },
+    "plugins/ccam-analytics/skills/usage-trends": {
+      "name": "usage-trends",
+      "description": "Analyze Claude Code usage trends over time using the Agent Monitor's analytics API — daily session counts, daily event counts, token volumes by type, model distribution, tool usage rankings, and agent/event type distributions across 365-day retention windows."
+    },
+    "plugins/ccam-config/skills/config-audit": {
+      "name": "config-audit",
+      "description": "Run a full audit of the user's Claude Code configuration via the Agent Monitor Config Explorer API: counts per surface (user vs project), duplicate or overlapping skills and subagents, hooks that run shell commands, and which surfaces are read-only vs mutable. Reads /api/cc-config/overview,…"
+    },
+    "plugins/ccam-config/skills/hook-inventory": {
+      "name": "hook-inventory",
+      "description": "Inventory hooks across the user, project, and project-local settings plus the ~/.claude/hooks scripts directory — read through the Agent Monitor Config Explorer API — and flag hooks that POST to the network or run arbitrary commands. Reads /api/cc-config/hooks and /api/cc-config/hook-scripts. Use…"
+    },
+    "plugins/ccam-config/skills/mcp-audit": {
+      "name": "mcp-audit",
+      "description": "Audit the configured MCP servers (user + project scope) via the Agent Monitor Config Explorer API: transport (stdio vs http), command/args and env variable names, headers, and the source file each definition came from. Reads /api/cc-config/mcp. Use when reviewing MCP integrations for hygiene,…"
+    },
+    "plugins/ccam-config/skills/memory-review": {
+      "name": "memory-review",
+      "description": "Review the file-based memory store via the Agent Monitor Config Explorer API: the user and project CLAUDE.md plus per-project auto-memory files under ~/.claude/projects/<slug>/memory/*.md. Groups by project, shows the index (MEMORY.md) vs per-fact files, and flags stale or oversized facts. Reads…"
+    },
+    "plugins/ccam-config/skills/skill-inventory": {
+      "name": "skill-inventory",
+      "description": "Inventory the installed skills and which plugins contribute them, then flag overlap with the user's own skills — read through the Agent Monitor Config Explorer API. Reads /api/cc-config/skills and /api/cc-config/plugins. Use when managing skills: deduping, deciding what to keep, or tracing a skill…"
+    },
+    "plugins/ccam-cost-guard/skills/budget-set": {
+      "name": "budget-set",
+      "description": "Define a spend budget for Claude Code and, optionally, create a cost alert rule that fires when usage crosses the limit, via POST /api/alerts/rules on the Agent Monitor dashboard. Reads current spend from /api/pricing/cost to size the budget sensibly and explains every rule field before writing.…"
+    },
+    "plugins/ccam-cost-guard/skills/cost-alert": {
+      "name": "cost-alert",
+      "description": "Review the configured cost alert rules and the alerts currently fired on the Agent Monitor dashboard, then explain exactly what tripped and why. Uses /api/alerts (fired feed) and /api/alerts/rules (definitions). Use when checking spend alerts or asking why a cost alarm went off."
+    },
+    "plugins/ccam-cost-guard/skills/daily-budget-check": {
+      "name": "daily-budget-check",
+      "description": "Run a daily spend check-in against a daily budget on the Agent Monitor dashboard — today's spend vs the daily target, pace through the day, and the projected overage if the current pace holds. Uses /api/pricing/cost and /api/sessions (grouped by started_at = today). Use for a quick daily spend…"
+    },
+    "plugins/ccam-cost-guard/skills/model-savings": {
+      "name": "model-savings",
+      "description": "Estimate the dollars saved by routing eligible Claude Code work to a cheaper model family, using the Agent Monitor pricing engine. Re-prices each model's token mix at the target family's rates and quantifies the delta. Uses /api/pricing (rates), /api/pricing/cost (current per-model spend),…"
+    },
+    "plugins/ccam-cost-guard/skills/spend-forecast": {
+      "name": "spend-forecast",
+      "description": "Forecast Claude Code spend to the end of the week or month from the daily session trend on the Agent Monitor dashboard — moving average of daily spend × days remaining, added to spend-to-date. Uses /api/analytics daily_sessions, /api/pricing/cost, and /api/sessions for a per-day cost curve. Use…"
+    },
+    "plugins/ccam-dashboard/skills/dashboard-status": {
+      "name": "dashboard-status",
+      "description": "Quick dashboard health and status overview — checks the Agent Monitor API (port 4820), reports session/agent/event counts from /api/stats, confirms WebSocket connectivity, reads the redacted hook status returned by /api/settings/info, and shows data freshness (last event timestamp). Use to verify…"
+    },
+    "plugins/ccam-dashboard/skills/endpoint-probe": {
+      "name": "endpoint-probe",
+      "description": "Probes each major Agent Monitor API route — /api/stats, /api/analytics, /api/sessions, /api/pricing/cost, /api/workflows/runs, /api/cc-config/overview — and reports each one's HTTP status, latency, and response shape, flagging which are reachable. Use to verify a dashboard install is wired up…"
+    },
+    "plugins/ccam-dashboard/skills/live-watch": {
+      "name": "live-watch",
+      "description": "Polls the Agent Monitor /api/stats endpoint several times over a short window and reports the live deltas in active_sessions, active_agents, events_today, and ws_connections so you can see activity moving in real time. Use when watching the dashboard for live changes rather than a one-time…"
+    },
+    "plugins/ccam-dashboard/skills/quick-stats": {
+      "name": "quick-stats",
+      "description": "One-line summary of key Agent Monitor metrics — active sessions, total cost from the pricing engine, events today from daily_events, top tool from tool_usage, and current model from the most recent session. Use for a fast at-a-glance check without leaving the terminal."
+    },
+    "plugins/ccam-devtools/skills/data-export": {
+      "name": "data-export",
+      "description": "Export Claude Code session and analytics data in JSON, CSV, or Markdown formats. Supports exporting sessions, events, costs, and analytics for external analysis or reporting. Use for data backup or integration."
+    },
+    "plugins/ccam-devtools/skills/event-trace": {
+      "name": "event-trace",
+      "description": "Trace the full event chain for one Claude Code session into an ordered timeline of every event type with tool_name and summary, highlighting gaps, out-of-order events, and failures. Reads /api/events?session_id= and /api/sessions/:id from the Agent Monitor dashboard. Use when debugging what a…"
+    },
+    "plugins/ccam-devtools/skills/health-check": {
+      "name": "health-check",
+      "description": "Run comprehensive health checks on the Claude Code Agent Monitor system. Validates dashboard API, database, WebSocket, hooks, and disk usage. Use to verify the monitoring setup is working correctly."
+    },
+    "plugins/ccam-devtools/skills/hook-diagnostics": {
+      "name": "hook-diagnostics",
+      "description": "Diagnose Claude Code hook installation, delivery, and ingestion issues. Checks hook configuration, connectivity, event flow, and identifies common problems. Use when events are not appearing in the dashboard."
+    },
+    "plugins/ccam-devtools/skills/session-debug": {
+      "name": "session-debug",
+      "description": "Debug a specific session by inspecting its full event chain (PreToolUse, PostToolUse, Stop, SubagentStop, Compaction, APIError, TurnDuration, Notification events), agent hierarchy (recursive parent/child tree with subagent_type and depth), token usage with compaction baselines, workflow…"
+    },
+    "plugins/ccam-devtools/skills/transcript-grep": {
+      "name": "transcript-grep",
+      "description": "Search a Claude Code session transcript for a string or regex pattern and show every matching message with surrounding context. Reads /api/sessions/:id/transcript and resolves sessions via /api/sessions?limit= from the Agent Monitor dashboard. Use when hunting for a specific message, prompt, tool…"
+    },
+    "plugins/ccam-insights/skills/anomaly-alert": {
+      "name": "anomaly-alert",
+      "description": "Identify anomalous sessions using Agent Monitor data — cost outliers from the pricing engine, token anomalies (cache miss spikes, compaction baseline surges), unusual event type ratios (PreToolUse/PostToolUse gaps, APIError clusters), behavioral deviations from workflow intelligence (complexity…"
+    },
+    "plugins/ccam-insights/skills/benchmark": {
+      "name": "benchmark",
+      "description": "Benchmark one session (or a small recent set) against the rolling average using Agent Monitor data — cost, total tokens, tool count, and workflow complexity score — and report where each metric lands as a percentile of the population. Tells you whether a session was normal, cheap, or an outlier.…"
+    },
+    "plugins/ccam-insights/skills/optimization-suggest": {
+      "name": "optimization-suggest",
+      "description": "Suggest concrete optimizations for Claude Code usage based on historical session data. Covers cost reduction, speed improvement, error prevention, and workflow efficiency. Use for data-driven optimization planning."
+    },
+    "plugins/ccam-insights/skills/pattern-detect": {
+      "name": "pattern-detect",
+      "description": "Detect recurring patterns using the Agent Monitor's workflow intelligence — toolFlow transitions (tool A → B frequency matrices), recurring workflow patterns, agent co-occurrence pairs, model delegation habits, error propagation paths by agent depth, and compaction triggers. Use to discover…"
+    },
+    "plugins/ccam-insights/skills/regression-watch": {
+      "name": "regression-watch",
+      "description": "Detect quality and efficiency regressions over time using Agent Monitor data — rising error rate (APIError events), falling cache hit rate, growing compaction frequency, and climbing cost-per-session. Splits history into an earlier baseline window and a recent window and reports which metrics are…"
+    },
+    "plugins/ccam-insights/skills/session-compare": {
+      "name": "session-compare",
+      "description": "Compare two sessions side-by-side using Agent Monitor data — per-model token usage (input/output/cache_read/cache_write + compaction baselines), pricing engine cost breakdowns, workflow intelligence (complexity scores, tool flow transitions, subagent effectiveness), session metadata…"
+    },
+    "plugins/ccam-integrations/skills/alert-management": {
+      "name": "alert-management",
+      "description": "Inspect fired CCAM alerts and manage alert rules for token thresholds, event patterns, inactivity, and status duration. Use when acknowledging alerts, creating or editing a rule, checking cooldowns, or connecting alert rules to webhook targets."
+    },
+    "plugins/ccam-integrations/skills/remote-collection": {
+      "name": "remote-collection",
+      "description": "Configure and troubleshoot CCAM Remote Data Sources that collect Claude Code and Codex history over SSH. Use when adding, editing, testing, syncing, or removing a remote machine, verifying provider paths, or deciding whether to retain or purge imported sessions."
+    },
+    "plugins/ccam-integrations/skills/webhook-management": {
+      "name": "webhook-management",
+      "description": "Configure and validate CCAM webhook targets across supported chat, incident, automation, and generic providers. Use when listing provider requirements, creating or updating a target, scoping it to alert rules, sending a test notification, reviewing delivery history, or deleting a target."
+    },
+    "plugins/ccam-platform/skills/config-explorer": {
+      "name": "config-explorer",
+      "description": "Inspect and safely edit the Claude Code and Codex configuration surfaces exposed by CCAM. Use when auditing skills, agents, commands, plugins, marketplaces, MCP servers, hooks, settings, memory, keybindings, profiles, rules, or instruction files, and when a backup-backed allowlisted edit is…"
+    },
+    "plugins/ccam-platform/skills/history-portability": {
+      "name": "history-portability",
+      "description": "Import Claude Code or Codex history and move complete CCAM datasets between machines. Use when rescanning provider history, importing a copied directory, uploading JSONL or archives, exporting a backup, restoring it idempotently, or verifying that tokens, workflows, runs, rules, and pricing…"
+    },
+    "plugins/ccam-platform/skills/hook-setup": {
+      "name": "hook-setup",
+      "description": "Inspect and install CCAM monitoring hooks for Claude Code and Codex. Use when onboarding a provider, repairing missing hooks, checking which provider is active, or validating that installation preserved unrelated user hooks."
+    },
+    "plugins/ccam-platform/skills/mcp-server": {
+      "name": "mcp-server",
+      "description": "Configure, launch, validate, and troubleshoot CCAM's comprehensive MCP server for Claude Code, Codex, and other MCP hosts. Use when installing dependencies, building the server, selecting stdio, HTTP, or REPL transport, setting mutation/destructive policy, supplying dashboard authentication, or…"
+    },
+    "plugins/ccam-productivity/skills/daily-standup": {
+      "name": "daily-standup",
+      "description": "Generate a daily standup summary from recent Claude Code sessions — completed work grouped by project (cwd), session costs from the pricing engine, tool invocations, error/compaction/APIError events, and turn velocity metrics from session metadata (turn_count, total_turn_duration_ms)."
+    }
+  }
+}
