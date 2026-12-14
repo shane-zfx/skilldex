@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillEvaluator：agent skill · Skilldex</title>
+<meta name="description" content="SkillEvaluator，安全类 agent skill。评估 AI agent skill 和插件的多层框架，包含质量门禁、安全扫描、harness 兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量 skill 如何影响 agent 行为的实时评估，并附带可复用的 CI 模板。">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../../assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://shane-zfx.github.io/skilldex/zh/s/NVIDIA/SkillEvaluator/">
+<link rel="alternate" hreflang="zh-CN" href="https://shane-zfx.github.io/skilldex/zh/s/NVIDIA/SkillEvaluator/">
+<link rel="alternate" hreflang="en" href="https://shane-zfx.github.io/skilldex/s/NVIDIA/SkillEvaluator/">
+<link rel="alternate" type="application/rss+xml" title="Skilldex：新收录的 agent skill" href="https://shane-zfx.github.io/skilldex/zh/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skilldex">
+<meta property="og:title" content="SkillEvaluator：agent skill · Skilldex">
+<meta property="og:description" content="SkillEvaluator，安全类 agent skill。评估 AI agent skill 和插件的多层框架，包含质量门禁、安全扫描、harness 兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量 skill 如何影响 agent 行为的实时评估，并附带可复用的 CI 模板。">
+<meta property="og:url" content="https://shane-zfx.github.io/skilldex/zh/s/NVIDIA/SkillEvaluator/">
+<meta property="og:image" content="https://shane-zfx.github.io/skilldex/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"SkillEvaluator","description":"评估 AI agent skill 和插件的多层框架，包含质量门禁、安全扫描、harness 兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量 skill 如何影响 agent 行为的实时评估，并附带可复用的 CI 模板。","codeRepository":"https://github.com/NVIDIA/SkillEvaluator","url":"https://shane-zfx.github.io/skilldex/zh/s/NVIDIA/SkillEvaluator/","programmingLanguage":"Python","license":"Apache-2.0","author":{"@type":"Person","name":"NVIDIA"}}</script>
+</head>
+<body class="doc">
+<header class="top">
+  <a class="logo" href="../../../../?lang=zh" title="Skilldex：agent skill 图鉴"><img src="../../../../assets/mark.svg" alt="" width="36" height="36">Skilldex</a>
+  <nav class="doc__nav"><a class="doc__pill label" href="../../../../?q=SkillEvaluator&amp;lang=zh#directory">打开目录</a><a class="label" href="../../../../s/NVIDIA/SkillEvaluator/" hreflang="en">EN</a></nav>
+</header>
+<main class="doc__main">
+  <h1>SkillEvaluator</h1>
+  <p class="doc__lead">评估 AI agent skill 和插件的多层框架，包含质量门禁、安全扫描、harness 兼容性检查、语义重叠检测、合成评估数据集生成，以及衡量 skill 如何影响 agent 行为的实时评估，并附带可复用的 CI 模板。</p>
+  <section class="doc__part">
+    <h2>安装</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add NVIDIA/SkillEvaluator</code> <small>通用</small></li>
+    </ul>
+    <p class="doc__note">也可以在 agent 里直接问： <code>/skilldex SkillEvaluator</code></p>
+  </section>
+  <section class="doc__part">
+    <h2>包含的 skill（9 个）</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill skillevaluator</code></li>
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill skillspector-2.13.3-reference-caveat</code></li>
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill lookup-code</code></li>
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill simple</code></li>
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill api-caller</code></li>
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill calculator</code></li>
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill create-custom-grader</code></li>
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill task-list</code></li>
+      <li><code>npx skills add NVIDIA/SkillEvaluator --skill text-analyzer</code></li>
+    </ul>
+  </section>
+  <section class="doc__part">
+    <h2>信息</h2>
+    <dl class="doc__facts">
+      <dt>分类</dt><dd><a href="../../../../zh/c/security/">安全</a></dd>
+      <dt>类型</dt><dd>技能集</dd>
+      <dt>语言</dt><dd>Python</dd>
+      <dt>许可证</dt><dd>Apache-2.0</dd>
+      <dt>话题</dt><dd>agent-evaluation, agent-plugins, agent-security, agent-skills, agentic-ai, ai-agents, benchmark, ci-templates, claude-code, codex, evaluate, evaluation, github-actions, harness, plugin, plugin-evaluation, security-scanner, skill-evaluation, skill-evaluator, skills</dd>
+      <dt>仓库</dt><dd><a href="https://github.com/NVIDIA/SkillEvaluator" rel="noopener">NVIDIA/SkillEvaluator</a></dd>
+    </dl>
+    <p class="doc__note"><a href="../../../../?q=SkillEvaluator&amp;lang=zh#directory">到目录里看 star 数和最近活跃情况</a></p>
+  </section>
+  <section class="doc__part">
+    <h2>安全里的其他 skill</h2>
+    <ol class="doc__list">
+    <li>
+      <h2><a href="../../../../zh/s/NVIDIA/SkillSpector/">SkillSpector</a> <small>作者 NVIDIA</small></h2>
+      <p>AI agent skill 的安全扫描器，在安装前检测 Claude Code、Codex 和 MCP skill 中的漏洞、恶意模式、提示注入、数据外泄和供应链风险。</p>
+      <code>npx skills add NVIDIA/SkillSpector</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/Oldcircle/geo-sleuth/">geo-sleuth</a> <small>作者 Oldcircle</small></h2>
+      <p>判断照片拍摄地点的 agent skill，利用 OpenStreetMap 几何数据、地形天际线、卫星影像和街景，并给出推理过程，支持 Claude Code、Codex、Cursor、Gemini CLI 等。</p>
+      <code>npx skills add Oldcircle/geo-sleuth</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/OpenOSINT/OpenOSINT/">OpenOSINT</a> <small>作者 OpenOSINT</small></h2>
+      <p>开源的 OSINT agent，把 21 个公开来源工具整合到自然语言对话、MCP server 和 Claude Code 插件之后，默认只做被动收集，无需密钥即可开始使用。</p>
+      <code>npx skills add OpenOSINT/OpenOSINT</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/pashov/skills/">skills</a> <small>作者 pashov</small></h2>
+      <p>Pashov Audit Group 的 skill 合集。</p>
+      <code>npx skills add pashov/skills</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/raroque/vibe-security-skill/">vibe-security-skill</a> <small>作者 raroque</small></h2>
+      <p>一个 agent skill，审计 vibe coding 做出的应用中由 AI 编程助手引入的常见安全漏洞。</p>
+      <code>npx skills add raroque/vibe-security-skill</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/Ryze-AI-Adgent/open-seo-mcp-claude-skills/">open-seo-mcp-claude-skills</a> <small>作者 Ryze-AI-Adgent</small></h2>
+      <p>通过 Ryze AI MCP 连接器进行 SEO 审计、关键词研究、排名跟踪和 AI 引荐流量分析的 Claude skill。</p>
+      <code>npx skills add Ryze-AI-Adgent/open-seo-mcp-claude-skills</code>
+    </li>
+    </ol>
+  </section>
+  <nav class="doc__cats" aria-label="其他分类">
+    <h2>其他分类</h2>
+    <a href="../../../../zh/c/dev/">开发工程</a>
+    <a href="../../../../zh/c/design/">设计前端</a>
+    <a href="../../../../zh/c/automation/">自动化</a>
+    <a href="../../../../zh/c/data/">数据研究</a>
+    <a href="../../../../zh/c/writing/">写作营销</a>
+    <a href="../../../../zh/c/docs/">文档知识</a>
+    <a href="../../../../zh/c/collection/">合集清单</a>
+    <a href="../../../../zh/c/other/">其他</a>
+    <a href="../../../../zh/rising/">上升最快</a>
+  </nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>claude-codex-settings：agent skill · Skilldex</title>
+<meta name="description" content="claude-codex-settings，设计前端类 agent skill。经过实战检验的 Claude Code、OpenAI Codex、Cursor 配置、插件、hook 和 agent，支持 Kimi、MiniMax 和 GLM API。">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../../assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://shane-zfx.github.io/skilldex/zh/s/fcakyon/claude-codex-settings/">
+<link rel="alternate" hreflang="zh-CN" href="https://shane-zfx.github.io/skilldex/zh/s/fcakyon/claude-codex-settings/">
+<link rel="alternate" hreflang="en" href="https://shane-zfx.github.io/skilldex/s/fcakyon/claude-codex-settings/">
+<link rel="alternate" type="application/rss+xml" title="Skilldex：新收录的 agent skill" href="https://shane-zfx.github.io/skilldex/zh/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skilldex">
+<meta property="og:title" content="claude-codex-settings：agent skill · Skilldex">
+<meta property="og:description" content="claude-codex-settings，设计前端类 agent skill。经过实战检验的 Claude Code、OpenAI Codex、Cursor 配置、插件、hook 和 agent，支持 Kimi、MiniMax 和 GLM API。">
+<meta property="og:url" content="https://shane-zfx.github.io/skilldex/zh/s/fcakyon/claude-codex-settings/">
+<meta property="og:image" content="https://shane-zfx.github.io/skilldex/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"claude-codex-settings","description":"经过实战检验的 Claude Code、OpenAI Codex、Cursor 配置、插件、hook 和 agent，支持 Kimi、MiniMax 和 GLM API。","codeRepository":"https://github.com/fcakyon/claude-codex-settings","url":"https://shane-zfx.github.io/skilldex/zh/s/fcakyon/claude-codex-settings/","programmingLanguage":"JavaScript","license":"Apache-2.0","author":{"@type":"Person","name":"fcakyon"}}</script>
+</head>
+<body class="doc">
+<header class="top">
+  <a class="logo" href="../../../../?lang=zh" title="Skilldex：agent skill 图鉴"><img src="../../../../assets/mark.svg" alt="" width="36" height="36">Skilldex</a>
+  <nav class="doc__nav"><a class="doc__pill label" href="../../../../?q=claude-codex-settings&amp;lang=zh#directory">打开目录</a><a class="label" href="../../../../s/fcakyon/claude-codex-settings/" hreflang="en">EN</a></nav>
+</header>
+<main class="doc__main">
+  <h1>claude-codex-settings</h1>
+  <p class="doc__lead">经过实战检验的 Claude Code、OpenAI Codex、Cursor 配置、插件、hook 和 agent，支持 Kimi、MiniMax 和 GLM API。</p>
+  <section class="doc__part">
+    <h2>安装</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add fcakyon/claude-codex-settings</code> <small>通用</small></li>
+      <li><code>/plugin marketplace add fcakyon/claude-codex-settings</code> <small>Claude Code 插件市场</small></li>
+    </ul>
+    <p class="doc__note">也可以在 agent 里直接问： <code>/skilldex claude-codex-settings</code></p>
+  </section>
+  <section class="doc__part">
+    <h2>包含的 skill（158 个）</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill adhd-output-style</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill agent-browser</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill derive-client</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill dogfood</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill electron</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill webmcp-gen</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill docx</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill pdf</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill pptx</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill xlsx</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-build-lifecycle</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-cli-usage</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-id-resolver</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-notarization</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-release-flow</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-signing-setup</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-submission-health</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-testflight-orchestration</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill asc-xcode-build</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill mobilebuildmcp-cli</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill azure-usage</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill setup</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill capture-demo-video</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill capture-screenshot</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill check-auto-capture</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill cirro-setup</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill create-demo-video</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill offer-pr-demo</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill plan-demo</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill share-demo-video</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill agents-sdk</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill basin</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill cf-cli</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill cloudflare-deploy</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill cloudflare-email-service</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill cloudflare-one</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill cloudflare-one-migrations</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill durable-objects</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill gateway-workers</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill k2</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill nextjs-on-cloudflare</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill sandbox-migrate-to-next</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill sandbox-next</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill sandbox-stable</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill turnstile-spin</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill web-perf</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill workers-best-practices</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill workers-profiling</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill wrangler</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill code-review</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill codex-advisor</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill casa-audit</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill google-oauth-verification-demo</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill zoom-app-publish</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill design-md</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill extract-design-md</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill dokploy-deploy</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill fable-advisor</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill anthropic-frontend-design</code></li>
+      <li><code>npx skills add fcakyon/claude-codex-settings --skill frontend-testing-debugging</code></li>
+    </ul>
+    <p class="doc__note">仓库里还有 98 个</p>
+  </section>
+  <section class="doc__part">
+    <h2>信息</h2>
+    <dl class="doc__facts">
+      <dt>分类</dt><dd><a href="../../../../zh/c/design/">设计前端</a></dd>
+      <dt>类型</dt><dd>技能集</dd>
+      <dt>语言</dt><dd>JavaScript</dd>
+      <dt>许可证</dt><dd>Apache-2.0</dd>
+      <dt>话题</dt><dd>ai-agents, ai-tools, claude-ai, claude-code, claude-code-plugin, claude-skills, claudecode, claudecode-config, codex, codex-cli, commit-message, cursor, frontend-design, gemini-cli, github, hetzner, kimi-k3, openship, plugin, pull-requests</dd>
+      <dt>仓库</dt><dd><a href="https://github.com/fcakyon/claude-codex-settings" rel="noopener">fcakyon/claude-codex-settings</a></dd>
+    </dl>
+    <p class="doc__note"><a href="../../../../?q=claude-codex-settings&amp;lang=zh#directory">到目录里看 star 数和最近活跃情况</a></p>
+  </section>
+  <section class="doc__part">
+    <h2>设计前端里的其他 skill</h2>
+    <ol class="doc__list">
+    <li>
+      <h2><a href="../../../../zh/s/feimacode/open-design-agent-kit/">open-design-agent-kit</a> <small>作者 feimacode</small></h2>
+      <p>在已有的 coding agent 或聊天工具（Copilot、Claude、Codex、Cursor）里制作海报、社交媒体图文、幻灯片和落地页，带 198 套设计系统、检查项，可导出 PDF、PNG 和 PowerPoint。</p>
+      <code>npx skills add feimacode/open-design-agent-kit</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/feitangyuan/onetake/">onetake</a> <small>作者 feitangyuan</small></h2>
+      <p>用 coding agent 制作一镜到底的动态影片，每个节拍都从上一个生长出来，不切换画面，连贯性由 oracle 度量，适合产品发布片和功能演示。</p>
+      <code>npx skills add feitangyuan/onetake</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/felipebasurto/unslop-ui/">unslop-ui</a> <small>作者 felipebasurto</small></h2>
+      <p>一个 agent skill，去除 UI 文案、图表和仪表盘中的 AI 痕迹，如眉标、编号、多余的解释、装饰性图标、徽章和状态点。</p>
+      <code>npx skills add felipebasurto/unslop-ui</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/freshtechbro/claudedesignskills/">claudedesignskills</a> <small>作者 freshtechbro</small></h2>
+      <p>一组用于现代 Web 开发的 Claude Code skill，侧重 3D 图形、动画和交互式网页体验。</p>
+      <code>npx skills add freshtechbro/claudedesignskills</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/Gabberflast/academic-pptx-skill/">academic-pptx-skill</a> <small>作者 Gabberflast</small></h2>
+      <p>一个制作学术演示文稿（会议报告、研讨会幻灯片、论文答辩、基金汇报）的 Claude skill，要求使用结论式标题、结构化论证、规范的图表和引用，并以沟通效果为先，可与 Anthropic 内置的 PPTX skill 配合使用。</p>
+      <code>npx skills add Gabberflast/academic-pptx-skill</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/GarethManning/education-agent-skills/">education-agent-skills</a> <small>作者 GarethManning</small></h2>
+      <p>循证教学与课程设计插件 educator-toolkit，以及 165 个开源 agent skill，适用于 Claude、Google Antigravity、OpenAI Codex 和 Hermes。</p>
+      <code>npx skills add GarethManning/education-agent-skills</code>
+    </li>
+    </ol>
+  </section>
+  <nav class="doc__cats" aria-label="其他分类">
+    <h2>其他分类</h2>
+    <a href="../../../../zh/c/dev/">开发工程</a>
+    <a href="../../../../zh/c/automation/">自动化</a>
+    <a href="../../../../zh/c/data/">数据研究</a>
+    <a href="../../../../zh/c/writing/">写作营销</a>
+    <a href="../../../../zh/c/docs/">文档知识</a>
+    <a href="../../../../zh/c/security/">安全</a>
+    <a href="../../../../zh/c/collection/">合集清单</a>
+    <a href="../../../../zh/c/other/">其他</a>
+    <a href="../../../../zh/rising/">上升最快</a>
+  </nav>
+</main>
+</body>
+</html>

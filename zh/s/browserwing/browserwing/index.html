@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>browserwing：agent skill · Skilldex</title>
+<meta name="description" content="browserwing，自动化类 agent skill。BrowserWing 把你的浏览器操作转成 MCP 命令或 Claude Skill，让 AI agent 直接调用命令来控制浏览器，减少缓慢且耗 token 的 LLM 交互。">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../../assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://shane-zfx.github.io/skilldex/zh/s/browserwing/browserwing/">
+<link rel="alternate" hreflang="zh-CN" href="https://shane-zfx.github.io/skilldex/zh/s/browserwing/browserwing/">
+<link rel="alternate" hreflang="en" href="https://shane-zfx.github.io/skilldex/s/browserwing/browserwing/">
+<link rel="alternate" type="application/rss+xml" title="Skilldex：新收录的 agent skill" href="https://shane-zfx.github.io/skilldex/zh/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skilldex">
+<meta property="og:title" content="browserwing：agent skill · Skilldex">
+<meta property="og:description" content="browserwing，自动化类 agent skill。BrowserWing 把你的浏览器操作转成 MCP 命令或 Claude Skill，让 AI agent 直接调用命令来控制浏览器，减少缓慢且耗 token 的 LLM 交互。">
+<meta property="og:url" content="https://shane-zfx.github.io/skilldex/zh/s/browserwing/browserwing/">
+<meta property="og:image" content="https://shane-zfx.github.io/skilldex/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"browserwing","description":"BrowserWing 把你的浏览器操作转成 MCP 命令或 Claude Skill，让 AI agent 直接调用命令来控制浏览器，减少缓慢且耗 token 的 LLM 交互。","codeRepository":"https://github.com/browserwing/browserwing","url":"https://shane-zfx.github.io/skilldex/zh/s/browserwing/browserwing/","programmingLanguage":"Go","license":"MIT","author":{"@type":"Person","name":"browserwing"}}</script>
+</head>
+<body class="doc">
+<header class="top">
+  <a class="logo" href="../../../../?lang=zh" title="Skilldex：agent skill 图鉴"><img src="../../../../assets/mark.svg" alt="" width="36" height="36">Skilldex</a>
+  <nav class="doc__nav"><a class="doc__pill label" href="../../../../?q=browserwing&amp;lang=zh#directory">打开目录</a><a class="label" href="../../../../s/browserwing/browserwing/" hreflang="en">EN</a></nav>
+</header>
+<main class="doc__main">
+  <h1>browserwing</h1>
+  <p class="doc__lead">BrowserWing 把你的浏览器操作转成 MCP 命令或 Claude Skill，让 AI agent 直接调用命令来控制浏览器，减少缓慢且耗 token 的 LLM 交互。</p>
+  <section class="doc__part">
+    <h2>安装</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add browserwing/browserwing</code> <small>通用</small></li>
+    </ul>
+    <p class="doc__note">也可以在 agent 里直接问： <code>/skilldex browserwing</code></p>
+  </section>
+  <section class="doc__part">
+    <h2>信息</h2>
+    <dl class="doc__facts">
+      <dt>分类</dt><dd><a href="../../../../zh/c/automation/">自动化</a></dd>
+      <dt>类型</dt><dd>单个 skill</dd>
+      <dt>语言</dt><dd>Go</dd>
+      <dt>许可证</dt><dd>MIT</dd>
+      <dt>话题</dt><dd>aibrowser, golang, llm, react</dd>
+      <dt>仓库</dt><dd><a href="https://github.com/browserwing/browserwing/tree/HEAD/skills/browserwing" rel="noopener">browserwing/browserwing</a></dd>
+    </dl>
+    <p class="doc__note"><a href="../../../../?q=browserwing&amp;lang=zh#directory">到目录里看 star 数和最近活跃情况</a></p>
+  </section>
+  <section class="doc__part">
+    <h2>自动化里的其他 skill</h2>
+    <ol class="doc__list">
+    <li>
+      <h2><a href="../../../../zh/s/caliber-labs/ai-setup/">ai-setup</a> <small>作者 caliber-labs</small></h2>
+      <p>用一条命令持续同步 AI 配置，为 Claude Code、Cursor 和 Codex 生成贴合代码库的 agent skill、MCP 和配置文件。</p>
+      <code>npx skills add caliber-labs/ai-setup</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/cbrock84/headcount/">headcount</a> <small>作者 cbrock84</small></h2>
+      <p>一个按公司架构组织的 agent 团队，有 15 个以上部门、125 个以上 skill，每个都可单独安装，并引用相关标准和监管机构作为依据，可在 Claude Code 和 ChatGPT 中运行。</p>
+      <code>npx skills add cbrock84/headcount</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/ChatCut-Inc/agent-plugin/">agent-plugin</a> <small>作者 ChatCut-Inc</small></h2>
+      <p>给 agent 用的 AI 视频剪辑工具：ChatCut 插件和 MCP server，支持 Codex、Claude Code、Cursor 等，通过对话剪辑素材、加字幕、去除静音和口头禅、制作动态图形并导出可编辑的时间线。</p>
+      <code>npx skills add ChatCut-Inc/agent-plugin</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/CherryHQ/cherry-studio/">cherry-studio</a> <small>作者 CherryHQ</small></h2>
+      <p>集模型、agent 和效率工具于一体的 AI 工作区。</p>
+      <code>npx skills add CherryHQ/cherry-studio</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/citrolabs/ego-lite/">ego-lite</a> <small>作者 citrolabs</small></h2>
+      <p>给 AI agent 做浏览器自动化用的浏览器，可以把你已登录的浏览器状态共享给 Codex、Claude Code 等 agent，且不打扰你自己使用，免费、无需配置。</p>
+      <code>npx skills add citrolabs/ego-lite</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/CloudAI-X/claude-workflow-v2/">claude-workflow-v2</a> <small>作者 CloudAI-X</small></h2>
+      <p>通用的 Claude Code 工作流插件，包含 agent、skill、hook 和命令。</p>
+      <code>npx skills add CloudAI-X/claude-workflow-v2</code>
+    </li>
+    </ol>
+  </section>
+  <nav class="doc__cats" aria-label="其他分类">
+    <h2>其他分类</h2>
+    <a href="../../../../zh/c/dev/">开发工程</a>
+    <a href="../../../../zh/c/design/">设计前端</a>
+    <a href="../../../../zh/c/data/">数据研究</a>
+    <a href="../../../../zh/c/writing/">写作营销</a>
+    <a href="../../../../zh/c/docs/">文档知识</a>
+    <a href="../../../../zh/c/security/">安全</a>
+    <a href="../../../../zh/c/collection/">合集清单</a>
+    <a href="../../../../zh/c/other/">其他</a>
+    <a href="../../../../zh/rising/">上升最快</a>
+  </nav>
+</main>
+</body>
+</html>

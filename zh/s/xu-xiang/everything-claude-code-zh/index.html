@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>everything-claude-code-zh：agent skill · Skilldex</title>
+<meta name="description" content="everything-claude-code-zh，自动化类 agent skill。everything-claude-code 的中文翻译项目，一套完整的 Claude Code 配置集合（agents、skills、hooks、commands、rules、MCPs），源自 Anthropic 黑客松获胜者的实战配置。">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../../assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://shane-zfx.github.io/skilldex/zh/s/xu-xiang/everything-claude-code-zh/">
+<link rel="alternate" hreflang="zh-CN" href="https://shane-zfx.github.io/skilldex/zh/s/xu-xiang/everything-claude-code-zh/">
+<link rel="alternate" hreflang="en" href="https://shane-zfx.github.io/skilldex/s/xu-xiang/everything-claude-code-zh/">
+<link rel="alternate" type="application/rss+xml" title="Skilldex：新收录的 agent skill" href="https://shane-zfx.github.io/skilldex/zh/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skilldex">
+<meta property="og:title" content="everything-claude-code-zh：agent skill · Skilldex">
+<meta property="og:description" content="everything-claude-code-zh，自动化类 agent skill。everything-claude-code 的中文翻译项目，一套完整的 Claude Code 配置集合（agents、skills、hooks、commands、rules、MCPs），源自 Anthropic 黑客松获胜者的实战配置。">
+<meta property="og:url" content="https://shane-zfx.github.io/skilldex/zh/s/xu-xiang/everything-claude-code-zh/">
+<meta property="og:image" content="https://shane-zfx.github.io/skilldex/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"everything-claude-code-zh","description":"everything-claude-code 的中文翻译项目，一套完整的 Claude Code 配置集合（agents、skills、hooks、commands、rules、MCPs），源自 Anthropic 黑客松获胜者的实战配置。","codeRepository":"https://github.com/xu-xiang/everything-claude-code-zh","url":"https://shane-zfx.github.io/skilldex/zh/s/xu-xiang/everything-claude-code-zh/","programmingLanguage":"JavaScript","license":"MIT","author":{"@type":"Person","name":"xu-xiang"}}</script>
+</head>
+<body class="doc">
+<header class="top">
+  <a class="logo" href="../../../../?lang=zh" title="Skilldex：agent skill 图鉴"><img src="../../../../assets/mark.svg" alt="" width="36" height="36">Skilldex</a>
+  <nav class="doc__nav"><a class="doc__pill label" href="../../../../?q=everything-claude-code-zh&amp;lang=zh#directory">打开目录</a><a class="label" href="../../../../s/xu-xiang/everything-claude-code-zh/" hreflang="en">EN</a></nav>
+</header>
+<main class="doc__main">
+  <h1>everything-claude-code-zh</h1>
+  <p class="doc__lead">everything-claude-code 的中文翻译项目，一套完整的 Claude Code 配置集合（agents、skills、hooks、commands、rules、MCPs），源自 Anthropic 黑客松获胜者的实战配置。</p>
+  <section class="doc__part">
+    <h2>安装</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh</code> <small>通用</small></li>
+      <li><code>/plugin marketplace add xu-xiang/everything-claude-code-zh</code> <small>Claude Code 插件市场</small></li>
+    </ul>
+    <p class="doc__note">也可以在 agent 里直接问： <code>/skilldex everything-claude-code-zh</code></p>
+  </section>
+  <section class="doc__part">
+    <h2>包含的 skill（185 个）</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill api-design</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill article-writing</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill autonomous-loops</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill backend-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill clickhouse-io</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill coding-standards</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill configure-ecc</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill content-engine</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill content-hash-cache-pattern</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill continuous-learning</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill continuous-learning-v2</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill cost-aware-llm-pipeline</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill cpp-coding-standards</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill cpp-testing</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill database-migrations</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill deployment-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill django-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill django-security</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill django-tdd</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill django-verification</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill docker-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill e2e-testing</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill eval-harness</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill foundation-models-on-device</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill frontend-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill frontend-slides</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill golang-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill golang-testing</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill investor-materials</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill investor-outreach</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill iterative-retrieval</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill java-coding-standards</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill jpa-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill liquid-glass-design</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill market-research</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill nutrient-document-processing</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill plankton-code-quality</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill postgres-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill project-guidelines-example</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill python-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill python-testing</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill regex-vs-llm-structured-text</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill search-first</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill security-review</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill security-scan</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill skill-stocktake</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill springboot-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill springboot-security</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill springboot-tdd</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill springboot-verification</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill strategic-compact</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill swift-actor-persistence</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill swift-concurrency-6-2</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill swift-protocol-di-testing</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill swiftui-patterns</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill tdd-workflow</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill verification-loop</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill visa-doc-translate</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill api-design</code></li>
+      <li><code>npx skills add xu-xiang/everything-claude-code-zh --skill article-writing</code></li>
+    </ul>
+    <p class="doc__note">仓库里还有 125 个</p>
+  </section>
+  <section class="doc__part">
+    <h2>信息</h2>
+    <dl class="doc__facts">
+      <dt>分类</dt><dd><a href="../../../../zh/c/automation/">自动化</a></dd>
+      <dt>类型</dt><dd>技能集</dd>
+      <dt>语言</dt><dd>JavaScript</dd>
+      <dt>许可证</dt><dd>MIT</dd>
+      <dt>话题</dt><dd>ai-agents, anthropic, claude, claude-code, developer-tools, everything-claude-code, llm, mcp, oneskill, productivity</dd>
+      <dt>仓库</dt><dd><a href="https://github.com/xu-xiang/everything-claude-code-zh" rel="noopener">xu-xiang/everything-claude-code-zh</a></dd>
+    </dl>
+    <p class="doc__note"><a href="../../../../?q=everything-claude-code-zh&amp;lang=zh#directory">到目录里看 star 数和最近活跃情况</a></p>
+  </section>
+  <section class="doc__part">
+    <h2>自动化里的其他 skill</h2>
+    <ol class="doc__list">
+    <li>
+      <h2><a href="../../../../zh/s/yaojingang/yao-meta-skill/">yao-meta-skill</a> <small>作者 yaojingang</small></h2>
+      <p>一套面向可复用 agent skill 的工程、评测、治理与可移植性体系，YAO 意为 Yielding AI Outcomes。</p>
+      <code>npx skills add yaojingang/yao-meta-skill</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/yctimlin/mcp_excalidraw/">mcp_excalidraw</a> <small>作者 yctimlin</small></h2>
+      <p>Excalidraw 的 MCP server 和 Claude Code skill，让 agent 以编程方式创建、编辑和导出图表，并实时同步画布。</p>
+      <code>npx skills add yctimlin/mcp_excalidraw</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/yikart/AiToEarn/">AiToEarn</a> <small>作者 yikart</small></h2>
+      <p>一个用 AI 赚钱的项目。</p>
+      <code>npx skills add yikart/AiToEarn</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/zebbern/claude-code-guide/">claude-code-guide</a> <small>作者 zebbern</small></h2>
+      <p>Claude Code 指南，涵盖安装、命令、工作流、agent、skill 和各种技巧，从入门到进阶。</p>
+      <code>npx skills add zebbern/claude-code-guide</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/zenbu-labs/terminal-browser/">terminal-browser</a> <small>作者 zenbu-labs</small></h2>
+      <p>一个运行在终端里的真实浏览器。</p>
+      <code>npx skills add zenbu-labs/terminal-browser</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/0xNyk/council-of-high-intelligence/">council-of-high-intelligence</a> <small>作者 0xNyk</small></h2>
+      <p>为艰难决策提供结构化的多视角审议，可在 Claude Code、Codex、Gemini CLI 和 OpenCode 中进行完整议会、三人小组或双人辩论。</p>
+      <code>npx skills add 0xNyk/council-of-high-intelligence</code>
+    </li>
+    </ol>
+  </section>
+  <nav class="doc__cats" aria-label="其他分类">
+    <h2>其他分类</h2>
+    <a href="../../../../zh/c/dev/">开发工程</a>
+    <a href="../../../../zh/c/design/">设计前端</a>
+    <a href="../../../../zh/c/data/">数据研究</a>
+    <a href="../../../../zh/c/writing/">写作营销</a>
+    <a href="../../../../zh/c/docs/">文档知识</a>
+    <a href="../../../../zh/c/security/">安全</a>
+    <a href="../../../../zh/c/collection/">合集清单</a>
+    <a href="../../../../zh/c/other/">其他</a>
+    <a href="../../../../zh/rising/">上升最快</a>
+  </nav>
+</main>
+</body>
+</html>

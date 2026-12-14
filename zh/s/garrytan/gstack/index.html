@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>gstack：agent skill · Skilldex</title>
+<meta name="description" content="gstack，开发工程类 agent skill。让 agent 写的代码可以放心交付：包含代码评审、QA、危险命令拦截和自带证据的 PR，适用于 Claude Code 等 coding agent。">
+<link rel="icon" href="../../../../assets/icon.svg" type="image/svg+xml">
+<link rel="icon" href="../../../../assets/icon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../../../../assets/apple-touch-icon.png">
+<link rel="canonical" href="https://shane-zfx.github.io/skilldex/zh/s/garrytan/gstack/">
+<link rel="alternate" hreflang="zh-CN" href="https://shane-zfx.github.io/skilldex/zh/s/garrytan/gstack/">
+<link rel="alternate" hreflang="en" href="https://shane-zfx.github.io/skilldex/s/garrytan/gstack/">
+<link rel="alternate" type="application/rss+xml" title="Skilldex：新收录的 agent skill" href="https://shane-zfx.github.io/skilldex/zh/feed.xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Skilldex">
+<meta property="og:title" content="gstack：agent skill · Skilldex">
+<meta property="og:description" content="gstack，开发工程类 agent skill。让 agent 写的代码可以放心交付：包含代码评审、QA、危险命令拦截和自带证据的 PR，适用于 Claude Code 等 coding agent。">
+<meta property="og:url" content="https://shane-zfx.github.io/skilldex/zh/s/garrytan/gstack/">
+<meta property="og:image" content="https://shane-zfx.github.io/skilldex/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../../styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"gstack","description":"让 agent 写的代码可以放心交付：包含代码评审、QA、危险命令拦截和自带证据的 PR，适用于 Claude Code 等 coding agent。","codeRepository":"https://github.com/garrytan/gstack","url":"https://shane-zfx.github.io/skilldex/zh/s/garrytan/gstack/","programmingLanguage":"TypeScript","license":"MIT","author":{"@type":"Person","name":"garrytan"}}</script>
+</head>
+<body class="doc">
+<header class="top">
+  <a class="logo" href="../../../../?lang=zh" title="Skilldex：agent skill 图鉴"><img src="../../../../assets/mark.svg" alt="" width="36" height="36">Skilldex</a>
+  <nav class="doc__nav"><a class="doc__pill label" href="../../../../?q=gstack&amp;lang=zh#directory">打开目录</a><a class="label" href="../../../../s/garrytan/gstack/" hreflang="en">EN</a></nav>
+</header>
+<main class="doc__main">
+  <h1>gstack</h1>
+  <p class="doc__lead">让 agent 写的代码可以放心交付：包含代码评审、QA、危险命令拦截和自带证据的 PR，适用于 Claude Code 等 coding agent。</p>
+  <section class="doc__part">
+    <h2>安装</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add garrytan/gstack</code> <small>通用</small></li>
+      <li><code>/plugin marketplace add garrytan/gstack</code> <small>Claude Code 插件市场</small></li>
+    </ul>
+    <p class="doc__note">也可以在 agent 里直接问： <code>/skilldex gstack</code></p>
+  </section>
+  <section class="doc__part">
+    <h2>包含的 skill（74 个）</h2>
+    <ul class="doc__cmds">
+      <li><code>npx skills add garrytan/gstack --skill autoplan</code></li>
+      <li><code>npx skills add garrytan/gstack --skill benchmark</code></li>
+      <li><code>npx skills add garrytan/gstack --skill benchmark-models</code></li>
+      <li><code>npx skills add garrytan/gstack --skill browse</code></li>
+      <li><code>npx skills add garrytan/gstack --skill build-check</code></li>
+      <li><code>npx skills add garrytan/gstack --skill canary</code></li>
+      <li><code>npx skills add garrytan/gstack --skill captain</code></li>
+      <li><code>npx skills add garrytan/gstack --skill careful</code></li>
+      <li><code>npx skills add garrytan/gstack --skill ci-audit</code></li>
+      <li><code>npx skills add garrytan/gstack --skill codex</code></li>
+      <li><code>npx skills add garrytan/gstack --skill context-restore</code></li>
+      <li><code>npx skills add garrytan/gstack --skill context-save</code></li>
+      <li><code>npx skills add garrytan/gstack --skill design-consultation</code></li>
+      <li><code>npx skills add garrytan/gstack --skill design-html</code></li>
+      <li><code>npx skills add garrytan/gstack --skill design-motion</code></li>
+      <li><code>npx skills add garrytan/gstack --skill design-review</code></li>
+      <li><code>npx skills add garrytan/gstack --skill design-shotgun</code></li>
+      <li><code>npx skills add garrytan/gstack --skill design-taste</code></li>
+      <li><code>npx skills add garrytan/gstack --skill deslop-shared-libs</code></li>
+      <li><code>npx skills add garrytan/gstack --skill devex-review</code></li>
+      <li><code>npx skills add garrytan/gstack --skill diagram</code></li>
+      <li><code>npx skills add garrytan/gstack --skill digital-twin</code></li>
+      <li><code>npx skills add garrytan/gstack --skill document-generate</code></li>
+      <li><code>npx skills add garrytan/gstack --skill document-release</code></li>
+      <li><code>npx skills add garrytan/gstack --skill eval-plan</code></li>
+      <li><code>npx skills add garrytan/gstack --skill freeze</code></li>
+      <li><code>npx skills add garrytan/gstack --skill gstack-upgrade</code></li>
+      <li><code>npx skills add garrytan/gstack --skill guard</code></li>
+      <li><code>npx skills add garrytan/gstack --skill health</code></li>
+      <li><code>npx skills add garrytan/gstack --skill ios-clean</code></li>
+      <li><code>npx skills add garrytan/gstack --skill ios-design-review</code></li>
+      <li><code>npx skills add garrytan/gstack --skill ios-fix</code></li>
+      <li><code>npx skills add garrytan/gstack --skill ios-qa</code></li>
+      <li><code>npx skills add garrytan/gstack --skill ios-sync</code></li>
+      <li><code>npx skills add garrytan/gstack --skill land-and-deploy</code></li>
+      <li><code>npx skills add garrytan/gstack --skill landing-report</code></li>
+      <li><code>npx skills add garrytan/gstack --skill learn</code></li>
+      <li><code>npx skills add garrytan/gstack --skill make-pdf</code></li>
+      <li><code>npx skills add garrytan/gstack --skill modernize</code></li>
+      <li><code>npx skills add garrytan/gstack --skill office-hours</code></li>
+      <li><code>npx skills add garrytan/gstack --skill open-gstack-browser</code></li>
+      <li><code>npx skills add garrytan/gstack --skill pair-agent</code></li>
+      <li><code>npx skills add garrytan/gstack --skill plan-ceo-review</code></li>
+      <li><code>npx skills add garrytan/gstack --skill plan-design-review</code></li>
+      <li><code>npx skills add garrytan/gstack --skill plan-devex-review</code></li>
+      <li><code>npx skills add garrytan/gstack --skill plan-eng-review</code></li>
+      <li><code>npx skills add garrytan/gstack --skill plan-tune</code></li>
+      <li><code>npx skills add garrytan/gstack --skill port</code></li>
+      <li><code>npx skills add garrytan/gstack --skill qa</code></li>
+      <li><code>npx skills add garrytan/gstack --skill qa-only</code></li>
+      <li><code>npx skills add garrytan/gstack --skill retro</code></li>
+      <li><code>npx skills add garrytan/gstack --skill review</code></li>
+      <li><code>npx skills add garrytan/gstack --skill runaway-stopper</code></li>
+      <li><code>npx skills add garrytan/gstack --skill scrape</code></li>
+      <li><code>npx skills add garrytan/gstack --skill setup-browser-cookies</code></li>
+      <li><code>npx skills add garrytan/gstack --skill setup-deploy</code></li>
+      <li><code>npx skills add garrytan/gstack --skill setup-gbrain</code></li>
+      <li><code>npx skills add garrytan/gstack --skill ship</code></li>
+      <li><code>npx skills add garrytan/gstack --skill skillify</code></li>
+      <li><code>npx skills add garrytan/gstack --skill spec</code></li>
+    </ul>
+    <p class="doc__note">仓库里还有 14 个</p>
+  </section>
+  <section class="doc__part">
+    <h2>信息</h2>
+    <dl class="doc__facts">
+      <dt>分类</dt><dd><a href="../../../../zh/c/dev/">开发工程</a></dd>
+      <dt>类型</dt><dd>技能集</dd>
+      <dt>语言</dt><dd>TypeScript</dd>
+      <dt>许可证</dt><dd>MIT</dd>
+      <dt>话题</dt><dd>agent-skills, ai-agents, claude-code, code-review, codex</dd>
+      <dt>仓库</dt><dd><a href="https://github.com/garrytan/gstack" rel="noopener">garrytan/gstack</a></dd>
+    </dl>
+    <p class="doc__note"><a href="../../../../?q=gstack&amp;lang=zh#directory">到目录里看 star 数和最近活跃情况</a></p>
+  </section>
+  <section class="doc__part">
+    <h2>开发工程里的其他 skill</h2>
+    <ol class="doc__list">
+    <li>
+      <h2><a href="../../../../zh/s/gepa-ai/gepa/">gepa</a> <small>作者 gepa-ai</small></h2>
+      <p>用 AI 驱动的反思式优化（Reflective Optimization）来优化提示词、代码等。</p>
+      <code>npx skills add gepa-ai/gepa</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/getsentry/skills/">skills</a> <small>作者 getsentry</small></h2>
+      <p>Sentry 团队在开发中使用的 agent skill。</p>
+      <code>npx skills add getsentry/skills</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/gotalab/cc-sdd/">cc-sdd</a> <small>作者 gotalab</small></h2>
+      <p>把已批准的规格交给 agent 长时间自主实现的精简、可调整的 SDD harness，附带适用于 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等的 agent skill。</p>
+      <code>npx skills add gotalab/cc-sdd</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/HeyChengC/vibe-knowledge-film/">vibe-knowledge-film</a> <small>作者 HeyChengC</small></h2>
+      <p>一个制作抖音 Vibe 知识大赏风格知识短片的 skill，可深度拆解爆款视频、复刻画风、生成导演分镜表、自动配音效并一键出片。</p>
+      <code>npx skills add HeyChengC/vibe-knowledge-film</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/hotcoffeeshake/tong-jincheng-skill/">tong-jincheng-skill</a> <small>作者 hotcoffeeshake</small></h2>
+      <p>面向 Claude Code 的童锦程 skill，提供怎么回女生消息、看透关系之类的恋爱与聊天建议。</p>
+      <code>npx skills add hotcoffeeshake/tong-jincheng-skill</code>
+    </li>
+    <li>
+      <h2><a href="../../../../zh/s/htdt/godogen/">godogen</a> <small>作者 htdt</small></h2>
+      <p>给 Claude Code、Codex 和 Antigravity 用的 skill，用来制作游戏以及其他适合用游戏引擎渲染的内容。</p>
+      <code>npx skills add htdt/godogen</code>
+    </li>
+    </ol>
+  </section>
+  <nav class="doc__cats" aria-label="其他分类">
+    <h2>其他分类</h2>
+    <a href="../../../../zh/c/design/">设计前端</a>
+    <a href="../../../../zh/c/automation/">自动化</a>
+    <a href="../../../../zh/c/data/">数据研究</a>
+    <a href="../../../../zh/c/writing/">写作营销</a>
+    <a href="../../../../zh/c/docs/">文档知识</a>
+    <a href="../../../../zh/c/security/">安全</a>
+    <a href="../../../../zh/c/collection/">合集清单</a>
+    <a href="../../../../zh/c/other/">其他</a>
+    <a href="../../../../zh/rising/">上升最快</a>
+  </nav>
+</main>
+</body>
+</html>

@@ -235,6 +235,20 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 .doc__list small { margin-left: var(--sp-8); font-size: var(--fs-md); letter-spacing: var(--ls-none); color: var(--muted); white-space: nowrap; }
 .doc__list p { max-width: var(--w-text); margin-top: var(--sp-8); color: var(--ink-soft); }
 .doc__list code { display: inline-block; max-width: 100%; margin-top: var(--sp-12); padding: var(--sp-8) var(--sp-14); border-radius: var(--r-md); background: var(--white); font-family: var(--mono); font-size: var(--fs-md); overflow-wrap: anywhere; }
+.doc__list--ranked { counter-reset: rank; }
+.doc__list--ranked li { counter-increment: rank; }
+.doc__list--ranked h2::before { content: counter(rank) ". "; color: var(--muted); }
+.doc__part { margin-top: var(--sp-48); padding-top: var(--sp-24); border-top: var(--hair) solid var(--line); }
+.doc__part > h2 { font-size: var(--fs-md); font-weight: var(--fw-regular); color: var(--muted); }
+.doc__part .doc__list { margin-top: var(--sp-12); }
+.doc__part .doc__list li:first-child { border-top: 0; }
+.doc__cmds { display: grid; gap: var(--sp-8); margin-top: var(--sp-12); padding: 0; list-style: none; }
+.doc__cmds small { margin-left: var(--sp-8); font-size: var(--fs-md); color: var(--muted); }
+.doc code { display: inline-block; max-width: 100%; padding: var(--sp-8) var(--sp-14); border-radius: var(--r-md); background: var(--white); font-family: var(--mono); font-size: var(--fs-md); overflow-wrap: anywhere; }
+.doc__note { margin-top: var(--sp-20); color: var(--ink-soft); }
+.doc__facts { display: grid; grid-template-columns: max-content 1fr; gap: var(--sp-8) var(--sp-24); margin-top: var(--sp-12); }
+.doc__facts dt { color: var(--muted); }
+.doc__facts dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
 .doc__cats { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-8); margin-top: var(--sp-48); padding-top: var(--sp-24); border-top: var(--hair) solid var(--line); }
 .doc__cats h2 { margin-right: var(--sp-8); font-size: var(--fs-md); font-weight: var(--fw-regular); color: var(--muted); }
 .doc__cats a { display: inline-flex; align-items: center; height: var(--ctl-md); padding: 0 var(--sp-14); border-radius: var(--r-md); background: var(--white); font-size: var(--fs-md); text-decoration: none; }
