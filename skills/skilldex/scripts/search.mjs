@@ -18,7 +18,7 @@ const SOURCES = [                        // tried in order
   'https://raw.githubusercontent.com/shane-zfx/skilldex/main/',
   'https://shane-zfx.github.io/skilldex/',
 ];
-const FILES = { skills: 'data/skills.json', words: 'data/descriptions.json', packs: 'data/packs.json', meta: 'data/meta.json' };
+const FILES = { skills: 'data/skills.json', words: 'data/descriptions.json', packs: 'data/packs.json', meta: 'data/meta.json', inner: 'data/content/search.json' };
 const SITE = 'https://shane-zfx.github.io/skilldex/';
 const CATEGORIES = {
   dev: ['Engineering', '开发工程'], design: ['Design', '设计前端'], automation: ['Automation', '自动化'], data: ['Research', '数据研究'],
@@ -65,27 +65,33 @@ async function getJson(file, fallback) {
   console.error(`could not load ${file} from ${SOURCES.join(' or ')}`);
   process.exit(1);
 }
-const [skills, descriptions, packs, meta] = await Promise.all([getJson(FILES.skills), getJson(FILES.words, {}), getJson(FILES.packs, {}), getJson(FILES.meta, {})]);
+// `told` is what the skills inside packs say of themselves: { pack id: { folder: [Chinese line, start of its own description] } }
+const [skills, descriptions, packs, meta, told] = await Promise.all([getJson(FILES.skills), getJson(FILES.words, {}), getJson(FILES.packs, {}), getJson(FILES.meta, {}), getJson(FILES.inner, {})]);
 
 // ---- search ----
 const results = skills.map((e) => {
-  const record = descriptions[e.id] || {}, inner = (!e.path && packs[e.repo]?.skills || []).map((p) => p.split('/').pop());
-  const text = [e.repo, e.name, e.description, record.zh, record.en, ...(CATEGORIES[e.category] || []), ...(KINDS[e.kind] || []), e.language, (e.topics || []).join(' '), inner.join(' ')].filter(Boolean).join(' ').toLowerCase();
+  const record = descriptions[e.id] || {}, lines = told[e.id] || {}, seen = new Set();
+  // One record per inner skill name: where it is, and what it says of itself.
+  const inner = (!e.path && packs[e.repo]?.skills || []).map((p) => ({ name: p.split('/').pop(), says: lines[p] || ['', ''] })).filter((sk) => !seen.has(sk.name) && seen.add(sk.name));
+  for (const sk of inner) sk.text = `${sk.name} ${sk.says.join(' ')}`.toLowerCase();
+  const text = [e.repo, e.name, e.description, record.zh, record.en, ...(CATEGORIES[e.category] || []), ...(KINDS[e.kind] || []), e.language, (e.topics || []).join(' '), inner.map((sk) => sk.text).join(' ')].filter(Boolean).join(' ').toLowerCase();
   return { e, record, inner, text };
 }).filter(({ e, text }) => (!category || e.category === category) && (!opts.kind || e.kind === opts.kind) && words.every((w) => text.includes(w)))
   .sort((a, b) => ORDER[opts.sort](a.e, b.e));
 
 const shown = results.slice(0, top).map(({ e, record, inner }, i) => {
   const installs = e.installs || [], main = installs.find((c) => c.via === 'npx') || installs[0];
-  const hits = words.length ? [...new Set(inner.filter((name) => words.some((w) => name.toLowerCase().includes(w))))] : [];
+  // Inner skills that carry every keyword; failing that, the ones that carry any.
+  const whole = words.length ? inner.filter((sk) => words.every((w) => sk.text.includes(w))) : [];
+  const hits = whole.length || !words.length ? whole : inner.filter((sk) => words.some((w) => sk.text.includes(w)));
   return {
     rank: i + 1, id: e.id, name: e.name, repo: e.repo, stars: e.stars, gain: meta.trendFrom && e.gain > 0 ? e.gain : 0, url: e.url,
     category: (CATEGORIES[e.category] || [e.category, e.category])[col], kind: (KINDS[e.kind] || [e.kind, e.kind])[col],
     description: (lang === 'zh' ? record.zh : record.en) || e.description || '',
     install: main?.cmd || '', otherInstalls: installs.filter((c) => c !== main).map((c) => c.cmd),
     skillCount: e.skillCount || 0,
-    // skills inside a pack whose names match, each with its own install command
-    matchingSkills: hits.map((name) => ({ name, install: `npx skills add ${e.repo} --skill ${name}` })),
+    // skills inside a pack whose name or own description matches, each with what it says of itself and its own install command
+    matchingSkills: hits.map((sk) => ({ name: sk.name, description: (lang === 'zh' && sk.says[0]) || sk.says[1] || '', install: `npx skills add ${e.repo} --skill ${sk.name}` })),
   };
 });
 
@@ -103,7 +109,7 @@ if (opts.json) {
     console.log(`   ${r.url}`);
     console.log(`   ${T.install}: ${r.install || T.noInstall}`);
     if (r.otherInstalls.length) console.log(`   ${T.also}: ${r.otherInstalls.join('  |  ')}`);
-    for (const sk of r.matchingSkills.slice(0, INNER_HITS_SHOWN)) console.log(`   ${T.inside}: ${sk.name}  ->  ${sk.install}`);
+    for (const sk of r.matchingSkills.slice(0, INNER_HITS_SHOWN)) console.log(`   ${T.inside}: ${sk.name}${sk.description ? ` (${sk.description})` : ''}  ->  ${sk.install}`);
     if (r.matchingSkills.length > INNER_HITS_SHOWN) console.log(`   … ${r.matchingSkills.length - INNER_HITS_SHOWN} ${T.more}`);
     console.log('');
   }

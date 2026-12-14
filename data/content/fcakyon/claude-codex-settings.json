@@ -40,41 +40,9 @@
       "name": "xlsx",
       "description": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new…"
     },
-    "plugins/apple-app-skills/skills/asc-build-lifecycle": {
-      "name": "asc-build-lifecycle",
-      "description": "This skill should be used when the user asks to \"check build processing\", \"find the latest build\", \"clean up old builds\", or manage App Store Connect build retention with asc."
-    },
-    "plugins/apple-app-skills/skills/asc-cli-usage": {
-      "name": "asc-cli-usage",
-      "description": "This skill should be used when the user asks to \"use asc\", \"run an asc command\", \"configure asc authentication\", or look up asc flags, output formats and pagination for App Store Connect."
-    },
-    "plugins/apple-app-skills/skills/asc-id-resolver": {
-      "name": "asc-id-resolver",
-      "description": "This skill should be used when the user asks to \"find an App Store Connect app ID\", \"resolve a build ID\", or map app, build, version, group or tester names to the IDs asc commands need."
-    },
-    "plugins/apple-app-skills/skills/asc-notarization": {
-      "name": "asc-notarization",
-      "description": "This skill should be used when the user asks to \"notarize a Mac app with asc\", \"submit a notarization via asc CLI\", or staple an Apple notarization ticket after an Xcode export."
-    },
-    "plugins/apple-app-skills/skills/asc-release-flow": {
-      "name": "asc-release-flow",
-      "description": "This skill should be used when the user asks to \"release to the App Store\", \"submit an app for review\", or stage a version, upload a build and publish an App Store release with asc."
-    },
-    "plugins/apple-app-skills/skills/asc-signing-setup": {
-      "name": "asc-signing-setup",
-      "description": "This skill should be used when the user asks to \"set up code signing with asc\", \"create a provisioning profile\", \"rotate signing certificates\", or register bundle IDs and capabilities for an Apple app."
-    },
-    "plugins/apple-app-skills/skills/asc-submission-health": {
-      "name": "asc-submission-health",
-      "description": "This skill should be used when the user asks to \"check App Store submission readiness\", \"fix a failed App Store submission\", or diagnose a stuck review, cancel a submission or decide on a retry with asc."
-    },
-    "plugins/apple-app-skills/skills/asc-testflight-orchestration": {
-      "name": "asc-testflight-orchestration",
-      "description": "This skill should be used when the user asks to \"distribute a TestFlight build\", \"add TestFlight testers\", or manage beta groups and What to Test notes with asc."
-    },
-    "plugins/apple-app-skills/skills/asc-xcode-build": {
-      "name": "asc-xcode-build",
-      "description": "This skill should be used when the user asks to \"archive an iOS app\", \"export an IPA\", \"bump the build number\", or build an IPA or PKG for App Store Connect, TestFlight or registered-device testing."
+    "plugins/apple-app-skills/skills/asc": {
+      "name": "asc",
+      "description": "This skill should be used when the user asks to \"use asc\", \"run an asc command\", \"configure asc authentication\", \"find an App Store Connect app ID\", \"set up code signing with asc\", \"archive an iOS app\", \"notarize a Mac app with asc\", \"distribute a TestFlight build\", \"release to the App Store\", or…"
     },
     "plugins/apple-app-skills/skills/mobilebuildmcp-cli": {
       "name": "mobilebuildmcp-cli",
@@ -239,6 +207,38 @@
     "plugins/frontend-design-skills/skills/frontend-testing-debugging": {
       "name": "frontend-testing-debugging",
       "description": "This skill should be used when user asks to \"debug this UI\", \"verify a rendered frontend change\", or \"check responsive layouts\". Diagnose visual and interaction problems, compare reference screenshots, and reuse project QA journeys when available."
+    },
+    "plugins/frontend-design-skills/skills/json-render-core": {
+      "name": "json-render-core",
+      "description": "Core package for defining schemas, catalogs, and AI prompt generation for json-render. Use when working with @json-render/core, defining schemas, creating catalogs, or building JSON specs for UI/video generation."
+    },
+    "plugins/frontend-design-skills/skills/json-render-react": {
+      "name": "json-render-react",
+      "description": "React renderer for json-render that turns JSON specs into React components. Use when working with @json-render/react, building React UIs from JSON, creating component catalogs, or rendering AI-generated specs."
+    },
+    "plugins/frontend-design-skills/skills/json-render-react-native": {
+      "name": "json-render-react-native",
+      "description": "React Native renderer for json-render that turns JSON specs into native mobile UIs. Use when working with @json-render/react-native, building React Native UIs from JSON, creating mobile component catalogs, or rendering AI-generated specs on mobile."
+    },
+    "plugins/frontend-design-skills/skills/openai-frontend-design": {
+      "name": "openai-frontend-design",
+      "description": "This skill should be used when the user asks for \"visual concepts\", \"image-led website design\", or \"concept fidelity\". Create visual concepts and implement accepted art direction. Use product-ui-design for everyday product screens and controls."
+    },
+    "plugins/frontend-design-skills/skills/product-ui-design": {
+      "name": "product-ui-design",
+      "description": "This skill should be used when the user asks to \"polish the UI\", \"improve product UX\", \"design app controls\", \"reduce friction\", \"review my UI\", \"check accessibility\", \"audit design\", or \"create design rules\". Design and review usable, distinctive product interfaces for new or existing apps."
+    },
+    "plugins/frontend-design-skills/skills/writing-guidelines": {
+      "name": "writing-guidelines",
+      "description": "This skill should be used when the user asks to \"review writing\", \"check documentation style\", \"audit interface copy\", \"review landing page copy\", or \"apply writing guidelines\"."
+    },
+    "plugins/gcloud-tools/skills/gcloud-usage": {
+      "name": "gcloud-usage",
+      "description": "This skill should be used when user asks about \"GCloud logs\", \"Cloud Logging queries\", \"Google Cloud metrics\", \"GCP observability\", \"trace analysis\", or \"debugging production issues on GCP\"."
+    },
+    "plugins/gcloud-tools/skills/setup": {
+      "name": "setup",
+      "description": "This skill should be used when user encounters \"ADC not found\", \"gcloud auth error\", \"GCloud MCP error\", \"Application Default Credentials\", \"project not set\", or needs help configuring GCloud integration."
     }
   }
 }

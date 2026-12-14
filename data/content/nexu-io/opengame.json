@@ -4,6 +4,10 @@
       "name": "add-byok-provider",
       "description": "Add or maintain a built-in BYOK media provider in the OpenMotion repository, including official API research, credentials, model discovery, generation adapters, editor configuration, provider references and verification. Use for contributor requests to integrate a supplier; ordinary media…"
     },
+    ".agents/skills/desktop-client-dev": {
+      "name": "desktop-client-dev",
+      "description": "Develop, extend, test and release the OpenMotion / OpenDesign Next cloud-first Electron desktop client, universal host bridge, local atomic capabilities, Web Connect Script, and two-tier signed configuration. Use when changing desktop shell code, native capabilities, preload/IPC contracts,…"
+    },
     ".agents/skills/odui-apply": {
       "name": "odui-apply",
       "description": "Apply an existing Open Design UI component in OpenMotion Studio. Use when wiring a shared control into a Studio feature, replacing a native button or range input, or reviewing whether a call site reuses the component library."
@@ -31,6 +35,10 @@
     ".agents/skills/opengame-template-cover": {
       "name": "opengame-template-cover",
       "description": "Create, upgrade, or audit commercial box-art covers for OpenGame Game Studio templates (for both repository `templates/games/<id>/cover.webp` assets and standalone CMS/CDN cover uploads). Use when designing new game template covers, upgrading legacy screenshots or mismatched aspect crops, checking…"
+    },
+    ".agents/skills/studio-local-dev": {
+      "name": "studio-local-dev",
+      "description": "Guide local Studio startup, cloud-parity UI debugging, and cloud-safe PR verification using the unified `npm run dev` workflow. Use when a contributor or product/ops teammate asks to start the app locally, debug UI against a staging/test environment, or make frontend edits safely for cloud…"
     },
     ".agents/skills/web-perf-review": {
       "name": "web-perf-review",
@@ -171,14 +179,6 @@
     "library/skills/openmotion-felt-stop-motion": {
       "name": "openmotion-felt-stop-motion",
       "description": "OpenMotion — Make warm handmade felt scenes with stitched edges, cosy props and stop-motion wobble. Use for gentle brand spots, seasonal greetings and small product stories."
-    },
-    "library/skills/openmotion-flat-beat": {
-      "name": "openmotion-flat-beat",
-      "description": "OpenMotion — Make a punchy product promo that hard-cuts full-screen solid colours on the music beat, one rounded word or simple shape per cut, ending on a big wordmark. Use for consumer apps, courses and launches with an upbeat track and a short, chantable message."
-    },
-    "library/skills/openmotion-flat-card-explainer": {
-      "name": "openmotion-flat-card-explainer",
-      "description": "OpenMotion — Make a SaaS explainer from flat UI cards: scattered windows show the problem, a cursor tidies them, a simple board shows the product working. Use for workflow, task and collaboration tools."
     },
     "skills-v2/brand": {
       "name": "brand",

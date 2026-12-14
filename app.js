@@ -22,7 +22,7 @@
   const DEFAULT_SORT = 'rising';        // the directory opens on the fastest risers
   const FALLBACK_SORT = 'stars';        // used until there are star gains to rank by
   const LANG_KEY = 'skilldex-lang';
-  const FILES = { skills: 'data/skills.json', config: 'config.json', words: 'data/descriptions.json', meta: 'data/meta.json', packs: 'data/packs.json', has: 'data/content/index.json' };
+  const FILES = { skills: 'data/skills.json', config: 'config.json', words: 'data/descriptions.json', meta: 'data/meta.json', packs: 'data/packs.json', has: 'data/content/index.json', inner: 'data/content/search.json' };
   const CONTENT_DIR = 'data/content/';  // one file per skill pack with what its skills say of themselves, fetched when its row is opened
   const TAU = Math.PI * 2;
 
@@ -250,7 +250,9 @@
         rest.length > 0 && el('button', { type: 'button', class: 'link', 'data-ways': e.id, 'aria-expanded': String(waysOpen), text: waysOpen ? T.lessWays : T.moreWays })]
       : el('a', { class: 'cmd cmd--link', href: e.url, target: '_blank', rel: 'noopener' }, el('code', { text: T.listOnly }), el('span', { class: 'chipbtn label', text: T.open }));
     const inner = e._skills || [];
-    const hits = words.length ? inner.filter((sk) => words.some((w) => sk.lower.includes(w))) : [];
+    // Inner skills that carry every word searched for; failing that, the ones that carry any.
+    const whole = words.length ? inner.filter((sk) => words.every((w) => sk.lower.includes(w))) : [];
+    const hits = whole.length || !words.length ? whole : inner.filter((sk) => words.some((w) => sk.lower.includes(w)));
     const pack = packOpen && inner.length > 0 && el('div', { class: 'pack' },
       el('p', { text: T.packNote }),
       el('ul', { class: own?.skills ? 'told' : '' }, [...hits, ...inner.filter((sk) => !hits.includes(sk))].map((sk) => {
@@ -372,6 +374,23 @@
     return fresh;
   }
 
+  // What the skills inside packs say of themselves is searched too. That file is large, so it is only
+  // fetched once somebody goes to search, and the list is drawn again when it arrives.
+  let packsReady = false, innerWanted = false, innerLoaded = false;
+  async function loadInner() {
+    if (innerLoaded) return;
+    if (!packsReady) { innerWanted = true; return; }
+    innerLoaded = true;
+    const told = await getJson(FILES.inner, {});
+    for (const e of all) {
+      const lines = told[e.id];
+      if (!lines || !e._skills) continue;
+      for (const sk of e._skills) if (lines[sk.path]) sk.lower += ` ${lines[sk.path].join(' ').toLowerCase()}`;
+      e._text += ' ' + Object.values(lines).map((l) => l.join(' ')).join(' ').toLowerCase();
+    }
+    if (state.q) render(true);
+  }
+
   const update = (patch) => { Object.assign(state, patch); render(); };
   const toDirectory = () => $('directory').scrollIntoView({ block: 'start' });
 
@@ -402,6 +421,7 @@
   // ---- events ----
   let typing;
   for (const input of inputs) {
+    input.addEventListener('focus', loadInner, { once: true });
     input.addEventListener('input', () => {
       clearTimeout(typing);
       typing = setTimeout(() => update({ q: input.value.trim() }), SEARCH_DEBOUNCE_MS);
@@ -831,6 +851,8 @@
           e._text += ' ' + e._skills.map((sk) => sk.lower).join(' ');
         }
         render(true);
+        packsReady = true;
+        if (innerWanted || state.q) loadInner();
       });
     } catch (err) {
       console.error(err);

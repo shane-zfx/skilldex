@@ -86,7 +86,7 @@
     },
     ".agents/skills/feima-design-preview": {
       "name": "feima-design-preview",
-      "description": "Open a Feima Design artifact in a live browser preview, where you can see it update as it changes, click elements to comment on them, and compare check screenshots before and after — use whenever the user asks to see, show, preview or open a Feima Design artifact, or wants to comment on one…"
+      "description": "Open a Feima Design artifact in a live browser preview, where you can see it update as it changes, click elements to comment on them, and compare check screenshots before and after — use whenever the user asks to see, show, preview or open a Feima Design artifact, or wants to comment on one visually"
     },
     ".agents/skills/feima-design-publish": {
       "name": "feima-design-publish",

@@ -1,11 +1,11 @@
 ---
 name: skilldex
-description: Find agent skills in the Skilldex index and install the ones the user picks. Use when the user types /skilldex, asks to find, search, compare or discover agent skills (for example "is there a skill for PDFs?", "top 10 design skills", "找个做 PPT 的 skill"), or wants the most starred skills listed with what they do and where they live.
+description: Find and recommend agent skills from the Skilldex index and install the ones the user picks. Use when the user types /skilldex, asks to find, search, compare, recommend or discover agent skills (for example "is there a skill for PDFs?", "top 10 design skills", "找个做 PPT 的 skill", "which skill should I use for code review?"), or wants the most starred skills listed with what they do and where they live.
 ---
 
 # Skilldex
 
-Skilldex is an index of highly starred agent skills on GitHub, refreshed weekly. This skill queries it, shows the matches with what each one does and where it lives, and installs only what the user chooses.
+Skilldex is an index of highly starred agent skills on GitHub, refreshed weekly. This skill queries it, shows the matches with what each one does and where it lives, recommends among them when the user describes a need, and installs only what the user chooses.
 
 Answer in the user's language. The index has descriptions in English and Chinese.
 
@@ -19,7 +19,10 @@ Arguments after `/skilldex` are free text. Work out:
 - **Category**, if named: Engineering, Design, Automation, Research, Writing, Knowledge, Security, Collections, Other (or the Chinese names 开发工程, 设计前端, 自动化, 数据研究, 写作营销, 文档知识, 安全, 合集清单, 其他).
 - **Kind**, if named: a single skill, a skill pack, or a list.
 
-If the request is only a vague goal ("something to help with my thesis"), turn it into two or three likely keywords and search each rather than asking first.
+Decide which of two requests this is:
+
+- **A lookup**: keywords, a category, "top N". Search and list (sections 2 and 3).
+- **A need**: the user describes what they are trying to do, or asks which one to use ("something to help with my thesis", "推荐一个做代码评审的", "which is best for…"). Recommend (section 4).
 
 ## 2. Query the index
 
@@ -29,9 +32,9 @@ Run the bundled script from this skill's folder:
 node scripts/search.mjs <keywords> --top <n> --sort <stars|active|new|rising> --category <name> --kind <skill|collection|list> --lang <en|zh> --json
 ```
 
-Every option is optional. `--json` returns `{ total, matched, updatedAt, results: [{ rank, name, repo, stars, url, category, kind, description, install, otherInstalls, skillCount, matchingSkills }] }`. Without `--json` it prints a readable list.
+Every option is optional. `--json` returns `{ total, matched, updatedAt, results: [{ rank, name, repo, stars, url, category, kind, description, install, otherInstalls, skillCount, matchingSkills: [{ name, description, install }] }] }`. Without `--json` it prints a readable list.
 
-Search matches every keyword against names, owners, descriptions in both languages, topics, and the names of skills inside packs. English keywords match more than Chinese ones. If nothing matches, retry once with a broader or English keyword before saying so.
+Search is plain keyword matching, not meaning: every keyword must appear in an entry's name, owner, description (English or Chinese), topics, or in the name or own description of a skill inside a pack. English keywords match more than Chinese ones, and one or two keywords match more than four. If nothing matches, retry once with a broader or English keyword before saying so.
 
 If the script cannot reach the data, say so and point the user to https://shane-zfx.github.io/skilldex/ instead of guessing at results.
 
@@ -44,11 +47,24 @@ Present a numbered list, best match first, in the order the script returned. For
 3. the URL
 4. the install command (`install`)
 
-For a skill pack whose inner skills matched (`matchingSkills`), list those inner skills under it with their own `--skill` commands: the user usually wants one skill, not the whole pack.
+For a skill pack whose inner skills matched (`matchingSkills`), list those inner skills under it, each with what it says of itself and its own `--skill` command: the user usually wants one skill, not the whole pack.
 
 Say how many matched in total and when the index was last updated. Do not add entries that the script did not return, and do not rewrite a description into a stronger claim than the index makes.
 
-## 4. Let the user choose, then install
+## 4. Recommend, when the user describes a need
+
+The index only matches keywords, so the judgement is yours. Do this instead of a plain list:
+
+1. **Understand the need.** Use what you already know: the conversation, and the project in front of you if there is one (its language, framework, what the user is working on). Ask one short question only when the answer would change which skills you look for; otherwise go on.
+2. **Search wide.** Turn the need into three to five queries of one or two keywords each: the obvious term, its synonyms, the English term when the user wrote in another language, and the name of the tool or file type involved ("slides", "pptx", "presentation", "deck" for 做 PPT). Run each with `--json --top 10`. Add `--sort rising` to one of them when the user wants what is new or current.
+3. **Merge and read.** Combine the results by `repo`. Read each candidate's `description` and its `matchingSkills`; an inner skill of a pack is a candidate in its own right. Drop the ones that only share a word with the need.
+4. **Shortlist up to three**, best fit first. For each say in one or two sentences why it fits this user's situation, using only what the descriptions say; then the star count, the URL and the install command (the `--skill` one for an inner skill). Where two differ in a way that matters (a single skill against a large pack, a general tool against one built for the user's framework), say so.
+5. **Be plain about the basis.** You are judging from the index's descriptions and star counts. You have not run these skills, so do not say one is better in practice, and do not invent features. If nothing fits well, say that and show the nearest matches as such.
+6. After the shortlist, mention how many other matches there were and offer to list them. Then go on to section 5.
+
+Never recommend something the script did not return.
+
+## 5. Let the user choose, then install
 
 After the list, ask which ones to install. Offer the entries by number or name and allow several. Offer "none" too: looking is a complete use of this skill.
 
@@ -73,4 +89,5 @@ Never install anything the user did not explicitly pick, even if it looks like t
 - `/skilldex pdf` → search "pdf", show the top 10, ask which to install.
 - `/skilldex --top 5` → the five most starred skills.
 - `/skilldex 设计 --top 3 --sort new` → the three newest design-related entries, answered in Chinese.
-- "what's a good skill for writing commit messages?" → search "commit", perhaps "git"; show the matches; ask.
+- "what's a good skill for writing commit messages?" → a need: search "commit", "git", "changelog"; shortlist up to three with reasons; ask.
+- "我在做一个 Next.js 项目，推荐个帮我打磨界面的 skill" → a need with context: search "ui", "frontend design", "polish", "nextjs"; prefer candidates whose descriptions mention React or Next.js; answer in Chinese.

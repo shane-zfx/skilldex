@@ -27,6 +27,7 @@ export const LIMITS = {
   historyDays: 21,            // older snapshots are dropped
   lineBatch: 1000,            // inner skills handed out at a time for a one-line Chinese description
   lineSourceChars: 200,       // how much of an inner skill's description that line is written from
+  innerSearchChars: 120,      // how much of an inner skill's own description the search looks through
   lineChars: 40,              // the line itself
   innerWordChars: 300,        // a pack's inner skill: its own description, cut to this
   maxAdded: 150,             // more new entries than this in one run is treated as a fault
@@ -128,6 +129,20 @@ export async function trend(entries, moved = new Map()) {
 
 const TOKEN = process.env.GITHUB_TOKEN || process.env.GH_TOKEN || '';
 let tokenOk = Boolean(TOKEN);
+
+/**
+ * Rebuild data/content/search.json from the per-pack files: for every skill
+ * inside a pack, its Chinese line and the start of its own description, so
+ * the site and the /skilldex script can search them without fetching 400 files.
+ */
+export async function writeInnerSearch() {
+  const index = await readJson(path.join(CONTENT, 'index.json'), {}), out = {};
+  for (const id of Object.keys(index).filter((k) => index[k].has === 'skills').sort()) {
+    const skills = (await readJson(path.join(CONTENT, `${id}.json`), {})).skills || {};
+    out[id] = Object.fromEntries(Object.entries(skills).map(([folder, sk]) => [folder, [sk.zh || '', sk.description.length > LIMITS.innerSearchChars ? `${sk.description.slice(0, LIMITS.innerSearchChars).replace(/\s+\S*$/, '')}…` : sk.description]]));
+  }
+  await writeFile(path.join(CONTENT, 'search.json'), `${JSON.stringify(out)}\n`);
+}
 
 export async function readJson(file, fallback) {
   try {

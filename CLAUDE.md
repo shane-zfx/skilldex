@@ -38,7 +38,7 @@ GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采�
 
 `assets/` 下是对外展示用的图：`og.png` 是链接分享图（也用作仓库的社交预览图），`preview-*.jpg` 是 README 里的截图，`badge.svg` 是给被收录的 skill 贴在自己 README 里的徽章。网站外观有大改动时重新截图。
 
-`data/content/` 存技能集里每个 skill 自己的说明，目录里展开技能集时显示在每个 skill 下面（一行，悬停看全文）：`index.json` 记录哪些技能集有内容，`data/content/<owner>/<repo>.json` 里每个 skill 有 `name`、`description`（它在 SKILL.md 开头写的原话）和 `zh`（每周任务写的中文一行）。中文界面显示 `zh`，没有就显示原话；英文界面显示原话。展开那一行时网站才去取这个文件。它由 `scripts/content.mjs` 维护，采集器每次运行时调用，只重读上次之后有过推送的仓库；某个 skill 改了说明，它的 `zh` 会被丢掉、重新进入待写列表。单个 skill 不需要这些，条目本身的说明已经够了。对方写的文字只按纯文本保存和显示，不执行。
+`data/content/` 存技能集里每个 skill 自己的说明，目录里展开技能集时显示在每个 skill 下面（一行，悬停看全文）：`index.json` 记录哪些技能集有内容，`data/content/<owner>/<repo>.json` 里每个 skill 有 `name`、`description`（它在 SKILL.md 开头写的原话）和 `zh`（每周任务写的中文一行）。中文界面显示 `zh`，没有就显示原话；英文界面显示原话。展开那一行时网站才去取这个文件。另有 `data/content/search.json`，把所有技能集里每个 skill 的中文一行和原话开头（`LIMITS.innerSearchChars` 个字符）汇在一个文件里供搜索用，由 `content.mjs` 和 `summarize.mjs apply` 自动重建：网站在访客第一次点搜索框时才加载它，`/skilldex` 的查询脚本每次都读。它由 `scripts/content.mjs` 维护，采集器每次运行时调用，只重读上次之后有过推送的仓库；某个 skill 改了说明，它的 `zh` 会被丢掉、重新进入待写列表。单个 skill 不需要这些，条目本身的说明已经够了。对方写的文字只按纯文本保存和显示，不执行。
 
 `data/packs.json`（技能集里有哪些 skill）、`data/history.json` 和 `data/meta.json`（最近更新日期，显示在网站上）由采集器自动维护，不需要手工处理，和 `data/skills.json`、`data/descriptions.json` 一起提交即可。
 
@@ -52,7 +52,7 @@ GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采�
 
 ## /skilldex skill
 
-`skills/skilldex/` 是把这个索引做成的 skill：`SKILL.md` 是给 agent 的说明（解析请求、查询、展示、让用户选择后再安装），`scripts/search.mjs` 是查询脚本，从线上的 `data/` 读数据，只读不装。改了数据文件的结构（`skills.json`、`descriptions.json`、`packs.json`、`meta.json` 的字段）要同步改这个脚本。脚本里的数值同样写成顶部的常量。
+`skills/skilldex/` 是把这个索引做成的 skill：`SKILL.md` 是给 agent 的说明（解析请求、查询、展示、让用户选择后再安装），`scripts/search.mjs` 是查询脚本，从线上的 `data/` 读数据，只读不装。改了数据文件的结构（`skills.json`、`descriptions.json`、`packs.json`、`meta.json`、`content/search.json` 的字段）要同步改这个脚本。搜索只是关键词匹配（技能集里 skill 的名字和说明也在范围内）；用户描述的是需求而不是关键词时，`SKILL.md` 第 4 节让 agent 自己拆成几组词去查、合并、读说明，再给出最多三个带理由的推荐，且只能推荐脚本返回的条目。脚本里的数值同样写成顶部的常量。
 
 ## 提交
 

@@ -8,6 +8,8 @@
 //                                      (scripts/summarize.mjs)
 //   data/content/index.json            which packs have a file, and when the
 //                                      repository was read
+//   data/content/search.json           every inner skill's Chinese line and the
+//                                      start of its description, for searching
 //
 // The site fetches a pack's file when somebody opens that row. A repository is
 // only read again when it has been pushed to since last time.
@@ -18,7 +20,7 @@
 // stored and shown as plain text, never run.
 import path from 'node:path';
 import { mkdir, rm } from 'node:fs/promises';
-import { ROOT, DATA, CONTENT, LIMITS, readJson, writeJson, readFiles, pool, tidy } from './lib.mjs';
+import { ROOT, DATA, CONTENT, LIMITS, readJson, writeJson, readFiles, pool, tidy, writeInnerSearch } from './lib.mjs';
 
 const SKILL_FILE = /(^|\/)SKILL\.md$/i;
 const folderOf = (file) => file.replace(/\/?SKILL\.md$/i, '');
@@ -45,7 +47,7 @@ const packs = await readJson(path.join(ROOT, 'data', 'packs.json'), {});
 const INDEX = path.join(CONTENT, 'index.json');
 const index = await readJson(INDEX, {}); // pack id -> { pushedAt, has: 'skills' | '' }
 const fileOf = (id) => path.join(CONTENT, `${id}.json`);
-const safe = (id) => /^[\w.-]+(\/[\w.-]+)+$/.test(id) && !id.split('/').some((part) => /^\.+$/.test(part)) && id !== 'index'; // an id becomes a file path
+const safe = (id) => /^[\w.-]+(\/[\w.-]+)+$/.test(id) && !id.split('/').some((part) => /^\.+$/.test(part)); // an id becomes a file path
 const isPack = (e) => e.kind === 'collection' && !e.path;
 const stale = entries.filter((e) => isPack(e) && safe(e.id) && index[e.id]?.pushedAt !== e.pushedAt);
 /** Write an entry's file, or remove it when there is nothing to show, and note it in the index. */
@@ -75,4 +77,5 @@ await pool(stale, LIMITS.pool, async (e) => {
 const ids = new Set(entries.filter(isPack).map((e) => e.id));
 for (const id of Object.keys(index)) if (!ids.has(id)) { if (safe(id)) await rm(fileOf(id), { force: true }); delete index[id]; }
 await save();
+await writeInnerSearch();
 console.error(`skill contents read: ${read} of ${stale.length} that changed`);
