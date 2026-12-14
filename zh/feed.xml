@@ -31,6 +31,14 @@
 <description>STE80 Humanizer：去除 AI 写作痕迹，并把文字改写到接近 ASD-STE100（简化技术英语）80% 程度的 agent skill，方法来自 Andrej Karpathy 的分享。</description>
 </item>
 <item>
+<title>shader-skills</title>
+<link>https://shane-zfx.github.io/skilldex/zh/s/gokayfem/shader-skills/</link>
+<guid isPermaLink="false">skilldex:gokayfem/shader-skills</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+<category>写作营销</category>
+<description>Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. The skill includes 275 distinct GLSL function names across 25 modules, a dependency bundler and a checker.</description>
+</item>
+<item>
 <title>DSH-Spicy</title>
 <link>https://shane-zfx.github.io/skilldex/zh/s/kingcharleslzy-ai/DSH-Spicy/</link>
 <guid isPermaLink="false">skilldex:kingcharleslzy-ai/DSH-Spicy</guid>
@@ -53,6 +61,14 @@
 <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
 <category>设计前端</category>
 <description>用 Nano Banana 3 的原生 RGBA 图层分解，把一张平面图变成 60fps 的 2.5D 视差短片：真实 3D 景深，自动补全被遮挡部分，没有 AI 变形。Antigravity 的 agent skill。</description>
+</item>
+<item>
+<title>banana-live2d-studio</title>
+<link>https://shane-zfx.github.io/skilldex/zh/s/Misakago/banana-live2d-studio/</link>
+<guid isPermaLink="false">skilldex:Misakago/banana-live2d-studio</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+<category>设计前端</category>
+<description>Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.</description>
 </item>
 <item>
 <title>moai-adk</title>
@@ -309,22 +325,6 @@
 <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 <category>开发工程</category>
 <description>面向 coding agent 的基础设施。</description>
-</item>
-<item>
-<title>claude-ads</title>
-<link>https://shane-zfx.github.io/skilldex/zh/s/AgriciDaniel/claude-ads/</link>
-<guid isPermaLink="false">skilldex:AgriciDaniel/claude-ads</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-<category>写作营销</category>
-<description>面向 Claude Code 的付费广告运营 skill，覆盖 Google、Meta、TikTok 等 12 个广告平台，提供有来源依据的审计、确定性的结论、带版本的 JSON 报告，以及按能力开关控制的账户变更。</description>
-</item>
-<item>
-<title>claude-blog</title>
-<link>https://shane-zfx.github.io/skilldex/zh/s/AgriciDaniel/claude-blog/</link>
-<guid isPermaLink="false">skilldex:AgriciDaniel/claude-blog</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-<category>写作营销</category>
-<description>免费开源的 Claude Code 博客写作工具：检索最新资料，写出先给答案的文章，由独立评审按百分制打分并通过五道交付关卡后才发布，含 32 个 skill、30 个 /blog 命令和 5 个 agent。</description>
 </item>
 </channel>
 </rss>

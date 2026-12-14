@@ -874,6 +874,11 @@
     "zh": "一个 Claude Code skill，按 Nothing 的设计语言生成 UI，风格为单色、重排版、工业感。",
     "en": "A Claude Code skill for generating UI in the Nothing design language. Monochrome, typographic, industrial."
   },
+  "doorlessai/stickman-video-director": {
+    "source": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+    "zh": "适用于 Claude Code、Codex 等的 AI agent skill，把任意脚本做成火柴人动画视频，用于不露脸的 YouTube、Shorts 和 TikTok，含 20 多种风格，带配音、字幕和音效，免费开源（MIT）。",
+    "en": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT)."
+  },
   "dotnet/skills": {
     "source": "Repository for skills to assist AI coding agents with .NET and C#",
     "zh": "帮助 AI coding agent 处理 .NET 和 C# 的 skill 仓库。",
@@ -1603,11 +1608,6 @@
     "source": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
     "zh": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills。",
     "en": "Distills high-value content such as books, long-form videos and podcasts into executable Agent Skills."
-  },
-  "kaomei/stickman-video-director": {
-    "source": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
-    "zh": "适用于 Claude Code、Codex 等的 AI agent skill，把任意脚本做成火柴人动画视频，用于不露脸的 YouTube、Shorts 和 TikTok，含 20 多种风格，带配音、字幕和音效，免费开源（MIT）。",
-    "en": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT)."
   },
   "kingcharleslzy-ai/DSH-Spicy": {
     "source": "完美适配 Purge 的 NSFW content creation 插件。在 DeepSeek Harness 中用自托管模型创作成人向图像、有声视频与多镜头短片，支持参考图编辑、LoRA 风格控制和 Agent 分镜剪辑。",

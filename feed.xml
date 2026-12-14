@@ -31,6 +31,14 @@
 <description>STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.</description>
 </item>
 <item>
+<title>shader-skills</title>
+<link>https://shane-zfx.github.io/skilldex/s/gokayfem/shader-skills/</link>
+<guid isPermaLink="false">skilldex:gokayfem/shader-skills</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+<category>Writing</category>
+<description>Shader Skills helps coding agents write, debug and optimize procedural GLSL for Shadertoy and WebGL2. Start with an editable scene, change the lighting or geometry, and bundle it into a single shader. The skill includes 275 distinct GLSL function names across 25 modules, a dependency bundler and a checker.</description>
+</item>
+<item>
 <title>DSH-Spicy</title>
 <link>https://shane-zfx.github.io/skilldex/s/kingcharleslzy-ai/DSH-Spicy/</link>
 <guid isPermaLink="false">skilldex:kingcharleslzy-ai/DSH-Spicy</guid>
@@ -53,6 +61,14 @@
 <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
 <category>Design</category>
 <description>Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</description>
+</item>
+<item>
+<title>banana-live2d-studio</title>
+<link>https://shane-zfx.github.io/skilldex/s/Misakago/banana-live2d-studio/</link>
+<guid isPermaLink="false">skilldex:Misakago/banana-live2d-studio</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+<category>Design</category>
+<description>Banana Live2D Studio · Open-source WebGL2 avatar studio with local face tracking, physics, character packs and creation tools.</description>
 </item>
 <item>
 <title>moai-adk</title>
@@ -309,22 +325,6 @@
 <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
 <category>Engineering</category>
 <description>Infrastructure for coding agents</description>
-</item>
-<item>
-<title>claude-ads</title>
-<link>https://shane-zfx.github.io/skilldex/s/AgriciDaniel/claude-ads/</link>
-<guid isPermaLink="false">skilldex:AgriciDaniel/claude-ads</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-<category>Writing</category>
-<description>Claude-first paid-media operations skill for Claude Code across 12 ad platforms (Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, X): source-grounded audits, deterministic findings and evidence coverage, versioned JSON reports, and capability-gated account changes.</description>
-</item>
-<item>
-<title>claude-blog</title>
-<link>https://shane-zfx.github.io/skilldex/s/AgriciDaniel/claude-blog/</link>
-<guid isPermaLink="false">skilldex:AgriciDaniel/claude-blog</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-<category>Writing</category>
-<description>Free, open source blog writer for Claude Code. Researches current sources, writes answer-first posts for Google and AI answers, has an independent reviewer score each one out of 100 and ships only after five delivery gates. 32 skills, 30 /blog commands, 5 agents. Active development at AI-Marketing-Hub/claude-blog; public releases ship here.</description>
 </item>
 </channel>
 </rss>
