@@ -56,6 +56,10 @@ GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采�
 
 `skills/skilldex/` 是把这个索引做成的 skill：`SKILL.md` 是给 agent 的说明（解析请求、查询、展示、让用户选择后再安装），`scripts/search.mjs` 是查询脚本，从线上的 `data/` 读数据，只读不装。改了数据文件的结构（`skills.json`、`descriptions.json`、`packs.json`、`meta.json`、`content/search.json` 的字段）要同步改这个脚本。搜索只是关键词匹配（技能集里 skill 的名字和说明也在范围内）；用户描述的是需求而不是关键词时，`SKILL.md` 第 4 节让 agent 自己拆成几组词去查、合并、读说明，再给出最多三个带理由的推荐，且只能推荐脚本返回的条目。脚本里的数值同样写成顶部的常量。
 
+### 发布 skill 的新版本
+
+skill 的版本号写在 `skills/skilldex/SKILL.md` 开头的 `metadata.version` 里，每个版本对应一个 git 标签 `vX.Y.Z` 和一条 GitHub Release（附 `skilldex-skill-vX.Y.Z.zip`，内容是 `skills/skilldex/` 整个目录）。只有 `SKILL.md` 或 `scripts/search.mjs` 有改动时才发新版本：改了行为或输出字段升次版本号，只修问题升修订号。数据每天都在变，不需要为数据发版本。发布说明用中英文写，只写这个版本里 skill 本身的变化。
+
 ## 提交
 
 - 提交信息里不要出现 Claude 的署名：不加 `Co-Authored-By`、会话链接或任何 AI 生成标记。

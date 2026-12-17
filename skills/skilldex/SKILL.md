@@ -1,6 +1,8 @@
 ---
 name: skilldex
 description: Find and recommend agent skills from the Skilldex index and install the ones the user picks. Use when the user types /skilldex, asks to find, search, compare, recommend or discover agent skills (for example "is there a skill for PDFs?", "top 10 design skills", "找个做 PPT 的 skill", "which skill should I use for code review?"), or wants the most starred skills listed with what they do and where they live.
+metadata:
+  version: "1.0.0"
 ---
 
 # Skilldex
