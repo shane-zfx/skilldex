@@ -32,6 +32,10 @@
       "name": "yichen-mac-wechat-dual-open",
       "description": "Create, inspect, repair, and polish a second WeChat app on macOS by copying WeChat, changing the bundle identifier, ad-hoc re-signing, preparing it for the user to open manually, setting Chinese language preferences, and recoloring only the copied app icon from WeChat green to blue. Use when the…"
     },
+    "yichen-qq-local-vault": {
+      "name": "yichen-qq-local-vault",
+      "description": "Read, decrypt, query, search, summarize, and export local macOS QQ (NTQQ architecture) desktop databases offline into a private read-only vault, and map message images, files, voice, and video to the client's local nt_data cache. Use when the user asks to parse…"
+    },
     "yichen-unified-search": {
       "name": "yichen-unified-search",
       "description": "统一编排关键词驱动的公共网页、AI 最新动态（含用户点名 AI HOT 的精选、日报与分类条目）、垂直领域和社交平台搜索，返回标准化候选；支持有界 X Research、显式站点 Map，以及本次搜索所得候选的轻量核验。不用于读取或下载用户直接给出的已知 URL，此类任务使用 yichen-content-archive。"

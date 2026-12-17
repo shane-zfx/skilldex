@@ -168,6 +168,10 @@
       "name": "cf-proxy",
       "description": "Deploy a free VLESS proxy/VPN node on Cloudflare Pages using edgetunnel. Automates code download, UUID generation, Pages deployment, free domain registration (DNSExit), DNS configuration, custom domain binding, and client setup for Shadowrocket/v2rayN/Clash. Uses Cloudflare Pages (not Workers)…"
     },
+    "plugins/all-skills/skills/change-safety": {
+      "name": "change-safety",
+      "description": "Audit a production change before it lands — run deterministic risk checks on Kubernetes manifests/config diffs, classify risk, estimate blast radius, and verify the rollback plan is concrete. Use before any prod deploy, manifest apply, Helm/Argo CD sync, config push, scaling change, or…"
+    },
     "plugins/all-skills/skills/changelog-generator": {
       "name": "changelog-generator",
       "description": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated generation."
@@ -175,6 +179,10 @@
     "plugins/all-skills/skills/check-source-quotation": {
       "name": "check-source-quotation",
       "description": "Check a short direct quotation against the cited public page before using it in a report, review, or article."
+    },
+    "plugins/all-skills/skills/check-translated-button-names": {
+      "name": "check-translated-button-names",
+      "description": "Find a translated button whose visible label changed while its accessible name stayed in the original language. Use for a locale regression with a known action in two views."
     },
     "plugins/all-skills/skills/checkpointed-agent-loop": {
       "name": "checkpointed-agent-loop",
@@ -227,14 +235,6 @@
     "plugins/all-skills/skills/confluence-automation": {
       "name": "confluence-automation",
       "description": "Automate Confluence page creation, content search, space management, labels, and hierarchy navigation via Rube MCP (Composio). Always search tools first for current schemas."
-    },
-    "plugins/all-skills/skills/content-research-writer": {
-      "name": "content-research-writer",
-      "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership."
-    },
-    "plugins/all-skills/skills/convertkit-automation": {
-      "name": "convertkit-automation",
-      "description": "Automate ConvertKit (Kit) tasks via Rube MCP (Composio): manage subscribers, tags, broadcasts, and broadcast stats. Always search tools first for current schemas."
     }
   }
 }

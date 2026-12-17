@@ -36,6 +36,10 @@
       "name": "feima-design",
       "description": "Make designs in the chat (posters and flyers, social posts and carousels, slide decks, landing pages, prototypes, dashboards, components) using Feima Design's bundled design skills and ready-made design systems, then check them and export PDF, PNG or PowerPoint. Use whenever the user asks to…"
     },
+    ".agents/skills/feima-design-board": {
+      "name": "feima-design-board",
+      "description": "Think on a board with the user — brainstorms and affinity maps, retros, user flows, journey maps, sitemaps and mind maps, decision boards, plans, rough screens and mood boards — that both of you edit, then turn it into designs, a deck or a brief — use whenever the user wants a whiteboard, a board,…"
+    },
     ".agents/skills/feima-design-campaign": {
       "name": "feima-design-campaign",
       "description": "Turn one brief into a whole campaign — one master design exported to every channel size (social, link previews, banners, display ads), plus an optional landing page and email, in every language you need, checked and shown on one campaign sheet — use whenever the user wants a campaign, a launch kit,…"
@@ -68,17 +72,33 @@
       "name": "feima-design-explore",
       "description": "Explore 2–4 deliberately different design directions for one brief, compare them side by side, then build out the one you pick — use whenever the user explicitly asks for several options, directions, alternatives or versions of a design to compare (\"show me three directions for…\", \"a few different…"
     },
+    ".agents/skills/feima-design-icons": {
+      "name": "feima-design-icons",
+      "description": "Make a set of icons in one style (from the bundled Lucide set, tuned to the brand's stroke and corners, or drawn new on the same grid) as SVG files with a specimen sheet and a sprite, checked for one stroke, the pixel grid and even size, and saved into a design system — use whenever the user wants…"
+    },
     ".agents/skills/feima-design-integrations": {
       "name": "feima-design-integrations",
       "description": "Show which services Feima Design can use directly (Canva, Figma, Notion, Google Drive, Slack, social posting), whether each is connected, and how to set one up — use whenever the user asks which integrations, connectors or services Feima Design can use, what's connected, or how to connect Canva,…"
+    },
+    ".agents/skills/feima-design-logo": {
+      "name": "feima-design-logo",
+      "description": "Design a logo as clean SVG files (a primary lockup, a stacked version, a symbol-only mark, one-colour and reversed versions and a favicon), checked at 16 and 32 px and on dark grounds, with a usage sheet, and save it into a design system — use whenever the user wants a logo, wordmark, logotype,…"
+    },
+    ".agents/skills/feima-design-menu": {
+      "name": "feima-design-menu",
+      "description": "Make a restaurant, café or bar menu from the menu they already have (typed text, a spreadsheet or POS export such as Square, a photo or PDF of the old menu, or their website) as a printed menu (single page, tri-fold, bi-fold, insert or table tent), a phone web menu behind a QR code and a menu board…"
     },
     ".agents/skills/feima-design-new": {
       "name": "feima-design-new",
       "description": "Start a new design by picking what to make (prototype, app screens, mobile app, slides, document, wireframe, animation, résumé, research, data report, poster, social post, diagram), then build it with the right recipe"
     },
+    ".agents/skills/feima-design-photo-book": {
+      "name": "feima-design-photo-book",
+      "description": "Make a photo album (a printed photo book) from the user's own photos, wherever they are — on the computer, in Google Photos, iCloud, Dropbox, OneDrive or Google Drive — with a story told in chapters, laid out from tested page layouts, checked for print and exported as print-ready PDFs or the photos…"
+    },
     ".agents/skills/feima-design-portfolio": {
       "name": "feima-design-portfolio",
-      "description": "Build a designer's portfolio from their real work — a work library of projects, facts and images (screenshots, Figma frames, live pages, kit designs) entered once, with privacy levels, redaction and alt text, then a portfolio site or interview deck from it — use whenever the user wants to build,…"
+      "description": "Build a designer's portfolio from their real work — a portfolio of projects, facts and images (screenshots, Figma frames, live pages, kit designs) entered once, with privacy levels, redaction and alt text, then a portfolio site or interview deck from it — use whenever the user wants to build,…"
     },
     ".agents/skills/feima-design-poster": {
       "name": "feima-design-poster",
@@ -99,6 +119,10 @@
     ".agents/skills/feima-design-redesign": {
       "name": "feima-design-redesign",
       "description": "Redesign a live website — audit it, take its brand and its real words, photos, hours and prices, and design a new home page and up to 3 inner pages as one linked site that fixes the problems found, marked as a concept until the owner agrees — use whenever the user wants an existing website…"
+    },
+    ".agents/skills/feima-design-showcase": {
+      "name": "feima-design-showcase",
+      "description": "Show up to six designs on one page, each live and clickable with its interaction moments playing at the press of a button, for a team review, a demo or a client pitch, then share it the way the host allows (a link, a Claude artifact, a PDF, clips or a cover note) — use whenever the user wants to…"
     },
     ".agents/skills/feima-design-site-audit": {
       "name": "feima-design-site-audit",
@@ -215,30 +239,6 @@
     "packages/claude-plugin-local/skills/feima-design": {
       "name": "feima-design",
       "description": "Make designs in the chat (posters and flyers, social posts and carousels, slide decks, landing pages, prototypes, dashboards, components) using Feima Design's bundled design skills and ready-made design systems, then check them and export PDF, PNG or PowerPoint. Use whenever the user asks to…"
-    },
-    "packages/claude-plugin-local/skills/feima-design-campaign": {
-      "name": "feima-design-campaign",
-      "description": "Turn one brief into a whole campaign — one master design exported to every channel size (social, link previews, banners, display ads), plus an optional landing page and email, in every language you need, checked and shown on one campaign sheet — use whenever the user wants a campaign, a launch kit,…"
-    },
-    "packages/claude-plugin-local/skills/feima-design-critique": {
-      "name": "feima-design-critique",
-      "description": "Get a second opinion on a Feima Design artifact from a design critic, judged from its latest check screenshots, the brief and the design system against a fixed rubric, with one verdict (ship, polish or rework) and at most five fixes — use before telling the user a design is done (the feima-design…"
-    },
-    "packages/claude-plugin-local/skills/feima-design-dashboard": {
-      "name": "feima-design-dashboard",
-      "description": "Build a dashboard or KPI report from real data (a CSV, spreadsheet or JSON file), shaped for who reads it and where it goes, with charts the kit draws from the data, checked, and exported as PDF, slides, a link or an app screen — use whenever the user wants a dashboard, KPI page, metrics report,…"
-    },
-    "packages/claude-plugin-local/skills/feima-design-deck-from-source": {
-      "name": "feima-design-deck-from-source",
-      "description": "Turn a document (a report, spec, spreadsheet, PDF, existing deck, or repository files such as a CHANGELOG) into a deck or one-pager, storyline first, with every number traced back to the source — use whenever the user wants slides, a deck, a presentation or a one-pager made from an existing…"
-    },
-    "packages/claude-plugin-local/skills/feima-design-design-system-from-url": {
-      "name": "feima-design-design-system-from-url",
-      "description": "Make a design system from a website, a Figma file or a Canva design — measure its real colours, fonts, spacing and button states, write DESIGN.md and tokens.css that agree, and check the result side by side with the source before saving — use whenever the user wants a design system, brand kit,…"
-    },
-    "packages/claude-plugin-local/skills/feima-design-docs": {
-      "name": "feima-design-docs",
-      "description": "Turn a folder of Markdown documents (ADRs, RFCs, runbooks, notes) into designed HTML pages, one per file, all in one style, and keep them in step when the Markdown changes — use whenever the user wants several Markdown files (a docs folder, ADRs, RFCs, runbooks, meeting notes) turned into HTML…"
     }
   }
 }

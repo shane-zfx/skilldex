@@ -28,6 +28,10 @@
       "name": "cot-contrarian-detector",
       "description": "Detect crowded speculative positioning in CFTC futures markets (COT report analysis) to find contrarian setups using Jason Shapiro's methodology. Screens large-speculator (\"non-commercial\") net positioning across 65 futures markets (indices, rates, FX, metals, energy, crypto) via the FMP Commitment…"
     },
+    "skills/cross-sectional-edge-miner": {
+      "name": "cross-sectional-edge-miner",
+      "description": "Compare historical US equity signals with simple momentum on identical month-end universes. Use for individual-stock edge discovery, Rank IC, quintile returns, residual momentum, up-day consistency or resilience on falling market days. Requires an offline research_panel v1.0 snapshot and its pinned…"
+    },
     "skills/crypto-regime-analyzer": {
       "name": "crypto-regime-analyzer",
       "description": "Quantifies crypto market regime health using free, keyless public data (CoinGecko + Binance funding). Generates a 0-100 composite score across 6 components (100 = risk-on) with a posture recommendation. No API key required. Use when user asks about crypto market conditions, whether it's alt season,…"
@@ -96,6 +100,10 @@
       "name": "edge-strategy-reviewer",
       "description": "Critically review strategy drafts from edge-strategy-designer for edge plausibility, overfitting risk, sample size adequacy, and execution realism. Use when strategy_drafts/*.yaml exists and needs quality gate before pipeline export. Outputs PASS/REVISE/REJECT verdicts with confidence scores."
     },
+    "skills/event-edge-miner": {
+      "name": "event-edge-miner",
+      "description": "Measure post-earnings drift against same-industry peers from historical release timestamps, first prints, prior consensus vintages and a checked equity panel. Use for E01–E03 earnings surprise research, muted or contrary reactions, busy reporting days, delayed execution and matched event studies.…"
+    },
     "skills/exit-manager": {
       "name": "exit-manager",
       "description": "Evaluate exit rules for saved long positions without placing broker orders. Evaluates stop loss, take profit, trailing stop, timeout, regime-based exit, drawdown exit, and cooldown after stop loss. Outputs sell/hold decisions per position with rationale. Use when monitoring open positions, checking…"
@@ -103,6 +111,10 @@
     "skills/exposure-coach": {
       "name": "exposure-coach",
       "description": "Generate a one-page Market Posture summary with net exposure ceiling, growth-vs-value bias, participation breadth, and new-entry-allowed vs cash-priority recommendation by integrating signals from breadth, regime, and flow analysis skills."
+    },
+    "skills/failed-rally-screener": {
+      "name": "failed-rally-screener",
+      "description": "Screen US stocks and ETFs for a major run-up, a correction and a failed rebound on completed daily and weekly bars. Use for post-parabolic watchlists, failed-rally alerts, 反発失敗, 戻り売り候補, or historical replay from adjusted OHLC CSV or Financial Modeling Prep."
     },
     "skills/finviz-screener": {
       "name": "finviz-screener",
@@ -227,18 +239,6 @@
     "skills/skill-designer": {
       "name": "skill-designer",
       "description": "Design new Claude skills from structured idea specifications. Use when the skill auto-generation pipeline needs to produce a Claude CLI prompt that creates a complete skill directory (SKILL.md, references, scripts, tests) following repository conventions."
-    },
-    "skills/skill-idea-miner": {
-      "name": "skill-idea-miner",
-      "description": "Mine Claude Code session logs for skill idea candidates. Use when running the weekly skill generation pipeline to extract, score, and backlog new skill ideas from recent coding sessions."
-    },
-    "skills/skill-integration-tester": {
-      "name": "skill-integration-tester",
-      "description": "Validate multi-skill workflows defined in CLAUDE.md by checking skill existence, inter-skill data contracts (JSON schema compatibility), file naming conventions, and handoff integrity. Use when adding new workflows, modifying skill outputs, or verifying pipeline health before release."
-    },
-    "skills/stanley-druckenmiller-investment": {
-      "name": "stanley-druckenmiller-investment",
-      "description": "Druckenmiller Strategy Synthesizer - Integrates 8 upstream skill outputs (Market Breadth, Uptrend Analysis, Market Top, Macro Regime, FTD Detector, VCP Screener, Theme Detector, CANSLIM Screener) into a unified conviction score (0-100), pattern classification, and allocation recommendation. Use…"
     }
   }
 }

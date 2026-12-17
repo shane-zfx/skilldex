@@ -5,6 +5,10 @@
       "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community issue, triages each against the owner's merge philosophy and the cmem.ai…",
       "zh": "合入社区 PR 并回复 claude-mem 的社区 issue"
     },
+    "claude-mem-cursor/skills/2026": {
+      "name": "2026",
+      "description": "Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+    },
     "claude-mem-cursor/skills/agent-cost-report": {
       "name": "agent-cost-report",
       "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus…",
@@ -19,6 +23,10 @@
       "name": "mem-search",
       "description": "Use this when the user asks to search memory, \"did we already solve this?\", \"how did we do X last time?\", or wants work from previous sessions.",
       "zh": "搜索跨会话的记忆：以前是怎么解决的"
+    },
+    "claude-mem-grok-bot/skills/2026": {
+      "name": "2026",
+      "description": "Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
     },
     "claude-mem-grok-bot/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -39,6 +47,10 @@
       "name": "mem-search",
       "description": "Use this when the user asks to search memory, \"did we already solve this?\", \"how did we do X last time?\", or wants work from previous sessions.",
       "zh": "搜索跨会话的记忆：以前是怎么解决的"
+    },
+    "cowork/skills/2026": {
+      "name": "2026",
+      "description": "Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
     },
     "cowork/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -65,10 +77,18 @@
       "description": "Work safely on Eve-specific internals in the Eve chat template. Use when changing the Eve agent, withEve routes, eveChannel auth, useEveAgent, ClientSession/SessionState, persisted event logs, stream/resume behavior, connection authorization, Vercel Connect MCP connections, local Eve tools, or…",
       "zh": "安全地修改 Eve 聊天模板里 Eve 专属的内部实现"
     },
+    "openclaw/skills/2026": {
+      "name": "2026",
+      "description": "Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+    },
     "openclaw/skills/agent-cost-report": {
       "name": "agent-cost-report",
       "description": "Believable agent cost report for any period, default the last 7 full days PT, not counting today. Measured tokens from Claude Code transcripts priced at OpenRouter list prices (ESTIMATED), measured provider spend when a sanctioned source exists, note-taker cost separate, Timing-style HTML/PDF plus…",
       "zh": "按实测 token 生成可信的 agent 成本报告"
+    },
+    "plugin/skills/2026": {
+      "name": "2026",
+      "description": "Open my personal Claude-Mem 2026 Year in Review from local memory. Run only on request, including /2026 or $2026."
     },
     "plugin/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -124,6 +144,10 @@
       "name": "do",
       "description": "Execute a phased implementation plan using subagents. Use when asked to execute, run, or carry out a plan — especially one created by make-plan.",
       "zh": "用子 agent 执行分阶段的实施计划"
+    },
+    "plugin/skills/gbrain": {
+      "name": "gbrain",
+      "description": "Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (garrytan/gbrain) into Claude-Mem, asks \"what does my GBrain say about X\" through Claude-Mem, or wants to search their GBrain knowledge…"
     },
     "plugin/skills/handoff": {
       "name": "handoff",
@@ -189,6 +213,10 @@
       "name": "screenpipe",
       "description": "Search screen and audio history recorded by Screenpipe and optionally save selected context into claude-mem. Use when the user asks to recall desktop activity, a meeting, or something seen in another app through Screenpipe.",
       "zh": "搜索 Screenpipe 录下的屏幕和音频历史"
+    },
+    "plugin/skills/set-mode": {
+      "name": "set-mode",
+      "description": "Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to \"set mode\", \"change mode for this project\", \"use gstack mode\", \"Gary mode\", or \"switch this repo to code mode\". Other projects keep the global CLAUDE_MEM_MODE."
     },
     "plugin/skills/smart-explore": {
       "name": "smart-explore",

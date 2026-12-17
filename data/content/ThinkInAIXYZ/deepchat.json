@@ -28,6 +28,10 @@
       "name": "feishu-tools",
       "description": "Use the Feishu/Lark plugin MCP tools for Feishu documents, spreadsheets, knowledge content, and other matching workspace operations."
     },
+    "plugins/freefall/skills/computer-use": {
+      "name": "computer-use",
+      "description": "Inspect and operate a specific macOS application window through DeepChat's Freefall tools."
+    },
     "plugins/memcode/skills/memcode": {
       "name": "memcode",
       "description": "Use the enabled Memcode MCP connection to explicitly save approved facts and recall relevant memories across DeepChat conversations. Never save a transcript or retrieve memory automatically."

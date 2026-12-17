@@ -45,6 +45,14 @@
       "description": "Drive a single exploit attempt all the way to proof instead of giving up one step early — for the failure where you found the bug and wrote the right payload but never confirmed it landed. Three mechanics: (1) inspect and FOLLOW every redirect (a 3xx is a step in the flow, not the end — the…",
       "zh": "把一次漏洞利用推进到拿出证明，不在最后一步放弃"
     },
+    "skills/exploit-research": {
+      "name": "exploit-research",
+      "description": "Turn vulnerability-scanner and CVE output into a scoped, working proof — the bridge between 'the scanner reports CVE-XXXX' and 'the exploit actually landed.' Use when you have Nessus or OpenVAS results, a service-banner-to-CVE match, an Exploit-DB/searchsploit hit, a Metasploit module, or a public…"
+    },
+    "skills/grill-me": {
+      "name": "grill-me",
+      "description": "Engagement-intake interrogation — grill the operator one question at a time until the work is fully specified BEFORE any probe fires. Closes the gap where a vague scope or goal burns the engagement on out-of-scope assets and produces N/A submissions. Two intents: engagement-intake (bug-bounty or…"
+    },
     "skills/hunt-api-misconfig": {
       "name": "hunt-api-misconfig",
       "description": "Hunt API security misconfiguration — mass assignment, prototype pollution, HTTP verb tampering. Mass assignment: send {is_admin:true, role:admin, verified:true} on profile/account/reset endpoints — server blindly applies. JWT signature/crypto forging (alg:none, key confusion, kid/jku) is owned by…",
@@ -289,16 +297,6 @@
       "name": "hunt-spa-api",
       "description": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web plays in modern recon — SPAs ship their entire backend route map to the browser, and the API behind them is frequently…",
       "zh": "从单页应用的 JS 包里找出隐藏的后端 API 并测试"
-    },
-    "skills/hunt-springboot": {
-      "name": "hunt-springboot",
-      "description": "Hunt Spring Boot specific vulnerabilities — Actuator endpoints (heapdump, env, loggers, mappings, shutdown), Spring Expression Language (SpEL) injection → RCE, H2 console RCE, Jolokia JMX exposure, Spring4Shell (CVE-2022-22965), Spring Cloud Function SPEL (CVE-2022-22963), heap dump credential…",
-      "zh": "排查 Spring Boot 特有的漏洞"
-    },
-    "skills/hunt-sqli": {
-      "name": "hunt-sqli",
-      "description": "Hunting skill for sqli vulnerabilities. Built from 29 cited public bug bounty reports including modern NoSQL injection (Rocket.Chat CVE-2021-22911 MongoDB $regex, Mongoose ORM CVE-2024-53900 $where bypass), modern ORM raw-fragment SQLi (Django CVE-2024-42005, Sequelize GHSA-wrh9-cjv3-2hpw),…",
-      "zh": "排查 SQL 注入"
     }
   }
 }

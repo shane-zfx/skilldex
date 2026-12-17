@@ -32,10 +32,6 @@
       "name": "scenario-audio",
       "description": "Use when generating or handling audio on Scenario via MCP. Triggers include music tracks, full-length songs with vocals written from lyrics, background scores, soundtracks, game sound effects, SFX, foley, ambience, looping audio, voiceover, narration, speech, TTS, text-to-speech, dialogue, voice…"
     },
-    "skills/scenario-blender": {
-      "name": "scenario-blender",
-      "description": "Use when an agent works in an open Blender scene through the Scenario for Blender extension's local MCP server (scenario-blender on 127.0.0.1:9876): connecting Claude Code, Cursor, Claude Desktop or Codex to Blender, the headless scenario_blender command, quoting and generating Scenario images, PBR…"
-    },
     "skills/scenario-blender-2d-animation": {
       "name": "scenario-blender-2d-animation",
       "description": "Use when a 2D side-scroller shot, platformer cutscene, game trailer or parallax animation has to be built in Blender from Scenario-generated pictures (flat image cards, an orthographic camera, keyed jumps, rigid-body props), or when a finished shot needs a new theme or look without re-animating.…"
@@ -239,6 +235,10 @@
     "skills/scenario-seedance": {
       "name": "scenario-seedance",
       "description": "Use when generating or editing video with Seedance models on Scenario via MCP: text-to-video, image-to-video, first and last frame anchors, reference-to-video from identity, product, or world references, prompt-based editing, extending a clip, audio-conditioned motion or voice, shot sound without…"
+    },
+    "skills/scenario-seedance-drafts": {
+      "name": "scenario-seedance-drafts",
+      "description": "Use when exploring several Seedance video takes before paying for a final: cheap 480p previews, variations of one shot to compare, reviewing and ranking takes before a pick, or finalizing a chosen preview to 1080p without regenerating it, including within its 7-day window. Keywords: Seedance draft,…"
     }
   }
 }

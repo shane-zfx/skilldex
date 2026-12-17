@@ -40,11 +40,6 @@
       "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
       "zh": "设计、重做、评审、打磨前端界面并添加动效"
     },
-    ".grok/skills/impeccable": {
-      "name": "impeccable",
-      "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",
-      "zh": "设计、重做、评审、打磨前端界面并添加动效"
-    },
     ".hermes/skills/impeccable": {
       "name": "impeccable",
       "description": "Use when the user wants to design, redesign, shape, critique, audit, polish, simplify, harden, animate, or otherwise improve a frontend interface: websites, landing pages, dashboards, product UI, components, forms, settings, onboarding, empty states, and native iOS or Android screens. Handles UX…",

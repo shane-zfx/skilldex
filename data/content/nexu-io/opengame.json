@@ -12,17 +12,9 @@
       "name": "odui-apply",
       "description": "Apply an existing Open Design UI component in OpenMotion Studio. Use when wiring a shared control into a Studio feature, replacing a native button or range input, or reviewing whether a call site reuses the component library."
     },
-    ".agents/skills/odui-build": {
-      "name": "odui-build",
-      "description": "Create or evolve an Open Design UI component and its catalogue entry. Use when a designer or developer adds a control, changes its API, states, tokens, examples or adoption status."
-    },
     ".agents/skills/odui-check": {
       "name": "odui-check",
       "description": "Audit Open Design UI usage and component contributions before review. Use when checking design tokens, component boundaries, native controls, registry adoption, theme parity or a component PR."
-    },
-    ".agents/skills/odui-dev": {
-      "name": "odui-dev",
-      "description": "Run and use the local Open Design UI catalogue while designing or reviewing components. Use when a designer or developer needs live previews, tokens, states, examples, code, HMR or screenshots."
     },
     ".agents/skills/opengame-original-remake": {
       "name": "opengame-original-remake",
@@ -179,6 +171,14 @@
     "library/skills/openmotion-felt-stop-motion": {
       "name": "openmotion-felt-stop-motion",
       "description": "OpenMotion — Make warm handmade felt scenes with stitched edges, cosy props and stop-motion wobble. Use for gentle brand spots, seasonal greetings and small product stories."
+    },
+    "library/skills/openmotion-flat-beat": {
+      "name": "openmotion-flat-beat",
+      "description": "OpenMotion — Make a punchy product promo that hard-cuts full-screen solid colours on the music beat, one rounded word or simple shape per cut, ending on a big wordmark. Use for consumer apps, courses and launches with an upbeat track and a short, chantable message."
+    },
+    "library/skills/openmotion-flat-card-explainer": {
+      "name": "openmotion-flat-card-explainer",
+      "description": "OpenMotion — Make a SaaS explainer from flat UI cards: scattered windows show the problem, a cursor tidies them, a simple board shows the product working. Use for workflow, task and collaboration tools."
     },
     "skills-v2/brand": {
       "name": "brand",

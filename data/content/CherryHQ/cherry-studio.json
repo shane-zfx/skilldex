@@ -30,7 +30,7 @@
     },
     ".agents/skills/gh-attach": {
       "name": "gh-attach",
-      "description": "Attach local images or videos (screenshots, recordings) to GitHub issues, pull requests, and comments with `gh --attach`. Use before any `gh issue` or `gh pr` create, edit, or comment that carries a screenshot or recording."
+      "description": "Attach local images or videos (screenshots, recordings) to GitHub issues and issue comments with `gh --attach`. Use before any `gh issue` create, edit, or comment that carries a screenshot or recording."
     },
     ".agents/skills/gh-create-issue": {
       "name": "gh-create-issue",
@@ -66,7 +66,7 @@
     },
     ".agents/skills/verification": {
       "name": "verification",
-      "description": "Verify a Cherry Studio change from a reproducible scenario through evidence a reviewer can rerun. Use when reproducing a bug, validating an implementation or PR claim, checking an affected contract, capturing a screenshot or recording, diagnosing a performance symptom, or measuring a performance…"
+      "description": "Verify a Cherry Studio change from a reproducible scenario through evidence a reviewer can rerun. Use when reproducing a bug, validating an implementation or PR claim, checking an affected contract, capturing a screenshot or recording, diagnosing a performance symptom, measuring a performance…"
     },
     "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-assistant-guide": {
       "name": "cherry-assistant-guide",

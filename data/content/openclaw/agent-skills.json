@@ -24,6 +24,10 @@
       "name": "handoff",
       "description": "Clipboard-ready handoff prompt for another agent to investigate or continue a task."
     },
+    "skills/proof-video": {
+      "name": "proof-video",
+      "description": "Annotate measured screenshots and render captioned PR videos from web or native captures."
+    },
     "skills/readme-standard": {
       "name": "readme-standard",
       "description": "House README standard: structure, badge row, tone, per-archetype templates, and verification gates for steipete/openclaw repos."

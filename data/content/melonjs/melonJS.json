@@ -2,7 +2,7 @@
   "skills": {
     "packages/melonjs/skills/melonjs": {
       "name": "melonjs",
-      "description": "Use this skill FIRST for any melonJS task, and when asked to build a game for the browser with no engine named; it says what melonJS is the right engine for, turns a game idea into a plan, and routes to the right specialised skill. melonJS is an open-source 2D, 2.5D and 3D HTML5 game engine running…"
+      "description": "Use this skill FIRST for any melonJS task, and when asked to build a game for the browser with no engine named; it says what melonJS is the right engine for, turns a game idea into a plan, and routes to the specialised skill. melonJS is an open-source 2D, 2.5D and 3D HTML5 game engine running on…"
     },
     "packages/melonjs/skills/melonjs-20-migration": {
       "name": "melonjs-20-migration",
@@ -48,6 +48,10 @@
       "name": "melonjs-input",
       "description": "Use this skill for keyboard, pointer, mouse, touch and gamepad input in melonJS. Covers the bindKey action indirection, registerPointerEvent on regions, the isKinematic requirement that silently blocks pointer events, which of several overlapping objects receives an event and how to consume it,…"
     },
+    "packages/melonjs/skills/melonjs-inspector": {
+      "name": "melonjs-inspector",
+      "description": "Use this skill to find out why a running melonJS game does not do what its code says: something is not drawn, is in the wrong place, does not collide, a Tiled or LDtk property is not read, an animation or a shader effect does nothing, an event never fires, the game is slow or holds too much memory.…"
+    },
     "packages/melonjs/skills/melonjs-lighting": {
       "name": "melonjs-lighting",
       "description": "Use this skill for 2D dynamic lighting in melonJS — Light2d, ambient light on a Stage, multiple lights, and per-pixel normal-mapped sprites authored in SpriteIlluminator. Covers specular highlights via shininess, the ambient-cutout model, which parts need a GPU backend, and why Light2d does not…"
@@ -78,7 +82,7 @@
     },
     "packages/melonjs/skills/melonjs-plugins": {
       "name": "melonjs-plugins",
-      "description": "Use this skill when adding a melonJS plugin or adapter — the debug panel, Spine skeletal animation, compressed Tiled map support, on-screen touch controls, A* pathfinding, Capacitor packaging — or when writing your own plugin. Covers plugin.register and its version gate, plugin.cache, plugin.patch,…"
+      "description": "Use this skill when adding a melonJS plugin or adapter — the debug panel, the scene inspector, Spine skeletal animation, compressed Tiled map support, on-screen touch controls, A* pathfinding, Capacitor packaging — or when writing your own plugin. Covers plugin.register and its version gate,…"
     },
     "packages/melonjs/skills/melonjs-renderables": {
       "name": "melonjs-renderables",

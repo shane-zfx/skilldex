@@ -1,5 +1,21 @@
 {
   "skills": {
+    ".agents/skills/oc-bugfix": {
+      "name": "oc-bugfix",
+      "description": "处理并回写 OpenCreator 飞书 Bug 文档中的问题，依次完成事实排查、详细方案确认、修复、功能测试和原因/方案回写。仅在用户明确要求处理该 Bug 文档或明确调用本 skill 时使用；普通开发修复不自动启用。"
+    },
+    ".agents/skills/oc-deploy": {
+      "name": "oc-deploy",
+      "description": "从 master 为 OpenCreator 发布用户指定的新 tag，或修正已有 GitHub Release 的英文更新说明。用于“从 master 打新 tag”“发布指定版本”“修正 Release 更新说明”或明确调用 oc-deploy；不自动选择版本，也不为普通打包、验证或诊断请求创建 tag。"
+    },
+    ".agents/skills/oc-pr": {
+      "name": "oc-pr",
+      "description": "评估和处理 OpenCreator GitHub PR，先审查实际功能与风险，英文 review/comment 须先展示草稿并经用户确认后提交，再将满足门禁的 PR 合并到 master。用于查看、评审或处理 https://github.com/krillinai/OpenCreator/pulls；不用于创建 tag 或发布。"
+    },
+    ".agents/skills/oc-verify": {
+      "name": "oc-verify",
+      "description": "验证 OpenCreator 分支或待合并提交的增量功能、共享集成和发布前源码门禁。用于“验证分支”“检查合并后功能”“确认发布前源码”等请求；普通局部开发修改和实际 Desktop 打包发布不使用。"
+    },
     "apps/daemon/runtime/opencreator-runtime": {
       "name": "opencreator-runtime",
       "description": "OpenCreator 内部 Creator Agent 的稳定运行规则，仅由应用自动安装和激活。"

@@ -74,7 +74,7 @@
     },
     "skills/depth/autobahn": {
       "name": "autobahn",
-      "description": "Carve guardrail-adjacent items out of scope with safe alternatives before risk-adjacent work starts, then run the safe remainder at full strength in a fresh subagent that only ever sees the carved prompt, never the risky input. Use when a task includes stealth, scraping, privacy, IP, policy,…"
+      "description": "Use when work is about to be dropped, softened or hedged over a legal, IP, likeness, licensing or policy fear: judge each item on a closed verdict table (a bright line is carved visibly, a gray-zone item proceeds by default with a license path, common practice runs at full strength), run the work…"
     },
     "skills/depth/crossthink": {
       "name": "crossthink",

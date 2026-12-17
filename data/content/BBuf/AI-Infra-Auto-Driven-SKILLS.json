@@ -50,7 +50,11 @@
     },
     "skills/wechat-scroll-ocr": {
       "name": "wechat-scroll-ocr",
-      "description": "Export one named macOS WeChat group or reuse its local archive to write or revise a searchable, illustrated Chinese technical PDF (技术读本), monthly report (月报), or annual report (年报) with worked examples, source-code guides and resource links."
+      "description": "Export one named macOS WeChat group or reuse its local archives to write, revise or incrementally update (续导、增订) a searchable, illustrated Chinese technical PDF (技术读本), monthly report (月报), or annual report (年报) with worked examples, source-code guides and resource links."
+    },
+    "skills/x-infra-digest": {
+      "name": "x-infra-digest",
+      "description": "每两天把 X 上 infra / agent / 大模型方向的新帖子汇总成一张高清长图，推到两个 Lark 群（中文一版、英文一版）。用户说「跑一下 X 汇总」「X digest」「两天一次那个推送」，或定时任务触发时用。"
     }
   }
 }

@@ -200,6 +200,10 @@
       "name": "assuredworkloads-frameworks-navigator",
       "description": "Acts as a Data Boundary Compliance Analyst that maps user compliance queries against Data Boundary Frameworks and cloud controls, validates matched resources, and recommends appropriate Frameworks or cloud controls. Use when mapping direct natural language workload requirements to Assured Workloads…"
     },
+    "skills/cloud/assuredworkloads-violation-remediation": {
+      "name": "assuredworkloads-violation-remediation",
+      "description": "Diagnoses and remediates a single Assured Workloads compliance violation, including organization policy violations and resource violations raised by Assured Workloads monitoring or Data Boundary monitoring. Use when a user has a violation ID (such as v-123), a Compliance monitoring link from the…"
+    },
     "skills/cloud/bigquery-ai-ml": {
       "name": "bigquery-ai-ml",
       "description": "Leverages BigQuery's built-in machine learning and GenAI capabilities for advanced data analytics. Use when you need to write SQL queries that perform time-series forecasting, predict values, detect outliers or anomalies, find key drivers, perform semantic search or vector search, classify text,…"
@@ -235,10 +239,6 @@
     "skills/cloud/bigquery-observability": {
       "name": "bigquery-observability",
       "description": "Provides data-retrieval best practices, tool selection guidance, and performant SQL query syntax for BigQuery telemetry across INFORMATION_SCHEMA, Cloud Monitoring, and the REST API. Use when the telemetry to fetch is already known, selecting telemetry tools, writing performant INFORMATION_SCHEMA…"
-    },
-    "skills/cloud/bigquery-optimization": {
-      "name": "bigquery-optimization",
-      "description": "Provides workflows to optimize BigQuery environments (capacity planning, editions), storage assets (partitioning, clustering, storage lifecycles, billing models), and SQL queries. Use when optimizing cost, modeling Edition migrations, rightsizing reservations, evaluating logical vs. physical…"
     }
   }
 }

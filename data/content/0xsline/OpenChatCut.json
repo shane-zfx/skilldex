@@ -24,6 +24,10 @@
       "name": "create-motion-graphics",
       "description": "Use whenever the agent needs to add, create, hand-author, patch, or place Motion Graphic JSX assets in a OpenChatCut project. This is the direct-authoring path: use create_motion_graphic_from_code / edit_asset / edit_item, not motion-graphic-gen or submit_motion_graphic. Covers project/timeline…"
     },
+    "src/agent/skills/cut-review": {
+      "name": "cut-review",
+      "description": "AI 审片工作流：用成片抽帧、可选的音频试听与导出 QA，对当前时间线做有证据的审片，并把可执行修改落成编辑操作。Use when the user asks to 审片 / review the cut / check the edit / 成片质检 / QA the video / 交付前检查, or wants a second pass over a finished or nearly finished timeline with captions, motion graphics, transitions, colour or audio. Uses…"
+    },
     "src/agent/skills/ecommerce-product-montage": {
       "name": "ecommerce-product-montage",
       "description": "Assemble product footage, UGC, and b-roll into a conversion-oriented montage with a hook → pain → demo → proof → CTA rhythm. Use for 带货混剪, 产品混剪, 商品短视频, 种草视频, ecommerce montage, product reel, UGC cutdown, or when the user wants selling footage cut into a short that converts."

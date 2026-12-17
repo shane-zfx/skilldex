@@ -192,6 +192,10 @@
       "name": "aegisops-ai",
       "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model."
     },
+    "skills/affectui": {
+      "name": "affectui",
+      "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states."
+    },
     "skills/after-effects": {
       "name": "after-effects",
       "description": "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”."
@@ -216,6 +220,10 @@
       "name": "agent-framework-azure-ai-py",
       "description": "Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK."
     },
+    "skills/agent-handoff-report": {
+      "name": "agent-handoff-report",
+      "description": "Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them, and flags embedded instructions."
+    },
     "skills/agent-harness-fault-injection": {
       "name": "agent-harness-fault-injection",
       "description": "Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures."
@@ -231,14 +239,6 @@
     "skills/agent-memory": {
       "name": "agent-memory",
       "description": "A hybrid memory system that provides persistent, searchable knowledge management for AI agents."
-    },
-    "skills/agent-memory-discipline": {
-      "name": "agent-memory-discipline",
-      "description": "Rules for when an agent should recall from long-term memory before acting and when it should save decisions, corrections and failures afterwards. Works with any memory backend."
-    },
-    "skills/agent-memory-mcp": {
-      "name": "agent-memory-mcp",
-      "description": "Guide to the external agentMemory MCP server and its dashboard for persistent, searchable agent knowledge. Requires a separate setup."
     }
   }
 }

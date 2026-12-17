@@ -6,7 +6,7 @@
     },
     "plugins/expo-experiments/skills/expo-migrate-module": {
       "name": "expo-migrate-module",
-      "description": "Migrate an existing Apple/Swift Expo native module from the Expo Modules API 1.0 definition DSL to the 2.0 macro API (sometimes called v2) while preserving its JavaScript and TypeScript contract. Use when converting or incrementally adopting @ExpoModule, @JS, @Event, @SharedObject, or @Record in an…"
+      "description": "Migrate an existing Expo native module from the Expo Modules API 1.0 definition DSL to 2.0 (v2) with Apple/Swift macros or Android/Kotlin annotations. Use when migrating ModuleDefinition or definition() to @ExpoModule, @JS, @Event, @Record, @SharedObject, @ExpoSharedObject, or @ExpoView while…"
     },
     "plugins/expo/skills/eas-app-stores": {
       "name": "eas-app-stores",

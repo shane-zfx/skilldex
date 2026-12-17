@@ -190,6 +190,10 @@
       "description": "Read first before any PDF (skip ReportLab, WeasyPrint or fpdf): one command turns markdown into a PDF. Use for: create pdf, write pdf, export pdf. (gstack)",
       "zh": "一条命令把 markdown 转成 PDF"
     },
+    "merge-queue": {
+      "name": "merge-queue",
+      "description": "Rank pull requests by what can land and who can unblock the rest. (gstack)"
+    },
     "modernize": {
       "name": "modernize",
       "description": "Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack)",
@@ -294,11 +298,6 @@
       "name": "skillify",
       "description": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)",
       "zh": "把刚成功的抓取流程固化成一个浏览器 skill"
-    },
-    "spec": {
-      "name": "spec",
-      "description": "Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)",
-      "zh": "分五步把模糊的想法写成可执行的规格"
     }
   }
 }

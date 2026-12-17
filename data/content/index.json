@@ -8,7 +8,7 @@
     "has": ""
   },
   "0xsline/OpenChatCut": {
-    "pushedAt": "2026-12-13T13:41:18Z",
+    "pushedAt": "2026-12-16T12:25:35Z",
     "has": "skills"
   },
   "863401402/she-love-me": {
@@ -16,7 +16,7 @@
     "has": "skills"
   },
   "917Dhj/DeepPaperNote": {
-    "pushedAt": "2026-12-13T16:08:06Z",
+    "pushedAt": "2026-12-16T13:32:38Z",
     "has": "skills"
   },
   "a5c-ai/babysitter": {
@@ -24,7 +24,7 @@
     "has": "skills"
   },
   "aaron-he-zhu/aaron-marketing-skills": {
-    "pushedAt": "2026-12-13T20:47:23Z",
+    "pushedAt": "2026-12-16T20:42:11Z",
     "has": "skills"
   },
   "Aaronontheweb/dotnet-skills": {
@@ -32,7 +32,7 @@
     "has": "skills"
   },
   "activeloopai/hivemind": {
-    "pushedAt": "2026-11-11T13:39:16Z",
+    "pushedAt": "2026-12-16T07:42:05Z",
     "has": "skills"
   },
   "addyosmani/agent-skills": {
@@ -64,11 +64,11 @@
     "has": "skills"
   },
   "agentscope-ai/OpenJudge": {
-    "pushedAt": "2026-12-09T09:23:24Z",
+    "pushedAt": "2026-12-16T11:51:51Z",
     "has": "skills"
   },
   "AgentWorkforce/relay": {
-    "pushedAt": "2026-12-14T08:02:27Z",
+    "pushedAt": "2026-12-16T20:15:50Z",
     "has": "skills"
   },
   "AgriciDaniel/claude-ads": {
@@ -76,7 +76,7 @@
     "has": "skills"
   },
   "AgriciDaniel/claude-blog": {
-    "pushedAt": "2026-12-13T10:26:17Z",
+    "pushedAt": "2026-12-15T13:38:27Z",
     "has": "skills"
   },
   "AgriciDaniel/claude-obsidian": {
@@ -100,11 +100,11 @@
     "has": "skills"
   },
   "aipoch/open-science": {
-    "pushedAt": "2026-12-14T08:50:20Z",
+    "pushedAt": "2026-12-16T23:40:47Z",
     "has": "skills"
   },
   "ajnart/self-host": {
-    "pushedAt": "2026-12-07T19:09:10Z",
+    "pushedAt": "2026-12-15T01:29:44Z",
     "has": "skills"
   },
   "aklofas/kicad-happy": {
@@ -112,7 +112,7 @@
     "has": "skills"
   },
   "alchaincyf/huashu-skills": {
-    "pushedAt": "2026-12-08T03:57:24Z",
+    "pushedAt": "2026-12-14T15:15:05Z",
     "has": "skills"
   },
   "alchaincyf/nuwa-skill": {
@@ -128,11 +128,11 @@
     "has": "skills"
   },
   "alibaba/open-code-review": {
-    "pushedAt": "2026-12-14T08:51:56Z",
+    "pushedAt": "2026-12-16T15:56:14Z",
     "has": "skills"
   },
   "alibaba/skill-up": {
-    "pushedAt": "2026-12-14T08:59:27Z",
+    "pushedAt": "2026-12-16T10:41:53Z",
     "has": "skills"
   },
   "alirezarezvani/claude-skills": {
@@ -152,15 +152,15 @@
     "has": "skills"
   },
   "amontlabs/lcu": {
-    "pushedAt": "2026-12-09T09:48:30Z",
+    "pushedAt": "2026-12-14T15:41:45Z",
     "has": ""
   },
   "amplifthq/openmeld": {
-    "pushedAt": "2026-12-13T02:44:54Z",
+    "pushedAt": "2026-12-16T21:07:47Z",
     "has": "skills"
   },
   "anbeime/skill": {
-    "pushedAt": "2026-12-14T02:15:11Z",
+    "pushedAt": "2026-12-16T02:10:59Z",
     "has": "skills"
   },
   "andyhuo520/digital-human-koubo": {
@@ -172,7 +172,7 @@
     "has": "skills"
   },
   "antfu/skills": {
-    "pushedAt": "2026-12-13T08:33:00Z",
+    "pushedAt": "2026-12-15T03:40:57Z",
     "has": "skills"
   },
   "anthropics/launch-your-agent": {
@@ -208,11 +208,15 @@
     "has": "skills"
   },
   "artokun/comfyui-mcp": {
-    "pushedAt": "2026-12-12T20:27:38Z",
+    "pushedAt": "2026-12-16T06:21:49Z",
+    "has": "skills"
+  },
+  "AThevon/genjutsu": {
+    "pushedAt": "2026-12-16T09:11:25Z",
     "has": "skills"
   },
   "AvdLee/SwiftUI-Agent-Skill": {
-    "pushedAt": "2026-11-06T08:39:49Z",
+    "pushedAt": "2026-12-14T12:27:30Z",
     "has": "skills"
   },
   "AvdLee/Xcode-Build-Optimization-Agent-Skill": {
@@ -220,7 +224,7 @@
     "has": "skills"
   },
   "axoviq-ai/synthadoc": {
-    "pushedAt": "2026-12-13T23:20:11Z",
+    "pushedAt": "2026-12-17T00:15:01Z",
     "has": "skills"
   },
   "ayghri/i-have-adhd": {
@@ -228,7 +232,7 @@
     "has": "skills"
   },
   "backnotprop/pstack": {
-    "pushedAt": "2026-12-14T05:51:14Z",
+    "pushedAt": "2026-12-16T05:40:16Z",
     "has": "skills"
   },
   "BagelHole/DevOps-Security-Agent-Skills": {
@@ -236,7 +240,7 @@
     "has": "skills"
   },
   "BBuf/AI-Infra-Auto-Driven-SKILLS": {
-    "pushedAt": "2026-12-12T12:20:36Z",
+    "pushedAt": "2026-12-16T14:21:46Z",
     "has": "skills"
   },
   "beita6969/ScienceClaw": {
@@ -252,7 +256,7 @@
     "has": "skills"
   },
   "bitjaru/styleseed": {
-    "pushedAt": "2026-12-12T12:38:26Z",
+    "pushedAt": "2026-12-14T09:12:48Z",
     "has": "skills"
   },
   "borghei/Claude-Skills": {
@@ -284,7 +288,7 @@
     "has": "skills"
   },
   "caliber-labs/ai-setup": {
-    "pushedAt": "2026-12-13T08:35:21Z",
+    "pushedAt": "2026-12-16T15:09:53Z",
     "has": "skills"
   },
   "callstackincubator/agent-skills": {
@@ -292,7 +296,7 @@
     "has": "skills"
   },
   "career-ops-hq/career-ops": {
-    "pushedAt": "2026-12-14T08:59:31Z",
+    "pushedAt": "2026-12-16T22:17:48Z",
     "has": "skills"
   },
   "cbrock84/headcount": {
@@ -300,7 +304,7 @@
     "has": "skills"
   },
   "CharlesWiltgen/Axiom": {
-    "pushedAt": "2026-12-11T02:46:21Z",
+    "pushedAt": "2026-12-16T03:01:46Z",
     "has": "skills"
   },
   "charlie947/motion-graphics-skills": {
@@ -312,11 +316,11 @@
     "has": "skills"
   },
   "ChatCut-Inc/agent-plugin": {
-    "pushedAt": "2026-12-11T08:59:30Z",
+    "pushedAt": "2026-12-15T10:34:00Z",
     "has": "skills"
   },
   "CherryHQ/cherry-studio": {
-    "pushedAt": "2026-12-14T08:52:30Z",
+    "pushedAt": "2026-12-17T01:20:00Z",
     "has": "skills"
   },
   "chubbyguan/chubbyskills": {
@@ -332,11 +336,11 @@
     "has": "skills"
   },
   "citrolabs/ego-lite": {
-    "pushedAt": "2026-12-14T04:32:04Z",
+    "pushedAt": "2026-12-16T13:25:59Z",
     "has": "skills"
   },
   "ClawBio/ClawBio": {
-    "pushedAt": "2026-12-14T08:45:39Z",
+    "pushedAt": "2026-12-14T19:37:25Z",
     "has": "skills"
   },
   "CloudAI-X/claude-workflow-v2": {
@@ -344,11 +348,11 @@
     "has": "skills"
   },
   "cloudflare/security-audit-skill": {
-    "pushedAt": "2026-12-09T20:51:48Z",
+    "pushedAt": "2026-12-16T14:10:45Z",
     "has": "skills"
   },
   "code-yeongyu/oh-my-openagent": {
-    "pushedAt": "2026-12-14T08:46:53Z",
+    "pushedAt": "2026-12-17T01:08:53Z",
     "has": "skills"
   },
   "codeaholicguy/ai-devkit": {
@@ -356,7 +360,7 @@
     "has": "skills"
   },
   "codemod/codemod": {
-    "pushedAt": "2026-12-14T04:50:27Z",
+    "pushedAt": "2026-12-15T01:01:06Z",
     "has": "skills"
   },
   "coji/natural-japanese": {
@@ -368,7 +372,7 @@
     "has": "skills"
   },
   "coreyhaines31/marketingskills": {
-    "pushedAt": "2026-12-11T18:26:58Z",
+    "pushedAt": "2026-12-16T00:16:16Z",
     "has": "skills"
   },
   "CreminiAI/skillpack": {
@@ -396,7 +400,7 @@
     "has": "skills"
   },
   "datamodel-code-generator/datamodel-code-generator": {
-    "pushedAt": "2026-12-14T08:49:05Z",
+    "pushedAt": "2026-12-17T01:10:58Z",
     "has": "skills"
   },
   "datawhalechina/agent-skills-with-anthropic": {
@@ -412,23 +416,23 @@
     "has": "skills"
   },
   "davepoon/buildwithclaude": {
-    "pushedAt": "2026-12-13T23:45:55Z",
+    "pushedAt": "2026-12-16T11:31:42Z",
     "has": "skills"
   },
   "davidondrej/skills": {
-    "pushedAt": "2026-12-12T14:34:26Z",
+    "pushedAt": "2026-12-16T21:10:17Z",
     "has": "skills"
   },
   "davila7/claude-code-templates": {
-    "pushedAt": "2026-12-14T04:24:09Z",
+    "pushedAt": "2026-12-16T18:05:53Z",
     "has": "skills"
   },
   "daymade/claude-code-skills": {
-    "pushedAt": "2026-12-14T01:27:25Z",
+    "pushedAt": "2026-12-16T17:46:45Z",
     "has": "skills"
   },
   "DeadInternetStudios/100x-engineer-skill": {
-    "pushedAt": "2026-12-13T21:16:32Z",
+    "pushedAt": "2026-12-16T13:10:51Z",
     "has": "skills"
   },
   "deanpeters/Product-Manager-Skills": {
@@ -444,11 +448,11 @@
     "has": "skills"
   },
   "DietrichGebert/ponytail": {
-    "pushedAt": "2026-12-14T08:54:25Z",
+    "pushedAt": "2026-12-14T17:44:57Z",
     "has": "skills"
   },
   "digitalsamba/agent-video-toolkit": {
-    "pushedAt": "2026-12-12T06:50:34Z",
+    "pushedAt": "2026-12-17T00:29:16Z",
     "has": "skills"
   },
   "doccker/cc-use-exp": {
@@ -456,15 +460,15 @@
     "has": "skills"
   },
   "dotnet/skills": {
-    "pushedAt": "2026-12-14T08:16:17Z",
+    "pushedAt": "2026-12-16T21:47:45Z",
     "has": "skills"
   },
   "dpearson2699/swift-ios-skills": {
-    "pushedAt": "2026-07-31T20:22:45Z",
+    "pushedAt": "2026-12-14T20:55:00Z",
     "has": "skills"
   },
   "Dpro-at/Tel-Agent": {
-    "pushedAt": "2026-12-09T23:07:35Z",
+    "pushedAt": "2026-12-16T23:06:42Z",
     "has": "skills"
   },
   "dreammis/social-auto-upload": {
@@ -472,7 +476,7 @@
     "has": "skills"
   },
   "dstackai/dstack": {
-    "pushedAt": "2026-12-13T16:47:10Z",
+    "pushedAt": "2026-12-16T22:00:55Z",
     "has": "skills"
   },
   "dtsola/xiaoyaosearch": {
@@ -480,7 +484,7 @@
     "has": "skills"
   },
   "duyunzhoudyz/dyz-gongwen-skills": {
-    "pushedAt": "2026-12-03T12:01:01Z",
+    "pushedAt": "2026-12-14T12:12:27Z",
     "has": "skills"
   },
   "dzhng/skills": {
@@ -488,23 +492,19 @@
     "has": "skills"
   },
   "eclipse-theia/theia": {
-    "pushedAt": "2026-12-14T00:38:14Z",
-    "has": "skills"
-  },
-  "Egonex-AI/Understand-Anything": {
-    "pushedAt": "2026-12-13T19:53:50Z",
+    "pushedAt": "2026-12-17T00:26:35Z",
     "has": "skills"
   },
   "eigent-ai/eigent": {
-    "pushedAt": "2026-12-10T10:14:35Z",
+    "pushedAt": "2026-12-16T11:00:06Z",
     "has": "skills"
   },
   "EL4CTEO/blender-skills": {
-    "pushedAt": "2026-12-11T23:59:56Z",
+    "pushedAt": "2026-12-16T15:04:16Z",
     "has": "skills"
   },
   "elementalsouls/Claude-BugHunter": {
-    "pushedAt": "2026-12-14T04:36:07Z",
+    "pushedAt": "2026-12-16T04:28:22Z",
     "has": "skills"
   },
   "elementalsouls/Claude-OSINT": {
@@ -512,7 +512,7 @@
     "has": "skills"
   },
   "emilkowalski/skills": {
-    "pushedAt": "2026-12-13T12:40:03Z",
+    "pushedAt": "2026-12-16T18:13:35Z",
     "has": "skills"
   },
   "emotixco/claude-skills-founder": {
@@ -520,11 +520,11 @@
     "has": "skills"
   },
   "epoko77-ai/im-not-ai": {
-    "pushedAt": "2026-12-09T13:50:11Z",
+    "pushedAt": "2026-12-15T13:57:43Z",
     "has": "skills"
   },
   "erkamyaman/rust-anything": {
-    "pushedAt": "2026-12-13T20:08:20Z",
+    "pushedAt": "2026-12-16T21:24:58Z",
     "has": "skills"
   },
   "eternityspring/reelbench-skills": {
@@ -532,11 +532,11 @@
     "has": "skills"
   },
   "eternityspring/shuohao-skills": {
-    "pushedAt": "2026-12-09T09:57:24Z",
+    "pushedAt": "2026-12-16T03:22:13Z",
     "has": "skills"
   },
   "evalstate/fast-agent": {
-    "pushedAt": "2026-12-13T20:52:20Z",
+    "pushedAt": "2026-12-16T21:55:26Z",
     "has": "skills"
   },
   "evo-hq/evo": {
@@ -544,7 +544,7 @@
     "has": "skills"
   },
   "expo/skills": {
-    "pushedAt": "2026-12-12T00:29:13Z",
+    "pushedAt": "2026-12-16T20:26:52Z",
     "has": "skills"
   },
   "FANzR-arch/Numerologist_skills": {
@@ -552,11 +552,11 @@
     "has": "skills"
   },
   "fcakyon/claude-codex-settings": {
-    "pushedAt": "2026-12-14T08:56:08Z",
+    "pushedAt": "2026-12-16T15:36:15Z",
     "has": "skills"
   },
   "feimacode/open-design-agent-kit": {
-    "pushedAt": "2026-12-14T04:27:05Z",
+    "pushedAt": "2026-12-16T23:15:34Z",
     "has": "skills"
   },
   "feiskyer/claude-code-settings": {
@@ -568,11 +568,11 @@
     "has": "skills"
   },
   "first-fluke/oh-my-agent": {
-    "pushedAt": "2026-12-13T10:55:40Z",
+    "pushedAt": "2026-12-16T13:56:47Z",
     "has": "skills"
   },
   "forcedotcom/sf-skills": {
-    "pushedAt": "2026-12-11T09:25:39Z",
+    "pushedAt": "2026-12-15T01:59:40Z",
     "has": "skills"
   },
   "Forward-Future/loopy": {
@@ -600,7 +600,7 @@
     "has": "skills"
   },
   "garrytan/gstack": {
-    "pushedAt": "2026-12-14T08:52:38Z",
+    "pushedAt": "2026-12-17T01:25:18Z",
     "has": "skills"
   },
   "geekjourneyx/md2wechat-skill": {
@@ -608,23 +608,23 @@
     "has": "skills"
   },
   "genspark-ai/genoffice": {
-    "pushedAt": "2026-12-14T04:02:58Z",
+    "pushedAt": "2026-12-16T09:39:15Z",
     "has": "skills"
   },
   "Gentleman-Programming/gentle-ai": {
-    "pushedAt": "2026-12-13T12:23:27Z",
+    "pushedAt": "2026-12-16T20:43:34Z",
     "has": "skills"
   },
   "Gentleman-Programming/gentle-shell": {
-    "pushedAt": "2026-12-13T23:35:12Z",
+    "pushedAt": "2026-12-16T23:41:46Z",
     "has": "skills"
   },
   "getsentry/skills": {
-    "pushedAt": "2026-12-11T16:19:56Z",
+    "pushedAt": "2026-12-14T15:50:57Z",
     "has": "skills"
   },
   "gitkb/meta": {
-    "pushedAt": "2026-12-13T08:04:03Z",
+    "pushedAt": "2026-12-16T19:12:01Z",
     "has": "skills"
   },
   "glitternetwork/pinme": {
@@ -636,19 +636,19 @@
     "has": "skills"
   },
   "google-labs-code/stitch-skills": {
-    "pushedAt": "2026-12-12T00:25:22Z",
+    "pushedAt": "2026-12-16T22:04:54Z",
     "has": "skills"
   },
   "google/elephant-goldfish-model": {
-    "pushedAt": "2026-12-14T01:16:39Z",
+    "pushedAt": "2026-12-16T14:10:54Z",
     "has": "skills"
   },
   "google/skills": {
-    "pushedAt": "2026-12-14T07:47:52Z",
+    "pushedAt": "2026-12-16T23:57:45Z",
     "has": "skills"
   },
   "googleworkspace/cli": {
-    "pushedAt": "2026-12-11T01:12:50Z",
+    "pushedAt": "2026-12-15T16:08:39Z",
     "has": "skills"
   },
   "gooseworks-ai/goose-skills": {
@@ -660,7 +660,7 @@
     "has": "skills"
   },
   "guillaumemeyer/watermarks-remover": {
-    "pushedAt": "2026-12-11T15:10:17Z",
+    "pushedAt": "2026-12-14T20:24:35Z",
     "has": "skills"
   },
   "heshengtao/super-agent-party": {
@@ -668,7 +668,7 @@
     "has": "skills"
   },
   "heygen-com/hyperframes": {
-    "pushedAt": "2026-12-14T08:57:06Z",
+    "pushedAt": "2026-12-17T01:15:50Z",
     "has": "skills"
   },
   "himself65/finance-skills": {
@@ -688,11 +688,11 @@
     "has": "skills"
   },
   "https-deeplearning-ai/sc-agent-skills-files": {
-    "pushedAt": "2026-06-08T21:33:23Z",
+    "pushedAt": "2026-12-14T20:44:31Z",
     "has": "skills"
   },
   "HUANGCHIHHUNGLeo/claude-real-video": {
-    "pushedAt": "2026-12-13T04:52:42Z",
+    "pushedAt": "2026-12-15T17:58:50Z",
     "has": "skills"
   },
   "huangjia2019/claude-code-engineering": {
@@ -708,11 +708,11 @@
     "has": "skills"
   },
   "huytieu/COG-second-brain": {
-    "pushedAt": "2026-12-14T07:18:21Z",
+    "pushedAt": "2026-12-16T09:04:33Z",
     "has": "skills"
   },
   "hyhmrright/brooks-lint": {
-    "pushedAt": "2026-12-13T16:39:47Z",
+    "pushedAt": "2026-12-17T01:05:32Z",
     "has": "skills"
   },
   "iamzifei/show-me-the-money": {
@@ -724,23 +724,23 @@
     "has": "skills"
   },
   "iflytek/skillhub": {
-    "pushedAt": "2026-12-14T07:25:16Z",
+    "pushedAt": "2026-12-17T01:10:23Z",
     "has": "skills"
   },
   "Illyism/seo-skills": {
-    "pushedAt": "2026-12-14T02:00:59Z",
+    "pushedAt": "2026-12-15T13:01:46Z",
     "has": "skills"
   },
   "indranilbanerjee/digital-marketing-pro": {
     "pushedAt": "2026-12-02T20:12:54Z",
     "has": "skills"
   },
-  "inkeep/open-knowledge": {
-    "pushedAt": "2026-12-14T08:04:53Z",
+  "inkeep/openknowledge": {
+    "pushedAt": "2026-12-17T01:03:40Z",
     "has": "skills"
   },
   "Innei/artideck": {
-    "pushedAt": "2026-12-14T07:12:25Z",
+    "pushedAt": "2026-12-16T14:05:14Z",
     "has": "skills"
   },
   "internet-court/internet-court-skill": {
@@ -748,7 +748,7 @@
     "has": "skills"
   },
   "itsmostafa/aws-agent-skills": {
-    "pushedAt": "2026-12-07T22:22:21Z",
+    "pushedAt": "2026-12-15T05:57:58Z",
     "has": "skills"
   },
   "Jakeschincariol/day-trader-skill": {
@@ -800,19 +800,19 @@
     "has": "skills"
   },
   "Jeffallan/claude-skills": {
-    "pushedAt": "2026-12-11T21:31:49Z",
+    "pushedAt": "2026-12-16T08:34:01Z",
     "has": "skills"
   },
   "jeremylongshore/tons-of-skills-marketplace": {
-    "pushedAt": "2026-12-14T06:14:41Z",
+    "pushedAt": "2026-12-17T01:17:51Z",
     "has": "skills"
   },
   "Jesseovo/last30days-skill-cn": {
-    "pushedAt": "2026-12-01T10:45:24Z",
+    "pushedAt": "2026-12-15T10:13:50Z",
     "has": "skills"
   },
   "JetBrains/thinkrail": {
-    "pushedAt": "2026-12-14T07:00:29Z",
+    "pushedAt": "2026-12-16T22:28:19Z",
     "has": "skills"
   },
   "jezweb/claude-skills": {
@@ -824,7 +824,7 @@
     "has": "skills"
   },
   "JimLiu/baocut": {
-    "pushedAt": "2026-12-14T06:30:53Z",
+    "pushedAt": "2026-12-15T17:26:00Z",
     "has": "skills"
   },
   "JimLiu/baoyu-skills": {
@@ -844,7 +844,7 @@
     "has": "skills"
   },
   "K-Dense-AI/scientific-agent-skills": {
-    "pushedAt": "2026-12-07T09:22:48Z",
+    "pushedAt": "2026-12-14T09:21:10Z",
     "has": "skills"
   },
   "Kaelio/ktx": {
@@ -872,7 +872,11 @@
     "has": "skills"
   },
   "Klotzkette/claude-fuer-deutsches-recht": {
-    "pushedAt": "2026-12-14T00:48:06Z",
+    "pushedAt": "2026-12-17T00:40:57Z",
+    "has": "skills"
+  },
+  "KnowifyLab/Understand-Anything": {
+    "pushedAt": "2026-12-16T16:19:16Z",
     "has": "skills"
   },
   "kostja94/marketing-skills": {
@@ -884,11 +888,11 @@
     "has": "skills"
   },
   "krillinai/OpenCreator": {
-    "pushedAt": "2026-12-11T03:21:55Z",
+    "pushedAt": "2026-12-15T11:40:29Z",
     "has": "skills"
   },
   "kubai087/kubai-icons": {
-    "pushedAt": "2026-12-13T13:40:59Z",
+    "pushedAt": "2026-12-16T18:30:24Z",
     "has": "skills"
   },
   "kubesphere/kubesphere": {
@@ -904,7 +908,7 @@
     "has": "skills"
   },
   "latent-spaces/brag": {
-    "pushedAt": "2026-11-15T17:07:46Z",
+    "pushedAt": "2026-12-16T13:03:15Z",
     "has": "skills"
   },
   "lemomo-ai/lemo-opuscar": {
@@ -912,7 +916,7 @@
     "has": "skills"
   },
   "lennney/stop-that-shit": {
-    "pushedAt": "2026-12-14T07:04:31Z",
+    "pushedAt": "2026-12-15T01:13:09Z",
     "has": "skills"
   },
   "LeonChaoX/qinyan-academic-skills": {
@@ -920,7 +924,7 @@
     "has": "skills"
   },
   "leopard627/fire-your-seo-agency": {
-    "pushedAt": "2026-12-04T04:29:13Z",
+    "pushedAt": "2026-12-15T02:28:52Z",
     "has": "skills"
   },
   "LeoYeAI/agent-master-skills": {
@@ -928,7 +932,7 @@
     "has": "skills"
   },
   "lessweb/deepcode-cli": {
-    "pushedAt": "2026-12-10T10:01:28Z",
+    "pushedAt": "2026-12-15T09:25:10Z",
     "has": "skills"
   },
   "liangdabiao/amazon-sorftime-research-MCP-skill": {
@@ -940,11 +944,11 @@
     "has": "skills"
   },
   "LilMGenius/paperthin": {
-    "pushedAt": "2026-12-14T06:21:35Z",
+    "pushedAt": "2026-12-14T21:57:27Z",
     "has": "skills"
   },
   "ljagiello/ctf-skills": {
-    "pushedAt": "2026-12-05T20:23:35Z",
+    "pushedAt": "2026-12-14T22:31:16Z",
     "has": "skills"
   },
   "majidmanzarpour/threejs-game-skills": {
@@ -976,11 +980,11 @@
     "has": "skills"
   },
   "maxritter/qualitylayer": {
-    "pushedAt": "2026-12-14T06:42:22Z",
+    "pushedAt": "2026-12-16T18:35:51Z",
     "has": "skills"
   },
   "mcncarl/yichen-skills": {
-    "pushedAt": "2026-12-07T16:21:15Z",
+    "pushedAt": "2026-12-15T14:21:18Z",
     "has": "skills"
   },
   "mdpsec/bug-bounty-hunting-prompts": {
@@ -988,7 +992,7 @@
     "has": "skills"
   },
   "melonjs/melonJS": {
-    "pushedAt": "2026-12-14T08:38:30Z",
+    "pushedAt": "2026-12-17T00:48:25Z",
     "has": "skills"
   },
   "MemeMeow-Studio/MemeMeow": {
@@ -996,15 +1000,15 @@
     "has": "skills"
   },
   "MengTo/Skills": {
-    "pushedAt": "2026-12-13T07:44:06Z",
+    "pushedAt": "2026-12-16T12:32:36Z",
     "has": "skills"
   },
   "metalbear-co/mirrord": {
-    "pushedAt": "2026-12-14T08:56:07Z",
+    "pushedAt": "2026-12-17T00:55:00Z",
     "has": "skills"
   },
   "michael-denyer/pstack-claude": {
-    "pushedAt": "2026-12-14T02:45:43Z",
+    "pushedAt": "2026-12-17T01:04:05Z",
     "has": "skills"
   },
   "michaelshimeles/rstack": {
@@ -1012,19 +1016,19 @@
     "has": "skills"
   },
   "microsoft/azure-skills": {
-    "pushedAt": "2026-12-10T18:47:29Z",
+    "pushedAt": "2026-12-16T17:47:15Z",
     "has": "skills"
   },
   "microsoft/power-platform-skills": {
-    "pushedAt": "2026-12-14T07:54:00Z",
+    "pushedAt": "2026-12-17T00:24:29Z",
     "has": "skills"
   },
   "microsoft/SkillOpt": {
-    "pushedAt": "2026-12-14T02:10:33Z",
+    "pushedAt": "2026-12-16T14:44:58Z",
     "has": "skills"
   },
   "microsoft/skills": {
-    "pushedAt": "2026-12-11T11:04:53Z",
+    "pushedAt": "2026-12-16T11:05:23Z",
     "has": "skills"
   },
   "miqdadbadjuber/anti-slop": {
@@ -1032,11 +1036,11 @@
     "has": "skills"
   },
   "modu-ai/moai-adk": {
-    "pushedAt": "2026-12-14T08:57:29Z",
+    "pushedAt": "2026-12-17T01:17:57Z",
     "has": "skills"
   },
   "mohitagw15856/pm-claude-skills": {
-    "pushedAt": "2026-12-13T19:55:27Z",
+    "pushedAt": "2026-12-16T15:58:07Z",
     "has": "skills"
   },
   "MoizIbnYousaf/ai-agent-skills": {
@@ -1048,7 +1052,7 @@
     "has": "skills"
   },
   "morluto/rea": {
-    "pushedAt": "2026-12-14T08:58:32Z",
+    "pushedAt": "2026-12-17T01:25:16Z",
     "has": "skills"
   },
   "mrgoonie/claudekit-skills": {
@@ -1064,11 +1068,15 @@
     "has": "skills"
   },
   "mutonby/openshorts": {
-    "pushedAt": "2026-12-14T08:31:15Z",
+    "pushedAt": "2026-12-15T11:13:59Z",
     "has": "skills"
   },
   "mvschwarz/openrig": {
-    "pushedAt": "2026-12-14T02:42:05Z",
+    "pushedAt": "2026-12-17T00:24:01Z",
+    "has": "skills"
+  },
+  "nagi-studio/skills": {
+    "pushedAt": "2026-12-09T01:10:26Z",
     "has": "skills"
   },
   "Nanako0129/sepia": {
@@ -1076,11 +1084,11 @@
     "has": "skills"
   },
   "nano-muse/nanoMuse": {
-    "pushedAt": "2026-12-12T14:20:47Z",
+    "pushedAt": "2026-12-15T08:34:04Z",
     "has": "skills"
   },
   "nanocoai/nanoclaw": {
-    "pushedAt": "2026-12-14T06:43:15Z",
+    "pushedAt": "2026-12-16T18:21:39Z",
     "has": "skills"
   },
   "NeoLabHQ/context-engineering-kit": {
@@ -1092,7 +1100,7 @@
     "has": "skills"
   },
   "nextlevelbuilder/ui-ux-pro-max-skill": {
-    "pushedAt": "2026-12-13T13:04:24Z",
+    "pushedAt": "2026-12-16T22:04:40Z",
     "has": "skills"
   },
   "nexu-io/codex-slides": {
@@ -1100,15 +1108,15 @@
     "has": "skills"
   },
   "nexu-io/open-design": {
-    "pushedAt": "2026-12-14T07:24:16Z",
+    "pushedAt": "2026-12-17T01:09:02Z",
     "has": "skills"
   },
   "nexu-io/opengame": {
-    "pushedAt": "2026-12-14T08:59:24Z",
+    "pushedAt": "2026-12-17T01:25:22Z",
     "has": "skills"
   },
   "nexu-io/openmotion": {
-    "pushedAt": "2026-12-14T08:24:09Z",
+    "pushedAt": "2026-12-17T00:34:09Z",
     "has": "skills"
   },
   "noobnooc/agent": {
@@ -1116,23 +1124,27 @@
     "has": "skills"
   },
   "nowork-studio/notfair-plugin": {
-    "pushedAt": "2026-12-13T01:18:51Z",
+    "pushedAt": "2026-12-14T16:17:32Z",
     "has": "skills"
   },
   "nucliweb/webperf-snippets": {
-    "pushedAt": "2026-12-14T04:16:12Z",
+    "pushedAt": "2026-12-16T23:50:57Z",
+    "has": "skills"
+  },
+  "NVIDIA-Omniverse/usd-brep": {
+    "pushedAt": "2026-11-19T18:25:13Z",
     "has": "skills"
   },
   "NVIDIA/SkillEvaluator": {
-    "pushedAt": "2026-12-14T08:34:48Z",
+    "pushedAt": "2026-12-17T00:44:42Z",
     "has": "skills"
   },
   "NVIDIA/skills": {
-    "pushedAt": "2026-12-14T01:18:47Z",
+    "pushedAt": "2026-12-16T23:23:41Z",
     "has": "skills"
   },
   "NVIDIA/SkillSpector": {
-    "pushedAt": "2026-12-14T08:53:25Z",
+    "pushedAt": "2026-12-16T23:55:16Z",
     "has": "skills"
   },
   "NVlabs/ASPIRE": {
@@ -1140,15 +1152,15 @@
     "has": "skills"
   },
   "obra/superpowers": {
-    "pushedAt": "2026-12-12T00:33:23Z",
+    "pushedAt": "2026-12-16T18:56:55Z",
     "has": "skills"
   },
   "obsidianmd/obsidian-skills": {
-    "pushedAt": "2026-11-26T17:50:16Z",
+    "pushedAt": "2026-12-14T17:54:00Z",
     "has": "skills"
   },
   "oil-oil/oil-ui": {
-    "pushedAt": "2026-12-14T08:08:41Z",
+    "pushedAt": "2026-12-16T09:01:06Z",
     "has": "skills"
   },
   "onvoyage-ai/gtm-engineer-skills": {
@@ -1160,27 +1172,27 @@
     "has": "skills"
   },
   "openartifactsai/open-artifacts": {
-    "pushedAt": "2026-12-14T08:57:45Z",
+    "pushedAt": "2026-12-17T00:49:12Z",
     "has": "skills"
   },
   "openclaw/agent-skills": {
-    "pushedAt": "2026-12-13T13:51:13Z",
+    "pushedAt": "2026-12-16T12:05:04Z",
     "has": "skills"
   },
   "openclaw/crabbox": {
-    "pushedAt": "2026-12-14T08:55:08Z",
+    "pushedAt": "2026-12-17T00:59:12Z",
     "has": "skills"
   },
   "OpenMontageInc/OpenMontage": {
-    "pushedAt": "2026-12-11T17:44:34Z",
+    "pushedAt": "2026-12-16T17:25:28Z",
     "has": "skills"
   },
   "OpenOSINT/OpenOSINT": {
-    "pushedAt": "2026-12-13T19:43:58Z",
+    "pushedAt": "2026-12-16T14:01:25Z",
     "has": "skills"
   },
   "openqodex/openqodex": {
-    "pushedAt": "2026-12-14T08:45:48Z",
+    "pushedAt": "2026-12-16T21:35:18Z",
     "has": "skills"
   },
   "OpenRaiser/NanoResearch": {
@@ -1188,7 +1200,7 @@
     "has": "skills"
   },
   "OpenSenseNova/SenseNova-Skills": {
-    "pushedAt": "2026-12-10T07:31:16Z",
+    "pushedAt": "2026-12-15T07:35:35Z",
     "has": "skills"
   },
   "Orchestra-Research/AI-Research-SKILLs": {
@@ -1196,7 +1208,7 @@
     "has": "skills"
   },
   "OthmanAdi/planning-with-files": {
-    "pushedAt": "2026-12-13T10:26:35Z",
+    "pushedAt": "2026-12-15T15:24:29Z",
     "has": "skills"
   },
   "Owl-Listener/designer-skills": {
@@ -1208,7 +1220,7 @@
     "has": "skills"
   },
   "paperclipai/paperclip": {
-    "pushedAt": "2026-12-14T08:14:37Z",
+    "pushedAt": "2026-12-17T01:23:44Z",
     "has": "skills"
   },
   "Paramchoudhary/ResumeSkills": {
@@ -1220,15 +1232,15 @@
     "has": "skills"
   },
   "pascalorg/editor": {
-    "pushedAt": "2026-12-13T23:53:49Z",
+    "pushedAt": "2026-12-15T09:52:58Z",
     "has": "skills"
   },
   "pashov/skills": {
-    "pushedAt": "2026-12-13T20:01:14Z",
+    "pushedAt": "2026-12-16T13:23:41Z",
     "has": "skills"
   },
   "pbakaus/impeccable": {
-    "pushedAt": "2026-12-14T08:58:26Z",
+    "pushedAt": "2026-12-17T01:25:23Z",
     "has": "skills"
   },
   "pedrohcgs/claude-code-my-workflow": {
@@ -1240,11 +1252,11 @@
     "has": "skills"
   },
   "phuryn/product-engineering": {
-    "pushedAt": "2026-12-13T21:29:24Z",
+    "pushedAt": "2026-12-16T11:52:33Z",
     "has": "skills"
   },
   "Pinvou/pinvou-agent": {
-    "pushedAt": "2026-12-14T08:10:52Z",
+    "pushedAt": "2026-12-16T20:25:15Z",
     "has": "skills"
   },
   "plannotator/effective-html": {
@@ -1276,15 +1288,15 @@
     "has": "skills"
   },
   "remotion-dev/skills": {
-    "pushedAt": "2026-12-07T10:56:44Z",
+    "pushedAt": "2026-12-14T14:18:04Z",
     "has": "skills"
   },
   "ReScienceLab/opc-skills": {
-    "pushedAt": "2026-12-14T06:28:36Z",
+    "pushedAt": "2026-12-16T06:15:19Z",
     "has": "skills"
   },
   "reticlehq/reticle": {
-    "pushedAt": "2026-12-14T05:55:16Z",
+    "pushedAt": "2026-12-15T05:22:10Z",
     "has": "skills"
   },
   "rmyndharis/antigravity-skills": {
@@ -1304,11 +1316,11 @@
     "has": "skills"
   },
   "rorkai/app-store-connect-cli-skills": {
-    "pushedAt": "2026-12-12T00:56:25Z",
+    "pushedAt": "2026-12-16T09:17:44Z",
     "has": "skills"
   },
   "rpamis/comet": {
-    "pushedAt": "2026-12-13T09:06:00Z",
+    "pushedAt": "2026-12-16T21:41:13Z",
     "has": "skills"
   },
   "Ryze-AI-Adgent/marketing-engineering-skills": {
@@ -1328,7 +1340,7 @@
     "has": "skills"
   },
   "scenario-labs/skills": {
-    "pushedAt": "2026-12-14T08:57:30Z",
+    "pushedAt": "2026-12-16T15:04:23Z",
     "has": "skills"
   },
   "scottstts/Threejs-Awesome-Graphics-Agent-Skills": {
@@ -1348,15 +1360,15 @@
     "has": "skills"
   },
   "sergebulaev/instagram-skills": {
-    "pushedAt": "2026-12-09T01:53:14Z",
+    "pushedAt": "2026-12-16T01:53:15Z",
     "has": "skills"
   },
   "sergebulaev/linkedin-skills": {
-    "pushedAt": "2026-12-08T11:04:59Z",
+    "pushedAt": "2026-12-15T11:04:37Z",
     "has": "skills"
   },
   "shanraisshan/claude-code-best-practice": {
-    "pushedAt": "2026-12-14T06:34:11Z",
+    "pushedAt": "2026-12-16T06:33:30Z",
     "has": "skills"
   },
   "Shpigford/chops": {
@@ -1364,7 +1376,7 @@
     "has": "skills"
   },
   "sickn33/agentic-awesome-skills": {
-    "pushedAt": "2026-12-13T21:06:39Z",
+    "pushedAt": "2026-12-17T01:01:10Z",
     "has": "skills"
   },
   "signerlabs/ShipSwift": {
@@ -1372,7 +1384,7 @@
     "has": "skills"
   },
   "silverstein/minutes": {
-    "pushedAt": "2026-12-14T07:24:26Z",
+    "pushedAt": "2026-12-17T01:21:32Z",
     "has": "skills"
   },
   "SnailSploit/Claude-Red": {
@@ -1380,11 +1392,11 @@
     "has": "skills"
   },
   "sno-ai/sno-station": {
-    "pushedAt": "2026-12-13T06:57:45Z",
+    "pushedAt": "2026-12-15T05:27:23Z",
     "has": "skills"
   },
   "snyk/agent-scan": {
-    "pushedAt": "2026-12-11T16:02:53Z",
+    "pushedAt": "2026-12-16T19:13:46Z",
     "has": "skills"
   },
   "softaworks/agent-toolkit": {
@@ -1392,7 +1404,7 @@
     "has": "skills"
   },
   "software-mansion/argent": {
-    "pushedAt": "2026-12-14T06:48:25Z",
+    "pushedAt": "2026-12-17T01:14:10Z",
     "has": "skills"
   },
   "SpaceZephyr/creator-buddy": {
@@ -1400,7 +1412,7 @@
     "has": "skills"
   },
   "specstoryai/getspecstory": {
-    "pushedAt": "2026-12-14T07:46:15Z",
+    "pushedAt": "2026-12-16T07:13:27Z",
     "has": "skills"
   },
   "Spielewoy/autoprompt-skill": {
@@ -1420,7 +1432,7 @@
     "has": "skills"
   },
   "TanStack/cli": {
-    "pushedAt": "2026-11-20T01:31:10Z",
+    "pushedAt": "2026-12-17T01:03:07Z",
     "has": "skills"
   },
   "tech-leads-club/agent-skills": {
@@ -1432,7 +1444,7 @@
     "has": "skills"
   },
   "TencentCloudBase/CloudBase-AI-Toolkit": {
-    "pushedAt": "2026-12-14T08:20:24Z",
+    "pushedAt": "2026-12-16T13:39:53Z",
     "has": "skills"
   },
   "thedivergentai/Game-Dev-Agentic-Skills": {
@@ -1440,15 +1452,15 @@
     "has": "skills"
   },
   "thedotmack/claude-mem": {
-    "pushedAt": "2026-12-14T08:44:36Z",
+    "pushedAt": "2026-12-17T01:24:05Z",
     "has": "skills"
   },
   "ThinkInAIXYZ/deepchat": {
-    "pushedAt": "2026-12-14T08:47:21Z",
+    "pushedAt": "2026-12-16T20:01:08Z",
     "has": "skills"
   },
   "timescale/pg-aiguide": {
-    "pushedAt": "2026-12-12T23:06:39Z",
+    "pushedAt": "2026-12-16T04:55:43Z",
     "has": "skills"
   },
   "tinyplex/tinybase": {
@@ -1464,7 +1476,7 @@
     "has": "skills"
   },
   "topoteretes/cognee": {
-    "pushedAt": "2026-12-14T07:05:33Z",
+    "pushedAt": "2026-12-16T22:32:18Z",
     "has": "skills"
   },
   "tourmind-com/Tourmind-Booking-Skills": {
@@ -1472,11 +1484,11 @@
     "has": "skills"
   },
   "tradermonty/claude-trading-skills": {
-    "pushedAt": "2026-12-14T08:23:50Z",
+    "pushedAt": "2026-12-17T01:24:10Z",
     "has": "skills"
   },
   "trailofbits/skills": {
-    "pushedAt": "2026-12-10T13:01:06Z",
+    "pushedAt": "2026-12-16T16:34:42Z",
     "has": "skills"
   },
   "Trystan-SA/product-engineer-skills": {
@@ -1484,7 +1496,11 @@
     "has": "skills"
   },
   "tt-a1i/archify": {
-    "pushedAt": "2026-12-14T05:25:36Z",
+    "pushedAt": "2026-12-16T21:54:09Z",
+    "has": "skills"
+  },
+  "TubeLabHQ/youtube-research-skills": {
+    "pushedAt": "2026-12-16T16:03:36Z",
     "has": "skills"
   },
   "tw93/Kami": {
@@ -1496,7 +1512,7 @@
     "has": "skills"
   },
   "udaysharmadev/Gravitas": {
-    "pushedAt": "2026-12-13T18:11:10Z",
+    "pushedAt": "2026-12-16T23:58:59Z",
     "has": "skills"
   },
   "undefined-ui/second-brain-os": {
@@ -1508,7 +1524,7 @@
     "has": "skills"
   },
   "uvwt/agentdock": {
-    "pushedAt": "2026-12-06T12:25:34Z",
+    "pushedAt": "2026-12-16T13:50:25Z",
     "has": "skills"
   },
   "vercel-labs/agent-skills": {
@@ -1516,7 +1532,7 @@
     "has": "skills"
   },
   "vercel-labs/skills": {
-    "pushedAt": "2026-12-14T05:31:53Z",
+    "pushedAt": "2026-12-16T04:44:06Z",
     "has": "skills"
   },
   "vibe-motion/skills": {
@@ -1532,11 +1548,11 @@
     "has": "skills"
   },
   "w8123/EnterpriseAgentFramework": {
-    "pushedAt": "2026-12-14T01:14:47Z",
+    "pushedAt": "2026-12-15T13:10:07Z",
     "has": "skills"
   },
   "wanshuiyin/Auto-claude-code-research-in-sleep": {
-    "pushedAt": "2026-12-14T06:20:38Z",
+    "pushedAt": "2026-12-15T06:31:35Z",
     "has": "skills"
   },
   "Weizhena/Deep-Research-skills": {
@@ -1544,11 +1560,11 @@
     "has": "skills"
   },
   "wesammustafa/Claude-Code-Quest": {
-    "pushedAt": "2026-12-05T12:48:44Z",
+    "pushedAt": "2026-12-16T23:33:54Z",
     "has": "skills"
   },
   "wiltodelta/remove-ai-watermarks": {
-    "pushedAt": "2026-12-14T06:00:06Z",
+    "pushedAt": "2026-12-17T00:52:11Z",
     "has": "skills"
   },
   "wondelai/skills": {
@@ -1560,7 +1576,7 @@
     "has": "skills"
   },
   "wshobson/agents": {
-    "pushedAt": "2026-12-14T01:07:13Z",
+    "pushedAt": "2026-12-14T17:34:46Z",
     "has": "skills"
   },
   "wuji-labs/nopua": {
@@ -1568,11 +1584,11 @@
     "has": "skills"
   },
   "wuyoscar/GPT-Image2-Skill": {
-    "pushedAt": "2026-12-14T02:13:27Z",
+    "pushedAt": "2026-12-15T13:44:28Z",
     "has": "skills"
   },
   "XiaoMaColtAI/math-modeling-skill": {
-    "pushedAt": "2026-12-14T06:11:02Z",
+    "pushedAt": "2026-12-16T07:38:18Z",
     "has": "skills"
   },
   "xu-xiang/everything-claude-code-zh": {
@@ -1580,23 +1596,23 @@
     "has": "skills"
   },
   "yikart/AiToEarn": {
-    "pushedAt": "2026-12-11T10:10:54Z",
+    "pushedAt": "2026-12-14T09:12:44Z",
     "has": "skills"
   },
   "Yuan1z0825/nature-skills": {
-    "pushedAt": "2026-12-13T02:30:36Z",
+    "pushedAt": "2026-12-16T02:22:29Z",
     "has": "skills"
   },
   "yuezhiai/jonex": {
-    "pushedAt": "2026-12-04T01:37:28Z",
+    "pushedAt": "2026-12-16T12:02:33Z",
     "has": "skills"
   },
   "YunYouJun/valaxy": {
-    "pushedAt": "2026-12-14T07:45:16Z",
+    "pushedAt": "2026-12-15T12:47:23Z",
     "has": "skills"
   },
   "yusufkaraaslan/Skill_Seekers": {
-    "pushedAt": "2026-12-07T16:05:33Z",
+    "pushedAt": "2026-12-16T19:51:05Z",
     "has": "skills"
   },
   "zarazhangrui/frontend-slides": {
@@ -1604,11 +1620,11 @@
     "has": "skills"
   },
   "zebbern/claude-code-guide": {
-    "pushedAt": "2026-12-12T00:42:22Z",
+    "pushedAt": "2026-12-17T00:33:09Z",
     "has": "skills"
   },
   "zenstory-ai/drama-skills": {
-    "pushedAt": "2026-12-09T07:38:45Z",
+    "pushedAt": "2026-12-16T13:08:11Z",
     "has": "skills"
   },
   "zenstory-ai/novel-to-game": {
@@ -1616,7 +1632,7 @@
     "has": "skills"
   },
   "zenstory-ai/oh-story-claudecode": {
-    "pushedAt": "2026-12-14T02:22:24Z",
+    "pushedAt": "2026-12-16T13:07:44Z",
     "has": "skills"
   },
   "ZeroPointRepo/youtube-skills": {
@@ -1628,7 +1644,7 @@
     "has": "skills"
   },
   "zhoushoujianwork/easyeda-agent": {
-    "pushedAt": "2026-12-14T02:19:01Z",
+    "pushedAt": "2026-12-16T13:22:11Z",
     "has": "skills"
   },
   "zhuyansen/new-term-radar": {

@@ -168,25 +168,25 @@
       "name": "known-errors",
       "description": "Diagnose ChatCut plugin tool failures, rejected mutations, unexpected response shapes, and blocked import, generation, or render operations."
     },
-    "codex/skills/multicam-sync": {
-      "name": "multicam-sync",
-      "description": "Synchronize footage from a multi-camera / multi-recorder shoot — several cameras plus separate audio recorders covering one session, imported as loose clips — and make a speaker-follow draft by default unless the user explicitly asks for sync only. Use when a user drops in multiple clips from the…"
+    "qwen-assistant/chatcut-ai-video-remake": {
+      "name": "chatcut-ai-video-remake",
+      "description": "ChatCut 云端 AI 视频与图片生成、爆款视频复刻与数字人口播技能。支持文生视频/图生视频/首尾帧视频与 AI 生图、参考爆款视频的动作运镜复刻并替换人物/商品/服装/场景、照片或数字人分身开口说话，以及角色/商品/数字人资产管理与生成前积分预估。TRIGGER: AI 生成视频、文生视频、图生视频、AI 生图、做封面海报、爆款复刻、视频复刻、做同款视频、视频换人、视频换背景、视频换商品、数字人、照片开口说话、数字分身、AI video generation, image generation, viral video remake, video swap, digital…"
     },
-    "codex/skills/music": {
-      "name": "music",
-      "description": "Shared ChatCut entry point for newly generated music, soundtrack, theme music, 配乐, background music, an intro theme, a music bed, BGM, or vocal songs. If vocals are unspecified, ask whether the user wants a vocal song or instrumental music before choosing a generator. Use `submit_music` for either…"
+    "qwen-assistant/chatcut-audio-dubbing": {
+      "name": "chatcut-audio-dubbing",
+      "description": "ChatCut 云端 AI 配音、声音克隆、音乐音效与多语言视频翻译技能。支持为视频配旁白与情绪语速控制、克隆自定义音色、人声分离降噪、生成纯音乐 BGM 与带人声原创歌曲、匹配或生成音效，以及多语言视频译制配音与口型同步。TRIGGER: AI 配音、视频加旁白、克隆声音、克隆音色、人声分离、去背景噪音、生成 BGM、背景音乐、写歌、加音效、视频翻译、视频译制、多语言配音、英语配音、对口型、口型同步、voiceover, TTS, voice cloning, BGM, music, sound effects, video translation, dubbing, lipsync.…"
     },
-    "codex/skills/product-help": {
-      "name": "product-help",
-      "description": "Answer current ChatCut product questions using the latest official Docs, Releases, and Changelog. Use for how ChatCut works; UI layout, buttons, and feature instructions; troubleshooting; feature or fix availability on Web, Desktop, or Agent Plugin and minimum version requirements; credits…"
+    "qwen-assistant/chatcut-motion-graphics-effects": {
+      "name": "chatcut-motion-graphics-effects",
+      "description": "ChatCut 云端 MG 动效、软件产品宣传片与视频特效调色技能。支持直接编写可编辑 JSX 动效字卡/信息图表/片头片尾、制作软件/App/SaaS 产品宣传片、应用内置与自定义 WebGL 视频特效/转场/缩放/蒙版/LUT 调色、管理视觉风格与模板，以及透明通道 MG ProRes 导出。TRIGGER: 做 MG 动画、做动效、动态字卡、数据图表动画、片头片尾、软件宣传片、App 宣传片、产品演示视频、加特效、视频转场、画面调色、套 LUT、抠像蒙版、透明通道动效、motion graphics, app promo, SaaS promo, video effects,…"
     },
-    "codex/skills/shader-gen": {
-      "name": "shader-gen",
-      "description": "AI shader generator for WebGL video effects, transitions, masks, and color grading (LUT / 调色 / 电影感 / film look). Use when the user wants a video effect (滤镜 / 特效), a transition (转场 / crossfade / wipe / cube / 3d), a mask (蒙版 / 遮罩 / reveal), a zoom / push-in (推近 / 推镜头), or a color grade — try the…"
+    "qwen-assistant/chatcut-talking-head-captions": {
+      "name": "chatcut-talking-head-captions",
+      "description": "ChatCut 云端口播剪辑、访谈切片、多机位同步与动态字幕技能。支持视频语音转文字、口播精剪（去口癖/停顿/重拍）、访谈高光切片、按文稿重组节奏、多机位音频对齐，以及字幕生成、错字校对、多语言字幕翻译与动态花字样式调整。TRIGGER: 剪口播、去口癖、剪气口、删停顿、删重拍、访谈剪辑、播客切片、提炼高光、多机位同步、语音转文字、视频转录、加字幕、动态字幕、花字字幕、校对字幕、翻译字幕、talking head edit, remove fillers, multicam sync, transcription, animated captions, subtitles. SKIP:…"
     },
-    "codex/skills/talking-head-guide": {
-      "name": "talking-head-guide",
-      "description": "Guide for editing speech-led videos where spoken delivery or conversation drives the cut — single-speaker talking-head / 口播, two- or multi-speaker interview / 访谈, video podcast, lecture, tutorial, course, and similar formats. Load before analyzing, planning, or performing non-trivial edits of those…"
+    "qwen-assistant/chatcut-video-editor": {
+      "name": "chatcut-video-editor",
+      "description": "ChatCut 云端视频项目管理、素材导入、基础时间线剪辑、画面验收与成片导出技能。支持列出/新建/切换/复制/恢复项目、引导云端上传视频图片音频素材、基础剪切与轨道编排、预览时间线合成帧、云端渲染导出 MP4/音频/字幕/NLE XML 并返回下载链接，以及 ChatCut 产品功能与积分答疑。TRIGGER: 剪视频、新建视频项目、查看我的 ChatCut 项目、打开 ChatCut 编辑器、导入视频素材、上传素材、拼接剪辑、检查时间线画面、导出视频、渲染下载成片、ChatCut 怎么用/积分套餐、ChatCut video project, import media, timeline…"
     }
   }
 }

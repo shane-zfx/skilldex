@@ -1,5 +1,13 @@
 {
   "skills": {
+    "examples/skills/office-summary": {
+      "name": "office-summary",
+      "description": "按部门统计 Excel 中的金额，制作带图表的 Excel 汇总、Word 报告或 PowerPoint 演示文稿，支持在已有报告或模板上追加汇总。"
+    },
+    "examples/skills/sales-growth": {
+      "name": "sales-growth",
+      "description": "根据用户选定的销售明细 CSV 计算各部门同比增长，生成经营月报 CSV 和可用于流程判断的部门汇总。"
+    },
     "reachai-control-service/src/main/resources/ai-assist/skills/agent-ai-coding": {
       "name": "agent-ai-coding",
       "description": "Create, inspect, and safely update project-scoped ReachAI Agents; edit and publish Supervisor config drafts; discover published bindable Skills; and attach or detach exact Skill versions through the Agent AI Coding REST API. Use when an AI coding tool is asked to add an Agent, configure its model…"

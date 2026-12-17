@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "packages/server/assets/skills/discovery": {
+      "name": "openknowledge",
+      "description": "Shared team knowledge in OpenKnowledge: specs, research, decisions, runbooks and notes, reachable from any code repository. Use to find, read or record team knowledge in an OpenKnowledge brain, or when the user names one. Not for ordinary local code or file edits."
+    },
+    "packages/server/assets/skills/write-skill": {
+      "name": "openknowledge-write-skill",
+      "description": "Use when the user wants to create, author, write, or design a new Agent Skill (a SKILL.md) for an OpenKnowledge brain or for their own AI tools, including requests like 'help me write a skill', 'make a skill that…', 'turn this workflow into a skill', or improving an existing skill's triggering and…"
+    }
+  }
+}

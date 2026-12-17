@@ -110,6 +110,10 @@
       "description": "Keep a project's verification skill and product/agent access maps aligned with current source and real evidence. Use for /maintain-verification-skill, auditing the verify skill, or reconciling feature and agent access coverage.",
       "zh": "让项目的验证 skill 与当前源码保持一致"
     },
+    ".agents/skills/paperclip-build-responsibility-interview": {
+      "name": "paperclip-build-responsibility-interview",
+      "description": "Interview a user in plain domain language with humility to define, calibrate, visualize, and build out Paperclip Responsibilities — connecting Standards, Record Databases, human/peer Reviews, real-case-tested Skills, Routines, and optional Evaluations."
+    },
     ".agents/skills/paperclip-create-plugin": {
       "name": "paperclip-create-plugin",
       "description": "Create and develop external Paperclip plugins with the CLI-first workflow. Use when scaffolding a plugin, iterating on a local plugin, installing it into Paperclip, or updating plugin authoring docs.",
@@ -139,6 +143,10 @@
       "name": "paperclip-records",
       "description": "Read, query, idempotently upsert, link, attach media to, and evolve Paperclip Record Databases using built-in Native Runner record tools (list_record_databases, upsert_record, query_records, update_record, attach_record_file). Use whenever an agent works with structured company records.",
       "zh": "读取、查询、写入和关联 Paperclip 记录数据库"
+    },
+    ".agents/skills/paperclip-workflow-coordination": {
+      "name": "paperclip-workflow-coordination",
+      "description": "Coordinate multi-step company workflows over Paperclip Record Databases, Responsibilities, Routines, Requirements, Snapshot-Aware Reviews, and Horizon-Bounded Task Planning using upsert_requirement, set_record_requirements, inspect_work_frontier, and create_coordinated_tasks."
     },
     ".agents/skills/pr-gardening": {
       "name": "pr-gardening",
@@ -225,21 +233,6 @@
       "description": "Create, comment on, update, and list Paperclip tasks from Hermes using scoped Paperclip API credentials.",
       "zh": "从 Hermes 创建、评论、更新和列出 Paperclip 任务"
     },
-    "packages/plugins/plugin-llm-wiki/skills/index-refresh": {
-      "name": "index-refresh",
-      "description": "Use when an LLM Wiki operation issue requests an index refresh. Rebuild `wiki/index.md` from the actual wiki tree, reconcile missing/deleted entries, and log counts without editing page bodies.",
-      "zh": "按实际目录重建 LLM Wiki 的索引"
-    },
-    "packages/plugins/plugin-llm-wiki/skills/paperclip-distill": {
-      "name": "paperclip-distill",
-      "description": "Use when an operation issue is a Paperclip cursor-window, distill, or backfill. Turn source-bundled Paperclip activity into wiki-insightful project standups, durable project pages, decisions, and history without asset dereferencing.",
-      "zh": "把 Paperclip 的活动提炼成 wiki 里的项目记录"
-    },
-    "packages/plugins/plugin-llm-wiki/skills/wiki-ingest": {
-      "name": "wiki-ingest",
-      "description": "Use when an operation issue asks to ingest a captured `raw/` source into the LLM Wiki, or the user says \"ingest <slug>\". Create durable source, entity, concept, synthesis, index, and log pages; use paperclip-distill for Paperclip bundles.",
-      "zh": "把采集到的原始资料收进 LLM Wiki"
-    },
     "skills-releases/paperclip/v0": {
       "name": "paperclip",
       "description": "Interact with the Paperclip control plane API for task coordination and governance. Use when checking assignments, updating issue status, posting comments, delegating work, managing routines, or calling Paperclip API endpoints.",
@@ -284,6 +277,10 @@
       "name": "paperclip-lite",
       "description": "Coordinate on Paperclip channels, queues, and tasks using the `pc` CLI without raw curl boilerplate. Use for external coding agents (Claude Code, Codex, OpenCode, Gemini) reading threads, posting updates, claiming pooled tasks, renewing/completing fenced leases, and waiting on events.",
       "zh": "用 pc 命令行在 Paperclip 的频道、队列和任务上协作"
+    },
+    "skills/paperclip-proactive-automation": {
+      "name": "paperclip-proactive-automation",
+      "description": "Introspect a person's Paperclip usage and connected tools to spot recurring manual work agents can automate, qualify interest quietly in chat, interview for guardrails, and create a skill and routine. Use on a primary agent's daily morning check-in or when setting up proactive delegation."
     },
     "skills/para-memory-files": {
       "name": "para-memory-files",

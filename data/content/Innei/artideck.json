@@ -142,7 +142,7 @@
     },
     "skills/executing-specs": {
       "name": "executing-specs",
-      "description": "Use when an approved spec or design document is ready to implement and your human partner chose inline execution, or when they point you at a written design and ask you to build it in this session"
+      "description": "Use when a written spec or design document is ready to implement in this session, whether you or your human partner decided to build from it"
     },
     "skills/interface-craft": {
       "name": "interface-craft",

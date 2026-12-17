@@ -50,7 +50,7 @@
     },
     "deep-research": {
       "name": "deep-research",
-      "description": "Creates reusable, source-traced research reports and coordinates provider/mode lanes with original exports. Use for 深度研究, 调研报告, literature reviews, market or company research, and ChatGPT/Kimi/UniFuncs research routes. Technology choice uses tech-selection; competitor code uses…"
+      "description": "Creates reusable, source-traced research reports and coordinates provider/mode lanes with original exports. Use for 深度研究, 调研报告, literature reviews, market or company research, and ChatGPT/Kimi/UniFuncs research routes. Technology choice uses tech-selection; competitor code uses competitors-analysis."
     },
     "douban-skill": {
       "name": "douban-skill",
@@ -146,7 +146,7 @@
     },
     "meme-creator": {
       "name": "meme-creator",
-      "description": "Creates video/GIF memes by overlaying images (logos, avatars, stickers) onto moving objects in a clip with frame-accurate tracking, then exports MP4 + GIF. Use whenever the user wants a meme, 梗图, 表情包, or reaction GIF from footage; to cover faces in a video; or asks to 把 logo/头像贴到视频里跟着动. Not for…"
+      "description": "Creates static image memes from recognizable original templates and video/GIF memes with frame-accurate image overlays. Use for memes, 梗图, 表情包, reaction GIFs, captioning an established template, covering faces in video, or 把 logo/头像贴到视频里跟着动. Reuse the canonical static template; never substitute a…"
     },
     "notify-wecom": {
       "name": "notify-wecom",

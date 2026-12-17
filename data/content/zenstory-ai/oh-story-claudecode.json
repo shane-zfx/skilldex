@@ -14,7 +14,7 @@
     },
     "skills/story-deslop": {
       "name": "story-deslop",
-      "description": "网文去AI味。从表达、叙事用笔、故事因果三层诊断并修复文本，保留作者文风与已定剧情。触发方式：/story-deslop、/去AI味、「去AI味」「这篇太AI了」「网文去AI味」。"
+      "description": "网文去AI味与文字精修（默认改稿）。专管表达、场景用笔与AI式局部因果断层，清AI腔与水分，保留作者文风与已定剧情。触发方式：/story-deslop、/去AI味、「去AI味」「这篇太AI了」「网文去AI味」。"
     },
     "skills/story-import": {
       "name": "story-import",
@@ -38,7 +38,7 @@
     },
     "skills/story-review": {
       "name": "story-review",
-      "description": "多视角对抗式审查。full/lean 模式在已部署 reviewer agents 时并行 spawn；缺失/异常 agents 或 spawn 失败时自动降级 solo，参考文件不可读时使用内置 rubric fallback。触发方式：/story-review、/审查、「审查一下」「帮我审一下」。"
+      "description": "多视角总编审稿（只诊不改）。查故事卖点、商业毒点与留存、人物OOC与对话张力、跨章事实与伏笔一致性；full三视角、lean双视角，缺助手自动降级solo，不对表层文字AI味定级。触发方式：/story-review、/审查、「审查一下」「帮我审一下」。"
     },
     "skills/story-setup": {
       "name": "story-setup",

@@ -22,7 +22,7 @@
     },
     "understand-anything-plugin/skills/understand-explain": {
       "name": "understand-explain",
-      "description": "Use when you need a deep-dive explanation of a specific file, function, or module in the codebase"
+      "description": "Use when you need a deep-dive explanation of a file, function, module, business flow, knowledge article, or design component"
     },
     "understand-anything-plugin/skills/understand-figma": {
       "name": "understand-figma",
@@ -35,6 +35,10 @@
     "understand-anything-plugin/skills/understand-onboard": {
       "name": "understand-onboard",
       "description": "Use when you need to generate an onboarding guide for new team members joining a project"
+    },
+    "understand-anything-plugin/skills/understand-publish": {
+      "name": "understand-publish",
+      "description": "Publish the project's knowledge graph to Understand Anything Cloud to share it with a team or publicly"
     }
   }
 }

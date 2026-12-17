@@ -944,11 +944,6 @@
     "zh": "Eclipse Theia 是用于构建浏览器和桌面端定制 IDE 与工具的开源平台，包含厂商中立的 AI harness 平台 Theia AI，也是 AI 原生的 Theia IDE 的基础。",
     "en": "Eclipse Theia is an open-source platform for building custom IDEs and tools for browser and desktop. It includes Theia AI, the vendor-neutral AI harness platform, and powers the AI-native Theia IDE."
   },
-  "Egonex-AI/Understand-Anything": {
-    "source": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-    "zh": "把任意代码变成可浏览、可搜索、可提问的交互式知识图谱，支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等。",
-    "en": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more."
-  },
   "eigent-ai/eigent": {
     "source": "Eigent Desktop: The Open-Source and Free Alternative to Claude Cowork",
     "zh": "Eigent Desktop：Claude Cowork 的开源免费替代品。",
@@ -1394,7 +1389,7 @@
     "zh": "开源的 AI 数字营销操作系统，覆盖策略、SEO、AEO/GEO、付费媒体、内容、CRM 和分析，以品牌上下文、人工审批和可验证的产出为基础，适合品牌、代理公司和一人公司。",
     "en": "An open-source AI based digital marketing operating system for strategy, SEO, AEO/GEO, paid media, content, CRM, and analytics - grounded in brand context, human approval, and verifiable outputs. Best for Brands, Agencies and one person campanies."
   },
-  "inkeep/open-knowledge": {
+  "inkeep/openknowledge": {
     "source": "Beautiful, AI-native markdown IDE and LLM wiki",
     "zh": "美观的 AI 原生 Markdown IDE 和 LLM wiki。",
     "en": "Beautiful, AI-native markdown IDE and LLM wiki"
@@ -1633,6 +1628,11 @@
     "source": "⚠️ Experimentelle Skill-Sammlung für deutsches Recht (Arbeits-, Gesellschafts-, Insolvenz-, Datenschutz-, Prozessrecht u.a.) – inzwischen verbessert und im Alltag getestet, aber weiterhin Experiment. Bitte selber ausprobieren, Issues/PRs willkommen! Keine Rechtsberatung. Mandatsgeheimnis (§§ 203/204 StGB, § 43e BRAO), DSGVO, US-Transfer, KI-VO & Co",
     "zh": "一组实验性的德国法律 skill，涵盖劳动法、公司法、破产法、数据保护法、诉讼法等，已有改进并经过日常使用检验，但仍属实验，不构成法律意见。",
     "en": "⚠️ Experimentelle Skill-Sammlung für deutsches Recht (Arbeits-, Gesellschafts-, Insolvenz-, Datenschutz-, Prozessrecht u.a.) – inzwischen verbessert und im Alltag getestet, aber weiterhin Experiment. Bitte selber ausprobieren, Issues/PRs willkommen! Keine Rechtsberatung. Mandatsgeheimnis (§§ 203/204 StGB, § 43e BRAO), DSGVO, US-Transfer, KI-VO & Co"
+  },
+  "KnowifyLab/Understand-Anything": {
+    "source": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+    "zh": "把任意代码变成可浏览、可搜索、可提问的交互式知识图谱，支持 Claude Code、Codex、Cursor、Copilot、Gemini CLI 等。",
+    "en": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more."
   },
   "komako-workshop/stringers": {
     "source": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",

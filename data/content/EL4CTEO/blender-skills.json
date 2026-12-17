@@ -14,7 +14,7 @@
     },
     "skills/blender-camera-framing": {
       "name": "blender-camera-framing",
-      "description": "Fit a new Blender camera or check shot framing across animation frames. Use for cropped subjects, safe areas, copy space, portrait or orthographic layouts, lens shift and near/far clipping."
+      "description": "Fit a new Blender camera or check shot framing across animation frames. Use for cropped subjects, safe areas, product coverage, copy space, portrait or orthographic layouts, lens shift and near/far clipping."
     },
     "skills/blender-character-rigging": {
       "name": "blender-character-rigging",
@@ -30,7 +30,7 @@
     },
     "skills/blender-core": {
       "name": "blender-core",
-      "description": "Run bpy in Blender 5.2 LTS or 5.3 through live MCP or a headless CLI. Inspect a .blend, find installed tools, resolve context and API errors, or route a Blender task to a specialist."
+      "description": "Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. Inspect a .blend, find tools, resolve API errors or plan a complete project from blockout or generated mesh to a game-ready character, baked prop with LODs, or finished shot."
     },
     "skills/blender-environment-kits": {
       "name": "blender-environment-kits",
@@ -38,7 +38,7 @@
     },
     "skills/blender-export-pipelines": {
       "name": "blender-export-pipelines",
-      "description": "Export Blender assets to Unity, Unreal Engine, Roblox, Godot or the web using FBX, glTF/GLB and USD presets. Use for axes, scale, skeletal meshes, animation clips, R15 attachments and layered clothing cages."
+      "description": "Export assets to Unity, Unreal, Roblox, Godot or the web in FBX, glTF/GLB and USD. Choose axes, clips and scale. Re-import the delivery to compare dimensions, UVs, materials, skin, morph targets and animated vertex positions. Diagnose broken deformation or round-trip losses."
     },
     "skills/blender-facial-shapekeys": {
       "name": "blender-facial-shapekeys",
@@ -64,17 +64,13 @@
       "name": "blender-hardsurface-modeling",
       "description": "Model hard-surface props, furniture, vehicles and mechanical parts in Blender. Choose a bevel, boolean, subdivision and weighted normals stack, tune the silhouette and resolve pinching or shading seams."
     },
-    "skills/blender-interchange-qa": {
-      "name": "blender-interchange-qa",
-      "description": "Re-import a delivered GLB, FBX, USDZ or other mesh export in a clean Blender process. Compare dimensions, triangles, UVs, materials, skin, morph targets and animated vertex positions with the source or a specification. Diagnose round-trip losses or broken deformation."
-    },
     "skills/blender-lighting-lookdev": {
       "name": "blender-lighting-lookdev",
       "description": "Set up Blender studio lighting, HDRI environments, three-point rigs, product backdrops and looping turntables. Use to judge materials under controlled light or present a finished asset."
     },
     "skills/blender-pbr-materials": {
       "name": "blender-pbr-materials",
-      "description": "Wire a PBR material from texture maps or a measured preset in Blender. Use for Principled BSDF, metal and roughness values, ORM packing, color spaces, normal conventions, transparency and displacement."
+      "description": "Build and texture Blender PBR materials. Wire Principled BSDF texture maps, ORM, normal, roughness, transparency and displacement with correct color spaces. Add edge wear, grime, rust or dust. Place a decal or sticker, paint with vertex colors or build trim sheets and tileable surfaces."
     },
     "skills/blender-pipeline-automation": {
       "name": "blender-pipeline-automation",
@@ -108,25 +104,13 @@
       "name": "blender-texture-baking",
       "description": "Bake a normal map, AO, curvature, thickness, ID or PBR texture set in Blender Cycles. Transfer high-poly sculpt detail to a low-poly mesh or flatten a procedural material for export."
     },
-    "skills/blender-texturing": {
-      "name": "blender-texturing",
-      "description": "Add wear, grime, dust, rust or roughness variation to Blender materials. Place a decal or sticker, build trim sheets and tileable surfaces, blend with vertex colors or prepare a painted finish for baking."
-    },
-    "skills/blender-time-of-day": {
-      "name": "blender-time-of-day",
-      "description": "Light a Blender scene for dawn, golden hour, sunset, a moonlit night with stars, or overcast skies. Set sun and sky, exposure, volumetric fog, city glow and atmospheric mood."
-    },
     "skills/blender-video-editing": {
       "name": "blender-video-editing",
       "description": "Edit rendered shots, footage, music, titles and crossfades into an MP4 or image sequence in Blender's VSE. Track features and solve a camera in a live Clip Editor for a VFX match move."
     },
     "skills/blender-weather-fx": {
       "name": "blender-weather-fx",
-      "description": "Create looping rain, falling snow, ash or embers in Blender. Add wet surfaces, puddles, ripples, snow cover and storm lightning, with geometry or masks for real-time use."
-    },
-    "skills/blender-workflow-recipes": {
-      "name": "blender-workflow-recipes",
-      "description": "Plan complete multi-stage Blender projects such as a game-ready character from an AI generated mesh, a baked prop with LODs, a Roblox accessory, a procedural environment, or a finished product shot. Sequence specialist tools and verify handoffs."
+      "description": "Light a Blender sky for dawn, golden hour, sunset or a moonlit night with stars. Set exposure and volumetric fog. Create looping rain, snow, ash or embers, wet surfaces, puddles, ripples, snow cover and storm lightning."
     }
   }
 }

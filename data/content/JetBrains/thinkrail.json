@@ -54,7 +54,7 @@
     },
     "packages/server/skills/configuring-thinkrail": {
       "name": "configuring-thinkrail",
-      "description": "Use when the user asks to set up, configure, tune, or health-check ThinkRail itself — checking git, gh, JetBrains Central, providers, default and review models, skills from other agents, MCP servers, external editors, projects folder, voice input, appearance, or language — especially right after…"
+      "description": "Use when the user asks to set up, configure, tune, or health-check ThinkRail itself — checking git, gh, the JetBrains Air CLI, providers, default and review models, skills from other agents, MCP servers, external editors, projects folder, voice input, appearance, or language — especially right…"
     },
     "packages/server/skills/making-thinkrail-extensions": {
       "name": "making-thinkrail-extensions",

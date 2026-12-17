@@ -1,0 +1,36 @@
+{
+  "skills": {
+    "skills/pondering/grill": {
+      "name": "grill",
+      "description": "分轮追问用户的计划、决定或想法，直到重要未知暴露出来，再动手执行。适用于任何领域，不限于写代码。当用户想理清思路、给想法做压力测试，或者说出这些话时使用：拷打我、追问我、帮我想清楚、帮我理一理、挑挑毛病、有什么没想到的、grill me、stress-test this、poke holes in this、interview me。"
+    },
+    "skills/rookie/architect": {
+      "name": "architect",
+      "description": "技术选型（tech stack）：需求清楚之后，比较两三套方案并推荐一套。用于新项目选框架、数据库、托管和部署方式，或用户问「用什么技术做」「怎么部署」、which stack、how to host。"
+    },
+    "skills/rookie/checkup": {
+      "name": "checkup",
+      "description": "体检并清理 agent harness 已安装的 skill、MCP、plugin 和 hook（统计近 30 天调用次数、常驻上下文开销与失效配置）：Codex、DSH 有现成脚本，Cursor、Antigravity 等其他 harness 现场找日志统计。用在定期清理吃灰扩展、怀疑上下文变臃肿，或用户说 checkup、体检、清理插件或 skill 时；Claude Code 直接用官方 /doctor。"
+    },
+    "skills/rookie/de-slop": {
+      "name": "de-slop",
+      "description": "给做好的界面去 AI 味：截图、对着清单一条条查、做减法，用户纠正过的写进 DESIGN.md。适用于嫌界面有 AI 味、一眼像 AI 做的、改完前端交差之前。"
+    },
+    "skills/rookie/prove-it": {
+      "name": "prove-it",
+      "description": "让 agent 拿证据交差，而不是只说一句「做好了」。三种时候用：agent 准备交差时；用户为同一件事第二次纠正 agent（又错了、说过多少遍、怎么让它别再犯）；要写测试、或者清理没用的测试时。prove it、stop repeating this mistake、clean up useless tests。"
+    },
+    "skills/rookie/setup-team": {
+      "name": "setup-team",
+      "description": "建或改 team 派活用的模型表：带用户查本机工具、问订阅和每家长短、打分、试跑派活命令，写成每个新对话自动加载的设置文件。用于 /setup-team、建模型表、改模型表、set up team。"
+    },
+    "skills/rookie/team": {
+      "name": "team",
+      "description": "把活派给别家的模型当子代理，照用户的模型表挑人。用于：派给别家查资料或搜 X、换一家审代码（第二意见、second opinion）、把大任务拆开让几家并行写（split the work）、问这个活该用哪个模型（which model）。"
+    },
+    "skills/rookie/tidy": {
+      "name": "tidy",
+      "description": "给项目做大扫除，减少 agent 每次要读的东西：同一条规矩收成一处、清掉死代码和废话注释、装上文件大小钩子、给 AGENTS.md 和工具瘦身。用在 agent 越用越笨、改东忘西、项目变大之后，或者用户说整理项目、大扫除、tidy 时。"
+    }
+  }
+}
