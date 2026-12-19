@@ -30,7 +30,7 @@
     },
     "artifact-types/slides": {
       "name": "slides",
-      "description": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/<id>.html) on a fixed 1920×1080 canvas (1440×1080 at 4:3), written as HTML with classes sharing…"
+      "description": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/<id>.html) on a 1920×1080 canvas by default, with portrait, print and custom sizes. Use classes sharing…"
     },
     "artifact-types/whiteboard": {
       "name": "whiteboard",

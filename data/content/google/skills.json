@@ -18,7 +18,7 @@
     },
     "skills/ads/google-ads-api-account-diagnostics": {
       "name": "google-ads-api-account-diagnostics",
-      "description": "Diagnoses Google Ads account performance issues such as conversion loss (value or volume), low lead flow/volume, and lost impression share (opportunities) due to ad rank, bids, or budgets. Use when troubleshooting sudden performance drops, analyzing campaign impression share metrics, investigating…"
+      "description": "Diagnoses Google Ads account performance issues via the public Google Ads API (GAQL) and the Google Ads MCP Server, including conversion loss (value or volume), low lead flow/volume, and lost impression share (opportunities) due to ad rank, bids, or budgets. Use when troubleshooting sudden…"
     },
     "skills/ads/google-ads-api-mcp-setup": {
       "name": "google-ads-api-mcp-setup",
@@ -27,6 +27,10 @@
     "skills/ads/google-ads-api-quickstart": {
       "name": "google-ads-api-quickstart",
       "description": "Guides developers through Google Ads API quickstart: credential setup, choosing from 6 client libraries/REST, configuring environments, and running a \"retrieve campaigns\" script. Troubleshoots common setup errors: USER_PERMISSION_DENIED, login_customer_id issues, and…"
+    },
+    "skills/ads/google-ads-ios-app-promotion-developer": {
+      "name": "google-ads-ios-app-promotion-developer",
+      "description": "Routes and executes native iOS deep linking, URL routing, and Google Analytics for Firebase (GA4F) conversion tracking tasks in Swift and Objective-C. Use when implementing iOS Universal Links or custom URL schemes, validating or generating Apple App Site Association (AASA) files, configuring…"
     },
     "skills/ads/google-mobile-ads-android-migrate-to-next-gen": {
       "name": "google-mobile-ads-android-migrate-to-next-gen",
@@ -63,10 +67,6 @@
     "skills/ads/ima-sdk-client-side": {
       "name": "ima-sdk-client-side",
       "description": "Supports Interactive Media Ads (IMA) SDK. Use this skill for client-side ad insertion when you are requesting video ads for websites, apps, TVs or other platforms using VAST or VMAP. Do not use for Dynamic Ad Insertion (DAI), SSAI, or SGAI."
-    },
-    "skills/ads/ios-app-growth-developer": {
-      "name": "ios-app-growth-developer",
-      "description": "Routes and executes native iOS deep linking, URL routing, and Google Analytics for Firebase (GA4F) conversion tracking tasks in Swift and Objective-C. Use when implementing iOS Universal Links or custom URL schemes, validating or generating Apple App Site Association (AASA) files, configuring…"
     },
     "skills/analytics/google-analytics-admin-api-basics": {
       "name": "google-analytics-admin-api-basics",
@@ -184,6 +184,10 @@
       "name": "application-integration-troubleshooting",
       "description": "Diagnoses failed, stuck, or silent Google Cloud Application Integration runs and Integration Connectors tasks using the REST API, Cloud Logging, and Cloud Monitoring. Use when an integration fails, returns HTTP 200 without doing the expected work, hangs in a suspended or retry state, or hits IAM,…"
     },
+    "skills/cloud/artifact-registry-troubleshooting": {
+      "name": "artifact-registry-troubleshooting",
+      "description": "Diagnoses push, pull, authentication, permission, remote/virtual repository, and cleanup policy failures on Google Cloud Artifact Registry. Use when Docker or package manager calls (`docker`, `helm`, `pip`, `npm`, `mvn`, `apt`, `yum`) return 401, 403 (`Unauthenticated request` or `Permission…"
+    },
     "skills/cloud/assured-workloads-basics": {
       "name": "assured-workloads-basics",
       "description": "Provisions, inspects, updates, and deletes Google Cloud Assured Workloads V1 compliant folders, CMEK settings, Sovereign Controls by Partners, and service usage restrictions. Use when creating, listing, describing, updating, or deleting an Assured Workloads workload for any compliance regime or…"
@@ -199,6 +203,10 @@
     "skills/cloud/assuredworkloads-frameworks-navigator": {
       "name": "assuredworkloads-frameworks-navigator",
       "description": "Acts as a Data Boundary Compliance Analyst that maps user compliance queries against Data Boundary Frameworks and cloud controls, validates matched resources, and recommends appropriate Frameworks or cloud controls. Use when mapping direct natural language workload requirements to Assured Workloads…"
+    },
+    "skills/cloud/assuredworkloads-violation-assessor": {
+      "name": "assuredworkloads-violation-assessor",
+      "description": "Read-only triage of Google Cloud Assured Workloads and Data Boundary compliance violations. Summarizes organization or workload violations across both monitoring views, narrows results with structured filters, and explains individual violations with their related findings. Use when asked to list,…"
     },
     "skills/cloud/assuredworkloads-violation-remediation": {
       "name": "assuredworkloads-violation-remediation",
@@ -230,15 +238,7 @@
     },
     "skills/cloud/bigquery-migration-sql-translator": {
       "name": "bigquery-migration-sql-translator",
-      "description": "Translates SQL queries, DDL schemas, and stored procedures from legacy database dialects (Teradata, Oracle, Redshift, Snowflake, SparkSQL, HiveQL) to BigQuery GoogleSQL using the BigQuery Migration Service (BQMS) MCP server. Use when translating legacy SQL queries, migrating schemas or metadata zip…"
-    },
-    "skills/cloud/bigquery-migration-validator": {
-      "name": "bigquery-migration-validator",
-      "description": "Validates that tables migrated to BigQuery match their source (Teradata, Snowflake, Oracle, Redshift, Databricks, PostgreSQL, SQL Server, MySQL, MariaDB, Hive, Impala, Vertica) with the BigQuery Migration Service (BQMS) validation tool: schema and data type comparison, column aggregate comparison,…"
-    },
-    "skills/cloud/bigquery-observability": {
-      "name": "bigquery-observability",
-      "description": "Provides data-retrieval best practices, tool selection guidance, and performant SQL query syntax for BigQuery telemetry across INFORMATION_SCHEMA, Cloud Monitoring, and the REST API. Use when the telemetry to fetch is already known, selecting telemetry tools, writing performant INFORMATION_SCHEMA…"
+      "description": "Translates SQL queries, DDL schemas, and stored procedures from legacy database dialects (Teradata, Oracle, Redshift, Snowflake, SparkSQL, HiveQL) to BigQuery GoogleSQL using the BigQuery Migration Service MCP server. Use when translating legacy SQL queries, migrating schemas or metadata zip…"
     }
   }
 }

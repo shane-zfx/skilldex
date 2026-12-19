@@ -8,6 +8,14 @@
       "name": "desktop-client-dev",
       "description": "Develop, extend, test and release the OpenMotion / OpenDesign Next cloud-first Electron desktop client, universal host bridge, local atomic capabilities, Web Connect Script, and two-tier signed configuration. Use when changing desktop shell code, native capabilities, preload/IPC contracts,…"
     },
+    ".agents/skills/od-feature-intake": {
+      "name": "od-feature-intake",
+      "description": "Prepare a user-visible feature or changes to entry points, routes, navigation, tracking events, or environment variables in an OpenDesign repository. Use before editing and record the decisions in the PR's Feature intake section."
+    },
+    ".agents/skills/od-pre-pr-review": {
+      "name": "od-pre-pr-review",
+      "description": "Review an OpenDesign change before opening a pull request. Run local gates, fix findings, check the diff for issues the gates cannot detect, and draft an English PR body with verification evidence."
+    },
     ".agents/skills/odui-apply": {
       "name": "odui-apply",
       "description": "Apply an existing Open Design UI component in OpenMotion Studio. Use when wiring a shared control into a Studio feature, replacing a native button or range input, or reviewing whether a call site reuses the component library."
@@ -35,6 +43,14 @@
     ".agents/skills/web-perf-review": {
       "name": "web-perf-review",
       "description": "Audit and optimize frontend page, modal, motion, and bundle performance for a PR, branch, or URL with restrained, evidence-backed recommendations and before/after measurements. Use when reviewing or optimizing page load speed, LCP, CLS, TBT, modal or animation jank, idle rAF or CPU usage, media…"
+    },
+    ".claude/skills/od-feature-intake": {
+      "name": "od-feature-intake",
+      "description": "Prepare a user-visible feature or changes to entry points, routes, navigation, tracking events, or environment variables in an OpenDesign repository. Use before editing and record the decisions in the PR's Feature intake section."
+    },
+    ".claude/skills/od-pre-pr-review": {
+      "name": "od-pre-pr-review",
+      "description": "Review an OpenDesign change before opening a pull request. Run local gates, fix findings, check the diff for issues the gates cannot detect, and draft an English PR body with verification evidence."
     },
     ".codex-plugin/onboarding": {
       "name": "openmotion-onboarding",
@@ -163,22 +179,6 @@
     "library/skills/openmotion-editorial-webinar": {
       "name": "openmotion-editorial-webinar",
       "description": "OpenMotion — Build calm paper-textured course slides with typewriter type, staged timelines, comparisons and checklists, plus a round presenter bubble. Use for lessons, webinars and framework explainers."
-    },
-    "library/skills/openmotion-electric-impact-type": {
-      "name": "openmotion-electric-impact-type",
-      "description": "OpenMotion — Add electric big-number graphics to a presenter video: deep navy backdrop, giant condensed figures that glow white then red, growth bars and one punchline card. Use for startup stories, growth recaps and strong opinions recorded by the creator."
-    },
-    "library/skills/openmotion-felt-stop-motion": {
-      "name": "openmotion-felt-stop-motion",
-      "description": "OpenMotion — Make warm handmade felt scenes with stitched edges, cosy props and stop-motion wobble. Use for gentle brand spots, seasonal greetings and small product stories."
-    },
-    "library/skills/openmotion-flat-beat": {
-      "name": "openmotion-flat-beat",
-      "description": "OpenMotion — Make a punchy product promo that hard-cuts full-screen solid colours on the music beat, one rounded word or simple shape per cut, ending on a big wordmark. Use for consumer apps, courses and launches with an upbeat track and a short, chantable message."
-    },
-    "library/skills/openmotion-flat-card-explainer": {
-      "name": "openmotion-flat-card-explainer",
-      "description": "OpenMotion — Make a SaaS explainer from flat UI cards: scattered windows show the problem, a cursor tidies them, a simple board shows the product working. Use for workflow, task and collaboration tools."
     },
     "skills-v2/brand": {
       "name": "brand",

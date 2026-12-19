@@ -8,6 +8,10 @@
       "name": "email-sequence",
       "description": "Write a 5-7 email onboarding or re-engagement sequence with subject lines, A/B variants, send timing, and complete copy under 150 words per email. Use when a founder needs lifecycle emails for a product."
     },
+    "plugin/skills/evidence": {
+      "name": "evidence",
+      "description": "Grade a startup's assumptions against what really happened. Takes interview notes, pre-sale results, survey answers or launch numbers, compares them with the pass marks the founder set earlier, and says which beliefs are confirmed, refuted or still untested and whether the build, pivot or kill…"
+    },
     "plugin/skills/fundraise-prep": {
       "name": "fundraise-prep",
       "description": "Assess whether a startup is ready to raise, size the round and pick the instrument, build a 50-investor target list framework, and plan a 12-week raise. Use when a founder is thinking about raising a pre-seed, seed, or Series A round."

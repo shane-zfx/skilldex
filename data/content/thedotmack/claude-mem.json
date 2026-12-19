@@ -7,7 +7,7 @@
     },
     "claude-mem-cursor/skills/2026": {
       "name": "2026",
-      "description": "Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
     },
     "claude-mem-cursor/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -26,7 +26,7 @@
     },
     "claude-mem-grok-bot/skills/2026": {
       "name": "2026",
-      "description": "Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
     },
     "claude-mem-grok-bot/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -50,7 +50,7 @@
     },
     "cowork/skills/2026": {
       "name": "2026",
-      "description": "Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
     },
     "cowork/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -77,9 +77,13 @@
       "description": "Work safely on Eve-specific internals in the Eve chat template. Use when changing the Eve agent, withEve routes, eveChannel auth, useEveAgent, ClientSession/SessionState, persisted event logs, stream/resume behavior, connection authorization, Vercel Connect MCP connections, local Eve tools, or…",
       "zh": "安全地修改 Eve 聊天模板里 Eve 专属的内部实现"
     },
+    "integrations/goose-plugin/skills/memory": {
+      "name": "memory",
+      "description": "Search and save Claude-Mem observations from a goose session."
+    },
     "openclaw/skills/2026": {
       "name": "2026",
-      "description": "Open my private Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
     },
     "openclaw/skills/agent-cost-report": {
       "name": "agent-cost-report",

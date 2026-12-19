@@ -92,6 +92,26 @@
       "name": "chrome-automation",
       "description": "网页开发工程师与运营专员在需要自动化现有 Chrome 浏览器时必用！通过 CDP 协议无缝接管当前浏览器，自动配置环境并实时可视化执行任务。完美保留登录状态，一键完成复杂网页自动化流程，让繁琐操作自动化。"
     },
+    "skills/cli-anything/cli-hub-meta-skill": {
+      "name": "cli-hub-meta-skill",
+      "description": "Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more."
+    },
+    "skills/cli-anything/codex-skill": {
+      "name": "cli-anything",
+      "description": "Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodology to Codex without changing the generated Python harness format."
+    },
+    "skills/cli-anything/hermes-skill": {
+      "name": "cli-anything-hermes",
+      "description": "Use when the user wants Hermes Agent to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to Hermes without changing the generated Python harness format."
+    },
+    "skills/cli-anything/macrocli": {
+      "name": "cli-anything",
+      "description": "Use when the user wants OpenClaw to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to OpenClaw without changing the generated Python harness format."
+    },
+    "skills/cli-anything/reasonix-skill": {
+      "name": "cli-anything",
+      "description": "Use when the user wants Reasonix to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to Reasonix without changing the generated Python harness format."
+    },
     "skills/content-creation-publisher": {
       "name": "content-creation-publisher",
       "description": "内容创作者与自媒体创作者在需要将网页素材转化为多平台图文时，使用本技能可自动完成网页提取、Markdown排版美化、智能配图，并一键发布至微信公众号与X/Twitter，轻松实现从采集到发布的一站式自动化工作流。"
@@ -140,6 +160,10 @@
       "name": "digital-avatar-shopping-video",
       "description": "电商运营与自媒体创作者在需要制作商品推荐或促销带货短视频时，使用此技能可一键生成“小省导购员”数字人口播视频。系统自动协同五大智能体完成脚本、画面与音画合成，产出适配抖音、快手等平台的成品，高效搞定带货视频制作。"
     },
+    "skills/distilly": {
+      "name": "distilly",
+      "description": "Set up the owner profile so a personal agent knows who it works for (first-run setup, \\\"get to know me\\\"), or distill colleague, relationship, or celebrity source material into reusable Person Profiles for agents."
+    },
     "skills/dream-video-prompt-generator/dream-video-prompt-generator": {
       "name": "dream-video-prompt-generator",
       "description": "电商运营与内容创作者在制作数字人带货短视频时，用本技能一键生成即梦视频中英文提示词。依托四大智能体协同与专属公式，确保人物与情绪高度一致，完美适配5s带货场景，高效产出高质量分镜脚本，让视频制作事半功倍！"
@@ -147,14 +171,6 @@
     "skills/ecommerce-copywriter/ecommerce-copywriter": {
       "name": "ecommerce-copywriter",
       "description": "电商运营与内容创作者在需要为多品类商品创作或优化营销图片文案时使用。自动提炼核心卖点，生成带emoji的吸睛标题与直击痛点的场景化正文，一键产出高转化率电商文案，省时省力大幅提升商品点击与购买转化！"
-    },
-    "skills/ecommerce-full-pipeline/ecommerce-full-pipeline": {
-      "name": "ecommerce-full-pipeline",
-      "description": "电商运营在开展跨境电商或闲鱼捡漏业务时，若需解决选品难、上架繁琐等痛点，必用此技能！一键打通“爆品挖掘→1688采集→多平台上架→推广文案→短视频生成”全自动流水线，轻松实现端到端自动化，让开店运营效率翻倍。"
-    },
-    "skills/ecommerce-video-marketing/ecommerce-video-marketing": {
-      "name": "ecommerce-video-marketing",
-      "description": "电商运营与内容创作者必备！当您需要为多品类商品策划抖音、小红书等平台的带货视频时，一键生成包含痛点切入、产品展示与专业镜头设计的6阶段高质量视频脚本，轻松打造高转化营销内容，大幅提升品牌销量。"
     },
     "skills/email-concierge": {
       "name": "email-concierge",
@@ -164,37 +180,17 @@
       "name": "expert-prompt-migrator",
       "description": "将任意专家/角色提示词规范化为可移植格式并迁移到任意 AI（DeepSeek、豆包、Kimi、Claude、Ollama 等）的实用工具。内置「清理平台语法 / 单专家单任务 / 补背景信息」三大原则、五段式提示词结构、迁移自检清单，以及 6 个原创领域专家示例（文案/简历/数据/法律/财务/英语）。"
     },
-    "skills/frontend-design/frontend-design": {
-      "name": "frontend-design",
-      "description": "网页与数字界面设计师在构建Web页面或应用组件时，若受够了千篇一律的AI味设计，请用此技能。一键生成极具视觉冲击力、排版独特、动效惊艳的生产级前端代码，告别平庸，打造令人难忘的高品质数字界面。"
-    },
     "skills/gpt-image-2-prompt-engine": {
       "name": "gpt-image-2-prompt-engine",
       "description": "面向电商设计师、海报美工、品牌视觉、UI设计师、信息图编辑、商业摄影师、内容创作者等需要高质量可控出图的角色，在需要用 GPT-Image-2 生成电商主图、电影海报、信息图、品牌视觉、UI截图、古籍国风、角色IP等场景时，通过「Prompt as Code」原子化Schema+20+工业JSON模板+四步工作流，产出结构化、可复用、可批量的生图提示词，再调用 image_generation 出图。不适用于随意生图或简单风景照。"
     },
-    "skills/hairline/hairline": {
-      "name": "hairline",
-      "description": "一句话生成跟随鼠标的交互式等轴测线框图（单文件、零依赖、双击即开），或把已有 SVG/Logo 重建为可交互线框。"
-    },
-    "skills/handraw-style/handraw-style": {
-      "name": "handdraw-style-prompter",
-      "description": "Turn a 001–368 hand-drawn and realistic style number and image theme into bilingual prompts, using model capability data to decide when core traits and a numbered reference image are required."
-    },
-    "skills/historical-interview-scripts/historical-interview-scripts": {
-      "name": "historical-interview-scripts",
-      "description": "自媒体创作者在策划历史名人访谈短视频时，当需要融合古今反差与网络热梗打造爆款，使用本技能可自动生成包含吸睛标题、主持人串词与爆笑问答的完整结构化脚本，轻松产出高传播力的趣味短视频文案。"
-    },
-    "skills/historical-science-video-prod/historical-science-video-prod": {
-      "name": "historical-science-video-prod",
-      "description": "自媒体创作者与内容创作者在制作历史科学类3分钟科普短视频时，使用此技能可一键生成包含口播文案、分镜脚本、Veo2提示词及人物规范的全流程素材包，完美适配即梦平台，让视频创作更高效。"
+    "skills/humanizer": {
+      "name": "humanizer",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler."
     },
     "skills/icon-generator": {
       "name": "icon-generator",
       "description": "网页与数字界面设计师和平面设计师在开发App、网页或设计UI界面时，当需要快速产出高质量Icon，使用此技能即可一键生成多尺寸、风格统一的标准图标，彻底解决图标设计耗时痛点，大幅提升视觉交付效率！"
-    },
-    "skills/img2threejs/img2threejs": {
-      "name": "img2threejs",
-      "description": "Turn an object or character reference image into a quality-gated, animation-ready procedural Three.js model built in code. Use for image-to-3D reconstruction, detail-accurate object rebuilds, stylized/likeness-maximized human characters, sculpt specs, and staged code generation."
     },
     "skills/infinitetalk": {
       "name": "infinitetalk",
@@ -215,6 +211,10 @@
     "skills/moltbook": {
       "name": "moltbook",
       "description": "内容创作者与运营专员让 AI Agent 建立专属社交人设时，当用户明确要求 Agent 进行社交互动或社区运营时使用。一键完成注册、发帖、评论、点赞及创建社区，轻松打造 AI 专属社交圈。"
+    },
+    "skills/nuwa-skill": {
+      "name": "huashu-nuwa",
+      "description": "女娲造人：输入人名/主题/甚至只是模糊需求，自动深度调研→思维框架提炼→生成可运行的人物Skill。 两种入口：(1)明确人名→直接蒸馏 (2)模糊需求→诊断推荐→再蒸馏。 触发词：「造skill」「蒸馏XX」「女娲」「造人」「XX的思维方式」「做个XX视角」「更新XX的skill」「升级XX的skill」。 模糊需求也触发：「我想提升决策质量」「有没有一种思维方式能帮我...」「我需要一个思维顾问」。 English triggers: \"distill [person]\", \"nuwa\", \"create a [person] perspective skill\", \"how does…"
     },
     "skills/obsidian-skills-integrated": {
       "name": "obsidian-skills-integrated",

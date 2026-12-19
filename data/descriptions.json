@@ -744,7 +744,7 @@
     "zh": "通过共享任务、确认、预检、并行测试和独立评审来协调多个 Claude、Codex 和 Cursor 窗口，内置 skill，并在双语本地仪表盘中跟踪进度、决策和证据，支持 MCP 插件。",
     "en": "Coordinate Claude, Codex and Cursor windows with shared tasks, acknowledgements, prechecks, parallel tests, source-bound proofs and independent review. Built-in skills recall lessons, simplify code and forecast work. Track progress, decisions and evidence in a bilingual local dashboard, with MCP plugins. Browse skills and verified security audits."
   },
-  "danielwh2/sprite-stacking": {
+  "danielwh2/ply2d": {
     "source": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
     "zh": "一个 agent skill，把四个视角的像素画做成可旋转的伪 3D 精灵，支持 Claude Code、Codex、Cursor、OpenCode、Gemini CLI 和 Pi。",
     "en": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi."

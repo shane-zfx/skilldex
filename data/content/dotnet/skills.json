@@ -88,6 +88,10 @@
       "name": "support-prerendering",
       "description": "Make interactive Blazor components work correctly with prerendering. USE FOR fixing duplicate data loads, UI flicker during prerender-to-interactive handoff, null references during prerender, persisting state across prerender, disabling prerendering, excluding pages from interactive routing, or…"
     },
+    "plugins/dotnet-blazor/skills/syncfusion-blazor-toolkit-install": {
+      "name": "syncfusion-blazor-toolkit-install",
+      "description": "Install, upgrade, or troubleshoot setup of the open-source Syncfusion Blazor Toolkit (v2.0.1+) in a web-hosted Blazor app: package identity, service registration, SfThemeRoot/CSS-isolation theming, host files, namespaces, split Web App registration, and interactive render-mode boundaries. USE ONLY…"
+    },
     "plugins/dotnet-blazor/skills/use-igniteui-blazor": {
       "name": "use-igniteui-blazor",
       "description": "Add, configure, or review Ignite UI for Blazor Lite component support in Blazor applications. USE FOR: installing IgniteUI.Blazor.Lite or IgniteUI.Blazor.GridLite, registering AddIgniteUIBlazor() in Blazor Server, WASM, Hybrid, or split Blazor Web App projects, adding @using…"
@@ -131,14 +135,6 @@
     "plugins/dotnet-diag/skills/microbenchmarking": {
       "name": "microbenchmarking",
       "description": "Activate this skill when BenchmarkDotNet (BDN) is involved in the task — creating, running, configuring, or reviewing BDN benchmarks. Also activate when microbenchmarking .NET code would be useful and BenchmarkDotNet is the likely tool. Consider activating when answering a .NET performance question…"
-    },
-    "plugins/dotnet-experimental/skills/exp-mock-usage-analysis": {
-      "name": "exp-mock-usage-analysis",
-      "description": "Audits .NET test mock usage by tracing each mock setup through the production code's execution path to find dead, unreachable, redundant, or replaceable mocks. Use when the user asks to audit mock usage, find unused or unnecessary mock setups, check if mocks are needed, reduce mock duplication or…"
-    },
-    "plugins/dotnet-experimental/skills/exp-test-maintainability": {
-      "name": "exp-test-maintainability",
-      "description": "Detects duplicate boilerplate, copy-paste tests, and structural maintainability issues across .NET test suites. Use when the user asks to reduce repetition, consolidate similar test methods, convert copy-paste tests to data-driven parameterized tests, suggest a better test structure, or identify…"
     },
     "plugins/dotnet-maui/skills/dotnet-maui-doctor": {
       "name": "dotnet-maui-doctor",
@@ -239,6 +235,10 @@
     "plugins/dotnet-msbuild/skills/msbuild-modernization": {
       "name": "msbuild-modernization",
       "description": "Guide for modernizing and migrating MSBuild project files to SDK-style format. USE FOR: converting legacy .csproj/.vbproj with verbose XML to SDK-style, migrating packages.config to PackageReference, removing Properties/AssemblyInfo.cs in favor of auto-generation, eliminating explicit Compile…"
+    },
+    "plugins/dotnet-msbuild/skills/property-patterns": {
+      "name": "property-patterns",
+      "description": "Diagnose and fix concrete MSBuild property defects in projects and existing shared-file hierarchies. USE FOR: conditions, defaults, append versus overwrite, last-write-wins values, OS/TFM checks, portable paths, normalization, and reviews centered on those property defects. Property defects in…"
     }
   }
 }

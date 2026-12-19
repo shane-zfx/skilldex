@@ -10,7 +10,7 @@
     },
     "experiments/src/skills/alfworld/alfworld-clean-object": {
       "name": "alfworld-clean-object",
-      "description": "Cleans a specified object using an appropriate cleaning receptacle (e.g., sinkbasin). Use when a task requires an object to be in a clean state (e.g., \"clean potato\", \"wash apple\") before proceeding. Navigates to the cleaning location, performs the clean action, and confirms the object is now…"
+      "description": "Cleans a specified object using an appropriate cleaning receptacle (e.g., sinkbasin). Use when a task requires an object to be in a clean state (e.g., \"clean potato\", \"wash apple\") before proceeding. Navigates to the cleaning location, performs the clean action, and confirms the object is now clean."
     },
     "experiments/src/skills/alfworld/alfworld-device-operator": {
       "name": "alfworld-device-operator",

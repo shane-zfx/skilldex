@@ -118,7 +118,7 @@
     },
     "plugin/skills/javascript-pro": {
       "name": "javascript-pro",
-      "description": "Writes, debugs, and refactors JavaScript code using modern ES2023+ features, async/await patterns, ESM module systems, and Node.js APIs. Use when building vanilla JavaScript applications, implementing Promise-based async flows, optimising browser or Node.js performance, working with Web Workers or…"
+      "description": "Writes, debugs, and refactors JavaScript code using modern ES2025+ features, async/await patterns, ESM module systems, and Node.js APIs. Use when building vanilla JavaScript applications, implementing Promise-based async flows, optimising browser or Node.js performance, working with Web Workers or…"
     },
     "plugin/skills/kotlin-specialist": {
       "name": "kotlin-specialist",
@@ -158,7 +158,7 @@
     },
     "plugin/skills/nextjs-developer": {
       "name": "nextjs-developer",
-      "description": "Use when building Next.js 15+ applications with App Router, server components, or server actions. Invoke to configure route handlers, implement middleware, set up API routes, add streaming SSR, write generateMetadata for SEO, scaffold loading.tsx/error.tsx boundaries, or deploy to Vercel. Triggers…"
+      "description": "Use when building Next.js 16+ applications with App Router, server components, or server actions. Invoke to configure route handlers, implement proxy, set up API routes, add streaming SSR, write generateMetadata for SEO, scaffold loading.tsx/error.tsx boundaries, or deploy to Vercel. Triggers on:…"
     },
     "plugin/skills/nuxt-expert": {
       "name": "nuxt-expert",

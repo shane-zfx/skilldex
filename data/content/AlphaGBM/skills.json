@@ -1,116 +1,120 @@
 {
   "skills": {
-    "skills/commodities/alphagbm-chokepoint": {
-      "name": "alphagbm-chokepoint",
-      "description": "Supply-chain Bottlenecks reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
+    "plugins/alphagbm-investing-methods/skills/investment-masters": {
+      "name": "investment-masters",
+      "description": "Compare 15 investing-method lenses, explain one approach, or review a company thesis using public evidence. Use for investment-framework learning and comparison, not live signals, current investor holdings, investor impersonation or proprietary fund replication."
     },
-    "skills/core/alphagbm-investment-review": {
-      "name": "alphagbm-investment-review",
-      "description": "Compare research records you provide to see changes in facts, scores and judgments. Use when the user asks to investment review with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
+    "plugins/alphagbm-published-news/skills/alphagbm-data-news": {
+      "name": "alphagbm-data-news",
+      "description": "Retrieve published financial news by topic or company; not research reports."
     },
-    "skills/core/alphagbm-news-impact": {
-      "name": "alphagbm-news-impact",
-      "description": "Separate reported claims from impact inferences, with related assets and next checkpoints. Use when the user asks to news impact with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
+    "plugins/alphagbm-research-review/skills/gbm-event-attribution": {
+      "name": "gbm-event-attribution",
+      "description": "AlphaGBM 财报与事件归因。用户输入 /gbm-event-attribution，或问财报为何引发涨跌、公告后的异常波动、电话会预期差时使用；核对公告时间、事前共识与同窗行情，用证据、反事实和替代解释归因。不把行情变化当市场观点，不输出买卖指令。"
     },
-    "skills/core/alphagbm-options-research": {
-      "name": "alphagbm-options-research",
-      "description": "Compare option candidates and score components, with funding, expiry and assignment risks. Use when the user asks to options strategies with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
+    "plugins/alphagbm-research-review/skills/gbm-trade": {
+      "name": "gbm-trade",
+      "description": "AlphaGBM 交易记录与复盘。用户输入 /gbm-trade，或要求整理计划、持仓、委托、成交、部分平仓或成交更正时使用；区分订单与成交、已实现与未实现，保留规则版本。默认只读，写记录需明确授权，不生成或提交订单。"
     },
-    "skills/core/alphagbm-report-breakdown": {
-      "name": "alphagbm-report-breakdown",
-      "description": "Extract report views, ratings, key assumptions and risks with sources and dates. Use when the user asks to research report breakdown with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
+    "skills/alphagbm-data-ashare-filings": {
+      "name": "alphagbm-data-ashare-filings",
+      "description": "Retrieve A-share announcement metadata and original document links by company."
     },
-    "skills/core/alphagbm-stock-research": {
+    "skills/alphagbm-data-commodities": {
+      "name": "alphagbm-data-commodities",
+      "description": "Retrieve a supported commodity’s published daily continuous-contract reference."
+    },
+    "skills/alphagbm-data-compute": {
+      "name": "alphagbm-data-compute",
+      "description": "Read H100/B200 perpetual contract data, not physical GPU rental prices."
+    },
+    "skills/alphagbm-data-earnings-calendar": {
+      "name": "alphagbm-data-earnings-calendar",
+      "description": "Retrieve provider-reported US earnings dates within a bounded date window."
+    },
+    "skills/alphagbm-data-hk-filings": {
+      "name": "alphagbm-data-hk-filings",
+      "description": "Retrieve Hong Kong issuer announcement metadata and original links from official HKEX search."
+    },
+    "skills/alphagbm-data-hynix": {
+      "name": "alphagbm-data-hynix",
+      "description": "Read published cross-listing, premium and buyback context."
+    },
+    "skills/alphagbm-data-macro": {
+      "name": "alphagbm-data-macro",
+      "description": "Read macro, energy and policy event records; not a complete economic time-series database."
+    },
+    "skills/alphagbm-data-ndx-history": {
+      "name": "alphagbm-data-ndx-history",
+      "description": "Query the published NDX snapshot: status, constituents, membership, changes and observations."
+    },
+    "skills/alphagbm-data-news": {
+      "name": "alphagbm-data-news",
+      "description": "Retrieve published financial news by topic or company; not research reports."
+    },
+    "skills/alphagbm-data-options-activity": {
+      "name": "alphagbm-data-options-activity",
+      "description": "Retrieve volume and open interest for one underlying and expiry."
+    },
+    "skills/alphagbm-data-options-chain": {
+      "name": "alphagbm-data-options-chain",
+      "description": "Retrieve a single expiry option chain with available quotes, IV and Greeks."
+    },
+    "skills/alphagbm-data-predictions": {
+      "name": "alphagbm-data-predictions",
+      "description": "Retrieve one prediction contract, its outcome prices and settlement rules."
+    },
+    "skills/alphagbm-data-reports": {
+      "name": "alphagbm-data-reports",
+      "description": "Retrieve AlphaGBM research records using shared account allowance."
+    },
+    "skills/alphagbm-data-sentiment": {
+      "name": "alphagbm-data-sentiment",
+      "description": "Retrieve dated VIX, VHSI and China technology-growth indicators using shared account allowance."
+    },
+    "skills/alphagbm-data-social": {
+      "name": "alphagbm-data-social",
+      "description": "Availability guide (external service not released): Find technology and investing social discussion data; no continuous collection service is released."
+    },
+    "skills/alphagbm-data-stocks": {
+      "name": "alphagbm-data-stocks",
+      "description": "Retrieve current provider stock quotes and fundamentals without generating analysis."
+    },
+    "skills/alphagbm-data-supply-chain": {
+      "name": "alphagbm-data-supply-chain",
+      "description": "Query company relationships from the published customer supply-chain snapshot."
+    },
+    "skills/alphagbm-guide": {
+      "name": "alphagbm-guide",
+      "description": "Choose an AlphaGBM task or dataset, set up your AI host and understand account access; not an instruction to install everything."
+    },
+    "skills/alphagbm-opportunities": {
+      "name": "alphagbm-opportunities",
+      "description": "Read dated stock or option opportunities from the same published feeds as the website."
+    },
+    "skills/alphagbm-option-analysis": {
+      "name": "alphagbm-option-analysis",
+      "description": "Analyze one exact option contract using AlphaGBM website scores."
+    },
+    "skills/alphagbm-option-strategies": {
+      "name": "alphagbm-option-strategies",
+      "description": "Evaluate cash-secured puts, covered calls, put credit spreads and collars with explicit holdings and expiry payoff."
+    },
+    "skills/alphagbm-options-course": {
+      "name": "alphagbm-options-course",
+      "description": "Learn options using the actual 14-chapter AlphaGBM curriculum, public reading and access-labelled exercises."
+    },
+    "skills/alphagbm-prediction-research": {
+      "name": "alphagbm-prediction-research",
+      "description": "Explain one prediction contract using its actual outcome prices and settlement rules."
+    },
+    "skills/alphagbm-stock-research": {
       "name": "alphagbm-stock-research",
-      "description": "Connect fundamentals, sentiment and risk to supporting and opposing evidence. Use when the user asks to stock opportunities with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos. Also use for an explicitly requested offline synthetic stock-split demonstration…"
+      "description": "Analyze one stock using the existing AlphaGBM stock workflow; distinguish raw data requests from research."
     },
-    "skills/digital-assets/alphagbm-polymarket": {
-      "name": "alphagbm-polymarket",
-      "description": "Prediction Markets reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-bps-backtest": {
-      "name": "alphagbm-bps-backtest",
-      "description": "Put-spread Backtest reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-earnings-crush": {
-      "name": "alphagbm-earnings-crush",
-      "description": "Earnings IV Crush reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-greeks": {
-      "name": "alphagbm-greeks",
-      "description": "Greeks reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-hedge-advisor": {
-      "name": "alphagbm-hedge-advisor",
-      "description": "Hedging Scenarios reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-iv-rank": {
-      "name": "alphagbm-iv-rank",
-      "description": "Volatility Snapshot via the published AlphaGBM interface. Use for this focused function, not as a promise that every website API accepts API keys."
-    },
-    "skills/options/alphagbm-options-score": {
-      "name": "alphagbm-options-score",
-      "description": "Options Score via the published AlphaGBM interface. Use for this focused function, not as a promise that every website API accepts API keys."
-    },
-    "skills/options/alphagbm-options-strategy": {
-      "name": "alphagbm-options-strategy",
-      "description": "Strategy Builder reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-pnl-simulator": {
-      "name": "alphagbm-pnl-simulator",
-      "description": "Payoff Simulation reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-unusual-activity": {
-      "name": "alphagbm-unusual-activity",
-      "description": "Unusual Options Activity reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-vol-smile": {
-      "name": "alphagbm-vol-smile",
-      "description": "Volatility Smile reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/options/alphagbm-vol-surface": {
-      "name": "alphagbm-vol-surface",
-      "description": "Volatility Surface reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/stocks/alphagbm-causal-research": {
-      "name": "alphagbm-causal-research",
-      "description": "Trace an investment or industry thesis through demand, funding and timing; verify original evidence, reconcile numbers, execute small calculations and seek counterevidence. Use for cross-report causal research, competing explanations, thesis invalidation, 产业因果研究 or 产业主线穿透研究, not a single-report…"
-    },
-    "skills/stocks/alphagbm-dca-plan": {
-      "name": "alphagbm-dca-plan",
-      "description": "Build a contribution schedule and calculate a supplied price-path cost basis without predicting returns. Use when the user asks to dollar-cost averaging with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
-    },
-    "skills/stocks/alphagbm-dividend-strategy": {
-      "name": "alphagbm-dividend-strategy",
-      "description": "Score Hong Kong and China A-share dividend candidates across yield quality, durability, cash flow, valuation and momentum. Use when the user asks to dividend strategy with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
-    },
-    "skills/stocks/alphagbm-etf-strategy": {
-      "name": "alphagbm-etf-strategy",
-      "description": "Score ETF trend, risk, liquidity, cost and available tracking and theme signals while preserving data gaps. Use when the user asks to etf strategy with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
-    },
-    "skills/stocks/alphagbm-grid-plan": {
-      "name": "alphagbm-grid-plan",
-      "description": "Build an auditable grid from a price range, current price and capital. Use when the user asks to grid plan with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
-    },
-    "skills/stocks/alphagbm-market-sentiment": {
-      "name": "alphagbm-market-sentiment",
-      "description": "Market Sentiment reference method. Use when studying this focused method, not to run an API request. External API-key access for its legacy endpoints is not published in this release."
-    },
-    "skills/stocks/alphagbm-momentum-following": {
-      "name": "alphagbm-momentum-following",
-      "description": "Score observed price trend, confirmation, risk and participation without forecasting a price. Use when the user asks to momentum following with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
-    },
-    "skills/stocks/alphagbm-research-reader": {
-      "name": "alphagbm-research-reader",
-      "description": "Find published research and institutional views with sources, dates and related assets. Use when the user asks to research reports with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
-    },
-    "skills/stocks/alphagbm-smart-money": {
-      "name": "alphagbm-smart-money",
-      "description": "Aggregate user-supplied disclosed buys and sells by source without automatically copying trades. Use when the user asks to smart money tracking with AlphaGBM. Use the bundled Python runner; never silently replace real results with demos."
-    },
-    "skills/stocks/alphagbm-stock-analysis": {
-      "name": "alphagbm-stock-analysis",
-      "description": "Stock Analysis via the published AlphaGBM interface. Use for this focused function, not as a promise that every website API accepts API keys."
+    "skills/alphagbm-stocks-course": {
+      "name": "alphagbm-stocks-course",
+      "description": "Learn stock research using the actual 21-chapter AlphaGBM curriculum, public reading and access-labelled exercises."
     }
   }
 }

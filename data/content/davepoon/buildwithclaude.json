@@ -68,6 +68,10 @@
       "name": "agentwhy-session-audit",
       "description": "Checks which private files (.env, keys, secrets) Claude Code and its subagents reached in this project, whether a value came into an agent's context, and which key to change, by running the open source agentwhy CLI over the session records Claude Code already keeps on disk. Use when the user asks…"
     },
+    "plugins/all-skills/skills/ai-crawler-robots-audit": {
+      "name": "ai-crawler-robots-audit",
+      "description": "Audit any website's robots.txt, llms.txt, and sitemap.xml access rules for AI search and training crawlers (GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, PerplexityBot, Google-Extended) before launching SEO or GEO updates."
+    },
     "plugins/all-skills/skills/ai-science-evidence": {
       "name": "ai-science-evidence",
       "description": "Trace AI-enabled scientific findings to original papers and distinguish the AI role, what the study tested, and what remains unshown."
@@ -87,6 +91,10 @@
     "plugins/all-skills/skills/anti-ui-slop": {
       "name": "anti-ui-slop",
       "description": "Stop coding agents from shipping generic UI. Use UIZZE's 800,000+ real web and iOS screens to build product-specific interfaces, define a design contract, cover required states, and run a hard finish gate. Use for web or iOS UI design, implementation, redesign, critique, and pre-ship review in…"
+    },
+    "plugins/all-skills/skills/apify-find-hiring-manager": {
+      "name": "apify-find-hiring-manager",
+      "description": "Find the hiring manager, the recruiter, and the best people to ask for a referral for one job posting you are applying to, with evidence for each person and outreach drafts. Use when someone says find the hiring manager for this job, who is hiring for this role, who should I contact about this job,…"
     },
     "plugins/all-skills/skills/apify-product-lookup": {
       "name": "apify-product-lookup",
@@ -227,14 +235,6 @@
     "plugins/all-skills/skills/competitive-ads-extractor": {
       "name": "competitive-ads-extractor",
       "description": "Extracts and analyzes competitors' ads from ad libraries (Facebook, LinkedIn, etc.) to understand what messaging, problems, and creative approaches are working. Helps inspire and improve your own ad campaigns."
-    },
-    "plugins/all-skills/skills/competitor-research": {
-      "name": "competitor-research",
-      "description": "Research competitor products, launch history, and acquisition evidence from public sources or supplied materials. Use when evaluating growth claims, comparing competitors, or choosing growth experiments. Produces a cited brief that separates observations, attributed claims, estimates, and…"
-    },
-    "plugins/all-skills/skills/confluence-automation": {
-      "name": "confluence-automation",
-      "description": "Automate Confluence page creation, content search, space management, labels, and hierarchy navigation via Rube MCP (Composio). Always search tools first for current schemas."
     }
   }
 }

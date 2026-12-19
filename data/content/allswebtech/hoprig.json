@@ -1,0 +1,56 @@
+{
+  "skills": {
+    "packages/hoprig-skill/skill": {
+      "name": "hoprig",
+      "description": "Use Hoprig on this computer: check the setup, sessions, providers and usage limits, continue a session on another provider, keep tasks, manage projects, computers and skills. Use when the user mentions Hoprig, hop, a usage limit or another provider, or a file or command names hoprig."
+    },
+    "site/content": {
+      "name": "",
+      "description": "A skill that teaches an AI coding tool to use Hoprig: check the setup, see providers and limits, continue a session elsewhere, look before acting."
+    },
+    "skills/adopt-projects": {
+      "name": "adopt-projects",
+      "description": "Brings the projects a computer already has into the Hoprig workspace layout - looks only in the folders you name, suggests one plan per project, and arranges each by a proved copy after your yes. The commands do the mechanical part (hoprig adopt scan, plan, apply, verify); this skill does the…"
+    },
+    "skills/coding-tools-and-updates": {
+      "name": "coding-tools-and-updates",
+      "description": "Which coding tools a computer has and whether anything is out of date; install, update or turn on or off a coding tool, or update Hoprig, when the owner asks. Use for 'is OpenCode installed', 'any updates', 'update Claude Code', 'install OpenCode', 'turn OpenCode off'."
+    },
+    "skills/get-coding-done": {
+      "name": "get-coding-done",
+      "description": "Get a coding task done in a project by a chat with a coding tool and report back: fix a failing test, build a feature, review code. Use whenever the owner asks for work in a project folder."
+    },
+    "skills/handle-usage-limit": {
+      "name": "handle-usage-limit",
+      "description": "A session reached a provider's usage limit: move it to the best allowed provider so the work carries on, and say why. Use when a session shows status limit or the owner says a session hit its limit."
+    },
+    "skills/morning-status": {
+      "name": "morning-status",
+      "description": "A morning status of all computers: online or not, load, memory and disk, Claude Code versions, providers and limits, sessions and what needs the owner. Use for 'morning status', 'how are my machines', 'status of everything'."
+    },
+    "skills/plan-work": {
+      "name": "plan-work",
+      "description": "Turns a goal of the owner into a short research note and a PROPOSED plan with milestones and dated tasks, each with a role and a done-check, and creates nothing until the owner says yes. Use when the owner states a goal or a project with an end (\"launch X by a date\", \"make Y work\"), asks for a…"
+    },
+    "skills/triage-sessions": {
+      "name": "triage-sessions",
+      "description": "Find what needs the owner now across all sessions and computers: questions waiting, permission prompts, usage limits, finished work. Use for 'what needs me', 'anything stuck', 'status of my sessions'."
+    },
+    "skills/ui-ux-design": {
+      "name": "ui-ux-design",
+      "description": "Designs or redesigns a UI and its flow, from research of similar products to screens built in the project's stack and checked in a real browser. Use when asked for a new UI, a redesign, a design system, a landing page, app screens, a clearer flow, or to rebuild an app's look."
+    },
+    "templates/skills/hoprig": {
+      "name": "hoprig",
+      "description": "Use Hoprig on this computer: check the setup, sessions, providers and usage limits, continue a session on another provider, keep tasks, manage projects, computers and skills. Use when the user mentions Hoprig, hop, a usage limit or another provider, or a file or command names hoprig."
+    },
+    "templates/skills/new-project": {
+      "name": "new-project",
+      "description": "Sets up a new project from its owner's brief - asks once, writes the plan, then builds it. Use when a project is new or empty, docs/brief.md exists and nothing is built, the owner says \"new project\", and in every later session of a project set up with it."
+    },
+    "templates/skills/sixpanel": {
+      "name": "sixpanel",
+      "description": "SixPanel is a self-hosted server and hosting control panel for Ubuntu and Debian. This skill lets an agent install SixPanel on a VPS, deploy websites and apps (static, PHP, WordPress, Node.js, Python, Java, Docker, reverse proxy, 6amMart) from git or a zip, write sixpanel.json, add domains and free…"
+    }
+  }
+}

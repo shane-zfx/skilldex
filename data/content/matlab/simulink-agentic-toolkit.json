@@ -12,6 +12,10 @@
       "name": "simulink-code-inspector-check-compatibility",
       "description": "Use when you need to verify a Simulink model is compatible with SLCI code inspection, or to apply fixes for identified incompatibilities. Checks model configuration, identifies incompatibilities, and explains why each constraint is required for verification. Also invoked by…"
     },
+    "skills-catalog/code-generation/simulink-code-inspector-reduce-model": {
+      "name": "simulink-code-inspector-reduce-model",
+      "description": "Reduce a Simulink model to a minimal reproduction of SLCI inspection failures. Identify which blocks failed, then simplify the model by removing all blocks not connected to the failure — producing a compact, compilable model that still exhibits the same SLCI issues. Use when asked to: \"reduce model…"
+    },
     "skills-catalog/code-generation/simulink-code-inspector-trace-inspection-failure": {
       "name": "simulink-code-inspector-trace-inspection-failure",
       "description": "Use when SLCI code inspection has failed due to compatibility issues and you need to diagnose the incompatibilities. Traces inspection failures back to root-cause incompatibility settings or known limitations by matching failed code lines against known incorrect code generation patterns and…"
@@ -152,6 +156,10 @@
       "name": "simulink-build-streaming-dsp-model",
       "description": "Building or editing Simulink (.slx) models that stream signals in frames using DSP System Toolbox — audio, vibration, radar, comms. Use when the prompt names a Simulink block (Discrete FIR Filter, Buffer, Unbuffer, Rate Transition, Downsample, Upsample, Sample-Rate Converter, FIR Decimation, Time…"
     },
+    "skills-catalog/simulink-block-and-blockset-authoring/simulink-author-audit-mask": {
+      "name": "simulink-author-audit-mask",
+      "description": "Create, modify, audit and debug Simulink block masks with the Simulink.Mask API: mask parameters, dialogs, callbacks, initialization code, constraints, drawing commands, and tunability of mask parameters in generated code. Load it before you answer any question about how a mask behaves, including…"
+    },
     "skills-catalog/simulink-block-and-blockset-authoring/simulink-create-block-icon": {
       "name": "simulink-create-block-icon",
       "description": "Create and register Simulink block icons programmatically. Use when asked to create an icon, generate a block icon, design an SVG icon for a Simulink block, register an icon, or help with IconEditor features like visibility conditions, layout constraints, parts, port labels, dynamic text, or block…"
@@ -211,6 +219,10 @@
     "skills-catalog/verification-validation-and-test/model-advisor-check-model-compliance": {
       "name": "model-advisor-check-model-compliance",
       "description": "Use this skill when the user asks to check Simulink model compliance against a standard (MISRA, MAB, JMAAB, ISO, DO, IEC, EN, CERT C/CWE, AUTOSAR, Simulink Code Inspector (SLCI)), wants to run Model Advisor checks, or needs a compliance report with fix suggestions. For JMAAB/MAB, supplement…"
+    },
+    "skills-catalog/verification-validation-and-test/simulink-author-test-inputs": {
+      "name": "simulink-author-test-inputs",
+      "description": "Author input signals for a Simulink Test case, then attach and map them to it. Only for a test case: for a Dataset or External Inputs passed to a plain sim() run, use simulink-simulate-model instead. Use when a test needs authored inputs, needs to exercise dynamic or transient behavior, needs to…"
     },
     "skills-catalog/verification-validation-and-test/simulink-collect-metrics": {
       "name": "simulink-collect-metrics",

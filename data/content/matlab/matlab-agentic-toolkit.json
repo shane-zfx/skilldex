@@ -90,7 +90,7 @@
     },
     "skills-catalog/code-generation/matlab-deploy-ai-model": {
       "name": "matlab-deploy-ai-model",
-      "description": "Generate C/C++ or CUDA code from an AI model (PyTorch, LiteRT) using MATLAB Coder or GPU Coder. Use when the user wants to integrate an AI model into an application with code generation as the end goal — generating MEX, CUDA MEX, static library, dynamic library, or executable — or using the model…"
+      "description": "Generate C/C++ or CUDA code from an AI model (PyTorch, LiteRT, dlnetwork) with MATLAB Coder or GPU Coder. Use when integrating an AI model into an application with code generation as the end goal — MEX, library, or executable — when using the model in Simulink, or when refreshing a deployed…"
     },
     "skills-catalog/code-generation/matlab-deploy-embedded-code": {
       "name": "matlab-deploy-embedded-code",

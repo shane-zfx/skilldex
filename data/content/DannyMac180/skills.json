@@ -20,6 +20,10 @@
       "name": "codex-relay",
       "description": "Open one new native Codex task with a compact handoff, end this turn, and receive a single completion or blocker message back. Use when the user invokes $codex-relay and asks to open a new task, optionally naming a model or reasoning effort."
     },
+    "discover-your-genius": {
+      "name": "discover-your-genius",
+      "description": "Help someone discover a recurring creative strength in work they choose to share or through a short interview. Use when they ask to find their creative genius, understand what they keep making, or reconnect with inspiration beyond audience metrics. After their feedback, co-create a personal…"
+    },
     "earn-your-tokens": {
       "name": "earn-your-tokens",
       "description": "Audit agent-facing prose in a repo, replace enforceable rules with code, lints, and tests, and run a blinded ablation eval to prune whatever fails to earn its context window."

@@ -8,6 +8,54 @@
       "name": "accelerated-computing-cugraph",
       "description": "Accelerate existing graph analytics workflows with NVIDIA cuGraph and pylibcugraph, preserving graph semantics and validating GPU results. Use for PageRank, traversal, community detection, centrality, similarity, and single- or multi-node GPU graph analytics; route GNN training requests to the…"
     },
+    "skills/ai4m-afx-sdk-dev": {
+      "name": "ai4m-afx-sdk-dev",
+      "description": "Use for NVIDIA Audio Effects (AFX) C/C++ integration, code review or fixes: NvAFX_* lifecycle, buffers, streams and sample I/O."
+    },
+    "skills/ai4m-afx-sdk-run": {
+      "name": "ai4m-afx-sdk-run",
+      "description": "Use for NVIDIA Audio Effects (AFX) WAV sample runs, effect or chain selection, and Windows or Linux sample configuration."
+    },
+    "skills/ai4m-afx-sdk-setup": {
+      "name": "ai4m-afx-sdk-setup",
+      "description": "Use to set up NVIDIA Audio Effects (AFX) Core, features, models and samples, build a sample, or stage an offline bundle."
+    },
+    "skills/ai4m-afx-sdk-troubleshoot": {
+      "name": "ai4m-afx-sdk-troubleshoot",
+      "description": "Use to diagnose NVIDIA AFX setup, loader, API, audio and performance failures; chat-only hypotheses, user-run checks and retry/verification plans."
+    },
+    "skills/ai4m-ar-sdk-dev": {
+      "name": "ai4m-ar-sdk-dev",
+      "description": "Use when writing or reviewing C or C++ code calling the NVIDIA Augmented Reality (AR) SDK. Not for install (ai4m-ar-sdk-setup), sample runs (ai4m-ar-sdk-run) or errors (ai4m-ar-sdk-troubleshoot)."
+    },
+    "skills/ai4m-ar-sdk-run": {
+      "name": "ai4m-ar-sdk-run",
+      "description": "Use when running NVIDIA Augmented Reality (AR) SDK sample apps on videos without code. Not for install (ai4m-ar-sdk-setup), code (ai4m-ar-sdk-dev) or errors (ai4m-ar-sdk-troubleshoot)."
+    },
+    "skills/ai4m-ar-sdk-setup": {
+      "name": "ai4m-ar-sdk-setup",
+      "description": "Use when installing the NVIDIA Augmented Reality (AR) SDK, features and models, or building samples. Not for runs (ai4m-ar-sdk-run), code (ai4m-ar-sdk-dev) or errors (ai4m-ar-sdk-troubleshoot)."
+    },
+    "skills/ai4m-ar-sdk-troubleshoot": {
+      "name": "ai4m-ar-sdk-troubleshoot",
+      "description": "Use when the NVIDIA Augmented Reality (AR) SDK or samples fail: errors, crashes, bad output, slowness. Not for new installs (ai4m-ar-sdk-setup), runs (ai4m-ar-sdk-run) or code (ai4m-ar-sdk-dev)."
+    },
+    "skills/ai4m-vfx-sdk-dev": {
+      "name": "ai4m-vfx-sdk-dev",
+      "description": "Use when writing, fixing, reviewing or porting C or C++ code that calls the NVIDIA Video Effects (VFX) SDK (NvVFX_* and NvCVImage_* functions): a new app, an effect added to an existing pipeline, or a CMake integration. Produces code checked against the installed headers and samples. Do not use for…"
+    },
+    "skills/ai4m-vfx-sdk-run": {
+      "name": "ai4m-vfx-sdk-run",
+      "description": "Use when running NVIDIA Video Effects (VFX) SDK sample apps on images or videos without code. Not for install (ai4m-vfx-sdk-setup), code (ai4m-vfx-sdk-dev) or errors (ai4m-vfx-sdk-troubleshoot)."
+    },
+    "skills/ai4m-vfx-sdk-setup": {
+      "name": "ai4m-vfx-sdk-setup",
+      "description": "Use when installing or setting up the NVIDIA Video Effects (VFX) SDK: SDK Core, features and models from NGC, building the VFX SDK samples, Triton client setup, and a first smoke test. Not for running samples on the user's own media (ai4m-vfx-sdk-run), diagnosing errors after setup…"
+    },
+    "skills/ai4m-vfx-sdk-troubleshoot": {
+      "name": "ai4m-vfx-sdk-troubleshoot",
+      "description": "Use when diagnosing errors, crashes, wrong output or slow performance in the NVIDIA Video Effects (VFX) SDK or its samples. Not for install (ai4m-vfx-sdk-setup), runs (ai4m-vfx-sdk-run) or code (ai4m-vfx-sdk-dev)."
+    },
     "skills/aisim-deployment-search": {
       "name": "aisim-deployment-search",
       "description": "Ranks serving configs for one model on a GPU type and budget already chosen, simulated on CPU with AISim. Not for sizing (how many GPUs a load needs, or whether a GPU count can carry it); use aisim-gpu-selection-and-sizing. Not for published recipes or running deployments."
@@ -191,54 +239,6 @@
     "skills/bionemo-parabricks": {
       "name": "parabricks",
       "description": "Plan NVIDIA Parabricks pbrun commands, translate CPU options and check runtime readiness. Use for individual tools, including planning-only questions."
-    },
-    "skills/bionemo-proteinmpnn-nim": {
-      "name": "proteinmpnn-nim",
-      "description": "Run ProteinMPNN inverse folding via NVIDIA NIM to design protein sequences for a target backbone. Sends user-provided PDB files and design parameters to NVIDIA's hosted API, authenticated with an environment API key, or to a user-selected local NIM. Use for sequence design, backbone redesign, fixed…"
-    },
-    "skills/bionemo-rfd4-proteina-nim": {
-      "name": "rfd4-proteina-nim",
-      "description": "Run RFD4-Proteina NIM for joint protein structure and sequence design, conditioned generation, and reward-guided search using the NVIDIA hosted API or a self-hosted NIM. Not for the older RFdiffusion contigs API."
-    },
-    "skills/bionemo-rfdiffusion-nim": {
-      "name": "rfdiffusion-nim",
-      "description": "Run RFDiffusion protein backbone design via NVIDIA NIM. Use for de novo protein backbones, motif scaffolding, binder design, hotspot residues, contigs syntax, diffusion steps, hosted NVIDIA API calls, local Docker deployment, and PDB backbone outputs for ProteinMPNN sequence design."
-    },
-    "skills/cccl": {
-      "name": "cccl",
-      "description": "Use for CUDA C++ work. Use when asked to \"write a kernel that ...\". Use before hand-writing a CUDA kernel for something CCCL provides or can be composed of: sum/min/max/argmax reductions, prefix sums, sorting, top-k, histograms, stream compaction, per-segment or per-key reductions, search, merge,…"
-    },
-    "skills/cdf-anomalygen": {
-      "name": "cdf-anomalygen",
-      "description": "Use when running the CDF AnomalyGen pipeline over a defect dataset — mask placement, fine-tuning, synthetic defect-image generation (SDG), evaluation, quality refinement, and pseudo-labeling — even when the user names only one stage."
-    },
-    "skills/cdf-augmentation": {
-      "name": "cdf-augmentation",
-      "description": "Use when authoring or validating Cosmos Data Factory (CDF) augmentation YAML configs, or running remote Cosmos Transfer (including Cosmos3 WSM controls), Cosmos Predict, image-edit, or image-to-video inference."
-    },
-    "skills/cdf-auto-labeling": {
-      "name": "cdf-auto-labeling",
-      "description": "Use when a user needs to get started with CDF Auto-Labeling, plan a scenario, run or debug a shipped cookbook, author prompts or cookbooks, migrate a pipeline, configure a stage, or pull the prebuilt stage containers from NGC (nvcr.io). Confirm critical inputs (data path, output path, endpoints)…"
-    },
-    "skills/cdf-autonomous-vehicle-dataset-generation": {
-      "name": "cdf-autonomous-vehicle-dataset-generation",
-      "description": "Prepare payloads, run and monitor the Autonomous Vehicle Dataset Generation Airflow workflow, and inspect results for driving-clip retrieval and Cosmos3-Nano variants. Existing clips with no retrieval use cdf-video-data-augmentation; seed-image event or anomaly generation uses…"
-    },
-    "skills/cdf-curation-and-retrieval": {
-      "name": "cdf-curation-and-retrieval",
-      "description": "NVIDIA CDF curation and retrieval. Cosmos Curator video and image pipelines (split, dedup, shard, annotate) with filtering, captioning, and embedding. Cosmos Dataset Search ingest, search, and capability qualification. TAO data mining embeddings and neighbor matching. Ships domain event catalogs,…"
-    },
-    "skills/cdf-defect-image-generation": {
-      "name": "cdf-defect-image-generation",
-      "description": "Generate synthetic PCB inspection images on Kubernetes with the SMT Defect Image Generation (DIG) DAG in CDF Orchestration. The DAG renders components in simulation, turns the renders into realistic golden images (sim2real), and uses AnomalyGen to add texture defects such as solder bridges, excess…"
-    },
-    "skills/cdf-event-video-generation": {
-      "name": "cdf-event-video-generation",
-      "description": "Run the CDF Orchestration Event Video Generation DAG on Kubernetes or OSMO - image-to-video anomaly generation, auto-labeling, and anomaly dataset generation. Select for requests about event video generation, anomaly video generation, image-to-video synthesis, Cosmos3 image2video, anomaly dataset…"
-    },
-    "skills/cdf-image-attribute-augmentation": {
-      "name": "cdf-image-attribute-augmentation",
-      "description": "Run the CDF Orchestration Image Attribute Augmentation DAG on Kubernetes - person-crop clothing augmentation, attribute search, and augmented dataset generation. Select for requests about image attribute augmentation, person attribute search, person re-identification data, clothing augmentation,…"
     }
   }
 }

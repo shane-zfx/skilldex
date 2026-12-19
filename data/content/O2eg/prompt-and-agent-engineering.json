@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "skills/architecture-review": {
+      "name": "architecture-review",
+      "description": "Review a change for duplicated behavior, conflicting sources of truth, broken module boundaries, compatibility risks or abstractions that add maintenance cost."
+    },
+    "skills/autonomous-task": {
+      "name": "autonomous-task",
+      "description": "Plan, run or resume bounded unattended agent work such as an overnight audit, a coverage target or a batch of independent changes. Use when a person will be unavailable between steps."
+    },
+    "skills/engineering-mentor": {
+      "name": "engineering-mentor",
+      "description": "Help an engineer understand unfamiliar or agent-written code, practice debugging, test their own design, or regain a working model of a rapidly changing system."
+    },
+    "skills/engineering-workflow": {
+      "name": "engineering-workflow",
+      "description": "Choose the next engineering step when work stalls or spans phases such as a handoff, an unattended run, slow CI, review or release verification."
+    },
+    "skills/external-operation-safety": {
+      "name": "external-operation-safety",
+      "description": "Check authority before changing an external system and reconcile an uncertain outcome after a timeout, lost response or interrupted session. Use before retrying a create, publish or migration operation."
+    },
+    "skills/harness-evolution": {
+      "name": "harness-evolution",
+      "description": "Consolidate repeated API, UI or worker checks into a project harness, or investigate slow local, CI and staging feedback without losing defect detection."
+    },
+    "skills/incremental-development": {
+      "name": "incremental-development",
+      "description": "Deliver independently verifiable increments, coordinate parallel changes before editing, hand off work or resume after context compaction or interruption."
+    },
+    "skills/project-knowledge": {
+      "name": "project-knowledge",
+      "description": "Extract a reusable project convention, synchronize specifications and generated documentation, or verify that the published commands actually work."
+    },
+    "skills/project-onboarding": {
+      "name": "project-onboarding",
+      "description": "Map an unfamiliar repository or subsystem before a change, identify project instructions and find a safe, repeatable way to verify one user-visible behavior."
+    },
+    "skills/release-verification": {
+      "name": "release-verification",
+      "description": "Verify a release candidate across local checks, CI and staging, identify the build that handled a request, or assess a canary or rollback. Use for delivery evidence and release decisions."
+    },
+    "skills/skill-update-safety": {
+      "name": "skill-update-safety",
+      "description": "Review a third-party agent skill or MCP tool before installation, execution or upgrade. Check its origin, bundled code, dependencies and changes in access or behavior."
+    },
+    "skills/stabilization-review": {
+      "name": "stabilization-review",
+      "description": "Decide whether to continue feature work, pause or stop. Assess review capacity and choose review depth for large changes that mix handwritten and generated code."
+    },
+    "skills/task-design": {
+      "name": "task-design",
+      "description": "Check a proposed feature, design or agent task before implementation when the goal, constraints, existing behavior or acceptance criteria are unclear."
+    },
+    "skills/test-audit": {
+      "name": "test-audit",
+      "description": "Audit a test suite for missed defects or rejection of valid implementations when coverage increases, assertions change or the same agent writes code and tests."
+    },
+    "skills/ui-consistency": {
+      "name": "ui-consistency",
+      "description": "Create or review dialogs, forms and screens against established UI patterns. Use for interaction and visual regressions, UI kit migrations, screenshot changes or consistency audits."
+    },
+    "skills/workflow-evaluation": {
+      "name": "workflow-evaluation",
+      "description": "Compare coding agents, clients, prompts, project rules or skills on matched engineering tasks. Use to assess a workflow change or verify that a team can switch tools and still complete its checks."
+    }
+  }
+}

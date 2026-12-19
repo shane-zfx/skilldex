@@ -138,7 +138,7 @@
     },
     "skills/gpt-review": {
       "name": "gpt-review",
-      "description": "Launch an independent GPT-6.3-Astra code review through Codex first (Cursor CLI as backup) and return it verbatim. Use for /gpt-review, or when the user or another agent asks for a GPT review."
+      "description": "Launch an independent GPT-6.3-Astra code review at Max reasoning through Codex first (Cursor CLI as backup) and return it verbatim. Use for /gpt-review, or when the user or another agent asks for a GPT review."
     },
     "skills/handoff": {
       "name": "handoff",

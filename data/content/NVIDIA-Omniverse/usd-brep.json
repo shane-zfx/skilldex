@@ -2,7 +2,7 @@
   "skills": {
     ".agents/skills/smlib-brep-model": {
       "name": "smlib-brep-model",
-      "description": "Use for internal SMLib SmBrep model questions, validity and AssertValid audits, topology code and tests, or SmBrepData/BrepArray translation. Do not use for ordinary SM_API or Python operation usage."
+      "description": "Use for internal SMLib SmBrep model questions, validity and AssertValid audits, topology code and tests, or SmBrepData/PrelimBrep translation. Do not use for ordinary SM_API or Python operation usage."
     },
     ".agents/skills/smlib-kernel-booleans": {
       "name": "smlib-kernel-booleans",
@@ -62,15 +62,15 @@
     },
     ".agents/skills/usd-brep-data-author": {
       "name": "usd-brep-data-author",
-      "description": "Use when authoring or debugging `source/BREP_USD_DATA` USD BrepArray translation: packed `UsdBrepArrayData` read/write, the omniSolid codeless schema, applied/multi-apply API schemas, `HasAPI` detection, and direct Sdf authoring under `SdfChangeBlock`. Do not use for kernel BRep algorithms,…"
+      "description": "Use when authoring or debugging `source/BREP_USD_DATA` USD PrelimBrep translation: packed `UsdBrepPrimData` read/write, the omniSolid codeless schema, applied/multi-apply API schemas, `HasAPI` detection, and direct Sdf authoring under `SdfChangeBlock`. Do not use for kernel BRep algorithms,…"
     },
     ".agents/skills/usd-brep-occt-translation": {
       "name": "usd-brep-occt-translation",
-      "description": "Debug and modify OpenCASCADE `.brep` import/export through `source/OCCT_BREP_IMPORT`, `source/OCCT_BREP_EXPORT`, USD BrepArray, and SMLib. Use for topology orientation, analytic or NURBS geometry, parameter ranges, periodic seams, pcurves, tolerances, open or mixed components, and OCCT round trips.…"
+      "description": "Debug and modify OpenCASCADE `.brep` import/export through `source/OCCT_BREP_IMPORT`, `source/OCCT_BREP_EXPORT`, USD PrelimBrep, and SMLib. Use for topology orientation, analytic or NURBS geometry, parameter ranges, periodic seams, pcurves, tolerances, open or mixed components, and OCCT round…"
     },
     ".agents/skills/usd-brep-schema": {
       "name": "usd-brep-schema",
-      "description": "Use for questions, asset compliance checks, validator drift audits, and code or tests involving the proposed OmniSolid USD BrepArray schema."
+      "description": "Use for questions, asset compliance checks, validator drift audits, and code or tests involving the proposed OmniSolid USD PrelimBrep schema."
     },
     ".agents/skills/usd-brep-test-selection": {
       "name": "usd-brep-test-selection",

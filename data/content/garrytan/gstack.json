@@ -50,6 +50,10 @@
       "description": "OpenAI Codex CLI wrapper: three modes. Use for: codex review, second opinion, outside voice challenge. (gstack)",
       "zh": "封装 OpenAI Codex CLI，用来评审和听第二意见"
     },
+    "complexity-killer": {
+      "name": "complexity-killer",
+      "description": "Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack)"
+    },
     "context-restore": {
       "name": "context-restore",
       "description": "Restore working context from /context-save. Use for: resume where i left off, restore context, where was i. (gstack)",
@@ -266,8 +270,7 @@
     },
     "runaway-stopper": {
       "name": "runaway-stopper",
-      "description": "Find runaway Capy threads and subagents, stop or rotate them safely, and prevent repeats. Use for: find runaway threads, stop runaway jobs. (gstack)",
-      "zh": "找出失控的线程和子 agent，安全地停掉"
+      "description": "Observe Capy thread/subagent spend and stalls; stop or rotate stuck jobs safely. Use for: find runaway threads, stop runaway jobs. (gstack)"
     },
     "scrape": {
       "name": "scrape",
@@ -293,11 +296,6 @@
       "name": "gstack-ship",
       "description": "Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)",
       "zh": "发布：合并基线、跑测试、评审、改版本号、建 PR"
-    },
-    "skillify": {
-      "name": "skillify",
-      "description": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)",
-      "zh": "把刚成功的抓取流程固化成一个浏览器 skill"
     }
   }
 }

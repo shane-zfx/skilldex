@@ -30,7 +30,7 @@
     },
     "skills/rookie/tidy": {
       "name": "tidy",
-      "description": "给项目做大扫除，减少 agent 每次要读的东西：同一条规矩收成一处、清掉死代码和废话注释、装上文件大小钩子、给 AGENTS.md 和工具瘦身。用在 agent 越用越笨、改东忘西、项目变大之后，或者用户说整理项目、大扫除、tidy 时。"
+      "description": "给项目做大扫除，减少 agent 每次要读的东西：同一条规矩收成一处、清掉死代码、废话注释和不用的 worktree、装上文件大小钩子、给 AGENTS.md 和工具瘦身。用在 agent 越用越笨、改东忘西、项目变大之后，或者用户说整理项目、大扫除、tidy、清理 worktree 时。"
     }
   }
 }

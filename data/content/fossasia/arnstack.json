@@ -1,0 +1,100 @@
+{
+  "skills": {
+    "skills/agy-loop": {
+      "name": "agy-loop",
+      "description": "Review a code change with a Gemini model from Antigravity, fix confirmed findings, and re-review until the final diff is approved or the review budget ends. Use for \"agy loop\" or when full-send calls it."
+    },
+    "skills/babysit-pr": {
+      "name": "babysit-pr",
+      "description": "Watch a pull request through CI and review, then notify the user when it is ready for them to merge. Use when the user asks to monitor, watch, or babysit a PR."
+    },
+    "skills/build": {
+      "name": "build",
+      "description": "Implement a scoped change from an approved task or requirement. Use the existing project conventions."
+    },
+    "skills/debug": {
+      "name": "debug",
+      "description": "Reproduce an unexpected result, isolate its cause and verify a minimal correction."
+    },
+    "skills/design": {
+      "name": "design",
+      "description": "Design or implement a user-facing interaction with visual and usability checks."
+    },
+    "skills/file-pr": {
+      "name": "file-pr",
+      "description": "File a concise pull request. Use when the user asks to file, open, or create a PR."
+    },
+    "skills/full-send": {
+      "name": "full-send",
+      "description": "Trigger this if the user says 'full send'."
+    },
+    "skills/full-stop": {
+      "name": "full-stop",
+      "description": "Trigger this if the user says 'full stop', even as a closing \"Full stop.\" that reads like emphasis."
+    },
+    "skills/handoff": {
+      "name": "handoff",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up."
+    },
+    "skills/improve": {
+      "name": "improve",
+      "description": "Survey any codebase as a senior advisor and produce prioritized, self-contained implementation plans for OTHER models/agents to execute. Strictly read-only on source code — never implements, fixes, or refactors anything itself. Use when asked to audit a codebase, find improvement opportunities…"
+    },
+    "skills/in-your-own-words": {
+      "name": "in-your-own-words",
+      "description": "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words."
+    },
+    "skills/learn": {
+      "name": "learn",
+      "description": "Recall or refresh private project facts, check which repository conventions still apply, or learn from a correction. Use for project onboarding and explicit learning requests."
+    },
+    "skills/leaving-pr-comments": {
+      "name": "leaving-pr-comments",
+      "description": "Use whenever leaving comments on GitHub."
+    },
+    "skills/modernise": {
+      "name": "modernise",
+      "description": "For getting old prs up to date. Use when asked to rebase a pr or \"modernise\" or \"modernize\"."
+    },
+    "skills/orchestrator": {
+      "name": "orchestrator",
+      "description": "Take a BRD, product brief or epic through planning, authorized sub-agents, verification and delivery. Use for orchestrator, team lead or resuming a goal."
+    },
+    "skills/plan": {
+      "name": "plan",
+      "description": "Plan a feature end to end with the user, explain the system flow in plain language, and file a GitHub epic with linked sub-issues after approval. Use for /plan or requests to turn a feature idea into an implementation roadmap and issue breakdown."
+    },
+    "skills/reconcile-epic": {
+      "name": "reconcile-epic",
+      "description": "Reconcile an in-progress GitHub epic against its linked issues and pull requests, review open PRs, and update progress for maintainers. Use for /reconcile-epic or when asked to refresh a partially delivered epic and review its remaining work."
+    },
+    "skills/review": {
+      "name": "review",
+      "description": "Review a plan, diff or pull request independently and report supported defects without editing or publishing."
+    },
+    "skills/takeover": {
+      "name": "takeover",
+      "description": "Take over existing work. Use when the user asks to take over a PR, branch, or agent thread, or requests a takeover."
+    },
+    "skills/teach": {
+      "name": "teach",
+      "description": "Teach the architecture and behavior of a real codebase from scratch. Use for /teach, repository onboarding, and requests to understand how the system works from high-level design down to the code."
+    },
+    "skills/teach-coursework": {
+      "name": "teach-coursework",
+      "description": "Tutor a university subject or assignment from first principles. Use for lectures, readings, problem sets, labs, projects, exam prep, and help understanding or implementing coursework."
+    },
+    "skills/test": {
+      "name": "test",
+      "description": "Exercise acceptance criteria and regressions independently, or add focused tests when requested."
+    },
+    "skills/verify": {
+      "name": "verify",
+      "description": "Verify completion claims against current execution evidence before accepting work or handing it off."
+    },
+    "skills/work-later": {
+      "name": "work-later",
+      "description": "Solve an upstream GitHub issue and prepare a merge-ready pull request with both branches in your fork for later submission upstream. Use when the user says \"work-later\" or \"work later\" for an issue."
+    }
+  }
+}

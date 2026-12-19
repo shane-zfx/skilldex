@@ -108,6 +108,10 @@
       "name": "high-perf-browser",
       "description": "Optimize web performance through network protocols, resource loading, and browser rendering internals. Use when the user mentions \"my site is slow\", \"Core Web Vitals\", \"HTTP/2 or HTTP/3\", \"resource hints\", \"network latency\", \"render blocking\", \"TCP/TLS optimization\", \"service worker\",…"
     },
+    "hillclimb": {
+      "name": "hillclimb",
+      "description": "Use every time you create, write, design, or build a document, artifact, or interface (page, screen, deck, email, report): make it, then run this quality loop before delivering. It scores the output 0-10 against the rubrics of every relevant installed skill, makes the highest-gain fix, re-scores,…"
+    },
     "hooked-ux": {
       "name": "hooked-ux",
       "description": "Design habit-forming product loops using the Hook Model (Trigger, Action, Variable Reward, Investment). Use when the user mentions \"users arent coming back\", \"habit formation\", \"engagement loops\", \"habit zone\", or \"the manipulation matrix\". Also trigger when designing notification or re-engagement…"
@@ -235,10 +239,6 @@
     "system-design": {
       "name": "system-design",
       "description": "Design scalable distributed systems using structured approaches for load balancing, caching, database scaling, and message queues. Use when the user mentions \"system design\", \"scale this\", \"high availability\", \"rate limiter\", \"design a URL shortener\", \"design Twitter\", \"design Uber\", \"design a news…"
-    },
-    "team-topologies": {
-      "name": "team-topologies",
-      "description": "Organize business and technology teams for fast flow using Skelton & Pais''s \"Team Topologies\". Use when the user mentions \"team topologies\", \"Conway''s law\", \"platform team\", \"stream-aligned team\", \"team boundaries\", \"cognitive load\", \"how should we split teams\", \"who owns this service\", \"team…"
     }
   }
 }

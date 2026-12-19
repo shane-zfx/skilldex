@@ -146,7 +146,7 @@
     },
     "resources/skills/cherry-computer": {
       "name": "cherry-computer",
-      "description": "Drive native apps via Computer Use: open, inspect, type, click, screenshot. Needs OS permissions; respect user stop."
+      "description": "Drive native apps via Computer Use: locate controls, inspect, type, click and verify. Requires OS permission."
     },
     "resources/skills/cherry-tool-guide": {
       "name": "cherry-tool-guide",

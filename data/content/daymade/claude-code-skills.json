@@ -120,6 +120,10 @@
       "name": "ima-copilot",
       "description": "Installs, diagnoses, repairs, and personalizes the official Tencent IMA skill (a wrapper around upstream ima-skill, not a replacement), including fan-out search across IMA knowledge bases with priority boosting. Use when the user mentions IMA / 腾讯 IMA / ima-skill, needs IMA API key setup, 知识库搜索 /…"
     },
+    "image-region-crop-paste": {
+      "name": "image-region-crop-paste",
+      "description": "Crop a designated region out of an image (photo, scan, document), edit it, and paste it back at the recorded geometry (e.g. 158x32+632+890) so the seam is invisible — 严丝合缝, no halo ring (一圈水印). Use for crop-and-paste-back workflows, aligning a crop to a reference (像素对齐 / ECC registration),…"
+    },
     "kimi-use": {
       "name": "kimi-use",
       "description": "Two scopes: (1) drives Kimi.app via computer-use for Work/Agent data-plugin queries (天眼查、同花顺 iFinD、SEC、IMF etc.) and Chat's built-in 深度研究 report; (2) kimi-cu macOS desktop-automation playbook — AX set_value / keyboard / click channel selection, foregrounding, AX-tree recovery, form & dialog…"
@@ -235,10 +239,6 @@
     "twitter-reader": {
       "name": "twitter-reader",
       "description": "Fetches Twitter/X post and Article content — text, author, engagement metrics and embedded media — downloading images locally and generating complete Markdown with image references. Use when retrieving a tweet's text or an X Article with images, or pulling post metadata for a Markdown/PKM record.…"
-    },
-    "ui-designer": {
-      "name": "ui-designer",
-      "description": "Extract design systems from reference UI images and generate implementation-ready UI design prompts. Use when users provide UI screenshots/mockups and want to create consistent designs, generate design systems, or build MVP UIs matching reference aesthetics."
     }
   }
 }

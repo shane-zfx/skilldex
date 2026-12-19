@@ -124,6 +124,14 @@
       "name": "nla-fulfill",
       "description": "Fulfill an existing NLA escrow and collect tokens. Use when the user wants to submit fulfillment text for an on-chain escrow, check arbitration results, and collect approved funds. Covers the full fulfill-arbitrate-collect lifecycle."
     },
+    "vendored/blocksee/consenti-agreements": {
+      "name": "consenti-agreements",
+      "description": "Terms acceptance, agent authority, and the evidence record for agent-to-agent deals. Use when an agent is about to bind its principal to a counterparty's terms — before payment, escrow, or delivery — or when a user mentions terms of service, T&Cs, terms discovery, `.well-known/agreements.json`,…"
+    },
+    "vendored/blocksee/consenti-publish-terms": {
+      "name": "consenti-publish-terms",
+      "description": "Publish machine-readable terms for a service so agents can discover, verify and accept them before transacting. Use when someone wants their API, MCP server, site or agent to have terms an agent can read — or mentions publishing terms of service for agents, `.well-known/agreements.json`, a terms…"
+    },
     "vendored/bnb-chain/bnbchain-mcp": {
       "name": "bnbchain-mcp",
       "description": "BNB Chain MCP server connection and tool usage. Covers npx @bnb-chain/mcp@latest, PRIVATE_KEY and RPC, and every MCP tool — blocks, transactions, contracts, ERC20/NFT transfers, wallet, ERC-8004 agent registration, Greenfield. Use when connecting to bnbchain-mcp, querying or transacting on BNB…"
@@ -227,14 +235,6 @@
     "vendored/kleros/kleros-v1-juror": {
       "name": "kleros-v1-juror",
       "description": "Prepares (never signs) Kleros V1 (KlerosLiquid) juror transactions on Gnosis (production) or Ethereum Sepolia (test): getting the stake token (wrap xPNK to stPNK, Sepolia faucet), setting or removing a stake, finding drawn seats and their deadlines, committing and revealing or casting a vote,…"
-    },
-    "vendored/lifi/lifi": {
-      "name": "lifi",
-      "description": "LI.FI REST API for cross-chain and same-chain token swaps, bridging, DeFi deposits (Composer), yield discovery (Earn), and intent-based execution (Intents). USE THIS SKILL WHEN USER WANTS TO: - Swap tokens between different blockchains (e.g., \"swap USDC on Ethereum to ETH on Arbitrum\") - Bridge…"
-    },
-    "vendored/lifi/lifi-stablecoin-swap": {
-      "name": "lifi-stablecoin-swap",
-      "description": "Build a production 1:1 stablecoin swap with LI.FI Intents — an interface or backend where the amount the user sends equals the amount they receive (no visible gas or solver fees), same-chain or cross-chain, filled by LI.FI's solver network and verifiable on-chain. USE THIS SKILL WHEN USER WANTS TO:…"
     }
   }
 }

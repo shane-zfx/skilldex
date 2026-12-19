@@ -182,7 +182,7 @@
     },
     "axiom-codex/skills/axiom-integration": {
       "name": "axiom-integration",
-      "description": "Use when work crosses into Apple's system surfaces rather than your own UI or data — Siri and Shortcuts, widgets, Live Activities, in-app purchase, localization, privacy prompts, alarms, timers, calendar, reminders, contacts, SharePlay, VoIP and CallKit, accessory pairing, weather, Spotlight…"
+      "description": "Use when work crosses into Apple's system surfaces — Siri and App Intents (tool intents, App Skills, Siri evaluations), Shortcuts, widgets, Live Activities, in-app purchase, localization, privacy prompts, alarms, timers, calendar, reminders, contacts, SharePlay, CallKit, accessory pairing, weather,…"
     },
     "axiom-codex/skills/axiom-location": {
       "name": "axiom-location",
