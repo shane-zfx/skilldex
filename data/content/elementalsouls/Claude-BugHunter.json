@@ -47,11 +47,13 @@
     },
     "skills/exploit-research": {
       "name": "exploit-research",
-      "description": "Turn vulnerability-scanner and CVE output into a scoped, working proof — the bridge between 'the scanner reports CVE-XXXX' and 'the exploit actually landed.' Use when you have Nessus or OpenVAS results, a service-banner-to-CVE match, an Exploit-DB/searchsploit hit, a Metasploit module, or a public…"
+      "description": "Turn vulnerability-scanner and CVE output into a scoped, working proof — the bridge between 'the scanner reports CVE-XXXX' and 'the exploit actually landed.' Use when you have Nessus or OpenVAS results, a service-banner-to-CVE match, an Exploit-DB/searchsploit hit, a Metasploit module, or a public…",
+      "zh": "把漏洞扫描和 CVE 结果转成限定范围内可用的验证"
     },
     "skills/grill-me": {
       "name": "grill-me",
-      "description": "Engagement-intake interrogation — grill the operator one question at a time until the work is fully specified BEFORE any probe fires. Closes the gap where a vague scope or goal burns the engagement on out-of-scope assets and produces N/A submissions. Two intents: engagement-intake (bug-bounty or…"
+      "description": "Engagement-intake interrogation — grill the operator one question at a time until the work is fully specified BEFORE any probe fires. Closes the gap where a vague scope or goal burns the engagement on out-of-scope assets and produces N/A submissions. Two intents: engagement-intake (bug-bounty or…",
+      "zh": "开工前逐个追问，把测试范围和目标问清楚"
     },
     "skills/hunt-api-misconfig": {
       "name": "hunt-api-misconfig",
@@ -112,6 +114,11 @@
       "name": "hunt-cors",
       "description": "Hunt CORS Misconfiguration — origin-reflection with credentials, null-origin trust, subdomain-regex bypass (unanchored vs unescaped-dot vs prefix-only), pre-flight (OPTIONS) gating bypass, postMessage origin checks. High only when an attacker-controlled origin can perform a CREDENTIALED…",
       "zh": "排查 CORS 配置错误"
+    },
+    "skills/hunt-crypto": {
+      "name": "hunt-crypto",
+      "description": "Hunt non-JWT application cryptography flaws that pay — ECB cut-and-paste block forgery, CBC padding-oracle token decrypt/forge, length-extension against homemade H(secret‖msg) MACs, and static-IV / hardcoded-key client crypto. Reportable ONLY with a forged artifact, recovered plaintext, or decrypt…",
+      "zh": "查找非 JWT 应用密码学漏洞，如 ECB、填充预言、长度扩展"
     },
     "skills/hunt-csrf": {
       "name": "hunt-csrf",
@@ -292,11 +299,6 @@
       "name": "hunt-source-leak",
       "description": "Hunt source code and build artifact leakage — JavaScript source maps (.js.map) reconstructing TypeScript/ES6 source, Swagger/OpenAPI JSON endpoint discovery, .env/.git exposure, webpack chunks with hardcoded secrets, robots.txt/security.txt recon, build-info files, asset-manifest.json API route…",
       "zh": "排查源码和构建产物泄露"
-    },
-    "skills/hunt-spa-api": {
-      "name": "hunt-spa-api",
-      "description": "Discover a single-page-app's hidden backend API from its public JS bundle, then test that API for broken access control / missing authentication. One of the highest-yield web plays in modern recon — SPAs ship their entire backend route map to the browser, and the API behind them is frequently…",
-      "zh": "从单页应用的 JS 包里找出隐藏的后端 API 并测试"
     }
   }
 }

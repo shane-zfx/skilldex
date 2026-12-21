@@ -7,7 +7,8 @@
     },
     "claude-mem-cursor/skills/2026": {
       "name": "2026",
-      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
+      "zh": "打开 Claude-Mem 2026 年度回顾"
     },
     "claude-mem-cursor/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -26,7 +27,8 @@
     },
     "claude-mem-grok-bot/skills/2026": {
       "name": "2026",
-      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
+      "zh": "打开 Claude-Mem 2026 年度回顾"
     },
     "claude-mem-grok-bot/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -50,7 +52,8 @@
     },
     "cowork/skills/2026": {
       "name": "2026",
-      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
+      "zh": "打开 Claude-Mem 2026 年度回顾"
     },
     "cowork/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -79,11 +82,13 @@
     },
     "integrations/goose-plugin/skills/memory": {
       "name": "memory",
-      "description": "Search and save Claude-Mem observations from a goose session."
+      "description": "Search and save Claude-Mem observations from a goose session.",
+      "zh": "在 goose 会话中搜索和保存 Claude-Mem 观察记录"
     },
     "openclaw/skills/2026": {
       "name": "2026",
-      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026."
+      "description": "Open my Claude-Mem 2026 Year in Review. Only for an explicit personal recap request or /2026.",
+      "zh": "打开 Claude-Mem 2026 年度回顾"
     },
     "openclaw/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -92,7 +97,8 @@
     },
     "plugin/skills/2026": {
       "name": "2026",
-      "description": "Open my personal Claude-Mem 2026 Year in Review from local memory. Run only on request, including /2026 or $2026."
+      "description": "Open my personal Claude-Mem 2026 Year in Review from local memory. Run only on request, including /2026 or $2026.",
+      "zh": "从本地记忆打开个人 Claude-Mem 2026 年度回顾"
     },
     "plugin/skills/agent-cost-report": {
       "name": "agent-cost-report",
@@ -151,7 +157,8 @@
     },
     "plugin/skills/gbrain": {
       "name": "gbrain",
-      "description": "Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (garrytan/gbrain) into Claude-Mem, asks \"what does my GBrain say about X\" through Claude-Mem, or wants to search their GBrain knowledge…"
+      "description": "Bring the user's GBrain pages into Claude-Mem as observations, then search them with mem-search. Use when the user wants to import, feed or sync their GBrain (garrytan/gbrain) into Claude-Mem, asks \"what does my GBrain say about X\" through Claude-Mem, or wants to search their GBrain knowledge…",
+      "zh": "将 GBrain 页面导入 Claude-Mem 供搜索"
     },
     "plugin/skills/handoff": {
       "name": "handoff",
@@ -220,7 +227,8 @@
     },
     "plugin/skills/set-mode": {
       "name": "set-mode",
-      "description": "Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to \"set mode\", \"change mode for this project\", \"use gstack mode\", \"Gary mode\", or \"switch this repo to code mode\". Other projects keep the global CLAUDE_MEM_MODE."
+      "description": "Set the claude-mem observation mode for one project only, by writing its .claude-mem.json. Use when asked to \"set mode\", \"change mode for this project\", \"use gstack mode\", \"Gary mode\", or \"switch this repo to code mode\". Other projects keep the global CLAUDE_MEM_MODE.",
+      "zh": "为单个项目设置 claude-mem 观察模式"
     },
     "plugin/skills/smart-explore": {
       "name": "smart-explore",

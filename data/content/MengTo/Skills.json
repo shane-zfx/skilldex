@@ -77,183 +77,228 @@
     },
     "agent-skills/3d/3d-sky-background": {
       "name": "3d-sky-background",
-      "description": "Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama, horizon haze, aligned sunlight, and coherent environment lighting. Use for architectural skies, outdoor 3D backgrounds, golden hour, and day-to-night sky transitions."
+      "description": "Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama, horizon haze, aligned sunlight, and coherent environment lighting. Use for architectural skies, outdoor 3D backgrounds, golden hour, and day-to-night sky transitions.",
+      "zh": "为 3D 场景创建与相机匹配的天空背景和环境光照"
     },
     "agent-skills/3d/3d-sky-rays": {
       "name": "3d-sky-rays",
-      "description": "Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, controlled foreground spill, and scalable post-processing. Use for rays of light from the sky, sunlight through trees or roofs, and golden-hour architectural scenes."
+      "description": "Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, controlled foreground spill, and scalable post-processing. Use for rays of light from the sky, sunlight through trees or roofs, and golden-hour architectural scenes.",
+      "zh": "为 Three.js 场景添加太阳光束和曙暮光"
     },
     "agent-skills/3d/3d-survey-scan": {
       "name": "3d-survey-scan",
-      "description": "Add a replayable world-space survey pulse to an existing Three.js scene. Use for a cyan scanner that briefly traces mesh edges and passes over solid architecture, terrain or water while the camera and gameplay stay live."
+      "description": "Add a replayable world-space survey pulse to an existing Three.js scene. Use for a cyan scanner that briefly traces mesh edges and passes over solid architecture, terrain or water while the camera and gameplay stay live.",
+      "zh": "为 Three.js 场景添加可重放的世界空间扫描脉冲"
     },
     "agent-skills/3d/3d-ultra-realistic-water": {
       "name": "3d-ultra-realistic-water",
-      "description": "Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic derivatives, each wave faded at its own pixel footprint, plus Fresnel sky-cube and planar reflections, subsurface light through the crests, HDR sun glitter, Jacobian lace foam, a…"
+      "description": "Build an ultra-realistic open ocean in Three.js with a deep-water Gerstner spectrum shaded per pixel from analytic derivatives, each wave faded at its own pixel footprint, plus Fresnel sky-cube and planar reflections, subsurface light through the crests, HDR sun glitter, Jacobian lace foam, a…",
+      "zh": "在 Three.js 中构建超写实的开阔海面"
     },
     "agent-skills/3d/3d-underwater-god-rays": {
       "name": "3d-underwater-god-rays",
-      "description": "Add volumetric underwater god rays to a Three.js scene, marching one drifting swell field along every view ray at half resolution so the light shafts converge on the sun, parallax with the camera and carry rippling caustic streaks, with a shimmering surface underside, a sun that wobbles through the…"
+      "description": "Add volumetric underwater god rays to a Three.js scene, marching one drifting swell field along every view ray at half resolution so the light shafts converge on the sun, parallax with the camera and carry rippling caustic streaks, with a shimmering surface underside, a sun that wobbles through the…",
+      "zh": "为 Three.js 场景添加体积感水下光束"
     },
     "agent-skills/3d/3d-virtual-tour": {
       "name": "3d-virtual-tour",
-      "description": "Build guided and interactive virtual tours through a 3D environment with authored camera paths, room and floor-plan navigation, orbit inspection, smooth mode handoffs, and progressive loading. Use for architectural walkthroughs, real-estate tours, museums, showrooms, and explorable spaces built…"
+      "description": "Build guided and interactive virtual tours through a 3D environment with authored camera paths, room and floor-plan navigation, orbit inspection, smooth mode handoffs, and progressive loading. Use for architectural walkthroughs, real-estate tours, museums, showrooms, and explorable spaces built…",
+      "zh": "构建带相机路径和平面图导航的 3D 虚拟导览"
     },
     "agent-skills/3d/3d-wood-lighting-scorecard": {
       "name": "3d-wood-lighting-scorecard",
-      "description": "Light carved wood in a dark room in three.js, with procedural grain and pores, one warm key through a window, soft shadows that touch, light shafts, background rays and dust, then score the render out of 10 on an anchored rubric with a runnable headless scorecard and iterate until each item reaches…"
+      "description": "Light carved wood in a dark room in three.js, with procedural grain and pores, one warm key through a window, soft shadows that touch, light shafts, background rays and dust, then score the render out of 10 on an anchored rubric with a runnable headless scorecard and iterate until each item reaches…",
+      "zh": "在 three.js 中为暗室里的雕刻木材布光并给渲染打分"
     },
     "agent-skills/3d/3d-wood-material": {
       "name": "3d-wood-material",
-      "description": "Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or lacquer finishes, so the grain follows the form and survives macro close-ups without image textures. Use for wood…"
+      "description": "Build convincing timber for Three.js as one procedural MeshPhysicalMaterial with growth rings, cathedral figure, pores, medullary rays, checks, tool marks, end grain, and oil, wax, or lacquer finishes, so the grain follows the form and survives macro close-ups without image textures. Use for wood…",
+      "zh": "在 Three.js 中用单个程序化材质做出逼真木材"
     },
     "agent-skills/3d/animate-a-station-sign": {
       "name": "animate-a-station-sign",
-      "description": "Build an illuminated station sign in a Three.js room with a Japanese title, sweeping text changes, cached weather and air quality. Use for the lightbox or room moniker above a door or bed."
+      "description": "Build an illuminated station sign in a Three.js room with a Japanese title, sweeping text changes, cached weather and air quality. Use for the lightbox or room moniker above a door or bed.",
+      "zh": "在 Three.js 房间里做一块带日文标题和天气信息的发光站牌"
     },
     "agent-skills/3d/animate-ashwyrm-moves": {
       "name": "animate-ashwyrm-moves",
-      "description": "Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight motion library on another HumGen character in Blender. Use for reversed knees, sliding feet, stiff gait, drifting hand contacts, broken seated hips, sleep transitions, root motion, gesture timing and animation errors in a GLB or…"
+      "description": "Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight motion library on another HumGen character in Blender. Use for reversed knees, sliding feet, stiff gait, drifting hand contacts, broken seated hips, sleep transitions, root motion, gesture timing and animation errors in a GLB or…",
+      "zh": "在 Blender 中把 Ashwyrm 动作库重定向到其他 HumGen 角色"
     },
     "agent-skills/3d/animate-procedural-birds": {
       "name": "animate-procedural-birds",
-      "description": "Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion, grounded toes and a shadow that holds up in close shots. Use for perching, takeoff, flight and landing in wildlife scenes."
+      "description": "Build and animate a small bird in Three.js with a recognizable species silhouette, folding wings, independent head and tail motion, grounded toes and a shadow that holds up in close shots. Use for perching, takeoff, flight and landing in wildlife scenes.",
+      "zh": "在 Three.js 中构建并驱动一只小鸟的动画"
     },
     "agent-skills/3d/build-a-cyberpunk-room": {
       "name": "build-a-cyberpunk-room",
-      "description": "Build a compact, explorable cyberpunk room in Three.js with practical lighting, a lived-in workbench, a moving exterior and walk-up interactions."
+      "description": "Build a compact, explorable cyberpunk room in Three.js with practical lighting, a lived-in workbench, a moving exterior and walk-up interactions.",
+      "zh": "在 Three.js 中搭建可探索的赛博朋克小房间"
     },
     "agent-skills/3d/build-ashwyrm-character": {
       "name": "build-ashwyrm-character",
-      "description": "Build or repair an Ashwyrm-style modular fantasy character from approved art, separate Tripo meshes and a HumGen or Rigify bind. Use for Ashwyrm, Ivory Knight II, a new cast member sharing the same skeleton and movement library, or a character with broken shoulders, proportions, attachment seams or…"
+      "description": "Build or repair an Ashwyrm-style modular fantasy character from approved art, separate Tripo meshes and a HumGen or Rigify bind. Use for Ashwyrm, Ivory Knight II, a new cast member sharing the same skeleton and movement library, or a character with broken shoulders, proportions, attachment seams or…",
+      "zh": "根据设定图构建或修复 Ashwyrm 风格的模块化奇幻角色"
     },
     "agent-skills/3d/build-readable-3d-books": {
       "name": "build-readable-3d-books",
-      "description": "Build an interactive bookshelf in a 3D scene. Use when a visitor should be able to lift a physical book, read illustrated spreads, turn leaves, switch volumes and return it to the shelf."
+      "description": "Build an interactive bookshelf in a 3D scene. Use when a visitor should be able to lift a physical book, read illustrated spreads, turn leaves, switch volumes and return it to the shelf.",
+      "zh": "在 3D 场景中构建可翻阅的互动书架"
     },
     "agent-skills/3d/control-camera-lenses": {
       "name": "control-camera-lenses",
-      "description": "Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for lens selectors, dolly and zoom shots, eye focus, and sharp deterministic film exports."
+      "description": "Add photographic focal length, sensor fit, subject tracking and depth-aware shallow focus to a Three.js scene. Use for lens selectors, dolly and zoom shots, eye focus, and sharp deterministic film exports.",
+      "zh": "为 Three.js 场景添加焦距、传感器适配和浅景深对焦"
     },
     "agent-skills/3d/endless-riding-parallax": {
       "name": "endless-riding-parallax",
-      "description": "Use for motorcycle rides and endless runners that need nearby ground to pass quickly while a distant castle or mountain range moves slowly."
+      "description": "Use for motorcycle rides and endless runners that need nearby ground to pass quickly while a distant castle or mountain range moves slowly.",
+      "zh": "摩托骑行和无尽跑酷的近快远慢视差效果"
     },
     "agent-skills/3d/forest-floor-specimen": {
       "name": "forest-floor-specimen",
-      "description": "Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light editorial Journey section."
+      "description": "Model an animated 3D botanical study with fern fronds, folded pinnae, a moss cushion and grounded stones for a light editorial Journey section.",
+      "zh": "构建带蕨类、苔藓和石头的 3D 植物标本动画"
     },
     "agent-skills/3d/hover-particle-dissolve": {
       "name": "hover-particle-dissolve",
-      "description": "Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. Use for interactive product models, hero sculptures, or specimen viewers."
+      "description": "Make a hovered 3D surface break into grains around the actual pointer hit and reassemble when the pointer leaves. Use for interactive product models, hero sculptures, or specimen viewers.",
+      "zh": "悬停时让 3D 表面在指针处碎成颗粒并在移开后复原"
     },
     "agent-skills/3d/inspect-game-cartridges": {
       "name": "inspect-game-cartridges",
-      "description": "Build a collectible game cartridge in Three.js that lifts from a shelf, turns through 360 degrees and returns to its slot. Use for molded cases, gold finishes, printed labels and drag inspection."
+      "description": "Build a collectible game cartridge in Three.js that lifts from a shelf, turns through 360 degrees and returns to its slot. Use for molded cases, gold finishes, printed labels and drag inspection.",
+      "zh": "在 Three.js 中构建可从架上取出旋转查看的游戏卡带"
     },
     "agent-skills/3d/interactive-topography": {
       "name": "interactive-topography",
-      "description": "Create thin elevation contours for a historical map and a raised relief view with interactive years, localized hover highlights and a press-triggered seismic particle wave. Use for timeline atlases and topographic section backgrounds."
+      "description": "Create thin elevation contours for a historical map and a raised relief view with interactive years, localized hover highlights and a press-triggered seismic particle wave. Use for timeline atlases and topographic section backgrounds.",
+      "zh": "为历史地图制作等高线和可交互的立体地形视图"
     },
     "agent-skills/3d/light-a-threejs-workspace": {
       "name": "light-a-threejs-workspace",
-      "description": "Construct a procedural Three.js desk interior with textured furniture, a window and blinds, shadowed volumetric daylight, and coupled lighting presets."
+      "description": "Construct a procedural Three.js desk interior with textured furniture, a window and blinds, shadowed volumetric daylight, and coupled lighting presets.",
+      "zh": "在 Three.js 中程序化构建书桌室内并配置光照预设"
     },
     "agent-skills/3d/light-shallow-focus-groves": {
       "name": "light-shallow-focus-groves",
-      "description": "Compose a three-dimensional woodland behind a portrait or product hero. Use for sunlit leaves, canopy-cut god rays in morning mist, layered parallax and shallow focus that follows the subject."
+      "description": "Compose a three-dimensional woodland behind a portrait or product hero. Use for sunlit leaves, canopy-cut god rays in morning mist, layered parallax and shallow focus that follows the subject.",
+      "zh": "在人像或产品背后构建有光束和景深的 3D 树林"
     },
     "agent-skills/3d/model-retro-consoles": {
       "name": "model-retro-consoles",
-      "description": "Model a display of vintage consoles, wired controllers and a beige CRT computer in Three.js. Use for close inspection of molded plastic, readable hardware labels and believable shelf contact."
+      "description": "Model a display of vintage consoles, wired controllers and a beige CRT computer in Three.js. Use for close inspection of molded plastic, readable hardware labels and believable shelf contact.",
+      "zh": "在 Three.js 中建模复古游戏机、手柄和 CRT 电脑"
     },
     "agent-skills/3d/model-threejs-control-icons": {
       "name": "model-threejs-control-icons",
-      "description": "Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based materials, and a reusable high-density icon atlas."
+      "description": "Model and light detailed Three.js icons for small interface controls. Use for miniature objects, physically based materials, and a reusable high-density icon atlas.",
+      "zh": "在 Three.js 中为小尺寸界面控件建模并布光图标"
     },
     "agent-skills/3d/perching-butterfly": {
       "name": "perching-butterfly",
-      "description": "Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off when disturbed."
+      "description": "Animate a small 3D butterfly that banks in flight, approaches an actual plant surface, settles with hinged wings and takes off when disturbed.",
+      "zh": "制作会飞行、停落在植物上并受惊飞走的 3D 蝴蝶"
     },
     "agent-skills/3d/project-depth-mapped-layers": {
       "name": "project-depth-mapped-layers",
-      "description": "Build a camera-projected 2.5D scene from a still and registered depth, normals, roughness and subject mattes. Use for image-to-Blender scenes with foreground subjects, occlusion, parallax and camera-matched material passes."
+      "description": "Build a camera-projected 2.5D scene from a still and registered depth, normals, roughness and subject mattes. Use for image-to-Blender scenes with foreground subjects, occlusion, parallax and camera-matched material passes.",
+      "zh": "用静态图和深度等贴图构建相机投影的 2.5D 场景"
     },
     "agent-skills/3d/relight-layers-in-blender": {
       "name": "relight-layers-in-blender",
-      "description": "Light and animate camera-projected scene layers in Blender with a moving raking key, mouse-driven cast shadows, wet reflections and a matching clay or dotted-scan breakdown. Use after a scene has registered materials and depth geometry."
+      "description": "Light and animate camera-projected scene layers in Blender with a moving raking key, mouse-driven cast shadows, wet reflections and a matching clay or dotted-scan breakdown. Use after a scene has registered materials and depth geometry.",
+      "zh": "在 Blender 中为相机投影的场景层布光并制作动画"
     },
     "agent-skills/3d/relight-painted-surfaces": {
       "name": "relight-painted-surfaces",
-      "description": "Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use for moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouette stays registered."
+      "description": "Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use for moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouette stays registered.",
+      "zh": "用深度、法线和粗糙度贴图为 2D 画面添加随指针变化的光照"
     },
     "agent-skills/3d/ride-particles-and-clouds": {
       "name": "ride-particles-and-clouds",
-      "description": "Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light."
+      "description": "Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light.",
+      "zh": "穿行于花粉、种子或雨中，上方有移动的 3D 云层"
     },
     "agent-skills/3d/rig-modular-characters": {
       "name": "rig-modular-characters",
-      "description": "Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Blender control rig, baked hair and cloth, a Three.js viewer and a native 4K motion review. Use for a full build, retargeting a movement library, or repairing issues such as sliding…"
+      "description": "Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Blender control rig, baked hair and cloth, a Three.js viewer and a native 4K motion review. Use for a full build, retargeting a movement library, or repairing issues such as sliding…",
+      "zh": "把角色设计做成可动画的模块化 3D 角色，含绑定和查看器"
     },
     "agent-skills/3d/scroll-3d-scene-tour": {
       "name": "scroll-3d-scene-tour",
-      "description": "Turn any Three.js 3D scene into an editorial scroll-driven multi-chapter tour where scrolling smoothly glides the camera through distinct parts of the scene with per-chapter focal lengths, shallow-focus depth-of-field, continuous time-of-day mood morphing, alternating frosted glass cards, vertical…"
+      "description": "Turn any Three.js 3D scene into an editorial scroll-driven multi-chapter tour where scrolling smoothly glides the camera through distinct parts of the scene with per-chapter focal lengths, shallow-focus depth-of-field, continuous time-of-day mood morphing, alternating frosted glass cards, vertical…",
+      "zh": "把 Three.js 场景做成滚动驱动的多章节镜头导览"
     },
     "agent-skills/3d/scroll-fisheye-dolly-zoom": {
       "name": "scroll-fisheye-dolly-zoom",
-      "description": "Use for a scroll or pinch camera that widens from a normal lens into a mild fisheye while the rider, vehicle or portrait stays framed."
+      "description": "Use for a scroll or pinch camera that widens from a normal lens into a mild fisheye while the rider, vehicle or portrait stays framed.",
+      "zh": "滚动或捏合时从普通镜头过渡到轻度鱼眼，主体保持在画面中"
     },
     "agent-skills/3d/sculpt-wax-seals": {
       "name": "sculpt-wax-seals",
-      "description": "Make a floating, hand-pressed wax logo in Three.js with an incised mark, rolled edges, subtle morphs and thickness-dependent sunlight. Use when a hero emblem needs to hold up under orbit and changing light."
+      "description": "Make a floating, hand-pressed wax logo in Three.js with an incised mark, rolled edges, subtle morphs and thickness-dependent sunlight. Use when a hero emblem needs to hold up under orbit and changing light.",
+      "zh": "在 Three.js 中制作漂浮的手压火漆印 logo"
     },
     "agent-skills/3d/simulate-character-cloth": {
       "name": "simulate-character-cloth",
-      "description": "Make a character's sash, scarf, cape or layered clothing feel like fabric in Blender and in a GLB viewer. Use for Ashwyrm cloth, plastic folds, stiff collars, moving clips, grounded drapes, wind controls, animated shape keys, garment collision or a wind gust that works while playback is paused."
+      "description": "Make a character's sash, scarf, cape or layered clothing feel like fabric in Blender and in a GLB viewer. Use for Ashwyrm cloth, plastic folds, stiff collars, moving clips, grounded drapes, wind controls, animated shape keys, garment collision or a wind gust that works while playback is paused.",
+      "zh": "在 Blender 和 GLB 查看器中让角色的披风、围巾等有布料感"
     },
     "agent-skills/3d/stage-3d-portraits": {
       "name": "stage-3d-portraits",
-      "description": "Fit and light an interactive, shoulder-cropped 3D portrait in Blender and Three.js. Use when eyes, separate fingers and accessories must survive close inspection, natural blinking, limited orbit and pointer-driven lighting."
+      "description": "Fit and light an interactive, shoulder-cropped 3D portrait in Blender and Three.js. Use when eyes, separate fingers and accessories must survive close inspection, natural blinking, limited orbit and pointer-driven lighting.",
+      "zh": "在 Blender 和 Three.js 中摆放并布光可交互的 3D 半身像"
     },
     "agent-skills/3d/woodland-chapter-cameras": {
       "name": "woodland-chapter-cameras",
-      "description": "Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses."
+      "description": "Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses.",
+      "zh": "用滚动驱动的不同机位展示 Three.js 山谷场景"
     },
     "agent-skills/codex/article-prompts-to-skills": {
       "name": "article-prompts-to-skills",
-      "description": "Convert an article, tutorial, or prompt pack into focused reusable AgentSkills, one independent capability per skill, with portable instructions, example prompts, working demos, preview screenshots, validation, gallery updates, and a narrow commit. Use when the user asks to turn an article's…"
+      "description": "Convert an article, tutorial, or prompt pack into focused reusable AgentSkills, one independent capability per skill, with portable instructions, example prompts, working demos, preview screenshots, validation, gallery updates, and a narrow commit. Use when the user asks to turn an article's…",
+      "zh": "把文章、教程或提示词包拆成可复用的 AgentSkills"
     },
     "agent-skills/codex/audit-reference-originality": {
       "name": "audit-reference-originality",
-      "description": "Audit a website or digital experience against its supplied source references for originality and plagiarism risk. Use when Codex must compare current or historical site output with reference pages, capture packs, screenshots, copy, brands, numbers, images, assets, videos, layouts, motion, or code;…"
+      "description": "Audit a website or digital experience against its supplied source references for originality and plagiarism risk. Use when Codex must compare current or historical site output with reference pages, capture packs, screenshots, copy, brands, numbers, images, assets, videos, layouts, motion, or code;…",
+      "zh": "对照参考来源审计网站的原创性和抄袭风险"
     },
     "agent-skills/codex/audit-verify-explain-grade-5": {
       "name": "audit-verify-explain-grade-5",
-      "description": "Audit work, verify claims with concrete evidence, and explain the result in simple grade-5 language. Use when the user asks to review, audit, check, verify, explain a change, explain a fix, summarize test results, validate whether something works, or translate technical findings into plain language…"
+      "description": "Audit work, verify claims with concrete evidence, and explain the result in simple grade-5 language. Use when the user asks to review, audit, check, verify, explain a change, explain a fix, summarize test results, validate whether something works, or translate technical findings into plain language…",
+      "zh": "审核工作、用证据核实结论，并用小学五年级的语言解释"
     },
     "agent-skills/codex/browser-video-recording": {
       "name": "browser-video-recording",
-      "description": "Create polished 60 fps 4:3 4K browser screen-recording style videos from Codex in-app browser captures, with browser-only crop, natural macOS cursor styling, deliberate click choreography, zoom-follow framing, ffprobe/thumbnail verification, and optional native recording compatibility checks. Use…"
+      "description": "Create polished 60 fps 4:3 4K browser screen-recording style videos from Codex in-app browser captures, with browser-only crop, natural macOS cursor styling, deliberate click choreography, zoom-follow framing, ffprobe/thumbnail verification, and optional native recording compatibility checks. Use…",
+      "zh": "用 Codex 内置浏览器录屏制作 60fps 4K 浏览器演示视频"
     },
     "agent-skills/codex/build-daily-inspiration-sites": {
       "name": "build-daily-inspiration-sites",
-      "description": "Turn a completed daily UI inspiration capture into exactly five original landing-page builds, one per separate Codex task, using Sites. Use when the user asks to turn the daily inspiration references, a five-item UI prompt pack, or a dated `*-ui-inspiration-capture` article into distinct HTML…"
+      "description": "Turn a completed daily UI inspiration capture into exactly five original landing-page builds, one per separate Codex task, using Sites. Use when the user asks to turn the daily inspiration references, a five-item UI prompt pack, or a dated `*-ui-inspiration-capture` article into distinct HTML…",
+      "zh": "把每日 UI 灵感采集做成五个原创落地页"
     },
     "agent-skills/codex/codex-gpt-image-2-5-flare": {
       "name": "codex-gpt-image-2-5-flare",
-      "description": "Generate or edit artwork with built-in Codex image gen, especially transparent PNG ornaments, game sprites, emblems, and UI graphics. Use when the user requests GPT 2.5 Flare, /codex-gpt-image-2-5-flare, or this built-in transparent-asset workflow. Includes alpha verification, prompt preservation,…"
+      "description": "Generate or edit artwork with built-in Codex image gen, especially transparent PNG ornaments, game sprites, emblems, and UI graphics. Use when the user requests GPT 2.5 Flare, /codex-gpt-image-2-5-flare, or this built-in transparent-asset workflow. Includes alpha verification, prompt preservation,…",
+      "zh": "用 Codex 内置图像生成制作或编辑透明 PNG、精灵图等"
     },
     "agent-skills/codex/daily-ui-inspiration-capture": {
       "name": "daily-ui-inspiration-capture",
-      "description": "Create a recurring daily UI inspiration capture. Use when the user asks to run, refresh, package, or validate dated UI inspiration bundles, especially for `articles/YYYY-MM-DD-ui-inspiration-capture/` outputs, Framer/Dribbble landing-page inspiration, motion-study screenshots/videos, AI-builder…"
+      "description": "Create a recurring daily UI inspiration capture. Use when the user asks to run, refresh, package, or validate dated UI inspiration bundles, especially for `articles/YYYY-MM-DD-ui-inspiration-capture/` outputs, Framer/Dribbble landing-page inspiration, motion-study screenshots/videos, AI-builder…",
+      "zh": "定期采集每日 UI 灵感素材包"
     },
     "agent-skills/codex/elevenlabs-tts": {
       "name": "elevenlabs-tts",
-      "description": "Generate ElevenLabs text-to-speech audio from scripts or inline text using local voice profiles. Use when the user asks for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio, or voice generation; load voice names, voice ids, emails, owners, and account-specific defaults only from…"
+      "description": "Generate ElevenLabs text-to-speech audio from scripts or inline text using local voice profiles. Use when the user asks for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio, or voice generation; load voice names, voice ids, emails, owners, and account-specific defaults only from…",
+      "zh": "用本地声音配置通过 ElevenLabs 把文本转成语音"
     },
     "agent-skills/codex/generate-reference-inspired-brand-worlds": {
       "name": "generate-reference-inspired-brand-worlds",
-      "description": "Generate multiple original brand campaign worlds from a supplied visual reference while controlling how close the new work feels without copying protected signature elements. Use when a user provides a brand identity image, poster, editorial campaign, moodboard, or generated concept and asks for…"
+      "description": "Generate multiple original brand campaign worlds from a supplied visual reference while controlling how close the new work feels without copying protected signature elements. Use when a user provides a brand identity image, poster, editorial campaign, moodboard, or generated concept and asks for…",
+      "zh": "根据参考图生成多个原创品牌活动视觉，不照搬标志性元素"
     }
   }
 }

@@ -32,11 +32,13 @@
     },
     ".agents/skills/reverse-engineer-anything": {
       "name": "reverse-engineer-anything",
-      "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or…"
+      "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or…",
+      "zh": "用 REA 逆向各类程序与固件，并从线上实例构建 AgentEnv"
     },
     ".cursor-plugin/skills/reverse-engineer-anything": {
       "name": "reverse-engineer-anything",
-      "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or…"
+      "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or…",
+      "zh": "用 REA 逆向各类程序与固件，并从线上实例构建 AgentEnv"
     }
   }
 }

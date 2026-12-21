@@ -1,0 +1,44 @@
+{
+  "skills": {
+    "dsh-plugin/skills/scansci-pdf": {
+      "name": "scansci-pdf",
+      "description": "Use this skill whenever the user wants to download academic papers, search for research literature, get citations (BibTeX/RIS/EndNote), manage WebVPN institutional proxy for paper access, import .bib files, or batch-download papers. This skill orchestrates the scansci-pdf MCP server which exposes…"
+    },
+    "dsh-plugin/skills/scansci-sort": {
+      "name": "scansci-sort",
+      "description": "大型文献清单分类摸底(嗅探优先)。当用户拿到数百篇以上的文献清单(WOS导出/Excel/DOI列表),要求分类、摸底、区分\"哪些是OA开源、哪些Sci-Hub/灰色源有、哪些需机构权限\"、为批量下载做路由规划时使用。先30分钟嗅探全分类,再分桶下载,不对全清单跑慢速竞速。"
+    },
+    "qoder-plugin/skills/scansci-pdf": {
+      "name": "scansci-pdf",
+      "description": "Use this skill whenever the user wants to download academic papers, search for research literature, get citations (BibTeX/RIS/EndNote), manage WebVPN institutional proxy for paper access, import .bib files, or batch-download papers. This skill orchestrates the scansci-pdf MCP server which exposes…"
+    },
+    "skill": {
+      "name": "scansci-pdf",
+      "description": "Use this skill whenever the user wants to download academic papers, search for research literature, get citations (BibTeX/RIS/EndNote), manage WebVPN institutional proxy for paper access, import .bib files, or batch-download papers. This skill orchestrates the scansci-pdf MCP server which exposes…"
+    },
+    "skills/dsh-npm": {
+      "name": "dsh-npm",
+      "description": "Package an MCP server or agent plugin as a DeepSeek Harness (DSH) Cordis bundle and publish it to registry.npmjs.org so DSH's Plugins → Add plugin installs it by package name. Use when adapting a plugin to DSH, making a DSH bundle npm-installable, publishing a DSH plugin, or debugging a bundle that…"
+    },
+    "skills/scansci-pdf": {
+      "name": "scansci-pdf",
+      "description": "Use this skill when the user wants to search academic literature, validate DOI or arXiv identifiers, export citations, organize paper lists, or retrieve papers through configured open-access, publisher, or authorized institutional routes."
+    },
+    "skills/scansci-sort": {
+      "name": "scansci-sort",
+      "description": "Use this skill when the user wants to triage a large academic paper list into open-access, repository, institutional, and user-selected source queues before downloading."
+    },
+    "zcode-plugin/skills/scansci-cn": {
+      "name": "scansci-cn",
+      "description": "中文文献获取与核验。当用户要检索/下载中文期刊论文(知网/万方/维普/NCPSSD)，或文献清单里混有中文标题、中文 DOI(10.3969 等)、.caj 文件，需要规范化标识、走机构订阅渠道、或做下载后核验时使用。"
+    },
+    "zcode-plugin/skills/scansci-pdf": {
+      "name": "scansci-pdf",
+      "description": "下载学术论文。支持 DOI、arXiv ID、关键词搜索、批量下载、Sciverse 语义检索/元数据、Elsevier API、WebVPN/CARSI 机构访问、下载失败排障。当用户要求下载论文(单篇或批量)、搜索文献、获取引文、配置 Sciverse/Elsevier API、或下载遇到 Cloudflare/验证页/代理问题时使用。用户仅讨论 PDF 解析/转换工具的对比或选型(如 pymupdf4llm vs MinerU)而无需检索文献证据时不要使用;只有确实要检索或下载文献时才加载本 skill。"
+    },
+    "zcode-plugin/skills/scansci-sort": {
+      "name": "scansci-sort",
+      "description": "大型文献清单分类摸底(嗅探优先)。当用户拿到数百篇以上的文献清单(WOS导出/Excel/DOI列表),要求分类、摸底、区分\"哪些是OA开源、哪些Sci-Hub/灰色源有、哪些需机构权限\"、为批量下载做路由规划时使用。先30分钟嗅探全分类,再分桶下载,不对全清单跑慢速竞速。"
+    }
+  }
+}

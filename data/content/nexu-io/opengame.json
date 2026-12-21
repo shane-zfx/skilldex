@@ -2,243 +2,303 @@
   "skills": {
     ".agents/skills/add-byok-provider": {
       "name": "add-byok-provider",
-      "description": "Add or maintain a built-in BYOK media provider in the OpenMotion repository, including official API research, credentials, model discovery, generation adapters, editor configuration, provider references and verification. Use for contributor requests to integrate a supplier; ordinary media…"
+      "description": "Add or maintain a built-in BYOK media provider in the OpenMotion repository, including official API research, credentials, model discovery, generation adapters, editor configuration, provider references and verification. Use for contributor requests to integrate a supplier; ordinary media…",
+      "zh": "在 OpenMotion 仓库中添加或维护内置 BYOK 媒体服务商"
     },
     ".agents/skills/desktop-client-dev": {
       "name": "desktop-client-dev",
-      "description": "Develop, extend, test and release the OpenMotion / OpenDesign Next cloud-first Electron desktop client, universal host bridge, local atomic capabilities, Web Connect Script, and two-tier signed configuration. Use when changing desktop shell code, native capabilities, preload/IPC contracts,…"
+      "description": "Develop, extend, test and release the OpenMotion / OpenDesign Next cloud-first Electron desktop client, universal host bridge, local atomic capabilities, Web Connect Script, and two-tier signed configuration. Use when changing desktop shell code, native capabilities, preload/IPC contracts,…",
+      "zh": "开发、测试和发布 OpenMotion 云优先 Electron 桌面客户端"
     },
     ".agents/skills/od-feature-intake": {
       "name": "od-feature-intake",
-      "description": "Prepare a user-visible feature or changes to entry points, routes, navigation, tracking events, or environment variables in an OpenDesign repository. Use before editing and record the decisions in the PR's Feature intake section."
+      "description": "Prepare a user-visible feature or changes to entry points, routes, navigation, tracking events, or environment variables in an OpenDesign repository. Use before editing and record the decisions in the PR's Feature intake section.",
+      "zh": "在 OpenDesign 仓库中为用户可见功能做改动前准备"
     },
     ".agents/skills/od-pre-pr-review": {
       "name": "od-pre-pr-review",
-      "description": "Review an OpenDesign change before opening a pull request. Run local gates, fix findings, check the diff for issues the gates cannot detect, and draft an English PR body with verification evidence."
+      "description": "Review an OpenDesign change before opening a pull request. Run local gates, fix findings, check the diff for issues the gates cannot detect, and draft an English PR body with verification evidence.",
+      "zh": "在提 PR 前评审 OpenDesign 改动并起草 PR 描述"
     },
     ".agents/skills/odui-apply": {
       "name": "odui-apply",
-      "description": "Apply an existing Open Design UI component in OpenMotion Studio. Use when wiring a shared control into a Studio feature, replacing a native button or range input, or reviewing whether a call site reuses the component library."
+      "description": "Apply an existing Open Design UI component in OpenMotion Studio. Use when wiring a shared control into a Studio feature, replacing a native button or range input, or reviewing whether a call site reuses the component library.",
+      "zh": "在 Studio 功能中复用 Open Design UI 组件"
     },
     ".agents/skills/odui-check": {
       "name": "odui-check",
-      "description": "Audit Open Design UI usage and component contributions before review. Use when checking design tokens, component boundaries, native controls, registry adoption, theme parity or a component PR."
+      "description": "Audit Open Design UI usage and component contributions before review. Use when checking design tokens, component boundaries, native controls, registry adoption, theme parity or a component PR.",
+      "zh": "评审前审计 Open Design UI 的使用和组件贡献"
     },
     ".agents/skills/opengame-original-remake": {
       "name": "opengame-original-remake",
-      "description": "Thin entry router for OpenGame Clean-Room Original Remake: transforms a built-in template copy or reference genre into a detached, scratch-authored, store-ready original game backed by provenance.json and server-side compliance verification (`openmotion_game_compliance_audit` /…"
+      "description": "Thin entry router for OpenGame Clean-Room Original Remake: transforms a built-in template copy or reference genre into a detached, scratch-authored, store-ready original game backed by provenance.json and server-side compliance verification (`openmotion_game_compliance_audit` /…",
+      "zh": "把模板或参考类型改造成可上架的原创游戏的入口"
     },
     ".agents/skills/opengame-prop-kit": {
       "name": "opengame-prop-kit",
-      "description": "Create, compile, validate, preview, and contribute parametric 3D white-box prop kits with Forma into OpenGame's built-in catalog (`templates/game-kits/props/`). Use when teammates or contributors want to author new `.forma` blueprints, compile semantic `.glb` props + 4-view previews, test parameter…"
+      "description": "Create, compile, validate, preview, and contribute parametric 3D white-box prop kits with Forma into OpenGame's built-in catalog (`templates/game-kits/props/`). Use when teammates or contributors want to author new `.forma` blueprints, compile semantic `.glb` props + 4-view previews, test parameter…",
+      "zh": "用 Forma 创建、验证并贡献参数化 3D 白模道具套件"
     },
     ".agents/skills/opengame-template-cover": {
       "name": "opengame-template-cover",
-      "description": "Create, upgrade, or audit commercial box-art covers for OpenGame Game Studio templates (for both repository `templates/games/<id>/cover.webp` assets and standalone CMS/CDN cover uploads). Use when designing new game template covers, upgrading legacy screenshots or mismatched aspect crops, checking…"
+      "description": "Create, upgrade, or audit commercial box-art covers for OpenGame Game Studio templates (for both repository `templates/games/<id>/cover.webp` assets and standalone CMS/CDN cover uploads). Use when designing new game template covers, upgrading legacy screenshots or mismatched aspect crops, checking…",
+      "zh": "创建、升级或审计 OpenGame 模板的商业封面图"
     },
     ".agents/skills/studio-local-dev": {
       "name": "studio-local-dev",
-      "description": "Guide local Studio startup, cloud-parity UI debugging, and cloud-safe PR verification using the unified `npm run dev` workflow. Use when a contributor or product/ops teammate asks to start the app locally, debug UI against a staging/test environment, or make frontend edits safely for cloud…"
+      "description": "Guide local Studio startup, cloud-parity UI debugging, and cloud-safe PR verification using the unified `npm run dev` workflow. Use when a contributor or product/ops teammate asks to start the app locally, debug UI against a staging/test environment, or make frontend edits safely for cloud…",
+      "zh": "指导本地启动 Studio、调试 UI 和验证 PR"
     },
     ".agents/skills/web-perf-review": {
       "name": "web-perf-review",
-      "description": "Audit and optimize frontend page, modal, motion, and bundle performance for a PR, branch, or URL with restrained, evidence-backed recommendations and before/after measurements. Use when reviewing or optimizing page load speed, LCP, CLS, TBT, modal or animation jank, idle rAF or CPU usage, media…"
+      "description": "Audit and optimize frontend page, modal, motion, and bundle performance for a PR, branch, or URL with restrained, evidence-backed recommendations and before/after measurements. Use when reviewing or optimizing page load speed, LCP, CLS, TBT, modal or animation jank, idle rAF or CPU usage, media…",
+      "zh": "审计并优化前端页面、动效和打包性能"
     },
     ".claude/skills/od-feature-intake": {
       "name": "od-feature-intake",
-      "description": "Prepare a user-visible feature or changes to entry points, routes, navigation, tracking events, or environment variables in an OpenDesign repository. Use before editing and record the decisions in the PR's Feature intake section."
+      "description": "Prepare a user-visible feature or changes to entry points, routes, navigation, tracking events, or environment variables in an OpenDesign repository. Use before editing and record the decisions in the PR's Feature intake section.",
+      "zh": "在 OpenDesign 仓库中为用户可见功能做改动前准备"
     },
     ".claude/skills/od-pre-pr-review": {
       "name": "od-pre-pr-review",
-      "description": "Review an OpenDesign change before opening a pull request. Run local gates, fix findings, check the diff for issues the gates cannot detect, and draft an English PR body with verification evidence."
+      "description": "Review an OpenDesign change before opening a pull request. Run local gates, fix findings, check the diff for issues the gates cannot detect, and draft an English PR body with verification evidence.",
+      "zh": "在提 PR 前评审 OpenDesign 改动并起草 PR 描述"
     },
     ".codex-plugin/onboarding": {
       "name": "openmotion-onboarding",
-      "description": "Show the welcome and three embedded project-preview cards; accept automatic MCP activation separately."
+      "description": "Show the welcome and three embedded project-preview cards; accept automatic MCP activation separately.",
+      "zh": "展示欢迎和三张项目预览卡片，单独接受 MCP 激活"
     },
     "library/skills/openmotion-ad-script": {
       "name": "openmotion-ad-script",
-      "description": "OpenMotion — Write a short product video script that plays like content rather than an ad: one angle, a concrete hook, the problem, on-screen proof, a payoff and one call to action, each beat mapped to a visual. Use before producing a product promo or creator-style ad."
+      "description": "OpenMotion — Write a short product video script that plays like content rather than an ad: one angle, a concrete hook, the problem, on-screen proof, a payoff and one call to action, each beat mapped to a visual. Use before producing a product promo or creator-style ad.",
+      "zh": "OpenMotion：写像内容而非广告的短产品视频脚本"
     },
     "library/skills/openmotion-adaptive-layout": {
       "name": "openmotion-adaptive-layout",
-      "description": "OpenMotion — Make a product promo where one set of selling points re-flows between desktop, tablet and phone layouts on a dark grid, after a stretched-type opener. Use for design systems, responsive tools, multi-platform apps and any product that promises to fit every screen."
+      "description": "OpenMotion — Make a product promo where one set of selling points re-flows between desktop, tablet and phone layouts on a dark grid, after a stretched-type opener. Use for design systems, responsive tools, multi-platform apps and any product that promises to fit every screen.",
+      "zh": "OpenMotion：做卖点在桌面、平板、手机布局间重排的宣传片"
     },
     "library/skills/openmotion-ai-assistant-tour": {
       "name": "openmotion-ai-assistant-tour",
-      "description": "OpenMotion — Make an AI assistant feature tour: orb intro, a prompt that types a real request, a tilted answer card that streams in, and quick result actions. Use for chatbot, copilot and AI feature launches."
+      "description": "OpenMotion — Make an AI assistant feature tour: orb intro, a prompt that types a real request, a tilted answer card that streams in, and quick result actions. Use for chatbot, copilot and AI feature launches.",
+      "zh": "OpenMotion：制作 AI 助手功能导览视频"
     },
     "library/skills/openmotion-archive-collage": {
       "name": "openmotion-archive-collage",
-      "description": "OpenMotion — Make a retro biography explainer from paper-puppet cutouts, archive photos, op-art backdrops, big condensed numbers and taped notes on blueprint paper. Use for a person's life story, a founder story or a company history."
+      "description": "OpenMotion — Make a retro biography explainer from paper-puppet cutouts, archive photos, op-art backdrops, big condensed numbers and taped notes on blueprint paper. Use for a person's life story, a founder story or a company history.",
+      "zh": "OpenMotion：用剪纸人偶和档案照片做复古人物传记解说片"
     },
     "library/skills/openmotion-article-illustrations": {
       "name": "openmotion-article-illustrations",
-      "description": "OpenMotion — Turn the key ideas of an article into hand-drawn line-illustration cards with a small mascot and handwritten captions. Use for blog posts, newsletters and method write-ups that need a short visual summary."
+      "description": "OpenMotion — Turn the key ideas of an article into hand-drawn line-illustration cards with a small mascot and handwritten captions. Use for blog posts, newsletters and method write-ups that need a short visual summary.",
+      "zh": "OpenMotion：把文章要点做成手绘线稿插画卡片"
     },
     "library/skills/openmotion-aurora-gradient": {
       "name": "openmotion-aurora-gradient",
-      "description": "OpenMotion — Make a SaaS hero film on a dark ground with slow, glowing aurora blobs, a short headline and a product dashboard that tilts into view. Use for app and dashboard launches that want a premium landing-page feel."
+      "description": "OpenMotion — Make a SaaS hero film on a dark ground with slow, glowing aurora blobs, a short headline and a product dashboard that tilts into view. Use for app and dashboard launches that want a premium landing-page feel.",
+      "zh": "OpenMotion：做深色底极光渐变的 SaaS 主视觉短片"
     },
     "library/skills/openmotion-before-after": {
       "name": "openmotion-before-after",
-      "description": "OpenMotion — Make a before-and-after product video: show the problem, the product being used, then the visible result with a split wipe and clear labels. Use for cleaning, beauty, haircare, tools and fix-it products."
+      "description": "OpenMotion — Make a before-and-after product video: show the problem, the product being used, then the visible result with a split wipe and clear labels. Use for cleaning, beauty, haircare, tools and fix-it products.",
+      "zh": "OpenMotion：制作产品使用前后对比视频"
     },
     "library/skills/openmotion-bilingual-captions": {
       "name": "openmotion-bilingual-captions",
-      "description": "OpenMotion — Add two-line bilingual captions to a talking video: the spoken line on top, its translation underneath, timed and styled as one readable pair. Use for interviews, tutorials and talks published to two language audiences."
+      "description": "OpenMotion — Add two-line bilingual captions to a talking video: the spoken line on top, its translation underneath, timed and styled as one readable pair. Use for interviews, tutorials and talks published to two language audiences.",
+      "zh": "OpenMotion：给口播视频加双语两行字幕"
     },
     "library/skills/openmotion-bold-type-poster": {
       "name": "openmotion-bold-type-poster",
-      "description": "OpenMotion — Make a promotion poster built on one oversized word or number with the product overlapping it, plus a matching 3–6 second animated version. Use for launches, offers and benefit highlights."
+      "description": "OpenMotion — Make a promotion poster built on one oversized word or number with the product overlapping it, plus a matching 3–6 second animated version. Use for launches, offers and benefit highlights.",
+      "zh": "OpenMotion：做以超大字或数字为主的促销海报及动画版"
     },
     "library/skills/openmotion-brandkit": {
       "name": "openmotion-brandkit",
-      "description": "OpenMotion — Prepare a reusable Brandkit and motion-design brief from user-supplied brand facts, assets and references. Use when organizing brand context for a video, not for rendering or editing a project."
+      "description": "OpenMotion — Prepare a reusable Brandkit and motion-design brief from user-supplied brand facts, assets and references. Use when organizing brand context for a video, not for rendering or editing a project.",
+      "zh": "OpenMotion：根据品牌资料整理可复用的 Brandkit 和动效简报"
     },
     "library/skills/openmotion-bubble-field": {
       "name": "openmotion-bubble-field",
-      "description": "OpenMotion — Make a playful brand promo on a full field of bobbing gradient bubbles that clear for heavy serif headlines, with one hero bubble that rolls across the type and floods the screen for the brand word. Use for consumer apps, audio and wellness products, and launches that want a bold,…"
+      "description": "OpenMotion — Make a playful brand promo on a full field of bobbing gradient bubbles that clear for heavy serif headlines, with one hero bubble that rolls across the type and floods the screen for the brand word. Use for consumer apps, audio and wellness products, and launches that want a bold,…",
+      "zh": "OpenMotion：做渐变气泡铺满画面的趣味品牌宣传片"
     },
     "library/skills/openmotion-caption-styling": {
       "name": "openmotion-caption-styling",
-      "description": "OpenMotion — Restyle the word-timed captions on a talking video and let the user compare a few looks, such as clean sentence captions, bold pop words or a marker box on key words. Use when a talking video needs captions or a new caption look."
+      "description": "OpenMotion — Restyle the word-timed captions on a talking video and let the user compare a few looks, such as clean sentence captions, bold pop words or a marker box on key words. Use when a talking video needs captions or a new caption look.",
+      "zh": "OpenMotion：为口播视频重设逐词字幕样式并对比几种效果"
     },
     "library/skills/openmotion-card-carousel": {
       "name": "openmotion-card-carousel",
-      "description": "OpenMotion — Slide a row of bright benefit cards sideways like a carousel, each card one colour, one icon or object and two or three words. Use for product promos that list features, plans or use cases."
+      "description": "OpenMotion — Slide a row of bright benefit cards sideways like a carousel, each card one colour, one icon or object and two or three words. Use for product promos that list features, plans or use cases.",
+      "zh": "OpenMotion：做横向滑动的卖点卡片轮播动画"
     },
     "library/skills/openmotion-cards-and-text": {
       "name": "openmotion-cards-and-text",
-      "description": "OpenMotion — Make a two-colour product promo that alternates bold short lines with stacks of duotone photo cards: cards fan in, gather, frame a big number, then line up under the closing line. Use for app launches, offers and feature lists that have a few strong images."
+      "description": "OpenMotion — Make a two-colour product promo that alternates bold short lines with stacks of duotone photo cards: cards fan in, gather, frame a big number, then line up under the closing line. Use for app launches, offers and feature lists that have a few strong images.",
+      "zh": "OpenMotion：做粗体短句与双色照片卡片交替的产品宣传片"
     },
     "library/skills/openmotion-chalk-blueprint": {
       "name": "openmotion-chalk-blueprint",
-      "description": "OpenMotion — Sketch the product in thin chalk-white lines on a dark blue grid, then light the key parts in cyan and resolve to the logo. Use for developer tools, APIs and technical product promos."
+      "description": "OpenMotion — Sketch the product in thin chalk-white lines on a dark blue grid, then light the key parts in cyan and resolve to the logo. Use for developer tools, APIs and technical product promos.",
+      "zh": "OpenMotion：在深蓝网格上用粉笔线勾勒产品的技术宣传片"
     },
     "library/skills/openmotion-cinematic-logo": {
       "name": "openmotion-cinematic-logo",
-      "description": "OpenMotion — Reveal a logo like a film studio ident: dark set, warm light rays, drifting dust, a metallic mark drawn in light and a slow camera pull. Use for channel intros, brand openers and premium launch stings."
+      "description": "OpenMotion — Reveal a logo like a film studio ident: dark set, warm light rays, drifting dust, a metallic mark drawn in light and a slow camera pull. Use for channel intros, brand openers and premium launch stings.",
+      "zh": "OpenMotion：做电影片头式的 logo 揭示动画"
     },
     "library/skills/openmotion-clay-explainer": {
       "name": "openmotion-clay-explainer",
-      "description": "OpenMotion — Tell a simple science or story idea with plasticine characters, soft studio light and stop-motion timing. Use for kids' lessons, science basics and friendly brand stories."
+      "description": "OpenMotion — Tell a simple science or story idea with plasticine characters, soft studio light and stop-motion timing. Use for kids' lessons, science basics and friendly brand stories.",
+      "zh": "OpenMotion：用黏土角色和定格动画讲解科学或故事"
     },
     "library/skills/openmotion-color-pop-poster": {
       "name": "openmotion-color-pop-poster",
-      "description": "OpenMotion — Animate a colour-pop promo poster: two high-contrast saturated colours, a huge headline that slams in, the product in the centre and callout arrows. Use for sales, drinks, snacks and launch promos that need to stop the scroll."
+      "description": "OpenMotion — Animate a colour-pop promo poster: two high-contrast saturated colours, a huge headline that slams in, the product in the centre and callout arrows. Use for sales, drinks, snacks and launch promos that need to stop the scroll.",
+      "zh": "OpenMotion：制作撞色促销海报动画"
     },
     "library/skills/openmotion-content-cover": {
       "name": "openmotion-content-cover",
-      "description": "OpenMotion — Read a video or article, pull its strongest line, and lay out a set of cover options in bold and safe styles, then pick and finish one. Use for video thumbnails, social covers and article headers."
+      "description": "OpenMotion — Read a video or article, pull its strongest line, and lay out a set of cover options in bold and safe styles, then pick and finish one. Use for video thumbnails, social covers and article headers.",
+      "zh": "OpenMotion：从视频或文章提炼金句并生成封面方案"
     },
     "library/skills/openmotion-coral-title-cards": {
       "name": "openmotion-coral-title-cards",
-      "description": "OpenMotion — Make an app launch video that alternates full-screen coral title cards with phone mockups of the real app. Use for mobile app launches and app store videos."
+      "description": "OpenMotion — Make an app launch video that alternates full-screen coral title cards with phone mockups of the real app. Use for mobile app launches and app store videos.",
+      "zh": "OpenMotion：做珊瑚色标题卡与手机样机交替的 App 发布视频"
     },
     "library/skills/openmotion-corner-frames": {
       "name": "openmotion-corner-frames",
-      "description": "OpenMotion — Make a clean tech promo where four corner brackets glide from target to target: headline, product card, key number, logo. Use for developer tools, analytics and other technical SaaS."
+      "description": "OpenMotion — Make a clean tech promo where four corner brackets glide from target to target: headline, product card, key number, logo. Use for developer tools, analytics and other technical SaaS.",
+      "zh": "OpenMotion：做四角括号在目标间滑动的科技宣传片"
     },
     "library/skills/openmotion-dark-premium-poster": {
       "name": "openmotion-dark-premium-poster",
-      "description": "OpenMotion — Animate a dark premium product poster: near-black stage, one spotlight, slow reveal of the product with a light sweep and refined condensed type. Use for perfume, drinks, audio gear and launch teasers that should feel expensive."
+      "description": "OpenMotion — Animate a dark premium product poster: near-black stage, one spotlight, slow reveal of the product with a light sweep and refined condensed type. Use for perfume, drinks, audio gear and launch teasers that should feel expensive.",
+      "zh": "OpenMotion：制作深色高级感产品海报动画"
     },
     "library/skills/openmotion-design-remix": {
       "name": "openmotion-design-remix",
-      "description": "OpenMotion — Adapt one of six bundled motion compositions using its MOTION_DESIGN.md, preserving timing and movement while replacing the user's copy. Use for these source-backed examples or as a concrete pattern for a reusable motion design package."
+      "description": "OpenMotion — Adapt one of six bundled motion compositions using its MOTION_DESIGN.md, preserving timing and movement while replacing the user's copy. Use for these source-backed examples or as a concrete pattern for a reusable motion design package.",
+      "zh": "OpenMotion：改编六个内置动效作品之一并替换文案"
     },
     "library/skills/openmotion-design-styles": {
       "name": "openmotion-design-styles",
-      "description": "OpenMotion — Apply a named design style to a short video: pick one of 21 style cards (Bauhaus, Swiss, Constructivism, Memphis, Pop Art, Risograph, Neo-Brutalism, Art Deco, Liquid Glass, Ink Wash, New Wave and more) or two layouts (Bento Grid, Masonry), each with a palette, open-licensed typefaces,…"
+      "description": "OpenMotion — Apply a named design style to a short video: pick one of 21 style cards (Bauhaus, Swiss, Constructivism, Memphis, Pop Art, Risograph, Neo-Brutalism, Art Deco, Liquid Glass, Ink Wash, New Wave and more) or two layouts (Bento Grid, Masonry), each with a palette, open-licensed typefaces,…",
+      "zh": "OpenMotion：为短视频套用 21 种命名设计风格之一"
     },
     "library/skills/openmotion-digital-human-presenter": {
       "name": "openmotion-digital-human-presenter",
-      "description": "OpenMotion — Plan and produce a digital-human or talking-head presenter video: lock a reusable presenter identity in Workspace Assets, generate sentence-paced narration, drive lip-sync when available (or frame native cutaways and B-roll cleanly when lip-sync is coming soon), overlay editable…"
+      "description": "OpenMotion — Plan and produce a digital-human or talking-head presenter video: lock a reusable presenter identity in Workspace Assets, generate sentence-paced narration, drive lip-sync when available (or frame native cutaways and B-roll cleanly when lip-sync is coming soon), overlay editable…",
+      "zh": "OpenMotion：规划和制作数字人或口播讲者视频"
     },
     "library/skills/openmotion-doc-promo": {
       "name": "openmotion-doc-promo",
-      "description": "OpenMotion — Tell a short documentary-style brand story: one real person, a specific moment, honest subtitles, a cut to the product doing its job, and a quiet end card. Use for app and service promos that show a moment instead of listing features."
+      "description": "OpenMotion — Tell a short documentary-style brand story: one real person, a specific moment, honest subtitles, a cut to the product doing its job, and a quiet end card. Use for app and service promos that show a moment instead of listing features.",
+      "zh": "OpenMotion：讲纪录片风格的短品牌故事"
     },
     "library/skills/openmotion-echo-stack-type": {
       "name": "openmotion-echo-stack-type",
-      "description": "OpenMotion — Stack one word many times in solid and outline rows that echo, offset and collapse to a beat, then resolve to a calm logo end card. Use for punchy product promos, manifestos and feature teasers."
+      "description": "OpenMotion — Stack one word many times in solid and outline rows that echo, offset and collapse to a beat, then resolve to a calm logo end card. Use for punchy product promos, manifestos and feature teasers.",
+      "zh": "OpenMotion：做单词多行叠排、随节拍回响的文字动画"
     },
     "library/skills/openmotion-edit-to-script": {
       "name": "openmotion-edit-to-script",
-      "description": "OpenMotion — Assemble a rough cut from the creator's takes by following their target script line by line, then play it back for review. Use when someone has a script and a folder of recorded takes."
+      "description": "OpenMotion — Assemble a rough cut from the creator's takes by following their target script line by line, then play it back for review. Use when someone has a script and a folder of recorded takes.",
+      "zh": "OpenMotion：按目标脚本逐行从素材中拼出粗剪"
     },
     "library/skills/openmotion-editorial-explainer": {
       "name": "openmotion-editorial-explainer",
-      "description": "OpenMotion — Package a presenter video as a calm news explainer: lined-notebook agenda pages, grey-paper data charts with serif figures and one yellow accent. Use for current affairs, money explainers and data stories recorded by the creator."
+      "description": "OpenMotion — Package a presenter video as a calm news explainer: lined-notebook agenda pages, grey-paper data charts with serif figures and one yellow accent. Use for current affairs, money explainers and data stories recorded by the creator.",
+      "zh": "OpenMotion：把口播视频包装成新闻解说风格"
     },
     "library/skills/openmotion-editorial-poster": {
       "name": "openmotion-editorial-poster",
-      "description": "OpenMotion — Make a calm magazine-style poster with generous white space, one object, a large serif word and small grid type, then animate it as a short series. Use for product drops, issue announcements and quiet brand campaigns."
+      "description": "OpenMotion — Make a calm magazine-style poster with generous white space, one object, a large serif word and small grid type, then animate it as a short series. Use for product drops, issue announcements and quiet brand campaigns.",
+      "zh": "OpenMotion：做留白充足的杂志风海报并做成动画系列"
     },
     "library/skills/openmotion-editorial-webinar": {
       "name": "openmotion-editorial-webinar",
-      "description": "OpenMotion — Build calm paper-textured course slides with typewriter type, staged timelines, comparisons and checklists, plus a round presenter bubble. Use for lessons, webinars and framework explainers."
+      "description": "OpenMotion — Build calm paper-textured course slides with typewriter type, staged timelines, comparisons and checklists, plus a round presenter bubble. Use for lessons, webinars and framework explainers.",
+      "zh": "OpenMotion：做纸质纹理的课程幻灯片和讲者气泡"
     },
     "skills-v2/brand": {
       "name": "brand",
-      "description": "Extract a brand identity from a live website, screenshots, or existing project, and enforce unified brand colors, typography, tone, and visual tokens across multi-artifact creation (such as Game to PPT/Poster/Video or Website to Logo/Voiceover). Do NOT trigger for standalone single-deliverable…"
+      "description": "Extract a brand identity from a live website, screenshots, or existing project, and enforce unified brand colors, typography, tone, and visual tokens across multi-artifact creation (such as Game to PPT/Poster/Video or Website to Logo/Voiceover). Do NOT trigger for standalone single-deliverable…",
+      "zh": "从网站、截图或项目提取品牌识别并统一应用到多种产出"
     },
     "skills-v2/game": {
       "name": "game",
-      "description": "Build, remix, tune, verify, and deliver playable 2D, 3D, portrait, or playable-ad browser games, clean-room original remakes, or named game/template consultations and free game asset catalog lookups. For game-themed promo films, standalone posters, or individual images, use video, poster, or media…"
+      "description": "Build, remix, tune, verify, and deliver playable 2D, 3D, portrait, or playable-ad browser games, clean-room original remakes, or named game/template consultations and free game asset catalog lookups. For game-themed promo films, standalone posters, or individual images, use video, poster, or media…",
+      "zh": "构建、改编、验证和交付可玩的浏览器游戏"
     },
     "skills-v2/media": {
       "name": "media",
-      "description": "Generate and atomically edit standalone images (text-to-image, image-edit, transparent cutout, studio relight), standalone raw video clips (text-to-video, image-to-video), audio (music, SFX, speech/voiceover), and 3D assets (GLB props, 3D worlds). Do NOT trigger for editable motion films (video),…"
+      "description": "Generate and atomically edit standalone images (text-to-image, image-edit, transparent cutout, studio relight), standalone raw video clips (text-to-video, image-to-video), audio (music, SFX, speech/voiceover), and 3D assets (GLB props, 3D worlds). Do NOT trigger for editable motion films (video),…",
+      "zh": "生成和编辑独立的图片、视频片段和音频"
     },
     "skills-v2/poster": {
       "name": "poster",
-      "description": "Create single-frame promotional posters, campaign key visuals, game/app store covers (16:9, 3:4, 1:1, 9:16), product banners, and social visual cards (Xiaohongshu, X/Twitter, ad creatives), standalone or from a game/brand. Do NOT trigger for slide decks (ppt), web prototypes (prototype), motion…"
+      "description": "Create single-frame promotional posters, campaign key visuals, game/app store covers (16:9, 3:4, 1:1, 9:16), product banners, and social visual cards (Xiaohongshu, X/Twitter, ad creatives), standalone or from a game/brand. Do NOT trigger for slide decks (ppt), web prototypes (prototype), motion…",
+      "zh": "制作宣传海报、主视觉、商店封面和社交图卡"
     },
     "skills-v2/ppt": {
       "name": "ppt",
-      "description": "Design, author, iterate, verify, and export 16:9 interactive HTML presentation decks (PPT / pitch decks / keynote slides with speaker notes and PPTX/PDF export). Use for standalone slide decks or cross-artifact decks derived from an existing game, prototype, or brief. Do NOT trigger for interactive…"
+      "description": "Design, author, iterate, verify, and export 16:9 interactive HTML presentation decks (PPT / pitch decks / keynote slides with speaker notes and PPTX/PDF export). Use for standalone slide decks or cross-artifact decks derived from an existing game, prototype, or brief. Do NOT trigger for interactive…",
+      "zh": "设计、制作并导出 16:9 交互式 HTML 演示文稿"
     },
     "skills-v2/prototype": {
       "name": "prototype",
-      "description": "Design, author, iterate, and verify interactive HTML/CSS/JS web prototypes, brand landing pages, mobile app prototypes, data-backed live dashboards, print-ready HTML documents, website clones, and WebGL2 demos. Do NOT trigger for 16:9 slide decks (use ppt), playable games (use game), standalone…"
+      "description": "Design, author, iterate, and verify interactive HTML/CSS/JS web prototypes, brand landing pages, mobile app prototypes, data-backed live dashboards, print-ready HTML documents, website clones, and WebGL2 demos. Do NOT trigger for 16:9 slide decks (use ppt), playable games (use game), standalone…",
+      "zh": "设计和验证交互式 HTML 原型、落地页和仪表盘等"
     },
     "skills-v2/publish": {
       "name": "publish",
-      "description": "Prepare, adapt, validate, and hand off playable games or web projects for external distribution channels: WeChat Minigame, Xiaohongshu Mini Tool, TapTap H5, CrazyGames, Playgama, SUD OpenPaaS Runtime 3, or public web publishing. Use ONLY when the user explicitly requests channel porting, store…"
+      "description": "Prepare, adapt, validate, and hand off playable games or web projects for external distribution channels: WeChat Minigame, Xiaohongshu Mini Tool, TapTap H5, CrazyGames, Playgama, SUD OpenPaaS Runtime 3, or public web publishing. Use ONLY when the user explicitly requests channel porting, store…",
+      "zh": "为游戏或 Web 项目适配并提交到外部分发渠道"
     },
     "skills-v2/video": {
       "name": "video",
-      "description": "Plan, create, edit, template-adapt, recreate, preview, and export editable motion videos and MG films (MP4), including game/product promo trailers, educational MG, and subtitle-synced vertical videos. Do NOT trigger for standalone raw AI video clips (media), slide decks (ppt), or playable games…"
+      "description": "Plan, create, edit, template-adapt, recreate, preview, and export editable motion videos and MG films (MP4), including game/product promo trailers, educational MG, and subtitle-synced vertical videos. Do NOT trigger for standalone raw AI video clips (media), slide decks (ppt), or playable games…",
+      "zh": "规划、制作、编辑和导出可编辑的 MG 动效视频"
     },
     "skills/opendesign": {
       "name": "opendesign",
-      "description": "Unified OpenDesign creative workspace across 4 studios via the 15-tool opendesign_* MCP kernel: (1) Game Studio — build, remix, iterate, validate, playtest, and publish playable 2D/3D/9:16 browser games, playable ads, WeChat/TapTap releases, and 2D sprite / 3D model sourcing; (2) Design Studio —…"
+      "description": "Unified OpenDesign creative workspace across 4 studios via the 15-tool opendesign_* MCP kernel: (1) Game Studio — build, remix, iterate, validate, playtest, and publish playable 2D/3D/9:16 browser games, playable ads, WeChat/TapTap releases, and 2D sprite / 3D model sourcing; (2) Design Studio —…",
+      "zh": "统一的 OpenDesign 创作工作区，含四个 Studio 和 MCP 工具"
     },
     "skills/opengame": {
       "name": "opengame",
-      "description": "Build, remix, validate, playtest, and publish playable 2D, 3D, and 9:16 browser games with OpenGame. Search for reusable 2D sprites and 3D models, or retrieve models from a local game. Preview existing game assets in Studio conversations, including models, animations, sprite atlases, maps and…"
+      "description": "Build, remix, validate, playtest, and publish playable 2D, 3D, and 9:16 browser games with OpenGame. Search for reusable 2D sprites and 3D models, or retrieve models from a local game. Preview existing game assets in Studio conversations, including models, animations, sprite atlases, maps and…",
+      "zh": "用 OpenGame 构建、改编、试玩和发布浏览器游戏"
     },
     "skills/openmotion": {
       "name": "openmotion",
-      "description": "Connect, set up, and route to OpenMotion's local Studio and MCP workflows across video, games, HTML design, and multimodal media. Use for OpenMotion installation, onboarding, and first-use discovery; an already-selected domain Skill (openmotion-video, openmotion-game, openmotion-design,…"
+      "description": "Connect, set up, and route to OpenMotion's local Studio and MCP workflows across video, games, HTML design, and multimodal media. Use for OpenMotion installation, onboarding, and first-use discovery; an already-selected domain Skill (openmotion-video, openmotion-game, openmotion-design,…",
+      "zh": "连接、安装并分流到 OpenMotion 本地 Studio 和 MCP 工作流"
     },
     "skills/openmotion-design": {
       "name": "openmotion-design",
-      "description": "Create, revise, verify, version, annotate, import and export HTML Design Studio projects (interactive web/app prototypes, 16:9 slide decks with speaker notes, print-ready documents, website clones, data-backed live artifacts and WebGL2 experiences) through openmotion_design_catalog,…"
+      "description": "Create, revise, verify, version, annotate, import and export HTML Design Studio projects (interactive web/app prototypes, 16:9 slide decks with speaker notes, print-ready documents, website clones, data-backed live artifacts and WebGL2 experiences) through openmotion_design_catalog,…",
+      "zh": "创建、修改、验证、导入导出 HTML Design Studio 项目"
     },
     "skills/openmotion-game": {
       "name": "openmotion-game",
-      "description": "Find/preview game assets and build, remix, validate, and publish single-player browser games via OpenMotion tools and multimodal media."
+      "description": "Find/preview game assets and build, remix, validate, and publish single-player browser games via OpenMotion tools and multimodal media.",
+      "zh": "查找游戏素材并构建、验证和发布单人浏览器游戏"
     },
     "skills/openmotion-media": {
       "name": "openmotion-media",
-      "description": "Discover and run atomic media capabilities (remove-background, relight, image-blend, camera-control, multi-shot, native-audio, speech, music, sound-effects, 3d-asset, 3d-world, asr-transcribe) and standalone image, video, audio or 3D generation through the Unified Capability Center…"
+      "description": "Discover and run atomic media capabilities (remove-background, relight, image-blend, camera-control, multi-shot, native-audio, speech, music, sound-effects, 3d-asset, 3d-world, asr-transcribe) and standalone image, video, audio or 3D generation through the Unified Capability Center…",
+      "zh": "发现并运行原子媒体能力，如抠图、补光、语音和音乐"
     },
     "skills/openmotion-video": {
       "name": "openmotion-video",
-      "description": "Plan, create, edit, recreate, template-adapt, preview, and export editable motion videos and motion graphics in OpenMotion. Covers original films and creative direction (director), scoped edits and exports on existing projects (production), reference-video recreation (recreate), catalog template…"
+      "description": "Plan, create, edit, recreate, template-adapt, preview, and export editable motion videos and motion graphics in OpenMotion. Covers original films and creative direction (director), scoped edits and exports on existing projects (production), reference-video recreation (recreate), catalog template…",
+      "zh": "在 OpenMotion 中规划、制作、编辑和导出动效视频"
     }
   }
 }

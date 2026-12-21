@@ -2,19 +2,23 @@
   "skills": {
     ".agents/skills/open-pr": {
       "name": "open-pr",
-      "description": "Open or update a pull request on pascalorg/editor from the current branch, describing only what the branch actually did. Use when the user asks to open/create a PR, push and PR, or ship a branch in the editor repo."
+      "description": "Open or update a pull request on pascalorg/editor from the current branch, describing only what the branch actually did. Use when the user asks to open/create a PR, push and PR, or ship a branch in the editor repo.",
+      "zh": "在 pascalorg/editor 上按分支实际改动开启或更新 PR"
     },
     ".agents/skills/review-architecture": {
       "name": "review-architecture",
-      "description": "Use when reviewing a Pascal PR, auditing a branch, or checking architectural compliance. Check package boundaries, node composition, state and interactions, then rank findings by severity."
+      "description": "Use when reviewing a Pascal PR, auditing a branch, or checking architectural compliance. Check package boundaries, node composition, state and interactions, then rank findings by severity.",
+      "zh": "审查 Pascal PR 的包边界、节点组合和状态交互等架构规范"
     },
     "skills/architect": {
       "name": "architect",
-      "description": "Use Architect, Pascal's AI building designer, to generate buildings, floor plans, and spatial designs from a brief. Use this skill when a user asks Architect to generate or design a building or space inside Pascal. Architect queues a background turn, polls for its result, and surfaces the finished…"
+      "description": "Use Architect, Pascal's AI building designer, to generate buildings, floor plans, and spatial designs from a brief. Use this skill when a user asks Architect to generate or design a building or space inside Pascal. Architect queues a background turn, polls for its result, and surfaces the finished…",
+      "zh": "用 Pascal 的 Architect 按需求生成建筑和平面图"
     },
     "skills/pascal-3d": {
       "name": "pascal-3d",
-      "description": "Connect to Pascal and use its MCP tools to create, inspect, edit, validate, save, or hand off editable 3D building scenes. Use this skill whenever a user asks an agent to work in Pascal, make a room or building model, inspect a Pascal project, perform spatial edits, connect Pascal MCP, or return a…"
+      "description": "Connect to Pascal and use its MCP tools to create, inspect, edit, validate, save, or hand off editable 3D building scenes. Use this skill whenever a user asks an agent to work in Pascal, make a room or building model, inspect a Pascal project, perform spatial edits, connect Pascal MCP, or return a…",
+      "zh": "通过 MCP 工具创建、编辑、校验和保存 Pascal 3D 建筑场景"
     }
   }
 }

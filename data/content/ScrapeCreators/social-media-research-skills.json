@@ -2,55 +2,68 @@
   "skills": {
     "skills/ad-library-teardown": {
       "name": "ad-library-teardown",
-      "description": "Use when the user wants to analyze active ads from Meta/Facebook, Google, or LinkedIn ad libraries; tear down a competitor's messaging; extract hooks, offers, CTAs, video transcripts, landing page claims, and test ideas from public ads."
+      "description": "Use when the user wants to analyze active ads from Meta/Facebook, Google, or LinkedIn ad libraries; tear down a competitor's messaging; extract hooks, offers, CTAs, video transcripts, landing page claims, and test ideas from public ads.",
+      "zh": "分析 Meta、Google、LinkedIn 广告库里的竞品广告"
     },
     "skills/audience-research": {
       "name": "audience-research",
-      "description": "Use when the user wants to evaluate a creator, influencer, or brand audience using public profile signals, TikTok audience demographics, follower/following data, comments, geography, language, and content fit. Helps judge sponsorship and market fit."
+      "description": "Use when the user wants to evaluate a creator, influencer, or brand audience using public profile signals, TikTok audience demographics, follower/following data, comments, geography, language, and content fit. Helps judge sponsorship and market fit.",
+      "zh": "用公开资料和受众数据评估创作者、网红或品牌的受众"
     },
     "skills/comment-mining": {
       "name": "comment-mining",
-      "description": "Use when the user wants to mine comments and replies for audience reactions, customer language, questions, objections, complaints, product ideas, buying intent, sentiment, or voice-of-customer insights from public social posts and videos."
+      "description": "Use when the user wants to mine comments and replies for audience reactions, customer language, questions, objections, complaints, product ideas, buying intent, sentiment, or voice-of-customer insights from public social posts and videos.",
+      "zh": "从评论和回复中挖掘受众反应、问题、异议和购买意向"
     },
     "skills/competitor-social-research": {
       "name": "competitor-social-research",
-      "description": "Use when the user wants to research competitors' social media strategy, compare brands or creators, find what content is working in a niche, identify content gaps, or produce a practical social strategy brief from public social data."
+      "description": "Use when the user wants to research competitors' social media strategy, compare brands or creators, find what content is working in a niche, identify content gaps, or produce a practical social strategy brief from public social data.",
+      "zh": "研究竞品的社交媒体策略，发现细分领域的有效内容"
     },
     "skills/content-repurposing": {
       "name": "content-repurposing",
-      "description": "Use when the user wants to turn public social videos, transcripts, posts, or creator research into reusable content assets such as LinkedIn posts, X threads, short-form scripts, newsletters, blog outlines, carousels, or content calendars."
+      "description": "Use when the user wants to turn public social videos, transcripts, posts, or creator research into reusable content assets such as LinkedIn posts, X threads, short-form scripts, newsletters, blog outlines, carousels, or content calendars.",
+      "zh": "把社交视频、转录稿和帖子改写成可复用的内容素材"
     },
     "skills/creator-profile-teardown": {
       "name": "creator-profile-teardown",
-      "description": "Use when the user wants to analyze a creator, influencer, founder, or brand social account and understand positioning, content pillars, outlier posts, hooks, format choices, audience reaction, and what can be copied or tested."
+      "description": "Use when the user wants to analyze a creator, influencer, founder, or brand social account and understand positioning, content pillars, outlier posts, hooks, format choices, audience reaction, and what can be copied or tested.",
+      "zh": "分析创作者或品牌账号的定位、内容支柱和爆款帖子"
     },
     "skills/influencer-prospecting": {
       "name": "influencer-prospecting",
-      "description": "Use when the user wants to find creators, influencers, affiliates, or social accounts in a niche for outreach, partnerships, sponsorships, UGC, seeding, or competitive research. Produces scored prospect lists from public social data."
+      "description": "Use when the user wants to find creators, influencers, affiliates, or social accounts in a niche for outreach, partnerships, sponsorships, UGC, seeding, or competitive research. Produces scored prospect lists from public social data.",
+      "zh": "在细分领域寻找可合作推广的创作者和网红"
     },
     "skills/outlier-post-finder": {
       "name": "outlier-post-finder",
-      "description": "Use when the user wants to find posts, videos, reels, shorts, tweets, or social content that overperformed versus a creator, brand, or competitor baseline. Finds outliers, explains why they worked, extracts hooks and formats, and produces a practical swipe file."
+      "description": "Use when the user wants to find posts, videos, reels, shorts, tweets, or social content that overperformed versus a creator, brand, or competitor baseline. Finds outliers, explains why they worked, extracts hooks and formats, and produces a practical swipe file.",
+      "zh": "找出相对账号基线表现突出的帖子和视频"
     },
     "skills/product-demand-research": {
       "name": "product-demand-research",
-      "description": "Use when the user wants to validate a product idea, find pain points, mine demand signals, discover objections, or gather voice-of-customer language from Reddit, social posts, video transcripts, and comments. Produces evidence-backed product research."
+      "description": "Use when the user wants to validate a product idea, find pain points, mine demand signals, discover objections, or gather voice-of-customer language from Reddit, social posts, video transcripts, and comments. Produces evidence-backed product research.",
+      "zh": "用 Reddit 等公开讨论验证产品想法、挖掘痛点和需求信号"
     },
     "skills/scrapecreators-api": {
       "name": "scrapecreators-api",
-      "description": "Scrape and extract public data from 27+ social media platforms using the ScrapeCreators REST API. Covers TikTok, Instagram, YouTube, LinkedIn, Facebook, Twitter/X, Reddit, Threads, Bluesky, Pinterest, Snapchat, Twitch, Kick, Truth Social, TikTok Shop, Google, and link-in-bio services (Linktree,…"
+      "description": "Scrape and extract public data from 27+ social media platforms using the ScrapeCreators REST API. Covers TikTok, Instagram, YouTube, LinkedIn, Facebook, Twitter/X, Reddit, Threads, Bluesky, Pinterest, Snapchat, Twitch, Kick, Truth Social, TikTok Shop, Google, and link-in-bio services (Linktree,…",
+      "zh": "用 ScrapeCreators API 抓取 27+ 个社交平台的公开数据"
     },
     "skills/social-listening-brief": {
       "name": "social-listening-brief",
-      "description": "Use when the user wants a social listening report about what people are saying about a brand, person, product, topic, category, or niche across public social platforms. Produces cited themes, sentiment caveats, notable posts, and recommended actions."
+      "description": "Use when the user wants a social listening report about what people are saying about a brand, person, product, topic, category, or niche across public social platforms. Produces cited themes, sentiment caveats, notable posts, and recommended actions.",
+      "zh": "生成关于品牌、产品或话题的社交聆听报告"
     },
     "skills/transcript-intelligence": {
       "name": "transcript-intelligence",
-      "description": "Use when the user wants to summarize, analyze, or repurpose transcripts from TikTok, Instagram, YouTube, Facebook, X/Twitter, LinkedIn, Rumble, or Reddit video posts. Extracts hooks, claims, quotes, content atoms, themes, and reusable scripts."
+      "description": "Use when the user wants to summarize, analyze, or repurpose transcripts from TikTok, Instagram, YouTube, Facebook, X/Twitter, LinkedIn, Rumble, or Reddit video posts. Extracts hooks, claims, quotes, content atoms, themes, and reusable scripts.",
+      "zh": "总结、分析或改写各社交平台视频的转录稿"
     },
     "skills/trend-discovery": {
       "name": "trend-discovery",
-      "description": "Use when the user wants to discover trending social topics, hashtags, sounds, posts, reels, shorts, creators, or formats in a niche. Searches public trend and discovery endpoints, ranks evidence, and turns trends into practical content angles."
+      "description": "Use when the user wants to discover trending social topics, hashtags, sounds, posts, reels, shorts, creators, or formats in a niche. Searches public trend and discovery endpoints, ranks evidence, and turns trends into practical content angles.",
+      "zh": "发现细分领域的热门话题、标签、音乐和内容形式"
     }
   }
 }

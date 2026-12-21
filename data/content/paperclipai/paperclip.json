@@ -112,7 +112,8 @@
     },
     ".agents/skills/paperclip-build-responsibility-interview": {
       "name": "paperclip-build-responsibility-interview",
-      "description": "Interview a user in plain domain language with humility to define, calibrate, visualize, and build out Paperclip Responsibilities — connecting Standards, Record Databases, human/peer Reviews, real-case-tested Skills, Routines, and optional Evaluations."
+      "description": "Interview a user in plain domain language with humility to define, calibrate, visualize, and build out Paperclip Responsibilities — connecting Standards, Record Databases, human/peer Reviews, real-case-tested Skills, Routines, and optional Evaluations.",
+      "zh": "以访谈方式定义、校准并搭建 Paperclip Responsibilities"
     },
     ".agents/skills/paperclip-create-plugin": {
       "name": "paperclip-create-plugin",
@@ -146,7 +147,8 @@
     },
     ".agents/skills/paperclip-workflow-coordination": {
       "name": "paperclip-workflow-coordination",
-      "description": "Coordinate multi-step company workflows over Paperclip Record Databases, Responsibilities, Routines, Requirements, Snapshot-Aware Reviews, and Horizon-Bounded Task Planning using upsert_requirement, set_record_requirements, inspect_work_frontier, and create_coordinated_tasks."
+      "description": "Coordinate multi-step company workflows over Paperclip Record Databases, Responsibilities, Routines, Requirements, Snapshot-Aware Reviews, and Horizon-Bounded Task Planning using upsert_requirement, set_record_requirements, inspect_work_frontier, and create_coordinated_tasks.",
+      "zh": "在 Paperclip 记录库、职责、例程等之上协调多步工作流"
     },
     ".agents/skills/pr-gardening": {
       "name": "pr-gardening",
@@ -280,7 +282,8 @@
     },
     "skills/paperclip-proactive-automation": {
       "name": "paperclip-proactive-automation",
-      "description": "Introspect a person's Paperclip usage and connected tools to spot recurring manual work agents can automate, qualify interest quietly in chat, interview for guardrails, and create a skill and routine. Use on a primary agent's daily morning check-in or when setting up proactive delegation."
+      "description": "Introspect a person's Paperclip usage and connected tools to spot recurring manual work agents can automate, qualify interest quietly in chat, interview for guardrails, and create a skill and routine. Use on a primary agent's daily morning check-in or when setting up proactive delegation.",
+      "zh": "分析 Paperclip 使用情况，找出可自动化的重复工作并建 skill"
     },
     "skills/para-memory-files": {
       "name": "para-memory-files",

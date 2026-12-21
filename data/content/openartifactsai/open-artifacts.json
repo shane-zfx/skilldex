@@ -40,6 +40,10 @@
       "name": "team-poll",
       "description": "A synthetic poll type for the e2e tests; votes and the question live in its database."
     },
+    "e2e/fixtures/template-start/talk-brief": {
+      "name": "talk-brief",
+      "description": "A one-page brief for a tech talk, from the speaker's material."
+    },
     "plugins/omp/skills/open-artifacts": {
       "name": "open-artifacts",
       "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types…"

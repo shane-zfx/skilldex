@@ -46,7 +46,7 @@
     },
     "skills/learn": {
       "name": "learn",
-      "description": "Recall or refresh private project facts, check which repository conventions still apply, or learn from a correction. Use for project onboarding and explicit learning requests."
+      "description": "Recall or refresh private project facts and cross-project memory, check which repository conventions still apply, save durable decisions, or learn from a correction. Use for project onboarding, \"remember this\", \"what did we decide\" and explicit learning requests."
     },
     "skills/leaving-pr-comments": {
       "name": "leaving-pr-comments",

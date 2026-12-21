@@ -14,7 +14,7 @@
     },
     ".agents/skills/hyperplan": {
       "name": "hyperplan",
-      "description": "Adversarial multi-agent planning skill. Self-orchestrates 5 hostile category members (unspecified-low, unspecified-high, deep, ultrabrain, artistry) via team-mode for ruthless cross-critique debate, distills only the defensible insights, then MANDATORILY hands the distilled insight bundle to the…"
+      "description": "Adversarial multi-agent planning skill. Self-orchestrates 5 hostile category members (unspecified-low, unspecified-high, deep, unspecified-high, visual-engineering) via team-mode for ruthless cross-critique debate, distills only the defensible insights, then MANDATORILY hands the distilled insight…"
     },
     ".agents/skills/omomomo": {
       "name": "omomomo",
@@ -26,7 +26,7 @@
     },
     ".agents/skills/pre-publish-review": {
       "name": "pre-publish-review",
-      "description": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to 10 ultrabrain agents for deep per-change analysis, invokes /review-work (orchestrator manual QA plus one gate reviewer) for holistic review, and 1 oracle for…"
+      "description": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to 10 deep agents for deep per-change analysis, invokes /review-work (orchestrator manual QA plus one gate reviewer) for holistic review, and 1 oracle for overall…"
     },
     ".agents/skills/publish": {
       "name": "publish",
@@ -58,7 +58,7 @@
     },
     ".opencode/skills/pre-publish-review": {
       "name": "pre-publish-review",
-      "description": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to 10 ultrabrain agents for deep per-change analysis, invokes /review-work (orchestrator manual QA plus one gate reviewer) for holistic review, and 1 oracle for…"
+      "description": "Nuclear-grade 12-agent pre-publish release gate. Runs /get-unpublished-changes to detect all changes since last npm release, spawns up to 10 deep agents for deep per-change analysis, invokes /review-work (orchestrator manual QA plus one gate reviewer) for holistic review, and 1 oracle for overall…"
     },
     ".opencode/skills/work-with-pr": {
       "name": "work-with-pr",

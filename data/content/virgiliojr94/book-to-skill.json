@@ -2,7 +2,8 @@
   "skills": {
     "docs/articles/fixtures/fidelity-gate/skill": {
       "name": "synthetic-net",
-      "description": "Synthetic fixture."
+      "description": "Synthetic fixture.",
+      "zh": "测试用的示例 skill"
     }
   }
 }

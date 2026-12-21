@@ -2,39 +2,48 @@
   "skills": {
     ".agents/skills/agent-notes": {
       "name": "agent-notes",
-      "description": "Use when deciding whether a Cherry Studio change needs an Agent Note, authoring or reviewing a Spec, recording a durable bug-fix decision, moving a note between proposed/implemented/rejected, or checking supersession and stacked Spec approval."
+      "description": "Use when deciding whether a Cherry Studio change needs an Agent Note, authoring or reviewing a Spec, recording a durable bug-fix decision, moving a note between proposed/implemented/rejected, or checking supersession and stacked Spec approval.",
+      "zh": "判断改动是否需要 Agent Note 并撰写 Spec"
     },
     ".agents/skills/cherry-electron-dev": {
       "name": "cherry-electron-dev",
-      "description": "Develop, fix, profile, and test PRs in a tracked Cherry Studio Electron instance. Use for implementation, UI and interaction work, runtime debugging, DevTools inspection, performance analysis, and interactive PR verification with a test report. Reuse a verified workspace instance and manage its…"
+      "description": "Develop, fix, profile, and test PRs in a tracked Cherry Studio Electron instance. Use for implementation, UI and interaction work, runtime debugging, DevTools inspection, performance analysis, and interactive PR verification with a test report. Reuse a verified workspace instance and manage its…",
+      "zh": "在 Cherry Studio Electron 实例中开发、调试和测试 PR"
     },
     ".agents/skills/cherry-regression-test": {
       "name": "cherry-regression-test",
-      "description": "Run Cherry Studio critical-path system regression tasks through the repository-owned Playwright E2E workflow. Use for full regression, release acceptance, development-branch system validation, or a named cherry-regression-test task on GitHub-hosted macOS and Windows runners."
+      "description": "Run Cherry Studio critical-path system regression tasks through the repository-owned Playwright E2E workflow. Use for full regression, release acceptance, development-branch system validation, or a named cherry-regression-test task on GitHub-hosted macOS and Windows runners.",
+      "zh": "用 Playwright 运行 Cherry Studio 回归测试"
     },
     ".agents/skills/cherry-settings-ui": {
       "name": "cherry-settings-ui",
-      "description": "Standardize layout, alignment, dividers, spacing, and control sizes on Cherry Studio settings pages and settings lists. Resource detail pages follow their own UI guidelines."
+      "description": "Standardize layout, alignment, dividers, spacing, and control sizes on Cherry Studio settings pages and settings lists. Resource detail pages follow their own UI guidelines.",
+      "zh": "统一 Cherry Studio 设置页的布局、间距和控件尺寸"
     },
     ".agents/skills/create-skill": {
       "name": "create-skill",
-      "description": "Create a new skill in the current repository. Use when the user wants to create/add a new skill, or mentions creating a skill from scratch. This skill follows the workflow defined in .agents/skills/README.md and helps scaffold, validate, and sync new skills."
+      "description": "Create a new skill in the current repository. Use when the user wants to create/add a new skill, or mentions creating a skill from scratch. This skill follows the workflow defined in .agents/skills/README.md and helps scaffold, validate, and sync new skills.",
+      "zh": "在当前仓库中新建 skill"
     },
     ".agents/skills/docs-governance": {
       "name": "docs-governance",
-      "description": "Use when writing, restructuring, auditing, or reviewing Cherry Studio repository documentation, READMEs, JSDoc, comments, Agent instructions, or paired English/Chinese docs, including source-linked documentation impact checks."
+      "description": "Use when writing, restructuring, auditing, or reviewing Cherry Studio repository documentation, READMEs, JSDoc, comments, Agent instructions, or paired English/Chinese docs, including source-linked documentation impact checks.",
+      "zh": "编写、整理和审查 Cherry Studio 的文档、注释和 agent 说明"
     },
     ".agents/skills/find-simplifications": {
       "name": "find-simplifications",
-      "description": "Use when asked to find or plan Cherry Studio cleanup, simplification, refactoring, dead-code removal, duplicated state removal, unnecessary APIs, speculative generality, or library replacements, especially when the result should become evidence-backed proposed Agent Notes."
+      "description": "Use when asked to find or plan Cherry Studio cleanup, simplification, refactoring, dead-code removal, duplicated state removal, unnecessary APIs, speculative generality, or library replacements, especially when the result should become evidence-backed proposed Agent Notes.",
+      "zh": "查找并规划 Cherry Studio 的简化、重构和死代码清理"
     },
     ".agents/skills/gh-attach": {
       "name": "gh-attach",
-      "description": "Attach local images or videos (screenshots, recordings) to GitHub issues and issue comments with `gh --attach`. Use before any `gh issue` create, edit, or comment that carries a screenshot or recording."
+      "description": "Attach local images or videos (screenshots, recordings) to GitHub issues and issue comments with `gh --attach`. Use before any `gh issue` create, edit, or comment that carries a screenshot or recording.",
+      "zh": "用 gh --attach 把本地图片或视频附加到 GitHub issue"
     },
     ".agents/skills/gh-create-issue": {
       "name": "gh-create-issue",
-      "description": "Use when user wants to create a GitHub issue for the current repository. Must read and follow the repository's issue template format."
+      "description": "Use when user wants to create a GitHub issue for the current repository. Must read and follow the repository's issue template format.",
+      "zh": "按仓库的 issue 模板创建 GitHub issue"
     },
     ".agents/skills/gh-create-pr": {
       "name": "gh-create-pr",

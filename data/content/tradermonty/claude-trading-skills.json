@@ -118,7 +118,7 @@
     },
     "skills/finviz-screener": {
       "name": "finviz-screener",
-      "description": "Build and open FinViz screener URLs from natural language requests. Use when user wants to screen stocks, find stocks matching criteria, filter by fundamentals or technicals, or asks to open FinViz with specific conditions. Supports both Japanese and English input (e.g., \"高配当で成長している小型株を探したい\", \"Find…"
+      "description": "Build and open FinViz screener URLs from natural language requests. Use when user wants to screen stocks or ETFs, find stocks matching criteria, filter by fundamentals or technicals, or asks to open FinViz with specific conditions. Supports both Japanese and English input (e.g.,…"
     },
     "skills/ftd-detector": {
       "name": "ftd-detector",
@@ -142,7 +142,7 @@
     },
     "skills/kanchi-dividend-review-monitor": {
       "name": "kanchi-dividend-review-monitor",
-      "description": "Monitor dividend portfolios with Kanchi-style forced-review triggers (T1-T5) and convert anomalies into OK/WARN/REVIEW states without auto-selling. Use when users ask for 減配検知, 8-Kガバナンス監視, 配当安全性モニタリング, REVIEWキュー自動化, or periodic dividend risk checks."
+      "description": "Monitor dividend portfolios with Kanchi-style forced-review triggers (T1-T6) and convert anomalies into OK/WARN/REVIEW states without auto-selling. Use when users ask for 減配検知, 8-Kガバナンス監視, 配当安全性モニタリング, REVIEWキュー自動化, or periodic dividend risk checks."
     },
     "skills/kanchi-dividend-sop": {
       "name": "kanchi-dividend-sop",

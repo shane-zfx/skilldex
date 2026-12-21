@@ -2,243 +2,303 @@
   "skills": {
     "skills/00-andruia-consultant": {
       "name": "00-andruia-consultant",
-      "description": "Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español."
+      "description": "Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español.",
+      "zh": "诊断 AI 项目代码与约束，推荐现有 skill 并写西语实施计划"
     },
     "skills/007": {
       "name": "007",
-      "description": "Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure security for any project."
+      "description": "Security audit, hardening, threat modeling (STRIDE/PASTA), Red/Blue Team, OWASP checks, code review, incident response, and infrastructure security for any project.",
+      "zh": "安全审计、加固、威胁建模、红蓝队、OWASP 检查与应急响应"
     },
     "skills/10-andruia-skill-smith": {
       "name": "10-andruia-skill-smith",
-      "description": "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR."
+      "description": "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR.",
+      "zh": "创建或改进 Andru.ia 的 skill 并编写 SKILL.md"
     },
     "skills/20-andruia-niche-intelligence": {
       "name": "20-andruia-niche-intelligence",
-      "description": "Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis."
+      "description": "Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis.",
+      "zh": "为项目所在行业整理西语资料：背景、法规、UX 模式和风险"
     },
     "skills/2slides-ppt-generator": {
       "name": "2slides-ppt-generator",
-      "description": "AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use when the user chooses 2slides and authorizes sending the source material to this service."
+      "description": "AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use when the user chooses 2slides and authorizes sending the source material to this service.",
+      "zh": "通过 2slides API 用 AI 生成演示文稿，支持配音和导出"
     },
     "skills/360-feedback-system": {
       "name": "360-feedback-system",
-      "description": "360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL, JSON Schema or Notion on request. Use for 360 reviews or peer feedback cycles."
+      "description": "360 feedback register: reviewer, subject, review cycle, visibility, due date and score, as CSV, SQL, JSON Schema or Notion on request. Use for 360 reviews or peer feedback cycles.",
+      "zh": "生成 360 度反馈登记表，可输出 CSV、SQL 等格式"
     },
     "skills/3d-science-shorts": {
       "name": "3d-science-shorts",
-      "description": "Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions."
+      "description": "Create vertical science explainers with living stills or local procedural 3D, timed English narration and captions.",
+      "zh": "用动态静图或本地程序化 3D 制作带旁白字幕的竖版科普视频"
     },
     "skills/3d-web-experience": {
       "name": "3d-web-experience",
-      "description": "Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance."
+      "description": "Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance.",
+      "zh": "构建或调试 Three.js、R3F 或 Spline 的网页 3D 场景"
     },
     "skills/60fps-animation": {
       "name": "60fps-animation",
-      "description": "Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”."
+      "description": "Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”.",
+      "zh": "修复卡顿的 CSS 动画，让动画达到 60fps"
     },
     "skills/a2a": {
       "name": "a2a",
-      "description": "Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers."
+      "description": "Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers.",
+      "zh": "把文章和研究笔记做成混合媒介的编辑风插画"
     },
     "skills/a2a-card-lint": {
       "name": "a2a-card-lint",
-      "description": "Lint an A2A card before publishing its discovery URL."
+      "description": "Lint an A2A card before publishing its discovery URL.",
+      "zh": "发布前检查 A2A 卡片"
     },
     "skills/a4a": {
       "name": "a4a",
-      "description": "Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK."
+      "description": "Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK.",
+      "zh": "通过本地 MCP 工具或 Python SDK 接入 A4A 端到端加密消息网络"
     },
     "skills/a7s-analytics": {
       "name": "a7s-analytics",
-      "description": "Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI crawlers, GSC SEO radars, Cloudflare 4xx/5xx, and revenue via A7s MCP."
+      "description": "Install A7s (<2 KB web & AI analytics), migrate history from GA4/Plausible/Umami/Fathom/Matomo, or audit traffic, AI crawlers, GSC SEO radars, Cloudflare 4xx/5xx, and revenue via A7s MCP.",
+      "zh": "安装 A7s 分析，迁移历史数据，或通过 A7s MCP 审计流量与 SEO"
     },
     "skills/aas-compose-stack": {
       "name": "aas-compose-stack",
-      "description": "Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence."
+      "description": "Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence.",
+      "zh": "把 agent 明确选定的 AAS skill 保存为经过校验的组合"
     },
     "skills/aas-discover": {
       "name": "aas-discover",
-      "description": "Discover AAS skills for an explicit task and compare their complete instructions without installing them."
+      "description": "Discover AAS skills for an explicit task and compare their complete instructions without installing them.",
+      "zh": "按任务查找 AAS skill，不安装即可比较其完整说明"
     },
     "skills/aas-review-stack": {
       "name": "aas-review-stack",
-      "description": "Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes."
+      "description": "Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes.",
+      "zh": "在 Workbench 中审阅 AAS 组合清单和预览计划，不做改动"
     },
     "skills/ab-test-setup": {
       "name": "ab-test-setup",
-      "description": "Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare metrics and stopping rules."
+      "description": "Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare metrics and stopping rules.",
+      "zh": "设计 A/B 测试：假设、变体、样本量、埋点和停止规则"
     },
     "skills/ab-testing": {
       "name": "ab-testing",
-      "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program."
+      "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program.",
+      "zh": "规划、设计或实施 A/B 测试，搭建增长实验体系"
     },
     "skills/accept-session": {
       "name": "accept-session",
-      "description": "Independently verify one increment against its agreed scope and Definition of Done."
+      "description": "Independently verify one increment against its agreed scope and Definition of Done.",
+      "zh": "按约定范围和完成定义独立验收一个增量"
     },
     "skills/acceptance-orchestrator": {
       "name": "acceptance-orchestrator",
-      "description": "Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human re-intervention."
+      "description": "Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human re-intervention.",
+      "zh": "从接收 issue 到实现、审查、部署和验收，端到端推进编码任务"
     },
     "skills/access-matrix": {
       "name": "access-matrix",
-      "description": "Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews."
+      "description": "Access matrix of role-by-module permissions, with per-role scope, confidentiality level and SME tier, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews.",
+      "zh": "生成按角色和模块划分的权限矩阵，可输出 CSV、SQL 等格式"
     },
     "skills/access-review": {
       "name": "access-review",
-      "description": "Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner decisions and prepare evidence from approved exports."
+      "description": "Use for quarterly access audits and permission recertification in AWS IAM, GitHub and Okta. Review possible dormant accounts, record owner decisions and prepare evidence from approved exports.",
+      "zh": "对 AWS IAM、GitHub 和 Okta 做季度访问审计与权限复核"
     },
     "skills/accessibility-compliance-accessibility-audit": {
       "name": "accessibility-compliance-accessibility-audit",
-      "description": "Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation."
+      "description": "Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation.",
+      "zh": "按声明的 WCAG 范围审计页面和用户流程的无障碍问题"
     },
     "skills/accessible-animation": {
       "name": "accessible-animation",
-      "description": "Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”."
+      "description": "Use for accessible animation requests such as “respect prefers-reduced-motion”, “honor reduced motion”.",
+      "zh": "让动画遵循减少动态效果的系统设置"
     },
     "skills/accessible-list-reordering": {
       "name": "accessible-list-reordering",
-      "description": "Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move."
+      "description": "Add click and keyboard alternatives to list dragging. Verify order, boundary controls, focus and status after each move.",
+      "zh": "为列表拖拽排序补上点击和键盘操作方式"
     },
     "skills/accesslint-audit": {
       "name": "accesslint-audit",
-      "description": "Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a target). Prefers direct-CDP live-DOM auditing; falls back to a browser-MCP composition or HTML-string audits."
+      "description": "Find and fix WCAG 2.2 accessibility issues. Two modes — report (sweep a codebase or page, produce a prioritized written report, no edits) and fix (audit→edit→verify loop on a target). Prefers direct-CDP live-DOM auditing; falls back to a browser-MCP composition or HTML-string audits.",
+      "zh": "查找并修复 WCAG 2.2 无障碍问题，支持报告和修复两种模式"
     },
     "skills/accesslint-diff": {
       "name": "accesslint-diff",
-      "description": "Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch. Reports only new violations introduced, violations fixed, and pre-existing count. Use `scan` for a full audit with no diffing."
+      "description": "Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch. Reports only new violations introduced, violations fixed, and pre-existing count. Use `scan` for a full audit with no diffing.",
+      "zh": "对比页面与基线的无障碍违规，只报告新增问题"
     },
     "skills/accesslint-scan": {
       "name": "accesslint-scan",
-      "description": "Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing."
+      "description": "Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing.",
+      "zh": "审计在线页面的无障碍问题，给出定位到选择器的修复清单"
     },
     "skills/accint-commitments": {
       "name": "accint-commitments",
-      "description": "Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime=\"outcome\")."
+      "description": "Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime=\"outcome\").",
+      "zh": "分类处理 acc 未兑现的承诺，并给出真实结果判定"
     },
     "skills/accint-frames": {
       "name": "accint-frames",
-      "description": "Drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime=\"continue\")."
+      "description": "Drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime=\"continue\").",
+      "zh": "清理 acc 的审议队列中等待处理的 brain_frames"
     },
     "skills/accint-solve": {
       "name": "accint-solve",
-      "description": "Route a goal through acc's scored-memory loop via acc_act(runtime=\"solve\"); deliberate any returned brain_frame and submit via continue."
+      "description": "Route a goal through acc's scored-memory loop via acc_act(runtime=\"solve\"); deliberate any returned brain_frame and submit via continue.",
+      "zh": "通过 acc 的评分记忆循环处理目标并提交结果"
     },
     "skills/accounting-audit-system-builder": {
       "name": "accounting-audit-system-builder",
-      "description": "Routes an accounting or audit request to the right module skill, from software selection through monthly closing, asking only what is missing. Use for books of accounts or audit files."
+      "description": "Routes an accounting or audit request to the right module skill, from software selection through monthly closing, asking only what is missing. Use for books of accounts or audit files.",
+      "zh": "把会计或审计请求路由到对应模块 skill，只问缺少的信息"
     },
     "skills/accounting-software-selection": {
       "name": "accounting-software-selection",
-      "description": "Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion on request. Use for choosing accounting software."
+      "description": "Scores shortlisted accounting packages against 57 evidence-backed fields, emitted as CSV, SQL, JSON Schema or Notion on request. Use for choosing accounting software.",
+      "zh": "按 57 个字段为候选会计软件打分，可输出 CSV、SQL 等格式"
     },
     "skills/acp-feed-lint": {
       "name": "acp-feed-lint",
-      "description": "Lint an ACP product feed before uploading it."
+      "description": "Lint an ACP product feed before uploading it.",
+      "zh": "上传前检查 ACP 商品 feed"
     },
     "skills/active-directory-attacks": {
       "name": "active-directory-attacks",
-      "description": "Assess Active Directory attack paths using scoped configuration review and controlled synthetic lab validation; identify prerequisites, evidence and mitigations."
+      "description": "Assess Active Directory attack paths using scoped configuration review and controlled synthetic lab validation; identify prerequisites, evidence and mitigations.",
+      "zh": "通过配置审查和受控实验室验证评估 Active Directory 攻击路径"
     },
     "skills/activecampaign-automation": {
       "name": "activecampaign-automation",
-      "description": "Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first for current schemas."
+      "description": "Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first for current schemas.",
+      "zh": "通过 Rube MCP 自动化 ActiveCampaign 联系人等任务"
     },
     "skills/ad-campaign-analyzer": {
       "name": "ad-campaign-analyzer",
-      "description": "Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality."
+      "description": "Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality.",
+      "zh": "分析跨渠道广告数据，量化不确定性并提出预算测试"
     },
     "skills/ad-creative": {
       "name": "ad-creative",
-      "description": "Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, descriptions, primary text, or large sets of ad variations for testing and performance optimization."
+      "description": "Create, iterate, and scale paid ad creative for Google Ads, Meta, LinkedIn, TikTok, and similar platforms. Use when generating headlines, descriptions, primary text, or large sets of ad variations for testing and performance optimization.",
+      "zh": "为 Google Ads、Meta 等平台批量生成和迭代广告创意文案"
     },
     "skills/ad-creative-video": {
       "name": "ad-creative-video",
-      "description": "Use for ad creative video requests such as “make a video ad”, “create an animated ad”."
+      "description": "Use for ad creative video requests such as “make a video ad”, “create an animated ad”.",
+      "zh": "制作视频广告和动画广告"
     },
     "skills/add-app-clip": {
       "name": "add-app-clip",
-      "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app."
+      "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.",
+      "zh": "为 Expo 应用添加 iOS App Clip target"
     },
     "skills/address-github-comments": {
       "name": "address-github-comments",
-      "description": "Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI."
+      "description": "Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI.",
+      "zh": "用 gh CLI 处理 GitHub PR 上的审查或 issue 评论"
     },
     "skills/adhx": {
       "name": "adhx",
-      "description": "Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metrics. No scraping or browser required."
+      "description": "Fetch any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metrics. No scraping or browser required.",
+      "zh": "把 X/Twitter 帖子抓成适合 LLM 的结构化 JSON"
     },
     "skills/admin-access-register": {
       "name": "admin-access-register",
-      "description": "Admin account register: system, main and backup admin, seats, plan, 2FA, shared logins and access-review dates, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews."
+      "description": "Admin account register: system, main and backup admin, seats, plan, 2FA, shared logins and access-review dates, as CSV, SQL, JSON Schema or Notion on request. Use for access reviews.",
+      "zh": "生成管理员账号登记表，记录 2FA、共享登录和复核日期等"
     },
     "skills/advanced-analytics-dashboard": {
       "name": "advanced-analytics-dashboard",
-      "description": "Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request. Use for KPI dashboards."
+      "description": "Dashboard metric register: metric, source module, formula, period, value, target, trend, owner and last-updated, as CSV, SQL, JSON Schema or Notion on request. Use for KPI dashboards.",
+      "zh": "生成仪表盘指标登记表，记录公式、目标、趋势和负责人等"
     },
     "skills/advanced-evaluation": {
       "name": "advanced-evaluation",
-      "description": "Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels."
+      "description": "Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels.",
+      "zh": "设计 LLM-as-judge 评分标准、直接打分和成对比较"
     },
     "skills/advogado-criminal": {
       "name": "advogado-criminal",
-      "description": "Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal."
+      "description": "Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal.",
+      "zh": "巴西刑法与家暴相关法律的信息检索助手，无执业资格"
     },
     "skills/advogado-especialista": {
       "name": "advogado-especialista",
-      "description": "Apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes oficiais e revisao profissional para casos concretos."
+      "description": "Apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes oficiais e revisao profissional para casos concretos.",
+      "zh": "辅助巴西法律检索、事实整理和文书起草，需核实官方来源"
     },
     "skills/aegisops-ai": {
       "name": "aegisops-ai",
-      "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model."
+      "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model.",
+      "zh": "审查内核补丁、Terraform 成本和 K8s 策略的护栏"
     },
     "skills/affectui": {
       "name": "affectui",
-      "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states."
+      "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states.",
+      "zh": "为 React agent 界面挑选 AffectUI 组件并映射运行时状态"
     },
     "skills/after-effects": {
       "name": "after-effects",
-      "description": "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”."
+      "description": "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”.",
+      "zh": "编写 After Effects 表达式，如 wiggle、loopOut"
     },
     "skills/agent-creator": {
       "name": "agent-creator",
-      "description": "Create custom AI subagents with proper plugin structure, persona generation, and companion routing skills."
+      "description": "Create custom AI subagents with proper plugin structure, persona generation, and companion routing skills.",
+      "zh": "创建自定义 AI 子 agent，含插件结构、人设和路由 skill"
     },
     "skills/agent-evals": {
       "name": "agent-evals",
-      "description": "Build automated evaluation suites for AI agents using golden datasets,"
+      "description": "Build automated evaluation suites for AI agents using golden datasets,",
+      "zh": "用黄金数据集为 AI agent 构建自动化评测套件"
     },
     "skills/agent-evaluation": {
       "name": "agent-evaluation",
-      "description": "Evaluate agent behavior with versioned cases and explicit verifiers. Use when comparing agent or prompt changes, reproducing failures, or running agent regression tests."
+      "description": "Evaluate agent behavior with versioned cases and explicit verifiers. Use when comparing agent or prompt changes, reproducing failures, or running agent regression tests.",
+      "zh": "用带版本的用例和明确验证器评估 agent 行为"
     },
     "skills/agent-evaluation-reporting": {
       "name": "agent-evaluation-reporting",
-      "description": "Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparable."
+      "description": "Use when summarizing agent evaluations where autonomous, assisted, failed, timed-out, or invalid outcomes must remain distinct and comparable.",
+      "zh": "汇总 agent 评测结果，区分自主、辅助、失败、超时等结局"
     },
     "skills/agent-framework-azure-ai-py": {
       "name": "agent-framework-azure-ai-py",
-      "description": "Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK."
+      "description": "Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK.",
+      "zh": "在 Azure AI Foundry 上构建持久 agent"
     },
     "skills/agent-handoff-report": {
       "name": "agent-handoff-report",
-      "description": "Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them, and flags embedded instructions."
+      "description": "Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them, and flags embedded instructions.",
+      "zh": "子 agent 交回工作时写简短报告，区分已验证和推断的结论"
     },
     "skills/agent-harness-fault-injection": {
       "name": "agent-harness-fault-injection",
-      "description": "Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures."
+      "description": "Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures.",
+      "zh": "为 agent 工作流注入故障，取得可复现的恢复证据"
     },
     "skills/agent-instructions": {
       "name": "agent-instructions",
-      "description": "Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule it had: make each rule get met when it applies."
+      "description": "Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule it had: make each rule get met when it applies.",
+      "zh": "编写或重构 AGENTS.md、CLAUDE.md，让每条规则真正被遵守"
     },
     "skills/agent-manager-skill": {
       "name": "agent-manager-skill",
-      "description": "Coordinate authorized agent tasks using the host's available delegation and lifecycle controls."
+      "description": "Coordinate authorized agent tasks using the host's available delegation and lifecycle controls.",
+      "zh": "利用宿主的委派和生命周期控制协调 agent 任务"
     },
     "skills/agent-memory": {
       "name": "agent-memory",
-      "description": "A hybrid memory system that provides persistent, searchable knowledge management for AI agents."
+      "description": "A hybrid memory system that provides persistent, searchable knowledge management for AI agents.",
+      "zh": "为 AI agent 提供持久、可搜索的混合记忆系统"
     }
   }
 }

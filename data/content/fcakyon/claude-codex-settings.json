@@ -88,6 +88,10 @@
       "name": "share-demo-video",
       "description": "This skill should be used when the user asks to \"attach a demo video\", \"share a screenshot\", or \"publish a reviewed recording\" to a pull request or issue."
     },
+    "plugins/catch-up/skills/catch-up": {
+      "name": "catch-up",
+      "description": "This skill should be used when the user says \"catch up\", \"catch me up\", or \"where did we leave off?\" about an earlier task, branch, or pull request."
+    },
     "plugins/cloudflare-skills/skills/agents-sdk": {
       "name": "agents-sdk",
       "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package."
@@ -235,10 +239,6 @@
     "plugins/gcloud-tools/skills/gcloud-usage": {
       "name": "gcloud-usage",
       "description": "This skill should be used when user asks about \"GCloud logs\", \"Cloud Logging queries\", \"Google Cloud metrics\", \"GCP observability\", \"trace analysis\", or \"debugging production issues on GCP\"."
-    },
-    "plugins/gcloud-tools/skills/setup": {
-      "name": "setup",
-      "description": "This skill should be used when user encounters \"ADC not found\", \"gcloud auth error\", \"GCloud MCP error\", \"Application Default Credentials\", \"project not set\", or needs help configuring GCloud integration."
     }
   }
 }

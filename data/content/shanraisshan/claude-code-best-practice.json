@@ -2,39 +2,48 @@
   "skills": {
     ".claude/skills/agent-browser": {
       "name": "agent-browser",
-      "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a…"
+      "description": "Browser automation CLI for AI agents. Use when the user needs to interact with websites, including navigating pages, filling forms, clicking buttons, taking screenshots, extracting data, testing web apps, or automating any browser task. Triggers include requests to \"open a website\", \"fill out a…",
+      "zh": "供 AI agent 使用的浏览器自动化 CLI，可导航、填表、截图"
     },
     ".claude/skills/presentation/presentation-structure": {
       "name": "presentation-structure",
-      "description": "Knowledge about the presentation slide format, weight system, navigation, and section structure"
+      "description": "Knowledge about the presentation slide format, weight system, navigation, and section structure",
+      "zh": "介绍演示文稿的幻灯片格式、权重体系、导航和章节结构"
     },
     ".claude/skills/presentation/presentation-styling": {
       "name": "presentation-styling",
-      "description": "Knowledge about CSS classes, component patterns, and syntax highlighting in the presentation"
+      "description": "Knowledge about CSS classes, component patterns, and syntax highlighting in the presentation",
+      "zh": "介绍演示文稿的 CSS 类、组件模式和语法高亮"
     },
     ".claude/skills/presentation/vibe-to-agentic-framework": {
       "name": "vibe-to-agentic-framework",
-      "description": "The conceptual framework behind the presentation — what \"Vibe Coding to Agentic Engineering\" means, why the journey is structured the way it is, and how every slide fits the narrative arc"
+      "description": "The conceptual framework behind the presentation — what \"Vibe Coding to Agentic Engineering\" means, why the journey is structured the way it is, and how every slide fits the narrative arc",
+      "zh": "Vibe Coding 到 Agentic Engineering 演示的框架"
     },
     ".claude/skills/time-skill": {
       "name": "time-skill",
-      "description": "Display the current time in Pakistan Standard Time (PKT, UTC+5). Use when the user asks for the current time, Pakistan time, or PKT."
+      "description": "Display the current time in Pakistan Standard Time (PKT, UTC+5). Use when the user asks for the current time, Pakistan time, or PKT.",
+      "zh": "显示巴基斯坦标准时间（PKT，UTC+5）的当前时间"
     },
     ".claude/skills/weather-fetcher": {
       "name": "weather-fetcher",
-      "description": "Instructions for fetching current weather temperature data for Dubai, UAE from Open-Meteo API"
+      "description": "Instructions for fetching current weather temperature data for Dubai, UAE from Open-Meteo API",
+      "zh": "从 Open-Meteo API 获取迪拜当前气温"
     },
     ".claude/skills/weather-svg-creator": {
       "name": "weather-svg-creator",
-      "description": "Creates an SVG weather card showing the current temperature for Dubai. Writes the SVG to orchestration-workflow/weather.svg and updates orchestration-workflow/output.md."
+      "description": "Creates an SVG weather card showing the current temperature for Dubai. Writes the SVG to orchestration-workflow/weather.svg and updates orchestration-workflow/output.md.",
+      "zh": "生成显示迪拜当前气温的 SVG 天气卡片"
     },
     "agent-teams/.claude/skills/time-fetcher": {
       "name": "time-fetcher",
-      "description": "Instructions for fetching current Dubai time via bash command"
+      "description": "Instructions for fetching current Dubai time via bash command",
+      "zh": "通过 bash 命令获取迪拜当前时间"
     },
     "agent-teams/.claude/skills/time-svg-creator": {
       "name": "time-svg-creator",
-      "description": "Creates an SVG time card showing the current time for Dubai. Writes the SVG to agent-teams/output/dubai-time.svg and updates agent-teams/output/output.md."
+      "description": "Creates an SVG time card showing the current time for Dubai. Writes the SVG to agent-teams/output/dubai-time.svg and updates agent-teams/output/output.md.",
+      "zh": "生成显示迪拜当前时间的 SVG 时间卡片"
     }
   }
 }

@@ -14,7 +14,8 @@
     },
     "skills/nature-downloader": {
       "name": "nature-downloader",
-      "description": "Use when a user needs lawful academic full text, CNKI institutional access, English OA retrieval, publisher API access, institutional browser fallback, or supporting information downloads."
+      "description": "Use when a user needs lawful academic full text, CNKI institutional access, English OA retrieval, publisher API access, institutional browser fallback, or supporting information downloads.",
+      "zh": "合法获取学术全文、CNKI 机构访问、OA 文献和补充材料"
     },
     "skills/nature-experiment-log": {
       "name": "nature-experiment-log",
@@ -30,7 +31,8 @@
     },
     "skills/nature-literature-pipeline": {
       "name": "nature-literature-pipeline",
-      "description": "Complete automated literature discovery pipeline: multi-source search → six-dimension scoring → fine reading → formatted delivery → archival. Combines a configurable engine with daily cron-driven application layer. Works with Feishu, Telegram, or any messaging platform."
+      "description": "Complete automated literature discovery pipeline: multi-source search → six-dimension scoring → fine reading → formatted delivery → archival. Combines a configurable engine with daily cron-driven application layer. Works with Feishu, Telegram, or any messaging platform.",
+      "zh": "自动化文献流程：多源检索、评分、精读、交付和归档"
     },
     "skills/nature-paper-card": {
       "name": "nature-paper-card",
@@ -82,11 +84,13 @@
     },
     "skills/nature-rockmech": {
       "name": "nature-rockmech",
-      "description": "NOT for Nature-portfolio targets. This is an overlay for English-language rock-mechanics and mining-engineering journals (IJRMMS, RMRE, TUST, IJMST, JRMGE); the `nature-` prefix is this repository's namespace, not the journal. Diagnose, restructure, or tighten manuscripts whose evidence is…"
+      "description": "NOT for Nature-portfolio targets. This is an overlay for English-language rock-mechanics and mining-engineering journals (IJRMMS, RMRE, TUST, IJMST, JRMGE); the `nature-` prefix is this repository's namespace, not the journal. Diagnose, restructure, or tighten manuscripts whose evidence is…",
+      "zh": "面向英文岩石力学和采矿工程期刊的写作补充"
     },
     "skills/nature-shared": {
       "name": "nature-shared",
-      "description": "Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polishing, nature-response, nature-reader, and nature-paper2ppt. Do not invoke it as a standalone user workflow. Load only the specific core or journal-format file requested by another Nature…"
+      "description": "Internal shared-reference support package for installed Nature Skills, including nature-writing, nature-polishing, nature-response, nature-reader, and nature-paper2ppt. Do not invoke it as a standalone user workflow. Load only the specific core or journal-format file requested by another Nature…",
+      "zh": "Nature Skills 内部共享参考资料包，不单独调用"
     },
     "skills/nature-social-science": {
       "name": "nature-social-science",

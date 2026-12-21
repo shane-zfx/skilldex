@@ -42,7 +42,7 @@
     },
     "skills/spice": {
       "name": "spice",
-      "description": "Run automatic SPICE simulations on subcircuits detected from KiCad schematic analysis — validates filter frequencies, divider ratios, opamp gains, LC resonance, and crystal load capacitance. Supports ngspice, LTspice, and Xyce (auto-detected). Generates testbenches, runs batch mode, produces…"
+      "description": "Run automatic SPICE simulations on subcircuits detected from KiCad schematic analysis — validates filter frequencies, divider ratios, opamp gains, LC resonance, and crystal load capacitance. Runs on ngspice. Generates testbenches, runs batch mode, produces structured pass/warn/fail/info report. Use…"
     }
   }
 }

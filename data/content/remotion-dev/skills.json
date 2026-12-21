@@ -2,59 +2,73 @@
   "skills": {
     "skills/remotion-best-practices": {
       "name": "remotion-best-practices",
-      "description": "Router for all Remotion skills"
+      "description": "Router for all Remotion skills",
+      "zh": "所有 Remotion skill 的路由入口"
     },
     "skills/remotion-captions": {
       "name": "remotion-captions",
-      "description": "Transcribing, displaying and animating captions"
+      "description": "Transcribing, displaying and animating captions",
+      "zh": "转写、显示和动画化字幕"
     },
     "skills/remotion-create": {
       "name": "remotion-create",
-      "description": "Create a new Remotion video"
+      "description": "Create a new Remotion video",
+      "zh": "新建 Remotion 视频"
     },
     "skills/remotion-docs": {
       "name": "remotion-docs",
-      "description": "Search Remotion documentation"
+      "description": "Search Remotion documentation",
+      "zh": "搜索 Remotion 文档"
     },
     "skills/remotion-elements": {
       "name": "remotion-elements",
-      "description": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when given an Element page URL or an Element…"
+      "description": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when given an Element page URL or an Element…",
+      "zh": "把可复用视频组件 Elements 安装进 Remotion 项目"
     },
     "skills/remotion-interactivity": {
       "name": "remotion-interactivity",
-      "description": "Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup."
+      "description": "Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup.",
+      "zh": "组织 Remotion 标记，使图层、时间和样式可在 Studio 中编辑"
     },
     "skills/remotion-license": {
       "name": "remotion-license",
-      "description": "Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations."
+      "description": "Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations.",
+      "zh": "解答 Remotion 授权问题并管理结账和项目成员"
     },
     "skills/remotion-maps": {
       "name": "remotion-maps",
-      "description": "Remotion Map animation knowledge"
+      "description": "Remotion Map animation knowledge",
+      "zh": "Remotion 地图动画知识"
     },
     "skills/remotion-markup": {
       "name": "remotion-markup",
-      "description": "Content, animation and effects best practices"
+      "description": "Content, animation and effects best practices",
+      "zh": "内容、动画和特效的最佳实践"
     },
     "skills/remotion-multimedia": {
       "name": "remotion-multimedia",
-      "description": "Interacting with Mediabunny"
+      "description": "Interacting with Mediabunny",
+      "zh": "与 Mediabunny 交互"
     },
     "skills/remotion-render": {
       "name": "remotion-render",
-      "description": "Export a Remotion video, still image, or editable OpenTimelineIO timeline"
+      "description": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
+      "zh": "导出 Remotion 视频、静帧或 OpenTimelineIO 时间线"
     },
     "skills/remotion-saas": {
       "name": "remotion-saas",
-      "description": "Build an app with Remotion"
+      "description": "Build an app with Remotion",
+      "zh": "用 Remotion 构建应用"
     },
     "skills/remotion-studio": {
       "name": "remotion-studio",
-      "description": "Preview a Remotion video"
+      "description": "Preview a Remotion video",
+      "zh": "预览 Remotion 视频"
     },
     "skills/remotion-upgrade": {
       "name": "remotion-upgrade",
-      "description": "Upgrade Remotion, and related packages"
+      "description": "Upgrade Remotion, and related packages",
+      "zh": "升级 Remotion 及相关包"
     }
   }
 }

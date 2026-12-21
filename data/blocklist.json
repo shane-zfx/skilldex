@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "repo": "NVIDIA-Omniverse/usd-brep",
+    "reason": "OpenUSD BRep CAD geometry kernel library; its skills only guide agents working on the library itself"
+  },
+  {
+    "repo": "allswebtech/hoprig",
+    "reason": "Dashboard app that installs and manages Claude Code and OpenCode, not a skill"
+  },
+  {
+    "repo": "nexu-io/opentv",
+    "reason": "Desktop app for making short dramas and motion comics, not a skill"
+  },
+  {
+    "repo": "NousResearch/hermes-agent-self-evolution",
+    "reason": "Python research toolkit for evolving Hermes Agent prompts and skills, not a skill"
+  },
+  {
+    "repo": "officecli/officedex",
+    "reason": "Desktop AI Office app; skills are bundled extras of the app"
+  }
+]

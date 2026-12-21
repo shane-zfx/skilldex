@@ -107,7 +107,8 @@
     },
     "skills/ui-research": {
       "name": "ui-research",
-      "description": "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact values for this project. Can deliver the result as a handoff prompt for another…"
+      "description": "Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states, keyboard, motion, copy), and turn it into one recommendation with exact values for this project. Can deliver the result as a handoff prompt for another…",
+      "zh": "动手前调研 UI 问题，参考优秀产品与组件给出一个建议"
     },
     "skills/write-swift": {
       "name": "write-swift",

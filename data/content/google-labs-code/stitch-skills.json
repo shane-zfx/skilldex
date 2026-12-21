@@ -2,67 +2,83 @@
   "skills": {
     "plugins/stitch-build/skills/react-components": {
       "name": "stitch::react-components",
-      "description": "Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to align with the latest Stitch designs, using system-level networking and AST-based validation."
+      "description": "Converts Stitch designs into modular Vite and React components, or syncs/updates existing React components to align with the latest Stitch designs, using system-level networking and AST-based validation.",
+      "zh": "把 Stitch 设计转为模块化 Vite 和 React 组件或同步更新"
     },
     "plugins/stitch-build/skills/react-native": {
       "name": "stitch::react-native",
-      "description": "Convert Stitch HTML designs to React Native components, or syncs/updates existing native components to align with the latest Stitch designs, using StyleSheet."
+      "description": "Convert Stitch HTML designs to React Native components, or syncs/updates existing native components to align with the latest Stitch designs, using StyleSheet.",
+      "zh": "把 Stitch HTML 设计转为 React Native 组件"
     },
     "plugins/stitch-build/skills/react-vite-dashboard": {
       "name": "react-vite-dashboard",
-      "description": "Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethers/viem)."
+      "description": "Convert Stitch designs into production React + Vite dashboards with TanStack Query, accessible tokens from DESIGN.md, and Web3-ready patterns (ethers/viem).",
+      "zh": "把 Stitch 设计转为 React + Vite 生产级仪表盘"
     },
     "plugins/stitch-build/skills/remotion": {
       "name": "remotion",
-      "description": "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays"
+      "description": "Generate walkthrough videos from Stitch projects using Remotion with smooth transitions, zooming, and text overlays",
+      "zh": "用 Remotion 从 Stitch 项目生成演示视频"
     },
     "plugins/stitch-build/skills/shadcn-ui": {
       "name": "shadcn-ui",
-      "description": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices."
+      "description": "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices.",
+      "zh": "集成和使用 shadcn/ui 组件构建应用的指导"
     },
     "plugins/stitch-design/skills/code-to-design": {
       "name": "stitch::code-to-design",
-      "description": "Convert frontend code (Vite, React, Angular, Vue, etc.) to a Stitch Design by chaining static HTML extraction, design system extraction, and file upload. **ALWAYS** use this skill when the user's intent is to move existing web apps or React/Angular/Vue components into Stitch (e.g., requests to…"
+      "description": "Convert frontend code (Vite, React, Angular, Vue, etc.) to a Stitch Design by chaining static HTML extraction, design system extraction, and file upload. **ALWAYS** use this skill when the user's intent is to move existing web apps or React/Angular/Vue components into Stitch (e.g., requests to…",
+      "zh": "把前端代码转换为 Stitch 设计"
     },
     "plugins/stitch-design/skills/extract-design-md": {
       "name": "stitch::extract-design-md",
-      "description": "Extract a comprehensive design system (DESIGN.md) directly from frontend source code — React, Vue, Svelte, Angular, plain HTML/CSS, or any web framework. Analyzes component files, stylesheets, Tailwind configs, theme definitions, and design tokens to produce a rich, Stitch-compatible design system…"
+      "description": "Extract a comprehensive design system (DESIGN.md) directly from frontend source code — React, Vue, Svelte, Angular, plain HTML/CSS, or any web framework. Analyzes component files, stylesheets, Tailwind configs, theme definitions, and design tokens to produce a rich, Stitch-compatible design system…",
+      "zh": "从前端源码提取完整设计系统 DESIGN.md"
     },
     "plugins/stitch-design/skills/extract-static-html": {
       "name": "stitch::extract-static-html",
-      "description": "Extract self-contained static HTML from a built web application or React components by inlining CSS and images. Use this skill whenever you need to capture a specific UI state, share a static version of a page, or prepare assets for Stitch upload, even if the user just asks to 'save the HTML' or…"
+      "description": "Extract self-contained static HTML from a built web application or React components by inlining CSS and images. Use this skill whenever you need to capture a specific UI state, share a static version of a page, or prepare assets for Stitch upload, even if the user just asks to 'save the HTML' or…",
+      "zh": "从构建好的 Web 应用提取自包含的静态 HTML"
     },
     "plugins/stitch-design/skills/generate-design": {
       "name": "stitch::generate-design",
-      "description": "Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using Stitch MCP. Includes prompt enhancement pipeline, design mappings, professional UI/UX terminology, design tokens and theme system capabilities."
+      "description": "Generate new screens from text prompts or images, edit existing screens with prompts and design system tokens, and generate design variants using Stitch MCP. Includes prompt enhancement pipeline, design mappings, professional UI/UX terminology, design tokens and theme system capabilities.",
+      "zh": "用 Stitch MCP 从文字或图片生成和编辑界面及变体"
     },
     "plugins/stitch-design/skills/manage-design-system": {
       "name": "stitch::manage-design-system",
-      "description": "Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design systems in Stitch, and applying them to screens."
+      "description": "Manage design systems in Stitch using MCP tools. Includes retrieval of assets, creating/updating design systems in Stitch, and applying them to screens.",
+      "zh": "用 MCP 工具在 Stitch 中管理设计系统"
     },
     "plugins/stitch-design/skills/upload-to-stitch": {
       "name": "stitch::upload-to-stitch",
-      "description": "Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. ALWAYS use this skill when you need to upload visual assets, HTML pages, or design docs to Stitch, particularly when direct MCP tool calls fail or truncate due to base64 token limits."
+      "description": "Upload local assets (images, mockups, extracted HTML, design markdown) to a Stitch project. ALWAYS use this skill when you need to upload visual assets, HTML pages, or design docs to Stitch, particularly when direct MCP tool calls fail or truncate due to base64 token limits.",
+      "zh": "把本地图片、HTML、设计文档等上传到 Stitch 项目"
     },
     "plugins/stitch-utilities/skills/design-md": {
       "name": "design-md",
-      "description": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files"
+      "description": "Analyze Stitch projects and synthesize a semantic design system into DESIGN.md files",
+      "zh": "分析 Stitch 项目并生成语义化设计系统 DESIGN.md"
     },
     "plugins/stitch-utilities/skills/enhance-prompt": {
       "name": "enhance-prompt",
-      "description": "Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results."
+      "description": "Transforms vague UI ideas into polished, Stitch-optimized prompts. Enhances specificity, adds UI/UX keywords, injects design system context, and structures output for better generation results.",
+      "zh": "把模糊的 UI 想法改写成适合 Stitch 的提示词"
     },
     "plugins/stitch-utilities/skills/site-md": {
       "name": "site-md",
-      "description": "Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop"
+      "description": "Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop",
+      "zh": "根据项目需求生成 Stitch 构建循环用的 SITE.md"
     },
     "plugins/stitch-utilities/skills/stitch-loop": {
       "name": "stitch-loop",
-      "description": "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern"
+      "description": "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern",
+      "zh": "教 agent 用接力循环模式通过 Stitch 迭代建站"
     },
     "plugins/stitch-utilities/skills/taste-design": {
       "name": "taste-design",
-      "description": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance."
+      "description": "Semantic Design System Skill for Google Stitch. Generates agent-friendly DESIGN.md files that enforce premium, anti-generic UI standards — strict typography, calibrated color, asymmetric layouts, perpetual micro-motion, and hardware-accelerated performance.",
+      "zh": "为 Google Stitch 生成强制高品质 UI 标准的 DESIGN.md"
     }
   }
 }

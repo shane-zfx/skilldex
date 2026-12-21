@@ -2,35 +2,43 @@
   "skills": {
     "skills/ai-visibility": {
       "name": "ai-visibility",
-      "description": "Measure real AI-engine visibility - traffic from ChatGPT, Perplexity, Claude, Gemini and which pages they cite - from actual GA4 referral data, not prompt sampling. Use when asked \"AI visibility\", \"GEO/AEO check\", \"do LLMs cite us\", \"traffic from ChatGPT\", or \"how do we show up in AI search\"."
+      "description": "Measure real AI-engine visibility - traffic from ChatGPT, Perplexity, Claude, Gemini and which pages they cite - from actual GA4 referral data, not prompt sampling. Use when asked \"AI visibility\", \"GEO/AEO check\", \"do LLMs cite us\", \"traffic from ChatGPT\", or \"how do we show up in AI search\".",
+      "zh": "根据 GA4 引荐数据衡量来自 ChatGPT 等 AI 引擎的流量和引用"
     },
     "skills/backlink-check": {
       "name": "backlink-check",
-      "description": "Backlink profile for any domain - referring domains, authority, anchors, new/lost links, and a side-by-side vs a competitor. Use when asked \"check my backlinks\", \"backlink profile of X\", \"who links to them\", or \"link gap vs competitor\"."
+      "description": "Backlink profile for any domain - referring domains, authority, anchors, new/lost links, and a side-by-side vs a competitor. Use when asked \"check my backlinks\", \"backlink profile of X\", \"who links to them\", or \"link gap vs competitor\".",
+      "zh": "查看任意域名的外链概况，并与竞争对手对比"
     },
     "skills/competitor-gap": {
       "name": "competitor-gap",
-      "description": "Find keywords a competitor ranks for that the user's site doesn't - the content gap, prioritized by volume and winnability. Use when asked \"what does competitor.com rank for\", \"keyword gap vs X\", \"steal competitor keywords\", or \"why do they outrank us\"."
+      "description": "Find keywords a competitor ranks for that the user's site doesn't - the content gap, prioritized by volume and winnability. Use when asked \"what does competitor.com rank for\", \"keyword gap vs X\", \"steal competitor keywords\", or \"why do they outrank us\".",
+      "zh": "找出竞争对手有排名而自己没有的关键词并排序"
     },
     "skills/content-brief": {
       "name": "content-brief",
-      "description": "SERP-driven content brief for a target keyword - what ranks, what to cover, headings, questions, internal links from your own data. Use when asked for a \"content brief\", \"outline to rank for X\", \"what should this article cover\", or before writing any SEO page."
+      "description": "SERP-driven content brief for a target keyword - what ranks, what to cover, headings, questions, internal links from your own data. Use when asked for a \"content brief\", \"outline to rank for X\", \"what should this article cover\", or before writing any SEO page.",
+      "zh": "基于 SERP 为目标关键词生成内容简报"
     },
     "skills/keyword-research": {
       "name": "keyword-research",
-      "description": "Keyword research from a seed topic - ideas, real Google volume/CPC, intent, difficulty, clustered into a plan. Use when asked to \"find keywords\", \"keyword research for X\", \"what should I rank for\", or \"build a keyword plan\"."
+      "description": "Keyword research from a seed topic - ideas, real Google volume/CPC, intent, difficulty, clustered into a plan. Use when asked to \"find keywords\", \"keyword research for X\", \"what should I rank for\", or \"build a keyword plan\".",
+      "zh": "从种子话题做关键词研究：搜索量、CPC、意图和难度"
     },
     "skills/rank-tracking": {
       "name": "rank-tracking",
-      "description": "Rank tracking without a tracker subscription - position movers between any two periods from real Search Console data. Use when asked \"how are my rankings\", \"what moved this week/month\", \"track my keywords\", or \"did the update hit me\"."
+      "description": "Rank tracking without a tracker subscription - position movers between any two periods from real Search Console data. Use when asked \"how are my rankings\", \"what moved this week/month\", \"track my keywords\", or \"did the update hit me\".",
+      "zh": "用 Search Console 数据追踪两个时段间的排名变化"
     },
     "skills/seo-audit": {
       "name": "seo-audit",
-      "description": "Full SEO audit of a site from its real Search Console + GA4 data - indexation health, CTR anomalies, decaying pages, striking-distance keywords, quick wins. Use when asked to \"audit my site\", \"SEO audit\", \"why is my organic traffic down\", or \"SEO health check\"."
+      "description": "Full SEO audit of a site from its real Search Console + GA4 data - indexation health, CTR anomalies, decaying pages, striking-distance keywords, quick wins. Use when asked to \"audit my site\", \"SEO audit\", \"why is my organic traffic down\", or \"SEO health check\".",
+      "zh": "基于 Search Console 和 GA4 数据做全站 SEO 审计"
     },
     "skills/seo-vs-ads": {
       "name": "seo-vs-ads",
-      "description": "Find money leaking between search ads and SEO - queries you pay for while already ranking organically, and paid queries with no organic coverage. Use when asked \"am I paying for clicks I'd get free\", \"brand bidding waste\", \"SEO vs ads overlap\", or \"cut wasted ad spend with SEO\"."
+      "description": "Find money leaking between search ads and SEO - queries you pay for while already ranking organically, and paid queries with no organic coverage. Use when asked \"am I paying for clicks I'd get free\", \"brand bidding waste\", \"SEO vs ads overlap\", or \"cut wasted ad spend with SEO\".",
+      "zh": "找出搜索广告与 SEO 之间重复付费或缺少覆盖的查询"
     }
   }
 }

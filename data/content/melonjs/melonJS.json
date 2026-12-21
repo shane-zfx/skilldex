@@ -10,7 +10,7 @@
     },
     "packages/melonjs/skills/melonjs-3d": {
       "name": "melonjs-3d",
-      "description": "Use this skill for anything 3D or 2.5D in melonJS — Camera3d, Mesh, InstancedMesh, Sprite3d billboards, Light3d, ground shadows, glTF/GLB scenes, and depth sorting. Covers the Y-down/+Z-forward convention (OpenGL's inverse), the cameraClass opt-in, orthographic projection, clip planes, tiled or…"
+      "description": "Use this skill for anything 3D or 2.5D in melonJS — Camera3d, Mesh, InstancedMesh, Sprite3d billboards, Light3d, ground shadows, glTF scenes, and depth sorting. Covers the Y-down/+Z-forward convention, the cameraClass opt-in, a sky and reflections, orthographic projection, clip planes, tiling or…"
     },
     "packages/melonjs/skills/melonjs-3d-assets": {
       "name": "melonjs-3d-assets",

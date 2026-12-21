@@ -12,7 +12,8 @@
     },
     ".claude/skills/design": {
       "name": "design",
-      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15…"
+      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15…",
+      "zh": "综合设计 skill：品牌识别、设计 token、UI 样式和 logo 生成"
     },
     ".claude/skills/design-system": {
       "name": "design-system",
@@ -46,7 +47,8 @@
     },
     "cli/assets/skills/design": {
       "name": "design",
-      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15…"
+      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15…",
+      "zh": "综合设计 skill：品牌识别、设计 token、UI 样式和 logo 生成"
     },
     "cli/assets/skills/design-system": {
       "name": "design-system",

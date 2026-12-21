@@ -8,19 +8,19 @@
       "name": "sales-growth",
       "description": "根据用户选定的销售明细 CSV 计算各部门同比增长，生成经营月报 CSV 和可用于流程判断的部门汇总。"
     },
-    "reachai-control-service/src/main/resources/ai-assist/skills/agent-ai-coding": {
+    "services/reachai-control-service/src/main/resources/ai-assist/skills/agent-ai-coding": {
       "name": "agent-ai-coding",
       "description": "Create, inspect, and safely update project-scoped ReachAI Agents; edit and publish Supervisor config drafts; discover published bindable Skills; and attach or detach exact Skill versions through the Agent AI Coding REST API. Use when an AI coding tool is asked to add an Agent, configure its model…"
     },
-    "reachai-control-service/src/main/resources/ai-assist/skills/reachai-capability-retrofit": {
+    "services/reachai-control-service/src/main/resources/ai-assist/skills/reachai-capability-retrofit": {
       "name": "reachai-capability-retrofit",
       "description": "Retrofit a business system connected to ReachAI and record structured AI transformation ledgers. Scan the codebase, confirm scope directly with the developer in conversation, declare SDK capabilities (Java, C#, Python, Node.js, Go or PHP) or curate OpenAPI contracts, run local tests, and report the…"
     },
-    "reachai-control-service/src/main/resources/ai-assist/skills/reachai-onboarding": {
+    "services/reachai-control-service/src/main/resources/ai-assist/skills/reachai-onboarding": {
       "name": "reachai-onboarding",
       "description": "Integrate Java Spring Boot, C# ASP.NET Core, Python FastAPI, Node.js Express, Go net/http or PHP (native, Laravel, ThinkPHP) business systems with ReachAI SDK registration, instance heartbeat, gateway/embed access, and business capability source sync. Use when asked to connect a business system to…"
     },
-    "reachai-control-service/src/main/resources/ai-assist/skills/workflow-ai-coding": {
+    "services/reachai-control-service/src/main/resources/ai-assist/skills/workflow-ai-coding": {
       "name": "workflow-ai-coding",
       "description": "Edit, validate, debug, publish, and inspect ReachAI Workflow drafts through the Workflow AI Coding REST API. Use when asked to create or modify a workflow graph, add/update/delete nodes or edges, validate GraphSpec, dry-run or debug-run a workflow, inspect trace/run output, check release readiness,…"
     }

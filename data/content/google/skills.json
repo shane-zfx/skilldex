@@ -2,243 +2,303 @@
   "skills": {
     "skills/ads/data-manager-api-audience-ingestion": {
       "name": "data-manager-api-audience-ingestion",
-      "description": "Guides developers through managing (adding, removing, and clearing) audience members for Google products using the Data Manager API and its associated client libraries. Use this skill when the user wants to upload audience members, remove specific users, or clear/replace an entire audience for…"
+      "description": "Guides developers through managing (adding, removing, and clearing) audience members for Google products using the Data Manager API and its associated client libraries. Use this skill when the user wants to upload audience members, remove specific users, or clear/replace an entire audience for…",
+      "zh": "用 Data Manager API 添加、移除和清空 Google 受众成员"
     },
     "skills/ads/data-manager-api-event-ingestion": {
       "name": "data-manager-api-event-ingestion",
-      "description": "Guides developers through implementing event and conversion ingestion to Google products using the Data Manager API /v1/events:ingest endpoint and its associated client libraries. Use this skill when the user wants to upload offline conversions, enhanced conversions for leads, click conversions,…"
+      "description": "Guides developers through implementing event and conversion ingestion to Google products using the Data Manager API /v1/events:ingest endpoint and its associated client libraries. Use this skill when the user wants to upload offline conversions, enhanced conversions for leads, click conversions,…",
+      "zh": "用 Data Manager API 向 Google 产品导入事件和转化"
     },
     "skills/ads/data-manager-api-setup": {
       "name": "data-manager-api-setup",
-      "description": "Guides developers through client library installation and authentication setup steps for the Data Manager API. Use this skill when a user is getting started with the Data Manager API and needs to setup their local environment, install the client library, or setup access to the API. Don't use for…"
+      "description": "Guides developers through client library installation and authentication setup steps for the Data Manager API. Use this skill when a user is getting started with the Data Manager API and needs to setup their local environment, install the client library, or setup access to the API. Don't use for…",
+      "zh": "Data Manager API 的客户端库安装和认证配置"
     },
     "skills/ads/data-manager-api-troubleshooting": {
       "name": "data-manager-api-troubleshooting",
-      "description": "Diagnoses and fixes errors, warnings, and missing data for Data Manager API event and audience ingestion requests. Use when an IngestEvents, IngestAudienceMembers, RemoveAudienceMembers, RemoveAllAudienceMembers, or RetrieveRequestStatus call fails (INVALID_ARGUMENT, REQUIRED_FIELD_MISSING,…"
+      "description": "Diagnoses and fixes errors, warnings, and missing data for Data Manager API event and audience ingestion requests. Use when an IngestEvents, IngestAudienceMembers, RemoveAudienceMembers, RemoveAllAudienceMembers, or RetrieveRequestStatus call fails (INVALID_ARGUMENT, REQUIRED_FIELD_MISSING,…",
+      "zh": "诊断并修复 Data Manager API 导入请求的错误和数据缺失"
     },
     "skills/ads/google-ads-api-account-diagnostics": {
       "name": "google-ads-api-account-diagnostics",
-      "description": "Diagnoses Google Ads account performance issues via the public Google Ads API (GAQL) and the Google Ads MCP Server, including conversion loss (value or volume), low lead flow/volume, and lost impression share (opportunities) due to ad rank, bids, or budgets. Use when troubleshooting sudden…"
+      "description": "Diagnoses Google Ads account performance issues via the public Google Ads API (GAQL) and the Google Ads MCP Server, including conversion loss (value or volume), low lead flow/volume, and lost impression share (opportunities) due to ad rank, bids, or budgets. Use when troubleshooting sudden…",
+      "zh": "用 Google Ads API 和 MCP Server 诊断广告账号表现问题"
     },
     "skills/ads/google-ads-api-mcp-setup": {
       "name": "google-ads-api-mcp-setup",
-      "description": "Guides developers through installing and configuring the official open-source Google Ads MCP Server (local stdio or Cloud Run HTTP). Use when a user wants to connect an AI assistant (such as Antigravity, Gemini CLI, Claude, or Cursor) to Google Ads for reporting, metadata discovery, and guarded…"
+      "description": "Guides developers through installing and configuring the official open-source Google Ads MCP Server (local stdio or Cloud Run HTTP). Use when a user wants to connect an AI assistant (such as Antigravity, Gemini CLI, Claude, or Cursor) to Google Ads for reporting, metadata discovery, and guarded…",
+      "zh": "安装和配置官方开源 Google Ads MCP Server"
     },
     "skills/ads/google-ads-api-quickstart": {
       "name": "google-ads-api-quickstart",
-      "description": "Guides developers through Google Ads API quickstart: credential setup, choosing from 6 client libraries/REST, configuring environments, and running a \"retrieve campaigns\" script. Troubleshoots common setup errors: USER_PERMISSION_DENIED, login_customer_id issues, and…"
+      "description": "Guides developers through Google Ads API quickstart: credential setup, choosing from 6 client libraries/REST, configuring environments, and running a \"retrieve campaigns\" script. Troubleshoots common setup errors: USER_PERMISSION_DENIED, login_customer_id issues, and…",
+      "zh": "Google Ads API 快速入门：凭据、客户端库和环境配置"
     },
     "skills/ads/google-ads-ios-app-promotion-developer": {
       "name": "google-ads-ios-app-promotion-developer",
-      "description": "Routes and executes native iOS deep linking, URL routing, and Google Analytics for Firebase (GA4F) conversion tracking tasks in Swift and Objective-C. Use when implementing iOS Universal Links or custom URL schemes, validating or generating Apple App Site Association (AASA) files, configuring…"
+      "description": "Routes and executes native iOS deep linking, URL routing, and Google Analytics for Firebase (GA4F) conversion tracking tasks in Swift and Objective-C. Use when implementing iOS Universal Links or custom URL schemes, validating or generating Apple App Site Association (AASA) files, configuring…",
+      "zh": "iOS 深度链接、URL 路由和 GA4F 转化跟踪"
     },
     "skills/ads/google-mobile-ads-android-migrate-to-next-gen": {
       "name": "google-mobile-ads-android-migrate-to-next-gen",
-      "description": "Migrates Android applications from the old, legacy Google Mobile"
+      "description": "Migrates Android applications from the old, legacy Google Mobile",
+      "zh": "把 Android 应用迁移到新一代 GMA SDK"
     },
     "skills/ads/google-mobile-ads-banner": {
       "name": "google-mobile-ads-banner",
-      "description": "Provides instructions to implement, integrate, or configure Google Mobile Ads (GMA) banner ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up banner ads in a mobile application. Don't use for other ad formats like interstitial or rewarded ads."
+      "description": "Provides instructions to implement, integrate, or configure Google Mobile Ads (GMA) banner ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up banner ads in a mobile application. Don't use for other ad formats like interstitial or rewarded ads.",
+      "zh": "在 Android、iOS 或 Unity 应用中接入 GMA 横幅广告"
     },
     "skills/ads/google-mobile-ads-get-started": {
       "name": "google-mobile-ads-get-started",
-      "description": "Provides instructions for integrating the Google Mobile Ads (GMA) SDK. Use this skill when the user wants to get started with, install, integrate, set up, or configure the SDK for AdMob or Ad Manager, GMA Next-Gen SDK or mobile ads framework in an Android, iOS, or Unity application."
+      "description": "Provides instructions for integrating the Google Mobile Ads (GMA) SDK. Use this skill when the user wants to get started with, install, integrate, set up, or configure the SDK for AdMob or Ad Manager, GMA Next-Gen SDK or mobile ads framework in an Android, iOS, or Unity application.",
+      "zh": "接入和配置 Google Mobile Ads SDK"
     },
     "skills/ads/google-mobile-ads-interstitial": {
       "name": "google-mobile-ads-interstitial",
-      "description": "Provides instructions for implementing, integrating, or configuring Google Mobile Ads (GMA) SDK interstitial ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up interstitial ads. Don't use for \"rewarded interstitial\" ads."
+      "description": "Provides instructions for implementing, integrating, or configuring Google Mobile Ads (GMA) SDK interstitial ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up interstitial ads. Don't use for \"rewarded interstitial\" ads.",
+      "zh": "在移动应用中接入 GMA 插页广告"
     },
     "skills/ads/google-mobile-ads-rewarded": {
       "name": "google-mobile-ads-rewarded",
-      "description": "Provides instructions for implementing, integrating, or configuring Google Mobile Ads (GMA) SDK rewarded ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up rewarded ads. Don't use for \"rewarded interstitial\" ads."
+      "description": "Provides instructions for implementing, integrating, or configuring Google Mobile Ads (GMA) SDK rewarded ads in Android, iOS, or Unity mobile applications. Use when the task involves setting up rewarded ads. Don't use for \"rewarded interstitial\" ads.",
+      "zh": "在移动应用中接入 GMA 激励广告"
     },
     "skills/ads/google-mobile-ads-validate": {
       "name": "google-mobile-ads-validate",
-      "description": "Validates a project's Google Mobile Ads (GMA) SDK integration for iOS, Android, or Unity projects. Use when conducting a full pre-launch audit of an app that integrates GMA SDK or when validating any individual GMA SDK integration checks, such as when validating ad unit IDs and ad formats,…"
+      "description": "Validates a project's Google Mobile Ads (GMA) SDK integration for iOS, Android, or Unity projects. Use when conducting a full pre-launch audit of an app that integrates GMA SDK or when validating any individual GMA SDK integration checks, such as when validating ad unit IDs and ad formats,…",
+      "zh": "上线前审核应用的 Google Mobile Ads SDK 集成"
     },
     "skills/ads/google-publisher-tag-migrate-to-setconfig": {
       "name": "google-publisher-tag-migrate-to-setconfig",
-      "description": "Migrates web publisher JavaScript and TypeScript code from deprecated Google Publisher Tag (GPT) setter and getter methods on googletag.pubads() and googletag.Slot to setConfig() and getConfig(). Use when auditing, updating, or refactoring GPT or googletag code in web scripts, ad wrappers, or…"
+      "description": "Migrates web publisher JavaScript and TypeScript code from deprecated Google Publisher Tag (GPT) setter and getter methods on googletag.pubads() and googletag.Slot to setConfig() and getConfig(). Use when auditing, updating, or refactoring GPT or googletag code in web scripts, ad wrappers, or…",
+      "zh": "把 GPT 已弃用的 setter 和 getter 迁移到 setConfig"
     },
     "skills/ads/ima-dai-sdk": {
       "name": "ima-dai-sdk",
-      "description": "Integrates the Google Interactive Media Ads (IMA) Dynamic Ad Insertion (DAI) SDK into websites, web apps, mobile apps, or TV apps. Use when: - A video player needs to load and play HLS or DASH streams in web apps, Android apps, iOS apps, tvOS apps, Cast (CAF) receivers, or Roku channels. - The app…"
+      "description": "Integrates the Google Interactive Media Ads (IMA) Dynamic Ad Insertion (DAI) SDK into websites, web apps, mobile apps, or TV apps. Use when: - A video player needs to load and play HLS or DASH streams in web apps, Android apps, iOS apps, tvOS apps, Cast (CAF) receivers, or Roku channels. - The app…",
+      "zh": "在网页、移动和电视应用中接入 IMA DAI SDK"
     },
     "skills/ads/ima-sdk-client-side": {
       "name": "ima-sdk-client-side",
-      "description": "Supports Interactive Media Ads (IMA) SDK. Use this skill for client-side ad insertion when you are requesting video ads for websites, apps, TVs or other platforms using VAST or VMAP. Do not use for Dynamic Ad Insertion (DAI), SSAI, or SGAI."
+      "description": "Supports Interactive Media Ads (IMA) SDK. Use this skill for client-side ad insertion when you are requesting video ads for websites, apps, TVs or other platforms using VAST or VMAP. Do not use for Dynamic Ad Insertion (DAI), SSAI, or SGAI.",
+      "zh": "用 IMA SDK 在客户端插入视频广告"
     },
     "skills/analytics/google-analytics-admin-api-basics": {
       "name": "google-analytics-admin-api-basics",
-      "description": "Manages Google Analytics account and property settings, enables the Analytics Admin API via the Cloud CLI, lists accounts and properties, and manages data streams, custom dimensions, conversion events, and integrations. Use when you need to programmatically configure Google Analytics accounts,…"
+      "description": "Manages Google Analytics account and property settings, enables the Analytics Admin API via the Cloud CLI, lists accounts and properties, and manages data streams, custom dimensions, conversion events, and integrations. Use when you need to programmatically configure Google Analytics accounts,…",
+      "zh": "管理 Google Analytics 账号、媒体资源和数据流"
     },
     "skills/analytics/google-analytics-data-api-basics": {
       "name": "google-analytics-data-api-basics",
-      "description": "Manages Google Analytics reporting data, enables the Analytics Data API via the Cloud CLI, and creates reports using the Google Analytics Data API (v1beta). Use when you need to interact with Google Analytics properties, run customized analytics reports, query metrics (like activeUsers,…"
+      "description": "Manages Google Analytics reporting data, enables the Analytics Data API via the Cloud CLI, and creates reports using the Google Analytics Data API (v1beta). Use when you need to interact with Google Analytics properties, run customized analytics reports, query metrics (like activeUsers,…",
+      "zh": "用 Google Analytics Data API 生成报表"
     },
     "skills/cloud/agent-platform-access-audit": {
       "name": "agent-platform-access-audit",
-      "description": "Audits AI agent data access, blast radius, and blocked policy operations in Google Cloud by querying Cloud Audit Logs via BigQuery. Use when investigating what resources or services an agent accessed, identifying top originating principals the agent is acting as, or triaging PERMISSION_DENIED…"
+      "description": "Audits AI agent data access, blast radius, and blocked policy operations in Google Cloud by querying Cloud Audit Logs via BigQuery. Use when investigating what resources or services an agent accessed, identifying top originating principals the agent is acting as, or triaging PERMISSION_DENIED…",
+      "zh": "通过 BigQuery 查询审计日志，审核 AI agent 的数据访问范围"
     },
     "skills/cloud/agent-platform-agent-registry": {
       "name": "agent-platform-agent-registry",
-      "description": "Manages Google Cloud Agent Registry (agentregistry.googleapis.com) resources using gcloud CLI and Kubernetes manifests, including agents, MCP servers, endpoints, services, bindings, AI applications, skills and skill revisions, resource-level IAM policies, Cloud Run and GKE automatic workload…"
+      "description": "Manages Google Cloud Agent Registry (agentregistry.googleapis.com) resources using gcloud CLI and Kubernetes manifests, including agents, MCP servers, endpoints, services, bindings, AI applications, skills and skill revisions, resource-level IAM policies, Cloud Run and GKE automatic workload…",
+      "zh": "用 gcloud 管理 Agent Registry 资源"
     },
     "skills/cloud/agent-platform-alert-configuration": {
       "name": "agent-platform-alert-configuration",
-      "description": "Configures best-practice alerting policies for AI agents using OpenTelemetry (OTel) metrics, generating output as Terraform (.tf) configuration files. Use when analyzing, writing, or deploying alerting policies to monitor agent latency, error rates, token usage, and quality metrics. Don't use for…"
+      "description": "Configures best-practice alerting policies for AI agents using OpenTelemetry (OTel) metrics, generating output as Terraform (.tf) configuration files. Use when analyzing, writing, or deploying alerting policies to monitor agent latency, error rates, token usage, and quality metrics. Don't use for…",
+      "zh": "用 OTel 指标为 AI agent 生成 Terraform 告警"
     },
     "skills/cloud/agent-platform-architecture": {
       "name": "agent-platform-architecture",
-      "description": "Designs, engineers, and validates enterprise Gemini platform architectures. Use when designing multi-project hierarchies (Host, Central Governance Hub, Runtime Spoke, Tool/MCP Spoke), configuring Agent Gateway, authoring Agent Connectivity Templates (ALL_TRAFFIC vs PRIVATE_RANGES_ONLY), deploying…"
+      "description": "Designs, engineers, and validates enterprise Gemini platform architectures. Use when designing multi-project hierarchies (Host, Central Governance Hub, Runtime Spoke, Tool/MCP Spoke), configuring Agent Gateway, authoring Agent Connectivity Templates (ALL_TRAFFIC vs PRIVATE_RANGES_ONLY), deploying…",
+      "zh": "设计和验证企业级 Gemini 平台架构"
     },
     "skills/cloud/agent-platform-autorater-customization": {
       "name": "agent-platform-autorater-customization",
-      "description": "Customizes an autorater (evaluation metric) for an AI agent so its grades match the user's own judgment, starting from the agent's real trajectories. Use when a user wants a metric tailored to their agent, wants to turn failing trajectories into rubrics, says an existing autorater grades their…"
+      "description": "Customizes an autorater (evaluation metric) for an AI agent so its grades match the user's own judgment, starting from the agent's real trajectories. Use when a user wants a metric tailored to their agent, wants to turn failing trajectories into rubrics, says an existing autorater grades their…",
+      "zh": "根据 agent 真实轨迹定制 autorater，使评分贴近用户判断"
     },
     "skills/cloud/agent-platform-deploy": {
       "name": "agent-platform-deploy",
-      "description": "Deploy open models or custom weights from Model Garden to Agent Platform endpoints, check the status of an in-progress deployment operation, or clean up resources by undeploying models and deleting endpoints. Use when asked to actively deploy a model, list the Model Garden CATALOG of available…"
+      "description": "Deploy open models or custom weights from Model Garden to Agent Platform endpoints, check the status of an in-progress deployment operation, or clean up resources by undeploying models and deleting endpoints. Use when asked to actively deploy a model, list the Model Garden CATALOG of available…",
+      "zh": "把 Model Garden 的开放模型或自定义权重部署到端点"
     },
     "skills/cloud/agent-platform-endpoint-management": {
       "name": "agent-platform-endpoint-management",
-      "description": "Manages Agent Platform serving endpoints. Use when you need to create, list, describe, update, or delete serving endpoints for model deployment on Agent Platform. Also use when troubleshooting endpoint permission, quota, or resource busy errors. Don't use for deploying models to endpoints or for…"
+      "description": "Manages Agent Platform serving endpoints. Use when you need to create, list, describe, update, or delete serving endpoints for model deployment on Agent Platform. Also use when troubleshooting endpoint permission, quota, or resource busy errors. Don't use for deploying models to endpoints or for…",
+      "zh": "创建、列出、更新或删除 Agent Platform 服务端点"
     },
     "skills/cloud/agent-platform-eval-flywheel": {
       "name": "agent-platform-eval-flywheel",
-      "description": "Measures and improves the quality of AI models and agents on Google Cloud using the Eval Quality Flywheel methodology. Use when generating synthetic user scenarios, evaluating an agent or model, building an eval dataset, picking or writing evaluation metrics, analyzing failures, comparing results…"
+      "description": "Measures and improves the quality of AI models and agents on Google Cloud using the Eval Quality Flywheel methodology. Use when generating synthetic user scenarios, evaluating an agent or model, building an eval dataset, picking or writing evaluation metrics, analyzing failures, comparing results…",
+      "zh": "用 Eval Quality Flywheel 改进模型和 agent"
     },
     "skills/cloud/agent-platform-inference": {
       "name": "agent-platform-inference",
-      "description": "Connects to and performs inference with Google Cloud Agent Platform GenAI models, including First-Party Gemini models and Third-Party OpenMaaS models (Llama, DeepSeek, Qwen, etc.). Use when asked to perform inference, ask a model a question, run a test prompt, execute chat completions, or generate…"
+      "description": "Connects to and performs inference with Google Cloud Agent Platform GenAI models, including First-Party Gemini models and Third-Party OpenMaaS models (Llama, DeepSeek, Qwen, etc.). Use when asked to perform inference, ask a model a question, run a test prompt, execute chat completions, or generate…",
+      "zh": "连接 Agent Platform 上的 Gemini 和第三方模型进行推理"
     },
     "skills/cloud/agent-platform-migrate-from-ai-studio": {
       "name": "agent-platform-migrate-from-ai-studio",
-      "description": "Guides agents and users through migrating from Gemini API in Google AI Studio to Gemini Enterprise Agent Platform (formerly Vertex AI). Use this skill when moving applications to Google Cloud, to leverage Cloud credits, or to unify inferencing with other Cloud infrastructure (IAM, billing,…"
+      "description": "Guides agents and users through migrating from Gemini API in Google AI Studio to Gemini Enterprise Agent Platform (formerly Vertex AI). Use this skill when moving applications to Google Cloud, to leverage Cloud credits, or to unify inferencing with other Cloud infrastructure (IAM, billing,…",
+      "zh": "由 AI Studio 迁移到 Agent Platform"
     },
     "skills/cloud/agent-platform-model-registry": {
       "name": "agent-platform-model-registry",
-      "description": "Agent Platform Model Registry Management. Use when you need to upload, list, describe, update, or delete machine learning models (and their versions) in the Agent Platform Model Registry. Don't use for model training, model deployment to endpoints, or managing non-Agent Platform models."
+      "description": "Agent Platform Model Registry Management. Use when you need to upload, list, describe, update, or delete machine learning models (and their versions) in the Agent Platform Model Registry. Don't use for model training, model deployment to endpoints, or managing non-Agent Platform models.",
+      "zh": "上传、查看、更新或删除 Model Registry 中的模型及版本"
     },
     "skills/cloud/agent-platform-prompt-management": {
       "name": "agent-platform-prompt-management",
-      "description": "Manages and orchestrates prompts in Agent Platform. Use when you need to create, list, retrieve, version, or delete managed prompts in Agent Platform. Don't use for model training, model deployment to endpoints, or managing non-Agent Platform prompts."
+      "description": "Manages and orchestrates prompts in Agent Platform. Use when you need to create, list, retrieve, version, or delete managed prompts in Agent Platform. Don't use for model training, model deployment to endpoints, or managing non-Agent Platform prompts.",
+      "zh": "创建、检索、版本化和删除 Agent Platform 托管提示词"
     },
     "skills/cloud/agent-platform-rag-engine-management": {
       "name": "agent-platform-rag-engine-management",
-      "description": "Manage and query Agent Platform RAG Engine Corpora and retrieve grounded contexts using the Google GenAI SDK. Use when listing RAG corpora or files, inspecting a corpus, retrieving contexts, or generating content grounded in a RAG corpus. Do not use for standard database queries (use SQL/Spanner…"
+      "description": "Manage and query Agent Platform RAG Engine Corpora and retrieve grounded contexts using the Google GenAI SDK. Use when listing RAG corpora or files, inspecting a corpus, retrieving contexts, or generating content grounded in a RAG corpus. Do not use for standard database queries (use SQL/Spanner…",
+      "zh": "管理和查询 Agent Platform RAG Engine 语料库"
     },
     "skills/cloud/agent-platform-skill-registry": {
       "name": "agent-platform-skill-registry",
-      "description": "Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills. Use this skill to enable agents to register functionality or discover new capabilities."
+      "description": "Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills. Use this skill to enable agents to register functionality or discover new capabilities.",
+      "zh": "在 Skill Registry 中创建和搜索 skill"
     },
     "skills/cloud/agent-platform-troubleshooting": {
       "name": "agent-platform-troubleshooting",
-      "description": "Troubleshoots Google Cloud Gemini Enterprise Agent Platform issues across Agent Gateway, Agent Connectivity Templates (ACT), Agent Registry, Agent Identity, Identity-Aware Proxy (IAP), Unified Access Policies (UAP), Model Armor, Semantic Governance Policies (SGP), Cloud DNS peering, Private CA…"
+      "description": "Troubleshoots Google Cloud Gemini Enterprise Agent Platform issues across Agent Gateway, Agent Connectivity Templates (ACT), Agent Registry, Agent Identity, Identity-Aware Proxy (IAP), Unified Access Policies (UAP), Model Armor, Semantic Governance Policies (SGP), Cloud DNS peering, Private CA…",
+      "zh": "排查 Gemini Enterprise Agent Platform 问题"
     },
     "skills/cloud/agent-platform-tuning": {
       "name": "agent-platform-tuning",
-      "description": "Agent Platform Model Tuning. Use when you need to fine-tune open models or Gemini models using Agent Platform infrastructure. Don't use for model training outside Agent Platform, model deployment to endpoints (use `agent-platform-deploy`), or managing serving endpoints (use…"
+      "description": "Agent Platform Model Tuning. Use when you need to fine-tune open models or Gemini models using Agent Platform infrastructure. Don't use for model training outside Agent Platform, model deployment to endpoints (use `agent-platform-deploy`), or managing serving endpoints (use…",
+      "zh": "在 Agent Platform 上微调开放模型或 Gemini 模型"
     },
     "skills/cloud/agent-platform-tuning-management": {
       "name": "agent-platform-tuning-management",
-      "description": "Manages GenAI tuning jobs in Agent Platform. Use this to list, get, or cancel ongoing model tuning jobs. Don't use for fine-tuning models (use `agent-platform-tuning`), deploying models to endpoints (use `agent-platform-deploy`), or managing serving endpoints (use…"
+      "description": "Manages GenAI tuning jobs in Agent Platform. Use this to list, get, or cancel ongoing model tuning jobs. Don't use for fine-tuning models (use `agent-platform-tuning`), deploying models to endpoints (use `agent-platform-deploy`), or managing serving endpoints (use…",
+      "zh": "列出、查看或取消 Agent Platform 的模型微调任务"
     },
     "skills/cloud/alloydb-basics": {
       "name": "alloydb-basics",
-      "description": "Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB Model Context Protocol (MCP) tools for automated database operations. Use when creating, configuring, or administering AlloyDB databases. Do NOT use for general PostgreSQL instances (e.g. Cloud SQL) or…"
+      "description": "Manages clusters, instances, and backups for AlloyDB for PostgreSQL, and integrates with AlloyDB Model Context Protocol (MCP) tools for automated database operations. Use when creating, configuring, or administering AlloyDB databases. Do NOT use for general PostgreSQL instances (e.g. Cloud SQL) or…",
+      "zh": "管理 AlloyDB for PostgreSQL 的集群、实例和备份"
     },
     "skills/cloud/api-gateway-backend-security-and-rate-limiting": {
       "name": "api-gateway-backend-security-and-rate-limiting",
-      "description": "Secures and rate limits backend services behind Google Cloud API Gateway across OpenAPI 2.0 and OpenAPI 3.x API configurations, including MCP-enabled gateways. Use when configuring API key or JWT authentication, locking down Cloud Run or Cloud Run functions backends with a gateway service account,…"
+      "description": "Secures and rate limits backend services behind Google Cloud API Gateway across OpenAPI 2.0 and OpenAPI 3.x API configurations, including MCP-enabled gateways. Use when configuring API key or JWT authentication, locking down Cloud Run or Cloud Run functions backends with a gateway service account,…",
+      "zh": "为 Google Cloud API Gateway 后端配置安全和限流"
     },
     "skills/cloud/api-gateway-mcp-server": {
       "name": "api-gateway-mcp-server",
-      "description": "Configures Google Cloud API Gateway to act as a remote Model Context Protocol (MCP) server (Public Preview) that exposes REST APIs as agent tools over HTTP (POST /mcp). Use when exposing an API Gateway API as MCP tools, migrating OpenAPI 2.0 specs to OpenAPI 3.x for MCP, annotating specs with…"
+      "description": "Configures Google Cloud API Gateway to act as a remote Model Context Protocol (MCP) server (Public Preview) that exposes REST APIs as agent tools over HTTP (POST /mcp). Use when exposing an API Gateway API as MCP tools, migrating OpenAPI 2.0 specs to OpenAPI 3.x for MCP, annotating specs with…",
+      "zh": "把 API Gateway 配置为远程 MCP 服务器"
     },
     "skills/cloud/api-gateway-openapi-spec-authoring": {
       "name": "api-gateway-openapi-spec-authoring",
-      "description": "Writes, migrates, and fixes OpenAPI specs for Google Cloud API Gateway. Use when converting an OpenAPI 2.0 (Swagger) spec to OpenAPI 3.x, writing a new OpenAPI 3.x spec, or fixing a failed \"gcloud api-gateway api-configs create\", such as \"extension is only supported in OpenAPI 2.x\". Also use when…"
+      "description": "Writes, migrates, and fixes OpenAPI specs for Google Cloud API Gateway. Use when converting an OpenAPI 2.0 (Swagger) spec to OpenAPI 3.x, writing a new OpenAPI 3.x spec, or fixing a failed \"gcloud api-gateway api-configs create\", such as \"extension is only supported in OpenAPI 2.x\". Also use when…",
+      "zh": "编写、迁移和修复 API Gateway 的 OpenAPI 规范"
     },
     "skills/cloud/api-gateway-troubleshooting": {
       "name": "api-gateway-troubleshooting",
-      "description": "Diagnoses failing requests and deployment errors on Google Cloud API Gateway. Use when calls through a gateway return 4xx or 5xx errors, including 429 and other quota errors, time out, or fail a CORS preflight; when `api-configs create` fails with a service account, concurrency, or limit error, or…"
+      "description": "Diagnoses failing requests and deployment errors on Google Cloud API Gateway. Use when calls through a gateway return 4xx or 5xx errors, including 429 and other quota errors, time out, or fail a CORS preflight; when `api-configs create` fails with a service account, concurrency, or limit error, or…",
+      "zh": "诊断 API Gateway 的请求失败和部署错误"
     },
     "skills/cloud/apigee-agent-gateway-governance": {
       "name": "apigee-agent-gateway-governance",
-      "description": "Stands up an Apigee API proxy that a Google Cloud Agent Gateway calls as an ext-proc (Service Extension) callout on an agent's LLM traffic, to meter token usage per model, extract caller identity, and apply Model Armor prompt screening or a semantic cache. Use when wiring Apigee in as an AI gateway…"
+      "description": "Stands up an Apigee API proxy that a Google Cloud Agent Gateway calls as an ext-proc (Service Extension) callout on an agent's LLM traffic, to meter token usage per model, extract caller identity, and apply Model Armor prompt screening or a semantic cache. Use when wiring Apigee in as an AI gateway…",
+      "zh": "用 Apigee 代理为 agent 的 LLM 流量计量 token"
     },
     "skills/cloud/application-design-center-design-deploy": {
       "name": "application-design-center-design-deploy",
-      "description": "Processes GCP infrastructure design and deployment workflows within Application Design Center (ADC). Use when: - Designing GCP infrastructure with Terraform. - Validating local HCL. - Performing best-practice plan scans. - Importing templates to Application Design Center (ADC). - Deploying…"
+      "description": "Processes GCP infrastructure design and deployment workflows within Application Design Center (ADC). Use when: - Designing GCP infrastructure with Terraform. - Validating local HCL. - Performing best-practice plan scans. - Importing templates to Application Design Center (ADC). - Deploying…",
+      "zh": "在 Application Design Center 设计部署 GCP"
     },
     "skills/cloud/application-integration-authoring": {
       "name": "application-integration-authoring",
-      "description": "Builds, versions, publishes, tests, and executes Google Cloud Application Integration workflows through the REST API and Python discovery client, and promotes versions across environments. Use when listing integrations, downloading or uploading integration versions as JSON, configuring API triggers…"
+      "description": "Builds, versions, publishes, tests, and executes Google Cloud Application Integration workflows through the REST API and Python discovery client, and promotes versions across environments. Use when listing integrations, downloading or uploading integration versions as JSON, configuring API triggers…",
+      "zh": "构建、发布、测试和执行 Application Integration 工作流"
     },
     "skills/cloud/application-integration-basics": {
       "name": "application-integration-basics",
-      "description": "Explains Google Cloud Application Integration concepts, region provisioning, IAM roles, run-as service accounts, interface choices (REST, Python discovery client, Terraform, ADK), and platform limits. Use when setting up Application Integration in a Google Cloud project, enabling required APIs,…"
+      "description": "Explains Google Cloud Application Integration concepts, region provisioning, IAM roles, run-as service accounts, interface choices (REST, Python discovery client, Terraform, ADK), and platform limits. Use when setting up Application Integration in a Google Cloud project, enabling required APIs,…",
+      "zh": "讲解 Application Integration 的概念和配置"
     },
     "skills/cloud/application-integration-troubleshooting": {
       "name": "application-integration-troubleshooting",
-      "description": "Diagnoses failed, stuck, or silent Google Cloud Application Integration runs and Integration Connectors tasks using the REST API, Cloud Logging, and Cloud Monitoring. Use when an integration fails, returns HTTP 200 without doing the expected work, hangs in a suspended or retry state, or hits IAM,…"
+      "description": "Diagnoses failed, stuck, or silent Google Cloud Application Integration runs and Integration Connectors tasks using the REST API, Cloud Logging, and Cloud Monitoring. Use when an integration fails, returns HTTP 200 without doing the expected work, hangs in a suspended or retry state, or hits IAM,…",
+      "zh": "诊断 Application Integration 运行失败或卡住的问题"
     },
     "skills/cloud/artifact-registry-troubleshooting": {
       "name": "artifact-registry-troubleshooting",
-      "description": "Diagnoses push, pull, authentication, permission, remote/virtual repository, and cleanup policy failures on Google Cloud Artifact Registry. Use when Docker or package manager calls (`docker`, `helm`, `pip`, `npm`, `mvn`, `apt`, `yum`) return 401, 403 (`Unauthenticated request` or `Permission…"
+      "description": "Diagnoses push, pull, authentication, permission, remote/virtual repository, and cleanup policy failures on Google Cloud Artifact Registry. Use when Docker or package manager calls (`docker`, `helm`, `pip`, `npm`, `mvn`, `apt`, `yum`) return 401, 403 (`Unauthenticated request` or `Permission…",
+      "zh": "诊断 Artifact Registry 的推拉、认证和权限故障"
     },
     "skills/cloud/assured-workloads-basics": {
       "name": "assured-workloads-basics",
-      "description": "Provisions, inspects, updates, and deletes Google Cloud Assured Workloads V1 compliant folders, CMEK settings, Sovereign Controls by Partners, and service usage restrictions. Use when creating, listing, describing, updating, or deleting an Assured Workloads workload for any compliance regime or…"
+      "description": "Provisions, inspects, updates, and deletes Google Cloud Assured Workloads V1 compliant folders, CMEK settings, Sovereign Controls by Partners, and service usage restrictions. Use when creating, listing, describing, updating, or deleting an Assured Workloads workload for any compliance regime or…",
+      "zh": "创建、查看、更新和删除 Assured Workloads 合规文件夹"
     },
     "skills/cloud/assuredworkloads-environment-assessor": {
       "name": "assuredworkloads-environment-assessor",
-      "description": "Discover Google Cloud resource telemetry and effective Org Policies, evaluate brownfield workloads against sovereign data boundary and compliance standards (EU Data Boundary with Support, FedRAMP Moderate/High, DoD IL4/IL5, ITAR, CJIS, US/EU Regional Data Boundaries), and recommend the optimal…"
+      "description": "Discover Google Cloud resource telemetry and effective Org Policies, evaluate brownfield workloads against sovereign data boundary and compliance standards (EU Data Boundary with Support, FedRAMP Moderate/High, DoD IL4/IL5, ITAR, CJIS, US/EU Regional Data Boundaries), and recommend the optimal…",
+      "zh": "评估存量工作负载是否符合主权数据边界和合规标准"
     },
     "skills/cloud/assuredworkloads-frameworks-author": {
       "name": "assuredworkloads-frameworks-author",
-      "description": "Authors custom cloud controls and customized frameworks for Assured Workloads when built-in resources cannot satisfy core requirements. Use when creating or synthesizing custom data boundary resources. Don't use for browsing or mapping existing built-in frameworks (use…"
+      "description": "Authors custom cloud controls and customized frameworks for Assured Workloads when built-in resources cannot satisfy core requirements. Use when creating or synthesizing custom data boundary resources. Don't use for browsing or mapping existing built-in frameworks (use…",
+      "zh": "为 Assured Workloads 编写自定义云控制和合规框架"
     },
     "skills/cloud/assuredworkloads-frameworks-navigator": {
       "name": "assuredworkloads-frameworks-navigator",
-      "description": "Acts as a Data Boundary Compliance Analyst that maps user compliance queries against Data Boundary Frameworks and cloud controls, validates matched resources, and recommends appropriate Frameworks or cloud controls. Use when mapping direct natural language workload requirements to Assured Workloads…"
+      "description": "Acts as a Data Boundary Compliance Analyst that maps user compliance queries against Data Boundary Frameworks and cloud controls, validates matched resources, and recommends appropriate Frameworks or cloud controls. Use when mapping direct natural language workload requirements to Assured Workloads…",
+      "zh": "把合规问题对应到数据边界框架和云控制"
     },
     "skills/cloud/assuredworkloads-violation-assessor": {
       "name": "assuredworkloads-violation-assessor",
-      "description": "Read-only triage of Google Cloud Assured Workloads and Data Boundary compliance violations. Summarizes organization or workload violations across both monitoring views, narrows results with structured filters, and explains individual violations with their related findings. Use when asked to list,…"
+      "description": "Read-only triage of Google Cloud Assured Workloads and Data Boundary compliance violations. Summarizes organization or workload violations across both monitoring views, narrows results with structured filters, and explains individual violations with their related findings. Use when asked to list,…",
+      "zh": "只读分诊 Assured Workloads 和数据边界合规违规"
     },
     "skills/cloud/assuredworkloads-violation-remediation": {
       "name": "assuredworkloads-violation-remediation",
-      "description": "Diagnoses and remediates a single Assured Workloads compliance violation, including organization policy violations and resource violations raised by Assured Workloads monitoring or Data Boundary monitoring. Use when a user has a violation ID (such as v-123), a Compliance monitoring link from the…"
+      "description": "Diagnoses and remediates a single Assured Workloads compliance violation, including organization policy violations and resource violations raised by Assured Workloads monitoring or Data Boundary monitoring. Use when a user has a violation ID (such as v-123), a Compliance monitoring link from the…",
+      "zh": "诊断并修复单个 Assured Workloads 合规违规"
     },
     "skills/cloud/bigquery-ai-ml": {
       "name": "bigquery-ai-ml",
-      "description": "Leverages BigQuery's built-in machine learning and GenAI capabilities for advanced data analytics. Use when you need to write SQL queries that perform time-series forecasting, predict values, detect outliers or anomalies, find key drivers, perform semantic search or vector search, classify text,…"
+      "description": "Leverages BigQuery's built-in machine learning and GenAI capabilities for advanced data analytics. Use when you need to write SQL queries that perform time-series forecasting, predict values, detect outliers or anomalies, find key drivers, perform semantic search or vector search, classify text,…",
+      "zh": "用 BigQuery 内置机器学习和 GenAI 能力做数据分析"
     },
     "skills/cloud/bigquery-basics": {
       "name": "bigquery-basics",
-      "description": "Manages datasets, tables, and jobs in BigQuery. Use when you need to interact with BigQuery, run SQL queries, manage BigQuery resources (datasets, tables, views), or perform basic data ingestion and analysis."
+      "description": "Manages datasets, tables, and jobs in BigQuery. Use when you need to interact with BigQuery, run SQL queries, manage BigQuery resources (datasets, tables, views), or perform basic data ingestion and analysis.",
+      "zh": "管理 BigQuery 数据集、表和作业并运行 SQL 查询"
     },
     "skills/cloud/bigquery-bigframes": {
       "name": "bigquery-bigframes",
-      "description": "Generates Python code using BigQuery DataFrames (BigFrames). Use by default for any Python data task involving BigQuery, including data processing, analysis, and machine learning. Don't use for SQL-first workflows or the google-cloud-bigquery client library — use bigquery-basics."
+      "description": "Generates Python code using BigQuery DataFrames (BigFrames). Use by default for any Python data task involving BigQuery, including data processing, analysis, and machine learning. Don't use for SQL-first workflows or the google-cloud-bigquery client library — use bigquery-basics.",
+      "zh": "用 BigQuery DataFrames 生成 Python 代码"
     },
     "skills/cloud/bigquery-migration-data-exporter": {
       "name": "bigquery-migration-data-exporter",
-      "description": "Generates type-safe, schema-aligned database data export SQL files (.sql) for Snowflake, Databricks, Teradata, Oracle, PostgreSQL, and Amazon Redshift directly from BigQuery Migration Service translation_output/metadata configs, exporting into target file formats (such as Parquet). Use when…"
+      "description": "Generates type-safe, schema-aligned database data export SQL files (.sql) for Snowflake, Databricks, Teradata, Oracle, PostgreSQL, and Amazon Redshift directly from BigQuery Migration Service translation_output/metadata configs, exporting into target file formats (such as Parquet). Use when…",
+      "zh": "为多种数据库生成与 schema 对齐的数据导出 SQL 文件"
     },
     "skills/cloud/bigquery-migration-data-loader": {
       "name": "bigquery-migration-data-loader",
-      "description": "Provisions BigQuery datasets, ingests staged Parquet files directly into native BigQuery tables by using bq load, and deploys already-translated views from local or Cloud Storage BigQuery Migration Service (BQMS) translation outputs. Use when provisioning target BigQuery datasets for warehouse…"
+      "description": "Provisions BigQuery datasets, ingests staged Parquet files directly into native BigQuery tables by using bq load, and deploys already-translated views from local or Cloud Storage BigQuery Migration Service (BQMS) translation outputs. Use when provisioning target BigQuery datasets for warehouse…",
+      "zh": "创建 BigQuery 数据集，导入 Parquet 文件并部署已转换视图"
     },
     "skills/cloud/bigquery-migration-metadata-extractor": {
       "name": "bigquery-migration-metadata-extractor",
-      "description": "Extracts database catalog metadata and query logs from data warehouses by running the DWH migration extractor locally or on a temporary Google Cloud VM through the BigQuery Migration Cloud Extractor (credentials held in Secret Manager), and inspects extracted `.zip` archives to report object and…"
+      "description": "Extracts database catalog metadata and query logs from data warehouses by running the DWH migration extractor locally or on a temporary Google Cloud VM through the BigQuery Migration Cloud Extractor (credentials held in Secret Manager), and inspects extracted `.zip` archives to report object and…",
+      "zh": "运行 DWH 迁移提取器导出数仓的目录元数据和查询日志"
     },
     "skills/cloud/bigquery-migration-sql-translator": {
       "name": "bigquery-migration-sql-translator",
-      "description": "Translates SQL queries, DDL schemas, and stored procedures from legacy database dialects (Teradata, Oracle, Redshift, Snowflake, SparkSQL, HiveQL) to BigQuery GoogleSQL using the BigQuery Migration Service MCP server. Use when translating legacy SQL queries, migrating schemas or metadata zip…"
+      "description": "Translates SQL queries, DDL schemas, and stored procedures from legacy database dialects (Teradata, Oracle, Redshift, Snowflake, SparkSQL, HiveQL) to BigQuery GoogleSQL using the BigQuery Migration Service MCP server. Use when translating legacy SQL queries, migrating schemas or metadata zip…",
+      "zh": "把旧数据库方言的 SQL、DDL 和存储过程转换为 BigQuery SQL"
     }
   }
 }

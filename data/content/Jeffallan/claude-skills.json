@@ -202,7 +202,7 @@
     },
     "plugin/skills/react-expert": {
       "name": "react-expert",
-      "description": "Use when building React 18+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups. Creates components, implements custom hooks, debugs rendering issues, migrates class components to functional, and implements state management. Invoke for Server Components,…"
+      "description": "Use when building React 19+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups. Creates components, implements custom hooks, debugs rendering issues, migrates class components to functional, and implements state management. Invoke for Server Components,…"
     },
     "plugin/skills/react-native-expert": {
       "name": "react-native-expert",

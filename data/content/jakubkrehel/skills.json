@@ -2,71 +2,88 @@
   "skills": {
     "skills/afk": {
       "name": "afk",
-      "description": "Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're back."
+      "description": "Works through a project while you're away, finding improvements and new ideas, building the best of them on a local branch and leaving a report for when you're back.",
+      "zh": "在你离开时改进项目，在本地分支实现并留下报告"
     },
     "skills/better-accessibility": {
       "name": "better-accessibility",
-      "description": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2."
+      "description": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2.",
+      "zh": "按 WCAG 2.2 审查并修复键盘、焦点、ARIA 等可访问性问题"
     },
     "skills/better-colors": {
       "name": "better-colors",
-      "description": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast."
+      "description": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast.",
+      "zh": "生成配色、命名语义 token、转换格式并测量对比度"
     },
     "skills/better-interface": {
       "name": "better-interface",
-      "description": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report."
+      "description": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report.",
+      "zh": "从多个维度审查界面并给出一份排序报告"
     },
     "skills/better-layout": {
       "name": "better-layout",
-      "description": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored."
+      "description": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored.",
+      "zh": "设定分组、对齐、阅读顺序和响应式结构，让布局经得起变化"
     },
     "skills/better-motion": {
       "name": "better-motion",
-      "description": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag."
+      "description": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag.",
+      "zh": "决定哪些元素要动画，并给出时长、缓动等精确参数"
     },
     "skills/better-typography": {
       "name": "better-typography",
-      "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation."
+      "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation.",
+      "zh": "设定和审查字号层级、间距、换行和截断等文字排版"
     },
     "skills/better-ui": {
       "name": "better-ui",
-      "description": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states."
+      "description": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states.",
+      "zh": "用精确数值打磨圆角、光学对齐、阴影和图标状态"
     },
     "skills/better-writing": {
       "name": "better-writing",
-      "description": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next."
+      "description": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next.",
+      "zh": "撰写和审查界面文案，从标签、错误到空状态和确认"
     },
     "skills/break": {
       "name": "break",
-      "description": "Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it."
+      "description": "Renders a component you choose under every scenario that can reach it on a temporary page and stress tests it.",
+      "zh": "在临时页面渲染组件的所有场景并做压力测试"
     },
     "skills/build-design": {
       "name": "build-design",
-      "description": "Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components."
+      "description": "Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components.",
+      "zh": "按 Figma 文件或设计图用项目现有组件构建 UI"
     },
     "skills/explain-interface": {
       "name": "explain-interface",
-      "description": "Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot."
+      "description": "Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot.",
+      "zh": "从网址或截图解释网站、视觉效果或动画是怎么做的"
     },
     "skills/interface-review": {
       "name": "interface-review",
-      "description": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion."
+      "description": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion.",
+      "zh": "审查分支、PR 或未提交改动引入的界面问题"
     },
     "skills/state-machine": {
       "name": "state-machine",
-      "description": "Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state."
+      "description": "Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state.",
+      "zh": "在临时页面用模拟数据渲染组件的每种状态并可切换"
     },
     "skills/upskill": {
       "name": "upskill",
-      "description": "Studies a project and your past agent sessions on it, proposes the skills, hooks and automations that would have saved you the most time, then builds the ones you pick."
+      "description": "Studies a project and your past agent sessions on it, proposes the skills, hooks and automations that would have saved you the most time, then builds the ones you pick.",
+      "zh": "研究项目和过往会话，提出并构建可省时的 skill、hook 和自动化"
     },
     "skills/variant": {
       "name": "variant",
-      "description": "Builds multiple variants of a component you're working on and helps you iterate and pick one."
+      "description": "Builds multiple variants of a component you're working on and helps you iterate and pick one.",
+      "zh": "为组件生成多个变体，帮你迭代并选定一个"
     },
     "skills/viewport-audit": {
       "name": "viewport-audit",
-      "description": "Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop."
+      "description": "Audits your app at every width from phone to desktop, fixes what breaks or looks awkward and saves annotated before and after screenshots to your desktop.",
+      "zh": "在手机到桌面各宽度下审计应用，修复问题并保存前后截图"
     }
   }
 }

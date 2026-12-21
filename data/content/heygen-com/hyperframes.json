@@ -97,7 +97,8 @@
     },
     "skills/community/agent-wrapped": {
       "name": "agent-wrapped",
-      "description": "Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review videos. Claude uses the orange 3D film. Excludes Spotify listening history."
+      "description": "Make a personal Wrapped video from local agent history, memories or supplied notes. Use for “make my Wrapped”, Claude Wrapped, Claude Code Wrapped, Codex Wrapped, ChatGPT Wrapped and editable HyperFrames year-in-review videos. Claude uses the orange 3D film. Excludes Spotify listening history.",
+      "zh": "根据本地 agent 历史、记忆或笔记制作个人年度回顾视频"
     },
     "skills/figma": {
       "name": "figma",

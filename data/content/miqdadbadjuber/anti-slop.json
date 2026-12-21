@@ -2,31 +2,38 @@
   "skills": {
     "skills/antislop": {
       "name": "antislop",
-      "description": "Anti Slop: Rules for AI Coding Agents. Use when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. Not for backend, data, infrastructure, or test-only work."
+      "description": "Anti Slop: Rules for AI Coding Agents. Use when a task generates, edits, or reviews UI, web pages, user-facing copy, or code comments. Not for backend, data, infrastructure, or test-only work.",
+      "zh": "防止 AI 编码 agent 产出粗糙 UI、文案和注释的规则"
     },
     "skills/antislop-code": {
       "name": "antislop-code",
-      "description": "Code comment hygiene for AI coding agents: remove generic AI-slop comments, keep the valuable ones, never touch the code. Load with the core."
+      "description": "Code comment hygiene for AI coding agents: remove generic AI-slop comments, keep the valuable ones, never touch the code. Load with the core.",
+      "zh": "清理千篇一律的 AI 代码注释，保留有用的，不改代码"
     },
     "skills/antislop-copywriting": {
       "name": "antislop-copywriting",
-      "description": "Copy and text skill for antislop. Use when writing or editing prose: headlines, tone, CTAs, and anti-AI-writing patterns. Load with the core."
+      "description": "Copy and text skill for antislop. Use when writing or editing prose: headlines, tone, CTAs, and anti-AI-writing patterns. Load with the core.",
+      "zh": "撰写和修改标题、语气、CTA 等文案，避开 AI 腔"
     },
     "skills/antislop-human": {
       "name": "antislop-human",
-      "description": "Human and accessibility skill for antislop. Contrast, keyboard, focus, states, and interaction affordances for real people. Includes the contrast checker. Load with the core."
+      "description": "Human and accessibility skill for antislop. Contrast, keyboard, focus, states, and interaction affordances for real people. Includes the contrast checker. Load with the core.",
+      "zh": "检查对比度、键盘、焦点等可访问性与交互可供性"
     },
     "skills/antislop-layoutmobile": {
       "name": "antislop-layoutmobile",
-      "description": "Mobile layout skill for antislop. Use for layouts that reflow across screen sizes, phone to desktop: grids, overflow, tap targets. Load with the core."
+      "description": "Mobile layout skill for antislop. Use for layouts that reflow across screen sizes, phone to desktop: grids, overflow, tap targets. Load with the core.",
+      "zh": "处理从手机到桌面自适应的布局、溢出和点击区域"
     },
     "skills/antislop-pixel": {
       "name": "antislop-pixel",
-      "description": "Reproduce a web UI 1:1 (Reference Website) or extract a measured Design System spec (design.md) from Screenshots (single or multi-state), Live Links, or Screen Recordings. Runs Step 0 preflight readiness checks first, adapts keyframes to cover long scrolls cleanly, keeps debug artifacts in…"
+      "description": "Reproduce a web UI 1:1 (Reference Website) or extract a measured Design System spec (design.md) from Screenshots (single or multi-state), Live Links, or Screen Recordings. Runs Step 0 preflight readiness checks first, adapts keyframes to cover long scrolls cleanly, keeps debug artifacts in…",
+      "zh": "按截图或链接 1:1 还原网页 UI，或提取设计系统规范"
     },
     "skills/antislop-ui": {
       "name": "antislop-ui",
-      "description": "UI and visual skill for antislop. Use when building or editing any interface: color, layout, components, motion, and page performance. Load with the core."
+      "description": "UI and visual skill for antislop. Use when building or editing any interface: color, layout, components, motion, and page performance. Load with the core.",
+      "zh": "构建界面时处理颜色、布局、组件、动效和页面性能"
     }
   }
 }

@@ -2,7 +2,7 @@
   "skills": {
     "agent-message": {
       "name": "agent-message",
-      "description": "Bridges local Claude Code, Codex, and Antigravity (agy) sessions when native tools can't reach the target (replaces peer-message). Supports local DSH inboxes. Use for 跨产品通信 / 脚本回帖 / 送达排查: reply/wait/inbox, delivery verification (Held included), shared-work ownership, or inbound peer assertions. Not…"
+      "description": "Bridges local Claude Code, Codex, Antigravity (agy), and Orca orchestration sessions when native tools can't reach the target (replaces peer-message). Supports local DSH inboxes and Orca bots/workers. Use for 跨产品通信 / 给 Orca 发消息 / 脚本回帖 / 送达排查: reply/wait/inbox, delivery verification (Held included),…"
     },
     "ai-quota-calibrator": {
       "name": "ai-quota-calibrator",
@@ -120,9 +120,9 @@
       "name": "ima-copilot",
       "description": "Installs, diagnoses, repairs, and personalizes the official Tencent IMA skill (a wrapper around upstream ima-skill, not a replacement), including fan-out search across IMA knowledge bases with priority boosting. Use when the user mentions IMA / 腾讯 IMA / ima-skill, needs IMA API key setup, 知识库搜索 /…"
     },
-    "image-region-crop-paste": {
-      "name": "image-region-crop-paste",
-      "description": "Crop a designated region out of an image (photo, scan, document), edit it, and paste it back at the recorded geometry (e.g. 158x32+632+890) so the seam is invisible — 严丝合缝, no halo ring (一圈水印). Use for crop-and-paste-back workflows, aligning a crop to a reference (像素对齐 / ECC registration),…"
+    "image-editor": {
+      "name": "image-editor",
+      "description": "Deterministic, pixel-verified image editing: format conversion (PNG/JPG/WEBP/HEIC), EXIF/GPS stripping, resize, rotate, trim, irreversible redaction, annotations, comparison sheets, and seamless region crop-align- tone-clean-paste-back (WxH+X+Y, no halo/seam). Not for AI generation, memes,…"
     },
     "kimi-use": {
       "name": "kimi-use",

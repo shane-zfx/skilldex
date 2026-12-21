@@ -2,43 +2,53 @@
   "skills": {
     "skills/babysit-pr": {
       "name": "babysit-pr",
-      "description": "Monitor a pull request through review and CI. Use when the user asks to monitor, watch, or babysit a PR."
+      "description": "Monitor a pull request through review and CI. Use when the user asks to monitor, watch, or babysit a PR.",
+      "zh": "跟进 PR 的审查和 CI 进度"
     },
     "skills/catch-up": {
       "name": "catch-up",
-      "description": "Trigger this if the user says 'catch up' or 'catch me up'."
+      "description": "Trigger this if the user says 'catch up' or 'catch me up'.",
+      "zh": "响应 catch up 口令"
     },
     "skills/council": {
       "name": "council",
-      "description": "Trigger this if the user says 'council'."
+      "description": "Trigger this if the user says 'council'.",
+      "zh": "响应 council 口令"
     },
     "skills/file-pr": {
       "name": "file-pr",
-      "description": "File a concise pull request. Use when the user asks to file, open, or create a PR."
+      "description": "File a concise pull request. Use when the user asks to file, open, or create a PR.",
+      "zh": "提交简洁的 pull request"
     },
     "skills/full-send": {
       "name": "full-send",
-      "description": "Trigger this if the user says 'full send'."
+      "description": "Trigger this if the user says 'full send'.",
+      "zh": "响应 full send 口令"
     },
     "skills/full-stop": {
       "name": "full-stop",
-      "description": "Trigger this if the user says 'full stop', even as a closing \"Full stop.\" that reads like emphasis."
+      "description": "Trigger this if the user says 'full stop', even as a closing \"Full stop.\" that reads like emphasis.",
+      "zh": "响应 full stop 口令"
     },
     "skills/leaving-pr-comments": {
       "name": "leaving-pr-comments",
-      "description": "Use whenever leaving comments on GitHub."
+      "description": "Use whenever leaving comments on GitHub.",
+      "zh": "用于在 GitHub 上发表评论"
     },
     "skills/modernize": {
       "name": "modernize",
-      "description": "For getting old prs up to date. Use when asked to rebase a pr or \"modernize\"."
+      "description": "For getting old prs up to date. Use when asked to rebase a pr or \"modernize\".",
+      "zh": "把旧 PR 更新到最新，如 rebase"
     },
     "skills/sol-loop": {
       "name": "sol-loop",
-      "description": "Use when the user says \"sol loop\"."
+      "description": "Use when the user says \"sol loop\".",
+      "zh": "响应 sol loop 口令"
     },
     "skills/takeover": {
       "name": "takeover",
-      "description": "Take over existing work. Use when the user asks to take over a PR, branch, or agent thread, or requests a takeover."
+      "description": "Take over existing work. Use when the user asks to take over a PR, branch, or agent thread, or requests a takeover.",
+      "zh": "接手已有的 PR、分支或 agent 线程"
     }
   }
 }

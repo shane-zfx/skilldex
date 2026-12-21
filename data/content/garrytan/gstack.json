@@ -52,7 +52,8 @@
     },
     "complexity-killer": {
       "name": "complexity-killer",
-      "description": "Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack)"
+      "description": "Rank safe simplifications across CI, hooks, rules, and docs: cost, harm, safe cut, and rollback. Read-only. (gstack)",
+      "zh": "对 CI、hook、规则和文档中的安全简化项排序，只读"
     },
     "context-restore": {
       "name": "context-restore",
@@ -196,7 +197,8 @@
     },
     "merge-queue": {
       "name": "merge-queue",
-      "description": "Rank pull requests by what can land and who can unblock the rest. (gstack)"
+      "description": "Rank pull requests by what can land and who can unblock the rest. (gstack)",
+      "zh": "按可合入程度和解锁关系给 PR 排序"
     },
     "modernize": {
       "name": "modernize",
@@ -270,7 +272,8 @@
     },
     "runaway-stopper": {
       "name": "runaway-stopper",
-      "description": "Observe Capy thread/subagent spend and stalls; stop or rotate stuck jobs safely. Use for: find runaway threads, stop runaway jobs. (gstack)"
+      "description": "Observe Capy thread/subagent spend and stalls; stop or rotate stuck jobs safely. Use for: find runaway threads, stop runaway jobs. (gstack)",
+      "zh": "监控 Capy 线程和子 agent 的消耗与卡顿，安全停止失控任务"
     },
     "scrape": {
       "name": "scrape",

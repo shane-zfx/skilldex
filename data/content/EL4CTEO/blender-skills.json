@@ -2,115 +2,143 @@
   "skills": {
     "skills/blender-addon-development": {
       "name": "blender-addon-development",
-      "description": "Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. Use for registration errors, manifest validation, package builds, bundled wheels and reload tests."
+      "description": "Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. Use for registration errors, manifest validation, package builds, bundled wheels and reload tests.",
+      "zh": "编写或调试 Blender 插件或扩展"
     },
     "skills/blender-animation": {
       "name": "blender-animation",
-      "description": "Animate Blender objects and rigs with keyframes, F-curves, action slots and NLA clips. Retarget Mixamo or BVH mocap, bake a control rig to a game skeleton, extract root motion or check a walk cycle for pops and hitches."
+      "description": "Animate Blender objects and rigs with keyframes, F-curves, action slots and NLA clips. Retarget Mixamo or BVH mocap, bake a control rig to a game skeleton, extract root motion or check a walk cycle for pops and hitches.",
+      "zh": "用关键帧、F 曲线和 NLA 制作 Blender 动画并重定向动捕"
     },
     "skills/blender-asset-qa": {
       "name": "blender-asset-qa",
-      "description": "Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and missing textures. Use to review geometry or produce multi-angle visual checks before delivery."
+      "description": "Inspect a Blender mesh for z-fighting, floating parts, flipped normals, holes, UV defects, skin weights and missing textures. Use to review geometry or produce multi-angle visual checks before delivery.",
+      "zh": "检查 Blender 网格的穿插、法线、UV、权重和缺失贴图等问题"
     },
     "skills/blender-camera-framing": {
       "name": "blender-camera-framing",
-      "description": "Fit a new Blender camera or check shot framing across animation frames. Use for cropped subjects, safe areas, product coverage, copy space, portrait or orthographic layouts, lens shift and near/far clipping."
+      "description": "Fit a new Blender camera or check shot framing across animation frames. Use for cropped subjects, safe areas, product coverage, copy space, portrait or orthographic layouts, lens shift and near/far clipping.",
+      "zh": "新建 Blender 相机或检查动画各帧的构图"
     },
     "skills/blender-character-rigging": {
       "name": "blender-character-rigging",
-      "description": "Build and fit Blender armatures, Rigify metarigs and game skeletons. Use for IK/FK, skinning, weight painting, deform bones and stress poses when a mesh collapses at the joints."
+      "description": "Build and fit Blender armatures, Rigify metarigs and game skeletons. Use for IK/FK, skinning, weight painting, deform bones and stress poses when a mesh collapses at the joints.",
+      "zh": "构建并适配 Blender 骨架、Rigify 和游戏骨骼，处理蒙皮"
     },
     "skills/blender-clothing": {
       "name": "blender-clothing",
-      "description": "Make Blender clothing follow a character through poses and body morphs. Use for a shirt, pants or layered outfit, transfer skin weights, hide covered faces and check body clipping or poke-through."
+      "description": "Make Blender clothing follow a character through poses and body morphs. Use for a shirt, pants or layered outfit, transfer skin weights, hide covered faces and check body clipping or poke-through.",
+      "zh": "让 Blender 服装随角色姿势和体型变化贴合"
     },
     "skills/blender-compositing": {
       "name": "blender-compositing",
-      "description": "Finish a Blender render in the compositor. Inspect scene effects, composite a still background plate with alpha, adjust scene-linear exposure and saturation, add bloom, and debug differences between Viewer and final renders."
+      "description": "Finish a Blender render in the compositor. Inspect scene effects, composite a still background plate with alpha, adjust scene-linear exposure and saturation, add bloom, and debug differences between Viewer and final renders.",
+      "zh": "在 Blender 合成器中完成渲染后期"
     },
     "skills/blender-core": {
       "name": "blender-core",
-      "description": "Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. Inspect a .blend, find tools, resolve API errors or plan a complete project from blockout or generated mesh to a game-ready character, baked prop with LODs, or finished shot."
+      "description": "Run bpy in Blender 5.2 LTS or 5.3 via MCP or headless CLI. Inspect a .blend, find tools, resolve API errors or plan a complete project from blockout or generated mesh to a game-ready character, baked prop with LODs, or finished shot.",
+      "zh": "通过 MCP 或无头 CLI 在 Blender 中运行 bpy 并规划项目"
     },
     "skills/blender-environment-kits": {
       "name": "blender-environment-kits",
-      "description": "Build Blender terrain from noise or a heightmap, scatter trees and rocks by slope and height, export biome masks, or check modular wall and floor kit pieces against a snap grid."
+      "description": "Build Blender terrain from noise or a heightmap, scatter trees and rocks by slope and height, export biome masks, or check modular wall and floor kit pieces against a snap grid.",
+      "zh": "用噪声或高度图构建 Blender 地形并按坡度高度散布植被"
     },
     "skills/blender-export-pipelines": {
       "name": "blender-export-pipelines",
-      "description": "Export assets to Unity, Unreal, Roblox, Godot or the web in FBX, glTF/GLB and USD. Choose axes, clips and scale. Re-import the delivery to compare dimensions, UVs, materials, skin, morph targets and animated vertex positions. Diagnose broken deformation or round-trip losses."
+      "description": "Export assets to Unity, Unreal, Roblox, Godot or the web in FBX, glTF/GLB and USD. Choose axes, clips and scale. Re-import the delivery to compare dimensions, UVs, materials, skin, morph targets and animated vertex positions. Diagnose broken deformation or round-trip losses.",
+      "zh": "把资产导出为 FBX、glTF/GLB 或 USD 给各引擎并复核"
     },
     "skills/blender-facial-shapekeys": {
       "name": "blender-facial-shapekeys",
-      "description": "Set up Blender shape keys and facial rigs. Use for ARKit blendshapes, lip-sync visemes, mirrored expressions, corrective morphs and drivers. Check whether keys actually deform the mesh."
+      "description": "Set up Blender shape keys and facial rigs. Use for ARKit blendshapes, lip-sync visemes, mirrored expressions, corrective morphs and drivers. Check whether keys actually deform the mesh.",
+      "zh": "设置 Blender 形态键和面部绑定，如 ARKit 和口型"
     },
     "skills/blender-game-optimization": {
       "name": "blender-game-optimization",
-      "description": "Reduce triangle count, draw calls and texture memory for Blender game assets. Measure mobile, web, VR or desktop budgets, clean meshes, make LODs, or plan collision proxies and instancing."
+      "description": "Reduce triangle count, draw calls and texture memory for Blender game assets. Measure mobile, web, VR or desktop budgets, clean meshes, make LODs, or plan collision proxies and instancing.",
+      "zh": "降低 Blender 游戏资产的面数、绘制调用和贴图内存"
     },
     "skills/blender-gaussian-splats": {
       "name": "blender-gaussian-splats",
-      "description": "Inspect and import 3D Gaussian splat scans from PLY or SPZ in Blender. Check point budgets, opacity, rotation and spherical harmonics, then preview a local crop or create a filtered copy. Native editing needs Blender 5.3."
+      "description": "Inspect and import 3D Gaussian splat scans from PLY or SPZ in Blender. Check point budgets, opacity, rotation and spherical harmonics, then preview a local crop or create a filtered copy. Native editing needs Blender 5.3.",
+      "zh": "在 Blender 中检查和导入 3D 高斯泼溅扫描"
     },
     "skills/blender-geometry-nodes": {
       "name": "blender-geometry-nodes",
-      "description": "Build or debug Blender Geometry Nodes tools, procedural modifiers, fields and attributes. Use to inspect sockets, wire a node tree from JSON, instance geometry, or work with repeat and simulation zones."
+      "description": "Build or debug Blender Geometry Nodes tools, procedural modifiers, fields and attributes. Use to inspect sockets, wire a node tree from JSON, instance geometry, or work with repeat and simulation zones.",
+      "zh": "构建或调试 Blender 几何节点工具和程序化修改器"
     },
     "skills/blender-hair-grooming": {
       "name": "blender-hair-grooming",
-      "description": "Groom hair, fur or a beard on a Blender surface. Use for scalp masks, guide curves, interpolated children, curl, clumping, strand materials or game hair cards and their texture atlas."
+      "description": "Groom hair, fur or a beard on a Blender surface. Use for scalp masks, guide curves, interpolated children, curl, clumping, strand materials or game hair cards and their texture atlas.",
+      "zh": "在 Blender 中梳理毛发、皮毛或胡须"
     },
     "skills/blender-hardsurface-modeling": {
       "name": "blender-hardsurface-modeling",
-      "description": "Model hard-surface props, furniture, vehicles and mechanical parts in Blender. Choose a bevel, boolean, subdivision and weighted normals stack, tune the silhouette and resolve pinching or shading seams."
+      "description": "Model hard-surface props, furniture, vehicles and mechanical parts in Blender. Choose a bevel, boolean, subdivision and weighted normals stack, tune the silhouette and resolve pinching or shading seams.",
+      "zh": "在 Blender 中建模硬表面道具、家具、载具和机械零件"
     },
     "skills/blender-lighting-lookdev": {
       "name": "blender-lighting-lookdev",
-      "description": "Set up Blender studio lighting, HDRI environments, three-point rigs, product backdrops and looping turntables. Use to judge materials under controlled light or present a finished asset."
+      "description": "Set up Blender studio lighting, HDRI environments, three-point rigs, product backdrops and looping turntables. Use to judge materials under controlled light or present a finished asset.",
+      "zh": "设置 Blender 影棚灯光、HDRI 环境和转台展示"
     },
     "skills/blender-pbr-materials": {
       "name": "blender-pbr-materials",
-      "description": "Build and texture Blender PBR materials. Wire Principled BSDF texture maps, ORM, normal, roughness, transparency and displacement with correct color spaces. Add edge wear, grime, rust or dust. Place a decal or sticker, paint with vertex colors or build trim sheets and tileable surfaces."
+      "description": "Build and texture Blender PBR materials. Wire Principled BSDF texture maps, ORM, normal, roughness, transparency and displacement with correct color spaces. Add edge wear, grime, rust or dust. Place a decal or sticker, paint with vertex colors or build trim sheets and tileable surfaces.",
+      "zh": "构建 Blender PBR 材质并正确连接各类贴图"
     },
     "skills/blender-pipeline-automation": {
       "name": "blender-pipeline-automation",
-      "description": "Batch convert a folder of FBX, GLB, OBJ, USD or .blend files in headless Blender. Inventory a library, run a skill over multiple files, shard a job or diagnose CLI and CI automation."
+      "description": "Batch convert a folder of FBX, GLB, OBJ, USD or .blend files in headless Blender. Inventory a library, run a skill over multiple files, shard a job or diagnose CLI and CI automation.",
+      "zh": "在无头 Blender 中批量转换模型文件和处理自动化任务"
     },
     "skills/blender-rendering": {
       "name": "blender-rendering",
-      "description": "Render stills, animation frames or previews in Blender Cycles, EEVEE or Workbench. Use for GPU selection, denoising, samples, color management, multi-camera jobs, EXR passes and MP4 output."
+      "description": "Render stills, animation frames or previews in Blender Cycles, EEVEE or Workbench. Use for GPU selection, denoising, samples, color management, multi-camera jobs, EXR passes and MP4 output.",
+      "zh": "用 Cycles 或 EEVEE 等渲染 Blender 静帧和动画"
     },
     "skills/blender-retopology-uv": {
       "name": "blender-retopology-uv",
-      "description": "Retopologize a Blender sculpt or scan, unwrap UVs, pack islands, set texel density in px/m or prepare a lightmap. Choose manual edge flow, Quadriflow, Decimate or planar reduction."
+      "description": "Retopologize a Blender sculpt or scan, unwrap UVs, pack islands, set texel density in px/m or prepare a lightmap. Choose manual edge flow, Quadriflow, Decimate or planar reduction.",
+      "zh": "对 Blender 雕刻或扫描模型重拓扑、展 UV 和打包"
     },
     "skills/blender-scene-setup": {
       "name": "blender-scene-setup",
-      "description": "Organize a Blender scene by units, naming conventions, origins and collections. Audit transforms and missing files, append or link libraries, manage overrides and build asset library catalogs."
+      "description": "Organize a Blender scene by units, naming conventions, origins and collections. Audit transforms and missing files, append or link libraries, manage overrides and build asset library catalogs.",
+      "zh": "按单位、命名、原点和集合整理 Blender 场景"
     },
     "skills/blender-sculpting": {
       "name": "blender-sculpting",
-      "description": "Sculpt organic forms and creatures in Blender. Use for multires detail, voxel remesh, dyntopo, masks, face sets and procedural sculpt operations before retopology or high-to-low baking."
+      "description": "Sculpt organic forms and creatures in Blender. Use for multires detail, voxel remesh, dyntopo, masks, face sets and procedural sculpt operations before retopology or high-to-low baking.",
+      "zh": "在 Blender 中雕刻有机形体和生物"
     },
     "skills/blender-simulation": {
       "name": "blender-simulation",
-      "description": "Simulate Blender cloth draping, rigid body collisions, soft fabric, hair dynamics, fluids or smoke. Use for pinning, colliders, cache baking, Geometry Nodes physics and converting motion to keys."
+      "description": "Simulate Blender cloth draping, rigid body collisions, soft fabric, hair dynamics, fluids or smoke. Use for pinning, colliders, cache baking, Geometry Nodes physics and converting motion to keys.",
+      "zh": "在 Blender 中模拟布料、刚体、流体、烟雾等"
     },
     "skills/blender-stylized-npr": {
       "name": "blender-stylized-npr",
-      "description": "Create anime, cartoon or cel shading in Blender. Use for toon bands, rim lighting, ink outlines, inverted hulls, Line Art, Grease Pencil and stylized rendering for games."
+      "description": "Create anime, cartoon or cel shading in Blender. Use for toon bands, rim lighting, ink outlines, inverted hulls, Line Art, Grease Pencil and stylized rendering for games.",
+      "zh": "在 Blender 中制作动漫、卡通或赛璐璐风格渲染"
     },
     "skills/blender-texture-baking": {
       "name": "blender-texture-baking",
-      "description": "Bake a normal map, AO, curvature, thickness, ID or PBR texture set in Blender Cycles. Transfer high-poly sculpt detail to a low-poly mesh or flatten a procedural material for export."
+      "description": "Bake a normal map, AO, curvature, thickness, ID or PBR texture set in Blender Cycles. Transfer high-poly sculpt detail to a low-poly mesh or flatten a procedural material for export.",
+      "zh": "在 Blender Cycles 中烘焙法线、AO 等贴图"
     },
     "skills/blender-video-editing": {
       "name": "blender-video-editing",
-      "description": "Edit rendered shots, footage, music, titles and crossfades into an MP4 or image sequence in Blender's VSE. Track features and solve a camera in a live Clip Editor for a VFX match move."
+      "description": "Edit rendered shots, footage, music, titles and crossfades into an MP4 or image sequence in Blender's VSE. Track features and solve a camera in a live Clip Editor for a VFX match move.",
+      "zh": "在 Blender VSE 中剪辑视频，并在剪辑编辑器中做相机跟踪"
     },
     "skills/blender-weather-fx": {
       "name": "blender-weather-fx",
-      "description": "Light a Blender sky for dawn, golden hour, sunset or a moonlit night with stars. Set exposure and volumetric fog. Create looping rain, snow, ash or embers, wet surfaces, puddles, ripples, snow cover and storm lightning."
+      "description": "Light a Blender sky for dawn, golden hour, sunset or a moonlit night with stars. Set exposure and volumetric fog. Create looping rain, snow, ash or embers, wet surfaces, puddles, ripples, snow cover and storm lightning.",
+      "zh": "为 Blender 天空布光并制作雨、雪、雾等天气效果"
     }
   }
 }
