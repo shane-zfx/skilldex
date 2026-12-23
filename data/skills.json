@@ -21,7 +21,7 @@
     "skillCount": 8,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 507888,
+    "stars": 507934,
     "topics": [
       "agent-skills",
       "ai",
@@ -49,7 +49,7 @@
     "pushedAt": "2026-12-23T00:28:04Z",
     "avatar": "https://avatars.githubusercontent.com/u/76467478?v=4",
     "repoId": 1209966933,
-    "gain": 6794
+    "gain": 6840
   },
   {
     "id": "obra/superpowers",
@@ -73,7 +73,7 @@
     "skillCount": 15,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 342370,
+    "stars": 342394,
     "topics": [
       "ai",
       "brainstorming",
@@ -89,7 +89,7 @@
     "pushedAt": "2026-12-18T17:52:18Z",
     "avatar": "https://avatars.githubusercontent.com/u/45416?v=4",
     "repoId": 1073224795,
-    "gain": 3522
+    "gain": 3546
   },
   {
     "id": "DietrichGebert/ponytail",
@@ -113,7 +113,7 @@
     "skillCount": 14,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 218335,
+    "stars": 218358,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -131,7 +131,7 @@
     "pushedAt": "2026-12-14T17:44:57Z",
     "avatar": "https://avatars.githubusercontent.com/u/137048761?v=4",
     "repoId": 1266797999,
-    "gain": 4069
+    "gain": 4092
   },
   {
     "id": "anthropics/skills",
@@ -155,7 +155,7 @@
     "skillCount": 20,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 210931,
+    "stars": 210951,
     "topics": [
       "agent-skills"
     ],
@@ -164,7 +164,7 @@
     "pushedAt": "2026-12-22T19:50:01Z",
     "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
     "repoId": 1061953414,
-    "gain": 2368
+    "gain": 2388
   },
   {
     "id": "nextlevelbuilder/ui-ux-pro-max-skill",
@@ -188,7 +188,7 @@
     "skillCount": 13,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 167316,
+    "stars": 167382,
     "topics": [
       "ai-skills",
       "antigravity",
@@ -215,7 +215,7 @@
     "pushedAt": "2026-12-22T22:04:45Z",
     "avatar": "https://avatars.githubusercontent.com/u/246974152?v=4",
     "repoId": 1106996539,
-    "gain": 3002
+    "gain": 3068
   },
   {
     "id": "Shubhamsaboo/awesome-llm-apps",
@@ -230,7 +230,7 @@
     "skillCount": 16,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 148928,
+    "stars": 148938,
     "topics": [
       "agents",
       "llms",
@@ -242,7 +242,7 @@
     "pushedAt": "2026-12-22T21:49:26Z",
     "avatar": "https://avatars.githubusercontent.com/u/31396011?v=4",
     "repoId": 793375104,
-    "gain": 697
+    "gain": 707
   },
   {
     "id": "garrytan/gstack",
@@ -266,7 +266,7 @@
     "skillCount": 77,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 145437,
+    "stars": 145442,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -279,7 +279,7 @@
     "pushedAt": "2026-12-23T00:29:40Z",
     "avatar": "https://avatars.githubusercontent.com/u/19957?v=4",
     "repoId": 1179264259,
-    "gain": 1159
+    "gain": 1164
   },
   {
     "id": "Leonxlnx/taste-skill",
@@ -303,7 +303,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 132454,
+    "stars": 132477,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -322,7 +322,7 @@
     "pushedAt": "2026-12-23T00:11:18Z",
     "avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
     "repoId": 1162099055,
-    "gain": 2660
+    "gain": 2683
   },
   {
     "id": "pbakaus/impeccable",
@@ -346,7 +346,7 @@
     "skillCount": 26,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 129746,
+    "stars": 129765,
     "topics": [
       "agent-skills",
       "ai",
@@ -359,7 +359,7 @@
     "pushedAt": "2026-12-22T20:15:44Z",
     "avatar": "https://avatars.githubusercontent.com/u/43004?v=4",
     "repoId": 1097346685,
-    "gain": 2649
+    "gain": 2668
   },
   {
     "id": "addyosmani/agent-skills",
@@ -383,7 +383,7 @@
     "skillCount": 26,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 126289,
+    "stars": 126303,
     "topics": [
       "agent-skills",
       "antigravity",
@@ -397,7 +397,7 @@
     "pushedAt": "2026-12-22T22:03:09Z",
     "avatar": "https://avatars.githubusercontent.com/u/110953?v=4",
     "repoId": 1158722119,
-    "gain": 1139
+    "gain": 1153
   },
   {
     "id": "thedotmack/claude-mem",
@@ -421,7 +421,7 @@
     "skillCount": 57,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 123867,
+    "stars": 123872,
     "topics": [
       "ai",
       "ai-agents",
@@ -449,7 +449,7 @@
     "pushedAt": "2026-12-23T00:29:25Z",
     "avatar": "https://avatars.githubusercontent.com/u/683968?v=4",
     "repoId": 1048065319,
-    "gain": 800
+    "gain": 805
   },
   {
     "id": "paperclipai/paperclip",
@@ -469,7 +469,7 @@
     "skillCount": 90,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 123757,
+    "stars": 123764,
     "topics": [
       "acpx",
       "agent-orchestration",
@@ -497,7 +497,7 @@
     "pushedAt": "2026-12-23T00:29:14Z",
     "avatar": "https://avatars.githubusercontent.com/u/264498616?v=4",
     "repoId": 1170821064,
-    "gain": 1481
+    "gain": 1488
   },
   {
     "id": "tt-a1i/archify",
@@ -517,7 +517,7 @@
     "skillCount": 6,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 113401,
+    "stars": 113424,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -545,7 +545,7 @@
     "pushedAt": "2026-12-22T15:42:51Z",
     "avatar": "https://avatars.githubusercontent.com/u/53142663?v=4",
     "repoId": 1211139949,
-    "gain": 2197
+    "gain": 2220
   },
   {
     "id": "nexu-io/open-design",
@@ -569,7 +569,7 @@
     "skillCount": 562,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 113133,
+    "stars": 113137,
     "topics": [
       "agent-skills",
       "ai-design",
@@ -597,7 +597,7 @@
     "pushedAt": "2026-12-22T18:04:42Z",
     "avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
     "repoId": 1223170290,
-    "gain": 727
+    "gain": 731
   },
   {
     "id": "heygen-com/hyperframes",
@@ -621,7 +621,7 @@
     "skillCount": 30,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 112183,
+    "stars": 112226,
     "topics": [
       "agent-skills",
       "ai",
@@ -649,7 +649,7 @@
     "pushedAt": "2026-12-23T00:29:17Z",
     "avatar": "https://avatars.githubusercontent.com/u/65394575?v=4",
     "repoId": 1177402105,
-    "gain": 4565
+    "gain": 4608
   },
   {
     "id": "KnowifyLab/Understand-Anything",
@@ -673,7 +673,7 @@
     "skillCount": 10,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 97397,
+    "stars": 97403,
     "topics": [
       "antigravity-skills",
       "business-knowledge",
@@ -698,7 +698,7 @@
     "pushedAt": "2026-12-22T11:02:16Z",
     "avatar": "https://avatars.githubusercontent.com/u/369397582?v=4",
     "repoId": 1182081931,
-    "gain": 1027
+    "gain": 1033
   },
   {
     "id": "OpenMontageInc/OpenMontage",
@@ -718,7 +718,7 @@
     "skillCount": 141,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 90452,
+    "stars": 90459,
     "topics": [
       "agent",
       "agentic-ai",
@@ -745,7 +745,7 @@
     "pushedAt": "2026-12-18T17:19:47Z",
     "avatar": "https://avatars.githubusercontent.com/u/332268629?v=4",
     "repoId": 1195360525,
-    "gain": 1606
+    "gain": 1613
   },
   {
     "id": "career-ops-hq/career-ops",
@@ -769,7 +769,7 @@
     "skillCount": 15,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 90114,
+    "stars": 90119,
     "topics": [
       "agent-skills",
       "ai-agent",
@@ -797,7 +797,7 @@
     "pushedAt": "2026-12-23T00:29:21Z",
     "avatar": "https://avatars.githubusercontent.com/u/323287742?v=4",
     "repoId": 1201476594,
-    "gain": 1261
+    "gain": 1266
   },
   {
     "id": "cloudflare/security-audit-skill",
@@ -817,14 +817,14 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 89663,
+    "stars": 89677,
     "topics": [],
     "language": "JavaScript",
     "license": "MIT",
     "pushedAt": "2026-12-17T12:50:39Z",
     "avatar": "https://avatars.githubusercontent.com/u/314135?v=4",
     "repoId": 1273427276,
-    "gain": 1536
+    "gain": 1550
   },
   {
     "id": "mvanhorn/last30days-skill",
@@ -848,7 +848,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 86815,
+    "stars": 86827,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -876,7 +876,7 @@
     "pushedAt": "2026-12-22T06:28:06Z",
     "avatar": "https://avatars.githubusercontent.com/u/455140?v=4",
     "repoId": 1140843380,
-    "gain": 1910
+    "gain": 1922
   },
   {
     "id": "cathrynlavery/diagram-design",
@@ -900,7 +900,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 83614,
+    "stars": 83622,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -916,7 +916,7 @@
     "pushedAt": "2026-12-22T19:59:33Z",
     "avatar": "https://avatars.githubusercontent.com/u/50469282?v=4",
     "repoId": 1212769188,
-    "gain": 1210
+    "gain": 1218
   },
   {
     "id": "blader/humanizer",
@@ -940,7 +940,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 83587,
+    "stars": 83603,
     "topics": [
       "agent-skills",
       "ai-humanizer",
@@ -961,7 +961,7 @@
     "pushedAt": "2026-12-19T23:47:48Z",
     "avatar": "https://avatars.githubusercontent.com/u/1672?v=4",
     "repoId": 1136666433,
-    "gain": 2326
+    "gain": 2342
   },
   {
     "id": "ComposioHQ/awesome-claude-skills",
@@ -1021,7 +1021,7 @@
     "skillCount": 9,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 75181,
+    "stars": 75187,
     "topics": [
       "agentic-ai",
       "agentic-coding",
@@ -1049,7 +1049,7 @@
     "pushedAt": "2026-12-22T06:32:15Z",
     "avatar": "https://avatars.githubusercontent.com/u/11731897?v=4",
     "repoId": 1087192965,
-    "gain": 4567
+    "gain": 4573
   },
   {
     "id": "code-yeongyu/oh-my-openagent",
@@ -1069,7 +1069,7 @@
     "skillCount": 61,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 71625,
+    "stars": 71627,
     "topics": [
       "ai",
       "ai-agents",
@@ -1092,7 +1092,7 @@
     "pushedAt": "2026-12-23T00:26:54Z",
     "avatar": "https://avatars.githubusercontent.com/u/11153873?v=4",
     "repoId": 1108837393,
-    "gain": 93
+    "gain": 95
   },
   {
     "id": "coreyhaines31/marketingskills",
@@ -1116,7 +1116,7 @@
     "skillCount": 53,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 67856,
+    "stars": 67860,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -1144,7 +1144,7 @@
     "pushedAt": "2026-12-22T00:21:22Z",
     "avatar": "https://avatars.githubusercontent.com/u/34802794?v=4",
     "repoId": 1135212071,
-    "gain": 1225
+    "gain": 1229
   },
   {
     "id": "ayghri/i-have-adhd",
@@ -1168,7 +1168,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 67467,
+    "stars": 67471,
     "topics": [
       "adhd",
       "claude-",
@@ -1182,7 +1182,7 @@
     "pushedAt": "2026-12-10T06:09:59Z",
     "avatar": "https://avatars.githubusercontent.com/u/32200675?v=4",
     "repoId": 1238120057,
-    "gain": 771
+    "gain": 775
   },
   {
     "id": "emilkowalski/skills",
@@ -1206,7 +1206,7 @@
     "skillCount": 23,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 67449,
+    "stars": 67459,
     "topics": [
       "agent-skills",
       "animation",
@@ -1220,7 +1220,7 @@
     "pushedAt": "2026-12-17T15:15:45Z",
     "avatar": "https://avatars.githubusercontent.com/u/36730035?v=4",
     "repoId": 1183325896,
-    "gain": 1605
+    "gain": 1615
   },
   {
     "id": "K-Dense-AI/scientific-agent-skills",
@@ -1240,7 +1240,7 @@
     "skillCount": 177,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 61390,
+    "stars": 61398,
     "topics": [
       "agent-skills",
       "ai-scientist",
@@ -1265,7 +1265,7 @@
     "pushedAt": "2026-12-21T09:16:34Z",
     "avatar": "https://avatars.githubusercontent.com/u/238572432?v=4",
     "repoId": 1079456184,
-    "gain": 691
+    "gain": 699
   },
   {
     "id": "hesreallyhim/awesome-claude-code",
@@ -1280,7 +1280,7 @@
     "skillCount": 0,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 60558,
+    "stars": 60559,
     "topics": [
       "agent-skills",
       "agentic-code",
@@ -1307,7 +1307,7 @@
     "pushedAt": "2026-12-23T00:15:07Z",
     "avatar": "https://avatars.githubusercontent.com/u/172150522?v=4",
     "repoId": 969302809,
-    "gain": 433
+    "gain": 434
   },
   {
     "id": "alibaba/open-code-review",
@@ -1331,7 +1331,7 @@
     "skillCount": 6,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 59984,
+    "stars": 60017,
     "topics": [
       "agent",
       "agent-skills",
@@ -1345,7 +1345,7 @@
     "pushedAt": "2026-12-22T12:09:08Z",
     "avatar": "https://avatars.githubusercontent.com/u/1961952?v=4",
     "repoId": 1241960226,
-    "gain": 487
+    "gain": 520
   },
   {
     "id": "obsidianmd/obsidian-skills",
@@ -1369,7 +1369,7 @@
     "skillCount": 7,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 59654,
+    "stars": 59657,
     "topics": [
       "agents",
       "agentskills",
@@ -1397,7 +1397,7 @@
     "pushedAt": "2026-12-14T17:54:00Z",
     "avatar": "https://avatars.githubusercontent.com/u/65011256?v=4",
     "repoId": 1126947080,
-    "gain": 663
+    "gain": 666
   },
   {
     "id": "Yuan1z0825/nature-skills",
@@ -1417,7 +1417,7 @@
     "skillCount": 25,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 57941,
+    "stars": 57943,
     "topics": [
       "codex-skills",
       "nature",
@@ -1428,7 +1428,7 @@
     "pushedAt": "2026-12-22T02:27:32Z",
     "avatar": "https://avatars.githubusercontent.com/u/140061814?v=4",
     "repoId": 1219596233,
-    "gain": 578
+    "gain": 580
   },
   {
     "id": "CherryHQ/cherry-studio",
@@ -1448,7 +1448,7 @@
     "skillCount": 49,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 54719,
+    "stars": 54720,
     "topics": [
       "agent-skills",
       "agent-workspace",
@@ -1469,7 +1469,7 @@
     "pushedAt": "2026-12-23T00:21:28Z",
     "avatar": "https://avatars.githubusercontent.com/u/187777663?v=4",
     "repoId": 805155266,
-    "gain": 256
+    "gain": 257
   },
   {
     "id": "VoltAgent/awesome-openclaw-skills",
@@ -1528,7 +1528,7 @@
     "skillCount": 12364,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 54197,
+    "stars": 54217,
     "topics": [
       "agent-skills",
       "agentic-skills",
@@ -1556,7 +1556,7 @@
     "pushedAt": "2026-12-22T23:18:28Z",
     "avatar": "https://avatars.githubusercontent.com/u/184072420?v=4",
     "repoId": 1134426800,
-    "gain": 2617
+    "gain": 2637
   },
   {
     "id": "reactive-resume/reactive-resume",
@@ -1576,7 +1576,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 46813,
+    "stars": 46815,
     "topics": [
       "agent-skills",
       "ai",
@@ -1594,7 +1594,7 @@
     "pushedAt": "2026-12-19T03:15:50Z",
     "avatar": "https://avatars.githubusercontent.com/u/245328954?v=4",
     "repoId": 249995750,
-    "gain": 163
+    "gain": 165
   },
   {
     "id": "vercel-labs/skills",
@@ -1614,14 +1614,14 @@
     "skillCount": 5,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 44710,
+    "stars": 44718,
     "topics": [],
     "language": "TypeScript",
     "license": "MIT",
     "pushedAt": "2026-12-22T08:06:07Z",
     "avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
     "repoId": 1134543109,
-    "gain": 842
+    "gain": 850
   },
   {
     "id": "wshobson/agents",
@@ -1688,7 +1688,7 @@
     "skillCount": 494,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 42361,
+    "stars": 42365,
     "topics": [
       "agent-skills",
       "agents",
@@ -1704,7 +1704,7 @@
     "pushedAt": "2026-12-22T20:44:17Z",
     "avatar": "https://avatars.githubusercontent.com/u/9919?v=4",
     "repoId": 1000362065,
-    "gain": 191
+    "gain": 195
   },
   {
     "id": "alchaincyf/nuwa-skill",
@@ -1724,7 +1724,7 @@
     "skillCount": 16,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 41012,
+    "stars": 41013,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -1752,7 +1752,7 @@
     "pushedAt": "2026-12-22T09:36:01Z",
     "avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
     "repoId": 1201730379,
-    "gain": 450
+    "gain": 451
   },
   {
     "id": "virgiliojr94/book-to-skill",
@@ -1772,7 +1772,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 40729,
+    "stars": 40735,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -1793,7 +1793,7 @@
     "pushedAt": "2026-12-20T21:22:31Z",
     "avatar": "https://avatars.githubusercontent.com/u/23645449?v=4",
     "repoId": 1226123343,
-    "gain": 295
+    "gain": 301
   },
   {
     "id": "elementalsouls/Claude-BugHunter",
@@ -1817,7 +1817,7 @@
     "skillCount": 88,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 40399,
+    "stars": 40412,
     "topics": [
       "ai-security",
       "anthropic",
@@ -1841,7 +1841,7 @@
     "pushedAt": "2026-12-22T04:29:36Z",
     "avatar": "https://avatars.githubusercontent.com/u/49252733?v=4",
     "repoId": 1229774092,
-    "gain": 1579
+    "gain": 1592
   },
   {
     "id": "VoltAgent/claude-code-skills",
@@ -1856,7 +1856,7 @@
     "skillCount": 0,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 38493,
+    "stars": 38494,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -1876,7 +1876,7 @@
     "pushedAt": "2026-12-21T15:06:08Z",
     "avatar": "https://avatars.githubusercontent.com/u/201282378?v=4",
     "repoId": 1084853233,
-    "gain": 354
+    "gain": 355
   },
   {
     "id": "vercel-labs/agent-skills",
@@ -1896,14 +1896,14 @@
     "skillCount": 9,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 36237,
+    "stars": 36239,
     "topics": [],
     "language": "JavaScript",
     "license": "",
     "pushedAt": "2026-12-11T12:34:38Z",
     "avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
     "repoId": 1112540808,
-    "gain": 251
+    "gain": 253
   },
   {
     "id": "davila7/claude-code-templates",
@@ -1965,7 +1965,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 34965,
+    "stars": 34969,
     "topics": [
       "ai-slides",
       "anthropic",
@@ -1983,7 +1983,7 @@
     "pushedAt": "2026-06-23T20:08:19Z",
     "avatar": "https://avatars.githubusercontent.com/u/153693696?v=4",
     "repoId": 1143767804,
-    "gain": 382
+    "gain": 386
   },
   {
     "id": "topoteretes/cognee",
@@ -2003,7 +2003,7 @@
     "skillCount": 27,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 34134,
+    "stars": 34136,
     "topics": [
       "agent-memory",
       "agent-skills",
@@ -2030,7 +2030,7 @@
     "pushedAt": "2026-12-22T23:43:25Z",
     "avatar": "https://avatars.githubusercontent.com/u/125468716?v=4",
     "repoId": 679343504,
-    "gain": 99
+    "gain": 101
   },
   {
     "id": "heydamir/unslop",
@@ -2054,14 +2054,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 32999,
+    "stars": 33012,
     "topics": [],
     "language": "JavaScript",
     "license": "CC-BY-4.0",
     "pushedAt": "2026-12-18T15:01:16Z",
     "avatar": "https://avatars.githubusercontent.com/u/97800728?v=4",
     "repoId": 1438623288,
-    "gain": 2367
+    "gain": 2380
   },
   {
     "id": "googleworkspace/cli",
@@ -2081,7 +2081,7 @@
     "skillCount": 95,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 32880,
+    "stars": 32882,
     "topics": [
       "agent-skills",
       "ai-agent",
@@ -2105,7 +2105,7 @@
     "pushedAt": "2026-12-15T16:08:39Z",
     "avatar": "https://avatars.githubusercontent.com/u/3708359?v=4",
     "repoId": 1171026502,
-    "gain": 87
+    "gain": 89
   },
   {
     "id": "alchaincyf/huashu-design",
@@ -2129,7 +2129,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 32702,
+    "stars": 32704,
     "topics": [
       "agent-skills",
       "ai-design",
@@ -2157,7 +2157,7 @@
     "pushedAt": "2026-12-22T09:35:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
     "repoId": 1215145625,
-    "gain": 321
+    "gain": 323
   },
   {
     "id": "wheresryan22/anatomy",
@@ -2181,7 +2181,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 32668,
+    "stars": 32682,
     "topics": [
       "agent-skill",
       "open-source",
@@ -2193,7 +2193,7 @@
     "pushedAt": "2026-10-18T20:20:24Z",
     "avatar": "https://avatars.githubusercontent.com/u/96392276?v=4",
     "repoId": 1410124849,
-    "gain": 1060
+    "gain": 1074
   },
   {
     "id": "lemomo-ai/lemo-opuscar",
@@ -2217,7 +2217,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 32114,
+    "stars": 32136,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -2245,7 +2245,7 @@
     "pushedAt": "2026-11-26T09:48:06Z",
     "avatar": "https://avatars.githubusercontent.com/u/97503247?v=4",
     "repoId": 1389011744,
-    "gain": 1957
+    "gain": 1979
   },
   {
     "id": "op7418/guizang-ppt-skill",
@@ -2269,7 +2269,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 31637,
+    "stars": 31641,
     "topics": [
       "ai-agent",
       "claude-code",
@@ -2288,7 +2288,7 @@
     "pushedAt": "2026-10-30T12:45:28Z",
     "avatar": "https://avatars.githubusercontent.com/u/13505770?v=4",
     "repoId": 1219042200,
-    "gain": 255
+    "gain": 259
   },
   {
     "id": "alirezarezvani/claude-skills",
@@ -2312,7 +2312,7 @@
     "skillCount": 502,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 31551,
+    "stars": 31552,
     "topics": [
       "agent-plugins",
       "agent-skills",
@@ -2340,7 +2340,7 @@
     "pushedAt": "2026-12-05T05:05:04Z",
     "avatar": "https://avatars.githubusercontent.com/u/5697919?v=4",
     "repoId": 1079084637,
-    "gain": 215
+    "gain": 216
   },
   {
     "id": "nanocoai/nanoclaw",
@@ -2360,7 +2360,7 @@
     "skillCount": 64,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 31341,
+    "stars": 31342,
     "topics": [
       "ai-agents",
       "ai-assistant",
@@ -2378,7 +2378,7 @@
     "pushedAt": "2026-12-22T18:24:02Z",
     "avatar": "https://avatars.githubusercontent.com/u/255066954?v=4",
     "repoId": 1146738089,
-    "gain": 39
+    "gain": 40
   },
   {
     "id": "guillaumemeyer/watermarks-remover",
@@ -2402,7 +2402,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 31052,
+    "stars": 31055,
     "topics": [
       "agent-skill",
       "ai",
@@ -2425,7 +2425,7 @@
     "pushedAt": "2026-12-21T20:25:40Z",
     "avatar": "https://avatars.githubusercontent.com/u/1385518?v=4",
     "repoId": 1331135699,
-    "gain": 414
+    "gain": 417
   },
   {
     "id": "yikart/AiToEarn",
@@ -2445,7 +2445,7 @@
     "skillCount": 77,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 30904,
+    "stars": 30910,
     "topics": [
       "agent-skills",
       "auto-publish",
@@ -2469,7 +2469,7 @@
     "pushedAt": "2026-12-21T04:34:09Z",
     "avatar": "https://avatars.githubusercontent.com/u/194770693?v=4",
     "repoId": 937970237,
-    "gain": 1434
+    "gain": 1440
   },
   {
     "id": "NVIDIA/SkillSpector",
@@ -2489,7 +2489,7 @@
     "skillCount": 34,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 30356,
+    "stars": 30367,
     "topics": [
       "agent-security",
       "agent-skills",
@@ -2508,7 +2508,7 @@
     "pushedAt": "2026-12-18T19:04:22Z",
     "avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
     "repoId": 1187630119,
-    "gain": 525
+    "gain": 536
   },
   {
     "id": "citrolabs/ego-lite",
@@ -2532,7 +2532,7 @@
     "skillCount": 4,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 29319,
+    "stars": 29339,
     "topics": [
       "agent-skills",
       "ai-agent",
@@ -2550,7 +2550,7 @@
     "pushedAt": "2026-12-22T16:34:23Z",
     "avatar": "https://avatars.githubusercontent.com/u/234319236?v=4",
     "repoId": 1212503250,
-    "gain": 1153
+    "gain": 1173
   },
   {
     "id": "phuryn/pm-skills",
@@ -2574,7 +2574,7 @@
     "skillCount": 72,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 28910,
+    "stars": 28911,
     "topics": [
       "agent-skill-repository",
       "agent-skills",
@@ -2589,7 +2589,7 @@
     "pushedAt": "2026-11-08T23:10:04Z",
     "avatar": "https://avatars.githubusercontent.com/u/7837354?v=4",
     "repoId": 1170266927,
-    "gain": 121
+    "gain": 122
   },
   {
     "id": "OthmanAdi/planning-with-files",
@@ -2665,7 +2665,7 @@
     "skillCount": 23,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 28638,
+    "stars": 28640,
     "topics": [
       "agent-skills",
       "claude-skills",
@@ -2677,7 +2677,7 @@
     "pushedAt": "2026-11-20T05:47:41Z",
     "avatar": "https://avatars.githubusercontent.com/u/648674?v=4",
     "repoId": 1133207146,
-    "gain": 183
+    "gain": 185
   },
   {
     "id": "Vincentwei1021/video-shotcraft",
@@ -2701,7 +2701,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 28451,
+    "stars": 28463,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -2723,7 +2723,7 @@
     "pushedAt": "2026-12-21T06:24:04Z",
     "avatar": "https://avatars.githubusercontent.com/u/18239147?v=4",
     "repoId": 1305663861,
-    "gain": 1093
+    "gain": 1105
   },
   {
     "id": "google/elephant-goldfish-model",
@@ -2747,7 +2747,7 @@
     "skillCount": 10,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 27976,
+    "stars": 27982,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -2771,7 +2771,7 @@
     "pushedAt": "2026-12-22T21:46:05Z",
     "avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
     "repoId": 1368596582,
-    "gain": 645
+    "gain": 651
   },
   {
     "id": "titanwings/distilly",
@@ -2825,6 +2825,41 @@
     "gain": 119
   },
   {
+    "id": "google/skills",
+    "name": "skills",
+    "repo": "google/skills",
+    "path": "",
+    "url": "https://github.com/google/skills",
+    "description": "Agent Skills for Google products and technologies",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add google/skills"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add google/skills"
+      }
+    ],
+    "kind": "collection",
+    "category": "collection",
+    "skillCount": 251,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 26752,
+    "topics": [
+      "google",
+      "googlecloud",
+      "skills"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushedAt": "2026-12-22T15:50:31Z",
+    "avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
+    "repoId": 1197652028,
+    "gain": 596
+  },
+  {
     "id": "pascalorg/editor",
     "name": "editor",
     "repo": "pascalorg/editor",
@@ -2846,7 +2881,7 @@
     "skillCount": 4,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 26726,
+    "stars": 26731,
     "topics": [
       "3d",
       "3d-scanning",
@@ -2874,42 +2909,7 @@
     "pushedAt": "2026-12-21T16:55:33Z",
     "avatar": "https://avatars.githubusercontent.com/u/214160140?v=4",
     "repoId": 1077819522,
-    "gain": 477
-  },
-  {
-    "id": "google/skills",
-    "name": "skills",
-    "repo": "google/skills",
-    "path": "",
-    "url": "https://github.com/google/skills",
-    "description": "Agent Skills for Google products and technologies",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add google/skills"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add google/skills"
-      }
-    ],
-    "kind": "collection",
-    "category": "collection",
-    "skillCount": 251,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 26720,
-    "topics": [
-      "google",
-      "googlecloud",
-      "skills"
-    ],
-    "language": "Python",
-    "license": "Apache-2.0",
-    "pushedAt": "2026-12-22T15:50:31Z",
-    "avatar": "https://avatars.githubusercontent.com/u/1342004?v=4",
-    "repoId": 1197652028,
-    "gain": 564
+    "gain": 482
   },
   {
     "id": "op7418/Humanizer-zh",
@@ -2933,14 +2933,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 25422,
+    "stars": 25423,
     "topics": [],
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2026-09-23T02:24:28Z",
     "avatar": "https://avatars.githubusercontent.com/u/13505770?v=4",
     "repoId": 1137212306,
-    "gain": 353
+    "gain": 354
   },
   {
     "id": "latent-spaces/brag",
@@ -2964,7 +2964,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 24718,
+    "stars": 24722,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -2978,7 +2978,7 @@
     "pushedAt": "2026-12-21T20:56:53Z",
     "avatar": "https://avatars.githubusercontent.com/u/292754346?v=4",
     "repoId": 1271560627,
-    "gain": 410
+    "gain": 414
   },
   {
     "id": "KKKKhazix/khazix-skills",
@@ -3002,7 +3002,7 @@
     "skillCount": 7,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 24451,
+    "stars": 24459,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -3019,7 +3019,7 @@
     "pushedAt": "2026-12-09T21:52:01Z",
     "avatar": "https://avatars.githubusercontent.com/u/239590580?v=4",
     "repoId": 1202599845,
-    "gain": 536
+    "gain": 544
   },
   {
     "id": "eclipse-theia/theia",
@@ -3083,14 +3083,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 21295,
+    "stars": 21300,
     "topics": [],
     "language": "",
     "license": "MIT",
     "pushedAt": "2026-11-30T15:10:47Z",
     "avatar": "https://avatars.githubusercontent.com/u/3384712?v=4",
     "repoId": 1444573070,
-    "gain": 2065
+    "gain": 2070
   },
   {
     "id": "wanshuiyin/Auto-claude-code-research-in-sleep",
@@ -3114,7 +3114,7 @@
     "skillCount": 199,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 21199,
+    "stars": 21201,
     "topics": [
       "ai-research",
       "ai-tools",
@@ -3142,7 +3142,7 @@
     "pushedAt": "2026-12-21T08:44:29Z",
     "avatar": "https://avatars.githubusercontent.com/u/76990859?v=4",
     "repoId": 1177608268,
-    "gain": 256
+    "gain": 258
   },
   {
     "id": "JuneYaooo/rea-video",
@@ -3166,7 +3166,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 21113,
+    "stars": 21121,
     "topics": [
       "agent-skills",
       "ai-video",
@@ -3192,7 +3192,7 @@
     "pushedAt": "2026-12-22T03:59:43Z",
     "avatar": "https://avatars.githubusercontent.com/u/60815510?v=4",
     "repoId": 1438661890,
-    "gain": 1619
+    "gain": 1627
   },
   {
     "id": "nexu-io/openmotion",
@@ -3212,7 +3212,7 @@
     "skillCount": 432,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 20672,
+    "stars": 20677,
     "topics": [
       "agent-skills",
       "ai",
@@ -3240,7 +3240,7 @@
     "pushedAt": "2026-12-22T00:34:38Z",
     "avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
     "repoId": 1235403234,
-    "gain": 643
+    "gain": 648
   },
   {
     "id": "teng-lin/notebooklm-py",
@@ -3264,7 +3264,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 20641,
+    "stars": 20640,
     "topics": [
       "agentic-skill",
       "claude-skills",
@@ -3286,7 +3286,7 @@
     "pushedAt": "2026-12-20T23:26:41Z",
     "avatar": "https://avatars.githubusercontent.com/u/737447?v=4",
     "repoId": 1129786550,
-    "gain": 40
+    "gain": 39
   },
   {
     "id": "microsoft/SkillOpt",
@@ -3306,7 +3306,7 @@
     "skillCount": 5,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 20242,
+    "stars": 20245,
     "topics": [
       "agent-skills",
       "agentopt",
@@ -3321,7 +3321,7 @@
     "pushedAt": "2026-12-22T02:11:37Z",
     "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
     "repoId": 1232669890,
-    "gain": 246
+    "gain": 249
   },
   {
     "id": "google-labs-code/stitch-skills",
@@ -3341,14 +3341,14 @@
     "skillCount": 16,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 18749,
+    "stars": 18753,
     "topics": [],
     "language": "TypeScript",
     "license": "Apache-2.0",
     "pushedAt": "2026-12-22T04:53:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/161364575?v=4",
     "repoId": 1135847870,
-    "gain": 510
+    "gain": 514
   },
   {
     "id": "muratcankoylan/Agent-Skills-for-Context-Engineering",
@@ -3403,7 +3403,7 @@
     "skillCount": 19,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 18519,
+    "stars": 18524,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -3431,7 +3431,7 @@
     "pushedAt": "2026-12-22T23:45:37Z",
     "avatar": "https://avatars.githubusercontent.com/u/20648875?v=4",
     "repoId": 1356077516,
-    "gain": 1421
+    "gain": 1426
   },
   {
     "id": "larksuite/cli",
@@ -3451,14 +3451,14 @@
     "skillCount": 34,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 18467,
+    "stars": 18468,
     "topics": [],
     "language": "Go",
     "license": "MIT",
     "pushedAt": "2026-12-22T14:38:00Z",
     "avatar": "https://avatars.githubusercontent.com/u/54944174?v=4",
     "repoId": 1191372811,
-    "gain": 46
+    "gain": 47
   },
   {
     "id": "erkamyaman/rust-anything",
@@ -3482,7 +3482,7 @@
     "skillCount": 3,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 18063,
+    "stars": 18066,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -3510,7 +3510,7 @@
     "pushedAt": "2026-12-22T10:05:35Z",
     "avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
     "repoId": 1459971684,
-    "gain": 1088
+    "gain": 1091
   },
   {
     "id": "dreammis/social-auto-upload",
@@ -3530,7 +3530,7 @@
     "skillCount": 19,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 17714,
+    "stars": 17717,
     "topics": [
       "agent-skills",
       "bilibili",
@@ -3544,7 +3544,7 @@
     "pushedAt": "2026-11-27T03:07:43Z",
     "avatar": "https://avatars.githubusercontent.com/u/12542216?v=4",
     "repoId": 727109010,
-    "gain": 143
+    "gain": 146
   },
   {
     "id": "composio-community/awesome-codex-skills",
@@ -3594,7 +3594,7 @@
     "skillCount": 80,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 17369,
+    "stars": 17388,
     "topics": [
       "agent-skills",
       "awesome-list",
@@ -3622,7 +3622,7 @@
     "pushedAt": "2026-12-20T21:23:22Z",
     "avatar": "https://avatars.githubusercontent.com/u/297345382?v=4",
     "repoId": 1278883735,
-    "gain": 1748
+    "gain": 1767
   },
   {
     "id": "nidhinjs/prompt-master",
@@ -3682,7 +3682,7 @@
     "skillCount": 16,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 17286,
+    "stars": 17287,
     "topics": [
       "agent-skills",
       "ai-note-taking",
@@ -3710,7 +3710,7 @@
     "pushedAt": "2026-12-23T00:26:08Z",
     "avatar": "https://avatars.githubusercontent.com/u/223140489?v=4",
     "repoId": 1203670949,
-    "gain": 115
+    "gain": 116
   },
   {
     "id": "kubesphere/kubesphere",
@@ -3846,7 +3846,7 @@
     "skillCount": 43,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 15705,
+    "stars": 15709,
     "topics": [
       "ai",
       "ai-agent",
@@ -3874,7 +3874,7 @@
     "pushedAt": "2026-12-22T06:16:09Z",
     "avatar": "https://avatars.githubusercontent.com/u/242390443?v=4",
     "repoId": 1318187016,
-    "gain": 669
+    "gain": 673
   },
   {
     "id": "yusufkaraaslan/Skill_Seekers",
@@ -3944,7 +3944,7 @@
     "skillCount": 98,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 15388,
+    "stars": 15391,
     "topics": [
       "ai",
       "ai-research",
@@ -3966,7 +3966,7 @@
     "pushedAt": "2026-10-11T02:56:34Z",
     "avatar": "https://avatars.githubusercontent.com/u/255636098?v=4",
     "repoId": 1088558237,
-    "gain": 118
+    "gain": 121
   },
   {
     "id": "krillinai/OpenCreator",
@@ -3986,7 +3986,7 @@
     "skillCount": 19,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 15167,
+    "stars": 15168,
     "topics": [
       "agent-skills",
       "codex-cli",
@@ -4006,7 +4006,7 @@
     "pushedAt": "2026-12-22T02:31:27Z",
     "avatar": "https://avatars.githubusercontent.com/u/2386538?v=4",
     "repoId": 904490600,
-    "gain": 67
+    "gain": 68
   },
   {
     "id": "RinDig/icm-architect",
@@ -4030,14 +4030,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 14754,
+    "stars": 14765,
     "topics": [],
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2026-10-24T02:19:43Z",
     "avatar": "https://avatars.githubusercontent.com/u/173111614?v=4",
     "repoId": 1304957651,
-    "gain": 1896
+    "gain": 1907
   },
   {
     "id": "NevaMind-AI/memU",
@@ -4103,14 +4103,14 @@
     "skillCount": 17,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 14504,
+    "stars": 14507,
     "topics": [],
     "language": "Markdown",
     "license": "MIT",
     "pushedAt": "2026-12-19T15:30:32Z",
     "avatar": "https://avatars.githubusercontent.com/u/87530089?v=4",
     "repoId": 1296300799,
-    "gain": 300
+    "gain": 303
   },
   {
     "id": "Jakeschincariol/instagram-agent-skill",
@@ -4134,14 +4134,14 @@
     "skillCount": 13,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 14092,
+    "stars": 14095,
     "topics": [],
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2026-09-13T14:10:31Z",
     "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
     "repoId": 1368447577,
-    "gain": 622
+    "gain": 625
   },
   {
     "id": "kangarooking/cangjie-skill",
@@ -4161,7 +4161,7 @@
     "skillCount": 36,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 13904,
+    "stars": 13905,
     "topics": [
       "agent-workflows",
       "ai-skills",
@@ -4177,7 +4177,7 @@
     "pushedAt": "2026-12-20T04:59:46Z",
     "avatar": "https://avatars.githubusercontent.com/u/52196004?v=4",
     "repoId": 1212163658,
-    "gain": 110
+    "gain": 111
   },
   {
     "id": "patch-gg/pixelfx",
@@ -4201,7 +4201,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 13721,
+    "stars": 13726,
     "topics": [
       "agent-skills",
       "animation",
@@ -4217,7 +4217,7 @@
     "pushedAt": "2026-11-13T08:43:39Z",
     "avatar": "https://avatars.githubusercontent.com/u/337959018?v=4",
     "repoId": 1439372976,
-    "gain": 730
+    "gain": 735
   },
   {
     "id": "SnailSploit/Claude-Red",
@@ -4271,7 +4271,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 13213,
+    "stars": 13226,
     "topics": [
       "agent-skills",
       "ai-animation-generator",
@@ -4299,7 +4299,7 @@
     "pushedAt": "2026-12-21T10:01:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/368850227?v=4",
     "repoId": 1321408165,
-    "gain": 1184
+    "gain": 1197
   },
   {
     "id": "MengTo/Skills",
@@ -4319,14 +4319,14 @@
     "skillCount": 310,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 13149,
+    "stars": 13182,
     "topics": [],
     "language": "HTML",
     "license": "MIT",
     "pushedAt": "2026-12-21T09:29:42Z",
     "avatar": "https://avatars.githubusercontent.com/u/1065452?v=4",
     "repoId": 1148744000,
-    "gain": 2610
+    "gain": 2643
   },
   {
     "id": "Ryze-AI-Adgent/open-seo-mcp-claude-skills",
@@ -4350,7 +4350,7 @@
     "skillCount": 8,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 13099,
+    "stars": 13101,
     "topics": [
       "ai-seo",
       "ai-visibility",
@@ -4378,7 +4378,7 @@
     "pushedAt": "2026-12-03T00:16:30Z",
     "avatar": "https://avatars.githubusercontent.com/u/239315082?v=4",
     "repoId": 1350978527,
-    "gain": 996
+    "gain": 998
   },
   {
     "id": "Jakeschincariol/day-trader-skill",
@@ -4402,7 +4402,7 @@
     "skillCount": 11,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 13026,
+    "stars": 13037,
     "topics": [
       "backtesting",
       "claude",
@@ -4415,7 +4415,7 @@
     "pushedAt": "2026-10-20T14:18:00Z",
     "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
     "repoId": 1427126014,
-    "gain": 780
+    "gain": 791
   },
   {
     "id": "tw93/Kami",
@@ -4479,7 +4479,7 @@
     "skillCount": 11,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 12776,
+    "stars": 12778,
     "topics": [
       "agent",
       "agent-skills",
@@ -4496,7 +4496,7 @@
     "pushedAt": "2026-10-03T12:07:53Z",
     "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
     "repoId": 1403115747,
-    "gain": 396
+    "gain": 398
   },
   {
     "id": "Jeffallan/claude-skills",
@@ -4603,7 +4603,7 @@
     "skillCount": 34,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 11973,
+    "stars": 11977,
     "topics": [
       "agent-skills",
       "ai",
@@ -4622,7 +4622,7 @@
     "pushedAt": "2026-12-13T10:35:50Z",
     "avatar": "https://avatars.githubusercontent.com/u/223140489?v=4",
     "repoId": 1155383451,
-    "gain": 159
+    "gain": 163
   },
   {
     "id": "nicobailon/visual-explainer",
@@ -4646,14 +4646,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 11879,
+    "stars": 11880,
     "topics": [],
     "language": "JavaScript",
     "license": "MIT",
     "pushedAt": "2026-11-25T23:24:41Z",
     "avatar": "https://avatars.githubusercontent.com/u/2958133?v=4",
     "repoId": 1159484260,
-    "gain": 104
+    "gain": 105
   },
   {
     "id": "miqdadbadjuber/anti-slop",
@@ -4677,7 +4677,7 @@
     "skillCount": 7,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 11772,
+    "stars": 11773,
     "topics": [
       "accessibility",
       "agent-skills",
@@ -4695,7 +4695,7 @@
     "pushedAt": "2026-12-21T12:10:01Z",
     "avatar": "https://avatars.githubusercontent.com/u/226378907?v=4",
     "repoId": 1326531152,
-    "gain": 267
+    "gain": 268
   },
   {
     "id": "Agents365-ai/drawio-skill",
@@ -4715,7 +4715,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 11439,
+    "stars": 11440,
     "topics": [
       "agent-skills",
       "architecture",
@@ -4743,7 +4743,7 @@
     "pushedAt": "2026-12-22T13:02:06Z",
     "avatar": "https://avatars.githubusercontent.com/u/221161299?v=4",
     "repoId": 1171833693,
-    "gain": 135
+    "gain": 136
   },
   {
     "id": "aden-hive/hive",
@@ -4809,14 +4809,14 @@
     "skillCount": 199,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 11187,
+    "stars": 11188,
     "topics": [],
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2026-12-22T22:16:37Z",
     "avatar": "https://avatars.githubusercontent.com/u/205491838?v=4",
     "repoId": 1079356098,
-    "gain": 182
+    "gain": 183
   },
   {
     "id": "Jakeschincariol/youtube-agent-skill",
@@ -4840,14 +4840,14 @@
     "skillCount": 11,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 11045,
+    "stars": 11049,
     "topics": [],
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2026-09-16T13:32:08Z",
     "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
     "repoId": 1373084533,
-    "gain": 792
+    "gain": 796
   },
   {
     "id": "alchaincyf/zhangxuefeng-skill",
@@ -4871,7 +4871,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 10928,
+    "stars": 10929,
     "topics": [
       "agent-skills",
       "career-planning",
@@ -4899,7 +4899,7 @@
     "pushedAt": "2026-12-22T09:36:10Z",
     "avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
     "repoId": 1201947430,
-    "gain": 20
+    "gain": 21
   },
   {
     "id": "mutonby/openshorts",
@@ -4967,7 +4967,7 @@
     "skillCount": 493,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 10681,
+    "stars": 10683,
     "topics": [
       "agent-skills",
       "claude-skills",
@@ -4991,7 +4991,7 @@
     "pushedAt": "2026-12-22T02:11:00Z",
     "avatar": "https://avatars.githubusercontent.com/u/52991404?v=4",
     "repoId": 1147838400,
-    "gain": 189
+    "gain": 191
   },
   {
     "id": "BehiSecc/awesome-claude-skills",
@@ -5037,7 +5037,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 10427,
+    "stars": 10484,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -5051,7 +5051,7 @@
     "pushedAt": "2026-12-19T21:40:49Z",
     "avatar": "https://avatars.githubusercontent.com/u/219127460?v=4",
     "repoId": 1393935935,
-    "gain": 8524
+    "gain": 8581
   },
   {
     "id": "Ryze-AI-Adgent/marketing-engineering-skills",
@@ -5075,7 +5075,7 @@
     "skillCount": 49,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 10121,
+    "stars": 10123,
     "topics": [
       "ai-visibility",
       "claude-code",
@@ -5101,7 +5101,7 @@
     "pushedAt": "2026-12-03T02:42:14Z",
     "avatar": "https://avatars.githubusercontent.com/u/239315082?v=4",
     "repoId": 1138946494,
-    "gain": 621
+    "gain": 623
   },
   {
     "id": "Gentleman-Programming/gentle-ai",
@@ -5121,7 +5121,7 @@
     "skillCount": 26,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 10084,
+    "stars": 10085,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -5146,7 +5146,7 @@
     "pushedAt": "2026-12-23T00:29:39Z",
     "avatar": "https://avatars.githubusercontent.com/u/97131605?v=4",
     "repoId": 1168900408,
-    "gain": 78
+    "gain": 79
   },
   {
     "id": "remotion-dev/skills",
@@ -5166,14 +5166,14 @@
     "skillCount": 14,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 10055,
+    "stars": 10056,
     "topics": [],
     "language": "TypeScript",
     "license": "",
     "pushedAt": "2026-12-21T15:11:16Z",
     "avatar": "https://avatars.githubusercontent.com/u/85344006?v=4",
     "repoId": 1137388347,
-    "gain": 546
+    "gain": 547
   },
   {
     "id": "ScrapeCreators/social-media-research-skills",
@@ -5197,7 +5197,7 @@
     "skillCount": 13,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 9985,
+    "stars": 9987,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -5217,7 +5217,7 @@
     "pushedAt": "2026-12-11T22:12:35Z",
     "avatar": "https://avatars.githubusercontent.com/u/272332798?v=4",
     "repoId": 1261571908,
-    "gain": 405
+    "gain": 407
   },
   {
     "id": "kaankiziltug/logo-design-skill",
@@ -5241,7 +5241,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 9848,
+    "stars": 9850,
     "topics": [
       "agent-skills",
       "branding",
@@ -5257,7 +5257,7 @@
     "pushedAt": "2026-12-07T13:44:54Z",
     "avatar": "https://avatars.githubusercontent.com/u/119437067?v=4",
     "repoId": 1388867993,
-    "gain": 427
+    "gain": 429
   },
   {
     "id": "zenstory-ai/oh-story",
@@ -5281,7 +5281,7 @@
     "skillCount": 14,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 9682,
+    "stars": 9689,
     "topics": [
       "agent-skills",
       "ai-agent",
@@ -5309,7 +5309,7 @@
     "pushedAt": "2026-12-22T10:40:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/311489559?v=4",
     "repoId": 1218208502,
-    "gain": 213
+    "gain": 220
   },
   {
     "id": "WenyuChiou/awesome-agentic-ai-zh",
@@ -5418,7 +5418,7 @@
     "skillCount": 100,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 9100,
+    "stars": 9101,
     "topics": [
       "agent-skills"
     ],
@@ -5427,7 +5427,7 @@
     "pushedAt": "2026-12-17T16:36:14Z",
     "avatar": "https://avatars.githubusercontent.com/u/2314423?v=4",
     "repoId": 1134447175,
-    "gain": 139
+    "gain": 140
   },
   {
     "id": "arjun988/blender-skills",
@@ -5451,7 +5451,7 @@
     "skillCount": 190,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 9084,
+    "stars": 9094,
     "topics": [
       "3d-models",
       "agent",
@@ -5470,7 +5470,7 @@
     "pushedAt": "2026-12-10T16:47:06Z",
     "avatar": "https://avatars.githubusercontent.com/u/95240136?v=4",
     "repoId": 1289817225,
-    "gain": 848
+    "gain": 858
   },
   {
     "id": "DeadInternetStudios/100x-engineer-skill",
@@ -5494,7 +5494,7 @@
     "skillCount": 28,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 9050,
+    "stars": 9059,
     "topics": [
       "agent-skill",
       "agent-tools",
@@ -5522,7 +5522,7 @@
     "pushedAt": "2026-12-22T18:41:06Z",
     "avatar": "https://avatars.githubusercontent.com/u/132347856?v=4",
     "repoId": 1468649172,
-    "gain": 1640
+    "gain": 1649
   },
   {
     "id": "alchaincyf/huashu-art-motion",
@@ -5546,7 +5546,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8996,
+    "stars": 8997,
     "topics": [
       "agent-skills",
       "animation",
@@ -5566,7 +5566,7 @@
     "pushedAt": "2026-12-22T09:36:14Z",
     "avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
     "repoId": 1406706284,
-    "gain": 215
+    "gain": 216
   },
   {
     "id": "SimoneAvogadro/android-reverse-engineering-skill",
@@ -5617,7 +5617,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8923,
+    "stars": 8924,
     "topics": [
       "agent-skills",
       "claude-skills",
@@ -5635,7 +5635,7 @@
     "pushedAt": "2026-12-22T06:39:17Z",
     "avatar": "https://avatars.githubusercontent.com/u/454718?v=4",
     "repoId": 631285104,
-    "gain": 120
+    "gain": 121
   },
   {
     "id": "PopostAI/popost",
@@ -5660,7 +5660,7 @@
     "source": "auto",
     "addedAt": "2026-12-17",
     "repoId": 1463802251,
-    "stars": 8864,
+    "stars": 8898,
     "avatar": "https://avatars.githubusercontent.com/u/357261964?v=4",
     "topics": [
       "agent-skills",
@@ -5706,7 +5706,7 @@
     "skillCount": 63,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8834,
+    "stars": 8848,
     "topics": [
       "agent-skills",
       "agentskills",
@@ -5727,7 +5727,7 @@
     "pushedAt": "2026-12-21T05:21:16Z",
     "avatar": "https://avatars.githubusercontent.com/u/7244317?v=4",
     "repoId": 1250835709,
-    "gain": 1001
+    "gain": 1015
   },
   {
     "id": "Oldcircle/geo-sleuth",
@@ -5751,7 +5751,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8831,
+    "stars": 8833,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -5777,7 +5777,7 @@
     "pushedAt": "2026-12-02T10:45:00Z",
     "avatar": "https://avatars.githubusercontent.com/u/72587513?v=4",
     "repoId": 1375615157,
-    "gain": 191
+    "gain": 193
   },
   {
     "id": "jnMetaCode/superpowers-zh",
@@ -5801,7 +5801,7 @@
     "skillCount": 21,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8762,
+    "stars": 8763,
     "topics": [
       "agent-skills",
       "agentic-coding",
@@ -5825,7 +5825,7 @@
     "pushedAt": "2026-12-08T14:49:29Z",
     "avatar": "https://avatars.githubusercontent.com/u/12096460?v=4",
     "repoId": 1186742994,
-    "gain": 33
+    "gain": 34
   },
   {
     "id": "tigerless-labs/autoharness",
@@ -5849,7 +5849,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8743,
+    "stars": 8745,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -5862,7 +5862,7 @@
     "pushedAt": "2026-12-22T17:01:06Z",
     "avatar": "https://avatars.githubusercontent.com/u/285825190?v=4",
     "repoId": 1264396304,
-    "gain": -49
+    "gain": -47
   },
   {
     "id": "ningzimu/codex-ppt-skill",
@@ -5966,7 +5966,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8625,
+    "stars": 8626,
     "topics": [
       "agent-skill",
       "ai-agent",
@@ -5989,7 +5989,7 @@
     "pushedAt": "2026-10-30T12:48:55Z",
     "avatar": "https://avatars.githubusercontent.com/u/13505770?v=4",
     "repoId": 1251263546,
-    "gain": 91
+    "gain": 92
   },
   {
     "id": "deanpeters/Product-Manager-Skills",
@@ -6046,7 +6046,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8375,
+    "stars": 8376,
     "topics": [
       "academic-writing",
       "ai-writing",
@@ -6059,7 +6059,7 @@
     "pushedAt": "2026-11-15T10:23:25Z",
     "avatar": "https://avatars.githubusercontent.com/u/169631528?v=4",
     "repoId": 1331214301,
-    "gain": 203
+    "gain": 204
   },
   {
     "id": "xingkongliang/skills-manager",
@@ -6130,7 +6130,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 8187,
+    "stars": 8186,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -6158,7 +6158,7 @@
     "pushedAt": "2026-12-22T19:44:31Z",
     "avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
     "repoId": 1466635339,
-    "gain": 533
+    "gain": 532
   },
   {
     "id": "gepa-ai/gepa",
@@ -6182,7 +6182,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7944,
+    "stars": 7945,
     "topics": [
       "agent-skills",
       "coding-agent",
@@ -6208,7 +6208,7 @@
     "pushedAt": "2026-12-14T12:45:03Z",
     "avatar": "https://avatars.githubusercontent.com/u/224673167?v=4",
     "repoId": 1032419366,
-    "gain": 84
+    "gain": 85
   },
   {
     "id": "eternityspring/shuohao-skills",
@@ -6228,14 +6228,14 @@
     "skillCount": 7,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7916,
+    "stars": 7917,
     "topics": [],
     "language": "JavaScript",
     "license": "Apache-2.0",
     "pushedAt": "2026-12-21T15:28:35Z",
     "avatar": "https://avatars.githubusercontent.com/u/5795147?v=4",
     "repoId": 1325096132,
-    "gain": 170
+    "gain": 171
   },
   {
     "id": "htdt/godogen",
@@ -6255,7 +6255,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7807,
+    "stars": 7812,
     "topics": [
       "agent-skills",
       "antigravity",
@@ -6278,7 +6278,7 @@
     "pushedAt": "2026-11-21T19:59:32Z",
     "avatar": "https://avatars.githubusercontent.com/u/5243839?v=4",
     "repoId": 1151667698,
-    "gain": 79
+    "gain": 84
   },
   {
     "id": "tw93/Waza",
@@ -6344,14 +6344,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7635,
+    "stars": 7637,
     "topics": [],
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2026-12-20T02:31:19Z",
     "avatar": "https://avatars.githubusercontent.com/u/130748619?v=4",
     "repoId": 1306733753,
-    "gain": 133
+    "gain": 135
   },
   {
     "id": "refly-ai/refly",
@@ -6416,7 +6416,7 @@
     "skillCount": 70,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7534,
+    "stars": 7536,
     "topics": [
       "agent-collaboration",
       "agent-skills",
@@ -6442,7 +6442,7 @@
     "pushedAt": "2026-12-10T20:16:27Z",
     "avatar": "https://avatars.githubusercontent.com/u/228423313?v=4",
     "repoId": 1044010907,
-    "gain": 20
+    "gain": 22
   },
   {
     "id": "mromidev/claude-animated-shorts",
@@ -6466,14 +6466,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7531,
+    "stars": 7536,
     "topics": [],
     "language": "TypeScript",
     "license": "MIT",
     "pushedAt": "2026-11-01T05:57:14Z",
     "avatar": "https://avatars.githubusercontent.com/u/233344575?v=4",
     "repoId": 1441526188,
-    "gain": 456
+    "gain": 461
   },
   {
     "id": "nexu-io/opengame",
@@ -6493,7 +6493,7 @@
     "skillCount": 377,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7472,
+    "stars": 7477,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -6521,7 +6521,7 @@
     "pushedAt": "2026-12-22T23:01:52Z",
     "avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
     "repoId": 1471624301,
-    "gain": 446
+    "gain": 451
   },
   {
     "id": "alchaincyf/darwin-skill",
@@ -6722,7 +6722,7 @@
     "skillCount": 8,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7168,
+    "stars": 7169,
     "topics": [
       "agent-skills",
       "ai-detection",
@@ -6745,7 +6745,7 @@
     "pushedAt": "2026-12-15T13:57:43Z",
     "avatar": "https://avatars.githubusercontent.com/u/252882157?v=4",
     "repoId": 1220000506,
-    "gain": 81
+    "gain": 82
   },
   {
     "id": "EL4CTEO/blender-skills",
@@ -6769,7 +6769,7 @@
     "skillCount": 28,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 7111,
+    "stars": 7115,
     "topics": [
       "3d",
       "agent-skills",
@@ -6795,7 +6795,7 @@
     "pushedAt": "2026-12-22T22:58:50Z",
     "avatar": "https://avatars.githubusercontent.com/u/215285446?v=4",
     "repoId": 1419708427,
-    "gain": 674
+    "gain": 678
   },
   {
     "id": "QingYunA/answer-me-with-html",
@@ -6864,7 +6864,7 @@
     "skillCount": 11,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 6999,
+    "stars": 7001,
     "topics": [
       "business-plan",
       "claude-code",
@@ -6878,7 +6878,7 @@
     "pushedAt": "2026-10-07T01:07:17Z",
     "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
     "repoId": 1408082051,
-    "gain": 306
+    "gain": 308
   },
   {
     "id": "0x0funky/agent-sprite-forge",
@@ -6902,7 +6902,7 @@
     "skillCount": 5,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 6956,
+    "stars": 6957,
     "topics": [
       "agent-skills",
       "antigravity",
@@ -6919,7 +6919,7 @@
     "pushedAt": "2026-12-05T05:00:59Z",
     "avatar": "https://avatars.githubusercontent.com/u/148287731?v=4",
     "repoId": 1219400421,
-    "gain": 114
+    "gain": 115
   },
   {
     "id": "s1dashu/ip-as-logo-skill",
@@ -6980,7 +6980,7 @@
     "skillCount": 3,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 6828,
+    "stars": 6829,
     "topics": [
       "agent-skill",
       "ai-watermark",
@@ -7008,7 +7008,7 @@
     "pushedAt": "2026-12-22T21:19:42Z",
     "avatar": "https://avatars.githubusercontent.com/u/1192743?v=4",
     "repoId": 1191930807,
-    "gain": 50
+    "gain": 51
   },
   {
     "id": "twostraws/SwiftUI-Agent-Skill",
@@ -7276,7 +7276,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 6646,
+    "stars": 6647,
     "topics": [
       "accessibility",
       "agent-skills",
@@ -7299,7 +7299,7 @@
     "pushedAt": "2026-09-30T13:31:42Z",
     "avatar": "https://avatars.githubusercontent.com/u/253835467?v=4",
     "repoId": 1342930695,
-    "gain": 184
+    "gain": 185
   },
   {
     "id": "dotnet/skills",
@@ -7392,7 +7392,7 @@
     "skillCount": 28,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 6570,
+    "stars": 6571,
     "topics": [
       "2d",
       "3d",
@@ -7420,7 +7420,7 @@
     "pushedAt": "2026-12-22T11:34:16Z",
     "avatar": "https://avatars.githubusercontent.com/u/579995?v=4",
     "repoId": 1597789,
-    "gain": 9
+    "gain": 10
   },
   {
     "id": "heilcheng/awesome-agent-skills",
@@ -7483,7 +7483,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 6513,
+    "stars": 6515,
     "topics": [
       "3d",
       "agent-skills",
@@ -7510,7 +7510,7 @@
     "pushedAt": "2026-12-23T00:28:59Z",
     "avatar": "https://avatars.githubusercontent.com/u/198368214?v=4",
     "repoId": 1424671157,
-    "gain": 135
+    "gain": 137
   },
   {
     "id": "jihe520/MathModelAgent",
@@ -7682,6 +7682,54 @@
     "gain": 13
   },
   {
+    "id": "wuyoscar/GPT-Image2-Skill",
+    "name": "GPT-Image2-Skill",
+    "repo": "wuyoscar/GPT-Image2-Skill",
+    "path": "",
+    "url": "https://github.com/wuyoscar/GPT-Image2-Skill",
+    "description": "GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add wuyoscar/GPT-Image2-Skill"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add wuyoscar/GPT-Image2-Skill"
+      }
+    ],
+    "kind": "collection",
+    "category": "data",
+    "skillCount": 2,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 6402,
+    "topics": [
+      "agent-skills",
+      "ai-image-prompts",
+      "claude-code-skill",
+      "cli",
+      "codex-skill",
+      "gpt-image",
+      "gpt-image-2",
+      "gpt-image-2-prompts",
+      "image-editing",
+      "image-generation",
+      "image-prompt",
+      "openai",
+      "prompt-library",
+      "prompt-templates",
+      "research-figures",
+      "text-to-image"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushedAt": "2026-12-15T13:44:28Z",
+    "avatar": "https://avatars.githubusercontent.com/u/72287536?v=4",
+    "repoId": 1217942969,
+    "gain": 45
+  },
+  {
     "id": "Appllama/appllama-skills",
     "name": "appllama-skills",
     "repo": "Appllama/appllama-skills",
@@ -7727,54 +7775,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/313732614?v=4",
     "repoId": 1332823511,
     "gain": 194
-  },
-  {
-    "id": "wuyoscar/GPT-Image2-Skill",
-    "name": "GPT-Image2-Skill",
-    "repo": "wuyoscar/GPT-Image2-Skill",
-    "path": "",
-    "url": "https://github.com/wuyoscar/GPT-Image2-Skill",
-    "description": "GPT Image 2/2.5/2.6 prompt gallery, image prompt library, agentic skill, and CLI for OpenAI image generation/editing",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add wuyoscar/GPT-Image2-Skill"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add wuyoscar/GPT-Image2-Skill"
-      }
-    ],
-    "kind": "collection",
-    "category": "data",
-    "skillCount": 2,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 6401,
-    "topics": [
-      "agent-skills",
-      "ai-image-prompts",
-      "claude-code-skill",
-      "cli",
-      "codex-skill",
-      "gpt-image",
-      "gpt-image-2",
-      "gpt-image-2-prompts",
-      "image-editing",
-      "image-generation",
-      "image-prompt",
-      "openai",
-      "prompt-library",
-      "prompt-templates",
-      "research-figures",
-      "text-to-image"
-    ],
-    "language": "Python",
-    "license": "MIT",
-    "pushedAt": "2026-12-15T13:44:28Z",
-    "avatar": "https://avatars.githubusercontent.com/u/72287536?v=4",
-    "repoId": 1217942969,
-    "gain": 44
   },
   {
     "id": "0xNyk/awesome-hermes-agent",
@@ -7857,7 +7857,7 @@
     "skillCount": 13,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 6132,
+    "stars": 6138,
     "topics": [
       "agent-skills",
       "ai-short-drama",
@@ -7883,7 +7883,7 @@
     "pushedAt": "2026-12-22T11:04:10Z",
     "avatar": "https://avatars.githubusercontent.com/u/311489559?v=4",
     "repoId": 1302986554,
-    "gain": 272
+    "gain": 278
   },
   {
     "id": "OpenSenseNova/SenseNova-Skills",
@@ -7943,7 +7943,7 @@
     "skillCount": 207,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5966,
+    "stars": 5974,
     "topics": [
       "3d-models",
       "agent-skills",
@@ -7971,7 +7971,7 @@
     "pushedAt": "2026-12-22T18:51:35Z",
     "avatar": "https://avatars.githubusercontent.com/u/71755875?v=4",
     "repoId": 1331882604,
-    "gain": 848
+    "gain": 856
   },
   {
     "id": "Arekejoker/qwen21-nsfw-pose-skill",
@@ -7995,7 +7995,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5943,
+    "stars": 5947,
     "topics": [
       "agent-skill",
       "character-reference",
@@ -8011,7 +8011,7 @@
     "pushedAt": "2026-12-17T03:55:35Z",
     "avatar": "https://avatars.githubusercontent.com/u/131444687?v=4",
     "repoId": 1416386910,
-    "gain": 112
+    "gain": 116
   },
   {
     "id": "zarazhangrui/codebase-to-course",
@@ -8066,7 +8066,7 @@
     "skillCount": 70,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5795,
+    "stars": 5798,
     "topics": [
       "agent-plugin",
       "agent-skills",
@@ -8094,7 +8094,7 @@
     "pushedAt": "2026-12-22T16:40:44Z",
     "avatar": "https://avatars.githubusercontent.com/u/97485362?v=4",
     "repoId": 1250276806,
-    "gain": 138
+    "gain": 141
   },
   {
     "id": "eugeniughelbur/obsidian-second-brain",
@@ -8255,7 +8255,7 @@
     "source": "auto",
     "addedAt": "2026-12-11",
     "repoId": 1155113456,
-    "stars": 5573,
+    "stars": 5574,
     "avatar": "https://avatars.githubusercontent.com/u/204130968?v=4",
     "topics": [
       "agent-skills",
@@ -8270,7 +8270,7 @@
     "language": "Python",
     "license": "",
     "pushedAt": "2026-12-20T15:46:42Z",
-    "gain": 37
+    "gain": 38
   },
   {
     "id": "ZJU-REAL/Easel",
@@ -8290,7 +8290,7 @@
     "skillCount": 118,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5538,
+    "stars": 5540,
     "topics": [
       "agent",
       "agent-skill",
@@ -8307,7 +8307,49 @@
     "pushedAt": "2026-12-21T08:52:00Z",
     "avatar": "https://avatars.githubusercontent.com/u/203928864?v=4",
     "repoId": 1349122168,
-    "gain": 113
+    "gain": 115
+  },
+  {
+    "id": "zenbu-labs/terminal-browser",
+    "name": "terminal-browser",
+    "repo": "zenbu-labs/terminal-browser",
+    "path": ".claude/skills/verify",
+    "url": "https://github.com/zenbu-labs/terminal-browser/tree/HEAD/.claude/skills/verify",
+    "description": "A real browser inside your terminal",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add zenbu-labs/terminal-browser"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add zenbu-labs/terminal-browser"
+      }
+    ],
+    "kind": "skill",
+    "category": "automation",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 5474,
+    "topics": [
+      "browser",
+      "claude-code",
+      "claude-code-plugin",
+      "claude-skills",
+      "cli",
+      "codex",
+      "herdr-plugin",
+      "rust",
+      "terminal",
+      "web"
+    ],
+    "language": "Rust",
+    "license": "MIT",
+    "pushedAt": "2026-12-22T18:49:20Z",
+    "avatar": "https://avatars.githubusercontent.com/u/276775852?v=4",
+    "repoId": 1291255325,
+    "gain": 72
   },
   {
     "id": "metalbear-co/mirrord",
@@ -8356,48 +8398,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/99899594?v=4",
     "repoId": 454467716,
     "gain": 14
-  },
-  {
-    "id": "zenbu-labs/terminal-browser",
-    "name": "terminal-browser",
-    "repo": "zenbu-labs/terminal-browser",
-    "path": ".claude/skills/verify",
-    "url": "https://github.com/zenbu-labs/terminal-browser/tree/HEAD/.claude/skills/verify",
-    "description": "A real browser inside your terminal",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add zenbu-labs/terminal-browser"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add zenbu-labs/terminal-browser"
-      }
-    ],
-    "kind": "skill",
-    "category": "automation",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 5473,
-    "topics": [
-      "browser",
-      "claude-code",
-      "claude-code-plugin",
-      "claude-skills",
-      "cli",
-      "codex",
-      "herdr-plugin",
-      "rust",
-      "terminal",
-      "web"
-    ],
-    "language": "Rust",
-    "license": "MIT",
-    "pushedAt": "2026-12-22T18:49:20Z",
-    "avatar": "https://avatars.githubusercontent.com/u/276775852?v=4",
-    "repoId": 1291255325,
-    "gain": 71
   },
   {
     "id": "breaking-brake/cc-wf-studio",
@@ -8457,7 +8457,7 @@
     "source": "auto",
     "addedAt": "2026-12-17",
     "repoId": 1485695793,
-    "stars": 5403,
+    "stars": 5422,
     "avatar": "https://avatars.githubusercontent.com/u/368850227?v=4",
     "topics": [
       "agent-skills",
@@ -8507,14 +8507,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5392,
+    "stars": 5393,
     "topics": [],
     "language": "JavaScript",
     "license": "MIT",
     "pushedAt": "2026-11-25T11:39:22Z",
     "avatar": "https://avatars.githubusercontent.com/u/350203459?v=4",
     "repoId": 1439522537,
-    "gain": 193
+    "gain": 194
   },
   {
     "id": "Manavarya09/design-extract",
@@ -8617,7 +8617,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5313,
+    "stars": 5316,
     "topics": [
       "agent-skill",
       "animation",
@@ -8632,7 +8632,7 @@
     "pushedAt": "2026-12-03T13:36:00Z",
     "avatar": "https://avatars.githubusercontent.com/u/251547459?v=4",
     "repoId": 1388594776,
-    "gain": 96
+    "gain": 99
   },
   {
     "id": "libukai/awesome-agent-skills",
@@ -8725,7 +8725,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5222,
+    "stars": 5225,
     "topics": [
       "docker",
       "qq",
@@ -8738,7 +8738,7 @@
     "pushedAt": "2026-12-10T06:17:09Z",
     "avatar": "https://avatars.githubusercontent.com/u/754373?v=4",
     "repoId": 1074699914,
-    "gain": 109
+    "gain": 112
   },
   {
     "id": "liustack/modlens",
@@ -8806,14 +8806,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5127,
+    "stars": 5128,
     "topics": [],
     "language": "JavaScript",
     "license": "MIT",
     "pushedAt": "2026-12-20T03:04:57Z",
     "avatar": "https://avatars.githubusercontent.com/u/215908419?v=4",
     "repoId": 1466035287,
-    "gain": 391
+    "gain": 392
   },
   {
     "id": "NVIDIA/SkillEvaluator",
@@ -8864,6 +8864,58 @@
     "gain": 88
   },
   {
+    "id": "erkamyaman/unslop-anything",
+    "name": "unslop-anything",
+    "repo": "erkamyaman/unslop-anything",
+    "path": "skills/unslop-anything",
+    "url": "https://github.com/erkamyaman/unslop-anything/tree/HEAD/skills/unslop-anything",
+    "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add erkamyaman/unslop-anything"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add erkamyaman/unslop-anything"
+      }
+    ],
+    "kind": "skill",
+    "category": "design",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 5092,
+    "topics": [
+      "accessibility",
+      "agent-skills",
+      "agent-skills-tools",
+      "agents",
+      "agentskills",
+      "ai-slop",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "expo",
+      "flutter",
+      "frontend",
+      "jetpack-compose",
+      "mobile",
+      "rea",
+      "react-native",
+      "swiftui",
+      "ui",
+      "ux",
+      "vibe-coding"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushedAt": "2026-12-22T23:35:10Z",
+    "avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
+    "repoId": 1451803034,
+    "gain": 1124
+  },
+  {
     "id": "0xNyk/council-of-high-intelligence",
     "name": "council-of-high-intelligence",
     "repo": "0xNyk/council-of-high-intelligence",
@@ -8910,58 +8962,6 @@
     "gain": 60
   },
   {
-    "id": "erkamyaman/unslop-anything",
-    "name": "unslop-anything",
-    "repo": "erkamyaman/unslop-anything",
-    "path": "skills/unslop-anything",
-    "url": "https://github.com/erkamyaman/unslop-anything/tree/HEAD/skills/unslop-anything",
-    "description": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add erkamyaman/unslop-anything"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add erkamyaman/unslop-anything"
-      }
-    ],
-    "kind": "skill",
-    "category": "design",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 5090,
-    "topics": [
-      "accessibility",
-      "agent-skills",
-      "agent-skills-tools",
-      "agents",
-      "agentskills",
-      "ai-slop",
-      "claude",
-      "claude-code",
-      "claude-skills",
-      "expo",
-      "flutter",
-      "frontend",
-      "jetpack-compose",
-      "mobile",
-      "rea",
-      "react-native",
-      "swiftui",
-      "ui",
-      "ux",
-      "vibe-coding"
-    ],
-    "language": "JavaScript",
-    "license": "MIT",
-    "pushedAt": "2026-12-22T23:35:10Z",
-    "avatar": "https://avatars.githubusercontent.com/u/88717125?v=4",
-    "repoId": 1451803034,
-    "gain": 1122
-  },
-  {
     "id": "KKKKhazix/human-writing",
     "name": "human-writing",
     "repo": "KKKKhazix/human-writing",
@@ -8983,7 +8983,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 5072,
+    "stars": 5073,
     "topics": [
       "agent-skills",
       "chinese-writing",
@@ -8995,7 +8995,7 @@
     "pushedAt": "2026-11-15T14:19:27Z",
     "avatar": "https://avatars.githubusercontent.com/u/239590580?v=4",
     "repoId": 1323511527,
-    "gain": 75
+    "gain": 76
   },
   {
     "id": "inkeep/openknowledge",
@@ -9127,7 +9127,7 @@
     "skillCount": 12,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 4851,
+    "stars": 4855,
     "topics": [
       "agent-skills",
       "ai-agent",
@@ -9153,7 +9153,7 @@
     "pushedAt": "2026-12-22T06:52:15Z",
     "avatar": "https://avatars.githubusercontent.com/u/332792686?v=4",
     "repoId": 1382865521,
-    "gain": 274
+    "gain": 278
   },
   {
     "id": "aldegad/sprite-gen",
@@ -9259,7 +9259,7 @@
     "skillCount": 11,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 4759,
+    "stars": 4760,
     "topics": [
       "agent-skills",
       "ai-humanizer",
@@ -9274,7 +9274,7 @@
     "pushedAt": "2026-09-17T11:27:52Z",
     "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
     "repoId": 1360725349,
-    "gain": 207
+    "gain": 208
   },
   {
     "id": "zebbern/claude-code-guide",
@@ -9373,7 +9373,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 4664,
+    "stars": 4663,
     "topics": [
       "agent-skill",
       "ai-agent",
@@ -9394,7 +9394,7 @@
     "pushedAt": "2026-10-21T03:53:41Z",
     "avatar": "https://avatars.githubusercontent.com/u/30619280?v=4",
     "repoId": 1285705904,
-    "gain": 41
+    "gain": 40
   },
   {
     "id": "jangviktor-web/nihaixia",
@@ -9466,7 +9466,7 @@
     "skillCount": 739,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 4590,
+    "stars": 4591,
     "topics": [
       "agent-skills",
       "agentic-ai",
@@ -9488,7 +9488,7 @@
     "pushedAt": "2026-12-21T23:10:00Z",
     "avatar": "https://avatars.githubusercontent.com/u/1728152?v=4",
     "repoId": 1167034425,
-    "gain": 117
+    "gain": 118
   },
   {
     "id": "xianyu110/awesome-openclaw-tutorial",
@@ -9739,7 +9739,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 4254,
+    "stars": 4256,
     "topics": [
       "agent-skills",
       "animation",
@@ -9754,7 +9754,7 @@
     "pushedAt": "2026-10-31T12:49:35Z",
     "avatar": "https://avatars.githubusercontent.com/u/77217706?v=4",
     "repoId": 1438029127,
-    "gain": 271
+    "gain": 273
   },
   {
     "id": "rebelytics/one-skill-to-rule-them-all",
@@ -9828,7 +9828,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 4232,
+    "stars": 4234,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -9854,7 +9854,7 @@
     "pushedAt": "2026-12-21T06:24:14Z",
     "avatar": "https://avatars.githubusercontent.com/u/18239147?v=4",
     "repoId": 1361693766,
-    "gain": 109
+    "gain": 111
   },
   {
     "id": "muxuuu/serenity-skill",
@@ -9998,7 +9998,7 @@
     "skillCount": 0,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 4151,
+    "stars": 4154,
     "topics": [
       "agent-skills",
       "awesome-list",
@@ -10016,7 +10016,7 @@
     "pushedAt": "2026-12-22T15:35:13Z",
     "avatar": "https://avatars.githubusercontent.com/u/24306647?v=4",
     "repoId": 1390088311,
-    "gain": 243
+    "gain": 246
   },
   {
     "id": "aipoch/open-science",
@@ -10173,7 +10173,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 4082,
+    "stars": 4083,
     "topics": [
       "agent-skills",
       "code-generator",
@@ -10199,7 +10199,7 @@
     "pushedAt": "2026-12-23T00:14:49Z",
     "avatar": "https://avatars.githubusercontent.com/u/326153011?v=4",
     "repoId": 189179081,
-    "gain": 4
+    "gain": 5
   },
   {
     "id": "Ar9av/obsidian-wiki",
@@ -10452,7 +10452,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3916,
+    "stars": 3919,
     "avatar": "https://avatars.githubusercontent.com/u/114428061?v=4",
     "topics": [
       "2d-animation",
@@ -10478,7 +10478,7 @@
     "license": "AGPL-3.0",
     "pushedAt": "2026-12-22T08:54:05Z",
     "repoId": 1489850156,
-    "gain": 429
+    "gain": 432
   },
   {
     "id": "ljagiello/ctf-skills",
@@ -10542,14 +10542,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3908,
+    "stars": 3909,
     "topics": [],
     "language": "HTML",
     "license": "MIT",
     "pushedAt": "2026-09-15T04:45:32Z",
     "avatar": "https://avatars.githubusercontent.com/u/195518959?v=4",
     "repoId": 1358561036,
-    "gain": 109
+    "gain": 110
   },
   {
     "id": "yanliudesign/mono-color-skill",
@@ -10709,7 +10709,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3864,
+    "stars": 3865,
     "topics": [
       "agent-cli",
       "ai-agent",
@@ -10737,7 +10737,7 @@
     "pushedAt": "2026-12-04T03:39:49Z",
     "avatar": "https://avatars.githubusercontent.com/u/24422856?v=4",
     "repoId": 1132020002,
-    "gain": 16
+    "gain": 17
   },
   {
     "id": "nanaism/yomiyasu",
@@ -10761,7 +10761,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3852,
+    "stars": 3853,
     "topics": [
       "agent-skills",
       "ai-writing",
@@ -10783,7 +10783,7 @@
     "pushedAt": "2026-12-19T16:11:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/72681409?v=4",
     "repoId": 1397771878,
-    "gain": 59
+    "gain": 60
   },
   {
     "id": "sybil-solutions/inference-optimisation-skill",
@@ -10841,14 +10841,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3838,
+    "stars": 3839,
     "topics": [],
     "language": "Python",
     "license": "",
     "pushedAt": "2026-11-23T08:51:21Z",
     "avatar": "https://avatars.githubusercontent.com/u/348156401?v=4",
     "repoId": 1434017230,
-    "gain": 572
+    "gain": 573
   },
   {
     "id": "alchaincyf/huashu-motion",
@@ -10868,7 +10868,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3825,
+    "stars": 3826,
     "topics": [
       "agent-skills",
       "animation",
@@ -10889,7 +10889,7 @@
     "pushedAt": "2026-12-10T12:34:19Z",
     "avatar": "https://avatars.githubusercontent.com/u/127714341?v=4",
     "repoId": 1424340323,
-    "gain": 96
+    "gain": 97
   },
   {
     "id": "gotalab/cc-sdd",
@@ -10980,6 +10980,48 @@
     "gain": 8
   },
   {
+    "id": "Owl-Listener/designer-skills",
+    "name": "designer-skills",
+    "repo": "Owl-Listener/designer-skills",
+    "path": "",
+    "url": "https://github.com/Owl-Listener/designer-skills",
+    "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add Owl-Listener/designer-skills"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add Owl-Listener/designer-skills"
+      }
+    ],
+    "kind": "collection",
+    "category": "design",
+    "skillCount": 111,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 3770,
+    "topics": [
+      "agentic",
+      "agentic-ai",
+      "ai",
+      "ai-tools",
+      "claude-code",
+      "design-system",
+      "design-systems",
+      "prompt-engineering",
+      "skills",
+      "ux-design"
+    ],
+    "language": "Markdown",
+    "license": "MIT",
+    "pushedAt": "2026-11-30T23:30:15Z",
+    "avatar": "https://avatars.githubusercontent.com/u/200631076?v=4",
+    "repoId": 1175316550,
+    "gain": 51
+  },
+  {
     "id": "browserbase/skills",
     "name": "skills",
     "repo": "browserbase/skills",
@@ -11009,48 +11051,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/158221360?v=4",
     "repoId": 1074669117,
     "gain": 3
-  },
-  {
-    "id": "Owl-Listener/designer-skills",
-    "name": "designer-skills",
-    "repo": "Owl-Listener/designer-skills",
-    "path": "",
-    "url": "https://github.com/Owl-Listener/designer-skills",
-    "description": "Designer Skills Collection: agentic skills, commands, and plugins for design — from research to systems, UI, interaction, and delivery.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add Owl-Listener/designer-skills"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add Owl-Listener/designer-skills"
-      }
-    ],
-    "kind": "collection",
-    "category": "design",
-    "skillCount": 111,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 3769,
-    "topics": [
-      "agentic",
-      "agentic-ai",
-      "ai",
-      "ai-tools",
-      "claude-code",
-      "design-system",
-      "design-systems",
-      "prompt-engineering",
-      "skills",
-      "ux-design"
-    ],
-    "language": "Markdown",
-    "license": "MIT",
-    "pushedAt": "2026-11-30T23:30:15Z",
-    "avatar": "https://avatars.githubusercontent.com/u/200631076?v=4",
-    "repoId": 1175316550,
-    "gain": 50
   },
   {
     "id": "glitternetwork/pinme",
@@ -11117,7 +11117,7 @@
     "skillCount": 202,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3751,
+    "stars": 3753,
     "topics": [
       "agent-skills",
       "ai-skills",
@@ -11141,7 +11141,7 @@
     "pushedAt": "2026-12-19T17:00:48Z",
     "avatar": "https://avatars.githubusercontent.com/u/138923546?v=4",
     "repoId": 1145158024,
-    "gain": 252
+    "gain": 254
   },
   {
     "id": "0xsline/OpenChatCut",
@@ -11209,14 +11209,14 @@
     "skillCount": 29,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3731,
+    "stars": 3732,
     "topics": [],
     "language": "",
     "license": "MIT",
     "pushedAt": "2026-06-19T07:20:29Z",
     "avatar": "https://avatars.githubusercontent.com/u/69947192?v=4",
     "repoId": 1145879202,
-    "gain": 86
+    "gain": 87
   },
   {
     "id": "himself65/finance-skills",
@@ -11276,7 +11276,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3713,
+    "stars": 3714,
     "topics": [
       "ai",
       "ai-video",
@@ -11301,7 +11301,7 @@
     "pushedAt": "2026-10-05T16:15:11Z",
     "avatar": "https://avatars.githubusercontent.com/u/68321694?v=4",
     "repoId": 1296647613,
-    "gain": 85
+    "gain": 86
   },
   {
     "id": "aiwithremy/claude-skills-llm-council",
@@ -11347,7 +11347,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3674,
+    "stars": 3677,
     "topics": [
       "agent-skills",
       "ai-drama",
@@ -11375,7 +11375,7 @@
     "pushedAt": "2026-12-22T00:00:51Z",
     "avatar": "https://avatars.githubusercontent.com/u/20830358?v=4",
     "repoId": 1417945786,
-    "gain": 163
+    "gain": 166
   },
   {
     "id": "maxrave-dev/kotlin-footguns",
@@ -11399,7 +11399,7 @@
     "skillCount": 11,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3613,
+    "stars": 3614,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -11415,7 +11415,7 @@
     "pushedAt": "2026-10-29T04:27:53Z",
     "avatar": "https://avatars.githubusercontent.com/u/113747128?v=4",
     "repoId": 1340481439,
-    "gain": 223
+    "gain": 224
   },
   {
     "id": "artemnovitckii/claude-animation-skills",
@@ -11439,7 +11439,7 @@
     "skillCount": 16,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3596,
+    "stars": 3600,
     "topics": [
       "animation",
       "claude-code",
@@ -11456,7 +11456,7 @@
     "pushedAt": "2026-12-14T01:59:55Z",
     "avatar": "https://avatars.githubusercontent.com/u/52527600?v=4",
     "repoId": 1441434221,
-    "gain": 681
+    "gain": 685
   },
   {
     "id": "larashero3-dotcom/writing-dna-skill",
@@ -11813,14 +11813,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3456,
+    "stars": 3460,
     "topics": [],
     "language": "JavaScript",
     "license": "MIT",
     "pushedAt": "2026-12-19T17:03:18Z",
     "avatar": "https://avatars.githubusercontent.com/u/215908419?v=4",
     "repoId": 1482853152,
-    "gain": 388
+    "gain": 392
   },
   {
     "id": "taishi-i/awesome-ChatGPT-repositories",
@@ -11926,7 +11926,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3402,
+    "stars": 3403,
     "topics": [
       "agent-skill",
       "agent-skills",
@@ -11953,7 +11953,7 @@
     "pushedAt": "2026-12-05T12:21:38Z",
     "avatar": "https://avatars.githubusercontent.com/u/57465570?v=4",
     "repoId": 1326654671,
-    "gain": 47
+    "gain": 48
   },
   {
     "id": "DozenTwelve/Papermorph",
@@ -11973,7 +11973,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3381,
+    "stars": 3382,
     "topics": [
       "ai-agents",
       "ai-education",
@@ -11992,7 +11992,40 @@
     "pushedAt": "2026-12-21T03:13:23Z",
     "avatar": "https://avatars.githubusercontent.com/u/26440117?v=4",
     "repoId": 1402525166,
-    "gain": 168
+    "gain": 169
+  },
+  {
+    "id": "snyk/agent-scan",
+    "name": "agent-scan",
+    "repo": "snyk/agent-scan",
+    "path": "",
+    "url": "https://github.com/snyk/agent-scan",
+    "description": "Security scanner for AI agents, MCP servers and agent skills.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add snyk/agent-scan"
+      }
+    ],
+    "kind": "collection",
+    "category": "security",
+    "skillCount": 21,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 3379,
+    "topics": [
+      "agent",
+      "ai",
+      "mcp",
+      "modelcontextprotocol",
+      "security"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushedAt": "2026-12-22T16:19:42Z",
+    "avatar": "https://avatars.githubusercontent.com/u/12959162?v=4",
+    "repoId": 962024783,
+    "gain": 20
   },
   {
     "id": "lackeyjb/playwright-skill",
@@ -12035,39 +12068,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/9823496?v=4",
     "repoId": 1079469057,
     "gain": 11
-  },
-  {
-    "id": "snyk/agent-scan",
-    "name": "agent-scan",
-    "repo": "snyk/agent-scan",
-    "path": "",
-    "url": "https://github.com/snyk/agent-scan",
-    "description": "Security scanner for AI agents, MCP servers and agent skills.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add snyk/agent-scan"
-      }
-    ],
-    "kind": "collection",
-    "category": "security",
-    "skillCount": 21,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 3378,
-    "topics": [
-      "agent",
-      "ai",
-      "mcp",
-      "modelcontextprotocol",
-      "security"
-    ],
-    "language": "Python",
-    "license": "Apache-2.0",
-    "pushedAt": "2026-12-22T16:19:42Z",
-    "avatar": "https://avatars.githubusercontent.com/u/12959162?v=4",
-    "repoId": 962024783,
-    "gain": 19
   },
   {
     "id": "caru-ini/stack-diagram",
@@ -12380,6 +12380,46 @@
     "gain": 28
   },
   {
+    "id": "DenisSergeevitch/ex-ussr-kinship-research",
+    "name": "ex-ussr-kinship-research",
+    "repo": "DenisSergeevitch/ex-ussr-kinship-research",
+    "path": "",
+    "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+    "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add DenisSergeevitch/ex-ussr-kinship-research"
+      },
+      {
+        "via": "git",
+        "cmd": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research ~/.claude/skills/ex-ussr-kinship-research"
+      }
+    ],
+    "kind": "skill",
+    "category": "data",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 3307,
+    "topics": [
+      "agent-skills",
+      "archives",
+      "claude-code",
+      "codex",
+      "family-history",
+      "familysearch",
+      "genealogy",
+      "ussr"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushedAt": "2026-12-22T21:13:18Z",
+    "avatar": "https://avatars.githubusercontent.com/u/2140110?v=4",
+    "repoId": 1433057196,
+    "gain": 216
+  },
+  {
     "id": "signerlabs/ShipSwift",
     "name": "ShipSwift",
     "repo": "signerlabs/ShipSwift",
@@ -12397,7 +12437,7 @@
     "skillCount": 3,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3305,
+    "stars": 3306,
     "topics": [
       "agent-skills",
       "ai",
@@ -12420,47 +12460,7 @@
     "pushedAt": "2026-11-12T03:56:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/128497351?v=4",
     "repoId": 1116604175,
-    "gain": 6
-  },
-  {
-    "id": "DenisSergeevitch/ex-ussr-kinship-research",
-    "name": "ex-ussr-kinship-research",
-    "repo": "DenisSergeevitch/ex-ussr-kinship-research",
-    "path": "",
-    "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
-    "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add DenisSergeevitch/ex-ussr-kinship-research"
-      },
-      {
-        "via": "git",
-        "cmd": "git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research ~/.claude/skills/ex-ussr-kinship-research"
-      }
-    ],
-    "kind": "skill",
-    "category": "data",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 3304,
-    "topics": [
-      "agent-skills",
-      "archives",
-      "claude-code",
-      "codex",
-      "family-history",
-      "familysearch",
-      "genealogy",
-      "ussr"
-    ],
-    "language": "Python",
-    "license": "MIT",
-    "pushedAt": "2026-12-22T21:13:18Z",
-    "avatar": "https://avatars.githubusercontent.com/u/2140110?v=4",
-    "repoId": 1433057196,
-    "gain": 213
+    "gain": 7
   },
   {
     "id": "aaron-he-zhu/aaron-marketing-skills",
@@ -12644,7 +12644,7 @@
     "skillCount": 33,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 3185,
+    "stars": 3186,
     "topics": [
       "agent-skills",
       "ai",
@@ -12672,7 +12672,7 @@
     "pushedAt": "2026-12-15T13:38:27Z",
     "avatar": "https://avatars.githubusercontent.com/u/223140489?v=4",
     "repoId": 1160406193,
-    "gain": 59
+    "gain": 60
   },
   {
     "id": "RKiding/Awesome-finance-skills",
@@ -12831,6 +12831,54 @@
     "gain": 11
   },
   {
+    "id": "danielwh2/ply2d",
+    "name": "sprite-stacking",
+    "repo": "danielwh2/ply2d",
+    "path": "skills/sprite-stacking",
+    "url": "https://github.com/danielwh2/ply2d/tree/HEAD/skills/sprite-stacking",
+    "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add danielwh2/ply2d"
+      }
+    ],
+    "kind": "skill",
+    "category": "dev",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 3045,
+    "topics": [
+      "agent-skills",
+      "aseprite",
+      "canvas",
+      "claude-code",
+      "codex",
+      "cursor",
+      "fake-3d",
+      "game-engine",
+      "gamedev",
+      "gltf",
+      "godot",
+      "isometric",
+      "magicavoxel",
+      "phaser",
+      "pixel-art",
+      "react",
+      "sprite-stacking",
+      "typescript",
+      "unity",
+      "voxel"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushedAt": "2026-12-17T23:12:35Z",
+    "avatar": "https://avatars.githubusercontent.com/u/51721416?v=4",
+    "repoId": 1465531278,
+    "gain": 543
+  },
+  {
     "id": "hotcoffeeshake/tong-jincheng-skill",
     "name": "tong-jincheng-skill",
     "repo": "hotcoffeeshake/tong-jincheng-skill",
@@ -12870,54 +12918,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/153452553?v=4",
     "repoId": 1202158137,
     "gain": 11
-  },
-  {
-    "id": "danielwh2/ply2d",
-    "name": "sprite-stacking",
-    "repo": "danielwh2/ply2d",
-    "path": "skills/sprite-stacking",
-    "url": "https://github.com/danielwh2/ply2d/tree/HEAD/skills/sprite-stacking",
-    "description": "Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add danielwh2/ply2d"
-      }
-    ],
-    "kind": "skill",
-    "category": "dev",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 3039,
-    "topics": [
-      "agent-skills",
-      "aseprite",
-      "canvas",
-      "claude-code",
-      "codex",
-      "cursor",
-      "fake-3d",
-      "game-engine",
-      "gamedev",
-      "gltf",
-      "godot",
-      "isometric",
-      "magicavoxel",
-      "phaser",
-      "pixel-art",
-      "react",
-      "sprite-stacking",
-      "typescript",
-      "unity",
-      "voxel"
-    ],
-    "language": "TypeScript",
-    "license": "MIT",
-    "pushedAt": "2026-12-17T23:12:35Z",
-    "avatar": "https://avatars.githubusercontent.com/u/51721416?v=4",
-    "repoId": 1465531278,
-    "gain": 537
   },
   {
     "id": "vibe-motion/skills",
@@ -13068,14 +13068,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2967,
+    "stars": 2968,
     "topics": [],
     "language": "",
     "license": "MIT",
     "pushedAt": "2026-11-10T06:19:59Z",
     "avatar": "https://avatars.githubusercontent.com/u/4389660?v=4",
     "repoId": 1198074335,
-    "gain": 8
+    "gain": 9
   },
   {
     "id": "Tiger3807861189/J-Space-Cognition-Suite",
@@ -13384,7 +13384,7 @@
     "skillCount": 15,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2902,
+    "stars": 2904,
     "topics": [
       "agent-skill",
       "ai-video",
@@ -13412,7 +13412,7 @@
     "pushedAt": "2026-12-22T07:43:20Z",
     "avatar": "https://avatars.githubusercontent.com/u/131418633?v=4",
     "repoId": 1347550908,
-    "gain": 40
+    "gain": 42
   },
   {
     "id": "Mahanaicoach/google-maps-scraper-kit",
@@ -13432,7 +13432,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2891,
+    "stars": 2892,
     "topics": [
       "agent-skills",
       "b2b-leads",
@@ -13460,7 +13460,7 @@
     "pushedAt": "2026-12-04T15:20:21Z",
     "avatar": "https://avatars.githubusercontent.com/u/260144904?v=4",
     "repoId": 1275972890,
-    "gain": 47
+    "gain": 48
   },
   {
     "id": "heshengtao/super-agent-party",
@@ -13591,7 +13591,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2820,
+    "stars": 2821,
     "topics": [
       "ai-animation",
       "ai-design-tools",
@@ -13619,7 +13619,7 @@
     "pushedAt": "2026-12-10T16:00:20Z",
     "avatar": "https://avatars.githubusercontent.com/u/64394910?v=4",
     "repoId": 1266923310,
-    "gain": 17
+    "gain": 18
   },
   {
     "id": "andrew-babo/muse4ai",
@@ -13639,7 +13639,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2811,
+    "stars": 2810,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -13667,7 +13667,7 @@
     "pushedAt": "2026-12-22T03:27:49Z",
     "avatar": "https://avatars.githubusercontent.com/u/204065716?v=4",
     "repoId": 1444635695,
-    "gain": 123
+    "gain": 122
   },
   {
     "id": "threerocks/hand-drawn-styles",
@@ -13836,7 +13836,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2765,
+    "stars": 2766,
     "topics": [
       "academic-writing",
       "agent-skill",
@@ -13850,7 +13850,7 @@
     "pushedAt": "2026-10-17T14:11:48Z",
     "avatar": "https://avatars.githubusercontent.com/u/90394100?v=4",
     "repoId": 1277597194,
-    "gain": 105
+    "gain": 106
   },
   {
     "id": "Weizhena/Deep-Research-skills",
@@ -13986,7 +13986,7 @@
     "skillCount": 0,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2696,
+    "stars": 2698,
     "topics": [
       "ai-games",
       "ai-generated",
@@ -14014,7 +14014,7 @@
     "pushedAt": "2026-12-12T01:42:37Z",
     "avatar": "https://avatars.githubusercontent.com/u/20851413?v=4",
     "repoId": 1452733335,
-    "gain": 90
+    "gain": 92
   },
   {
     "id": "Jakeschincariol/trader-skill",
@@ -14038,7 +14038,7 @@
     "skillCount": 11,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2693,
+    "stars": 2694,
     "topics": [
       "13f",
       "claude",
@@ -14051,7 +14051,7 @@
     "pushedAt": "2026-10-14T21:13:22Z",
     "avatar": "https://avatars.githubusercontent.com/u/196724947?v=4",
     "repoId": 1419857441,
-    "gain": 114
+    "gain": 115
   },
   {
     "id": "Illyism/seo-skills",
@@ -14289,14 +14289,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2634,
+    "stars": 2635,
     "topics": [],
     "language": "HTML",
     "license": "MIT",
     "pushedAt": "2026-09-22T10:13:34Z",
     "avatar": "https://avatars.githubusercontent.com/u/16514704?v=4",
     "repoId": 1307486190,
-    "gain": 11
+    "gain": 12
   },
   {
     "id": "deusyu/translate-book",
@@ -14342,6 +14342,55 @@
     "gain": 35
   },
   {
+    "id": "Aaryan1524/Visualize",
+    "name": "Visualize",
+    "repo": "Aaryan1524/Visualize",
+    "path": "",
+    "url": "https://github.com/Aaryan1524/Visualize",
+    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add Aaryan1524/Visualize"
+      },
+      {
+        "via": "git",
+        "cmd": "git clone https://github.com/Aaryan1524/Visualize ~/.claude/skills/Visualize"
+      }
+    ],
+    "kind": "skill",
+    "category": "design",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 2594,
+    "topics": [
+      "3d",
+      "agent-skill",
+      "agent-skills",
+      "algorithms",
+      "animation",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "data-structures",
+      "education",
+      "explainer",
+      "explorable-explanations",
+      "interactive-learning",
+      "svg",
+      "text-to-speech",
+      "threejs",
+      "visualization"
+    ],
+    "language": "HTML",
+    "license": "MIT",
+    "pushedAt": "2026-12-23T00:28:25Z",
+    "avatar": "https://avatars.githubusercontent.com/u/204948893?v=4",
+    "repoId": 1453357079,
+    "gain": 481
+  },
+  {
     "id": "gitkb/meta",
     "name": "meta",
     "repo": "gitkb/meta",
@@ -14380,55 +14429,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/205558453?v=4",
     "repoId": 76408906,
     "gain": 45
-  },
-  {
-    "id": "Aaryan1524/Visualize",
-    "name": "Visualize",
-    "repo": "Aaryan1524/Visualize",
-    "path": "",
-    "url": "https://github.com/Aaryan1524/Visualize",
-    "description": "An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add Aaryan1524/Visualize"
-      },
-      {
-        "via": "git",
-        "cmd": "git clone https://github.com/Aaryan1524/Visualize ~/.claude/skills/Visualize"
-      }
-    ],
-    "kind": "skill",
-    "category": "design",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 2590,
-    "topics": [
-      "3d",
-      "agent-skill",
-      "agent-skills",
-      "algorithms",
-      "animation",
-      "claude-code",
-      "claude-skills",
-      "codex",
-      "data-structures",
-      "education",
-      "explainer",
-      "explorable-explanations",
-      "interactive-learning",
-      "svg",
-      "text-to-speech",
-      "threejs",
-      "visualization"
-    ],
-    "language": "HTML",
-    "license": "MIT",
-    "pushedAt": "2026-12-23T00:28:25Z",
-    "avatar": "https://avatars.githubusercontent.com/u/204948893?v=4",
-    "repoId": 1453357079,
-    "gain": 477
   },
   {
     "id": "Claude-Guardian/Claude-Guardian",
@@ -14996,7 +14996,7 @@
     "skillCount": 27,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2401,
+    "stars": 2402,
     "topics": [
       "ai",
       "skills"
@@ -15006,7 +15006,7 @@
     "pushedAt": "2026-11-24T10:49:52Z",
     "avatar": "https://avatars.githubusercontent.com/u/860985?v=4",
     "repoId": 1359120685,
-    "gain": 49
+    "gain": 50
   },
   {
     "id": "rmyndharis/antigravity-skills",
@@ -15060,7 +15060,7 @@
     "skillCount": 3,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2382,
+    "stars": 2383,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -15078,7 +15078,7 @@
     "pushedAt": "2026-12-11T02:04:47Z",
     "avatar": "https://avatars.githubusercontent.com/u/41390763?v=4",
     "repoId": 1430513158,
-    "gain": 53
+    "gain": 54
   },
   {
     "id": "datopian/portaljs",
@@ -15148,7 +15148,7 @@
     "skillCount": 3,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2376,
+    "stars": 2377,
     "topics": [
       "agent-skills",
       "chinese-astrology",
@@ -15163,7 +15163,7 @@
     "pushedAt": "2026-12-06T03:15:32Z",
     "avatar": "https://avatars.githubusercontent.com/u/65760999?v=4",
     "repoId": 1191558200,
-    "gain": 34
+    "gain": 35
   },
   {
     "id": "Tejashmakwana/motionmaxxing",
@@ -15715,7 +15715,7 @@
     "skillCount": 3479,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2277,
+    "stars": 2278,
     "topics": [
       "agent-skills",
       "agentskills",
@@ -15738,7 +15738,7 @@
     "pushedAt": "2026-12-19T10:45:43Z",
     "avatar": "https://avatars.githubusercontent.com/u/121472001?v=4",
     "repoId": 1170326509,
-    "gain": 9
+    "gain": 10
   },
   {
     "id": "mrgoonie/claudekit-skills",
@@ -15954,7 +15954,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2175,
+    "stars": 2176,
     "topics": [
       "agent-skill",
       "broll",
@@ -15967,7 +15967,7 @@
     "pushedAt": "2026-07-15T12:50:50Z",
     "avatar": "https://avatars.githubusercontent.com/u/176493563?v=4",
     "repoId": 1301607598,
-    "gain": 19
+    "gain": 20
   },
   {
     "id": "aipoch/medical-research-skills",
@@ -16028,7 +16028,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2161,
+    "stars": 2162,
     "topics": [
       "agent-skills",
       "animation",
@@ -16043,7 +16043,7 @@
     "pushedAt": "2026-11-05T07:56:11Z",
     "avatar": "https://avatars.githubusercontent.com/u/258454528?v=4",
     "repoId": 1438282469,
-    "gain": 70
+    "gain": 71
   },
   {
     "id": "ai4s-research/open-science",
@@ -16115,7 +16115,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2154,
+    "stars": 2155,
     "topics": [
       "agent-skills",
       "claude-code",
@@ -16135,7 +16135,7 @@
     "pushedAt": "2026-12-22T06:29:16Z",
     "avatar": "https://avatars.githubusercontent.com/u/220589404?v=4",
     "repoId": 1457605310,
-    "gain": 659
+    "gain": 660
   },
   {
     "id": "liangdabiao/ecom-details-image",
@@ -16235,7 +16235,7 @@
     "skillCount": 11,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2130,
+    "stars": 2131,
     "topics": [
       "ai-skills",
       "bom-management",
@@ -16260,7 +16260,7 @@
     "pushedAt": "2026-12-22T19:02:04Z",
     "avatar": "https://avatars.githubusercontent.com/u/161774?v=4",
     "repoId": 1176559390,
-    "gain": 48
+    "gain": 49
   },
   {
     "id": "SpaceZephyr/creator-buddy",
@@ -16312,7 +16312,7 @@
     "source": "auto",
     "addedAt": "2026-12-11",
     "repoId": 1448751736,
-    "stars": 2125,
+    "stars": 2126,
     "avatar": "https://avatars.githubusercontent.com/u/5923859?v=4",
     "topics": [
       "agent-skills",
@@ -16329,7 +16329,7 @@
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2026-12-20T03:26:07Z",
-    "gain": 698
+    "gain": 699
   },
   {
     "id": "OpenOSINT/OpenOSINT",
@@ -16434,7 +16434,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2115,
+    "stars": 2116,
     "topics": [
       "agent-skill",
       "agent-skills",
@@ -16458,7 +16458,53 @@
     "pushedAt": "2026-12-17T14:49:57Z",
     "avatar": "https://avatars.githubusercontent.com/u/57465570?v=4",
     "repoId": 1298998324,
-    "gain": 18
+    "gain": 19
+  },
+  {
+    "id": "HeyChengC/vibe-knowledge-film",
+    "name": "vibe-knowledge-film",
+    "repo": "HeyChengC/vibe-knowledge-film",
+    "path": "",
+    "url": "https://github.com/HeyChengC/vibe-knowledge-film",
+    "description": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add HeyChengC/vibe-knowledge-film"
+      },
+      {
+        "via": "git",
+        "cmd": "git clone https://github.com/HeyChengC/vibe-knowledge-film ~/.claude/skills/vibe-knowledge-film"
+      }
+    ],
+    "kind": "skill",
+    "category": "dev",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 2091,
+    "topics": [
+      "agent-skills",
+      "ai-video",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "douyin",
+      "explainer-video",
+      "knowledge-video",
+      "motion-graphics",
+      "playwright",
+      "short-video",
+      "skill",
+      "text-to-video",
+      "video-generation"
+    ],
+    "language": "JavaScript",
+    "license": "",
+    "pushedAt": "2026-12-02T16:08:13Z",
+    "avatar": "https://avatars.githubusercontent.com/u/225344205?v=4",
+    "repoId": 1407571878,
+    "gain": 93
   },
   {
     "id": "c2g-dev/city2graph",
@@ -16507,52 +16553,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/142881970?v=4",
     "repoId": 918287261,
     "gain": 4
-  },
-  {
-    "id": "HeyChengC/vibe-knowledge-film",
-    "name": "vibe-knowledge-film",
-    "repo": "HeyChengC/vibe-knowledge-film",
-    "path": "",
-    "url": "https://github.com/HeyChengC/vibe-knowledge-film",
-    "description": "抖音爆款Vibe知识大赏知识短片skill，深度拆解爆款视频，复刻画风，导演分镜表，自动配音效，一键出片",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add HeyChengC/vibe-knowledge-film"
-      },
-      {
-        "via": "git",
-        "cmd": "git clone https://github.com/HeyChengC/vibe-knowledge-film ~/.claude/skills/vibe-knowledge-film"
-      }
-    ],
-    "kind": "skill",
-    "category": "dev",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 2089,
-    "topics": [
-      "agent-skills",
-      "ai-video",
-      "claude-code",
-      "claude-skills",
-      "codex",
-      "douyin",
-      "explainer-video",
-      "knowledge-video",
-      "motion-graphics",
-      "playwright",
-      "short-video",
-      "skill",
-      "text-to-video",
-      "video-generation"
-    ],
-    "language": "JavaScript",
-    "license": "",
-    "pushedAt": "2026-12-02T16:08:13Z",
-    "avatar": "https://avatars.githubusercontent.com/u/225344205?v=4",
-    "repoId": 1407571878,
-    "gain": 91
   },
   {
     "id": "Trystan-SA/product-engineer-skills",
@@ -16692,7 +16692,7 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2068,
+    "stars": 2069,
     "topics": [
       "agent-skills",
       "astro",
@@ -16712,7 +16712,7 @@
     "pushedAt": "2026-12-22T20:37:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/68253526?v=4",
     "repoId": 1414876018,
-    "gain": 72
+    "gain": 73
   },
   {
     "id": "xu-xiang/everything-claude-code-zh",
@@ -16757,6 +16757,58 @@
     "gain": -1
   },
   {
+    "id": "komako-workshop/stringers",
+    "name": "stringers",
+    "repo": "komako-workshop/stringers",
+    "path": "skills/stringers",
+    "url": "https://github.com/komako-workshop/stringers/tree/HEAD/skills/stringers",
+    "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add komako-workshop/stringers"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add komako-workshop/stringers"
+      }
+    ],
+    "kind": "skill",
+    "category": "design",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-14",
+    "repoId": 1445587113,
+    "stars": 2049,
+    "avatar": "https://avatars.githubusercontent.com/u/4157988?v=4",
+    "topics": [
+      "agent-skills",
+      "app-store",
+      "app-store-review",
+      "claude-code",
+      "codex",
+      "cursor",
+      "design-md",
+      "developer-tools",
+      "expo",
+      "flutter",
+      "indie-hacker",
+      "ios-animations",
+      "ios-design",
+      "mcp",
+      "mcp-server",
+      "mobile-ui",
+      "onboarding",
+      "paywall",
+      "react-native",
+      "swiftui"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushedAt": "2026-12-23T00:27:40Z",
+    "gain": 636
+  },
+  {
     "id": "XiaoMaColtAI/math-modeling-skill",
     "name": "math-modeling-skill",
     "repo": "XiaoMaColtAI/math-modeling-skill",
@@ -16793,58 +16845,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/153588766?v=4",
     "repoId": 1140988056,
     "gain": 11
-  },
-  {
-    "id": "komako-workshop/stringers",
-    "name": "stringers",
-    "repo": "komako-workshop/stringers",
-    "path": "skills/stringers",
-    "url": "https://github.com/komako-workshop/stringers/tree/HEAD/skills/stringers",
-    "description": "The open-source indie mobile app stack for AI agents: 300+ iOS UI styles, 100 60fps SwiftUI/Expo motions, 166 paywalls, 1,000 ASO storefronts, 814 video ads, preflight CLI & 520k-app MCP.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add komako-workshop/stringers"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add komako-workshop/stringers"
-      }
-    ],
-    "kind": "skill",
-    "category": "design",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-14",
-    "repoId": 1445587113,
-    "stars": 2046,
-    "avatar": "https://avatars.githubusercontent.com/u/4157988?v=4",
-    "topics": [
-      "agent-skills",
-      "app-store",
-      "app-store-review",
-      "claude-code",
-      "codex",
-      "cursor",
-      "design-md",
-      "developer-tools",
-      "expo",
-      "flutter",
-      "indie-hacker",
-      "ios-animations",
-      "ios-design",
-      "mcp",
-      "mcp-server",
-      "mobile-ui",
-      "onboarding",
-      "paywall",
-      "react-native",
-      "swiftui"
-    ],
-    "language": "Python",
-    "license": "MIT",
-    "pushedAt": "2026-12-23T00:27:40Z",
-    "gain": 633
   },
   {
     "id": "BayramAnnakov/claude-reflect",
@@ -16901,7 +16901,7 @@
     "skillCount": 14,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 2034,
+    "stars": 2042,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -16923,9 +16923,103 @@
     "language": "TypeScript",
     "license": "Apache-2.0",
     "pushedAt": "2026-12-23T00:18:10Z",
-    "gain": 384,
+    "gain": 392,
     "repoId": 1460814476,
     "avatar": "https://avatars.githubusercontent.com/u/355910190?v=4"
+  },
+  {
+    "id": "everyinfra/seo-skills",
+    "name": "seo-skills",
+    "repo": "everyinfra/seo-skills",
+    "path": "skills/seo-suite",
+    "url": "https://github.com/everyinfra/seo-skills/tree/HEAD/skills/seo-suite",
+    "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add everyinfra/seo-skills"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add everyinfra/seo-skills"
+      }
+    ],
+    "kind": "skill",
+    "category": "data",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 2034,
+    "topics": [
+      "agent-skills",
+      "ai-seo",
+      "answer-engine-optimization",
+      "backlinks",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "everyinfra",
+      "generative-engine-optimization",
+      "geo",
+      "international-seo",
+      "keyword-research",
+      "llms-txt",
+      "naver",
+      "schema-markup",
+      "seo",
+      "skill-md",
+      "technical-seo",
+      "yandex"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushedAt": "2026-12-22T07:30:38Z",
+    "avatar": "https://avatars.githubusercontent.com/u/323717411?v=4",
+    "repoId": 1393831015,
+    "gain": 415
+  },
+  {
+    "id": "axoviq-ai/synthadoc",
+    "name": "synthadoc",
+    "repo": "axoviq-ai/synthadoc",
+    "path": "",
+    "url": "https://github.com/axoviq-ai/synthadoc",
+    "description": "Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, local-first wikis. A transparent, human-readable alternative to traditional RAG, which can be self-managed and self-improved without the use of any tools.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add axoviq-ai/synthadoc"
+      }
+    ],
+    "kind": "collection",
+    "category": "data",
+    "skillCount": 10,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 2030,
+    "topics": [
+      "agent-skills",
+      "agentic-ai",
+      "cli-tool",
+      "domain-adaptation",
+      "enterprise",
+      "enterprise-solutions",
+      "knowledge-graph",
+      "local-llm",
+      "obsidian-md",
+      "obsidian-plugin",
+      "personal-knowledge-management",
+      "pkm",
+      "rag-alternative",
+      "synthetic",
+      "synthetic-data"
+    ],
+    "language": "Python",
+    "license": "AGPL-3.0",
+    "pushedAt": "2026-12-22T18:54:09Z",
+    "avatar": "https://avatars.githubusercontent.com/u/275206488?v=4",
+    "repoId": 1207529559,
+    "gain": 65
   },
   {
     "id": "composio-community/awesome-claude-plugins",
@@ -16961,100 +17055,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/267807433?v=4",
     "repoId": 1080989149,
     "gain": 2
-  },
-  {
-    "id": "axoviq-ai/synthadoc",
-    "name": "synthadoc",
-    "repo": "axoviq-ai/synthadoc",
-    "path": "",
-    "url": "https://github.com/axoviq-ai/synthadoc",
-    "description": "Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, local-first wikis. A transparent, human-readable alternative to traditional RAG, which can be self-managed and self-improved without the use of any tools.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add axoviq-ai/synthadoc"
-      }
-    ],
-    "kind": "collection",
-    "category": "data",
-    "skillCount": 10,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 2026,
-    "topics": [
-      "agent-skills",
-      "agentic-ai",
-      "cli-tool",
-      "domain-adaptation",
-      "enterprise",
-      "enterprise-solutions",
-      "knowledge-graph",
-      "local-llm",
-      "obsidian-md",
-      "obsidian-plugin",
-      "personal-knowledge-management",
-      "pkm",
-      "rag-alternative",
-      "synthetic",
-      "synthetic-data"
-    ],
-    "language": "Python",
-    "license": "AGPL-3.0",
-    "pushedAt": "2026-12-22T18:54:09Z",
-    "avatar": "https://avatars.githubusercontent.com/u/275206488?v=4",
-    "repoId": 1207529559,
-    "gain": 61
-  },
-  {
-    "id": "everyinfra/seo-skills",
-    "name": "seo-skills",
-    "repo": "everyinfra/seo-skills",
-    "path": "skills/seo-suite",
-    "url": "https://github.com/everyinfra/seo-skills/tree/HEAD/skills/seo-suite",
-    "description": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add everyinfra/seo-skills"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add everyinfra/seo-skills"
-      }
-    ],
-    "kind": "skill",
-    "category": "data",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 2025,
-    "topics": [
-      "agent-skills",
-      "ai-seo",
-      "answer-engine-optimization",
-      "backlinks",
-      "claude-code",
-      "claude-skills",
-      "codex",
-      "everyinfra",
-      "generative-engine-optimization",
-      "geo",
-      "international-seo",
-      "keyword-research",
-      "llms-txt",
-      "naver",
-      "schema-markup",
-      "seo",
-      "skill-md",
-      "technical-seo",
-      "yandex"
-    ],
-    "language": "Python",
-    "license": "Apache-2.0",
-    "pushedAt": "2026-12-22T07:30:38Z",
-    "avatar": "https://avatars.githubusercontent.com/u/323717411?v=4",
-    "repoId": 1393831015,
-    "gain": 406
   },
   {
     "id": "JimLiu/baocut",
@@ -17181,7 +17181,7 @@
     "source": "auto",
     "addedAt": "2026-12-19",
     "repoId": 1499238862,
-    "stars": 1978,
+    "stars": 1987,
     "avatar": "https://avatars.githubusercontent.com/u/78042195?v=4",
     "topics": [
       "3d-reconstruction",
@@ -17329,6 +17329,52 @@
     "gain": 62
   },
   {
+    "id": "haidrrrry/claude-remotion-skill",
+    "name": "claude-remotion-skill",
+    "repo": "haidrrrry/claude-remotion-skill",
+    "path": "remotion-motion-graphics",
+    "url": "https://github.com/haidrrrry/claude-remotion-skill/tree/HEAD/remotion-motion-graphics",
+    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add haidrrrry/claude-remotion-skill"
+      }
+    ],
+    "kind": "skill",
+    "category": "design",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 1939,
+    "topics": [
+      "ai-agents",
+      "ai-video",
+      "ai-video-editor",
+      "ai-video-generation",
+      "anthropic",
+      "claude",
+      "claude-agent-skills",
+      "claude-ai",
+      "claude-code",
+      "claude-skills",
+      "content-creation",
+      "faceless-video",
+      "motion-graphics",
+      "react",
+      "remotion",
+      "text-to-video",
+      "typescript",
+      "video-editing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushedAt": "2026-12-08T11:13:40Z",
+    "avatar": "https://avatars.githubusercontent.com/u/102181228?v=4",
+    "repoId": 1268250339,
+    "gain": 97
+  },
+  {
     "id": "qufei1993/skills-hub",
     "name": "skills-hub",
     "repo": "qufei1993/skills-hub",
@@ -17367,52 +17413,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/17956058?v=4",
     "repoId": 1141582887,
     "gain": 11
-  },
-  {
-    "id": "haidrrrry/claude-remotion-skill",
-    "name": "claude-remotion-skill",
-    "repo": "haidrrrry/claude-remotion-skill",
-    "path": "remotion-motion-graphics",
-    "url": "https://github.com/haidrrrry/claude-remotion-skill/tree/HEAD/remotion-motion-graphics",
-    "description": "Open-source Claude agent skill that teaches Claude Code, Claude Desktop & Claude AI to create and edit professional motion graphics videos with Remotion. AI video editing, B-roll, captions, sound design — from one prompt.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add haidrrrry/claude-remotion-skill"
-      }
-    ],
-    "kind": "skill",
-    "category": "design",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 1937,
-    "topics": [
-      "ai-agents",
-      "ai-video",
-      "ai-video-editor",
-      "ai-video-generation",
-      "anthropic",
-      "claude",
-      "claude-agent-skills",
-      "claude-ai",
-      "claude-code",
-      "claude-skills",
-      "content-creation",
-      "faceless-video",
-      "motion-graphics",
-      "react",
-      "remotion",
-      "text-to-video",
-      "typescript",
-      "video-editing"
-    ],
-    "language": "TypeScript",
-    "license": "MIT",
-    "pushedAt": "2026-12-08T11:13:40Z",
-    "avatar": "https://avatars.githubusercontent.com/u/102181228?v=4",
-    "repoId": 1268250339,
-    "gain": 95
   },
   {
     "id": "Prat011/awesome-llm-skills",
@@ -17499,6 +17499,45 @@
     "gain": 53
   },
   {
+    "id": "gulucaptain/Best-Paper-Writing-Skill",
+    "name": "Best-Paper-Writing-Skill",
+    "repo": "gulucaptain/Best-Paper-Writing-Skill",
+    "path": "skills/bestpaper-writing",
+    "url": "https://github.com/gulucaptain/Best-Paper-Writing-Skill/tree/HEAD/skills/bestpaper-writing",
+    "description": "[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add gulucaptain/Best-Paper-Writing-Skill"
+      }
+    ],
+    "kind": "skill",
+    "category": "data",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 1909,
+    "topics": [
+      "academic-writing",
+      "agent-skills",
+      "claude-skills",
+      "codex",
+      "cvpr",
+      "eccv",
+      "iccv",
+      "iclr",
+      "icml",
+      "nips",
+      "paper-writing"
+    ],
+    "language": "TeX",
+    "license": "",
+    "pushedAt": "2026-11-26T10:43:05Z",
+    "avatar": "https://avatars.githubusercontent.com/u/35996667?v=4",
+    "repoId": 1436503806,
+    "gain": 136
+  },
+  {
     "id": "NeoLabHQ/context-engineering-kit",
     "name": "context-engineering-kit",
     "repo": "NeoLabHQ/context-engineering-kit",
@@ -17541,45 +17580,6 @@
     "gain": 14
   },
   {
-    "id": "gulucaptain/Best-Paper-Writing-Skill",
-    "name": "Best-Paper-Writing-Skill",
-    "repo": "gulucaptain/Best-Paper-Writing-Skill",
-    "path": "skills/bestpaper-writing",
-    "url": "https://github.com/gulucaptain/Best-Paper-Writing-Skill/tree/HEAD/skills/bestpaper-writing",
-    "description": "[Writing] Claude / Codex skill for drafting abstracts, introductions, methods and experiments in the style of CVPR/ICCV/NeurIPS best papers, distilled from 60 award-winning papers.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add gulucaptain/Best-Paper-Writing-Skill"
-      }
-    ],
-    "kind": "skill",
-    "category": "data",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 1907,
-    "topics": [
-      "academic-writing",
-      "agent-skills",
-      "claude-skills",
-      "codex",
-      "cvpr",
-      "eccv",
-      "iccv",
-      "iclr",
-      "icml",
-      "nips",
-      "paper-writing"
-    ],
-    "language": "TeX",
-    "license": "",
-    "pushedAt": "2026-11-26T10:43:05Z",
-    "avatar": "https://avatars.githubusercontent.com/u/35996667?v=4",
-    "repoId": 1436503806,
-    "gain": 134
-  },
-  {
     "id": "eatmoreduck/boss-zhipin-scraper",
     "name": "boss-zhipin-scraper",
     "repo": "eatmoreduck/boss-zhipin-scraper",
@@ -17601,7 +17601,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1903,
+    "stars": 1904,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -17623,7 +17623,7 @@
     "pushedAt": "2026-12-01T08:27:12Z",
     "avatar": "https://avatars.githubusercontent.com/u/21954802?v=4",
     "repoId": 1266363275,
-    "gain": 17
+    "gain": 18
   },
   {
     "id": "timescale/pg-aiguide",
@@ -17691,7 +17691,7 @@
     "skillCount": 3,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1891,
+    "stars": 1892,
     "topics": [
       "academic",
       "ai-tools",
@@ -17707,7 +17707,7 @@
     "pushedAt": "2026-05-29T05:42:08Z",
     "avatar": "https://avatars.githubusercontent.com/u/136660384?v=4",
     "repoId": 1140339671,
-    "gain": 249
+    "gain": 250
   },
   {
     "id": "konlu/story-studio",
@@ -17731,14 +17731,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1859,
+    "stars": 1860,
     "topics": [],
     "language": "Python",
     "license": "",
     "pushedAt": "2026-12-15T14:50:28Z",
     "avatar": "https://avatars.githubusercontent.com/u/198685879?v=4",
     "repoId": 1434156379,
-    "gain": 257
+    "gain": 258
   },
   {
     "id": "feichanggege/ecommerce-visual-copywriting-skill",
@@ -17762,7 +17762,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1845,
+    "stars": 1850,
     "topics": [
       "agent-skills",
       "ai-image-generation-api",
@@ -17778,7 +17778,7 @@
     "pushedAt": "2026-12-22T01:02:48Z",
     "avatar": "https://avatars.githubusercontent.com/u/42050474?v=4",
     "repoId": 1211089620,
-    "gain": 61
+    "gain": 66
   },
   {
     "id": "viettranx/3dviz-pro-max",
@@ -17932,7 +17932,7 @@
     "skillCount": 162,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1817,
+    "stars": 1818,
     "topics": [
       "agent-skills",
       "ai",
@@ -17951,7 +17951,7 @@
     "pushedAt": "2026-12-04T08:12:58Z",
     "avatar": "https://avatars.githubusercontent.com/u/265748764?v=4",
     "repoId": 1185016972,
-    "gain": 105
+    "gain": 106
   },
   {
     "id": "Pluviobyte/rnskill",
@@ -18006,7 +18006,7 @@
     "skillCount": 3,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1810,
+    "stars": 1811,
     "topics": [
       "agent-skills",
       "ats",
@@ -18025,7 +18025,7 @@
     "pushedAt": "2026-12-08T18:01:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/193086786?v=4",
     "repoId": 1038194246,
-    "gain": 3
+    "gain": 4
   },
   {
     "id": "pedrohcgs/claude-code-my-workflow",
@@ -18196,7 +18196,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1788,
+    "stars": 1790,
     "topics": [
       "agent-skills",
       "ai-website-builder",
@@ -18222,7 +18222,7 @@
     "pushedAt": "2026-12-22T18:23:03Z",
     "avatar": "https://avatars.githubusercontent.com/u/360290262?v=4",
     "repoId": 1468939449,
-    "gain": 353
+    "gain": 355
   },
   {
     "id": "dacnay816y62-hub/cinema-dna-21x9x3",
@@ -18290,14 +18290,14 @@
     "skillCount": 2,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1766,
+    "stars": 1767,
     "topics": [],
     "language": "HTML",
     "license": "Apache-2.0",
     "pushedAt": "2026-09-23T07:36:41Z",
     "avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
     "repoId": 1271323125,
-    "gain": 40
+    "gain": 41
   },
   {
     "id": "Agents365-ai/video-podcast-maker",
@@ -18317,7 +18317,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1759,
+    "stars": 1760,
     "topics": [
       "agent-skills",
       "ai-video",
@@ -18338,7 +18338,7 @@
     "pushedAt": "2026-12-13T12:07:19Z",
     "avatar": "https://avatars.githubusercontent.com/u/221161299?v=4",
     "repoId": 1159261054,
-    "gain": 7
+    "gain": 8
   },
   {
     "id": "antvis/AVA",
@@ -20015,7 +20015,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1574,
+    "stars": 1575,
     "topics": [
       "agent-skills",
       "ai-art",
@@ -20032,7 +20032,7 @@
     "pushedAt": "2026-11-27T18:34:01Z",
     "avatar": "https://avatars.githubusercontent.com/u/297039733?v=4",
     "repoId": 1353853430,
-    "gain": 49
+    "gain": 50
   },
   {
     "id": "JuneYaooo/gpt-image2-ppt-skills",
@@ -20125,7 +20125,7 @@
     "skillCount": 10,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1553,
+    "stars": 1554,
     "topics": [
       "agent"
     ],
@@ -20134,7 +20134,7 @@
     "pushedAt": "2026-11-30T00:51:10Z",
     "avatar": "https://avatars.githubusercontent.com/u/1232260?v=4",
     "repoId": 1170833156,
-    "gain": 42
+    "gain": 43
   },
   {
     "id": "dzhng/skills",
@@ -20408,7 +20408,7 @@
     "source": "auto",
     "addedAt": "2026-12-14",
     "repoId": 1275327182,
-    "stars": 1509,
+    "stars": 1511,
     "avatar": "https://avatars.githubusercontent.com/u/88277926?v=4",
     "topics": [
       "agent-skills",
@@ -20434,7 +20434,7 @@
     "language": "GLSL",
     "license": "MIT",
     "pushedAt": "2026-12-14T11:37:07Z",
-    "gain": 295
+    "gain": 297
   },
   {
     "id": "LilMGenius/paperthin",
@@ -20809,6 +20809,47 @@
     "gain": 16
   },
   {
+    "id": "cayden970207/nb3-pixel-character-craft",
+    "name": "nb3-pixel-character-craft",
+    "repo": "cayden970207/nb3-pixel-character-craft",
+    "path": "",
+    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
+    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add cayden970207/nb3-pixel-character-craft"
+      },
+      {
+        "via": "git",
+        "cmd": "git clone https://github.com/cayden970207/nb3-pixel-character-craft ~/.claude/skills/nb3-pixel-character-craft"
+      }
+    ],
+    "kind": "skill",
+    "category": "design",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-19",
+    "repoId": 1494579297,
+    "stars": 1464,
+    "avatar": "https://avatars.githubusercontent.com/u/254628825?v=4",
+    "topics": [
+      "agent-skill",
+      "cc0",
+      "gamedev",
+      "godot",
+      "indie-game",
+      "isometric",
+      "nano-banana-3",
+      "pixel-art",
+      "sprite-sheet",
+      "top-down"
+    ],
+    "language": "Python",
+    "license": "",
+    "pushedAt": "2026-12-18T11:12:10Z"
+  },
+  {
     "id": "nucliweb/webperf-snippets",
     "name": "webperf-snippets",
     "repo": "nucliweb/webperf-snippets",
@@ -20885,47 +20926,6 @@
     "gain": 2
   },
   {
-    "id": "cayden970207/nb3-pixel-character-craft",
-    "name": "nb3-pixel-character-craft",
-    "repo": "cayden970207/nb3-pixel-character-craft",
-    "path": "",
-    "url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-    "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add cayden970207/nb3-pixel-character-craft"
-      },
-      {
-        "via": "git",
-        "cmd": "git clone https://github.com/cayden970207/nb3-pixel-character-craft ~/.claude/skills/nb3-pixel-character-craft"
-      }
-    ],
-    "kind": "skill",
-    "category": "design",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-19",
-    "repoId": 1494579297,
-    "stars": 1456,
-    "avatar": "https://avatars.githubusercontent.com/u/254628825?v=4",
-    "topics": [
-      "agent-skill",
-      "cc0",
-      "gamedev",
-      "godot",
-      "indie-game",
-      "isometric",
-      "nano-banana-3",
-      "pixel-art",
-      "sprite-sheet",
-      "top-down"
-    ],
-    "language": "Python",
-    "license": "",
-    "pushedAt": "2026-12-18T11:12:10Z"
-  },
-  {
     "id": "truongduy2611/app-store-preflight-skills",
     "name": "app-store-preflight-skills",
     "repo": "truongduy2611/app-store-preflight-skills",
@@ -20983,7 +20983,7 @@
     "source": "auto",
     "addedAt": "2026-12-14",
     "repoId": 1451662178,
-    "stars": 1446,
+    "stars": 1447,
     "avatar": "https://avatars.githubusercontent.com/u/285448159?v=4",
     "topics": [
       "agent-skills",
@@ -21004,7 +21004,7 @@
     "language": "Python",
     "license": "MIT",
     "pushedAt": "2026-12-21T11:19:42Z",
-    "gain": 39
+    "gain": 40
   },
   {
     "id": "zenstory-ai/novel-to-game",
@@ -21028,7 +21028,7 @@
     "skillCount": 5,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1432,
+    "stars": 1433,
     "topics": [
       "agent-skills",
       "ai-agents",
@@ -21056,7 +21056,7 @@
     "pushedAt": "2026-12-22T02:04:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/311489559?v=4",
     "repoId": 1305058794,
-    "gain": 30
+    "gain": 31
   },
   {
     "id": "nejib1/Free-LLM",
@@ -21071,7 +21071,7 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1429,
+    "stars": 1431,
     "topics": [
       "agent-skills",
       "ai-gateway",
@@ -21099,7 +21099,7 @@
     "pushedAt": "2026-12-22T03:00:06Z",
     "avatar": "https://avatars.githubusercontent.com/u/10485460?v=4",
     "repoId": 1157169970,
-    "gain": 80
+    "gain": 82
   },
   {
     "id": "utkusen/sast-skills",
@@ -21413,33 +21413,6 @@
     "gain": 3
   },
   {
-    "id": "sentient-agi/EvoSkill",
-    "name": "EvoSkill",
-    "repo": "sentient-agi/EvoSkill",
-    "path": "",
-    "url": "https://github.com/sentient-agi/EvoSkill",
-    "description": "EvoSkill — An open-source framework that automatically discovers and synthesizes reusable agent skills from failed trajectories to improve coding agent performance.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add sentient-agi/EvoSkill"
-      }
-    ],
-    "kind": "collection",
-    "category": "dev",
-    "skillCount": 4,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 1401,
-    "topics": [],
-    "language": "Python",
-    "license": "Apache-2.0",
-    "pushedAt": "2026-10-26T06:18:30Z",
-    "avatar": "https://avatars.githubusercontent.com/u/175796272?v=4",
-    "repoId": 1172896941,
-    "gain": 25
-  },
-  {
     "id": "borghei/Claude-Skills",
     "name": "Claude-Skills",
     "repo": "borghei/Claude-Skills",
@@ -21461,7 +21434,7 @@
     "skillCount": 420,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1400,
+    "stars": 1402,
     "topics": [
       "agentic-coding",
       "agile",
@@ -21489,7 +21462,34 @@
     "pushedAt": "2026-12-03T19:11:56Z",
     "avatar": "https://avatars.githubusercontent.com/u/6253296?v=4",
     "repoId": 1133641842,
-    "gain": 40
+    "gain": 42
+  },
+  {
+    "id": "sentient-agi/EvoSkill",
+    "name": "EvoSkill",
+    "repo": "sentient-agi/EvoSkill",
+    "path": "",
+    "url": "https://github.com/sentient-agi/EvoSkill",
+    "description": "EvoSkill — An open-source framework that automatically discovers and synthesizes reusable agent skills from failed trajectories to improve coding agent performance.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add sentient-agi/EvoSkill"
+      }
+    ],
+    "kind": "collection",
+    "category": "dev",
+    "skillCount": 4,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 1401,
+    "topics": [],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushedAt": "2026-10-26T06:18:30Z",
+    "avatar": "https://avatars.githubusercontent.com/u/175796272?v=4",
+    "repoId": 1172896941,
+    "gain": 25
   },
   {
     "id": "specstoryai/getspecstory",
@@ -22151,6 +22151,50 @@
     "gain": 8
   },
   {
+    "id": "HiveForensics-AI/knolo-core",
+    "name": "knolo-core",
+    "repo": "HiveForensics-AI/knolo-core",
+    "path": "",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add HiveForensics-AI/knolo-core"
+      }
+    ],
+    "kind": "collection",
+    "category": "automation",
+    "skillCount": 21,
+    "source": "auto",
+    "addedAt": "2026-12-23",
+    "repoId": 1043885575,
+    "stars": 1351,
+    "avatar": "https://avatars.githubusercontent.com/u/55617133?v=4",
+    "topics": [
+      "agent-skills",
+      "ai-agents",
+      "deterministic-search",
+      "gemini-cli-extension",
+      "knolo",
+      "knowledge-bases",
+      "knowledge-sharing",
+      "llm",
+      "local-first-ai",
+      "mcp",
+      "mcp-server",
+      "model-context-protocol",
+      "multi-agent-systems",
+      "provenance",
+      "rag",
+      "retrieval-engineering",
+      "verifiable-ai"
+    ],
+    "language": "JavaScript",
+    "license": "Apache-2.0",
+    "pushedAt": "2026-12-22T23:20:34Z"
+  },
+  {
     "id": "amElnagdy/guard-skills",
     "name": "guard-skills",
     "repo": "amElnagdy/guard-skills",
@@ -22237,50 +22281,6 @@
     "language": "JavaScript",
     "license": "MIT",
     "pushedAt": "2026-12-20T22:56:15Z"
-  },
-  {
-    "id": "HiveForensics-AI/knolo-core",
-    "name": "knolo-core",
-    "repo": "HiveForensics-AI/knolo-core",
-    "path": "",
-    "url": "https://github.com/HiveForensics-AI/knolo-core",
-    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add HiveForensics-AI/knolo-core"
-      }
-    ],
-    "kind": "collection",
-    "category": "automation",
-    "skillCount": 21,
-    "source": "auto",
-    "addedAt": "2026-12-23",
-    "repoId": 1043885575,
-    "stars": 1349,
-    "avatar": "https://avatars.githubusercontent.com/u/55617133?v=4",
-    "topics": [
-      "agent-skills",
-      "ai-agents",
-      "deterministic-search",
-      "gemini-cli-extension",
-      "knolo",
-      "knowledge-bases",
-      "knowledge-sharing",
-      "llm",
-      "local-first-ai",
-      "mcp",
-      "mcp-server",
-      "model-context-protocol",
-      "multi-agent-systems",
-      "provenance",
-      "rag",
-      "retrieval-engineering",
-      "verifiable-ai"
-    ],
-    "language": "JavaScript",
-    "license": "Apache-2.0",
-    "pushedAt": "2026-12-22T23:20:34Z"
   },
   {
     "id": "minsight-ai-info/AI-Search-Hub",
@@ -22498,7 +22498,7 @@
     "skillCount": 14,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1320,
+    "stars": 1321,
     "topics": [
       "agent-skills",
       "gpu-profiling",
@@ -22512,7 +22512,44 @@
     "pushedAt": "2026-12-17T10:45:44Z",
     "avatar": "https://avatars.githubusercontent.com/u/35585791?v=4",
     "repoId": 1197892412,
-    "gain": 29
+    "gain": 30
+  },
+  {
+    "id": "O2eg/prompt-and-agent-engineering",
+    "name": "prompt-and-agent-engineering",
+    "repo": "O2eg/prompt-and-agent-engineering",
+    "path": "",
+    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+    "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add O2eg/prompt-and-agent-engineering"
+      }
+    ],
+    "kind": "collection",
+    "category": "dev",
+    "skillCount": 16,
+    "source": "auto",
+    "addedAt": "2026-12-19",
+    "repoId": 1491887366,
+    "stars": 1320,
+    "avatar": "https://avatars.githubusercontent.com/u/25178608?v=4",
+    "topics": [
+      "agent-skills",
+      "agentic-coding",
+      "ai-agents",
+      "code-review",
+      "context-engineering",
+      "large-language-models",
+      "llm-evaluation",
+      "prompt-engineering",
+      "spec-driven-development",
+      "textbook"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushedAt": "2026-12-20T20:01:26Z"
   },
   {
     "id": "alibaba-flyai/flyai-skill",
@@ -22544,43 +22581,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/267209274?v=4",
     "repoId": 1186572375,
     "gain": 1
-  },
-  {
-    "id": "O2eg/prompt-and-agent-engineering",
-    "name": "prompt-and-agent-engineering",
-    "repo": "O2eg/prompt-and-agent-engineering",
-    "path": "",
-    "url": "https://github.com/O2eg/prompt-and-agent-engineering",
-    "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add O2eg/prompt-and-agent-engineering"
-      }
-    ],
-    "kind": "collection",
-    "category": "dev",
-    "skillCount": 16,
-    "source": "auto",
-    "addedAt": "2026-12-19",
-    "repoId": 1491887366,
-    "stars": 1318,
-    "avatar": "https://avatars.githubusercontent.com/u/25178608?v=4",
-    "topics": [
-      "agent-skills",
-      "agentic-coding",
-      "ai-agents",
-      "code-review",
-      "context-engineering",
-      "large-language-models",
-      "llm-evaluation",
-      "prompt-engineering",
-      "spec-driven-development",
-      "textbook"
-    ],
-    "language": "Python",
-    "license": "Apache-2.0",
-    "pushedAt": "2026-12-20T20:01:26Z"
   },
   {
     "id": "raroque/vibe-security-skill",
@@ -23440,6 +23440,46 @@
     "gain": 81
   },
   {
+    "id": "felipebasurto/unslop-ui",
+    "name": "unslop-ui",
+    "repo": "felipebasurto/unslop-ui",
+    "path": "skills/unslop-ui",
+    "url": "https://github.com/felipebasurto/unslop-ui/tree/HEAD/skills/unslop-ui",
+    "description": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add felipebasurto/unslop-ui"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add felipebasurto/unslop-ui"
+      }
+    ],
+    "kind": "skill",
+    "category": "design",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 1275,
+    "topics": [
+      "agent-skills",
+      "ai-slop",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "cursor",
+      "ui",
+      "ux-writing"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushedAt": "2026-12-16T21:38:39Z",
+    "avatar": "https://avatars.githubusercontent.com/u/62935664?v=4",
+    "repoId": 1435735611,
+    "gain": 59
+  },
+  {
     "id": "Anionex/agent-vision-toolkit",
     "name": "agent-vision-toolkit",
     "repo": "Anionex/agent-vision-toolkit",
@@ -23482,44 +23522,56 @@
     "gain": 3
   },
   {
-    "id": "felipebasurto/unslop-ui",
-    "name": "unslop-ui",
-    "repo": "felipebasurto/unslop-ui",
-    "path": "skills/unslop-ui",
-    "url": "https://github.com/felipebasurto/unslop-ui/tree/HEAD/skills/unslop-ui",
-    "description": "Agent skill that cuts AI tells from UI copy, charts and dashboards: eyebrows, numbering, botsplaining, decorative icons, badges and status dots. Opt-in surface rules.",
+    "id": "hoangsonww/Claude-Code-Agent-Monitor",
+    "name": "Claude-Code-Agent-Monitor",
+    "repo": "hoangsonww/Claude-Code-Agent-Monitor",
+    "path": "",
+    "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor",
+    "description": "🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, & an interactive web UI/MacOS/Windows native app.",
     "installs": [
       {
         "via": "npx",
-        "cmd": "npx skills add felipebasurto/unslop-ui"
+        "cmd": "npx skills add hoangsonww/Claude-Code-Agent-Monitor"
       },
       {
         "via": "claude",
-        "cmd": "/plugin marketplace add felipebasurto/unslop-ui"
+        "cmd": "/plugin marketplace add hoangsonww/Claude-Code-Agent-Monitor"
       }
     ],
-    "kind": "skill",
+    "kind": "collection",
     "category": "design",
-    "skillCount": 1,
+    "skillCount": 86,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1272,
+    "stars": 1270,
     "topics": [
-      "agent-skills",
-      "ai-slop",
+      "ai-agents",
+      "claude-agents",
       "claude-code",
       "claude-skills",
-      "codex",
-      "cursor",
-      "ui",
-      "ux-writing"
+      "express",
+      "expressjs",
+      "macos-app",
+      "node",
+      "nodejs",
+      "python",
+      "react",
+      "rest-api",
+      "rfc-6455",
+      "sqlite",
+      "sqlite3",
+      "tailwind",
+      "tailwindcss",
+      "typescript",
+      "vite",
+      "websocket"
     ],
     "language": "TypeScript",
     "license": "MIT",
-    "pushedAt": "2026-12-16T21:38:39Z",
-    "avatar": "https://avatars.githubusercontent.com/u/62935664?v=4",
-    "repoId": 1435735611,
-    "gain": 56
+    "pushedAt": "2026-12-21T23:37:52Z",
+    "avatar": "https://avatars.githubusercontent.com/u/124531104?v=4",
+    "repoId": 1173790477,
+    "gain": 12
   },
   {
     "id": "getsentry/skills",
@@ -23553,58 +23605,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/1396951?v=4",
     "repoId": 1128612043,
     "gain": 18
-  },
-  {
-    "id": "hoangsonww/Claude-Code-Agent-Monitor",
-    "name": "Claude-Code-Agent-Monitor",
-    "repo": "hoangsonww/Claude-Code-Agent-Monitor",
-    "path": "",
-    "url": "https://github.com/hoangsonww/Claude-Code-Agent-Monitor",
-    "description": "🚀 A real-time monitoring dashboard for Claude Code & Codex, built with SQLite3, Node.js, Express, React, Vite, TailwindCSS, & WebSockets. It tracks sessions, agent activity, tool usage, and subagent orchestration, providing live analytics, a Kanban status board, status notifications, a cute buddy, & an interactive web UI/MacOS/Windows native app.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add hoangsonww/Claude-Code-Agent-Monitor"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add hoangsonww/Claude-Code-Agent-Monitor"
-      }
-    ],
-    "kind": "collection",
-    "category": "design",
-    "skillCount": 86,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 1269,
-    "topics": [
-      "ai-agents",
-      "claude-agents",
-      "claude-code",
-      "claude-skills",
-      "express",
-      "expressjs",
-      "macos-app",
-      "node",
-      "nodejs",
-      "python",
-      "react",
-      "rest-api",
-      "rfc-6455",
-      "sqlite",
-      "sqlite3",
-      "tailwind",
-      "tailwindcss",
-      "typescript",
-      "vite",
-      "websocket"
-    ],
-    "language": "TypeScript",
-    "license": "MIT",
-    "pushedAt": "2026-12-21T23:37:52Z",
-    "avatar": "https://avatars.githubusercontent.com/u/124531104?v=4",
-    "repoId": 1173790477,
-    "gain": 11
   },
   {
     "id": "MemeMeow-Studio/MemeMeow",
@@ -23760,7 +23760,7 @@
     "skillCount": 136,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1255,
+    "stars": 1256,
     "topics": [
       "claude-code-plugin",
       "claude-code-skills",
@@ -23775,7 +23775,7 @@
     "pushedAt": "2026-12-22T23:04:25Z",
     "avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
     "repoId": 1139262569,
-    "gain": 14
+    "gain": 15
   },
   {
     "id": "andyhuo520/vibe-knowledge",
@@ -25444,6 +25444,47 @@
     "gain": 111
   },
   {
+    "id": "filtalgo/Filtmall-Shopping-Skill",
+    "name": "Filtmall-Shopping-Skill",
+    "repo": "filtalgo/Filtmall-Shopping-Skill",
+    "path": "",
+    "url": "https://github.com/filtalgo/Filtmall-Shopping-Skill",
+    "description": "Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery, and after-sales.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add filtalgo/Filtmall-Shopping-Skill"
+      },
+      {
+        "via": "git",
+        "cmd": "git clone https://github.com/filtalgo/Filtmall-Shopping-Skill ~/.claude/skills/Filtmall-Shopping-Skill"
+      }
+    ],
+    "kind": "skill",
+    "category": "other",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-23",
+    "repoId": 1252321383,
+    "stars": 1139,
+    "avatar": "https://avatars.githubusercontent.com/u/288542115?v=4",
+    "topics": [
+      "agent-skills",
+      "ai-agent",
+      "claude-skills",
+      "ecommerce",
+      "filtalgo",
+      "filtmall",
+      "openclaw",
+      "product-search",
+      "shopping",
+      "skillsmp"
+    ],
+    "language": "Python",
+    "license": "Apache-2.0",
+    "pushedAt": "2026-12-22T13:46:54Z"
+  },
+  {
     "id": "nagi-studio/skills",
     "name": "skills",
     "repo": "nagi-studio/skills",
@@ -25466,7 +25507,7 @@
     "source": "auto",
     "addedAt": "2026-12-17",
     "repoId": 1319470283,
-    "stars": 1135,
+    "stars": 1136,
     "avatar": "https://avatars.githubusercontent.com/u/269343203?v=4",
     "topics": [
       "agent-skills",
@@ -25519,47 +25560,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/25154432?v=4",
     "repoId": 467617659,
     "gain": 0
-  },
-  {
-    "id": "filtalgo/Filtmall-Shopping-Skill",
-    "name": "Filtmall-Shopping-Skill",
-    "repo": "filtalgo/Filtmall-Shopping-Skill",
-    "path": "",
-    "url": "https://github.com/filtalgo/Filtmall-Shopping-Skill",
-    "description": "Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery, and after-sales.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add filtalgo/Filtmall-Shopping-Skill"
-      },
-      {
-        "via": "git",
-        "cmd": "git clone https://github.com/filtalgo/Filtmall-Shopping-Skill ~/.claude/skills/Filtmall-Shopping-Skill"
-      }
-    ],
-    "kind": "skill",
-    "category": "other",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-23",
-    "repoId": 1252321383,
-    "stars": 1134,
-    "avatar": "https://avatars.githubusercontent.com/u/288542115?v=4",
-    "topics": [
-      "agent-skills",
-      "ai-agent",
-      "claude-skills",
-      "ecommerce",
-      "filtalgo",
-      "filtmall",
-      "openclaw",
-      "product-search",
-      "shopping",
-      "skillsmp"
-    ],
-    "language": "Python",
-    "license": "Apache-2.0",
-    "pushedAt": "2026-12-22T13:46:54Z"
   },
   {
     "id": "titanwings/ex-skill",
@@ -25924,6 +25924,44 @@
     "gain": 15
   },
   {
+    "id": "charlie947/motion-graphics-skills",
+    "name": "motion-graphics-skills",
+    "repo": "charlie947/motion-graphics-skills",
+    "path": "",
+    "url": "https://github.com/charlie947/motion-graphics-skills",
+    "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add charlie947/motion-graphics-skills"
+      }
+    ],
+    "kind": "collection",
+    "category": "design",
+    "skillCount": 15,
+    "source": "auto",
+    "addedAt": "2026-12-14",
+    "repoId": 1389294768,
+    "stars": 1105,
+    "avatar": "https://avatars.githubusercontent.com/u/255382850?v=4",
+    "topics": [
+      "agent-skills",
+      "ai-marketing",
+      "animation",
+      "claude",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "hyperframes",
+      "motion-graphics",
+      "video"
+    ],
+    "language": "Shell",
+    "license": "MIT",
+    "pushedAt": "2026-10-11T08:44:11Z",
+    "gain": 68
+  },
+  {
     "id": "863401402/she-love-me",
     "name": "she-love-me",
     "repo": "863401402/she-love-me",
@@ -25954,44 +25992,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/84736222?v=4",
     "repoId": 1205489390,
     "gain": 13
-  },
-  {
-    "id": "charlie947/motion-graphics-skills",
-    "name": "motion-graphics-skills",
-    "repo": "charlie947/motion-graphics-skills",
-    "path": "",
-    "url": "https://github.com/charlie947/motion-graphics-skills",
-    "description": "13 Claude Code skills for launch-grade motion graphics. Every frame is code. No After Effects, no video generator.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add charlie947/motion-graphics-skills"
-      }
-    ],
-    "kind": "collection",
-    "category": "design",
-    "skillCount": 15,
-    "source": "auto",
-    "addedAt": "2026-12-14",
-    "repoId": 1389294768,
-    "stars": 1104,
-    "avatar": "https://avatars.githubusercontent.com/u/255382850?v=4",
-    "topics": [
-      "agent-skills",
-      "ai-marketing",
-      "animation",
-      "claude",
-      "claude-code",
-      "claude-skills",
-      "codex",
-      "hyperframes",
-      "motion-graphics",
-      "video"
-    ],
-    "language": "Shell",
-    "license": "MIT",
-    "pushedAt": "2026-10-11T08:44:11Z",
-    "gain": 67
   },
   {
     "id": "shang-zhu/violin",
@@ -26091,14 +26091,14 @@
     "skillCount": 184,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1097,
+    "stars": 1098,
     "topics": [],
     "language": "GDScript",
     "license": "LGPL-3.0",
     "pushedAt": "2026-10-16T20:58:33Z",
     "avatar": "https://avatars.githubusercontent.com/u/128599808?v=4",
     "repoId": 1152331977,
-    "gain": 24
+    "gain": 25
   },
   {
     "id": "Jaksenc/icon-design",
@@ -26123,7 +26123,7 @@
     "source": "auto",
     "addedAt": "2026-12-19",
     "repoId": 1490551785,
-    "stars": 1093,
+    "stars": 1095,
     "avatar": "https://avatars.githubusercontent.com/u/46287095?v=4",
     "topics": [
       "agent-skills",
@@ -26209,7 +26209,7 @@
     "skillCount": 26,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1085,
+    "stars": 1086,
     "topics": [
       "agent-skills",
       "ai-writing",
@@ -26237,6 +26237,50 @@
     "pushedAt": "2026-12-22T09:01:30Z",
     "avatar": "https://avatars.githubusercontent.com/u/268640091?v=4",
     "repoId": 1421238802,
+    "gain": 25
+  },
+  {
+    "id": "emotixco/claude-skills-founder",
+    "name": "claude-skills-founder",
+    "repo": "emotixco/claude-skills-founder",
+    "path": "",
+    "url": "https://github.com/emotixco/claude-skills-founder",
+    "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add emotixco/claude-skills-founder"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add emotixco/claude-skills-founder"
+      }
+    ],
+    "kind": "collection",
+    "category": "dev",
+    "skillCount": 15,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 1085,
+    "topics": [
+      "ai",
+      "claude",
+      "claude-code",
+      "claude-code-plugin",
+      "competitor-analysis",
+      "founder",
+      "go-to-market",
+      "pitch-deck",
+      "product-management",
+      "skills",
+      "slash-commands",
+      "startup"
+    ],
+    "language": "Markdown",
+    "license": "MIT",
+    "pushedAt": "2026-12-22T07:08:20Z",
+    "avatar": "https://avatars.githubusercontent.com/u/227661848?v=4",
+    "repoId": 1178027836,
     "gain": 24
   },
   {
@@ -26285,50 +26329,6 @@
     "pushedAt": "2026-12-22T13:53:22Z",
     "avatar": "https://avatars.githubusercontent.com/u/11086785?v=4",
     "repoId": 1294637523,
-    "gain": 22
-  },
-  {
-    "id": "emotixco/claude-skills-founder",
-    "name": "claude-skills-founder",
-    "repo": "emotixco/claude-skills-founder",
-    "path": "",
-    "url": "https://github.com/emotixco/claude-skills-founder",
-    "description": "Claude Code skills for startup founders — product briefs, competitor analysis, pricing strategy, pitch decks, and GTM plans from your terminal",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add emotixco/claude-skills-founder"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add emotixco/claude-skills-founder"
-      }
-    ],
-    "kind": "collection",
-    "category": "dev",
-    "skillCount": 15,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 1083,
-    "topics": [
-      "ai",
-      "claude",
-      "claude-code",
-      "claude-code-plugin",
-      "competitor-analysis",
-      "founder",
-      "go-to-market",
-      "pitch-deck",
-      "product-management",
-      "skills",
-      "slash-commands",
-      "startup"
-    ],
-    "language": "Markdown",
-    "license": "MIT",
-    "pushedAt": "2026-12-22T07:08:20Z",
-    "avatar": "https://avatars.githubusercontent.com/u/227661848?v=4",
-    "repoId": 1178027836,
     "gain": 22
   },
   {
@@ -26615,14 +26615,14 @@
     "skillCount": 1,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1062,
+    "stars": 1063,
     "topics": [],
     "language": "Swift",
     "license": "MIT",
     "pushedAt": "2026-12-13T15:57:05Z",
     "avatar": "https://avatars.githubusercontent.com/u/35125885?v=4",
     "repoId": 1429198796,
-    "gain": 10
+    "gain": 11
   },
   {
     "id": "doccker/cc-use-exp",
@@ -26646,7 +26646,7 @@
     "skillCount": 143,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1056,
+    "stars": 1057,
     "topics": [
       "agent-skills",
       "ai-agent",
@@ -26668,7 +26668,7 @@
     "pushedAt": "2026-12-22T16:40:22Z",
     "avatar": "https://avatars.githubusercontent.com/u/36027017?v=4",
     "repoId": 1127638187,
-    "gain": -2
+    "gain": -1
   },
   {
     "id": "0xpili/simplified-technical-english",
@@ -26806,6 +26806,34 @@
     "gain": 9
   },
   {
+    "id": "lawve-ai/awesome-legal-skills",
+    "name": "awesome-legal-skills",
+    "repo": "lawve-ai/awesome-legal-skills",
+    "path": "",
+    "url": "https://github.com/lawve-ai/awesome-legal-skills",
+    "description": "A curated list of awesome Agent Skills for automating legal work",
+    "installs": [],
+    "kind": "list",
+    "category": "collection",
+    "skillCount": 281,
+    "source": "auto",
+    "addedAt": "2026-12-10",
+    "stars": 1046,
+    "topics": [
+      "agent-skills",
+      "automation",
+      "law",
+      "legal-work",
+      "workflows"
+    ],
+    "language": "Python",
+    "license": "",
+    "pushedAt": "2026-12-22T18:59:16Z",
+    "avatar": "https://avatars.githubusercontent.com/u/249334935?v=4",
+    "repoId": 1118981983,
+    "gain": 22
+  },
+  {
     "id": "AThevon/genjutsu",
     "name": "genjutsu",
     "repo": "AThevon/genjutsu",
@@ -26854,34 +26882,6 @@
     "language": "JavaScript",
     "license": "",
     "pushedAt": "2026-12-20T22:25:48Z"
-  },
-  {
-    "id": "lawve-ai/awesome-legal-skills",
-    "name": "awesome-legal-skills",
-    "repo": "lawve-ai/awesome-legal-skills",
-    "path": "",
-    "url": "https://github.com/lawve-ai/awesome-legal-skills",
-    "description": "A curated list of awesome Agent Skills for automating legal work",
-    "installs": [],
-    "kind": "list",
-    "category": "collection",
-    "skillCount": 281,
-    "source": "auto",
-    "addedAt": "2026-12-10",
-    "stars": 1045,
-    "topics": [
-      "agent-skills",
-      "automation",
-      "law",
-      "legal-work",
-      "workflows"
-    ],
-    "language": "Python",
-    "license": "",
-    "pushedAt": "2026-12-22T18:59:16Z",
-    "avatar": "https://avatars.githubusercontent.com/u/249334935?v=4",
-    "repoId": 1118981983,
-    "gain": 21
   },
   {
     "id": "mariadb-operator/mariadb-operator",
@@ -26949,7 +26949,7 @@
     "skillCount": 164,
     "source": "auto",
     "addedAt": "2026-12-10",
-    "stars": 1043,
+    "stars": 1044,
     "topics": [
       "aeo",
       "agent-skills",
@@ -26977,7 +26977,43 @@
     "pushedAt": "2026-12-22T18:17:38Z",
     "avatar": "https://avatars.githubusercontent.com/u/1857369?v=4",
     "repoId": 1155175981,
-    "gain": 12
+    "gain": 13
+  },
+  {
+    "id": "fahniazz/shorts-studio-skills",
+    "name": "shorts-studio-skills",
+    "repo": "fahniazz/shorts-studio-skills",
+    "path": "",
+    "url": "https://github.com/fahniazz/shorts-studio-skills",
+    "description": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add fahniazz/shorts-studio-skills"
+      }
+    ],
+    "kind": "collection",
+    "category": "design",
+    "skillCount": 4,
+    "source": "auto",
+    "addedAt": "2026-12-23",
+    "repoId": 1462467008,
+    "stars": 1043,
+    "avatar": "https://avatars.githubusercontent.com/u/108796982?v=4",
+    "topics": [
+      "agent-skills",
+      "animation",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "gemini-cli",
+      "remotion",
+      "threejs",
+      "youtube-shorts"
+    ],
+    "language": "TypeScript",
+    "license": "MIT",
+    "pushedAt": "2026-12-22T04:40:22Z"
   },
   {
     "id": "beita6969/ScienceClaw",
@@ -27020,42 +27056,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/140238757?v=4",
     "repoId": 1178834224,
     "gain": 0
-  },
-  {
-    "id": "fahniazz/shorts-studio-skills",
-    "name": "shorts-studio-skills",
-    "repo": "fahniazz/shorts-studio-skills",
-    "path": "",
-    "url": "https://github.com/fahniazz/shorts-studio-skills",
-    "description": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add fahniazz/shorts-studio-skills"
-      }
-    ],
-    "kind": "collection",
-    "category": "design",
-    "skillCount": 4,
-    "source": "auto",
-    "addedAt": "2026-12-23",
-    "repoId": 1462467008,
-    "stars": 1041,
-    "avatar": "https://avatars.githubusercontent.com/u/108796982?v=4",
-    "topics": [
-      "agent-skills",
-      "animation",
-      "claude-code",
-      "claude-skills",
-      "codex",
-      "gemini-cli",
-      "remotion",
-      "threejs",
-      "youtube-shorts"
-    ],
-    "language": "TypeScript",
-    "license": "MIT",
-    "pushedAt": "2026-12-22T04:40:22Z"
   },
   {
     "id": "taishi-i/awesome-japanese-nlp-resources",
@@ -27227,6 +27227,47 @@
     "gain": 2
   },
   {
+    "id": "masonmosen/muse-video-prompt-skill",
+    "name": "muse-video-prompt-skill",
+    "repo": "masonmosen/muse-video-prompt-skill",
+    "path": "",
+    "url": "https://github.com/masonmosen/muse-video-prompt-skill",
+    "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证。",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add masonmosen/muse-video-prompt-skill"
+      },
+      {
+        "via": "git",
+        "cmd": "git clone https://github.com/masonmosen/muse-video-prompt-skill ~/.claude/skills/muse-video-prompt-skill"
+      }
+    ],
+    "kind": "skill",
+    "category": "automation",
+    "skillCount": 1,
+    "source": "auto",
+    "addedAt": "2026-12-23",
+    "repoId": 1405248424,
+    "stars": 1032,
+    "avatar": "https://avatars.githubusercontent.com/u/310514660?v=4",
+    "topics": [
+      "agent-skills",
+      "ai-video",
+      "character-consistency",
+      "claude",
+      "claude-skills",
+      "muse",
+      "prompt-engineering",
+      "prompts",
+      "short-video",
+      "video-generation"
+    ],
+    "language": "Python",
+    "license": "MIT",
+    "pushedAt": "2026-12-02T03:25:45Z"
+  },
+  {
     "id": "new-silvermoon/awesome-android-agent-skills",
     "name": "awesome-android-agent-skills",
     "repo": "new-silvermoon/awesome-android-agent-skills",
@@ -27301,47 +27342,6 @@
     "gain": 17
   },
   {
-    "id": "masonmosen/muse-video-prompt-skill",
-    "name": "muse-video-prompt-skill",
-    "repo": "masonmosen/muse-video-prompt-skill",
-    "path": "",
-    "url": "https://github.com/masonmosen/muse-video-prompt-skill",
-    "description": "Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generation → multi-segment stitching → frame verification. Muse 内置视频提示词实战：写提示词 → 生成 → 拼长片 → 抽帧验证。",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add masonmosen/muse-video-prompt-skill"
-      },
-      {
-        "via": "git",
-        "cmd": "git clone https://github.com/masonmosen/muse-video-prompt-skill ~/.claude/skills/muse-video-prompt-skill"
-      }
-    ],
-    "kind": "skill",
-    "category": "automation",
-    "skillCount": 1,
-    "source": "auto",
-    "addedAt": "2026-12-23",
-    "repoId": 1405248424,
-    "stars": 1029,
-    "avatar": "https://avatars.githubusercontent.com/u/310514660?v=4",
-    "topics": [
-      "agent-skills",
-      "ai-video",
-      "character-consistency",
-      "claude",
-      "claude-skills",
-      "muse",
-      "prompt-engineering",
-      "prompts",
-      "short-video",
-      "video-generation"
-    ],
-    "language": "Python",
-    "license": "MIT",
-    "pushedAt": "2026-12-02T03:25:45Z"
-  },
-  {
     "id": "dtsola/xiaoyaosearch",
     "name": "xiaoyaosearch",
     "repo": "dtsola/xiaoyaosearch",
@@ -27378,6 +27378,43 @@
     "avatar": "https://avatars.githubusercontent.com/u/9296825?v=4",
     "repoId": 1094171135,
     "gain": 1
+  },
+  {
+    "id": "blotato/contentskills",
+    "name": "contentskills",
+    "repo": "blotato/contentskills",
+    "path": "",
+    "url": "https://github.com/blotato/contentskills",
+    "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
+    "installs": [
+      {
+        "via": "npx",
+        "cmd": "npx skills add blotato/contentskills"
+      },
+      {
+        "via": "claude",
+        "cmd": "/plugin marketplace add blotato/contentskills"
+      }
+    ],
+    "kind": "collection",
+    "category": "writing",
+    "skillCount": 24,
+    "source": "auto",
+    "addedAt": "2026-12-23",
+    "repoId": 1466778426,
+    "stars": 1022,
+    "avatar": "https://avatars.githubusercontent.com/u/144567857?v=4",
+    "topics": [
+      "agent-skills",
+      "ai-video-editing",
+      "claude-code",
+      "claude-skills",
+      "codex",
+      "video-editor"
+    ],
+    "language": "JavaScript",
+    "license": "MIT",
+    "pushedAt": "2026-12-22T00:34:15Z"
   },
   {
     "id": "nexu-io/codex-slides",
@@ -27426,43 +27463,6 @@
     "avatar": "https://avatars.githubusercontent.com/u/263625318?v=4",
     "repoId": 1296366949,
     "gain": 2
-  },
-  {
-    "id": "blotato/contentskills",
-    "name": "contentskills",
-    "repo": "blotato/contentskills",
-    "path": "",
-    "url": "https://github.com/blotato/contentskills",
-    "description": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
-    "installs": [
-      {
-        "via": "npx",
-        "cmd": "npx skills add blotato/contentskills"
-      },
-      {
-        "via": "claude",
-        "cmd": "/plugin marketplace add blotato/contentskills"
-      }
-    ],
-    "kind": "collection",
-    "category": "writing",
-    "skillCount": 24,
-    "source": "auto",
-    "addedAt": "2026-12-23",
-    "repoId": 1466778426,
-    "stars": 1021,
-    "avatar": "https://avatars.githubusercontent.com/u/144567857?v=4",
-    "topics": [
-      "agent-skills",
-      "ai-video-editing",
-      "claude-code",
-      "claude-skills",
-      "codex",
-      "video-editor"
-    ],
-    "language": "JavaScript",
-    "license": "MIT",
-    "pushedAt": "2026-12-22T00:34:15Z"
   },
   {
     "id": "op7418/guizang-product-video-skill",
