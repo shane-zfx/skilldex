@@ -1,1 +1,27 @@
-[]
+[
+  {
+    "addedAt": "2026-12-23",
+    "id": "blotato/contentskills",
+    "by": "action"
+  },
+  {
+    "addedAt": "2026-12-23",
+    "id": "fahniazz/shorts-studio-skills",
+    "by": "action"
+  },
+  {
+    "addedAt": "2026-12-23",
+    "id": "filtalgo/Filtmall-Shopping-Skill",
+    "by": "action"
+  },
+  {
+    "addedAt": "2026-12-23",
+    "id": "HiveForensics-AI/knolo-core",
+    "by": "action"
+  },
+  {
+    "addedAt": "2026-12-23",
+    "id": "masonmosen/muse-video-prompt-skill",
+    "by": "action"
+  }
+]

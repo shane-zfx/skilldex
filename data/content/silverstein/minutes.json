@@ -30,7 +30,7 @@
     },
     ".agents/skills/minutes/minutes-lint": {
       "name": "minutes-lint",
-      "description": "Health-check your meeting knowledge for contradictions, stale commitments, and decision conflicts. Use when the user asks \"any conflicts in my meetings\", \"check for stale action items\", \"lint my meetings\", \"consistency check\", \"are there contradictions\", or wants to audit their decision history."
+      "description": "Health-check your meeting knowledge for contradictions, stale commitments, decision conflicts, and Markdown wiki `minutes://` provenance drift. Use when the user asks \"any conflicts in my meetings\", \"check for stale action items\", \"lint my meetings\", \"lint my wiki\", \"check wiki citations\",…"
     },
     ".agents/skills/minutes/minutes-list": {
       "name": "minutes-list",
@@ -130,7 +130,7 @@
     },
     ".opencode/skills/minutes-lint": {
       "name": "minutes-lint",
-      "description": "Health-check your meeting knowledge for contradictions, stale commitments, and decision conflicts. Use when the user asks \"any conflicts in my meetings\", \"check for stale action items\", \"lint my meetings\", \"consistency check\", \"are there contradictions\", or wants to audit their decision history."
+      "description": "Health-check your meeting knowledge for contradictions, stale commitments, decision conflicts, and Markdown wiki `minutes://` provenance drift. Use when the user asks \"any conflicts in my meetings\", \"check for stale action items\", \"lint my meetings\", \"lint my wiki\", \"check wiki citations\",…"
     },
     ".opencode/skills/minutes-list": {
       "name": "minutes-list",
@@ -230,7 +230,7 @@
     },
     "tooling/skills/sources/minutes-lint": {
       "name": "minutes-lint",
-      "description": "Health-check your meeting knowledge for contradictions, stale commitments, and decision conflicts. Use when the user asks \"any conflicts in my meetings\", \"check for stale action items\", \"lint my meetings\", \"consistency check\", \"are there contradictions\", or wants to audit their decision history."
+      "description": "Health-check your meeting knowledge for contradictions, stale commitments, decision conflicts, and Markdown wiki `minutes://` provenance drift. Use when the user asks \"any conflicts in my meetings\", \"check for stale action items\", \"lint my meetings\", \"lint my wiki\", \"check wiki citations\",…"
     },
     "tooling/skills/sources/minutes-list": {
       "name": "minutes-list",

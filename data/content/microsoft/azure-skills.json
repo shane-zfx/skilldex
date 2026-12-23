@@ -30,7 +30,7 @@
     },
     ".github/plugins/azure-advisor/skills/azure-advisor-actionability": {
       "name": "azure-advisor-actionability",
-      "description": "Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT USE FOR: unused-resource discovery, savings or deletion prevalidation (use azure-advisor-cost-optimization)."
+      "description": "Get remediation instructions for a selected Azure Advisor recommendation on one or more selected resources. WHEN: fix a selected recommendation, remediate these resources, generate remediation commands or script. DO NOT USE FOR: unused-resource discovery, savings or deletion prevalidation (use…"
     },
     ".github/plugins/azure-advisor/skills/azure-advisor-cost-optimization": {
       "name": "azure-advisor-cost-optimization",

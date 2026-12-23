@@ -215,6 +215,10 @@
       "description": "Fully automate a release with version-bump and childhood.",
       "zh": "用 version-bump 和 childhood 全自动完成发布"
     },
+    "plugin/skills/repo-index-trace": {
+      "name": "repo-index-trace",
+      "description": "Locate code, check blast radius (dependents and dependencies), read line-numbered snippets, and see current reviewed checkout decisions in one call using the opt-in `repo_index_trace` MCP tool in enrolled local repositories. Skip in unenrolled repos."
+    },
     "plugin/skills/request-progress": {
       "name": "request-progress",
       "description": "Group recent conversations into overall requests, review each one's progress from memory, sort each into one of the owner's focus areas and group each area's requests into sub focuses, and write the build story, so My Work shows progress meters, shipping velocity and learned working preferences.…",

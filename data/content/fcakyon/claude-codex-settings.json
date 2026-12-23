@@ -90,7 +90,7 @@
     },
     "plugins/catch-up/skills/catch-up": {
       "name": "catch-up",
-      "description": "This skill should be used when the user says \"catch up\", \"catch me up\", or \"where did we leave off?\" about an earlier task, branch, or pull request."
+      "description": "Trigger this if the user says 'catch up' or 'catch me up'."
     },
     "plugins/cloudflare-skills/skills/agents-sdk": {
       "name": "agents-sdk",

@@ -20,6 +20,10 @@
       "name": "gravitas",
       "description": "Use for software implementation, debugging, refactoring, review, migration, and other repository-changing engineering work where correctness must be verified. Enforces scoped reconnaissance, adaptive planning, evidence-backed verification, requirement tracking, failure recovery, and budget-aware…"
     },
+    "skills/gravitas-go": {
+      "name": "gravitas-go",
+      "description": "GRAVITAS extension for Go projects. Adds Go-specific recon, go vet/staticcheck lint, race-detector testing, error-handling discipline, and common Go failure modes. Load in addition to the base GRAVITAS skill."
+    },
     "skills/gravitas-highstakes": {
       "name": "gravitas-highstakes",
       "description": "Mandatory checkpoint skill for irreversible/high-stakes changes (schema migrations, file deletion, auth/security changes, production config, force-pushes). Use when a task risks hard-to-reverse damage."
@@ -27,6 +31,10 @@
     "skills/gravitas-python": {
       "name": "gravitas-python",
       "description": "GRAVITAS extension for Python projects. Adds Python-specific recon, type checking with mypy/pyright, ruff/flake8 lint, pytest patterns, and common Python failure modes. Load in addition to the base GRAVITAS skill."
+    },
+    "skills/gravitas-rust": {
+      "name": "gravitas-rust",
+      "description": "GRAVITAS extension for Rust projects. Adds Cargo recon, clippy/rustfmt lints, cargo test verification, unsafe-block discipline, and common Rust failure modes. Load in addition to the base GRAVITAS skill."
     },
     "skills/gravitas-typescript": {
       "name": "gravitas-typescript",

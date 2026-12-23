@@ -46,7 +46,7 @@
     },
     "packages/melonjs/skills/melonjs-input": {
       "name": "melonjs-input",
-      "description": "Use this skill for keyboard, pointer, mouse, touch and gamepad input in melonJS. Covers the bindKey action indirection, registerPointerEvent on regions, the isKinematic requirement that silently blocks pointer events, which of several overlapping objects receives an event and how to consume it,…"
+      "description": "Use this skill for keyboard, pointer, mouse, touch and gamepad input in melonJS. Covers named actions, registerPointerEvent on regions, the isKinematic requirement that silently blocks pointer events, which overlapping object receives an event, world vs screen coordinates, pointer events on 3D…"
     },
     "packages/melonjs/skills/melonjs-inspector": {
       "name": "melonjs-inspector",
@@ -62,7 +62,7 @@
     },
     "packages/melonjs/skills/melonjs-math": {
       "name": "melonjs-math",
-      "description": "Use this skill for vector and matrix maths in melonJS — Vector2d, Vector3d, their observable variants, Matrix2d, Matrix3d, and the math utility functions. Covers which methods mutate and which allocate, the vector pool and when clone() is the wrong tool, interpolation with lerp, slerp, damp and…"
+      "description": "Use this skill for vector and matrix maths in melonJS — Vector2d, Vector3d, their observable variants, Matrix2d, Matrix3d, and the math utility functions. Covers which methods mutate and which allocate, the vector pool and when clone() is the wrong tool, interpolation with lerp, lerpAngle, slerp,…"
     },
     "packages/melonjs/skills/melonjs-particles-and-trails": {
       "name": "melonjs-particles-and-trails",

@@ -18,31 +18,27 @@
     },
     "skills/brooks-audit": {
       "name": "brooks-audit",
-      "description": "Architecture audit that maps module dependencies, checks layering integrity, and flags structural decay across a codebase, drawing on fourteen classic engineering books. Triggers when: user asks to audit architecture, review folder/module structure, check for circular imports, understand how the…"
+      "description": "Audit architecture, module boundaries, layering and cycles using fourteen classic engineering books. Use onboarding mode for codebase tours. Do NOT trigger for: repayment ranking (use brooks-debt), PR review, overall quality dashboards or function-level refactoring."
     },
     "skills/brooks-debt": {
       "name": "brooks-debt",
-      "description": "Tech debt assessment that identifies, classifies, and prioritizes maintainability problems — helping teams build a refactoring roadmap — drawing on fourteen classic engineering books. Triggers when: user asks about tech debt, refactoring priorities, what to clean up first, or asks \"why is this so…"
+      "description": "Assess tech debt and prioritize recurring maintenance and refactoring costs using fourteen classic engineering books. Do NOT trigger for: architecture mapping alone (use brooks-audit), infrastructure health, probes or single-function refactoring."
     },
     "skills/brooks-health": {
       "name": "brooks-health",
-      "description": "Combined codebase health dashboard that scores a project across all four quality dimensions — PR quality, architecture, tech debt, and test quality — in a single pass, drawing on fourteen classic engineering books. Triggers when: user wants an overall quality assessment, asks \"how healthy is this…"
+      "description": "Produce an overall code quality dashboard covering PR, architecture, debt and tests using fourteen classic engineering books. Do NOT trigger for: codebase tours alone (use brooks-audit), infrastructure health, uptime, probes, running CI, or single-dimension requests."
     },
     "skills/brooks-review": {
       "name": "brooks-review",
-      "description": "PR code review that surfaces decay risks, design smells, and maintainability issues with concrete Symptom → Source → Consequence → Remedy findings, drawing on fourteen classic engineering books. Triggers when: user asks to review code, check a PR, shares a diff or pastes code asking \"does this look…"
-    },
-    "skills/brooks-sweep": {
-      "name": "brooks-sweep",
-      "description": "Full-sweep mode: runs a unified analysis across all quality dimensions — code decay, architecture, tech debt, and test quality — then applies fixes directly to the codebase. Safe changes are auto-applied; risky changes are confirmed before execution. Drawing on fourteen classic engineering books.…"
+      "description": "Review a PR, diff, function or pasted code for behavior, design and decay using fourteen classic engineering books. Include test-only diffs. Do NOT trigger for: suite quality (brooks-test), architecture audits, code generation, syntax help, concept explanations or formal verification of explicit…"
     },
     "skills/brooks-test": {
       "name": "brooks-test",
-      "description": "Test quality review drawing on fourteen classic engineering books — with primary focus on xUnit Test Patterns, The Art of Unit Testing, How Google Tests Software, and Working Effectively with Legacy Code — that diagnoses structural problems in an existing test suite: brittleness, mock abuse,…"
+      "description": "Review existing tests and suites for obscurity, brittleness, duplication, mock abuse, escaped defects and slow feedback using fourteen classic engineering books. Include production failures exposed during test review. Do NOT trigger for: diff-only PR reviews (use brooks-review), writing tests from…"
     },
     "skills/brooks-verify": {
       "name": "brooks-verify",
-      "description": "Verify a supported Python integer predicate, stable deduplication cost, validate-before-write batch update, Bash/xargs worker exit propagation, Go file handle lifetimes, Go 1.22 loop capture and callback completion, Python cross-call Fibonacci cache correctness, Java date formatter concurrency, or…"
+      "description": "Use Lean 4 for explicit proofs or certified counterexamples covering Python integer predicates, stable deduplication, batch writes, Bash/xargs failures, Go handles or loop capture, Fibonacci caching, Java date races or JavaScript word lists. Explain defects using fourteen classic engineering books.…"
     }
   }
 }

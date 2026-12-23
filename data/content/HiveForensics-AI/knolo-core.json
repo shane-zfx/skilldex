@@ -1,0 +1,52 @@
+{
+  "skills": {
+    "examples/skills/research-and-cite": {
+      "name": "research-and-cite",
+      "description": "Search a pinned Knowledge Image, cite the receipt, and package the findings."
+    },
+    "examples/skills/share-findings": {
+      "name": "share-findings",
+      "description": "Share a verified research pack by file SHA-256 and state root so another agent can pin it."
+    },
+    "examples/windows-node-ci-pack/skills/windows-home-and-env": {
+      "name": "windows-home-and-env",
+      "description": "Redirect the home directory reliably in Node tests on Windows."
+    },
+    "examples/windows-node-ci-pack/skills/windows-line-endings": {
+      "name": "windows-line-endings",
+      "description": "Keep byte-hashed fixtures stable when Git checks out with core.autocrlf=true on Windows."
+    },
+    "examples/windows-node-ci-pack/skills/windows-npm-bin-shims": {
+      "name": "windows-npm-bin-shims",
+      "description": "Resolve and run npm-installed command shims (.cmd) from Node on Windows."
+    },
+    "examples/windows-node-ci-pack/skills/windows-paths-in-regex": {
+      "name": "windows-paths-in-regex",
+      "description": "Escape Windows paths before regex assertions and keep tar away from drive letters."
+    },
+    "examples/windows-node-ci-pack/skills/windows-posix-test-assumptions": {
+      "name": "windows-posix-test-assumptions",
+      "description": "Find and gate the POSIX-only assumptions that break a Node test suite on Windows."
+    },
+    "packages/openclaw/skills/knolo-grounding": {
+      "name": "knolo-grounding",
+      "description": "Use verified Knolo Knowledge Images when a question depends on approved organizational knowledge."
+    },
+    "plugins/codex-knolo/skills/knolo": {
+      "name": "knolo",
+      "description": "Search a pinned local Knolo Knowledge Image with the read-only MCP tools. Use when someone asks to pack this computer or to mount a pack by reference."
+    },
+    "plugins/knolo-box/skills/knolo-box": {
+      "name": "knolo-box",
+      "description": "Retrieve pinned notes, skills, memory, and session text from the local Knolo box images before answering from model memory. Use when the question is about this computer's Grok notes, skills, memory topics, or past sessions. Use when someone asks to pack this computer or to mount a pack by reference."
+    },
+    "plugins/knolo-code/skills/knolo-code": {
+      "name": "knolo-code",
+      "description": "Retrieve workspace code from the local Knolo code image before reading whole files. Use when navigating, explaining, or editing functions, classes, exports, or route handlers."
+    },
+    "plugins/knolo/skills/knolo": {
+      "name": "knolo",
+      "description": "Use verified Knolo Knowledge Images when a question depends on approved organizational knowledge. Use when someone asks to pack this computer or to mount a pack by reference."
+    }
+  }
+}

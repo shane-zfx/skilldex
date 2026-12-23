@@ -104,6 +104,10 @@
       "name": "security-review",
       "description": "Security code review for vulnerabilities. Use when asked to \"security review\", \"find vulnerabilities\", \"check for security issues\", \"audit security\", \"OWASP review\", or review code for injection, XSS, authentication, authorization, cryptography issues. Provides systematic review with…"
     },
+    "skills/seer-pointer": {
+      "name": "seer-pointer",
+      "description": "Put the Seer mascot on a screenshot so that its hands point at one or more spots. Use when asked to annotate a screenshot with Seer, to make Seer point at something in an image, or to show a reader where to look in a screenshot. Also use when another skill or instruction refers to the seer-pointer…"
+    },
     "skills/skill-scanner": {
       "name": "skill-scanner",
       "description": "Scan agent skills for security issues. Use when asked to \"scan a skill\","

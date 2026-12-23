@@ -136,6 +136,50 @@
       "name": "artifacts",
       "description": "Use for any visual or shareable deliverable — design docs, research or investigation write-ups, technical plans and rewrite proposals, reviews, slides, whiteboards, UI artboards/mockups, interactive HTML pages, data reports/dashboards, verification reports, or video storyboards — including when the…"
     },
+    "docs/ryugi/skill-evals/2026-12-21-artifacts-help-pointers/skills/baseline": {
+      "name": "artifacts",
+      "description": "Use for any visual or shareable deliverable — design docs, research or investigation write-ups, technical plans and rewrite proposals, reviews, slides, whiteboards, UI artboards/mockups, interactive HTML pages, data reports/dashboards, verification reports, or video storyboards — including when the…"
+    },
+    "docs/ryugi/skill-evals/2026-12-21-artifacts-help-pointers/skills/candidate": {
+      "name": "artifacts",
+      "description": "Use for any visual or shareable deliverable — design docs, research or investigation write-ups, technical plans and rewrite proposals, reviews, slides, whiteboards, UI artboards/mockups, interactive HTML pages, data reports/dashboards, verification reports, or video storyboards — including when the…"
+    },
+    "docs/ryugi/skill-evals/2026-12-21-artifacts-labels/skills/baseline": {
+      "name": "artifacts",
+      "description": "Use for any visual or shareable deliverable — design docs, research or investigation write-ups, technical plans and rewrite proposals, reviews, slides, whiteboards, UI artboards/mockups, interactive HTML pages, data reports/dashboards, verification reports, or video storyboards — including when the…"
+    },
+    "docs/ryugi/skill-evals/2026-12-21-artifacts-labels/skills/candidate": {
+      "name": "artifacts",
+      "description": "Use for any visual or shareable deliverable — design docs, research or investigation write-ups, technical plans and rewrite proposals, reviews, slides, whiteboards, UI artboards/mockups, interactive HTML pages, data reports/dashboards, verification reports, or video storyboards — including when the…"
+    },
+    "docs/ryugi/skill-evals/2026-12-21-artifacts-labels/skills/candidate2": {
+      "name": "artifacts",
+      "description": "Use for any visual or shareable deliverable — design docs, research or investigation write-ups, technical plans and rewrite proposals, reviews, slides, whiteboards, UI artboards/mockups, interactive HTML pages, data reports/dashboards, verification reports, or video storyboards — including when the…"
+    },
+    "docs/ryugi/skill-evals/2026-12-21-red-flags-trim/brainstorming/skills/baseline": {
+      "name": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation)."
+    },
+    "docs/ryugi/skill-evals/2026-12-21-red-flags-trim/brainstorming/skills/candidate": {
+      "name": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation)."
+    },
+    "docs/ryugi/skill-evals/2026-12-21-red-flags-trim/verifying/skills/baseline": {
+      "name": "verifying",
+      "description": "Use before telling your human partner that work built or changed in a project is done, fixed, live or ready, whatever it touched — UI, an API, a CLI, data, a deploy, performance — and before fixing a bug they can see, to capture it first. Not for routine tasks done for them in an app or website,…"
+    },
+    "docs/ryugi/skill-evals/2026-12-21-red-flags-trim/verifying/skills/candidate": {
+      "name": "verifying",
+      "description": "Use before telling your human partner that work built or changed in a project is done, fixed, live or ready, whatever it touched — UI, an API, a CLI, data, a deploy, performance — and before fixing a bug they can see, to capture it first. Not for routine tasks done for them in an app or website,…"
+    },
+    "docs/ryugi/skill-evals/2026-12-21-red-flags-trim/worktrees/skills/baseline": {
+      "name": "using-git-worktrees",
+      "description": "Use when adeck:executing-specs or adeck:route sends you here before the first implementation edit, when uncommitted work has to move to or be committed on a branch other than the one checked out, or when work done in a worktree has landed"
+    },
+    "docs/ryugi/skill-evals/2026-12-21-red-flags-trim/worktrees/skills/candidate": {
+      "name": "using-git-worktrees",
+      "description": "Use when adeck:executing-specs or adeck:route sends you here before the first implementation edit, when uncommitted work has to move to or be committed on a branch other than the one checked out, or when work done in a worktree has landed"
+    },
     "skills/artifacts": {
       "name": "artifacts",
       "description": "Use for any visual or shareable deliverable — design docs, research or investigation write-ups, technical plans and rewrite proposals, reviews, slides, whiteboards, UI artboards/mockups, interactive HTML pages, data reports/dashboards, verification reports, or video storyboards — including when the…"

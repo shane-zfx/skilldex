@@ -7,8 +7,7 @@
     },
     "skills/remotion-captions": {
       "name": "remotion-captions",
-      "description": "Transcribing, displaying and animating captions",
-      "zh": "转写、显示和动画化字幕"
+      "description": "Add and style captions"
     },
     "skills/remotion-create": {
       "name": "remotion-create",
@@ -22,28 +21,23 @@
     },
     "skills/remotion-elements": {
       "name": "remotion-elements",
-      "description": "Installs Elements, reusable video components such as titles, backgrounds, charts and caption styles, into a Remotion project with `npx remotion elements use`. Registers Element libraries in Remotion Studio with `npx remotion elements add-library`. Use when given an Element page URL or an Element…",
-      "zh": "把可复用视频组件 Elements 安装进 Remotion 项目"
+      "description": "Find and import elements other people have shared"
     },
     "skills/remotion-interactivity": {
       "name": "remotion-interactivity",
-      "description": "Structures Remotion markup so layers, timing and styles are editable in Remotion Studio. Use when writing a new composition or restructuring existing markup.",
-      "zh": "组织 Remotion 标记，使图层、时间和样式可在 Studio 中编辑"
+      "description": "Structure markup so it becomes editable in Remotion Studio"
     },
     "skills/remotion-license": {
       "name": "remotion-license",
-      "description": "Answer Remotion licensing questions, create a project for checkout, open checkout for a configured license, and manage project members and invitations.",
-      "zh": "解答 Remotion 授权问题并管理结账和项目成员"
+      "description": "Learn about Remotion's License and buy a Company License"
     },
     "skills/remotion-maps": {
       "name": "remotion-maps",
-      "description": "Remotion Map animation knowledge",
-      "zh": "Remotion 地图动画知识"
+      "description": "Create map videos"
     },
     "skills/remotion-markup": {
       "name": "remotion-markup",
-      "description": "Content, animation and effects best practices",
-      "zh": "内容、动画和特效的最佳实践"
+      "description": "Best practices for writing Remotion markup"
     },
     "skills/remotion-multimedia": {
       "name": "remotion-multimedia",
@@ -52,8 +46,7 @@
     },
     "skills/remotion-render": {
       "name": "remotion-render",
-      "description": "Export a Remotion video, still image, or editable OpenTimelineIO timeline",
-      "zh": "导出 Remotion 视频、静帧或 OpenTimelineIO 时间线"
+      "description": "Export as video, audio or still"
     },
     "skills/remotion-saas": {
       "name": "remotion-saas",
@@ -62,13 +55,11 @@
     },
     "skills/remotion-studio": {
       "name": "remotion-studio",
-      "description": "Preview a Remotion video",
-      "zh": "预览 Remotion 视频"
+      "description": "Preview and edit your video"
     },
     "skills/remotion-upgrade": {
       "name": "remotion-upgrade",
-      "description": "Upgrade Remotion, and related packages",
-      "zh": "升级 Remotion 及相关包"
+      "description": "Upgrade Remotion and skills"
     }
   }
 }

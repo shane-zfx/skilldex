@@ -16,10 +16,6 @@
       "name": "codex-cu",
       "description": "Control the user's signed-in Brave browser and Mac apps from Claude Code through Codex Computer Use (the codex-cu MCP tools). Use when a Claude Code task needs real browser or desktop UI work via codex-cu, or when codex-cu is missing or broken."
     },
-    "skills-backup/computer-use-2026-11-23/skills/cua-driver": {
-      "name": "cua-driver",
-      "description": "Use Cua Driver for desktop or browser tasks that are awkward or unavailable through Bash/APIs, or when the user explicitly wants GUI interaction: app testing, visual bug reproduction, form filling, calendar entry, screenshots, and demo recording. Also covers Cua setup; not OpenAI Codex Computer Use…"
-    },
     "skills/4x4": {
       "name": "4x4",
       "description": "Pull 16 fast decisions out of the user with 4 sets of 4 open questions, then present an implementation plan. Only for risky changes, large product decisions, or large refactors. Run when the user types /4x4. Agents may suggest it in one line but never start it on their own."
@@ -179,6 +175,10 @@
     "skills/openrouter": {
       "name": "openrouter",
       "description": "Design, build, debug, and optimize OpenRouter API integrations. Use for any OpenRouter API work, including models, reasoning, routing, media, tools, structured output, cost, or performance."
+    },
+    "skills/opus-review": {
+      "name": "opus-review",
+      "description": "Launch an independent Opus code review and return it verbatim. Use for /opus-review, or when the user or another agent asks for an Opus review."
     },
     "skills/persistent-localhost": {
       "name": "persistent-localhost",

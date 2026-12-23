@@ -36,6 +36,10 @@
       "name": "fable-5-2-prompt-audit",
       "description": "Audit project prompts and instructions for lines written for earlier Claude models that Anthropic says to reconsider on Claude Fable 5.2 (delegation rules, prompt token budgets, turn-editing harnesses, think-less lines, hard style caps). Reports file, line, rationale, and proposed edit without…"
     },
+    "go-deeper": {
+      "name": "go-deeper",
+      "description": "Explore a project, pursuit, decision or lived experience through a dialogue between the user's existing material and what they notice or feel now. Use when the user asks to go deeper into something meaningful, uncover overlooked possibilities, or continue such an inquiry. For a routine request for…"
+    },
     "harness-audit": {
       "name": "harness-audit",
       "description": "Audit any agent harness (loop mechanics, tools, sub-agent orchestration, context management, resource signals, and request settings) for anti-patterns and stale workarounds written for older models, across any LLM provider or framework. Reports findings with file:line, provenance, and confidence…"

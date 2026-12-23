@@ -125,11 +125,6 @@
       "description": "Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, and mainnet forking. Use when testing Solidity contracts, setting up blockchain test suites, or validating DeFi protocols.",
       "zh": "用 Hardhat 和 Foundry 全面测试智能合约"
     },
-    "plugins/brand-landingpage/skills/brand-landingpage": {
-      "name": "brand-landingpage",
-      "description": "Brand-first landing page designer — runs a brand-identity interview (colors, typography, shape language), then generates and iterates on a polished landing page via Stitch with deployment-ready HTML. Use when the user asks to create, design, or build a landing page, homepage, or marketing page and…",
-      "zh": "先做品牌访谈，再用 Stitch 生成和迭代落地页"
-    },
     "plugins/business-analytics/skills/data-storytelling": {
       "name": "data-storytelling",
       "description": "Transform data into compelling narratives using visualization, context, and persuasive structure. Use when presenting analytics to stakeholders, creating data reports, or building executive presentations.",
@@ -299,6 +294,10 @@
       "name": "turborepo-caching",
       "description": "Configure Turborepo for efficient monorepo builds with local and remote caching. Use when setting up Turborepo, optimizing build pipelines, or implementing distributed caching.",
       "zh": "配置 Turborepo 的本地和远程缓存以加速 monorepo 构建"
+    },
+    "plugins/dgx-spark-ops/skills/spark-environment-setup": {
+      "name": "spark-environment-setup",
+      "description": "Set up a working ML training/inference environment on NVIDIA DGX Spark (GB10, aarch64, CUDA 13). Use when installing PyTorch/Unsloth/TRL/vLLM on DGX Spark, hitting libcudart or wheel-ABI errors on aarch64, or choosing between NGC containers and bare pip installs."
     }
   }
 }

@@ -81,9 +81,13 @@
       "name": "cherry-assistant-guide",
       "description": "从当前安装包查询 Cherry Studio 产品信息并排查运行问题。当用户询问功能、路由、快捷键、Provider、语言、Agent、频道、定时任务、Code CLI、当前版本，或报告运行错误、连接失败、配置异常并需要诊断时触发。"
     },
+    "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-doctor": {
+      "name": "cherry-doctor",
+      "description": "Analyze a System Doctor report or a failed message in the dedicated Cherry Doctor session. Verify the failing stage before proposing a bounded fix."
+    },
     "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-skill-marketplace": {
       "name": "cherry-skill-marketplace",
-      "description": "用户要求搜索、安装、查看或卸载 Skill，或内置能力不足时使用：先 search_skills，再 install_skill；无结果用 skill-creator 创建。"
+      "description": "用户要求搜索、安装、查看或卸载 Skill，或内置能力不足时使用：先 search_skills，再 install_skill；无结果且创建技能可用时再创建。"
     },
     "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-studio-feedback": {
       "name": "cherry-studio-feedback",
@@ -149,17 +153,41 @@
       "name": "code-mate-qwen-code",
       "description": "Run Qwen Code non-interactively for coding tasks. Use when the user asks to delegate work to Qwen Code."
     },
+    "resources/skills/cherry-agent-collaboration": {
+      "name": "cherry-agent-collaboration",
+      "description": "Find, read and rename sessions, contact other Agents and track delegated tasks."
+    },
+    "resources/skills/cherry-agent-management": {
+      "name": "cherry-agent-management",
+      "description": "Configure Agents, create Assistants and connect or troubleshoot messaging channels."
+    },
     "resources/skills/cherry-browser": {
       "name": "cherry-browser",
       "description": "Control the user''s visible Agent browser: navigate, click, type, screenshot, debug. Needs the Browser setting."
+    },
+    "resources/skills/cherry-cli-manager": {
+      "name": "cherry-cli-manager",
+      "description": "Find, install or troubleshoot reusable command-line tools managed by Cherry."
     },
     "resources/skills/cherry-computer": {
       "name": "cherry-computer",
       "description": "Drive native apps via Computer Use: locate controls, inspect, type, click and verify. Requires OS permission."
     },
-    "resources/skills/cherry-tool-guide": {
-      "name": "cherry-tool-guide",
-      "description": "Cherry tool routing: bun, uv, rg, knowledge, memory, schedules, skills, MCP, web. Read before shell workarounds."
+    "resources/skills/cherry-knowledge-base": {
+      "name": "cherry-knowledge-base",
+      "description": "Search, read and manage authorized Cherry knowledge bases and cite private documents."
+    },
+    "resources/skills/cherry-notifications": {
+      "name": "cherry-notifications",
+      "description": "Send a requested message or workspace file to the recipients authorized for this turn."
+    },
+    "resources/skills/cherry-schedules": {
+      "name": "cherry-schedules",
+      "description": "Create, change, pause, or troubleshoot Cherry scheduled jobs and their delivery using cron."
+    },
+    "resources/skills/cherry-web-search": {
+      "name": "cherry-web-search",
+      "description": "Research online facts and retrieve selected public pages with Cherry web tools."
     },
     "resources/skills/find-skills": {
       "name": "find-skills",
