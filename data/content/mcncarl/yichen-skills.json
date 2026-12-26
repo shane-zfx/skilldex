@@ -2,7 +2,7 @@
   "skills": {
     "plugins/yichen-grok-consult/skills/yichen-grok-consult": {
       "name": "yichen-grok-consult",
-      "description": "Consult or search with xAI Grok from a GPT-led Codex conversation without switching the main model. Use when the user asks Grok to answer, review, challenge, compare, provide a second opinion, search the web, search X/Twitter, find recent or fixed-date posts, decode timestamps embedded in X status…"
+      "description": "Consult Grok for an explicitly requested second opinion, review or challenge. Only search public X posts when the user explicitly asks to use Grok for that search. 普通 X 搜索、查推文、搜索失败均不触发 Grok。"
     },
     "yichen-agent-memory": {
       "name": "yichen-agent-memory",
@@ -10,35 +10,19 @@
     },
     "yichen-asr": {
       "name": "yichen-asr",
-      "description": "逸尘自用的唯一音视频转写入口，统一管理 StepFun Step ASR、火山引擎豆包 ASR 与本地 Whisper 三个后端：纯文本转写按参数、已保存的引擎偏好、默认 StepFun 的顺序选择引擎并处理首次选择提示；时间戳、SRT 字幕与口播粗剪转写在 Step 国内站与豆包之间按输出需求、安全边界和可用状态路由；另含转写前体检。适用于本地音频或视频，包括小宇宙、B 站等已下载的音视频、会议录音和长音频重新识别。用户说用 Step 转写、只用 step、stepaudio-2.5-asr、用豆包或火山转写、用本地 Whisper 免费转写、设置转写引擎，或点名…"
+      "description": "把电脑上的音频、视频转成文字、逐字时间戳或 SRT 字幕，也能做口播粗剪和转写前体检。可选 StepFun、豆包（火山引擎）或本机免费的 Whisper，没选过时先问一次。适用于已下载的音视频、会议录音和长音频重新识别。用户说转文字、出字幕、用 Step 转写、只用 step、stepaudio-2.5-asr、用豆包或火山转写、用本地 Whisper 免费转写、设置转写引擎，或点名 step-asr、volc-asr、yichen-asr 时使用；用户明确指定服务商时不得静默切换。Use when a local audio or video file needs…"
     },
     "yichen-bookmarks-export": {
       "name": "yichen-bookmarks-export",
-      "description": "在用户当轮明确授权后，只读导出其小红书收藏、抖音收藏或 X/Twitter 书签为本地链接文件；本 Skill 直接完成收藏页滚动、链接提取、去重、数量核验、Field Theory GraphQL-only 导出和抽样验证。用于“导出/备份/同步我的收藏或书签链接”等私人数据导出任务；不得用于公开搜索、收藏内容分析、媒体下载、正文归档、推荐发现或未获当轮授权的私人读取。"
-    },
-    "yichen-chatgpt": {
-      "name": "yichen-chatgpt",
-      "description": "Use the official signed-in ChatGPT website in Chat mode with Pro for explicit ChatGPT 网页调研, 用 ChatGPT 官网调研, ChatGPT Pro 产品或竞品调研, ChatGPT 方案设计, ChatGPT 代码审查, or requests for ChatGPT and Codex to plan, implement and review a project together. For public research, verify Web Search and save a cited…"
+      "description": "把用户自己的抖音收藏、小红书收藏或 X 书签导出成一份本地链接清单。用户当轮点名平台后，在已登录的浏览器里打开收藏页，往下滚动并记下链接，全程只读。用户说导出我的收藏、备份书签、把收藏夹整理成链接时使用。不下载内容，不搜索，不分析收藏。"
     },
     "yichen-content-archive": {
       "name": "yichen-content-archive",
-      "description": "按用户当轮要求读取、下载或归档已知网页/社交媒体链接、URL 清单、已确认候选或明确的有限容器。支持显式有界站点归档；不用于关键词发现、推荐扩展或私人收藏导出。"
-    },
-    "yichen-mac-wechat-dual-open": {
-      "name": "yichen-mac-wechat-dual-open",
-      "description": "Create, inspect, repair, and polish a second WeChat app on macOS by copying WeChat, changing the bundle identifier, ad-hoc re-signing, preparing it for the user to open manually, setting Chinese language preferences, and recoloring only the copied app icon from WeChat green to blue. Use when the…"
+      "description": "把用户指定的公开链接或已导出的链接清单存到本地资料库，保存文字、图片、视频和文字稿，并在资料库中搜索和总结。支持抖音、小红书、X、公众号、微博、B 站、快手、TikTok、Instagram、Threads 的单条公开内容。不负责导出私人收藏、关键词发现或账号历史采集。"
     },
     "yichen-qq-local-vault": {
       "name": "yichen-qq-local-vault",
       "description": "Read, decrypt, query, search, summarize, and export local macOS QQ (NTQQ architecture) desktop databases offline into a private read-only vault, and map message images, files, voice, and video to the client's local nt_data cache. Use when the user asks to parse…"
-    },
-    "yichen-unified-search": {
-      "name": "yichen-unified-search",
-      "description": "统一编排关键词驱动的公共网页、AI 最新动态（含用户点名 AI HOT 的精选、日报与分类条目）、垂直领域和社交平台搜索，返回标准化候选；支持有界 X Research、显式站点 Map，以及本次搜索所得候选的轻量核验。不用于读取或下载用户直接给出的已知 URL，此类任务使用 yichen-content-archive。"
-    },
-    "yichen-web-research": {
-      "name": "yichen-web-research",
-      "description": "编排需要搜索、来源核验和综合分析的多阶段互联网研究（如先搜索再归档、跨平台证据汇总），含历史演进与当前格局交叉的横纵研究，以及研究前的多后端离线体检。单次搜索、已知链接读取、收藏导出、音视频转写和给定全文总结直接处理或使用对应 Skill。"
     },
     "yichen-wechat-local-vault": {
       "name": "yichen-wechat-local-vault",
@@ -51,10 +35,6 @@
     "yichen-wecom-local-vault": {
       "name": "yichen-wecom-local-vault",
       "description": "Read, decrypt, query, search, and export local WeCom/企业微信 5.x desktop databases on macOS into a private read-only vault, and match message images, files, voice and video to the client's local cache. Use when the user asks to parse 企业微信本地数据、企微聊天记录、企微图片/文件/原图、WeCom/WXWork contacts, sessions, groups,…"
-    },
-    "yichen-wecom-operations": {
-      "name": "yichen-wecom-operations",
-      "description": "企业微信官方 wecom-cli 操作入口。用于把本地 Markdown 创建为普通或智能文档、在用户另行配置图片上传 helper 后生成含本地图片的智能文档、读取或覆写企微文档、创建与管理待办，并在企业权限开放时预约、查询、更新或取消会议和日程。用户提到“企微文档”“智能文档”“上传 Markdown”“预定会议”“企微会议”“企微日程”“企微待办”时使用；不用于消息发送或企业微信客户端操作。"
     },
     "yichen-x-article-draft-uploader": {
       "name": "x-article-draft-uploader",

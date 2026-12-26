@@ -56,6 +56,10 @@
       "name": "cognee-recall",
       "description": "Use when querying cognee memory with recall() (or search()) — picking a search type, understanding auto-routing, scoping to datasets, node sets or sessions, getting context or citations instead of an answer, reading the results, or debugging empty or unexpected results."
     },
+    ".agents/skills/cognee-release-deps": {
+      "name": "cognee-release-deps",
+      "description": "Widen Cognee SDK dependency limits in two passes, rebuild uv.lock, test old and new versions, open a draft PR against dev and follow CI through dependency regression fixes. Use for dependency updates, upper-bound reviews and release rehearsals."
+    },
     ".agents/skills/cognee-server": {
       "name": "cognee-server",
       "description": "Use when the user wants to run the cognee API server (and optional UI) on their own machine — starting it, checking it's healthy, connecting the SDK or other clients to it, and choosing the right auth posture."

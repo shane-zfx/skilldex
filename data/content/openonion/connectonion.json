@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "connectonion/useful_skills/agent-identity": {
+      "name": "agent-identity",
+      "description": "Verify an agent's live address and billing account before sharing a chat link, diagnosing a deploy mismatch, or deciding why two hosts share an identity."
+    },
+    "connectonion/useful_skills/asr": {
+      "name": "asr",
+      "description": "Transcribe an existing audio file with a local model, Codex or ConnectOnion."
+    },
+    "connectonion/useful_skills/browser-workflow-skill-builder": {
+      "name": "browser-workflow-skill-builder",
+      "description": "Create robust browser automation skills for sites like LinkedIn, X/Twitter, YouTube, Stripe, or other logged-in web apps by saving page context, analyzing HTML/CSS, writing skill-local JS extract/verify scripts, and using CSS selector actions with screenshot verification."
+    },
+    "connectonion/useful_skills/cli-skill-design": {
+      "name": "cli-skill-design",
+      "description": "Design a `co <thing>` CLI surface and its SKILL.md together so an agent can drive it without guessing — help teaches the workflow and serves as the skill source of truth, every command names the next step, and failures explain recovery; every page passes the CI help contract (example, what it…"
+    },
+    "connectonion/useful_skills/co-asana": {
+      "name": "co-asana",
+      "description": "Work with the user's Asana tasks through `co asana` — connecting or signing in to Asana, what is due this week, what was said on a task, moving a due date or marking a task done, and commenting. Use when the user mentions Asana, \"my tasks\", an Asana project or task, or a long Asana gid."
+    },
+    "connectonion/useful_skills/co-browser": {
+      "name": "co-browser",
+      "description": "Drive one persistent, logged-in browser from the shell with `co browser`. Use when the user asks to open a page, log into a site, scrape/extract page content, fill forms, upload files, take screenshots, or automate any browser task — solo or with multiple agents sharing the browser."
+    },
+    "connectonion/useful_skills/co-canny": {
+      "name": "co-canny",
+      "description": "Work with Canny customer feedback through `co canny` — a weekly feedback digest, the top-voted open requests, finding duplicates, and marking a request planned while telling its voters. Use when the user mentions Canny, feature requests, feedback boards, votes, roadmap status or the Canny changelog."
+    },
+    "connectonion/useful_skills/co-discord": {
+      "name": "co-discord",
+      "description": "Read and search locally received Discord direct messages (DMs), group DMs and mentions, check inbox coverage, preview historical DM backfill, and manage Discord servers, channels, roles, members and invites with a bot. Use for Discord 私信、群聊、消息搜索、服务器管理 and Discord setup or troubleshooting."
+    },
+    "connectonion/useful_skills/co-env": {
+      "name": "co-env",
+      "description": "See, set, remove and repair settings in the env file a `co` invocation selected — global ~/.co/keys.env by default, or the file named by `co --env-file PATH` — with `co env`. Use when a command says a key is missing, \"Next: co env\", \"account not connected in <file>\", or when the user asks which env…"
+    },
+    "connectonion/useful_skills/co-google": {
+      "name": "co-google",
+      "description": "Route Google account work to Gmail, Drive, Calendar, and YouTube CLI commands using one locally saved login."
+    },
+    "connectonion/useful_skills/co-granola": {
+      "name": "co-granola",
+      "description": "Read personal Granola meeting summaries from the terminal with co granola. Use for Granola connection checks, personal folder discovery, note browsing, and live changes/show JSON reads."
+    },
+    "connectonion/useful_skills/co-inbox": {
+      "name": "co-inbox",
+      "description": "Drive `co feishu` / `co lark` — a chat bot as a directory of files. Use when an agent must receive messages from a Feishu or Lark group, reply to them, or run a command per message. Covers setup by QR, the nine verbs, finding a person or group by email, phone or name, the queue's guarantees, and…"
+    },
+    "connectonion/useful_skills/co-jira": {
+      "name": "co-jira",
+      "description": "Verify Jira access, discover projects and read explicitly selected issues or live changes through the read-only CLI."
+    },
+    "connectonion/useful_skills/co-linear": {
+      "name": "co-linear",
+      "description": "Work with the user's Linear issues through `co linear` — list their open issues for a standup, file a bug from a report, comment on an issue and close it. Use when the user mentions Linear, a Linear issue id like ENG-123, \"my tickets\", \"file this bug\", or closing an issue."
+    },
+    "connectonion/useful_skills/co-mail-and-drive": {
+      "name": "co-mail-and-drive",
+      "description": "Read and send mail from the user's own Gmail or Outlook account, safely stage Gmail draft attachments, send from the agent's own address, manage Gmail and Outlook contacts and the Outlook calendar, and work with Google Drive files — with `co gmail`, `co outlook`, `co email`, and `co gdrive`. Use…"
+    },
+    "connectonion/useful_skills/co-notion": {
+      "name": "co-notion",
+      "description": "Read the user's Notion through `co notion` — list what is shared, find a page by its title, read a page, query a database by its real columns, answer from Notion with the page as the source, and write only what the user asked (create a page, append, add or update a database row) after a preview.…"
+    },
+    "connectonion/useful_skills/co-obsidian": {
+      "name": "co-obsidian",
+      "description": "Discover Obsidian vaults, read selected notes, and preview or confirm create/append changes. Use when the user asks to work with local Obsidian notes or vaults."
+    },
+    "connectonion/useful_skills/co-slack": {
+      "name": "co-slack",
+      "description": "Read and answer Slack with `co slack` — what a channel said, a thread, a search across the workspace, and a reply in the right thread. Use for \"what did #ops say today\", \"find the message about X and reply in its thread\", \"is the Slack bot set up\", or any Slack channel, thread or message the user…"
+    },
+    "connectonion/useful_skills/co-synology": {
+      "name": "co-synology",
+      "description": "Inspect a configured Synology NAS and manage its ordinary files and sharing links with the twenty-command co syno core."
+    },
+    "connectonion/useful_skills/co-tiktok": {
+      "name": "co-tiktok",
+      "description": "Prepare a local TikTok post plan and check, with saved browser evidence, whether a co browser tab is logged in to TikTok Studio. TikTok upload and publish are not implemented; YouTube lives in co-google."
+    },
+    "connectonion/useful_skills/commit": {
+      "name": "commit",
+      "description": "Create git commits with good messages. Use when user says \"commit\", \"create commit\", or asks to commit changes."
+    },
+    "connectonion/useful_skills/control-center-review": {
+      "name": "control-center-review",
+      "description": "Review one captured Control Center build before runtime activation."
+    },
+    "connectonion/useful_skills/find-selling-points": {
+      "name": "find-selling-points",
+      "description": "Mine the codebase for capabilities worth telling people about — the surprising, user-facing ones — and prove each against source before it may be published. Use when writing or auditing marketing copy, a landing page, a README, a launch post, or when asked \"what is actually good about this\" / \"找卖点\"…"
+    },
+    "connectonion/useful_skills/handoff": {
+      "name": "handoff",
+      "description": "Hand the work discussed in this session (every message the user wrote, your replies quoted, where the code is) to another person, by email or straight to their ConnectOnion agent, after removing secrets and getting the user's approval of the exact text; and receive one from a pasted prompt that…"
+    },
+    "connectonion/useful_skills/install-connectonion": {
+      "name": "install-connectonion",
+      "description": "Install and set up ConnectOnion on Windows, macOS, or Linux, initialize global credentials, and verify the requested CLI capabilities. Use for \"install connectonion\", \"set up connectonion\", \"get me started with co\", or missing installation/configuration. Project scaffolding requires an explicit…"
+    },
+    "connectonion/useful_skills/oo": {
+      "name": "oo",
+      "description": "Connect to a remote ConnectOnion agent, set up a publishable identity, publish selected skills, or follow and sync another publisher. Use for a 0x agent address, /oo, co announce, or co sub workflows; not for ordinary local-agent tasks."
+    },
+    "connectonion/useful_skills/oo-subscribe": {
+      "name": "oo-subscribe",
+      "description": "Follow, refresh, inspect, or remove another publisher's ConnectOnion skills with co sub. Use for published agent subscriptions; use co skills for importing local skills."
+    },
+    "connectonion/useful_skills/rem": {
+      "name": "rem",
+      "description": "Run a REM notebook round in this session with co rem next and submit."
+    },
+    "connectonion/useful_skills/rem-abstract": {
+      "name": "rem-abstract",
+      "description": "Lift the notebook one layer — settled questions out of what happened, and recurring reasons out of settled questions. Reads pages, never sources, so it loads no source Skill."
+    },
+    "connectonion/useful_skills/rem-correspondent": {
+      "name": "rem-correspondent",
+      "description": "Rules for investigating someone other than the user — composed after rem-investigate-person for every person page except the user's own."
+    },
+    "connectonion/useful_skills/rem-enrich": {
+      "name": "rem-enrich",
+      "description": "Find the leads a page has not followed — links, attachments, names, older threads — follow them, and add what they establish."
+    },
+    "connectonion/useful_skills/rem-extract": {
+      "name": "rem-extract",
+      "description": "Read one batch of authorized session messages or mail and write the extraction notes the rem-maintain runner will organize — every durable fact with who said it, when, and its source id. Read the supplied material file and write the complete notes to the requested output file."
+    },
+    "connectonion/useful_skills/rem-init": {
+      "name": "rem-init",
+      "description": "Run REM initialization and check useful, cited findings about people, projects, organizations and installed skills."
+    },
+    "connectonion/useful_skills/rem-investigate": {
+      "name": "rem-investigate",
+      "description": "Investigate one subject and add cited findings to a page."
+    },
+    "connectonion/useful_skills/rem-investigate-org": {
+      "name": "rem-investigate-org",
+      "description": "The steps for investigating an organisation's page, composed after rem-investigate when the subject is under orgs/."
+    },
+    "connectonion/useful_skills/rem-investigate-person": {
+      "name": "rem-investigate-person",
+      "description": "Read a person’s identity, relationship and obligations from gathered evidence."
+    },
+    "connectonion/useful_skills/rem-investigate-project": {
+      "name": "rem-investigate-project",
+      "description": "The steps for investigating a project's page, composed after rem-investigate when the subject is under projects/."
+    },
+    "connectonion/useful_skills/rem-investigate-skill": {
+      "name": "rem-investigate-skill",
+      "description": "The steps for investigating a skill catalog page, composed after rem-investigate when the subject is under skills/."
+    },
+    "connectonion/useful_skills/rem-maintain": {
+      "name": "rem-maintain",
+      "description": "Maintain an AI-owned co rem from explicitly authorized source messages through co ai and ordinary Markdown file operations. Use for organizing, correcting, and consolidating that notebook, not for changing source apps or installing learned Skills."
+    },
+    "connectonion/useful_skills/rem-muse": {
+      "name": "rem-muse",
+      "description": "Think one page through slowly over several turns in one thread — ask many questions, pick the five worth pursuing, study each, and write only when a question yields an insight."
+    },
+    "connectonion/useful_skills/rem-owner-page": {
+      "name": "rem-owner-page",
+      "description": "The owner's work, commitments and next decisions."
+    },
+    "connectonion/useful_skills/rem-page-org": {
+      "name": "rem-page-org",
+      "description": "What an organisation's page in the notebook is made of — the fixed sections, when a company earns a page at all instead of staying a field on a person's, and the rules that keep it from becoming a second copy of everyone who works there. Composed into every stage that writes one."
+    },
+    "connectonion/useful_skills/rem-page-person": {
+      "name": "rem-page-person",
+      "description": "Fixed sections, roster labels and evidence rules for a person's page; composed into every stage that writes one."
+    },
+    "connectonion/useful_skills/rem-page-project": {
+      "name": "rem-page-project",
+      "description": "A project page a new teammate understands in one screen: what it is, why, where it stands, what is next."
+    },
+    "connectonion/useful_skills/rem-page-skill": {
+      "name": "rem-page-skill",
+      "description": "A skill page for judging usefulness, observed reliability and how to start, grounded in run evidence."
+    },
+    "connectonion/useful_skills/rem-page-topic": {
+      "name": "rem-page-topic",
+      "description": "Investigate and write a recurring subject in knowledge/ using its aliases, original evidence and fixed topic sections. Composed into topic page writing turns."
+    },
+    "connectonion/useful_skills/rem-policy": {
+      "name": "rem-policy",
+      "description": "Keep each counterpart's policy file after the night rewrote their page. Says who they are to the owner, what they already know, which topics could flow by themselves and which are someone's call. Reads pages and the flow record, never sources; writes one JSON file."
+    },
+    "connectonion/useful_skills/rem-project-sessions": {
+      "name": "rem-project-sessions",
+      "description": "Write or update one project page from the owner's messages and a bounded packet of local project evidence."
+    },
+    "connectonion/useful_skills/rem-reply-draft": {
+      "name": "rem-reply-draft",
+      "description": "Prepare one reply the notebook owner would send, after reading who they both are and what the thread settled; body in the thread's language and the owner's register for that relationship, with the owner's-language gist and background. Never sends."
+    },
+    "connectonion/useful_skills/rem-same-person": {
+      "name": "rem-same-person",
+      "description": "Decide whether two people pages in the notebook are one person. Code found the pair as similar (a shared address, or the same name); you reason over both pages and answer yes or no. Yes merges them; no keeps them apart, with your reason recorded."
+    },
+    "connectonion/useful_skills/rem-source-asana": {
+      "name": "rem-source-asana",
+      "description": "What is true of Asana tasks as a co rem source — what one item holds, whose words a comment is, when a due date or an assignment is a commitment, where deadlines go, and how a cited task may be checked with co asana show. Loaded alongside whichever stage Skill is running when the material comes…"
+    },
+    "connectonion/useful_skills/rem-source-codex": {
+      "name": "rem-source-codex",
+      "description": "Where the user's own words are inside Codex CLI sessions, how that store is laid out, and what this source has already taught us. Loaded alongside whichever stage Skill is running when the material comes from Codex."
+    },
+    "connectonion/useful_skills/rem-source-granola": {
+      "name": "rem-source-granola",
+      "description": "Interpret personal Granola meeting summaries returned by co granola changes and co granola show. Loaded alongside the active REM stage when material comes from Granola."
+    },
+    "connectonion/useful_skills/rem-source-jira": {
+      "name": "rem-source-jira",
+      "description": "Read explicitly selected Jira issues live through co jira changes/show JSON and cite jira issue keys."
+    },
+    "connectonion/useful_skills/rem-source-obsidian": {
+      "name": "rem-source-obsidian",
+      "description": "Interpret current Obsidian notes returned by the source CLI, with their tags, properties, folders and links. Use alongside the active REM stage when the caller supplies approved Obsidian material."
+    },
+    "connectonion/useful_skills/rem-source-onenote": {
+      "name": "rem-source-onenote",
+      "description": "Interpret OneNote pages returned by co onenote changes and co onenote show. Loaded alongside the active REM stage when material comes from OneNote."
+    },
+    "skills/connectonion-cli": {
+      "name": "connectonion-cli",
+      "description": "Install, configure and troubleshoot ConnectOnion and its co CLI. Use for “install ConnectOnion”, “get me started with co”, “link bundled skills” or “check my co setup”."
+    },
+    "skills/rem-memory": {
+      "name": "rem-memory",
+      "description": "Search and update a local REM notebook with co rem, citing the evidence behind each answer. Use for “what did we decide?”, “look this up in REM” or “catch up my notebook”."
+    },
+    "skills/session-handoff": {
+      "name": "session-handoff",
+      "description": "Preview, redact and transfer a Codex or Claude Code session to another person or their agent with experimental co handoff. Use for “hand this to Bob”, “send Bob the context”, “give this to Bob’s Codex” or a pasted handoff prompt."
+    },
+    "skills/wechat-reader": {
+      "name": "wechat-reader",
+      "description": "Read and search the owner's local WeChat for Mac history with co wechat. Use for “search my WeChat”, “read my recent chats” or “find a WeChat contact” on macOS only."
+    }
+  }
+}

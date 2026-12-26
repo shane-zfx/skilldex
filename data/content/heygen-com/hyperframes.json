@@ -60,6 +60,10 @@
       "description": "Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transitions composite correctly on the master timeline. Load when assembling the master timeline / index.html, when a white flash appears at a cut or crossfade seam (especially on dark…",
       "zh": "保证场景之间转场渲染正确的前提条件"
     },
+    "docs": {
+      "name": "hyperframes-docs",
+      "description": "Find answers in the HyperFrames documentation (HTML rendered to video). Use to look up how a HyperFrames feature, CLI command or composition attribute works. To make or edit videos, install the full HyperFrames skills instead; this one-file skill only points to the docs."
+    },
     "registry/blocks/canopy-part-title": {
       "name": "canopy-part-title",
       "description": "Leaves sweep through the frame and part to reveal the headline. HyperFrames block, 1920×1080, 12s, 11 variables.",

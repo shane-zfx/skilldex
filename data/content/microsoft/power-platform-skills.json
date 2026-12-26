@@ -102,7 +102,7 @@
     },
     "plugins/mobile-apps/skills/add-native": {
       "name": "add-native",
-      "description": "Public entry point for native device capabilities and native controls — camera, image picker, barcode/QR scanner, document picker, file picker, secure storage, file system, sharing, haptic feedback, PDF generation/viewing, pen/signature capture, background GPS/geolocation tracking, or supported…"
+      "description": "Public entry point for native device capabilities and native controls — camera, image picker, barcode/QR scanner, document picker, file picker, secure storage, file system, sharing, haptic feedback, PDF generation/viewing, pen/signature capture, background GPS/geolocation tracking, push…"
     },
     "plugins/mobile-apps/skills/add-sample-data": {
       "name": "add-sample-data",

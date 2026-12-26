@@ -70,7 +70,7 @@
     },
     "skills/mcp-audit": {
       "name": "mcp-audit",
-      "description": "Audit connected MCP servers for token overhead, redundancy, and security. Use when sessions feel slow or before adding new MCPs."
+      "description": "Audits MCP servers and connectors for missing context, duplicate function, trust and measured context cost. Use when a task lacked a tool, before adding a server, or when `/context` shows a large MCP share."
     },
     "skills/module-map": {
       "name": "module-map",
@@ -78,11 +78,11 @@
     },
     "skills/orchestrate": {
       "name": "orchestrate",
-      "description": "Wire Commands, Agents, and Skills together for complex features. Use when building features that need research, planning, and implementation phases."
+      "description": "Runs a large feature from one outcome brief through research, implementation and review, and stops only for decisions that change the result. Use when a feature needs several components, an architecture decision or more than one agent."
     },
     "skills/parallel-worktrees": {
       "name": "parallel-worktrees",
-      "description": "Create and manage git worktrees for parallel coding sessions with zero dead time. Use when blocked on tests, builds, wanting to work on multiple branches, context switching, or exploring multiple approaches simultaneously."
+      "description": "Create and manage git worktrees for parallel local coding sessions. Use for work that needs this machine, for agents without cloud sessions, when blocked on tests or builds, or to compare approaches side by side."
     },
     "skills/permission-tuner": {
       "name": "permission-tuner",
@@ -91,6 +91,10 @@
     "skills/plan-interrogate": {
       "name": "plan-interrogate",
       "description": "Stress-test a plan by walking its decision tree one question at a time. Use when the user wants to pressure-test a design before implementation."
+    },
+    "skills/principles-docs": {
+      "name": "principles-docs",
+      "description": "Drafts product principles, design principles and a threat model as docs/PRODUCT.md, docs/DESIGN.md and docs/SECURITY.md, from the code and the user's answers. Use when an agent keeps making product, design or security choices that the team would not make."
     },
     "skills/pro-workflow": {
       "name": "pro-workflow",
@@ -103,6 +107,10 @@
     "skills/safe-mode": {
       "name": "safe-mode",
       "description": "Prevent destructive operations using Claude Code hooks. Three modes — cautious (warn on dangerous commands), lockdown (restrict edits to one directory), and clear (remove restrictions). Uses PreToolUse matchers for Bash, Edit, and Write."
+    },
+    "skills/scheduled-maintenance": {
+      "name": "scheduled-maintenance",
+      "description": "Chooses recurring maintenance work for a repository and writes each task as an outcome prompt with a measured target and a check. Use when the user wants routines, scheduled tasks or a recurring job for flaky tests, dead code, CI time, bundle size or docs."
     },
     "skills/session-handoff": {
       "name": "session-handoff",
@@ -138,7 +146,7 @@
     },
     "skills/token-efficiency": {
       "name": "token-efficiency",
-      "description": "Reduce token waste by 40-60% through anti-sycophancy rules, tool-call budgets, one-pass coding, task profiles, and read-before-write enforcement. Inspired by drona23/claude-token-efficient."
+      "description": "Reduce token waste by 40-60% through anti-sycophancy rules, one-pass coding, task profiles, and read-before-write enforcement. Inspired by drona23/claude-token-efficient."
     },
     "skills/wiki-builder": {
       "name": "wiki-builder",

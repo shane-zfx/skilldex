@@ -2,8 +2,7 @@
   "skills": {
     "autoplan": {
       "name": "autoplan",
-      "description": "Auto-review pipeline for feature plans/RFCs before coding: CEO, design, eng, DX (for PR code diffs, use /review). Use for: autoplan, review plan. (gstack)",
-      "zh": "编码前自动评审功能计划：CEO、设计、工程、开发体验"
+      "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)"
     },
     "benchmark": {
       "name": "benchmark",
@@ -32,8 +31,7 @@
     },
     "captain": {
       "name": "captain",
-      "description": "Control a crew of coding agents (/crew): lanes send READY; controller merges trains, keeps the digest, and fixes flakes. Use for: captain, crew. (gstack)",
-      "zh": "指挥一组编码 agent，合并成果并处理不稳定测试"
+      "description": "Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands its own change. (gstack)"
     },
     "careful": {
       "name": "careful",
@@ -80,11 +78,6 @@
       "description": "Design motion: animate UI in code, or loop an approved design as MP4/GIF. Use for: animate this component, animate this design. (gstack)",
       "zh": "为界面写动效，或把设计导出为循环的 MP4/GIF"
     },
-    "design-review": {
-      "name": "design-review",
-      "description": "Designer's eye QA: fixes live visual/spacing issues; --build checks UI while you build it (for plans, use /plan-design-review; not 1-line tweaks). (gstack)",
-      "zh": "以设计师眼光检查并修复线上的视觉和间距问题"
-    },
     "design-shotgun": {
       "name": "design-shotgun",
       "description": "Design shotgun: generate AI design variants, open a comparison board, get feedback, iterate. Use for: explore design variants, build working versions. (gstack)",
@@ -127,8 +120,7 @@
     },
     "eval-plan": {
       "name": "eval-plan",
-      "description": "Preregister a paid eval (bars, arms, decoys, stop rules), dry-run it at zero cost, then run a three-item priced pilot whose spend table gates approval. (gstack)",
-      "zh": "预先登记付费评测方案，先零成本演练再小规模试跑"
+      "description": "Run a private experiment within its approved budget, or check an eval before publishing numbers. Use for: plan an eval, preregister an eval. (gstack)"
     },
     "freeze": {
       "name": "freeze",
@@ -227,8 +219,7 @@
     },
     "plan-design-review": {
       "name": "plan-design-review",
-      "description": "Designer's eye plan review (interactive; for live-UI visual fixes, use /design-review). Use for: design plan review, review ux plan. (gstack)",
-      "zh": "以设计师眼光交互式评审计划"
+      "description": "Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack)"
     },
     "plan-devex-review": {
       "name": "plan-devex-review",
@@ -250,16 +241,6 @@
       "description": "Plan capped migration slices, track trunk drift, verify base syncs, and run isolated mutation audits for large rewrites. Use for /port. (gstack)",
       "zh": "为大型重写规划分批迁移，跟踪主干漂移"
     },
-    "qa": {
-      "name": "qa",
-      "description": "Use when you test the site, API, CLI, background jobs, workers, or webhooks and fix bugs (for report-only without edits, use /qa-only). (gstack)",
-      "zh": "测试网站、API、CLI、后台任务等并修复发现的 bug"
-    },
-    "qa-only": {
-      "name": "qa-only",
-      "description": "Report browser/API/CLI/job/worker/webhook bugs without editing code (to fix bugs, use /qa). Use for: qa report only, just report bugs. (gstack)",
-      "zh": "只报告 bug，不改代码"
-    },
     "retro": {
       "name": "retro",
       "description": "Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack)",
@@ -272,8 +253,7 @@
     },
     "runaway-stopper": {
       "name": "runaway-stopper",
-      "description": "Observe Capy thread/subagent spend and stalls; stop or rotate stuck jobs safely. Use for: find runaway threads, stop runaway jobs. (gstack)",
-      "zh": "监控 Capy 线程和子 agent 的消耗与卡顿，安全停止失控任务"
+      "description": "See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money, find runaway threads. (gstack)"
     },
     "scrape": {
       "name": "scrape",
@@ -297,8 +277,19 @@
     },
     "ship": {
       "name": "gstack-ship",
-      "description": "Ship it: merge the base, run tests, review the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)",
-      "zh": "发布：合并基线、跑测试、评审、改版本号、建 PR"
+      "description": "Ship it: merge the base, run tests, check the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)"
+    },
+    "skillify": {
+      "name": "skillify",
+      "description": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)"
+    },
+    "spec": {
+      "name": "spec",
+      "description": "Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)"
+    },
+    "sync-gbrain": {
+      "name": "sync-gbrain",
+      "description": "Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)"
     }
   }
 }

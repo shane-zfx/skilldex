@@ -25,6 +25,10 @@
       "name": "nature-figure",
       "description": "Create, revise, audit, and export manuscript scientific figures in Python or R. Use for 论文配图、科研绘图、多面板图 and submission-ready plots, or explicitly requested AI-generated graphical abstracts and mechanism schematics. Not for interactive dashboards, data cleaning, or statistics-only analysis."
     },
+    "skills/nature-gds-figure": {
+      "name": "nature-gds-figure",
+      "description": "Use for GDSII layout inspection, editable 3D device models, exploded views, and fabrication or release figures from a layout and documented layer stack. Covers GDS 版图转三维、微纳加工流程图、器件爆炸图、牺牲层释放示意图. Audit geometry with KLayout and export Blender scenes, PNG panels and SVG labels. Use nature-figure for…"
+    },
     "skills/nature-image2ppt": {
       "name": "nature-image2ppt",
       "description": "Reconstruct slide images, screenshots, scanned PDFs, or image-only PPTX files as object-level editable PowerPoint. Use for 图片转可编辑PPT、截图还原PPT and diagram reconstruction; not authoring a new deck from research notes."

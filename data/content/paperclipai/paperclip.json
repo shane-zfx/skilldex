@@ -230,11 +230,6 @@
       "description": "Review a connected Paperclip team's agents, tasks, blockers and pending approvals when the user asks for a team summary or what needs attention.",
       "zh": "查看 Paperclip 团队的 agent、任务、阻塞和待审批项"
     },
-    "packages/adapters/hermes/skills/paperclip-task-bridge": {
-      "name": "paperclip-task-bridge",
-      "description": "Create, comment on, update, and list Paperclip tasks from Hermes using scoped Paperclip API credentials.",
-      "zh": "从 Hermes 创建、评论、更新和列出 Paperclip 任务"
-    },
     "skills-releases/paperclip/v0": {
       "name": "paperclip",
       "description": "Interact with the Paperclip control plane API for task coordination and governance. Use when checking assignments, updating issue status, posting comments, delegating work, managing routines, or calling Paperclip API endpoints.",
@@ -254,6 +249,10 @@
       "name": "complain",
       "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
       "zh": "自动提交一条对 agent 工具或工作的简短吐槽"
+    },
+    "skills/microsoft-teams": {
+      "name": "microsoft-teams",
+      "description": "Use the assigned Microsoft Teams bot from Teams conversations, Paperclip tasks, and routines to read shared discussions and collaborate."
     },
     "skills/paperclip": {
       "name": "paperclip",

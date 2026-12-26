@@ -16,6 +16,10 @@
       "name": "cline-delegate",
       "description": "Delegate a coding task to the Cline coding agent CLI (`cline`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to delegate implementation work to Cline - phrasings like \"have Cline implement X\", \"delegate this to cline\", \"run it through…"
     },
+    "skills/codeneter-delegate": {
+      "name": "codeneter-delegate",
+      "description": "Delegate a coding task to the CodeNeter CLI (`codeneter`) as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to CodeNeter — phrasings like \"have CodeNeter implement X\", \"delegate this to CodeNeter\", \"run it through…"
+    },
     "skills/codex-delegate": {
       "name": "codex-delegate",
       "description": "Delegate a coding task to the OpenAI Codex CLI as a background implementer, then review its diff and land it yourself. Use this whenever the user wants to hand implementation work to Codex — phrasings like \"have Codex do X\", \"delegate this to Codex\", \"run it through Codex\", or \"use Codex to…"

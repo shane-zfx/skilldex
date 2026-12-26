@@ -24,6 +24,10 @@
       "name": "claude-compaction-restore",
       "description": "Use when a Claude Code session is about to compact, has just compacted, reached its context limit, resumed after /compact, or must rebuild its working picture of a long-running seat from its own restore map, its JSONL transcript and the files it touched."
     },
+    "packages/daemon/assets/plugins/openrig-core/skills/decisions": {
+      "name": "decisions",
+      "description": "Use whenever you pick up, claim or are handed a queue row (including a \"Queue handoff\" message), before you choose a tool, library, database, design or scope for that work, and before you ask a person to decide anything. It lists the decisions people already made for your work and your area, so you…"
+    },
     "packages/daemon/assets/plugins/openrig-core/skills/delegating-work": {
       "name": "delegating-work",
       "description": "Use when you have a task and must decide WHO does it — yourself, a spawned subagent, or another agent in the topology that already holds the context — or how to brief the agent you hand it to, which depends on the model it runs. The rule: how much would a blank slate have to read in to do this…"
@@ -79,10 +83,6 @@
     "packages/daemon/assets/plugins/openrig-core/skills/running-a-service": {
       "name": "running-a-service",
       "description": "Use when a person asks for standing or recurring work rather than a project that ends (a daily digest, a weekly report, keeping something tidy, answering a kind of request as it comes), when setting one up so it shows under its project in Work, or when a queue row belongs to one. The ongoing…"
-    },
-    "packages/daemon/assets/plugins/openrig-core/skills/seat-continuity-and-handover": {
-      "name": "seat-continuity-and-handover",
-      "description": "Use when replacing a seat's occupant (rebuild/handover/swap), reasoning about stable-seat-identity vs fluid-occupant-identity, choosing an old-occupant disposition (retire/advise/shadow), or recording provenance for an occupant change. Two independent outcomes (continuityOutcome +…"
     },
     "packages/daemon/assets/skills/rigs": {
       "name": "rigs",

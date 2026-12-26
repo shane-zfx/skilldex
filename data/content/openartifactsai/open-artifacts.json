@@ -40,6 +40,10 @@
       "name": "team-poll",
       "description": "A synthetic poll type for the e2e tests; votes and the question live in its database."
     },
+    "e2e/fixtures/template-start/open-brief": {
+      "name": "open-brief",
+      "description": "A brief as a doc or as a web page, whichever suits the material."
+    },
     "e2e/fixtures/template-start/talk-brief": {
       "name": "talk-brief",
       "description": "A one-page brief for a tech talk, from the speaker's material."

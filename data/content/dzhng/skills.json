@@ -20,14 +20,6 @@
       "name": "isometric-motion",
       "description": "Build animations and interactive elements (explainers, figures, hero visuals, step-through walkthroughs) in the crafted isometric \"Anatomy\" style, with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title, hint and live readout, and calm eased motion.…"
     },
-    "skills/graphics/launch-video": {
-      "name": "launch-video",
-      "description": "Make a showreel-grade motion-graphics launch video, with music, that introduces a CLI, library, or product from its repo. Use when asked for a launch, promo, sizzle, or showreel video, an animated intro for a project, or a video to post on X/social."
-    },
-    "skills/graphics/renderer": {
-      "name": "renderer",
-      "description": "Architecture rules for GPU rendering with TypeGPU/WebGPU. Use when adding or changing render passes, shaders, frame orchestration, GPU resources, culling, terrain, shadows, or visual performance work."
-    },
     "skills/graphics/xiaohei-illustrations": {
       "name": "xiaohei-illustrations",
       "description": "Generate Ian-style Xiaohei illustrations for articles, posts, blogs, Notion documents, workflows, methods, processes, structures, states, metaphors, and opinions. Use when the user asks for weird, hand-drawn, Xiaohei, article, editorial, body illustrations, illustration ideas, shot lists, title…"
@@ -59,10 +51,6 @@
     "skills/implement/implement-spec-with-goal": {
       "name": "implement-spec-with-goal",
       "description": "Implement a spec using the harness's goal feature."
-    },
-    "skills/implement/marketing-pages": {
-      "name": "marketing-pages",
-      "description": "Best-practice rulebook for a marketing site's pages, organized by page class — campaign landers, product pages, programmatic SEO trees, editorial. Use when writing or updating a landing/marketing page, wiring a campaign lander to an attribution identifier, changing site-wide nav/footer links,…"
     },
     "skills/implement/port-features": {
       "name": "port-features",
@@ -102,7 +90,7 @@
     },
     "skills/review/code-review": {
       "name": "code-review",
-      "description": "Review changed code for naming, stale references, unnecessary complexity, and comment quality. Use after completing implementation work, before committing, or when the user asks to review or audit code."
+      "description": "Review a diff or specific files for regressions, missed callers, test gaps, and cleanup of names, comments, and obsolete code. Use after implementation, before committing, or when the user asks for a code review or audit."
     },
     "skills/review/eli5": {
       "name": "eli5",

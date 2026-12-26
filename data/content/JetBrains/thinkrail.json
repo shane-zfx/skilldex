@@ -58,7 +58,7 @@
     },
     "packages/server/skills/making-thinkrail-extensions": {
       "name": "making-thinkrail-extensions",
-      "description": "Use when the user asks you to make, change, rebuild, switch off or remove a ThinkRail extension — agent tools with their own chat cards, settings or skills, added to ThinkRail as a package — or asks why one they made did not load. You write it to a local folder, build it with…"
+      "description": "Use when the user asks you to make, change, rebuild, switch off or remove a ThinkRail extension — agent tools, cards, settings, skills, panels, commands or overlays, added to ThinkRail as a package — or asks why one they made did not load. You write it to a local folder, build it with…"
     },
     "packages/server/skills/managing-mcp-servers": {
       "name": "managing-mcp-servers",

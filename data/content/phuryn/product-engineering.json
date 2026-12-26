@@ -26,7 +26,7 @@
     },
     "agent-teams/skills/delegation": {
       "name": "delegation",
-      "description": "'Spawn a subagent', 'delegate this build, review or research', 'can I trust its report?', 'ask Codex, Claude, Grok or Gemini', 'check with Codex', 'have Codex build or review this', or stuck between two framings: choose and brief the delegate, drive its CLI, and verify the handoff."
+      "description": "'Spawn a subagent', 'delegate this build, review or research', 'can I trust its report?', 'ask Codex, Claude, Grok, Gemini, Vibe, Muse or DeepSeek', 'have Codex build this', or stuck between two framings: choose and brief the delegate, drive its CLI, and verify the handoff."
     },
     "ai-shipping/skills/code-review": {
       "name": "code-review",
@@ -50,7 +50,7 @@
     },
     "ai-shipping/skills/release-gate": {
       "name": "release-gate",
-      "description": "Before 'push it', 'ship it', a deploy, release or go-live, or calling a stage done: the gate, the owner's preview, go/no-go, promote, prove it serves, roll back."
+      "description": "Before 'push it', 'ship it', a deploy, release or go-live, 'put it on Google Play', or calling a stage done: the gate, the owner's preview, go/no-go, promote, prove it serves, roll back."
     },
     "ai-shipping/skills/ship-check": {
       "name": "ship-check",

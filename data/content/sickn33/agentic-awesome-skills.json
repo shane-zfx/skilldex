@@ -40,6 +40,10 @@
       "description": "Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance.",
       "zh": "构建或调试 Three.js、R3F 或 Spline 的网页 3D 场景"
     },
+    "skills/3dstudio-ai-render": {
+      "name": "3dstudio-ai-render",
+      "description": "Turn a SketchUp, Revit, Rhino, Archicad or 3ds Max view, a sketch, a floor plan or a photo into a photoreal architectural render via the 3Dstudio.co AI Render MCP server."
+    },
     "skills/60fps-animation": {
       "name": "60fps-animation",
       "description": "Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”.",
@@ -294,11 +298,6 @@
       "name": "agent-manager-skill",
       "description": "Coordinate authorized agent tasks using the host's available delegation and lifecycle controls.",
       "zh": "利用宿主的委派和生命周期控制协调 agent 任务"
-    },
-    "skills/agent-memory": {
-      "name": "agent-memory",
-      "description": "A hybrid memory system that provides persistent, searchable knowledge management for AI agents.",
-      "zh": "为 AI agent 提供持久、可搜索的混合记忆系统"
     }
   }
 }

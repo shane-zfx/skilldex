@@ -1,9 +1,5 @@
 {
   "skills": {
-    "maintainers/skills/short-drama-knowhow": {
-      "name": "short-drama-knowhow",
-      "description": "【仅限仓库维护者显式调用，勿自动触发】在维护者授权的只读隔离会话中研读短剧项目材料与成片，提炼脱敏创作指南、按级验证规则或降级废止旧规则。绝不用于日常短剧创作、未授权取数或媒体生成。"
-    },
     "skills/short-drama": {
       "name": "short-drama",
       "description": "创建或继续短剧、漫剧项目，处理全局配置、制作形态选型、视觉定调（Lookdev）统筹、跨环节路由、本地创作台（Dashboard）与交付打包。用于立项、改配置、看进度、启动创作台或导出打包；单一环节的写作、设定、提示词、分镜、剪辑与审查交由对应子技能。"

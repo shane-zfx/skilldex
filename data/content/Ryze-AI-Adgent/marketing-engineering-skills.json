@@ -25,6 +25,10 @@
       "description": "Reallocates a fixed budget between campaigns inside one ad platform (Google Ads or Meta) using marginal ROAS, budget limitation and learning status from a campaign-level export. Use when asked which campaigns should get more or less budget, where to move money inside an account, or why a campaign…",
       "zh": "用边际 ROAS 在单一广告平台的广告系列间重新分配预算"
     },
+    "skills/agent-storefront-builder": {
+      "name": "agent-storefront-builder",
+      "description": "Makes an online store readable for AI shopping agents (ChatGPT, Claude, Meta Muse, Perplexity): checks what they can read without JavaScript, fixes the source, and adds a plain-HTML product copy served to agents recognised by signature or published IP. Use when asked to make a site readable for AI…"
+    },
     "skills/ai-visibility-audit": {
       "name": "ai-visibility-audit",
       "description": "Measures where a brand stands against named competitors in ChatGPT,",
@@ -115,6 +119,10 @@
       "description": "Finds Meta ads that are wearing out, from an",
       "zh": "找出正在疲劳的 Meta 广告"
     },
+    "skills/customer-message-tester": {
+      "name": "customer-message-tester",
+      "description": "Tests an email, ad or landing page on an AI copy of the customer built only from real calls, reviews and tickets, after checking the copy against past results. Use when asked to test copy before sending, get objections from a synthetic customer, build an AI buyer, or predict which message works.…"
+    },
     "skills/day-hour-performance-breakdown": {
       "name": "day-hour-performance-breakdown",
       "description": "Finds the days of week and hours of day where Google Ads and Meta convert well or badly, from day and hour segmented exports, and recommends ad schedule bid adjustments with the spend and conversions at stake. Use when asked about dayparting, the best time to run ads, whether to cut nights or…",
@@ -127,8 +135,7 @@
     },
     "skills/e2e-seo-assistant": {
       "name": "e2e-seo-assistant",
-      "description": "Runs a full SEO pass on one site from Search Console, a crawl export",
-      "zh": "基于 Search Console 和抓取数据对网站做一次完整 SEO"
+      "description": "\"Runs a full SEO pass on one site from Search Console, a crawl export"
     },
     "skills/email-sequence-writer": {
       "name": "email-sequence-writer",
@@ -169,6 +176,10 @@
       "name": "linkedin-ads-audit",
       "description": "Audits a LinkedIn Ads account from Campaign Manager exports, campaign performance plus the demographics report and lead form metrics. Use when asked to audit LinkedIn ads, why LinkedIn CPL is high, whether LinkedIn leads are the right people, or which LinkedIn campaigns to cut. Not for Meta or…",
       "zh": "审计 LinkedIn Ads 账户"
+    },
+    "skills/linkedin-lead-magnet": {
+      "name": "linkedin-lead-magnet",
+      "description": "Plans and writes a LinkedIn lead magnet post, the resource behind it, the delivery messages and the lead sheet, and picks keyword-comment or open-link by rule. Use when asked for a LinkedIn lead magnet, a \"comment X and I'll send it\" post, or why such a post got comments but no leads. Not for…"
     },
     "skills/meta-ads-audit": {
       "name": "meta-ads-audit",
@@ -225,10 +236,18 @@
       "description": "Finds converting Google Ads search terms that are not yet keywords, groups them into themes and says where each belongs, from the search terms report and Performance Max search terms insights. Use when asked for new keywords, keyword expansion, what queries convert, or what to add after broad match…",
       "zh": "从搜索词报告中挖掘尚未加为关键词的转化词"
     },
+    "skills/small-creator-finder": {
+      "name": "small-creator-finder",
+      "description": "Ranks small creators for a paid collaboration by typical views per post, consistency and price per 1,000 views, from exported post data on YouTube, TikTok or Instagram. Use when asked to find influencers, micro-creators or UGC partners, check whether a creator's price is fair, or shortlist creators…"
+    },
     "skills/tiktok-ads-audit": {
       "name": "tiktok-ads-audit",
       "description": "Audits a TikTok Ads account from a TikTok Ads",
       "zh": "审计 TikTok Ads 账户"
+    },
+    "skills/ugc-ad-producer": {
+      "name": "ugc-ad-producer",
+      "description": "Produces a realistic AI-made UGC video ad from a script and product photos, in three passes (first frame, motion, voice) with a check after each and a running cost log. Use when asked to make UGC ads, AI UGC, a creator-style video ad, or to fix AI people that look plastic. Not for ad text (use…"
     },
     "skills/utm-tracking-generator": {
       "name": "utm-tracking-generator",

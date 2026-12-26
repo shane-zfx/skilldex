@@ -2,8 +2,7 @@
   "skills": {
     "plugins/100x/skills/100x": {
       "name": "100x",
-      "description": "Use when the owner types 100x, with or without a brief, or asks for a prototype worth keeping. Runs one thread from brief to a finished, reviewed, screenshot-proven prototype with a report. A message that starts with 100x is a brief to build, even when the brief holds the name of a mode below as a…",
-      "zh": "从需求到值得保留的原型，一条线跑完"
+      "description": "Use when the owner types 100x, with or without a brief: a bug to fix, a feature to add or an app to build. Also for a prototype worth keeping, or a fix with proof that it works. It sizes the job, does it, uses the result and shows proof. A message that starts with 100x is a brief to build, even…"
     },
     "plugins/100x/skills/100x-adhd": {
       "name": "100x-adhd",
@@ -19,6 +18,10 @@
       "name": "100x-continue",
       "description": "Use for /100x-continue, or when a 100x run stopped and the owner says to pick it up: 'continue the run', 'resume the 100x run'. A watchdog message asks for the same. Resumes the unfinished run in this folder from its last true state.",
       "zh": "接着跑一次中断的 100x 运行"
+    },
+    "plugins/100x/skills/100x-cook": {
+      "name": "100x-cook",
+      "description": "Use for /100x-cook, or when the owner gives one simple idea and wants the finished product back: 'let it cook', 'cook me a booking app', 'build the whole thing until it is ready to ship', 'one prompt to a finished product'. Works out everything a finished product of that kind needs, builds it, and…"
     },
     "plugins/100x/skills/100x-grind": {
       "name": "100x-grind",
@@ -67,8 +70,7 @@
     },
     "skills/100x": {
       "name": "100x",
-      "description": "Use when the owner types 100x, with or without a brief, or asks for a prototype worth keeping. Runs one thread from brief to a finished, reviewed, screenshot-proven prototype with a report. A message that starts with 100x is a brief to build, even when the brief holds the name of a mode below as a…",
-      "zh": "从需求到值得保留的原型，一条线跑完"
+      "description": "Use when the owner types 100x, with or without a brief: a bug to fix, a feature to add or an app to build. Also for a prototype worth keeping, or a fix with proof that it works. It sizes the job, does it, uses the result and shows proof. A message that starts with 100x is a brief to build, even…"
     },
     "skills/100x-adhd": {
       "name": "100x-adhd",
@@ -84,6 +86,10 @@
       "name": "100x-continue",
       "description": "Use for /100x-continue, or when a 100x run stopped and the owner says to pick it up: 'continue the run', 'resume the 100x run'. A watchdog message asks for the same. Resumes the unfinished run in this folder from its last true state.",
       "zh": "接着跑一次中断的 100x 运行"
+    },
+    "skills/100x-cook": {
+      "name": "100x-cook",
+      "description": "Use for /100x-cook, or when the owner gives one simple idea and wants the finished product back: 'let it cook', 'cook me a booking app', 'build the whole thing until it is ready to ship', 'one prompt to a finished product'. Works out everything a finished product of that kind needs, builds it, and…"
     },
     "skills/100x-grind": {
       "name": "100x-grind",
@@ -130,10 +136,9 @@
       "description": "Use for /100x-wrapup, or when a deadline is close and a project must just work: 'wrap it up', 'I have until 5pm'. The main path runs from a clean start, everything unfinished is hidden or removed cleanly, and a short note says what is what. No new features.",
       "zh": "临近截止时收尾，确保项目能用"
     },
-    "standalone/prove-it": {
+    "test/standalone/prove-it": {
       "name": "prove-it",
-      "description": "Use before claiming work is done, fixed, working or passing, and before committing or opening a PR. Runs the smallest real check that could prove the claim wrong, shows the evidence, and states exactly what was checked and what was not. Triggers: done, fixed, works, passing, ready, ship it, tests…",
-      "zh": "宣称完成之前，先用最小的真实检查证明"
+      "description": "Use before claiming work is done, fixed, working or passing, and before committing or opening a PR. Runs the smallest real check that could prove the claim wrong, shows the evidence, and states exactly what was checked and what was not. Triggers: done, fixed, works, passing, ready, ship it, tests…"
     },
     "vendor/unslop-text": {
       "name": "unslop-text",

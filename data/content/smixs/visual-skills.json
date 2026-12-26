@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "image": {
+      "name": "image",
+      "description": "Image prompts, Style Roulette and reference style extraction. Use when the entire message is \"рандом\" or \"random\" (new visual style), \"экстракт\" or \"extract\" (reference style), even without a subject or attachment. Also use for \"random style\", \"surprise me with a look\", \"match this reference\",…"
+    },
+    "video": {
+      "name": "video",
+      "description": "Use this skill whenever the user asks to create, improve, audit, or split prompts for AI video generators (Seedance, Kling, Veo, Runway, Luma, Pika, Sora, any image-to-video system). The skill also covers storyboards, shot lists, director treatments, dynamic montage, multi-clip story structure,…"
+    }
+  }
+}

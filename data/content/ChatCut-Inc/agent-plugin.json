@@ -82,7 +82,7 @@
     },
     "chatcut-desktop-codex-plugin/skills/connect-chatcut-desktop": {
       "name": "connect-chatcut-desktop",
-      "description": "Install, download, open or connect ChatCut Desktop (安装 ChatCut), or start editing or recreating a video with it: edit or cut a video, add captions or subtitles, clean up a talking-head recording, or recreate a viral or reference video with the user's own footage (剪视频、加字幕、剪口播、复刻爆款、复刻视频、做同款). Reuse…"
+      "description": "Use first for every ChatCut starter in a local chat. Verify the Desktop connection before loading editing skills for talking-head videos, pause and filler removal, animated captions, motion graphics, titles, callouts, end cards, voiceover scripts, AI narration or video remakes. Download, open,…"
     },
     "claude-directory/skills/chatcut-editing-basics": {
       "name": "chatcut-editing-basics",
@@ -118,7 +118,7 @@
     },
     "claude/skills/chatcut-plugin-basics-claude": {
       "name": "chatcut-plugin-basics-claude",
-      "description": "Use for installing ChatCut (安装 ChatCut), recreating a viral or reference video with the user's own footage (recreate, clone, remake, 复刻爆款, 复刻视频, 做同款), and MANDATORY before hosted ChatCut video editing in Claude Code. Also use whenever video editing should stay editable in ChatCut, even if the user…"
+      "description": "Use first for ChatCut video editing, installing ChatCut (安装 ChatCut), and recreating a viral or reference video with the user's own footage (recreate, clone, remake, 复刻爆款, 复刻视频, 做同款) in Claude Code. Defaults to local ChatCut Desktop (`chatcut_desktop` MCP) for all local sessions — cut footage…"
     },
     "claude/skills/image-gen": {
       "name": "image-gen",

@@ -6,7 +6,7 @@
     },
     "skills/akka-best-practices": {
       "name": "akka-net-best-practices",
-      "description": "Critical Akka.NET best practices including EventStream vs DistributedPubSub, supervision strategies, error handling, Props vs DependencyResolver, work distribution patterns, and cluster/local mode abstractions for testability."
+      "description": "Critical Akka.NET best practices including message protocol design with C# 15 closed hierarchies and unions, EventStream vs DistributedPubSub, supervision strategies, error handling, Props vs DependencyResolver, work distribution patterns, and cluster/local mode abstractions for testability."
     },
     "skills/akka-hosting-actor-patterns": {
       "name": "akka-hosting-actor-patterns",
@@ -67,6 +67,10 @@
     "skills/csharp-type-design-performance": {
       "name": "type-design-performance",
       "description": "Design .NET types for performance. Seal classes, use readonly structs, prefer static pure functions, avoid premature enumeration, and choose the right collection types."
+    },
+    "skills/csharp-unions-closed-hierarchies": {
+      "name": "csharp-unions-closed-hierarchies",
+      "description": "Model closed sets of alternatives with C# 15 union types and closed class hierarchies, and keep switches over them compiler-checked. Use when choosing between a union, a closed record hierarchy, and an enum; designing result types, state machines, commands, events, or actor messages; replacing…"
     },
     "skills/csharp-unsafe-code": {
       "name": "csharp-unsafe-code",

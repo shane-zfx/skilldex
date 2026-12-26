@@ -2,8 +2,7 @@
   "skills": {
     ".agents/skills/agent-notes": {
       "name": "agent-notes",
-      "description": "Use when deciding whether a Cherry Studio change needs an Agent Note, authoring or reviewing a Spec, recording a durable bug-fix decision, moving a note between proposed/implemented/rejected, or checking supersession and stacked Spec approval.",
-      "zh": "判断改动是否需要 Agent Note 并撰写 Spec"
+      "description": "Use when deciding whether a Cherry Studio change needs an Agent Note, authoring or reviewing a Spec, recording a durable bug-fix decision, moving a note between proposed/implemented/rejected/archived, or checking supersession and stacked Spec approval."
     },
     ".agents/skills/cherry-electron-dev": {
       "name": "cherry-electron-dev",

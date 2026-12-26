@@ -98,7 +98,7 @@
     },
     "packages/melonjs/skills/melonjs-sprites-and-animation": {
       "name": "melonjs-sprites-and-animation",
-      "description": "Use this skill when creating sprites, playing frame animations, or working with texture atlases in melonJS. Covers Sprite construction from a plain image or an atlas region, addAnimation/setCurrentAnimation, TextureAtlas for TexturePacker/ShoeBox/Aseprite, tint, flip, NineSliceSprite, and the…"
+      "description": "Use this skill when creating sprites, playing frame animations, or working with texture atlases in melonJS. Covers Sprite construction from a plain image or an atlas region, addAnimation/setCurrentAnimation, TextureAtlas for TexturePacker/ShoeBox/Aseprite, tint, flip, NineSliceSprite, a height,…"
     },
     "packages/melonjs/skills/melonjs-testing": {
       "name": "melonjs-testing",

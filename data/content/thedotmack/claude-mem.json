@@ -1,5 +1,9 @@
 {
   "skills": {
+    ".claude/skills/claude-mem-core": {
+      "name": "claude-mem-core",
+      "description": "How the claude-mem core works, for agents developing in this repo. Use when changing capture, the observer, storage, search, context injection, the viewer/My Work, integrations, install, cloud sync, TeamBrain, or skills, or when explaining how claude-mem works from source. Read AGENTS.md in the…"
+    },
     ".claude/skills/community-sweep": {
       "name": "community-sweep",
       "description": "Land community pull requests as the contributor and answer community issues on thedotmack/claude-mem. Takes stock of every open PR (the owner's own included, except the ones the owner marked experimental) and community issue, triages each against the owner's merge philosophy and the cmem.ai…",
@@ -62,13 +66,16 @@
     },
     "cowork/skills/mem-search": {
       "name": "mem-search",
-      "description": "This skill should be used when the user asks to \"search memory\", \"what do you remember about X\", \"check claude-mem\", \"mem search\", \"find past observations\", \"what did we do last session\", or wants prior-session context about a project, decision, file, or task. Searches the user's Claude-Mem…",
-      "zh": "搜索跨会话的记忆：以前是怎么解决的"
+      "description": "Search Claude-Mem first for each new question before searching files, code, apps, the web or other memory. Use for prior decisions and ordinary lookups."
     },
     "cowork/skills/mem-setup": {
       "name": "mem-setup",
       "description": "This skill should be used when the user asks to \"set up claude-mem\", \"pair claude-mem\", \"connect cmem\", \"add my cmem key\", \"set up cloud sync in Cowork\" or in the Claude app, or provides cmem.ai Connect values (sync token, user id, SyncHub URL) for this plugin. Configures the CMEM Pro plugin…",
       "zh": "在 Cowork 里设置 claude-mem 并配对云同步"
+    },
+    "cowork/skills/top-of-mind": {
+      "name": "top-of-mind",
+      "description": "Keep the user's standing rules and the tools for their jobs in top of mind, the short list cmem.ai checks on every prompt. Use when the user repeats a rule, corrects a reach for the wrong tool or approach, or names the tool for a job; and before writing a helper's brief, to see which rules and…"
     },
     "integrations/eve/template/.agents/skills/dashboard-chat-best-practices": {
       "name": "dashboard-chat-best-practices",
@@ -187,8 +194,7 @@
     },
     "plugin/skills/mem-search": {
       "name": "mem-search",
-      "description": "Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use when user asks \"did we already solve this?\", \"how did we do X last time?\", or needs work from previous sessions.",
-      "zh": "搜索跨会话的记忆：以前是怎么解决的"
+      "description": "Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use before any other search, including files, code, apps, the web and other memory."
     },
     "plugin/skills/mode-creator": {
       "name": "mode-creator",
@@ -248,6 +254,10 @@
       "name": "timeline-report",
       "description": "Generate a \"Journey Into [Project]\" narrative report analyzing a project's entire development history from claude-mem's timeline. Use when asked for a timeline report, project history analysis, development journey, or full project report.",
       "zh": "根据 claude-mem 时间线写一份项目开发历程报告"
+    },
+    "plugin/skills/top-of-mind": {
+      "name": "top-of-mind",
+      "description": "Keep the user's standing rules and the tools for their jobs in top of mind, the short list Claude-Mem checks on every prompt. Use when the user repeats a rule, corrects a reach for the wrong tool or approach, or names the tool for a job; and before writing a helper's brief, to see which rules and…"
     },
     "plugin/skills/version-bump": {
       "name": "version-bump",
