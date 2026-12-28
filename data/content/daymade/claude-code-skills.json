@@ -8,6 +8,10 @@
       "name": "ai-quota-calibrator",
       "description": "Calibrates black-box AI subscription quotas into API dollars, runway, and top burning sessions by reconciling tokscale spend against live provider fractions (Antigravity, Codex, custom caps). Use when asked how big a 5h/weekly quota is, why a pool hit rate limit, or 额度相当于多少钱/反推配额/谁烧光了额度. Not for…"
     },
+    "api-provider-topup": {
+      "name": "api-provider-topup",
+      "description": "Top up third-party API/data providers: check balance, compare channel fees, generate mobile QR codes (WeChat Pay/Alipay/Stripe checkout), renew expired QR orders, verify credit arrival, run post-topup gateway resets, and persist non-secret provider registries/preferences. Use for API…"
+    },
     "app-evolver": {
       "name": "app-evolver",
       "description": "Improves an existing application using its code, product contract, authorized work history and competitor evidence. Use for 取长补短、取其精华去其糟粕、参考竞品优化应用 or evolving an app from successful and failed work. Carries authorized changes through implementation and user-result verification, including REA and…"
@@ -26,7 +30,7 @@
     },
     "cloudflare-troubleshooting": {
       "name": "cloudflare-troubleshooting",
-      "description": "Investigate and resolve Cloudflare configuration issues using API-driven evidence gathering. Use when troubleshooting ERR_TOO_MANY_REDIRECTS, SSL errors, DNS issues, or any Cloudflare-related problems. Focus on systematic investigation using Cloudflare API to examine actual configuration rather…"
+      "description": "Investigate and resolve Cloudflare configuration issues using API-driven evidence gathering. Use when troubleshooting ERR_TOO_MANY_REDIRECTS, SSL errors, DNS issues, Workers Custom Domain binding conflicts (error 100117), or any Cloudflare-related problems. Focus on systematic investigation using…"
     },
     "competitors-analysis": {
       "name": "competitors-analysis",
@@ -220,6 +224,10 @@
       "name": "sol-orchestrator",
       "description": "Coordinates local Codex CLI workers from WorkBuddy, Claude Code, or Antigravity CLI. Use for parallel implementation, independent Git review, resuming workers with feedback, or the Antigravity /swarm bridge. If asked to install or use this Skill inside Codex itself, explain the host choice and skip…"
     },
+    "spa-to-edge-ssr": {
+      "name": "spa-to-edge-ssr",
+      "description": "Migrates public read-heavy SPAs (Vite/CRA/Lovable + Supabase/REST) to Cloudflare Workers Edge SSR + Static Assets, keeping DB/Auth untouched. Use for slow cold opens, no-cache HTML, spinners, soft-404s, duplicate canonicals, blank #root/OG, or SPA 边缘 SSR、白屏转圈、Lovable 迁移 Workers. Not for auth-only…"
+    },
     "teams-channel-post-writer": {
       "name": "teams-channel-post-writer",
       "description": "Writes educational Teams channel posts about Claude Code features and best practices, using templates emphasizing concrete examples and underlying principles (e.g. context engineering). Use when writing a Teams post or announcement to teach colleagues Claude Code usage, announce a feature, share a…"
@@ -231,14 +239,6 @@
     "tibo-reset-codex": {
       "name": "tibo-reset-codex",
       "description": "查询 ChatGPT/Codex 重置公告及多个 Pro 账号的剩余额度、备用 Full reset；复用 Google 登录逐个核实并恢复网页账号，换算北京时间。区分 Tibo 官宣、未官宣的平台静默重置、banked reset 与账户级周期重置。Use when 用户问「什么时候重置」「额度什么时候恢复」「下次全员重置几点」 「banked reset 到了吗」「Tibo 说了什么」「usage limit when reset」，或说「额度突然回到…"
-    },
-    "tunnel-doctor": {
-      "name": "tunnel-doctor",
-      "description": "MUST be used first for tunnel / proxy-path connectivity failures or slow throughput (网络故障 / 连不上 / 代理或隧道下超时). Diagnoses Tailscale, proxy, TUN, DNS and SSH-tunnel problems on macOS and Windows/WSL, e.g. Tailscale ping works but SSH fails, curl works but browser gets 503, Git/Docker fails behind the…"
-    },
-    "twitter-reader": {
-      "name": "twitter-reader",
-      "description": "Fetches Twitter/X post and Article content — text, author, engagement metrics and embedded media — downloading images locally and generating complete Markdown with image references. Use when retrieving a tweet's text or an X Article with images, or pulling post metadata for a Markdown/PKM record.…"
     }
   }
 }

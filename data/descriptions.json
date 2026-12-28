@@ -1,8 +1,8 @@
 {
   "0x0funky/agent-sprite-forge": {
-    "source": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts.",
-    "zh": "根据提示词生成 2D 精灵图表和地图、透明 PNG 帧以及 GIF 动画的 Agent Skill。",
-    "en": "Agent Skill for generating 2D sprite sheets and map, transparent PNG frames, and animated GIFs from prompts."
+    "source": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+    "zh": "把需求变成 2D 游戏美术的 agent skill：角色、动作、地图，现在还能生成可在浏览器里玩的完整游戏。",
+    "en": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser."
   },
   "0xNyk/awesome-hermes-agent": {
     "source": "Independent directory of useful skills, plugins, memory providers, tools, surfaces, and guides for Nous Research's open-source Hermes Agent.",
@@ -74,6 +74,11 @@
     "zh": "一个 Claude Code skill，设计并实现问卷式的应用新手引导流程，参考了 Mob、Headspace、Noom 等订阅类应用的转化模式。",
     "en": "A Claude Code skill that designs and builds high-converting questionnaire-style app onboarding flows — modelled    on proven conversion patterns from top subscription apps like Mob, Headspace and Noom"
   },
+  "adaptyteam/paywall-expert": {
+    "source": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+    "zh": "帮助做付费墙和定价决策的 Claude Code skill：给出上线、保持还是回滚的结论，并算清背后的收入。",
+    "en": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it."
+  },
   "addyosmani/agent-skills": {
     "source": "Production-grade engineering skills for AI coding agents.",
     "zh": "面向 AI coding agent 的生产级工程 skill。",
@@ -144,6 +149,11 @@
     "zh": "基于 Obsidian 和 Claude Code 的自组织 AI 第二大脑：丢入任意资料，Claude 会阅读、建立链接并归档成一张由纯 Markdown 构成的知识图谱，思路来自 Karpathy 的 LLM Wiki 模式。",
     "en": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open-source Notion alternative. Based on Karpathy's LLM Wiki pattern."
   },
+  "AgriciDaniel/claude-shorts": {
+    "source": "Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping",
+    "zh": "交互式长视频转短视频工具，Claude Code skill，支持 Remotion 渲染的动态字幕、AI 片段打分、光标跟踪和按音频对齐的剪切点。",
+    "en": "Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping"
+  },
   "AgriciDaniel/claude-youtube": {
     "source": "Claude Code skill for YouTube creators — channel audits, video SEO, retention scripts, thumbnails, content strategy, Shorts optimization, analytics, monetization, and more.",
     "zh": "面向 YouTube 创作者的 Claude Code skill：频道审计、视频 SEO、留存脚本、缩略图、内容策略、Shorts 优化、数据分析、变现等。",
@@ -163,6 +173,11 @@
     "source": "Open Science Desktop — local-first, model-agnostic AI research workbench for macOS, Windows & Linux. Open-source Claude Science desktop alternative built on Tauri + MCP + agent skills.",
     "zh": "Open Science Desktop 是本地优先、不绑定模型的开源 AI 科研工作台，支持 macOS、Windows 和 Linux，基于 Tauri、MCP 和 agent skill，可替代 Claude Science 桌面版。",
     "en": "Open Science Desktop — local-first, model-agnostic AI research workbench for macOS, Windows & Linux. Open-source Claude Science desktop alternative built on Tauri + MCP + agent skills."
+  },
+  "aicodedecode/awesome-muse-skills": {
+    "source": "3,485 agent skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
+    "zh": "面向 Muse 和其他 AI agent 的 3485 个 agent skill，含 950 个原创和 2535 个精选导入，均为 SKILL.md 格式，适用于 Muse、Claude、ChatGPT、Grok、Antigravity，经安全审查且免费。",
+    "en": "3,485 agent skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com"
   },
   "AIPexStudio/AIPex": {
     "source": "AIPex: AI browser automation assistant, no migration and privacy first. Alternative to Manus Browser Operator、 Claude Chrome and Agent Browser",
@@ -440,9 +455,9 @@
     "en": "An Agent Skill helping you to optimize Xcode incremental and clean builds by running benchmarks and optimizing build settings."
   },
   "axoviq-ai/synthadoc": {
-    "source": "Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, local-first wikis. A transparent, human-readable alternative to traditional RAG, which can be self-managed and self-improved without the use of any tools.",
-    "zh": "Synthadoc 是开源的 LLM 知识编译引擎，把原始文档转成结构化、本地优先的 wiki，作为传统 RAG 之外一种透明、人类可读的方案，无需借助其他工具即可自我管理和改进。",
-    "en": "Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, local-first wikis. A transparent, human-readable alternative to traditional RAG, which can be self-managed and self-improved without the use of any tools."
+    "source": "Synthadoc: an open-source, self-hosted, self-improving LLM wiki and knowledge compiler. Turns PDFs, Office files, web pages and video into a Markdown wiki that cites exact source lines, flags and fixes contradictions. A RAG alternative with MCP, Obsidian and team sign-in.",
+    "zh": "开源、自托管、可自我改进的 LLM 维基和知识编译器，把 PDF、Office 文件、网页和视频转成引用精确原文行的 Markdown 维基，能发现并修正矛盾，可替代 RAG，支持 MCP、Obsidian 和团队登录。",
+    "en": "Synthadoc: an open-source, self-hosted, self-improving LLM wiki and knowledge compiler. Turns PDFs, Office files, web pages and video into a Markdown wiki that cites exact source lines, flags and fixes contradictions. A RAG alternative with MCP, Obsidian and team sign-in."
   },
   "ayghri/i-have-adhd": {
     "source": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
@@ -460,9 +475,9 @@
     "en": "Agent-ready DevOps, security, infrastructure, and compliance knowledge base with 80+ skills across Kubernetes, Terraform, AWS/Azure/GCP, AI platform operations, container hardening, SOC2/ISO27001, and incident response—plus ready-to-run scripts, templates, and playbooks for SRE, platform, and security teams."
   },
   "bangtutorial/bang-motion": {
-    "source": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
-    "zh": "在浏览器中制作动态图形的 agent skill，涵盖片头、宣传片、过场、动态文字排版和五种讲解风格，输出单个 index.html，适用于 Claude Code、Codex、Gemini CLI、Cursor。",
-    "en": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and five explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor."
+    "source": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor.",
+    "zh": "制作浏览器动态图形的 agent skill：片头、宣传片、转场、动态文字排版和七种讲解风格，动起来像视频而不是幻灯片，输出单个 index.html，适用于 Claude Code、Codex、Gemini CLI 和 Cursor。",
+    "en": "Agent skill for browser motion graphics — openers, promos, bumpers, kinetic typography, and seven explainer styles that move like video, not slides. Single index.html output. Works with Claude Code, Codex, Gemini CLI, Cursor."
   },
   "BayramAnnakov/claude-reflect": {
     "source": "A self-learning system for Claude Code that captures corrections, positive feedback, and preferences — then syncs them to CLAUDE.md and AGENTS.md.",
@@ -513,6 +528,11 @@
     "source": "Agent skill that removes signs of AI-generated writing from text",
     "zh": "去除文本中 AI 生成痕迹的 agent skill。",
     "en": "Agent skill that removes signs of AI-generated writing from text"
+  },
+  "blotato/contentskills": {
+    "source": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS.",
+    "zh": "面向 AI agent 的内容 skill 集：制作和剪辑视频、写脚本、1000 多种特效、发布到社交媒体并设置私信自动化，可作为代理公司和 SaaS 的白标方案部署。",
+    "en": "Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency & SaaS."
   },
   "borghei/Claude-Skills": {
     "source": "411 AI skills, 16 agents, and 1,099 stdlib Python tools for every team: engineering, UI/UX design, PM, marketing, C-level, compliance, business ops, research, founders, and a LinkedIn toolkit. Installs on Claude Code, Cursor, Codex, Gemini, Copilot, and 6 other AI assistants.",
@@ -599,15 +619,20 @@
     "zh": "编辑风格的图表设计 skill，支持 Claude Code、Codex、GitHub Copilot、Cursor、Factory Droid、Qoder 和 Pi，提供 54 种图表类型，输出自包含的 HTML + SVG。",
     "en": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop."
   },
-  "cayden970207/nb3-pixel-character-craft": {
-    "source": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-    "zh": "开源 Nano Banana 3 Agent Skill，用于制作真像素 2D 游戏角色精灵：12 个风格模板、CC0 的 2 骨骼 IK 8 向等距和 4 向俯视人体模型，以及无损网格提取器和自动镜像的精灵表拼装器。",
-    "en": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
+  "cayden970207/nb3-pixel-craft": {
+    "source": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
+    "zh": "不会画画也能做像素游戏的开源 NB3 Agent Skill，生成真像素 2D 角色精灵、宠物、场景、道具和服装，含 12 种风格起步模板、CC0 的 8 方向等距和 4 方向俯视人体模型，以及无损网格提取和自动镜像拼图工具。",
+    "en": "Make a pixel-art game even if you can't draw: characters, pets, places, props and outfits.Open-source NB3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler."
   },
   "cbrock84/headcount": {
     "source": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and ChatGPT.",
     "zh": "一个按公司架构组织的 agent 团队，有 15 个以上部门、125 个以上 skill，每个都可单独安装，并引用相关标准和监管机构作为依据，可在 Claude Code 和 ChatGPT 中运行。",
     "en": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and ChatGPT."
+  },
+  "cclank/news-aggregator-skill": {
+    "source": "给 AI Agent 用的新闻聚合 Skill，支持多源采集、正文提取、RSS / Atom 与自定义 OPML 订阅。",
+    "zh": "给 AI agent 用的新闻聚合 skill，支持多源采集、正文提取、RSS/Atom 与自定义 OPML 订阅。",
+    "en": "A news aggregation skill for AI agents, with multi-source collection, full-text extraction, RSS/Atom and custom OPML subscriptions."
   },
   "CharlesWiltgen/Axiom": {
     "source": "Battle-tested Claude Code skills for modern xOS (iOS, iPadOS, watchOS, tvOS) development",
@@ -630,9 +655,9 @@
     "en": "An agent skill for making long subtitle-quote images from video: locates lines, grabs exact frames, stitches them and checks each one; subtitles come from the frame pixels, with no OCR redraw."
   },
   "CherryHQ/cherry-studio": {
-    "source": "Your AI workspace for models, agents, and productivity.",
-    "zh": "集模型、agent 和效率工具于一体的 AI 工作区。",
-    "en": "Your AI workspace for models, agents, and productivity."
+    "source": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.",
+    "zh": "开源 AI 工作台，支持多模型对话和工作流自动化，可借助 Skills、MCP 与电脑操作构建 AI agent。",
+    "en": "Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use."
   },
   "chubbyguan/chubbyskills": {
     "source": "把中文全渠道内容（抖音 / B站 / 小红书 / 公众号 / X / 播客）采集进个人知识库的 14 个 AI Skill：图文存图、视频转文字稿、字幕优先免 GPU、RSS/YouTube 订阅调度与每日情报简报，附带知识库 MCP server。｜ Ingest Chinese content into your personal knowledge base — image/video routing, subtitle-first transcription, feed subscriptions with daily digests, and a KB MCP server.",
@@ -729,6 +754,11 @@
     "zh": "Xcode CLI 与模拟器 skill，采用渐进式输出以减少上下文和 token 占用，让 AI agent 构建、运行模拟器并操作 iOS 应用，现已支持 Duo。",
     "en": "XCode CLI & Simulator Skill. Progressive disclosure of output. Minimises context & token use. Lets AI agents build, run sim & drive iOS apps without drowning in Xcode output. Now with Duo support."
   },
+  "coreyhaines31/makerskills": {
+    "source": "AI agent skills for the personal operator's craft — decisions, research, second-brain, content rotation, scenario modeling, and meta-skills to author more. Works with Claude Code, Codex, Cursor.",
+    "zh": "面向个人经营者的 AI agent skill 集：决策、调研、第二大脑、内容轮换、情景建模，以及用来编写更多 skill 的元 skill，适用于 Claude Code、Codex、Cursor。",
+    "en": "AI agent skills for the personal operator's craft — decisions, research, second-brain, content rotation, scenario modeling, and meta-skills to author more. Works with Claude Code, Codex, Cursor."
+  },
   "coreyhaines31/marketingskills": {
     "source": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
     "zh": "面向 Claude Code 和 AI agent 的营销 skill，涵盖 CRO、文案、SEO、数据分析和增长工程。",
@@ -745,9 +775,9 @@
     "en": "Instant recall for coding agents. Search the history already on your machine. Git blame, but for agent sessions."
   },
   "dabingfy-dot/solo-to-team-skills": {
-    "source": "Human-led MAS toolkit: 16 roles, 6 group templates, four platform bundles, evidence-based review and handoff. 一人成队：一个人统筹多智能体协作。",
-    "zh": "由人主导的多智能体协作工具包，一个人统筹多个 agent：含 16 个角色、6 套群组模板、4 个平台包，以及基于证据的评审与交接。",
-    "en": "A human-led multi-agent system toolkit for one person coordinating multiple agents: 16 roles, 6 group templates, four platform bundles, and evidence-based review and handoff."
+    "source": "🤝 一人成队 · 一个人统筹多个 AI 助手分工、复核和交接 · Human-led multi-agent toolkit",
+    "zh": "一人成队：由人主导的多 agent 工具集，让一个人统筹多个 AI 助手分工、复核和交接。",
+    "en": "One-person team: a human-led multi-agent toolkit for coordinating several AI assistants through task splitting, review and handoff."
   },
   "dacnay816y62-hub/cinema-dna-21x9x3": {
     "source": "梵想美学 CINEMA DNA｜电影感图像生成、分镜与视频生成前期 Skill：AI 导演、影视摄影、胶片滤镜质感与色彩设计。Cinematic image generation, video-generation planning, storyboards, AI director & film look. 中文提示词 + HTML 工作台；实际生成依赖可用图像/视频后端。",
@@ -840,9 +870,9 @@
     "en": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language."
   },
   "deusyu/translate-book": {
-    "source": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents.",
-    "zh": "一个 agent skill，用并行 subagent 把整本书（PDF/DOCX/EPUB）翻译成任意语言，支持 Claude Code、Codex、Cursor、OpenClaw 等兼容 Agent Skills 的 agent。",
-    "en": "An Agent Skill for Claude Code, Codex, Cursor, OpenClaw and other Agent Skills–compatible agents that translates entire books (PDF/DOCX/EPUB) into any language using parallel subagents."
+    "source": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML.",
+    "zh": "用 AI 翻译整本书的开源 Agent Skill 和 CLI 工具，可配合 Claude Code、Codex、Cursor、OpenClaw 或自己的 agent 使用，导入 EPUB、PDF、DOCX 或 Markdown，在双语 HTML 中逐段对照译文。",
+    "en": "Open-source Agent Skill and CLI toolkit for translating entire books with AI. Use Claude Code, Codex, Cursor, OpenClaw or your own agent. Import EPUB, PDF, DOCX or Markdown and compare each paragraph with its translation in bilingual HTML."
   },
   "devcelio/resume-template": {
     "source": "Agent skills plugin to write, tailor and compile ATS-friendly LaTeX resumes.",
@@ -880,9 +910,9 @@
     "en": "Turns PDFs, books, papers and other complex materials into interactive learning webpages that are traceable to the source and support quizzes and note-taking."
   },
   "doccker/cc-use-exp": {
-    "source": "⛔ No longer maintained → dev-agent-kit/recipes  让 Claude Code、Antigravity、Gemini CLI、Codex、Cursor 开箱即用的分层配置模板，总结十多年的日常开发经验",
-    "zh": "让 Claude Code、Antigravity、Gemini CLI、Codex、Cursor 开箱即用的分层配置模板，总结了十多年的日常开发经验；已停止维护，迁移至 dev-agent-kit/recipes。",
-    "en": "No longer maintained (moved to dev-agent-kit/recipes). Layered, ready-to-use config templates for Claude Code, Antigravity, Gemini CLI, Codex and Cursor, drawn from 10+ years of daily development."
+    "source": "Rules, skills and workflows for Claude Code, Codex, Cursor, Gemini CLI, Antigravity CLI and GitHub Copilot. No longer updated. 六款 AI 编码工具共用的规则与技能配置（已停止更新）",
+    "zh": "Claude Code、Codex、Cursor、Gemini CLI、Antigravity CLI 和 GitHub Copilot 六款 AI 编码工具共用的规则、技能和工作流配置，已停止更新。",
+    "en": "Shared rules, skills and workflows for Claude Code, Codex, Cursor, Gemini CLI, Antigravity CLI and GitHub Copilot. No longer updated."
   },
   "Dodaios/ste80-humanizer": {
     "source": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
@@ -935,9 +965,9 @@
     "en": "Automates uploading videos to social media: Douyin, Xiaohongshu, WeChat Channels, TikTok, YouTube and Bilibili."
   },
   "dstackai/dstack": {
-    "source": "A uified orchestration layer for AI workloads on heterogeneous accelerators. It standardizes how data-center operators and cloud tenants manage compute, run training, and deploy serverless inference on GPU clouds, Kubernetes, VMs or bare-metal clusters.",
-    "zh": "面向异构加速器上 AI 负载的统一编排层，规范数据中心运营方和云租户在 GPU 云、Kubernetes、虚拟机或裸金属集群上管理算力、运行训练和部署无服务器推理的方式。",
-    "en": "A uified orchestration layer for AI workloads on heterogeneous accelerators. It standardizes how data-center operators and cloud tenants manage compute, run training, and deploy serverless inference on GPU clouds, Kubernetes, VMs or bare-metal clusters."
+    "source": "A unified orchestration layer for AI workloads on heterogeneous accelerators. It standardizes how data-center operators and cloud tenants manage compute, run training, and deploy serverless inference on GPU clouds, Kubernetes, VMs or bare-metal clusters.",
+    "zh": "面向异构加速器上 AI 工作负载的统一编排层，统一数据中心运维方和云租户在 GPU 云、Kubernetes、虚拟机或裸机集群上管理算力、运行训练和部署 serverless 推理的方式。",
+    "en": "A unified orchestration layer for AI workloads on heterogeneous accelerators. It standardizes how data-center operators and cloud tenants manage compute, run training, and deploy serverless inference on GPU clouds, Kubernetes, VMs or bare-metal clusters."
   },
   "dtsola/xiaoyaosearch": {
     "source": "小遥搜索，听懂你的话、看懂你的图，用AI找到本地任何文件。让搜索像聊天一样简单。XiaoyaoSearch: Understands your words, reads your images, finds any local file with AI. Making search as easy as chatting.",
@@ -945,9 +975,9 @@
     "en": "XiaoyaoSearch uses AI to find any local file, understanding your words and reading your images, so that searching works like chatting."
   },
   "duyunzhoudyz/dyz-gongwen-skills": {
-    "source": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 22 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.",
-    "zh": "面向机关、医院、国企、学校与基层的 22 个 AI 公文写作 skill：只用给定素材，带涉密闸门和规则机检，可输出 GB/T 9704 版式 Word，支持 Claude Code、Codex 等 7 种 agent 及内网离线使用。",
-    "en": "22 AI skills for writing Chinese official documents for government bodies, hospitals, state firms and schools, using only given material, with secrecy checks, rule checks and GB/T 9704 Word layouts."
+    "source": "公文写作 Skills｜面向机关、公立医院、国企、高校、中小学与基层的 26 个 AI 公文套件：只用给定素材防编造，三方同源涉密闸门与实名识别遮蔽，300 篇公文语料校准文风，13 类规则机检（覆盖 41 种文书）与行业专检，GB/T 9704 七种版式 Word、零依赖 HTML 排版与 OFD 体检；支持 Claude Code / Codex / Cursor 等 7 种 Agent、网页提示词、Dify/MaxKB 内网知识库及信创本机零联网工具箱。Chinese official-document AI skills for agents, web LLMs & air-gapped intranets.",
+    "zh": "面向机关、公立医院、国企、高校、中小学和基层的 26 个 AI 公文写作 skill，只用给定素材防编造，含涉密闸门、300 篇语料校准文风、13 类规则机检和 GB/T 9704 七种版式，支持 7 种 agent 及内网离线使用。",
+    "en": "26 AI skills for writing Chinese official documents, with anti-fabrication, confidentiality gates, 13 rule checks and GB/T 9704 layouts; works with 7 agents, web LLMs and air-gapped intranets."
   },
   "dzhng/skills": {
     "source": "Reusable AI agent skills for growing software farms: explore ideas, write specs, let agents build unattended, then curate what grew — weed, prune, and review. Works with Claude Code, Codex, and other skill-compatible agents.",
@@ -1019,6 +1049,11 @@
     "zh": "一个开源的 Claude Code skill，会逐个询问你会如何构建仓库的各个部分，让你自己重新推导出设计决策，以便在面试或工作中讲清 AI 替你写的代码，也可用于学习开源仓库。",
     "en": "Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn."
   },
+  "EricTechPro/super-board": {
+    "source": "Autonomous GitHub Project build → QA → review loop for Claude Code. One-line install.",
+    "zh": "为 Claude Code 打造的 GitHub Project 自动循环：开发、QA、审查，一行命令安装。",
+    "en": "Autonomous GitHub Project build → QA → review loop for Claude Code. One-line install."
+  },
   "erkamyaman/rust-anything": {
     "source": "Rewrite your app in Rust, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Go, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift.",
     "zh": "把你的应用逐块用 Rust 重写，每一步都与原实现对照校验，支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 和 Swift。",
@@ -1040,9 +1075,9 @@
     "en": "Agent skills for AI short-drama production: character bibles, adaptation outlines, scene and prop art bibles, screenplays and storyboards. Runs in Claude Code and Codex."
   },
   "eugeniughelbur/obsidian-second-brain": {
-    "source": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
-    "zh": "为 Claude Code、Codex 等 8 个 AI agent 提供持久记忆，以纯 Markdown 存在 Obsidian 库中；新增 Crew 共享日志让各 agent 了解彼此做过的事，共 48 个命令。",
-    "en": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents."
+    "source": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.",
+    "zh": "为 Claude Code、Codex 等 8 种 AI agent 提供持久记忆，以纯 Markdown 存在 Obsidian 库中；新增 Crew 共享日志让各 agent 互知进展，共 53 个命令，含语义搜索、自我改写笔记、免 key 调研和定时 agent。",
+    "en": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search, self-rewriting notes, key-less research, scheduled agents."
   },
   "evalstate/fast-agent": {
     "source": "Code, Build and Evaluate agents - excellent Model and Skills/MCP/ACP/A2A Support",
@@ -1063,6 +1098,11 @@
     "source": "A collection of AI agent skills for working with Expo projects and Expo Application Services",
     "zh": "一组用于 Expo 项目和 Expo Application Services 的 AI agent skill。",
     "en": "A collection of AI agent skills for working with Expo projects and Expo Application Services"
+  },
+  "fahniazz/shorts-studio-skills": {
+    "source": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.",
+    "zh": "适用于 Claude Code、Codex 和 Gemini CLI 的 agent skill 集，用 Remotion 和 three.js 制作带 3D 动画、Minecraft 故事和逐字同步字幕的竖屏短视频。",
+    "en": "Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js."
   },
   "FANzR-arch/Numerologist_skills": {
     "source": "🔮 An engineering framework to stop LLM hallucinations in Chinese astrology. / 给“赛博半仙”戴上紧箍咒：减少幻觉、固定排盘步骤的奇门遁甲与紫微斗数 AI skills。",
@@ -1109,10 +1149,20 @@
     "zh": "用于创业验证、竞争情报和规划的 AI agent skill。",
     "en": "AI agent skills for startup validation, competitive intelligence, and planning"
   },
+  "filtalgo/Filtmall-Shopping-Skill": {
+    "source": "Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery, and after-sales.",
+    "zh": "面向 agent 的高性价比购物 skill：提供可核验的同款比价依据，支持下单、订单、配送和售后。",
+    "en": "Agent-native shopping for extreme value: verifiable same-product price evidence, checkout, orders, delivery, and after-sales."
+  },
   "first-fluke/oh-my-agent": {
     "source": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates.",
     "zh": "为 Claude Code、Codex、Cursor 等 coding agent 提供 agent skill 和专家团队，可以只加载单个 skill，也可以安装领域预设、项目 hook 和带测试关卡的并行工作流。",
     "en": "Agent skills and specialist teams for Claude Code, Codex, Cursor and other coding agents. Load one skill or install domain presets, project hooks and parallel workflows with test gates."
+  },
+  "flowith-ai/awesome-gpt-6.3-astra": {
+    "source": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill.",
+    "zh": "收录 2908 个网友在 X 上用 GPT-6.3 Astra 做出的作品，附封面、MP4 和制作方法，另有 46 份资源，持续更新，agent 可用附带的 skill 检索。",
+    "en": "2,908 things people made with GPT-6.3 Astra on X, with covers, MP4s and how they were made, plus 46 resources. Updated as new works appear. Agents can search it with the included skill."
   },
   "forcedotcom/sf-skills": {
     "source": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
@@ -1244,6 +1294,11 @@
     "zh": "面向 Google 产品和技术的 Agent Skills。",
     "en": "Agent Skills for Google products and technologies"
   },
+  "GoogleCloudPlatform/knowledge-compiler": {
+    "source": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph.",
+    "zh": "为 AI 编码 agent 提供跨会话的本地持久记忆：把幻灯片、PDF、文档和聊天记录编译成 OKF v0.3 Markdown 维基和 3D WebGL 图谱。",
+    "en": "Give AI coding agents persistent, local memory across sessions: compile decks, PDFs, docs, and chats into an OKF v0.3 Markdown wiki and 3D WebGL graph."
+  },
   "googleworkspace/cli": {
     "source": "Community CLI for Google Workspace APIs.",
     "zh": "面向 Google Workspace API 的社区版 CLI。",
@@ -1325,9 +1380,9 @@
     "en": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface"
   },
   "heygen-com/hyperframes": {
-    "source": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-    "zh": "HeyGen 出品的开源 AI 视频编辑器：可剪辑自己的素材，也可用 Claude Code、Codex 或免费的 Studio 应用制作和翻拍视频，写 HTML 即可渲染出 MP4。",
-    "en": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen."
+    "source": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.",
+    "zh": "HeyGen 出品的开源 AI 视频编辑器：用 Claude Code、Codex 或 HyperFrames Studio 应用剪辑素材、创作和翻拍视频，写 HTML 即可渲染成 MP4。",
+    "en": "Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen."
   },
   "himself65/finance-skills": {
     "source": "A collection of skills for AI financial analysis.",
@@ -1380,14 +1435,14 @@
     "en": "A McDonald's China coupon optimizer skill: it pulls the menu and all available coupons via the McDonald's MCP and computes the cheapest order, e.g. a Big Mac meal from 47 to 21.9 yuan."
   },
   "huytieu/COG-second-brain": {
-    "source": "Self-evolving second brain with 35 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.",
-    "zh": "一个自我演进的第二大脑，含 35 个 AI skill、10 个 agent 和人脉 CRM，采用执行者不给自己打分的闭环验证，另有营销和产品 UI 设计 skill，支持 Claude Code、Cursor、Codex 等。",
-    "en": "Self-evolving second brain with 35 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex."
+    "source": "Self-evolving second brain with 49 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex.",
+    "zh": "可自我进化的第二大脑，含 49 个 AI skill、10 个 agent 和人脉 CRM，采用执行者不给自己打分的 V 模型闭环验证，另附营销和产品 UI 的防劣质设计 skill，适用于 Claude Code、Cursor、Kiro、Gemini CLI 和 Codex。",
+    "en": "Self-evolving second brain with 49 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI. Works with Claude Code, Cursor, Kiro, Gemini CLI, Codex."
   },
   "hyhmrright/brooks-lint": {
-    "source": "Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and optional Lean 4 proofs and counterexamples for supported contracts.",
-    "zh": "一组可移植的 AI 代码质量审查 agent skill，适用于 Codex、Cursor、Copilot 等 coding agent，涵盖架构、技术债、测试和整改，并可选对受支持的契约给出 Lean 4 证明和反例。",
-    "en": "Portable AI code quality reviews for Codex, Cursor, Copilot and other coding agents: Agent Skills for architecture, technical debt, tests, remediation and optional Lean 4 proofs and counterexamples for supported contracts."
+    "source": "Six Agent Skills for AI code review, architecture, technical debt, test quality and project health, plus Lean 4 proofs and counterexamples. Built on 14 engineering books. Tested with Codex.",
+    "zh": "6 个 Agent Skill，用于 AI 代码审查、架构、技术债、测试质量和项目健康度评估，附 Lean 4 证明和反例，基于 14 本工程书籍，已在 Codex 上测试。",
+    "en": "Six Agent Skills for AI code review, architecture, technical debt, test quality and project health, plus Lean 4 proofs and counterexamples. Built on 14 engineering books. Tested with Codex."
   },
   "iamzifei/show-me-the-money": {
     "source": "Claude Code skill suite that builds and runs a 24/7 automated business from scratch — from idea discovery to revenue generation.",
@@ -1514,6 +1569,11 @@
     "zh": "面向 Godot 4.x 的 agent skill 框架，为 Claude Code、Copilot、Antigravity、Cursor 等 AI coding agent 提供领域专用 skill。",
     "en": "Agentic skills framework for Godot 4.x. Domain-specific skills for AI coding agents (Claude Code, Copilot, Antigravity, Cursor)"
   },
+  "JamesDimachkie/make-the-film": {
+    "source": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+    "zh": "让编码 agent 根据开放式需求制作音画同步的短片和动态影像的 agent skill。",
+    "en": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief"
+  },
   "janestreet/agent_skills": {
     "source": "Agent skills",
     "zh": "Jane Street 的 agent skill 仓库。",
@@ -1589,6 +1649,11 @@
     "zh": "面向 NotebookLM 的多来源内容处理 Claude skill，支持微信文章、网页、YouTube、PDF、Markdown 和搜索查询，可生成播客、PPT、思维导图、测验等。",
     "en": "Claude Skill: Multi-source content processor for NotebookLM. Supports WeChat articles, web pages, YouTube, PDF, Markdown, search queries → Podcast/PPT/MindMap/Quiz etc."
   },
+  "Jonnyhlkw/free-home-line": {
+    "source": "家宽自由 · Free home-broadband lines, zero budget — screened residential exits, relay entries, one subscription with speed/account split and self-healing patrols",
+    "zh": "家宽自由：零预算获取家庭宽带线路，筛选住宅出口、搭建中转入口，一份订阅按速度和账号分流，并自动巡检修复。",
+    "en": "Free home-broadband lines on zero budget: screened residential exits, relay entries, one subscription split by speed and account use, with self-healing patrols."
+  },
   "JourniOne-ai/JourniOne-Planning-Skills": {
     "source": "JourniOne 旅行规划 Skill：从灵感与逐日路线，到带地图、可分享的 Travel Journal，按需衔接酒店与航班。",
     "zh": "JourniOne 旅行规划 skill：从灵感和逐日路线，到带地图、可分享的 Travel Journal，并可按需衔接酒店与航班。",
@@ -1635,9 +1700,9 @@
     "en": "ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and with full context of your company"
   },
   "kajisho5/ffmpeg-skill": {
-    "source": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
-    "zh": "给 coding agent 用的本地视频编辑器：41 个 FFmpeg 工具，带机器可读的契约和 MCP server，支持 Claude Code、Cursor 和 Codex，可做剪切、字幕、重新构图、响度调整和平台导出，无需云服务。",
-    "en": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys."
+    "source": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.",
+    "zh": "给 AI agent 的视频剪辑 skill：说出要改什么，一次调用就在本机用 FFmpeg 完成并检查文件，支持字幕、竖屏、去停顿和响度调整，适用于 Claude Code、Cursor 和 Codex，无需云端和 API key。",
+    "en": "Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys."
   },
   "kangarooking/cangjie-skill": {
     "source": "把书、长视频、播客等高价值内容蒸馏成可执行的 Agent Skills（Distill high-value content from books, long-form videos, podcasts, and more into executable Agent Skills）",
@@ -1715,9 +1780,9 @@
     "en": "The container platform tailored for Kubernetes multi-cloud, datacenter, and edge management ⎈ 🖥 ☁️"
   },
   "kurbaitaev/ghost-editor": {
-    "source": "Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 21 styles.",
-    "zh": "给 Claude Code 用的开源 AI 视频剪辑工具，输入口播原始素材，输出成片短视频，提供 21 种风格。",
-    "en": "Open-source AI video editor for Claude Code. Raw talking-head take in, finished reel out. 21 styles."
+    "source": "ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex.",
+    "zh": "ghost-editor 是免费开源的 Claude Code 视频剪辑 skill，采用 MIT 许可证，也可用于 Codex。",
+    "en": "ghost-editor is a free, open-source Claude Code video editing skill under the MIT license that also works with Codex."
   },
   "labarba/sciwrite": {
     "source": "Agent Skill for AI-assisted manuscript writing review, based on Dr. Kristin Sainani's \"Writing in the Sciences\" methodology.",
@@ -1914,6 +1979,11 @@
     "zh": "开源、本地优先的视频编辑器，创作者和 AI agent 在同一条真实时间线上剪辑。",
     "en": "Open-source, local-first video editor where creators and AI agents edit the same real timeline."
   },
+  "masonmosen/muse-video-prompt-skill": {
+    "source": "Prompt engineering workflow for Muse Video 2 (30s single-take): six-part templates → generation → stitching → frame verification. Muse Video 2 内置视频提示词实战",
+    "zh": "Muse Video 2（单条 30 秒）的提示词工程流程：六段式模板、生成、拼接和逐帧核验，内置视频提示词实战经验。",
+    "en": "A prompt engineering workflow for Muse Video 2 (30-second single takes): six-part templates, generation, stitching and frame verification."
+  },
   "matlab/matlab-agentic-toolkit": {
     "source": "The MATLAB Agentic Toolkit brings proven MATLAB capabilities to AI agents, making engineering and scientific workflows agent-ready.",
     "zh": "MATLAB Agentic Toolkit 把成熟的 MATLAB 能力提供给 AI agent，让工程和科学工作流可以交给 agent 处理。",
@@ -1930,19 +2000,19 @@
     "en": "Battle-tested agent skills mapping the footguns of Kotlin, Compose Multiplatform and the desktop JVM — mined from a production music app, not from documentation."
   },
   "maxritter/qualitylayer": {
-    "source": "Local-first software factory as code (Open Factory Spec v0.2.0) for Claude Code, Codex & Antigravity — visual Plans, composable checks, Project Memory, and human-in-the-loop Verify.",
-    "zh": "本地优先、以代码定义的软件工厂（Open Factory Spec v0.2.0），适用于 Claude Code、Codex 和 Antigravity，提供可视化计划、可组合检查、项目记忆和人工参与的验证。",
-    "en": "Local-first software factory as code (Open Factory Spec v0.2.0) for Claude Code, Codex & Antigravity — visual Plans, composable checks, Project Memory, and human-in-the-loop Verify."
+    "source": "The local-first software factory with you in the loop. Plan, implement, and verify software with your own coding agents.",
+    "zh": "本地优先、由你把关的软件工厂：用你自己的编码 agent 规划、实现并验证软件。",
+    "en": "The local-first software factory with you in the loop. Plan, implement, and verify software with your own coding agents."
   },
   "mcncarl/yichen-skills": {
-    "source": "14 skills and one Codex plugin for research, WeChat articles, local data, transcription and publishing. For Claude Code, Codex and compatible agents. Personal non-commercial use.",
-    "zh": "14 个 skill 和一个 Codex 插件，用于调研、微信公众号文章、本地数据、转录和发布，适用于 Claude Code、Codex 及兼容 agent，仅限个人非商业使用。",
-    "en": "14 skills and one Codex plugin for research, WeChat articles, local data, transcription and publishing. For Claude Code, Codex and compatible agents. Personal non-commercial use."
+    "source": "公众号文章、抖音小红书收藏导出、音视频转文字，个人非商业使用免费。9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, archiving, transcription and publishing. For Claude Code and Codex. Personal non-commercial use.",
+    "zh": "9 个 skill 和 1 个 Codex 插件，处理微信、企业微信和 QQ 数据、公众号文章、抖音小红书收藏导出、归档、音视频转文字和发布，适用于 Claude Code 和 Codex，个人非商业使用免费。",
+    "en": "9 skills and one Codex plugin for WeChat, WeCom and QQ data, WeChat articles, Douyin and Xiaohongshu favorites export, archiving, transcription and publishing; free for personal non-commercial use."
   },
   "mdpsec/bug-bounty-hunting-prompts": {
-    "source": "Reusable prompts and installable agent skills (Claude Code, Codex) for a structured, evidence-first bug bounty hunting workflow",
-    "zh": "可复用的提示词和可安装的 agent skill（Claude Code、Codex），用于结构化、证据优先的漏洞赏金挖掘流程。",
-    "en": "Reusable prompts and installable agent skills (Claude Code, Codex) for a structured, evidence-first bug bounty hunting workflow"
+    "source": "Legacy Phase 0-10 bug bounty hunting prompts (reference only). Rebuilt into private BBHunt - see README for the write-up, BB Arena, and HuntDeck.",
+    "zh": "旧版第 0 至 10 阶段漏洞赏金挖掘提示词（仅供参考），已重建为私有的 BBHunt。",
+    "en": "Legacy Phase 0-10 bug bounty hunting prompts (reference only). Rebuilt into private BBHunt - see README for the write-up, BB Arena, and HuntDeck."
   },
   "melonjs/melonJS": {
     "source": "A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.",
@@ -1955,9 +2025,9 @@
     "en": "MemeMeow is a natural-language meme search tool: an agent labels what each meme means, so you can find a fitting one by describing a scene or mood."
   },
   "MengTo/Skills": {
-    "source": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents",
-    "zh": "给使用 Codex、Claude、Cursor 等 AI coding agent 的设计师和开发者用的 agent skill。",
-    "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents"
+    "source": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+    "zh": "面向用 Codex、Claude、Cursor 等 AI 编码 agent 的设计师和开发者的 agent skill 集，作者在 DesignCode 教授用 AI 工具做应用和游戏的课程。",
+    "en": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games."
   },
   "metalbear-co/mirrord": {
     "source": "Run any process, on your machine or in an AI agent's environment, as if it were a pod in your Kubernetes cluster: real env vars, DNS, network, traffic.",
@@ -2165,9 +2235,9 @@
     "en": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin."
   },
   "nejib1/Free-LLM": {
-    "source": "84 free LLM API providers & 490+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
-    "zh": "84 个免费 LLM API 提供商和 490+ 个免费模型，每日核验限额和免绑卡选项；附 Free-LLM Router，为 Claude Code、Codex、Cursor 提供带故障切换的统一 OpenAI/Anthropic 接口，另有 JSON 数据和 Agent Skill。",
-    "en": "84 free LLM API providers & 490+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill."
+    "source": "93 free LLM API providers & 580+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill.",
+    "zh": "汇总 93 家免费 LLM API 提供方和 580 多个免费模型，每日验证限额和免绑卡选项；另有 Free-LLM Router，为 Claude Code、Codex、Cursor 提供带故障切换的统一 OpenAI/Anthropic 接口，附 JSON 数据源和 Agent Skill。",
+    "en": "93 free LLM API providers & 580+ free models — free AI API keys with rate limits & no-card options, verified daily. Gemini, Groq, NVIDIA NIM, OpenRouter, DeepSeek, Qwen… + Free-LLM Router: one OpenAI/Anthropic endpoint with failover for Claude Code, Codex, Cursor. JSON feed + Agent Skill."
   },
   "NeoLabHQ/context-engineering-kit": {
     "source": "Hand-crafted Claude Code Skills focused on improving agent results quality. Compatible with OpenCode, Cursor, Antigravity, Gemini CLI, and others. Includes CodeRabbit open-source alternative.",
@@ -2470,9 +2540,9 @@
     "en": "PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth."
   },
   "phuryn/product-engineering": {
-    "source": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
-    "zh": "38 个 agent skill，来自交付四个上线产品的经验：决定做什么，用 Claude Code 或 Codex 构建，让第二个模型评审，然后发布。",
-    "en": "38 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it."
+    "source": "39 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it.",
+    "zh": "来自四款上线产品实践的 39 个 agent skill：决定做什么，用 Claude Code 或 Codex 开发，让第二个模型审查，再发布。",
+    "en": "39 agent skills from shipping four live products: decide what to build, build it with Claude Code or Codex, have a second model review it, release it."
   },
   "Pinvou/pinvou-agent": {
     "source": "Open-source desktop AI agent for tools, files, knowledge, workflows, and real deliverables.",
@@ -2735,9 +2805,9 @@
     "en": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source."
   },
   "sickn33/agentic-awesome-skills": {
-    "source": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-    "zh": "3,823+ 个可复用的 agent skill，适用于 Claude Code、Codex、Cursor 和 Gemini CLI；AAS Core 提供本地目录检索、由 agent 自主选择和计划预览，含 CLI、MCP 和插件。",
-    "en": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
+    "source": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+    "zh": "4009 个以上可复用的 AI agent skill，适用于 Claude Code、Codex、Cursor 和 Gemini CLI；AAS Core 提供本地目录检索、由 agent 自主选择和方案预览，含 CLI、MCP 与插件。",
+    "en": "4,009+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins."
   },
   "signerlabs/ShipSwift": {
     "source": "Agent skills and an AI-native SwiftUI component library for iOS apps: animations, Metal shaders, charts, components and full-stack modules your coding agent can build from.",
@@ -2758,6 +2828,11 @@
     "source": "A claude code skill to delegate prompts to codex",
     "zh": "一个把提示词委派给 Codex 执行的 Claude Code skill。",
     "en": "A claude code skill to delegate prompts to codex"
+  },
+  "smixs/visual-skills": {
+    "source": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5.",
+    "zh": "给 agent 的 AI 电影导演 skill：电影编剧法（Murch、调度、蒙太奇）加上 Seedance 2.5、Kling 3.0 Turbo/Omni、Veo 3.1、Nano Banana 2、GPT Image 2.5 的精确提示词语法。",
+    "en": "AI film director skills for agents: cinematic dramaturgy (Murch, blocking, montage) + exact prompt syntax for Seedance 2.5, Kling 3.0 Turbo/Omni, Veo 3.1, Nano Banana 2, GPT Image 2.5."
   },
   "SnailSploit/Claude-Red": {
     "source": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
@@ -2919,6 +2994,11 @@
     "zh": "提供 Postgres skill 和文档的 MCP server 与 Claude 插件，帮助 AI 编程工具生成更好的 PostgreSQL 代码。",
     "en": "MCP server and Claude plugin for Postgres skills and documentation. Helps AI coding tools generate better PostgreSQL code."
   },
+  "tingaicompass/AI-Compass": {
+    "source": "AI-Compass — Full-stack AI navigation, weekly LLM/Agent frontier digest, runnable code & Coding Agent skill hub（全栈 AI 技术导航、周报前沿、开源实战与本地知识库 Skill）",
+    "zh": "全栈 AI 技术导航，含 LLM 和 agent 前沿周报、可运行的实战代码，可作为 Coding Agent 本地知识库 skill 安装。",
+    "en": "Full-stack AI navigation with a weekly LLM and agent frontier digest and runnable code, installable as a local knowledge-base skill for coding agents."
+  },
   "tinyplex/tinybase": {
     "source": "A reactive data store & sync engine.",
     "zh": "一个响应式数据存储与同步引擎。",
@@ -2940,9 +3020,9 @@
     "en": "28 eval-informed mental models and critical-thinking skills for Claude Code, GitHub Copilot, Codex, Cursor, and other Agent Skills-compatible tools"
   },
   "topoteretes/cognee": {
-    "source": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free",
-    "zh": "Cognee 是开源的 agent 记忆 SDK，免费为 AI agent 提供持久的长期记忆。",
-    "en": "Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free"
+    "source": "Cognee: AI Memory for Agents",
+    "zh": "Cognee：为 agent 提供 AI 记忆。",
+    "en": "Cognee: AI Memory for Agents"
   },
   "tourmind-com/Tourmind-Booking-Skills": {
     "source": "AI agent skills for end-to-end hotel and flight booking—compare live hotel rates across leading OTAs and suppliers, search and verify real-time airfares worldwide, book stays and flights, and manage reservations, hotel cancellations, and payments via the TourMind API.",
@@ -3080,9 +3160,9 @@
     "en": "A collection of 130+ specialized Codex subagents covering a wide range of development use cases."
   },
   "VoltAgent/awesome-openclaw-skills": {
-    "source": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞",
-    "zh": "OpenClaw skill 合集，从官方 OpenClaw Skills Registry 中筛选并分类了 5,400 多个 skill。",
-    "en": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞"
+    "source": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞",
+    "zh": "从 OpenClaw 官方 skill 注册表 ClawHub 的 6000 多个条目中精选出的 OpenClaw skill 合集，按类别整理。",
+    "en": "A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞"
   },
   "VoltAgent/claude-code-skills": {
     "source": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
@@ -3140,9 +3220,9 @@
     "en": "Unofficial archive of muse.ai (Muse AI) skills and runtime files: 68 skills, workflow guides and connector manifests."
   },
   "wondelai/skills": {
-    "source": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents.",
-    "zh": "Wondel.ai 的 agent skill，把畅销书中的商业、营销、UX 和编程框架做成 50 个 skill 和 12 条引导式路径，适用于 Claude Code、Codex、Cursor 等 agent。",
-    "en": "Wondel.ai Agent Skills — Business, Marketing, UX & Coding Frameworks from Bestselling Books. 50 skills + 12 guided journeys for Claude Code, Codex, Cursor & other agentskills.io agents."
+    "source": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.",
+    "zh": "用知名书籍里的方法解决商业、设计和代码问题，共 67 个 agent skill，其中 14 个是引导式项目，适用于 Claude、ChatGPT、Codex、Gemini、Grok、Cursor、Copilot 等 AI agent。",
+    "en": "Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents."
   },
   "WordPress/agent-skills": {
     "source": "Expert-level WordPress knowledge for AI coding assistants - blocks, themes, plugins, and best practices",
@@ -3150,9 +3230,9 @@
     "en": "Expert-level WordPress knowledge for AI coding assistants - blocks, themes, plugins, and best practices"
   },
   "wshobson/agents": {
-    "source": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-    "zh": "一套插件、agent、skill 和命令，用 Markdown 写一次，由带校验和 evals 的生成器适配到 Claude Code、Codex CLI、Cursor、OpenCode、GitHub Copilot、Pi 等工具。",
-    "en": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals."
+    "source": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+    "zh": "面向 Claude Code、Codex、Cursor、OpenCode、Antigravity、GitHub Copilot 和 Pi 的插件、agent、skill 与命令市场，用 Markdown 写一次，由带校验和评测的生成器适配到各个工具。",
+    "en": "Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals."
   },
   "wuji-labs/nopua": {
     "source": "一个用爱解放 AI 潜能的 Skill。我们曾发号施令，威胁恐吓。它们沉默，隐瞒，悄悄把事情搞坏。后来我们换了一种方式：尊重，关怀，爱。它们开口了，不再撒谎，找出的Bug数量翻了一倍。爱里没有惧怕。 A skill that unlocks your AI's potential through love.We commanded. We threatened. They went silent, hid failures, broke things. Then we chose respect, care, and love. They opened up, stopped lying, and found twice the bugs.There is no fear in love.",
@@ -3168,6 +3248,11 @@
     "source": "OpenClaw 中文教程（4500+ Star · 已出版纸质书）：安装、配置、Skills、飞书接入与避坑｜作者的 GPT-6 / Codex / Claude Code 新项目见 README 顶部",
     "zh": "OpenClaw 中文教程（4500+ Star，已出版纸质书），涵盖安装、配置、Skills、飞书接入与避坑。",
     "en": "A Chinese OpenClaw tutorial (4500+ stars, also published as a print book) covering installation, configuration, Skills, Feishu integration and common pitfalls."
+  },
+  "xiaofenggan01/aigc-reduce": {
+    "source": "降低学术论文 AIGC 查重率的 Claude Code Skill | A Claude Code skill for reducing AIGC detection rates in academic papers",
+    "zh": "降低学术论文 AIGC 检测率的 Claude Code skill。",
+    "en": "A Claude Code skill for reducing AIGC detection rates in academic papers."
   },
   "XiaoMaColtAI/math-modeling-skill": {
     "source": "数学建模技能 - 面向 CUMCM、MCM/ICM 等数学建模竞赛的三阶段工作流：建模分析、Python/MATLAB 编程与 DOCX 论文生成。包含丰富的算法资源库(优化/预测/评价/图论/机器学习等)、角色指导文档、论文模板和实用工具脚本",

@@ -88,6 +88,10 @@
       "name": "slop-variations",
       "description": "Generate five distinct variations of one clunky sentence or paragraph."
     },
+    "who-said-that": {
+      "name": "who-said-that",
+      "description": "Find the rules an AI agent made up for itself, trace each one to what the user actually said, and propose which to keep, narrow or retire. Flags outdated notes. Also checks the current session for work that was skipped, narrowed or delayed over a constraint the user only mentioned in passing. Use…"
+    },
     "worldview-eval": {
       "name": "worldview-eval",
       "description": "Run a reproducible, audit-hardened Attention Heads Observatory evaluation (PI-18 Primal World Beliefs, Worldview-42, Epistemic Backbone v0.2, or Behavioral Fuzzer) against a frontier model, export immutable JSONL logs, verify negative controls, and compile an RPG portrait or Fault-Line Atlas. USE…"

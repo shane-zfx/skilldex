@@ -2,19 +2,23 @@
   "skills": {
     "directory/anidoodle/skills/anidoodle": {
       "name": "anidoodle",
-      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson.",
+      "zh": "用代码绘制 32 种风格的插图、动画、视频和动效"
     },
     "plugins/anidoodle/skills/anidoodle": {
       "name": "anidoodle",
-      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson.",
+      "zh": "用代码绘制 32 种风格的插图、动画、视频和动效"
     },
     "scripts/directory-edition": {
       "name": "anidoodle",
-      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson.",
+      "zh": "用代码绘制 32 种风格的插图、动画、视频和动效"
     },
     "skills/anidoodle": {
       "name": "anidoodle",
-      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson."
+      "description": "Code-drawn stills, films, 3D motion graphics, explainers and web animations in 32 styles, with scores, narration and subtitles. Use when asked for an illustration, animation, video or drawing lesson.",
+      "zh": "用代码绘制 32 种风格的插图、动画、视频和动效"
     }
   }
 }

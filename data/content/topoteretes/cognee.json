@@ -2,115 +2,143 @@
   "skills": {
     ".agents/skills/cognee-cli": {
       "name": "cognee-cli",
-      "description": "Use when the user wants to drive cognee from the terminal with cognee-cli — remember/recall/forget/improve memory commands, managing datasets and config, or database migrations."
+      "description": "Use when the user wants to drive cognee from the terminal with cognee-cli — remember/recall/forget/improve memory commands, managing datasets and config, or database migrations.",
+      "zh": "用 cognee-cli 在终端管理记忆、数据集、配置和迁移"
     },
     ".agents/skills/cognee-community": {
       "name": "cognee-community",
-      "description": "Use when the user needs something that ships outside cognee core — community database adapters (Qdrant, Milvus, Weaviate, Redis, Pinecone, FalkorDB, Memgraph, DuckDB, NetworkX, …), data-source connectors (Slack, Gmail, Notion, Confluence, Google Drive), custom tasks/pipelines/retrievers (Exa,…"
+      "description": "Use when the user needs something that ships outside cognee core — community database adapters (Qdrant, Milvus, Weaviate, Redis, Pinecone, FalkorDB, Memgraph, DuckDB, NetworkX, …), data-source connectors (Slack, Gmail, Notion, Confluence, Google Drive), custom tasks/pipelines/retrievers (Exa,…",
+      "zh": "使用 cognee 核心之外的社区数据库适配器和连接器"
     },
     ".agents/skills/cognee-custom-graph-models": {
       "name": "cognee-custom-graph-models",
-      "description": "Use when defining the shape of cognee's knowledge graph with graph_model= — writing DataPoint node classes, choosing identity and index fields so nodes merge and are searchable, declaring typed Edge fields and FromIdentity references, building a model from a JSON schema, or debugging duplicated…"
+      "description": "Use when defining the shape of cognee's knowledge graph with graph_model= — writing DataPoint node classes, choosing identity and index fields so nodes merge and are searchable, declaring typed Edge fields and FromIdentity references, building a model from a JSON schema, or debugging duplicated…",
+      "zh": "用 graph_model 定义 cognee 知识图谱的节点和边"
     },
     ".agents/skills/cognee-custom-pipelines": {
       "name": "cognee-custom-pipelines",
-      "description": "Use when building your own cognee processing — writing custom tasks, chaining them into a pipeline with run_custom_pipeline or the lightweight run_pipeline (from cognee.pipelines import run_pipeline), storing custom DataPoints with add_data_points, running custom enrichment over the existing graph,…"
+      "description": "Use when building your own cognee processing — writing custom tasks, chaining them into a pipeline with run_custom_pipeline or the lightweight run_pipeline (from cognee.pipelines import run_pipeline), storing custom DataPoints with add_data_points, running custom enrichment over the existing graph,…",
+      "zh": "编写自定义任务并串成 cognee 处理流水线"
     },
     ".agents/skills/cognee-docker": {
       "name": "cognee-docker",
-      "description": "Use when the user wants to run cognee with Docker or docker compose — trying it out from the prebuilt image, starting the API server in a container, or bringing up the full stack (UI, MCP, Postgres, Neo4j) with compose profiles."
+      "description": "Use when the user wants to run cognee with Docker or docker compose — trying it out from the prebuilt image, starting the API server in a container, or bringing up the full stack (UI, MCP, Postgres, Neo4j) with compose profiles.",
+      "zh": "用 Docker 或 docker compose 运行 cognee"
     },
     ".agents/skills/cognee-forget": {
       "name": "cognee-forget",
-      "description": "Use when removing data from cognee memory with forget() in the SDK, HTTP API, or CLI — finding which dataset and document hold the content to delete (listing datasets and data items, reading raw content), choosing between deleting one document, a whole dataset, or only the graph/vector memory, and…"
+      "description": "Use when removing data from cognee memory with forget() in the SDK, HTTP API, or CLI — finding which dataset and document hold the content to delete (listing datasets and data items, reading raw content), choosing between deleting one document, a whole dataset, or only the graph/vector memory, and…",
+      "zh": "用 forget() 从 cognee 记忆中删除数据"
     },
     ".agents/skills/cognee-improve-sessions": {
       "name": "cognee-improve-sessions",
-      "description": "Use when working with cognee's session memory or improve() — storing conversation turns, agent traces and feedback with session_id, bridging sessions into the permanent graph, reading an ImproveResult, understanding why an improve stage was skipped or already_completed, or tuning the IMPROVE_*…"
+      "description": "Use when working with cognee's session memory or improve() — storing conversation turns, agent traces and feedback with session_id, bridging sessions into the permanent graph, reading an ImproveResult, understanding why an improve stage was skipped or already_completed, or tuning the IMPROVE_*…",
+      "zh": "使用 cognee 会话记忆和 improve() 存储对话与反馈"
     },
     ".agents/skills/cognee-ingestion": {
       "name": "cognee-ingestion",
-      "description": "Use when putting data into cognee memory with remember() — choosing inputs (text, files, folders, URLs, repos, databases), datasets and node_sets, loaders, ontologies, the graph extractor (LLM or GLiNER), chunking, dry-run cost estimates, or when remember() raises on a keyword argument."
+      "description": "Use when putting data into cognee memory with remember() — choosing inputs (text, files, folders, URLs, repos, databases), datasets and node_sets, loaders, ontologies, the graph extractor (LLM or GLiNER), chunking, dry-run cost estimates, or when remember() raises on a keyword argument.",
+      "zh": "用 remember() 把文本、文件、URL 等数据写入 cognee"
     },
     ".agents/skills/cognee-install": {
       "name": "cognee-install",
-      "description": "Use when the user wants to install cognee and run their first remember → recall flow with the Python SDK — fresh setup, virtual env, extras selection, or a minimal working example."
+      "description": "Use when the user wants to install cognee and run their first remember → recall flow with the Python SDK — fresh setup, virtual env, extras selection, or a minimal working example.",
+      "zh": "安装 cognee 并跑通第一个 remember 和 recall 流程"
     },
     ".agents/skills/cognee-integrations": {
       "name": "cognee-integrations",
-      "description": "Use when the user wants to connect cognee to external services — switching LLM or embedding providers (OpenAI, Azure, Gemini, Anthropic, Ollama, OpenRouter), changing databases (Postgres, PGVector, Neo4j, Neptune, Turso), S3 storage, or the MCP server for IDE integration."
+      "description": "Use when the user wants to connect cognee to external services — switching LLM or embedding providers (OpenAI, Azure, Gemini, Anthropic, Ollama, OpenRouter), changing databases (Postgres, PGVector, Neo4j, Neptune, Turso), S3 storage, or the MCP server for IDE integration.",
+      "zh": "把 cognee 连接到外部 LLM、嵌入服务和数据库"
     },
     ".agents/skills/cognee-migrations": {
       "name": "cognee-migrations",
-      "description": "Use when dealing with cognee database migrations — understanding when they run automatically, checking or repairing migration state with cognee-cli upgrade/downgrade/stamp/current, a write blocked by a failed migration, authoring a new Alembic (relational schema) revision or a graph/vector data…"
+      "description": "Use when dealing with cognee database migrations — understanding when they run automatically, checking or repairing migration state with cognee-cli upgrade/downgrade/stamp/current, a write blocked by a failed migration, authoring a new Alembic (relational schema) revision or a graph/vector data…",
+      "zh": "检查和修复 cognee 数据库迁移状态"
     },
     ".agents/skills/cognee-performance": {
       "name": "cognee-performance",
-      "description": "Use when cognee is slow, expensive, or hitting rate limits — speeding up or throttling ingestion (remember/cognify batching, chunk size, LLM and embedding rate limits, per-stage models), cutting read latency, estimating cost before ingesting, running work in the background, or planning how to scale…"
+      "description": "Use when cognee is slow, expensive, or hitting rate limits — speeding up or throttling ingestion (remember/cognify batching, chunk size, LLM and embedding rate limits, per-stage models), cutting read latency, estimating cost before ingesting, running work in the background, or planning how to scale…",
+      "zh": "优化 cognee 的速度、成本和速率限制"
     },
     ".agents/skills/cognee-permissions": {
       "name": "cognee-permissions",
-      "description": "Use when working with cognee's users, permissions, and multi-tenancy — creating users, tenants and roles, sharing datasets (read/write/delete/share grants), acting as a specific user in the SDK or authenticating over HTTP (login, API keys), turning access control on or off, debugging…"
+      "description": "Use when working with cognee's users, permissions, and multi-tenancy — creating users, tenants and roles, sharing datasets (read/write/delete/share grants), acting as a specific user in the SDK or authenticating over HTTP (login, API keys), turning access control on or off, debugging…",
+      "zh": "管理 cognee 的用户、权限、租户和数据集共享"
     },
     ".agents/skills/cognee-recall": {
       "name": "cognee-recall",
-      "description": "Use when querying cognee memory with recall() (or search()) — picking a search type, understanding auto-routing, scoping to datasets, node sets or sessions, getting context or citations instead of an answer, reading the results, or debugging empty or unexpected results."
+      "description": "Use when querying cognee memory with recall() (or search()) — picking a search type, understanding auto-routing, scoping to datasets, node sets or sessions, getting context or citations instead of an answer, reading the results, or debugging empty or unexpected results.",
+      "zh": "用 recall() 或 search() 查询 cognee 记忆"
     },
     ".agents/skills/cognee-release-deps": {
       "name": "cognee-release-deps",
-      "description": "Widen Cognee SDK dependency limits in two passes, rebuild uv.lock, test old and new versions, open a draft PR against dev and follow CI through dependency regression fixes. Use for dependency updates, upper-bound reviews and release rehearsals."
+      "description": "Widen Cognee SDK dependency limits in two passes, rebuild uv.lock, test old and new versions, open a draft PR against dev and follow CI through dependency regression fixes. Use for dependency updates, upper-bound reviews and release rehearsals.",
+      "zh": "放宽 Cognee SDK 依赖上限、重建 uv.lock 并跟进 CI"
     },
     ".agents/skills/cognee-server": {
       "name": "cognee-server",
-      "description": "Use when the user wants to run the cognee API server (and optional UI) on their own machine — starting it, checking it's healthy, connecting the SDK or other clients to it, and choosing the right auth posture."
+      "description": "Use when the user wants to run the cognee API server (and optional UI) on their own machine — starting it, checking it's healthy, connecting the SDK or other clients to it, and choosing the right auth posture.",
+      "zh": "在本机运行 cognee API 服务器和可选 UI"
     },
     ".agents/skills/company-brain-company-qa": {
       "name": "company-brain-company-qa",
-      "description": "Build one company memory from a SQL database, a support ticket export and a folder of documents, linked into one graph by cognee, then answer questions that need several of those sources together. Use when someone wants to connect their company's database, tickets and docs, or asks who owns,…"
+      "description": "Build one company memory from a SQL database, a support ticket export and a folder of documents, linked into one graph by cognee, then answer questions that need several of those sources together. Use when someone wants to connect their company's database, tickets and docs, or asks who owns,…",
+      "zh": "用 cognee 把数据库、工单和文档连成公司记忆来问答"
     },
     ".agents/skills/company-brain-follow-up-agent": {
       "name": "company-brain-follow-up-agent",
-      "description": "Turn your latest Granola call into next steps (owner, team, due date, and the Linear issue that already tracks each one) and post them to Slack, using cognee memory of your calls, Linear issues and Gmail inbox. Use when someone asks for the next steps or action items of their latest call. Runs…"
+      "description": "Turn your latest Granola call into next steps (owner, team, due date, and the Linear issue that already tracks each one) and post them to Slack, using cognee memory of your calls, Linear issues and Gmail inbox. Use when someone asks for the next steps or action items of their latest call. Runs…",
+      "zh": "把最近的 Granola 通话整理成下一步任务并发到 Slack"
     },
     ".agents/skills/docstring-author": {
       "name": "docstring-author",
-      "description": "Write or improve Python docstrings on the target file named in the prompt, making supported Cognee benefits and connections between capabilities explicit. Pass 1 of the docstring pilot; a separate critic verifies the patch and writes the claim ledger."
+      "description": "Write or improve Python docstrings on the target file named in the prompt, making supported Cognee benefits and connections between capabilities explicit. Pass 1 of the docstring pilot; a separate critic verifies the patch and writes the claim ledger.",
+      "zh": "为指定文件编写或改进 Python 文档字符串"
     },
     ".agents/skills/docstring-critic": {
       "name": "docstring-critic",
-      "description": "Review a docstring-author patch in the Cognee pilot. Independently verify truthfulness and promotional tone, preserve supported positive framing, and write the claim ledger. Pass 2; corrects claims without expanding coverage."
+      "description": "Review a docstring-author patch in the Cognee pilot. Independently verify truthfulness and promotional tone, preserve supported positive framing, and write the claim ledger. Pass 2; corrects claims without expanding coverage.",
+      "zh": "审查 Cognee 文档字符串补丁的真实性和宣传语气"
     },
     ".agents/skills/google-workspace-memory": {
       "name": "google-workspace-memory",
-      "description": "Remember a user's Google Calendar, Gmail and Drive in one cognee memory and answer questions across them, by default preparing their client meetings of the coming week (which orders are late or at risk, why, and what to say). Use when someone asks to connect, ingest or sync their Google Workspace,…"
+      "description": "Remember a user's Google Calendar, Gmail and Drive in one cognee memory and answer questions across them, by default preparing their client meetings of the coming week (which orders are late or at risk, why, and what to say). Use when someone asks to connect, ingest or sync their Google Workspace,…",
+      "zh": "把 Google 日历、Gmail、Drive 汇入 cognee 并问答"
     },
     ".agents/skills/multiagent-memory-setup": {
       "name": "multiagent-memory-setup",
-      "description": "Import the user's own Claude Code and/or Codex session history (the prompts they typed and the agents' answers) into one cognee dataset, then answer questions over it, across every agent and per agent. Use when someone wants to load, import or backfill their previous coding-agent sessions into…"
+      "description": "Import the user's own Claude Code and/or Codex session history (the prompts they typed and the agents' answers) into one cognee dataset, then answer questions over it, across every agent and per agent. Use when someone wants to load, import or backfill their previous coding-agent sessions into…",
+      "zh": "把 Claude Code 和 Codex 会话历史导入 cognee 并问答"
     },
     ".agents/skills/personalized-email": {
       "name": "personalized-email",
-      "description": "Draft a reply to your newest Gmail email that knows what you discussed in your Granola meetings, what you promised the sender, and how you write, using cognee memory. Use when someone asks to answer or reply to their latest email in their own tone. Runs locally; reads Gmail read-only; the draft is…"
+      "description": "Draft a reply to your newest Gmail email that knows what you discussed in your Granola meetings, what you promised the sender, and how you write, using cognee memory. Use when someone asks to answer or reply to their latest email in their own tone. Runs locally; reads Gmail read-only; the draft is…",
+      "zh": "结合 Granola 会议记忆用 cognee 起草 Gmail 回复"
     },
     ".agents/skills/self-hosted-companion": {
       "name": "self-hosted-companion",
-      "description": "Chat with a companion that knows your notes folder (a journal, an Obsidian vault, any .md or .txt files) and every earlier chat, using cognee memory with local databases. Use when someone wants to ask questions about their own notes, or to talk with a companion that remembers past conversations.…"
+      "description": "Chat with a companion that knows your notes folder (a journal, an Obsidian vault, any .md or .txt files) and every earlier chat, using cognee memory with local databases. Use when someone wants to ask questions about their own notes, or to talk with a companion that remembers past conversations.…",
+      "zh": "基于本地笔记和历史对话的 cognee 陪伴聊天"
     },
     "cognee": {
       "name": "cognee",
-      "description": "Use this skill whenever the user asks about Cognee, AI memory, persistent agent memory, self-improving agents, agents learning from feedback, knowledge graphs, graph-based RAG, long-term memory for agents, short-term memory for agents, personalization, personas, temporal search, temporal knowledge…"
+      "description": "Use this skill whenever the user asks about Cognee, AI memory, persistent agent memory, self-improving agents, agents learning from feedback, knowledge graphs, graph-based RAG, long-term memory for agents, short-term memory for agents, personalization, personas, temporal search, temporal knowledge…",
+      "zh": "Cognee 的 AI 记忆、知识图谱和图 RAG 总指南"
     },
     "examples/demos/feedback/skill_feedback_loop/skills/diff-risk-explainer": {
       "name": "",
-      "description": "Use to briefly explain small code diffs."
+      "description": "Use to briefly explain small code diffs.",
+      "zh": "简要解释小型代码 diff"
     },
     "examples/demos/feedback/skill_feedback_loop/skills/pr-comment-evaluator": {
       "name": "",
-      "description": "Use to judge whether a PR review comment sounds polite."
+      "description": "Use to judge whether a PR review comment sounds polite.",
+      "zh": "判断 PR 评审评论是否礼貌"
     },
     "examples/demos/feedback/skill_feedback_loop/skills/skill-feedback-writer": {
       "name": "",
-      "description": "Use to identify missing instructions in another skill based on its output."
+      "description": "Use to identify missing instructions in another skill based on its output.",
+      "zh": "根据输出找出另一个 skill 缺少的说明"
     }
   }
 }

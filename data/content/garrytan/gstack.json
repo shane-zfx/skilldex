@@ -2,7 +2,8 @@
   "skills": {
     "autoplan": {
       "name": "autoplan",
-      "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)"
+      "description": "One plan, one approval, before coding a feature: CEO, design, eng and DX in one pass, then one read by another model. Use for: autoplan, review plan. (gstack)",
+      "zh": "编码前一次性完成 CEO、设计、工程和 DX 计划评审"
     },
     "benchmark": {
       "name": "benchmark",
@@ -31,7 +32,8 @@
     },
     "captain": {
       "name": "captain",
-      "description": "Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands its own change. (gstack)"
+      "description": "Run a crew of coding agents (/crew): one Captain starts workers under a daily spending limit, and each worker lands its own change. (gstack)",
+      "zh": "指挥一组编码 agent，在每日花费上限内各自提交改动"
     },
     "careful": {
       "name": "careful",
@@ -70,8 +72,8 @@
     },
     "design-html": {
       "name": "design-html",
-      "description": "Design finalization: generates production-quality Pretext-native HTML/CSS. Use for: build the design, code the mockup, make design real. (gstack)",
-      "zh": "把定稿设计生成可上线的 HTML/CSS"
+      "description": "Build a finished HTML page from a mockup, a plan or a description. Use for: build the design, code the mockup, make design real. (gstack)",
+      "zh": "根据草图、计划或描述构建完整的 HTML 页面"
     },
     "design-motion": {
       "name": "design-motion",
@@ -120,7 +122,8 @@
     },
     "eval-plan": {
       "name": "eval-plan",
-      "description": "Run a private experiment within its approved budget, or check an eval before publishing numbers. Use for: plan an eval, preregister an eval. (gstack)"
+      "description": "Run a private experiment within its approved budget, or check an eval before publishing numbers. Use for: plan an eval, preregister an eval. (gstack)",
+      "zh": "在批准预算内运行私有实验，或在公布数字前检查评测"
     },
     "freeze": {
       "name": "freeze",
@@ -219,7 +222,8 @@
     },
     "plan-design-review": {
       "name": "plan-design-review",
-      "description": "Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack)"
+      "description": "Designer's eye plan review (interactive). Use for: design plan review, review ux plan. (gstack)",
+      "zh": "以设计师视角交互式评审计划"
     },
     "plan-devex-review": {
       "name": "plan-devex-review",
@@ -253,7 +257,8 @@
     },
     "runaway-stopper": {
       "name": "runaway-stopper",
-      "description": "See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money, find runaway threads. (gstack)"
+      "description": "See where a Capy crew's money goes without landing work, in dollars, and fix the cause. Use for: are we burning money, find runaway threads. (gstack)",
+      "zh": "查看 Capy 团队未产出成果的花费并修复原因"
     },
     "scrape": {
       "name": "scrape",
@@ -277,19 +282,23 @@
     },
     "ship": {
       "name": "gstack-ship",
-      "description": "Ship it: merge the base, run tests, check the diff, bump VERSION and CHANGELOG, push and create a PR. Use for: ship it, create a pr, push to main. (gstack)"
+      "description": "Ship it: merge the base, run the tests, write the VERSION and CHANGELOG entry if the project keeps them, push and create or update the PR. (gstack)",
+      "zh": "合并基线、跑测试、写 CHANGELOG、推送并创建或更新 PR"
     },
     "skillify": {
       "name": "skillify",
-      "description": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)"
+      "description": "Codify the most recent successful /scrape flow into a permanent browser-skill on disk. Use for: skillify, codify this scrape, save this scrape. (gstack)",
+      "zh": "把最近成功的 /scrape 流程固化为浏览器 skill"
     },
     "spec": {
       "name": "spec",
-      "description": "Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)"
+      "description": "Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)",
+      "zh": "分五个阶段把模糊意图变成精确可执行的规格"
     },
     "sync-gbrain": {
       "name": "sync-gbrain",
-      "description": "Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)"
+      "description": "Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
+      "zh": "让 gbrain 与仓库同步，并刷新 CLAUDE.md 和 AGENTS.md"
     }
   }
 }

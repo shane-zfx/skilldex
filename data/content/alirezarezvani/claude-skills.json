@@ -2,19 +2,23 @@
   "skills": {
     "engineering/boost-asio-pro": {
       "name": "boost-asio-pro",
-      "description": "Use for any C++ networking code with Boost.Asio or standalone Asio (TCP/UDP, SSL, timers, strands, io_context, co_spawn, awaitable, completion handlers), before writing or reviewing it. Applies lifetime, strand and cancellation rules that avoid the classic async bugs."
+      "description": "Use for any C++ networking code with Boost.Asio or standalone Asio (TCP/UDP, SSL, timers, strands, io_context, co_spawn, awaitable, completion handlers), before writing or reviewing it. Applies lifetime, strand and cancellation rules that avoid the classic async bugs.",
+      "zh": "编写或审查 Boost.Asio 及独立 Asio 的 C++ 网络代码"
     },
     "engineering/figure-view": {
       "name": "figure-view",
-      "description": "Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver figures as file:// links with browser zoom controls instead of inline previews that…"
+      "description": "Use when an agent produces or hands over a diagram, chart, screenshot or other image file: render HTML, SVG, PNG, JPG, GIF or WebP figures to a PNG the agent can look at before claiming the figure is right, deliver figures as file:// links with browser zoom controls instead of inline previews that…",
+      "zh": "把 HTML、SVG、PNG 等图表渲染成 PNG 供 agent 查看核对"
     },
     "engineering/hivemind": {
       "name": "hivemind",
-      "description": "Use when delegating grunt work to free opencode workers instead of spending Claude tokens: one worker or a scout, coder and tester swarm in worktrees. Triggers on 'spawn a worker', 'swarm', 'delegate to opencode' or /oc."
+      "description": "Use when delegating grunt work to free opencode workers instead of spending Claude tokens: one worker or a scout, coder and tester swarm in worktrees. Triggers on 'spawn a worker', 'swarm', 'delegate to opencode' or /oc.",
+      "zh": "把杂活委派给免费的 opencode worker 或 worker 集群"
     },
     "engineering/minimalist": {
       "name": "minimalist",
-      "description": "Write the least code: no over-engineering, fewer dependencies. Use whenever the user wants it simpler; applies a ladder first: YAGNI, reuse, stdlib, native platform, existing deps."
+      "description": "Write the least code: no over-engineering, fewer dependencies. Use whenever the user wants it simpler; applies a ladder first: YAGNI, reuse, stdlib, native platform, existing deps.",
+      "zh": "写最少的代码：不过度设计、少用依赖"
     },
     "engineering/readme-polish": {
       "name": "readme-polish",
@@ -22,11 +26,13 @@
     },
     "engineering/strict-api": {
       "name": "strict-api",
-      "description": "Use when the user says 'no hallucinations', 'verify APIs' or 'don't invent functions', or code depends on a library version you have not checked. Requires proof that every method, import and variable exists in the installed version before using it."
+      "description": "Use when the user says 'no hallucinations', 'verify APIs' or 'don't invent functions', or code depends on a library version you have not checked. Requires proof that every method, import and variable exists in the installed version before using it.",
+      "zh": "要求证明每个方法、导入和变量真实存在，避免编造 API"
     },
     "loop-library": {
       "name": "loop-library",
-      "description": "Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit triggers, actions, verification, stopping conditions, guardrails, and handoffs. Use when a user asks to analyze a codebase for potential loops, mine coding-thread history for work done more than once,…"
+      "description": "Discover, find, compare, audit, repair, adapt, and design repeatable AI-agent loops with explicit triggers, actions, verification, stopping conditions, guardrails, and handoffs. Use when a user asks to analyze a codebase for potential loops, mine coding-thread history for work done more than once,…",
+      "zh": "发现、比较、审计、修复和设计可重复的 AI agent 循环"
     },
     "productivity/monetize": {
       "name": "monetize",
@@ -34,11 +40,13 @@
     },
     "productivity/swedish-mentor": {
       "name": "swedish-mentor",
-      "description": "Use when someone learning Swedish wants a learning path or YouTube clips and podcasts matched to their CEFR level and skill (SFI, Lätt Svenska, Radio Sweden på lätt svenska)."
+      "description": "Use when someone learning Swedish wants a learning path or YouTube clips and podcasts matched to their CEFR level and skill (SFI, Lätt Svenska, Radio Sweden på lätt svenska).",
+      "zh": "按 CEFR 等级为瑞典语学习者匹配学习路径和音视频素材"
     },
     "research/deepread": {
       "name": "deepread",
-      "description": "Use when the user asks to deeply read a book, article, PDF, or document set; extract claims and evidence; build a knowledge map; or learn through Feynman explanation and recall. Covers quick, deep, map, Feynman, and whole-book reading modes."
+      "description": "Use when the user asks to deeply read a book, article, PDF, or document set; extract claims and evidence; build a knowledge map; or learn through Feynman explanation and recall. Covers quick, deep, map, Feynman, and whole-book reading modes.",
+      "zh": "深度阅读书籍、文章或 PDF，提取论点证据并构建知识图谱"
     }
   }
 }

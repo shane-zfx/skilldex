@@ -6,7 +6,8 @@
     },
     ".agents/skills/github-sync-pr-flow": {
       "name": "github-sync-pr-flow",
-      "description": "Preserve local work, sync an iPolloWork personal branch with remote main, validate and commit scoped changes, and push or open and merge a PR when requested. Apply to repository development and Git submission or synchronization tasks."
+      "description": "Preserve local work, sync an iPolloWork personal branch with remote main, validate and commit scoped changes, and push or open and merge a PR when requested. Apply to repository development and Git submission or synchronization tasks.",
+      "zh": "同步 iPolloWork 个人分支与 main，提交推送并按需开合 PR"
     },
     ".agents/skills/ipollowork-plugin-development": {
       "name": "ipollowork-plugin-development",
@@ -14,23 +15,28 @@
     },
     ".codex/skills/ipollowork-maintainable-code": {
       "name": "ipollowork-maintainable-code",
-      "description": "iPolloWork coding skill for feature development, fixes, refactors, tests, data changes, and packaging. Use for every product code change to reuse existing owners and preserve compatibility with DSH upgrades and in-app updates for existing users."
+      "description": "iPolloWork coding skill for feature development, fixes, refactors, tests, data changes, and packaging. Use for every product code change to reuse existing owners and preserve compatibility with DSH upgrades and in-app updates for existing users.",
+      "zh": "iPolloWork 功能开发、修复、重构与测试的编码规范"
     },
     "plugins/context7/business/skills/context7-docs-research": {
       "name": "context7-docs-research",
-      "description": "Resolve the correct library and retrieve a small, relevant set of version-aware official documentation before answering a technical question."
+      "description": "Resolve the correct library and retrieve a small, relevant set of version-aware official documentation before answering a technical question.",
+      "zh": "定位正确的库并检索版本相关的官方文档来回答技术问题"
     },
     "plugins/context7/business/skills/context7-version-aware-implementation": {
       "name": "context7-version-aware-implementation",
-      "description": "Use the current project dependency versions and Context7 documentation to implement or upgrade code without importing APIs from a different release line."
+      "description": "Use the current project dependency versions and Context7 documentation to implement or upgrade code without importing APIs from a different release line.",
+      "zh": "按项目依赖版本和 Context7 文档实现或升级代码"
     },
     "plugins/data-annotation/skills/labelu-data-annotation": {
       "name": "labelu-data-annotation",
-      "description": "Read saved annotations and help users work in the data annotation training workbench."
+      "description": "Read saved annotations and help users work in the data annotation training workbench.",
+      "zh": "读取已保存的标注，协助使用数据标注训练工作台"
     },
     "plugins/deepseek-harness/business/skills/deepseek-harness": {
       "name": "deepseek-harness",
-      "description": "Use the current native DSH Agent and its available subagent tools for development, review and research."
+      "description": "Use the current native DSH Agent and its available subagent tools for development, review and research.",
+      "zh": "使用原生 DSH Agent 及其子 agent 工具开发、审查和研究"
     },
     "plugins/doctor-workbench/skills/medical-case-teaching": {
       "name": "medical-case-teaching",
@@ -78,163 +84,203 @@
     },
     "plugins/figma/business/skills/figma-code-connect": {
       "name": "figma-code-connect",
-      "description": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code translation, or asks to create/update .figma.ts or .figma.js files."
+      "description": "Creates and maintains Figma Code Connect template files that map Figma components to code snippets. Use when the user mentions Code Connect, Figma component mapping, design-to-code translation, or asks to create/update .figma.ts or .figma.js files.",
+      "zh": "创建并维护把 Figma 组件映射到代码片段的 Code Connect 文件"
     },
     "plugins/figma/business/skills/figma-create-new-file": {
       "name": "figma-create-new-file",
-      "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `create_new_file` tool call. NEVER call `create_new_file` directly without loading this skill first. Trigger whenever the user wants a new blank Figma file — a new design, FigJam, or Slides file — or when you need a fresh file…"
+      "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `create_new_file` tool call. NEVER call `create_new_file` directly without loading this skill first. Trigger whenever the user wants a new blank Figma file — a new design, FigJam, or Slides file — or when you need a fresh file…",
+      "zh": "调用 create_new_file 工具前必须加载的 Figma 新建文件指南"
     },
     "plugins/figma/business/skills/figma-design-to-code": {
       "name": "figma-design-to-code",
-      "description": "Use this skill when implementing a Figma design as code (design → code) — the read-FROM-Figma direction. Triggers: 'implement this Figma design', 'build this screen from Figma', 'turn this Figma into code', 'code this up from Figma', 'design to code', or a figma.com design URL provided alongside a…"
+      "description": "Use this skill when implementing a Figma design as code (design → code) — the read-FROM-Figma direction. Triggers: 'implement this Figma design', 'build this screen from Figma', 'turn this Figma into code', 'code this up from Figma', 'design to code', or a figma.com design URL provided alongside a…",
+      "zh": "把 Figma 设计实现为代码"
     },
     "plugins/figma/business/skills/figma-generate-design": {
       "name": "figma-generate-design",
-      "description": "Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma from code', 'push page to Figma', 'take this app/page and build it in Figma', 'create a screen', 'build a landing page in…"
+      "description": "Use this skill alongside figma-use when the task involves translating an application page, view, or multi-section layout into Figma. Triggers: 'write to Figma', 'create in Figma from code', 'push page to Figma', 'take this app/page and build it in Figma', 'create a screen', 'build a landing page in…",
+      "zh": "把应用页面或多区块布局转换写入 Figma"
     },
     "plugins/figma/business/skills/figma-generate-diagram": {
       "name": "figma-generate-diagram",
-      "description": "MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` directly without loading this skill first. Trigger whenever the user asks to create, generate, draw, render, sketch, or build a diagram — flowchart, architecture diagram, sequence…"
+      "description": "MANDATORY prerequisite — load this skill BEFORE every `generate_diagram` tool call. NEVER call `generate_diagram` directly without loading this skill first. Trigger whenever the user asks to create, generate, draw, render, sketch, or build a diagram — flowchart, architecture diagram, sequence…",
+      "zh": "调用 generate_diagram 工具前必须加载的 Figma 图表指南"
     },
     "plugins/figma/business/skills/figma-generate-library": {
       "name": "figma-generate-library",
-      "description": "Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, create individual components with proper variant sets and variable bindings, set up theming (light/dark modes), document foundations, or…"
+      "description": "Build or update a professional-grade design system in Figma from a codebase. Use when the user wants to create variables/tokens, build component libraries, create individual components with proper variant sets and variable bindings, set up theming (light/dark modes), document foundations, or…",
+      "zh": "从代码库在 Figma 中构建或更新设计系统与组件库"
     },
     "plugins/figma/business/skills/figma-implement-motion": {
       "name": "figma-implement-motion",
-      "description": "Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions \"implement this motion\", \"add animation from Figma\", \"animate this component\", provides a Figma URL whose node is animated, or when…"
+      "description": "Translates Figma motion and animations into production-ready application code. Use when implementing animation/motion from a Figma design — user mentions \"implement this motion\", \"add animation from Figma\", \"animate this component\", provides a Figma URL whose node is animated, or when…",
+      "zh": "把 Figma 中的动效和动画转换为生产代码"
     },
     "plugins/figma/business/skills/figma-swiftui": {
       "name": "figma-swiftui",
-      "description": "SwiftUI ↔ Figma translation. Use whenever the user mentions Swift, SwiftUI, iOS, iPhone, or iPad — in EITHER direction — translating a Figma design into SwiftUI (design → code), or pushing SwiftUI views / screens / tokens back into a Figma file (code → design). Triggers on phrases like 'implement…"
+      "description": "SwiftUI ↔ Figma translation. Use whenever the user mentions Swift, SwiftUI, iOS, iPhone, or iPad — in EITHER direction — translating a Figma design into SwiftUI (design → code), or pushing SwiftUI views / screens / tokens back into a Figma file (code → design). Triggers on phrases like 'implement…",
+      "zh": "Figma 与 SwiftUI 之间的双向转换"
     },
     "plugins/figma/business/skills/figma-use": {
       "name": "figma-use",
-      "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that…"
+      "description": "**MANDATORY prerequisite** — you MUST invoke this skill BEFORE every `use_figma` tool call. NEVER call `use_figma` directly without loading this skill first. Skipping it causes common, hard-to-debug failures. Trigger whenever the user wants to perform a write action or a unique read action that…",
+      "zh": "调用 use_figma 工具前必须加载的基础指南"
     },
     "plugins/figma/business/skills/figma-use-figjam": {
       "name": "figma-use-figjam",
-      "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has foundational context for using the use_figma tool."
+      "description": "This skill helps agents use Figma's use_figma MCP tool in the FigJam context. Can be used alongside figma-use which has foundational context for using the use_figma tool.",
+      "zh": "在 FigJam 中使用 Figma 的 use_figma MCP 工具"
     },
     "plugins/figma/business/skills/figma-use-motion": {
       "name": "figma-use-motion",
-      "description": "Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles, easing, and timeline duration. Load alongside figma-use whenever a task involves adding, editing, or inspecting animation on a node."
+      "description": "Motion / animation context for the `use_figma` MCP tool — animating Figma nodes via manual keyframes, animation styles, easing, and timeline duration. Load alongside figma-use whenever a task involves adding, editing, or inspecting animation on a node.",
+      "zh": "为 use_figma 提供 Figma 节点动画的关键帧与缓动等上下文"
     },
     "plugins/figma/business/skills/figma-use-slides": {
       "name": "figma-use-slides",
-      "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has foundational context for using the use_figma tool."
+      "description": "This skill helps agents use Figma's use_figma MCP tool in the Slides context. Can be used alongside figma-use which has foundational context for using the use_figma tool.",
+      "zh": "在 Slides 中使用 Figma 的 use_figma MCP 工具"
     },
     "plugins/github/business/skills/github": {
       "name": "github",
-      "description": "Use the connected iPolloWork GitHub service to inspect repositories, pull requests, issues, reviews, and Actions, then route focused work to the review, CI, or publish skill."
+      "description": "Use the connected iPolloWork GitHub service to inspect repositories, pull requests, issues, reviews, and Actions, then route focused work to the review, CI, or publish skill.",
+      "zh": "查看 GitHub 仓库、PR、issue 和 Actions 并分派任务"
     },
     "plugins/github/business/skills/github-ci-debug": {
       "name": "github-ci-debug",
-      "description": "Diagnose failing GitHub Actions runs from bounded run, job, and step evidence, propose a focused fix, and modify the local checkout only when the requested task includes implementation."
+      "description": "Diagnose failing GitHub Actions runs from bounded run, job, and step evidence, propose a focused fix, and modify the local checkout only when the requested task includes implementation.",
+      "zh": "根据运行日志诊断失败的 GitHub Actions 并提出修复"
     },
     "plugins/github/business/skills/github-publish-changes": {
       "name": "github-publish-changes",
-      "description": "Publish intentional local changes by confirming scope, creating a branch when needed, staging selected files, committing, pushing, and creating a Draft Pull Request through the connected GitHub service."
+      "description": "Publish intentional local changes by confirming scope, creating a branch when needed, staging selected files, committing, pushing, and creating a Draft Pull Request through the connected GitHub service.",
+      "zh": "确认范围后提交推送本地改动并创建 Draft PR"
     },
     "plugins/github/business/skills/github-review-follow-up": {
       "name": "github-review-follow-up",
-      "description": "Inspect unresolved GitHub pull request review threads, group actionable feedback, implement selected fixes locally, and only reply or resolve threads after explicit user intent."
+      "description": "Inspect unresolved GitHub pull request review threads, group actionable feedback, implement selected fixes locally, and only reply or resolve threads after explicit user intent.",
+      "zh": "处理 GitHub PR 中未解决的评审意见并在本地修复"
     },
     "plugins/ipollo-onto/business/skills/ipollo-onto": {
       "name": "ipollo-onto",
-      "description": "Use when the user explicitly chooses iPollo Onto or starts an Onto workbench task. Build and maintain business systems directly in its connected tables, relationships and documents, saving useful results progressively. A generic CRM, search or writing request alone does not activate this workflow."
+      "description": "Use when the user explicitly chooses iPollo Onto or starts an Onto workbench task. Build and maintain business systems directly in its connected tables, relationships and documents, saving useful results progressively. A generic CRM, search or writing request alone does not activate this workflow.",
+      "zh": "在 iPollo Onto 工作台中用表格、关系和文档构建业务系统"
     },
     "plugins/jev-decision-model/business/skills/jev-decision": {
       "name": "jev-decision",
-      "description": "Use Jev to select among available tools, skills or agents, or evaluate outputs against explicit rubrics. Use when the user requests Jev or a bounded decision would help; not for open-ended writing or research."
+      "description": "Use Jev to select among available tools, skills or agents, or evaluate outputs against explicit rubrics. Use when the user requests Jev or a bounded decision would help; not for open-ended writing or research.",
+      "zh": "用 Jev 在工具、skill 或 agent 间选择或按评分标准评估输出"
     },
     "plugins/linear/business/skills/linear-issue-delivery": {
       "name": "linear-issue-delivery",
-      "description": "Keep a Linear issue aligned with implementation evidence, acceptance criteria, code review, and deployment state while avoiding premature completion claims."
+      "description": "Keep a Linear issue aligned with implementation evidence, acceptance criteria, code review, and deployment state while avoiding premature completion claims.",
+      "zh": "让 Linear issue 与实现证据、验收标准和部署状态保持一致"
     },
     "plugins/linear/business/skills/linear-project-updates": {
       "name": "linear-project-updates",
-      "description": "Produce concise Linear project updates from current milestones, completed and blocked issues, delivery risks, and next actions."
+      "description": "Produce concise Linear project updates from current milestones, completed and blocked issues, delivery risks, and next actions.",
+      "zh": "根据里程碑、issue 和风险生成简洁的 Linear 项目更新"
     },
     "plugins/linear/business/skills/linear-sprint-planning": {
       "name": "linear-sprint-planning",
-      "description": "Build a realistic Linear cycle plan from current priorities, dependencies, estimates, carryover, and team capacity without silently rescheduling work."
+      "description": "Build a realistic Linear cycle plan from current priorities, dependencies, estimates, carryover, and team capacity without silently rescheduling work.",
+      "zh": "根据优先级、依赖和团队容量制定 Linear 迭代计划"
     },
     "plugins/linear/business/skills/linear-triage": {
       "name": "linear-triage",
-      "description": "Triage Linear issues using bounded searches, duplicate checks, explicit team and project scope, and evidence-backed priority recommendations."
+      "description": "Triage Linear issues using bounded searches, duplicate checks, explicit team and project scope, and evidence-backed priority recommendations.",
+      "zh": "在 Linear 中查重并依据证据给出优先级建议来分诊 issue"
     },
     "plugins/media-studio/business/skills/image-editing": {
       "name": "image-editing",
-      "description": "Edit an image from the active iPolloWork Image Studio selection or mask without overwriting the source image."
+      "description": "Edit an image from the active iPolloWork Image Studio selection or mask without overwriting the source image.",
+      "zh": "按 Image Studio 选区或蒙版编辑图片，不覆盖原图"
     },
     "plugins/media-studio/business/skills/image-generation": {
       "name": "image-generation",
-      "description": "Generate image assets through iPolloWork's image service, whether Image Studio is open or closed."
+      "description": "Generate image assets through iPolloWork's image service, whether Image Studio is open or closed.",
+      "zh": "通过 iPolloWork 图像服务生成图片素材"
     },
     "plugins/notion/business/skills/notion-databases": {
       "name": "notion-databases",
-      "description": "Query and update Notion databases with explicit database identity, property-aware inputs, bounded reads, and confirmation before material writes."
+      "description": "Query and update Notion databases with explicit database identity, property-aware inputs, bounded reads, and confirmation before material writes.",
+      "zh": "查询和更新 Notion 数据库，重要写入前先确认"
     },
     "plugins/notion/business/skills/notion-knowledge": {
       "name": "notion-knowledge",
-      "description": "Search connected Notion pages and databases, verify the relevant sources, and produce concise answers that preserve links and uncertainty."
+      "description": "Search connected Notion pages and databases, verify the relevant sources, and produce concise answers that preserve links and uncertainty.",
+      "zh": "搜索 Notion 页面和数据库，核实来源后给出简洁回答"
     },
     "plugins/notion/business/skills/notion-meeting-notes": {
       "name": "notion-meeting-notes",
-      "description": "Convert meeting material into decisions, action items, owners, dates, and open questions, then save it to an explicitly selected Notion destination."
+      "description": "Convert meeting material into decisions, action items, owners, dates, and open questions, then save it to an explicitly selected Notion destination.",
+      "zh": "把会议材料整理成决策、待办和负责人并存入 Notion"
     },
     "plugins/notion/business/skills/notion-project-docs": {
       "name": "notion-project-docs",
-      "description": "Turn project evidence into maintainable Notion briefs, decision records, runbooks, and status documents without overwriting unrelated content."
+      "description": "Turn project evidence into maintainable Notion briefs, decision records, runbooks, and status documents without overwriting unrelated content.",
+      "zh": "把项目资料整理成 Notion 简报、决策记录和运行手册"
     },
     "plugins/operation-recorder/skills/record-operations": {
       "name": "record-operations",
-      "description": "Inspect operation recordings and compile reusable DSH Skill bundles."
+      "description": "Inspect operation recordings and compile reusable DSH Skill bundles.",
+      "zh": "检查操作录制并编译成可复用的 DSH Skill 包"
     },
     "plugins/plugin-workshop/business/skills/plugin-workshop": {
       "name": "plugin-workshop",
-      "description": "Build, preview and package installable native DSH plugins for iPolloWork."
+      "description": "Build, preview and package installable native DSH plugins for iPolloWork.",
+      "zh": "构建、预览并打包 iPolloWork 的原生 DSH 插件"
     },
     "plugins/reference-context/business/skills/ipollowork-reference-analyzer": {
       "name": "ipollowork-reference-analyzer",
-      "description": "Use with any iPolloWork template generating video, slides, websites or other designs from iPolloWork reference documents and a creative-context.json attachment. Read unified content, design evidence and asset paths; apply the edited brief and verify actual asset reuse. Does not parse documents with…"
+      "description": "Use with any iPolloWork template generating video, slides, websites or other designs from iPolloWork reference documents and a creative-context.json attachment. Read unified content, design evidence and asset paths; apply the edited brief and verify actual asset reuse. Does not parse documents with…",
+      "zh": "读取参考文档和 creative-context.json 供模板生成设计"
     },
     "plugins/sentry/business/skills/sentry-fix-verification": {
       "name": "sentry-fix-verification",
-      "description": "Verify a production fix by linking the changed code and release to Sentry issue state and post-release event trends without resolving issues prematurely."
+      "description": "Verify a production fix by linking the changed code and release to Sentry issue state and post-release event trends without resolving issues prematurely.",
+      "zh": "关联代码改动与 Sentry 问题状态来验证线上修复"
     },
     "plugins/sentry/business/skills/sentry-issue-investigation": {
       "name": "sentry-issue-investigation",
-      "description": "Investigate a Sentry issue from bounded event, stack, tag, environment, release, and timeline evidence before proposing a code change."
+      "description": "Investigate a Sentry issue from bounded event, stack, tag, environment, release, and timeline evidence before proposing a code change.",
+      "zh": "依据事件、堆栈和发布信息调查 Sentry 问题"
     },
     "plugins/sentry/business/skills/sentry-regression-monitoring": {
       "name": "sentry-regression-monitoring",
-      "description": "Compare bounded Sentry windows and releases to identify new issues, regressions, frequency changes, and user-impact changes."
+      "description": "Compare bounded Sentry windows and releases to identify new issues, regressions, frequency changes, and user-impact changes.",
+      "zh": "比较 Sentry 时间窗口和版本，找出新问题与回归"
     },
     "plugins/sentry/business/skills/sentry-release-health": {
       "name": "sentry-release-health",
-      "description": "Assess release health from Sentry errors, regressions, affected users, crash evidence, and comparison with the previous stable release."
+      "description": "Assess release health from Sentry errors, regressions, affected users, crash evidence, and comparison with the previous stable release.",
+      "zh": "根据 Sentry 错误、回归和崩溃数据评估版本健康度"
     },
     "plugins/short-video-studio/business/skills/short-video-studio": {
       "name": "short-video-studio",
-      "description": "Plan and create short videos using the installed short-video-studio workspace app. Manage its creative canvas, scripts, storyboards, characters and local assets, generate images or video through connected Work channels, and hand off editable tracks to Work Video Studio."
+      "description": "Plan and create short videos using the installed short-video-studio workspace app. Manage its creative canvas, scripts, storyboards, characters and local assets, generate images or video through connected Work channels, and hand off editable tracks to Work Video Studio.",
+      "zh": "用 short-video-studio 策划和制作短视频"
     },
     "plugins/stripe/business/skills/stripe-billing-subscriptions": {
       "name": "stripe-billing-subscriptions",
-      "description": "Analyze Stripe customers, subscriptions, prices, invoices, payment status, and lifecycle transitions with explicit environment and object scope."
+      "description": "Analyze Stripe customers, subscriptions, prices, invoices, payment status, and lifecycle transitions with explicit environment and object scope.",
+      "zh": "分析 Stripe 客户、订阅、价格、发票和支付状态"
     },
     "plugins/stripe/business/skills/stripe-payment-investigation": {
       "name": "stripe-payment-investigation",
-      "description": "Investigate Stripe payment failures and unexpected outcomes from exact object IDs, lifecycle state, events, amounts, currency, refunds, and dispute evidence."
+      "description": "Investigate Stripe payment failures and unexpected outcomes from exact object IDs, lifecycle state, events, amounts, currency, refunds, and dispute evidence.",
+      "zh": "根据对象 ID、事件和金额调查 Stripe 支付失败"
     },
     "plugins/stripe/business/skills/stripe-reconciliation": {
       "name": "stripe-reconciliation",
-      "description": "Reconcile bounded Stripe payment and payout records with supplied business records while preserving object IDs, currency, time zone, and discrepancy evidence."
+      "description": "Reconcile bounded Stripe payment and payout records with supplied business records while preserving object IDs, currency, time zone, and discrepancy evidence.",
+      "zh": "将 Stripe 收付款记录与业务记录对账"
     },
     "plugins/stripe/business/skills/stripe-safe-operations": {
       "name": "stripe-safe-operations",
-      "description": "Review and execute explicitly requested Stripe writes with exact environment, object, amount, currency, customer, and irreversible-effect confirmation."
+      "description": "Review and execute explicitly requested Stripe writes with exact environment, object, amount, currency, customer, and irreversible-effect confirmation.",
+      "zh": "确认环境、金额等细节后执行 Stripe 写操作"
     },
     "plugins/wechat-channels-ops/business/skills/wechat-channels-ops-dispatcher": {
       "name": "wechat-channels-ops-dispatcher",

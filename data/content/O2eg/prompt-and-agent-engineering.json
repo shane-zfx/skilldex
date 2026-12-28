@@ -2,67 +2,83 @@
   "skills": {
     "skills/architecture-review": {
       "name": "architecture-review",
-      "description": "Review a change for duplicated behavior, conflicting sources of truth, broken module boundaries, compatibility risks or abstractions that add maintenance cost."
+      "description": "Review a change for duplicated behavior, conflicting sources of truth, broken module boundaries, compatibility risks or abstractions that add maintenance cost.",
+      "zh": "审查改动中的重复行为、模块边界和兼容性风险"
     },
     "skills/autonomous-task": {
       "name": "autonomous-task",
-      "description": "Plan, run or resume bounded unattended agent work such as an overnight audit, a coverage target or a batch of independent changes. Use when a person will be unavailable between steps."
+      "description": "Plan, run or resume bounded unattended agent work such as an overnight audit, a coverage target or a batch of independent changes. Use when a person will be unavailable between steps.",
+      "zh": "规划、运行或恢复有边界的无人值守 agent 任务"
     },
     "skills/engineering-mentor": {
       "name": "engineering-mentor",
-      "description": "Help an engineer understand unfamiliar or agent-written code, practice debugging, test their own design, or regain a working model of a rapidly changing system."
+      "description": "Help an engineer understand unfamiliar or agent-written code, practice debugging, test their own design, or regain a working model of a rapidly changing system.",
+      "zh": "帮工程师理解陌生代码、练习调试并检验设计"
     },
     "skills/engineering-workflow": {
       "name": "engineering-workflow",
-      "description": "Choose the next engineering step when work stalls or spans phases such as a handoff, an unattended run, slow CI, review or release verification."
+      "description": "Choose the next engineering step when work stalls or spans phases such as a handoff, an unattended run, slow CI, review or release verification.",
+      "zh": "在工作停滞或跨阶段时选择下一个工程步骤"
     },
     "skills/external-operation-safety": {
       "name": "external-operation-safety",
-      "description": "Check authority before changing an external system and reconcile an uncertain outcome after a timeout, lost response or interrupted session. Use before retrying a create, publish or migration operation."
+      "description": "Check authority before changing an external system and reconcile an uncertain outcome after a timeout, lost response or interrupted session. Use before retrying a create, publish or migration operation.",
+      "zh": "修改外部系统前确认权限，超时或中断后核对结果"
     },
     "skills/harness-evolution": {
       "name": "harness-evolution",
-      "description": "Consolidate repeated API, UI or worker checks into a project harness, or investigate slow local, CI and staging feedback without losing defect detection."
+      "description": "Consolidate repeated API, UI or worker checks into a project harness, or investigate slow local, CI and staging feedback without losing defect detection.",
+      "zh": "把重复的检查整合进项目测试框架，排查反馈缓慢"
     },
     "skills/incremental-development": {
       "name": "incremental-development",
-      "description": "Deliver independently verifiable increments, coordinate parallel changes before editing, hand off work or resume after context compaction or interruption."
+      "description": "Deliver independently verifiable increments, coordinate parallel changes before editing, hand off work or resume after context compaction or interruption.",
+      "zh": "交付可独立验证的增量，协调并行改动并交接或恢复工作"
     },
     "skills/project-knowledge": {
       "name": "project-knowledge",
-      "description": "Extract a reusable project convention, synchronize specifications and generated documentation, or verify that the published commands actually work."
+      "description": "Extract a reusable project convention, synchronize specifications and generated documentation, or verify that the published commands actually work.",
+      "zh": "提炼可复用的项目约定，同步规格与文档并验证命令"
     },
     "skills/project-onboarding": {
       "name": "project-onboarding",
-      "description": "Map an unfamiliar repository or subsystem before a change, identify project instructions and find a safe, repeatable way to verify one user-visible behavior."
+      "description": "Map an unfamiliar repository or subsystem before a change, identify project instructions and find a safe, repeatable way to verify one user-visible behavior.",
+      "zh": "改动前摸清陌生仓库，找到验证用户可见行为的方法"
     },
     "skills/release-verification": {
       "name": "release-verification",
-      "description": "Verify a release candidate across local checks, CI and staging, identify the build that handled a request, or assess a canary or rollback. Use for delivery evidence and release decisions."
+      "description": "Verify a release candidate across local checks, CI and staging, identify the build that handled a request, or assess a canary or rollback. Use for delivery evidence and release decisions.",
+      "zh": "跨本地、CI 和预发环境验证候选版本，评估灰度或回滚"
     },
     "skills/skill-update-safety": {
       "name": "skill-update-safety",
-      "description": "Review a third-party agent skill or MCP tool before installation, execution or upgrade. Check its origin, bundled code, dependencies and changes in access or behavior."
+      "description": "Review a third-party agent skill or MCP tool before installation, execution or upgrade. Check its origin, bundled code, dependencies and changes in access or behavior.",
+      "zh": "安装或升级前审查第三方 agent skill 或 MCP 工具"
     },
     "skills/stabilization-review": {
       "name": "stabilization-review",
-      "description": "Decide whether to continue feature work, pause or stop. Assess review capacity and choose review depth for large changes that mix handwritten and generated code."
+      "description": "Decide whether to continue feature work, pause or stop. Assess review capacity and choose review depth for large changes that mix handwritten and generated code.",
+      "zh": "判断是否继续开发、暂停或停止，并为混合生成代码的大改动选择审查深度"
     },
     "skills/task-design": {
       "name": "task-design",
-      "description": "Check a proposed feature, design or agent task before implementation when the goal, constraints, existing behavior or acceptance criteria are unclear."
+      "description": "Check a proposed feature, design or agent task before implementation when the goal, constraints, existing behavior or acceptance criteria are unclear.",
+      "zh": "在实现前检查目标、约束或验收标准不清的功能、设计或 agent 任务"
     },
     "skills/test-audit": {
       "name": "test-audit",
-      "description": "Audit a test suite for missed defects or rejection of valid implementations when coverage increases, assertions change or the same agent writes code and tests."
+      "description": "Audit a test suite for missed defects or rejection of valid implementations when coverage increases, assertions change or the same agent writes code and tests.",
+      "zh": "审计测试套件是否漏掉缺陷或误拒正确实现"
     },
     "skills/ui-consistency": {
       "name": "ui-consistency",
-      "description": "Create or review dialogs, forms and screens against established UI patterns. Use for interaction and visual regressions, UI kit migrations, screenshot changes or consistency audits."
+      "description": "Create or review dialogs, forms and screens against established UI patterns. Use for interaction and visual regressions, UI kit migrations, screenshot changes or consistency audits.",
+      "zh": "按既定 UI 模式创建或审查对话框、表单和页面"
     },
     "skills/workflow-evaluation": {
       "name": "workflow-evaluation",
-      "description": "Compare coding agents, clients, prompts, project rules or skills on matched engineering tasks. Use to assess a workflow change or verify that a team can switch tools and still complete its checks."
+      "description": "Compare coding agents, clients, prompts, project rules or skills on matched engineering tasks. Use to assess a workflow change or verify that a team can switch tools and still complete its checks.",
+      "zh": "在相同工程任务上比较编码 agent、提示词、项目规则或 skill"
     }
   }
 }

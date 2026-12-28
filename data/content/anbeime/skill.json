@@ -42,7 +42,8 @@
     },
     "skills/anatomy/anatomy": {
       "name": "anatomy",
-      "description": "Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title,…"
+      "description": "Build crafted, highly detailed, interactive isometric SVG figures that explain a technical idea as a real physical object (a test rig, a dial gauge, a cabinet of drawers, a plotter, a lock), with many small precise solid parts, four-tone shading, correct painter's order, a framed card with title,…",
+      "zh": "制作精细的交互式等距 SVG 图，用实物讲解技术概念"
     },
     "skills/ancient-rap-battle/ancient-rap-battle": {
       "name": "ancient-rap-battle",
@@ -70,7 +71,8 @@
     },
     "skills/archify": {
       "name": "archify",
-      "description": "Create polished, validated architecture, workflow, sequence, data-flow, and lifecycle/state diagrams as explorable standalone HTML with inline SVG, dark/light themes, optional trace motion, and PNG/JPEG/WebP/SVG/WebM export. Accept plain-language requirements or pasted Mermaid flowchart,…"
+      "description": "Create polished, validated architecture, workflow, sequence, data-flow, and lifecycle/state diagrams as explorable standalone HTML with inline SVG, dark/light themes, optional trace motion, and PNG/JPEG/WebP/SVG/WebM export. Accept plain-language requirements or pasted Mermaid flowchart,…",
+      "zh": "生成经过校验的架构、流程、时序等图，输出为独立 HTML"
     },
     "skills/article-illustrator/article-illustrator": {
       "name": "article-illustrator",
@@ -82,7 +84,8 @@
     },
     "skills/awesome-jev/awesome-jev": {
       "name": "awesome-jev",
-      "description": "Find and compare JEV-related GitHub projects for a user's task, language or agent workflow using the curated Awesome JEV catalogue and scenario references. Use for project discovery and implementation research, not for executing JEV API calls."
+      "description": "Find and compare JEV-related GitHub projects for a user's task, language or agent workflow using the curated Awesome JEV catalogue and scenario references. Use for project discovery and implementation research, not for executing JEV API calls.",
+      "zh": "借助 Awesome JEV 目录查找和比较 JEV 相关 GitHub 项目"
     },
     "skills/bedtime-story/bedtime-story": {
       "name": "bedtime-story",
@@ -94,23 +97,28 @@
     },
     "skills/cli-anything/cli-hub-meta-skill": {
       "name": "cli-hub-meta-skill",
-      "description": "Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more."
+      "description": "Discover agent-native CLIs for professional software. Access the live catalog to find tools for creative workflows, productivity, AI, and more.",
+      "zh": "发现面向 agent 的专业软件 CLI，访问在线目录"
     },
     "skills/cli-anything/codex-skill": {
       "name": "cli-anything",
-      "description": "Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodology to Codex without changing the generated Python harness format."
+      "description": "Use when the user wants Codex to build, refine, test, validate, or list CLI-Anything harnesses for GUI applications or source repositories. Adapts the full CLI-Anything methodology to Codex without changing the generated Python harness format.",
+      "zh": "让 Codex 构建、测试和验证 CLI-Anything 封装"
     },
     "skills/cli-anything/hermes-skill": {
       "name": "cli-anything-hermes",
-      "description": "Use when the user wants Hermes Agent to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to Hermes without changing the generated Python harness format."
+      "description": "Use when the user wants Hermes Agent to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to Hermes without changing the generated Python harness format.",
+      "zh": "让 Hermes Agent 构建和验证 CLI-Anything 封装"
     },
     "skills/cli-anything/macrocli": {
       "name": "cli-anything",
-      "description": "Use when the user wants OpenClaw to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to OpenClaw without changing the generated Python harness format."
+      "description": "Use when the user wants OpenClaw to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to OpenClaw without changing the generated Python harness format.",
+      "zh": "让 OpenClaw 构建和验证 CLI-Anything 封装"
     },
     "skills/cli-anything/reasonix-skill": {
       "name": "cli-anything",
-      "description": "Use when the user wants Reasonix to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to Reasonix without changing the generated Python harness format."
+      "description": "Use when the user wants Reasonix to build, refine, test, or validate a CLI-Anything harness for a GUI application or source repository. Adapts the CLI-Anything methodology to Reasonix without changing the generated Python harness format.",
+      "zh": "让 Reasonix 构建和验证 CLI-Anything 封装"
     },
     "skills/content-creation-publisher": {
       "name": "content-creation-publisher",
@@ -142,7 +150,8 @@
     },
     "skills/convert-documents-to-markdown/convert-documents-to-markdown": {
       "name": "convert-documents-to-markdown",
-      "description": "Convert Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF files to GitHub-Flavored Markdown. Use when a task needs the contents of an office document, spreadsheet, presentation, ebook, or PDF you cannot read directly."
+      "description": "Convert Word (.doc, .docx), PowerPoint (.ppt, .pptx), Excel (.xls, .xlsx), OpenDocument (.odt, .ods, .odp), RTF, EPUB, CSV, and PDF files to GitHub-Flavored Markdown. Use when a task needs the contents of an office document, spreadsheet, presentation, ebook, or PDF you cannot read directly.",
+      "zh": "把 Word、PPT、Excel、PDF 等转为 GitHub Markdown"
     },
     "skills/cy-carousel-skill/cy-carousel-skill": {
       "name": "cy-carousel",
@@ -162,19 +171,17 @@
     },
     "skills/distilly": {
       "name": "distilly",
-      "description": "Set up the owner profile so a personal agent knows who it works for (first-run setup, \\\"get to know me\\\"), or distill colleague, relationship, or celebrity source material into reusable Person Profiles for agents."
+      "description": "Set up the owner profile so a personal agent knows who it works for (first-run setup, \\\"get to know me\\\"), or distill colleague, relationship, or celebrity source material into reusable Person Profiles for agents.",
+      "zh": "建立主人档案，或把同事、名人等材料提炼成人物档案"
     },
     "skills/dream-video-prompt-generator/dream-video-prompt-generator": {
       "name": "dream-video-prompt-generator",
       "description": "电商运营与内容创作者在制作数字人带货短视频时，用本技能一键生成即梦视频中英文提示词。依托四大智能体协同与专属公式，确保人物与情绪高度一致，完美适配5s带货场景，高效产出高质量分镜脚本，让视频制作事半功倍！"
     },
-    "skills/ecommerce-copywriter/ecommerce-copywriter": {
-      "name": "ecommerce-copywriter",
-      "description": "电商运营与内容创作者在需要为多品类商品创作或优化营销图片文案时使用。自动提炼核心卖点，生成带emoji的吸睛标题与直击痛点的场景化正文，一键产出高转化率电商文案，省时省力大幅提升商品点击与购买转化！"
-    },
     "skills/email-concierge": {
       "name": "email-concierge",
-      "description": "Local AI email assistant that automates unread-mail processing, offline-safe classification and reply drafting, local draft editing/approval queues, calendar conflict checks, voice transcription, and confirmed SMTP sending when connectivity returns. Use when the user wants to manage email, check…"
+      "description": "Local AI email assistant that automates unread-mail processing, offline-safe classification and reply drafting, local draft editing/approval queues, calendar conflict checks, voice transcription, and confirmed SMTP sending when connectivity returns. Use when the user wants to manage email, check…",
+      "zh": "本地 AI 邮件助手：分类未读邮件、起草回复、检查日历冲突"
     },
     "skills/expert-prompt-migrator": {
       "name": "expert-prompt-migrator",
@@ -186,7 +193,8 @@
     },
     "skills/humanizer": {
       "name": "humanizer",
-      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler."
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
+      "zh": "改写有 AI 腔的文字，使其像作者本人写的且不改原意"
     },
     "skills/icon-generator": {
       "name": "icon-generator",
@@ -206,7 +214,13 @@
     },
     "skills/ledger-tasks-yylo": {
       "name": "ledger-tasks-yylo",
-      "description": "Drive multi-step coding-agent work through a git-native Kanban/task ledger. Use when an agent needs persistent task state across sessions, dependency-aware ordering, status transitions with receipts, or serialized multi-worktree delivery. For task/board operations, not memory or general notes."
+      "description": "Drive multi-step coding-agent work through a git-native Kanban/task ledger. Use when an agent needs persistent task state across sessions, dependency-aware ordering, status transitions with receipts, or serialized multi-worktree delivery. For task/board operations, not memory or general notes.",
+      "zh": "用 git 原生的看板任务账本驱动多步骤编码 agent 工作"
+    },
+    "skills/linkedin-skills": {
+      "name": "linkedin-marketing",
+      "description": "Plan, draft, audit, and publish LinkedIn posts and comments. Use when the user wants to write a viral LinkedIn post, draft a comment or reply on any LinkedIn post URL, audit a draft against 2026 algorithm heuristics, remove AI tells, extract hook formulas from viral posts, or plan a week of…",
+      "zh": "规划、起草、审查和发布 LinkedIn 帖子与评论"
     },
     "skills/moltbook": {
       "name": "moltbook",
@@ -222,7 +236,8 @@
     },
     "skills/ontoly-software-graph": {
       "name": "ontoly-software-graph",
-      "description": "Use Ontoly's deterministic Software Graph and MCP capabilities for architecture review, request tracing, dependency analysis, configuration lookup, and impact analysis before falling back to source-file search."
+      "description": "Use Ontoly's deterministic Software Graph and MCP capabilities for architecture review, request tracing, dependency analysis, configuration lookup, and impact analysis before falling back to source-file search.",
+      "zh": "用 Ontoly 软件图谱和 MCP 做架构审查、依赖和影响分析"
     },
     "skills/qiaomu-x-article-publisher": {
       "name": "x-article-publisher",

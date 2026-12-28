@@ -6,7 +6,8 @@
     },
     "nanomuse/skills/builtin/compare-options": {
       "name": "compare-options",
-      "description": "Compare two to five options (products, plans, places, tools, offers) on the criteria that matter to the user, in a table the user can re-weight, with a recommendation. Use when the user asks which to pick, for a comparison, or \"X vs Y\"."
+      "description": "Compare two to five options (products, plans, places, tools, offers) on the criteria that matter to the user, in a table the user can re-weight, with a recommendation. Use when the user asks which to pick, for a comparison, or \"X vs Y\".",
+      "zh": "按关键标准用可调权重的表格比较 2 到 5 个选项并给出推荐"
     },
     "nanomuse/skills/builtin/feishu": {
       "name": "feishu",
@@ -14,7 +15,8 @@
     },
     "nanomuse/skills/builtin/inbox-triage": {
       "name": "inbox-triage",
-      "description": "Go through recent mail and sort it into needs-a-reply, waiting-on-others, to-do and can-ignore, with draft replies ready for review. Use when the user asks to triage, sort, catch up on or clear their inbox; never to send anything on its own."
+      "description": "Go through recent mail and sort it into needs-a-reply, waiting-on-others, to-do and can-ignore, with draft replies ready for review. Use when the user asks to triage, sort, catch up on or clear their inbox; never to send anything on its own.",
+      "zh": "把近期邮件分为待回复、等待他人、待办和可忽略并起草回复"
     },
     "nanomuse/skills/builtin/kuaidi100": {
       "name": "kuaidi100",
@@ -22,7 +24,8 @@
     },
     "nanomuse/skills/builtin/meeting-prep": {
       "name": "meeting-prep",
-      "description": "Prepare for a meeting (who is in it, what was last said with them, what the user owes them and wants from them) as a one-page brief. Use when the user asks to prepare for or get ready for a meeting, a call or a visit; a trigger can run it before every meeting with a client."
+      "description": "Prepare for a meeting (who is in it, what was last said with them, what the user owes them and wants from them) as a one-page brief. Use when the user asks to prepare for or get ready for a meeting, a call or a visit; a trigger can run it before every meeting with a client.",
+      "zh": "为会议准备一页简报：参会人、上次沟通、双方诉求"
     },
     "nanomuse/skills/builtin/phone-messages": {
       "name": "phone-messages",
@@ -30,7 +33,8 @@
     },
     "nanomuse/skills/builtin/skill-creator": {
       "name": "skill-creator",
-      "description": "Use when creating or updating a reusable skill with task-specific instructions, supporting files and checks."
+      "description": "Use when creating or updating a reusable skill with task-specific instructions, supporting files and checks.",
+      "zh": "创建或更新带说明、辅助文件和检查的可复用 skill"
     },
     "nanomuse/skills/builtin/tencent-meeting": {
       "name": "tencent-meeting",
@@ -42,11 +46,13 @@
     },
     "nanomuse/skills/builtin/trip-plan": {
       "name": "trip-plan",
-      "description": "Plan a trip end to end (itinerary by day, a packing list to tick off, a budget, and the calendar checked for conflicts) as pages in the workspace. Use when the user is going somewhere for more than a day and wants a plan, an itinerary or a packing list."
+      "description": "Plan a trip end to end (itinerary by day, a packing list to tick off, a budget, and the calendar checked for conflicts) as pages in the workspace. Use when the user is going somewhere for more than a day and wants a plan, an itinerary or a packing list.",
+      "zh": "端到端规划旅行：每日行程、行李清单、预算和日历冲突检查"
     },
     "nanomuse/skills/builtin/weekly-review": {
       "name": "weekly-review",
-      "description": "Look back at the past week and set up the next one: calendar, mail, goals and files in one page, with a short plan. Use when the user asks for a weekly review, a week in review, \"how did my week go\" or to plan next week."
+      "description": "Look back at the past week and set up the next one: calendar, mail, goals and files in one page, with a short plan. Use when the user asks for a weekly review, a week in review, \"how did my week go\" or to plan next week.",
+      "zh": "回顾上周并规划下周：日历、邮件、目标和文件汇于一页"
     }
   }
 }

@@ -158,7 +158,7 @@
     },
     "skills/wiki-research-loop": {
       "name": "wiki-research-loop",
-      "description": "Auto-grow a pro-workflow wiki by running a budget-capped BFS research loop over pluggable source fetchers (web, arXiv, GitHub). Each iteration pops a seed from the queue, fetches sources, drafts a wiki page, dedupes claims against existing pages, enqueues follow-up seeds. Halts on budget cap, depth…"
+      "description": "Auto-grow a pro-workflow wiki by running a page-capped BFS research loop over pluggable source fetchers (web, arXiv, GitHub). Each iteration pops a seed from the queue, fetches search snippets, arXiv abstracts and GitHub repository descriptions, drafts a wiki page from them, scores its novelty…"
     },
     "skills/wiki-viewer": {
       "name": "wiki-viewer",

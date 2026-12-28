@@ -2,47 +2,58 @@
   "skills": {
     "skills/li-audit": {
       "name": "li-audit",
-      "description": "Post-mortem on what the user has already published - which posts actually worked, why, and what to stop doing. Use when the user pastes their LinkedIn analytics or past posts and asks \"what's working\", \"why did this flop\", \"read my analytics\", \"audit my content\", or wants to know what to double…"
+      "description": "Post-mortem on what the user has already published - which posts actually worked, why, and what to stop doing. Use when the user pastes their LinkedIn analytics or past posts and asks \"what's working\", \"why did this flop\", \"read my analytics\", \"audit my content\", or wants to know what to double…",
+      "zh": "复盘已发布的 LinkedIn 帖子：哪些有效、为什么、该停做什么"
     },
     "skills/li-carousel": {
       "name": "li-carousel",
-      "description": "Build a LinkedIn document post (carousel) - slide-by-slide copy, the cover that earns the swipe, and the PDF to upload. Use when the user says \"carousel\", \"document post\", \"slides for LinkedIn\", \"turn this into a carousel\", or has a list-shaped idea that would die as a text post."
+      "description": "Build a LinkedIn document post (carousel) - slide-by-slide copy, the cover that earns the swipe, and the PDF to upload. Use when the user says \"carousel\", \"document post\", \"slides for LinkedIn\", \"turn this into a carousel\", or has a list-shaped idea that would die as a text post.",
+      "zh": "制作 LinkedIn 轮播文档帖：逐页文案、封面和 PDF"
     },
     "skills/li-comment": {
       "name": "li-comment",
-      "description": "Write comments on other people's LinkedIn posts that read as a person with an opinion, not a bot. Use when the user pastes a post and wants a comment, says \"comment on this\", \"engage with this\", \"what do I say here\", or wants a batch of comments for their engagement round."
+      "description": "Write comments on other people's LinkedIn posts that read as a person with an opinion, not a bot. Use when the user pastes a post and wants a comment, says \"comment on this\", \"engage with this\", \"what do I say here\", or wants a batch of comments for their engagement round.",
+      "zh": "为他人的 LinkedIn 帖子写有观点、不像机器人的评论"
     },
     "skills/li-dm": {
       "name": "li-dm",
-      "description": "Write connection notes and DM follow-ups that get replies - the 200-character invite, the first message, and the two follow-ups. Use when the user says \"write a connection request\", \"DM this person\", \"outreach message\", \"how do I follow up\", or is reaching out to someone specific on LinkedIn."
+      "description": "Write connection notes and DM follow-ups that get replies - the 200-character invite, the first message, and the two follow-ups. Use when the user says \"write a connection request\", \"DM this person\", \"outreach message\", \"how do I follow up\", or is reaching out to someone specific on LinkedIn.",
+      "zh": "写 LinkedIn 好友邀请附言和私信跟进"
     },
     "skills/li-human": {
       "name": "li-human",
-      "description": "Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out. Use whenever text needs to sound human, when the user says humanize, \"does this sound like AI\", \"remove the em dashes\",…"
+      "description": "Strip the machine fingerprint out of any draft - em dashes, AI slop words, invisible watermark characters - and score it against a five-check detection panel before it goes out. Use whenever text needs to sound human, when the user says humanize, \"does this sound like AI\", \"remove the em dashes\",…",
+      "zh": "去除草稿中的 AI 痕迹并按五项检测打分"
     },
     "skills/li-inbox": {
       "name": "li-inbox",
-      "description": "Triage the LinkedIn inbox - sort connection requests and DMs into leads, recruiters, peers and spam, and draft the replies worth sending. Use when the user says \"my inbox is a mess\", \"triage my DMs\", \"should I reply to this\", pastes a batch of LinkedIn messages, or is drowning in connection…"
+      "description": "Triage the LinkedIn inbox - sort connection requests and DMs into leads, recruiters, peers and spam, and draft the replies worth sending. Use when the user says \"my inbox is a mess\", \"triage my DMs\", \"should I reply to this\", pastes a batch of LinkedIn messages, or is drowning in connection…",
+      "zh": "整理 LinkedIn 收件箱：分类请求和私信并起草回复"
     },
     "skills/li-plan": {
       "name": "li-plan",
-      "description": "Build the week on LinkedIn - what to post, when to post it, and who to engage with. Use when the user says \"plan my week\", \"what should I post\", \"content calendar\", \"I have nothing to post about\", or wants a posting schedule and an engagement list."
+      "description": "Build the week on LinkedIn - what to post, when to post it, and who to engage with. Use when the user says \"plan my week\", \"what should I post\", \"content calendar\", \"I have nothing to post about\", or wants a posting schedule and an engagement list.",
+      "zh": "规划一周的 LinkedIn 发帖内容、时间和互动对象"
     },
     "skills/li-post": {
       "name": "li-post",
-      "description": "Write a LinkedIn post from a raw idea using 21 proven hook formulas, in the user's own voice, humanized so it does not read as AI. Use whenever the user wants a LinkedIn post, a hook, a draft for the feed, \"post about X\", \"turn this into a LinkedIn post\", or asks for hook options. Produces three…"
+      "description": "Write a LinkedIn post from a raw idea using 21 proven hook formulas, in the user's own voice, humanized so it does not read as AI. Use whenever the user wants a LinkedIn post, a hook, a draft for the feed, \"post about X\", \"turn this into a LinkedIn post\", or asks for hook options. Produces three…",
+      "zh": "用 21 种钩子公式把想法写成用户口吻的 LinkedIn 帖子"
     },
     "skills/li-profile": {
       "name": "li-profile",
-      "description": "Score a LinkedIn profile out of 100 against a 12-part rubric and rewrite the parts that lose points - headline, about, experience, featured, banner. Use when the user says \"optimize my profile\", \"score my LinkedIn\", \"rewrite my headline\", \"fix my about section\", or pastes their profile and asks how…"
+      "description": "Score a LinkedIn profile out of 100 against a 12-part rubric and rewrite the parts that lose points - headline, about, experience, featured, banner. Use when the user says \"optimize my profile\", \"score my LinkedIn\", \"rewrite my headline\", \"fix my about section\", or pastes their profile and asks how…",
+      "zh": "按 12 项标准给 LinkedIn 主页打分并改写失分部分"
     },
     "skills/li-reply": {
       "name": "li-reply",
-      "description": "Handle the replies under the user's own LinkedIn posts - draft answers to every comment, sorted by which ones are worth answering. Use when the user pastes the comments on their post, says \"reply to these\", \"handle my comments\", \"someone said X on my post\", or is dealing with a critic or a lead in…"
+      "description": "Handle the replies under the user's own LinkedIn posts - draft answers to every comment, sorted by which ones are worth answering. Use when the user pastes the comments on their post, says \"reply to these\", \"handle my comments\", \"someone said X on my post\", or is dealing with a critic or a lead in…",
+      "zh": "为用户自己 LinkedIn 帖子下的评论起草回复"
     },
     "skills/li-repurpose": {
       "name": "li-repurpose",
-      "description": "Turn one long asset - a YouTube video, podcast, newsletter, blog post, transcript or client call - into a week of LinkedIn posts. Use when the user says \"repurpose this\", \"turn this into posts\", \"I have a video/newsletter/ transcript\", or pastes a long piece of content and wants it on LinkedIn."
+      "description": "Turn one long asset - a YouTube video, podcast, newsletter, blog post, transcript or client call - into a week of LinkedIn posts. Use when the user says \"repurpose this\", \"turn this into posts\", \"I have a video/newsletter/ transcript\", or pastes a long piece of content and wants it on LinkedIn.",
+      "zh": "把视频、播客、文章等长内容改写成一周的 LinkedIn 帖子"
     }
   }
 }

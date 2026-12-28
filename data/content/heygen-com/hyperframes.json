@@ -62,7 +62,8 @@
     },
     "docs": {
       "name": "hyperframes-docs",
-      "description": "Find answers in the HyperFrames documentation (HTML rendered to video). Use to look up how a HyperFrames feature, CLI command or composition attribute works. To make or edit videos, install the full HyperFrames skills instead; this one-file skill only points to the docs."
+      "description": "Find answers in the HyperFrames documentation (HTML rendered to video). Use to look up how a HyperFrames feature, CLI command or composition attribute works. To make or edit videos, install the full HyperFrames skills instead; this one-file skill only points to the docs.",
+      "zh": "查阅 HyperFrames 文档，了解功能、CLI 命令和合成属性"
     },
     "registry/blocks/canopy-part-title": {
       "name": "canopy-part-title",

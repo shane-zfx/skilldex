@@ -2,139 +2,173 @@
   "skills": {
     "plugins/paid-ads/skills/ads": {
       "name": "ads",
-      "description": "Source-grounded paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X: audits, strategy, budget, math, attribution, tracking, creative, landing pages, experiments, reporting, monitoring, and approved changes."
+      "description": "Source-grounded paid advertising across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft, Apple, Amazon, Reddit, Pinterest, Snapchat, and X: audits, strategy, budget, math, attribution, tracking, creative, landing pages, experiments, reporting, monitoring, and approved changes.",
+      "zh": "覆盖 Google、Meta 等十余个平台的付费广告审计、策略、预算与归因"
     },
     "plugins/paid-ads/skills/ads-amazon": {
       "name": "ads-amazon",
-      "description": "Audit Amazon Ads Sponsored Products, Sponsored Brands, Sponsored Display, DSP, ACOS, TACOS, ASIN targeting, retail readiness, and search terms. Read-only."
+      "description": "Audit Amazon Ads Sponsored Products, Sponsored Brands, Sponsored Display, DSP, ACOS, TACOS, ASIN targeting, retail readiness, and search terms. Read-only.",
+      "zh": "只读审计 Amazon Ads 的 ACOS、ASIN 定向和搜索词"
     },
     "plugins/paid-ads/skills/ads-apple": {
       "name": "ads-apple",
-      "description": "Audit Apple Ads Search Match, App Store placements, custom product pages, AdServices and AdAttributionKit attribution, keywords, and MMP reconciliation. Read-only."
+      "description": "Audit Apple Ads Search Match, App Store placements, custom product pages, AdServices and AdAttributionKit attribution, keywords, and MMP reconciliation. Read-only.",
+      "zh": "只读审计 Apple Ads 的搜索匹配、自定义产品页、归因与关键词"
     },
     "plugins/paid-ads/skills/ads-attribution": {
       "name": "ads-attribution",
-      "description": "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices, MMPs, and discrepancies. Refuses incompatible conversion totals."
+      "description": "Audit cross-platform attribution, conversion definitions, reporting windows, GA4, AdServices, MMPs, and discrepancies. Refuses incompatible conversion totals.",
+      "zh": "审计跨平台归因、转化定义、报告窗口、GA4 及数据差异"
     },
     "plugins/paid-ads/skills/ads-audit": {
       "name": "ads-audit",
-      "description": "Run a complete multi-platform paid advertising account audit with deterministic diagnostics, platform workers, partial-audit weighting, and unscored beta checks. Read-only."
+      "description": "Run a complete multi-platform paid advertising account audit with deterministic diagnostics, platform workers, partial-audit weighting, and unscored beta checks. Read-only.",
+      "zh": "对多平台付费广告账户做完整只读审计，含确定性诊断"
     },
     "plugins/paid-ads/skills/ads-budget": {
       "name": "ads-budget",
-      "description": "Plan and review paid-media budget allocation, bidding strategy, pacing, marginal return, and ROAS targets across platforms. Use ads-math for calculations."
+      "description": "Plan and review paid-media budget allocation, bidding strategy, pacing, marginal return, and ROAS targets across platforms. Use ads-math for calculations.",
+      "zh": "规划和评估跨平台付费媒体预算分配、出价策略、投放节奏与 ROAS 目标"
     },
     "plugins/paid-ads/skills/ads-competitor": {
       "name": "ads-competitor",
-      "description": "Research competitor paid ads, messaging, formats, landing pages, Google Ads Transparency, and Meta Ad Library from transparent public sources. Read-only."
+      "description": "Research competitor paid ads, messaging, formats, landing pages, Google Ads Transparency, and Meta Ad Library from transparent public sources. Read-only.",
+      "zh": "从公开来源研究竞品付费广告、文案、形式和落地页，只读"
     },
     "plugins/paid-ads/skills/ads-create": {
       "name": "ads-create",
-      "description": "Write paid-ad concepts, copy, and creative briefs from a brand profile; text only, no image files or video. Triggers on: campaign brief, campaign concepts, ad copy, ad messaging, campaign from brand-profile.json."
+      "description": "Write paid-ad concepts, copy, and creative briefs from a brand profile; text only, no image files or video. Triggers on: campaign brief, campaign concepts, ad copy, ad messaging, campaign from brand-profile.json.",
+      "zh": "根据品牌档案撰写广告概念、文案和创意简报，只出文字"
     },
     "plugins/paid-ads/skills/ads-creative": {
       "name": "ads-creative",
-      "description": "Audit paid-ad copy, images, video hooks, creative diversity, format coverage, message match, and creative fatigue across platforms. Read-only review."
+      "description": "Audit paid-ad copy, images, video hooks, creative diversity, format coverage, message match, and creative fatigue across platforms. Read-only review.",
+      "zh": "只读审计广告文案、图片、视频开头、创意多样性和创意疲劳"
     },
     "plugins/paid-ads/skills/ads-dna": {
       "name": "ads-dna",
-      "description": "Extract a public-safe brand and offer profile from an authorized website. Triggers on: brand DNA, brand profile, brand identity, brand style, brand colors, brand voice, visual identity, style guide."
+      "description": "Extract a public-safe brand and offer profile from an authorized website. Triggers on: brand DNA, brand profile, brand identity, brand style, brand colors, brand voice, visual identity, style guide.",
+      "zh": "从授权网站提取可公开的品牌与产品档案"
     },
     "plugins/paid-ads/skills/ads-generate": {
       "name": "ads-generate",
-      "description": "Render paid-ad image files from an approved creative brief via a configured provider; writes no copy or concepts. Triggers on: generate ad images, create ad creatives, make ad images, generate visuals, campaign visuals."
+      "description": "Render paid-ad image files from an approved creative brief via a configured provider; writes no copy or concepts. Triggers on: generate ad images, create ad creatives, make ad images, generate visuals, campaign visuals.",
+      "zh": "根据已批准的创意简报调用服务商生成广告图片，不写文案"
     },
     "plugins/paid-ads/skills/ads-google": {
       "name": "ads-google",
-      "description": "Audit Google Ads Search, Shopping, Performance Max, PMax, Demand Gen, GAQL export, search terms, negative keywords, and conversion tracking. Read-only."
+      "description": "Audit Google Ads Search, Shopping, Performance Max, PMax, Demand Gen, GAQL export, search terms, negative keywords, and conversion tracking. Read-only.",
+      "zh": "只读审计 Google Ads 搜索、购物、PMax、否定关键词和转化跟踪"
     },
     "plugins/paid-ads/skills/ads-landing": {
       "name": "ads-landing",
-      "description": "Audit paid-ad landing pages for message match, mobile UX, forms, tracking, and conversion friction via guarded fetch. Blocks redirects to private or metadata IPs."
+      "description": "Audit paid-ad landing pages for message match, mobile UX, forms, tracking, and conversion friction via guarded fetch. Blocks redirects to private or metadata IPs.",
+      "zh": "审计广告落地页的信息匹配、移动端体验、表单、跟踪与转化阻力"
     },
     "plugins/paid-ads/skills/ads-launch": {
       "name": "ads-launch",
-      "description": "Draft a campaign launch and prepare an approved apply plan through capability-gated adapters with rollback and guardrails. Defaults to --draft."
+      "description": "Draft a campaign launch and prepare an approved apply plan through capability-gated adapters with rollback and guardrails. Defaults to --draft.",
+      "zh": "起草广告投放上线方案，经能力门控适配器执行，带回滚，默认草稿"
     },
     "plugins/paid-ads/skills/ads-linkedin": {
       "name": "ads-linkedin",
-      "description": "Audit LinkedIn Ads Insight Tag, Lead Gen Forms, ABM campaigns, Thought Leader Ads, professional audiences, bidding, and B2B policy. Read-only."
+      "description": "Audit LinkedIn Ads Insight Tag, Lead Gen Forms, ABM campaigns, Thought Leader Ads, professional audiences, bidding, and B2B policy. Read-only.",
+      "zh": "只读审计 LinkedIn Ads 的跟踪、潜客表单和 ABM"
     },
     "plugins/paid-ads/skills/ads-math": {
       "name": "ads-math",
-      "description": "Calculate paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets, contribution margin, LTV:CAC, and budget forecast models via claude-ads-core."
+      "description": "Calculate paid-media CPA, CPL, CPC, CPM, ROAS, MER, break-even targets, contribution margin, LTV:CAC, and budget forecast models via claude-ads-core.",
+      "zh": "计算 CPA、CPC、CPM、ROAS、盈亏平衡、LTV:CAC 和预算预测"
     },
     "plugins/paid-ads/skills/ads-meta": {
       "name": "ads-meta",
-      "description": "Audit Meta Ads (Facebook and Instagram), Pixel, Events Manager, Advantage+, creative diversity, audiences, placements, and cold-start accounts. Read-only."
+      "description": "Audit Meta Ads (Facebook and Instagram), Pixel, Events Manager, Advantage+, creative diversity, audiences, placements, and cold-start accounts. Read-only.",
+      "zh": "只读审计 Meta Ads 的 Pixel、Advantage+ 和受众"
     },
     "plugins/paid-ads/skills/ads-microsoft": {
       "name": "ads-microsoft",
-      "description": "Audit Microsoft Advertising (Bing Ads) UET, search and audience campaigns, Google Ads imports, syndication, Copilot inventory, and immutable settings. Read-only."
+      "description": "Audit Microsoft Advertising (Bing Ads) UET, search and audience campaigns, Google Ads imports, syndication, Copilot inventory, and immutable settings. Read-only.",
+      "zh": "只读审计 Bing Ads 的 UET、广告系列和导入设置"
     },
     "plugins/paid-ads/skills/ads-monitor": {
       "name": "ads-monitor",
-      "description": "Monitor weekly pacing, delivery, post-launch performance, creative fatigue, tracking health, policy status, and anomalies across paid-ad snapshots. Read-only."
+      "description": "Monitor weekly pacing, delivery, post-launch performance, creative fatigue, tracking health, policy status, and anomalies across paid-ad snapshots. Read-only.",
+      "zh": "只读监控付费广告的每周节奏、投放表现、创意疲劳和异常"
     },
     "plugins/paid-ads/skills/ads-optimize": {
       "name": "ads-optimize",
-      "description": "Optimize campaign bids and budget with a reversible draft change, counter-hypothesis, and rollback. Campaign optimization defaults to --draft; refuses deletion."
+      "description": "Optimize campaign bids and budget with a reversible draft change, counter-hypothesis, and rollback. Campaign optimization defaults to --draft; refuses deletion.",
+      "zh": "以可撤销的草稿变更优化出价和预算，附回滚，拒绝删除"
     },
     "plugins/paid-ads/skills/ads-photoshoot": {
       "name": "ads-photoshoot",
-      "description": "Generate rights-cleared product photography variants from an authorized product image. Triggers on: product photo, product photography, photoshoot, enhance product image, studio shot, lifestyle shot."
+      "description": "Generate rights-cleared product photography variants from an authorized product image. Triggers on: product photo, product photography, photoshoot, enhance product image, studio shot, lifestyle shot.",
+      "zh": "从授权产品图生成已清版权的产品摄影变体"
     },
     "plugins/paid-ads/skills/ads-pinterest": {
       "name": "ads-pinterest",
-      "description": "Audit Pinterest Ads promoted Pins, catalog sales, shopping ads, Pinterest Tag, Performance+, and visual creative. Read-only platform audit."
+      "description": "Audit Pinterest Ads promoted Pins, catalog sales, shopping ads, Pinterest Tag, Performance+, and visual creative. Read-only platform audit.",
+      "zh": "只读审计 Pinterest Ads 推广 Pin、目录销售、购物广告和 Tag"
     },
     "plugins/paid-ads/skills/ads-plan": {
       "name": "ads-plan",
-      "description": "Build paid-advertising strategy, media plan, channel architecture, budget cadence, and a prioritized test roadmap. Plans what to test; ads-test owns single-test design, power, and readout."
+      "description": "Build paid-advertising strategy, media plan, channel architecture, budget cadence, and a prioritized test roadmap. Plans what to test; ads-test owns single-test design, power, and readout.",
+      "zh": "制定付费广告策略、媒体计划、渠道架构和测试路线图"
     },
     "plugins/paid-ads/skills/ads-reddit": {
       "name": "ads-reddit",
-      "description": "Audit Reddit Ads community targeting, conversation ads, Reddit Pixel, dynamic product ads, catalog readiness, and brand safety. Read-only."
+      "description": "Audit Reddit Ads community targeting, conversation ads, Reddit Pixel, dynamic product ads, catalog readiness, and brand safety. Read-only.",
+      "zh": "只读审计 Reddit Ads 社区定向、对话广告、Pixel 和品牌安全"
     },
     "plugins/paid-ads/skills/ads-report": {
       "name": "ads-report",
-      "description": "Render a client Markdown, HTML, or PDF report from a validated Claude Ads JSON audit bundle with calibrated Observed, Diagnosed, Assumed, and Unverified labels."
+      "description": "Render a client Markdown, HTML, or PDF report from a validated Claude Ads JSON audit bundle with calibrated Observed, Diagnosed, Assumed, and Unverified labels.",
+      "zh": "把 Claude Ads 审计包渲染成客户报告"
     },
     "plugins/paid-ads/skills/ads-research": {
       "name": "ads-research",
-      "description": "Refresh stale paid-ads API, policy, benchmark, and GitHub research sources, handling expired refresh_due dates and reverify-or-demote checks cleanly."
+      "description": "Refresh stale paid-ads API, policy, benchmark, and GitHub research sources, handling expired refresh_due dates and reverify-or-demote checks cleanly.",
+      "zh": "刷新过期的付费广告 API、政策、基准和 GitHub 研究资料"
     },
     "plugins/paid-ads/skills/ads-server-side-tracking": {
       "name": "ads-server-side-tracking",
-      "description": "Audit server-side tracking, sGTM, Meta CAPI, TikTok Events API, browser/server deduplication, event_id, consent, and hashing. Read-only."
+      "description": "Audit server-side tracking, sGTM, Meta CAPI, TikTok Events API, browser/server deduplication, event_id, consent, and hashing. Read-only.",
+      "zh": "只读审计服务端跟踪、sGTM、Meta CAPI、去重、同意与哈希"
     },
     "plugins/paid-ads/skills/ads-setup": {
       "name": "ads-setup",
-      "description": "Onboard a new paid-media client and set up KPI, data-source, privacy, credential-reference, and account guardrails. Handles safe installation and refuses secret storage."
+      "description": "Onboard a new paid-media client and set up KPI, data-source, privacy, credential-reference, and account guardrails. Handles safe installation and refuses secret storage.",
+      "zh": "为新付费媒体客户设置 KPI、数据源、隐私和账户护栏，不存密钥"
     },
     "plugins/paid-ads/skills/ads-snapchat": {
       "name": "ads-snapchat",
-      "description": "Audit Snapchat Ads Snap Pixel, AR Lens ads, app-install campaigns, catalog formats, mobile creative, and brand safety. Read-only."
+      "description": "Audit Snapchat Ads Snap Pixel, AR Lens ads, app-install campaigns, catalog formats, mobile creative, and brand safety. Read-only.",
+      "zh": "只读审计 Snapchat Ads 的 Pixel、AR 广告和创意"
     },
     "plugins/paid-ads/skills/ads-test": {
       "name": "ads-test",
-      "description": "Design one paid-ad A/B test or experiment and read it out: preregistered hypothesis, power, sample size, duration, randomization, and stopping rules without peeking."
+      "description": "Design one paid-ad A/B test or experiment and read it out: preregistered hypothesis, power, sample size, duration, randomization, and stopping rules without peeking.",
+      "zh": "设计并解读单个广告 A/B 测试，含预注册假设、功效和停止规则"
     },
     "plugins/paid-ads/skills/ads-tiktok": {
       "name": "ads-tiktok",
-      "description": "Audit TikTok Ads Pixel, Smart+, TikTok Shop, GMV Max, Spark Ads, mobile creative, and attribution. Read-only; use ads-server-side-tracking for server events."
+      "description": "Audit TikTok Ads Pixel, Smart+, TikTok Shop, GMV Max, Spark Ads, mobile creative, and attribution. Read-only; use ads-server-side-tracking for server events.",
+      "zh": "只读审计 TikTok Ads 的 Pixel、Smart+ 和归因"
     },
     "plugins/paid-ads/skills/ads-validate": {
       "name": "ads-validate",
-      "description": "Validate the Claude Ads run bundle, schemas, maturity, capabilities, ownership-manifest uninstall, and release readiness via ads validate, ads status, and ads next."
+      "description": "Validate the Claude Ads run bundle, schemas, maturity, capabilities, ownership-manifest uninstall, and release readiness via ads validate, ads status, and ads next.",
+      "zh": "校验 Claude Ads 运行包、schema、能力清单和发布就绪状态"
     },
     "plugins/paid-ads/skills/ads-x": {
       "name": "ads-x",
-      "description": "Audit X Ads (Twitter Ads) promoted posts, conversation targeting, X Pixel, keyword targeting, brand safety, and reporting. Read-only."
+      "description": "Audit X Ads (Twitter Ads) promoted posts, conversation targeting, X Pixel, keyword targeting, brand safety, and reporting. Read-only.",
+      "zh": "只读审计 X Ads（Twitter Ads）推广帖、定向、Pixel 和报告"
     },
     "plugins/paid-ads/skills/ads-youtube": {
       "name": "ads-youtube",
-      "description": "Audit YouTube Ads Shorts, skippable in-stream, pre-roll, bumper, CTV campaigns, video creative, brand safety, and measurement. Read-only; use ads-google for Search."
+      "description": "Audit YouTube Ads Shorts, skippable in-stream, pre-roll, bumper, CTV campaigns, video creative, brand safety, and measurement. Read-only; use ads-google for Search.",
+      "zh": "只读审计 YouTube Ads 的各类视频广告和衡量"
     }
   }
 }

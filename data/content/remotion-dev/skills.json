@@ -7,7 +7,8 @@
     },
     "skills/remotion-captions": {
       "name": "remotion-captions",
-      "description": "Add and style captions"
+      "description": "Add and style captions",
+      "zh": "添加字幕并设置样式"
     },
     "skills/remotion-create": {
       "name": "remotion-create",
@@ -21,23 +22,28 @@
     },
     "skills/remotion-elements": {
       "name": "remotion-elements",
-      "description": "Find and import elements other people have shared"
+      "description": "Find and import elements other people have shared",
+      "zh": "查找并导入他人分享的元素"
     },
     "skills/remotion-interactivity": {
       "name": "remotion-interactivity",
-      "description": "Structure markup so it becomes editable in Remotion Studio"
+      "description": "Structure markup so it becomes editable in Remotion Studio",
+      "zh": "组织标记使其可在 Remotion Studio 中编辑"
     },
     "skills/remotion-license": {
       "name": "remotion-license",
-      "description": "Learn about Remotion's License and buy a Company License"
+      "description": "Learn about Remotion's License and buy a Company License",
+      "zh": "了解 Remotion 许可证并购买公司许可证"
     },
     "skills/remotion-maps": {
       "name": "remotion-maps",
-      "description": "Create map videos"
+      "description": "Create map videos",
+      "zh": "制作地图视频"
     },
     "skills/remotion-markup": {
       "name": "remotion-markup",
-      "description": "Best practices for writing Remotion markup"
+      "description": "Best practices for writing Remotion markup",
+      "zh": "编写 Remotion 标记的最佳实践"
     },
     "skills/remotion-multimedia": {
       "name": "remotion-multimedia",
@@ -46,7 +52,8 @@
     },
     "skills/remotion-render": {
       "name": "remotion-render",
-      "description": "Export as video, audio or still"
+      "description": "Export as video, audio or still",
+      "zh": "导出为视频、音频或静帧"
     },
     "skills/remotion-saas": {
       "name": "remotion-saas",
@@ -55,11 +62,13 @@
     },
     "skills/remotion-studio": {
       "name": "remotion-studio",
-      "description": "Preview and edit your video"
+      "description": "Preview and edit your video",
+      "zh": "预览和编辑视频"
     },
     "skills/remotion-upgrade": {
       "name": "remotion-upgrade",
-      "description": "Upgrade Remotion and skills"
+      "description": "Upgrade Remotion and skills",
+      "zh": "升级 Remotion 和 skill"
     }
   }
 }

@@ -252,7 +252,8 @@
     },
     "skills/microsoft-teams": {
       "name": "microsoft-teams",
-      "description": "Use the assigned Microsoft Teams bot from Teams conversations, Paperclip tasks, and routines to read shared discussions and collaborate."
+      "description": "Use the assigned Microsoft Teams bot from Teams conversations, Paperclip tasks, and routines to read shared discussions and collaborate.",
+      "zh": "在 Teams 会话、Paperclip 任务中用指定 Teams 机器人协作"
     },
     "skills/paperclip": {
       "name": "paperclip",

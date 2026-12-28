@@ -2,243 +2,303 @@
   "skills": {
     "37signals-way": {
       "name": "37signals-way",
-      "description": "Load before you scope a project to a fixed deadline, cut or refuse a feature, replace sprints, or review a small team''s plan or backlog, even when the user supplies all the facts. Use for \"projects keep overrunning\" or \"scope keeps growing\". To test demand, see lean-startup."
+      "description": "Load before you scope a project to a fixed deadline, cut or refuse a feature, replace sprints, or review a small team''s plan or backlog, even when the user supplies all the facts. Use for \"projects keep overrunning\" or \"scope keeps growing\". To test demand, see lean-startup.",
+      "zh": "按 37signals 的方法定死期限、砍功能并审查小团队计划"
     },
     "architecture-optimization": {
       "name": "architecture-optimization",
-      "description": "Load before you speed up a slow API or query, untangle a working app''s code, or review a fix for heavy load, even when the user supplies all the facts. Use for \"the site falls over at peak load\" or \"pages time out as data grows\". Code nobody dares change: remove-technical-debt."
+      "description": "Load before you speed up a slow API or query, untangle a working app''s code, or review a fix for heavy load, even when the user supplies all the facts. Use for \"the site falls over at peak load\" or \"pages time out as data grows\". Code nobody dares change: remove-technical-debt.",
+      "zh": "提速慢 API 或查询，理顺应用代码并应对高负载"
     },
     "blue-ocean-strategy": {
       "name": "blue-ocean-strategy",
-      "description": "Load before you escape a price war, find untapped buyers, cut or add parts of an offer, or judge a new-market plan, even when the user supplies all the facts. Use for \"our market is too crowded\" or \"everyone offers the same thing\". To position an existing product: obviously-awesome."
+      "description": "Load before you escape a price war, find untapped buyers, cut or add parts of an offer, or judge a new-market plan, even when the user supplies all the facts. Use for \"our market is too crowded\" or \"everyone offers the same thing\". To position an existing product: obviously-awesome.",
+      "zh": "用蓝海战略摆脱价格战、寻找未开发客群"
     },
     "clean-architecture": {
       "name": "clean-architecture",
-      "description": "Load before you move business rules out of a view, framework or database, share one rule between several entry points, or review a rewrite that does. Use for \"where should this logic go\", fat controllers or switching databases. Modeling the business itself: domain-driven-design."
+      "description": "Load before you move business rules out of a view, framework or database, share one rule between several entry points, or review a rewrite that does. Use for \"where should this logic go\", fat controllers or switching databases. Modeling the business itself: domain-driven-design.",
+      "zh": "把业务规则移出视图、框架或数据库，按整洁架构组织"
     },
     "clean-code": {
       "name": "clean-code",
-      "description": "Load before you review a pull request, tidy a function, pick better names, or clean up comments, error handling or tests, even when the user supplies the code. Use for \"clean up this code\" or \"make these tests readable\". To restructure tested code, see refactoring-patterns."
+      "description": "Load before you review a pull request, tidy a function, pick better names, or clean up comments, error handling or tests, even when the user supplies the code. Use for \"clean up this code\" or \"make these tests readable\". To restructure tested code, see refactoring-patterns.",
+      "zh": "审查 PR、整理函数、改进命名、注释和错误处理"
     },
     "cold-start-problem": {
       "name": "cold-start-problem",
-      "description": "Load before you launch or grow a marketplace, social or team app, find its first users or city, or judge its launch plan, even when the user supplies all the facts. Use for \"chicken and egg\" or \"no buyers or sellers yet\". To get people to share a product, see contagious."
+      "description": "Load before you launch or grow a marketplace, social or team app, find its first users or city, or judge its launch plan, even when the user supplies all the facts. Use for \"chicken and egg\" or \"no buyers or sellers yet\". To get people to share a product, see contagious.",
+      "zh": "启动或发展市场型、社交或团队应用，找到首批用户"
     },
     "contagious": {
       "name": "contagious",
-      "description": "Load before you design a referral or invite program, get a product or campaign shared, build share cards, or judge a viral plan, even when the user supplies all the facts. Use for \"how do we go viral\" or \"nobody is sharing it\". Message heard but forgotten: made-to-stick."
+      "description": "Load before you design a referral or invite program, get a product or campaign shared, build share cards, or judge a viral plan, even when the user supplies all the facts. Use for \"how do we go viral\" or \"nobody is sharing it\". Message heard but forgotten: made-to-stick.",
+      "zh": "设计推荐邀请计划，让产品或活动被分享传播"
     },
     "continuous-discovery": {
       "name": "continuous-discovery",
-      "description": "Load before you set up regular customer research, choose which problem to tackle, test a risky assumption, or judge a research plan, even with all the facts given. Use for \"we keep building things nobody uses\" or \"how do we talk to customers weekly\". Interview wording: mom-test."
+      "description": "Load before you set up regular customer research, choose which problem to tackle, test a risky assumption, or judge a research plan, even with all the facts given. Use for \"we keep building things nobody uses\" or \"how do we talk to customers weekly\". Interview wording: mom-test.",
+      "zh": "建立持续的客户调研，挑选问题并测试高风险假设"
     },
     "conversion-optimization": {
       "name": "conversion-optimization",
-      "description": "Load before you find where people quit a signup, checkout, onboarding or landing page, fix that step, or plan or judge the test, even when the user supplies all the facts. Use for \"people start but never finish\" or \"carts are abandoned\". To grow a site with traffic: grow-website."
+      "description": "Load before you find where people quit a signup, checkout, onboarding or landing page, fix that step, or plan or judge the test, even when the user supplies all the facts. Use for \"people start but never finish\" or \"carts are abandoned\". To grow a site with traffic: grow-website.",
+      "zh": "找出用户在注册、结账或落地页流失的环节并修复"
     },
     "create-app": {
       "name": "create-app",
-      "description": "Load before you start a new app, test demand for it, choose its first features and structure, or judge an MVP or launch plan, even when the user supplies all the facts. Use for \"I have an app idea\" or \"help me build my app the right way\". App already live but clumsy: improve-app."
+      "description": "Load before you start a new app, test demand for it, choose its first features and structure, or judge an MVP or launch plan, even when the user supplies all the facts. Use for \"I have an app idea\" or \"help me build my app the right way\". App already live but clumsy: improve-app.",
+      "zh": "启动新应用：验证需求、选定首批功能和结构"
     },
     "create-business": {
       "name": "create-business",
-      "description": "Load before you test a business idea, choose its first customers, shape the offer, set its first price or judge a startup plan, even if the user gives all the facts. Use for \"I have an idea for a company\" or \"will anyone pay for this\". Already have paying customers: grow-business."
+      "description": "Load before you test a business idea, choose its first customers, shape the offer, set its first price or judge a startup plan, even if the user gives all the facts. Use for \"I have an idea for a company\" or \"will anyone pay for this\". Already have paying customers: grow-business.",
+      "zh": "验证商业想法，选定首批客户、打磨产品并定价"
     },
     "create-website": {
       "name": "create-website",
-      "description": "Load before you plan a new website, write its message, design a landing page or review a draft before launch, even when the user supplies all the facts. Use for \"build me a landing page\", \"we have no site yet\" or \"a page that sells\". Site already exists: improve-website."
+      "description": "Load before you plan a new website, write its message, design a landing page or review a draft before launch, even when the user supplies all the facts. Use for \"build me a landing page\", \"we have no site yet\" or \"a page that sells\". Site already exists: improve-website.",
+      "zh": "规划新网站、撰写信息、设计落地页并审查草稿"
     },
     "cro-methodology": {
       "name": "cro-methodology",
-      "description": "Load before you find why visitors don''t buy or sign up, plan changes to a page or checkout, design an A/B test or judge its result, even if the user gives all the facts. Use for \"my landing page isn''t converting\" or \"is this test result real?\". Confusing interface: ux-heuristics."
+      "description": "Load before you find why visitors don''t buy or sign up, plan changes to a page or checkout, design an A/B test or judge its result, even if the user gives all the facts. Use for \"my landing page isn''t converting\" or \"is this test result real?\". Confusing interface: ux-heuristics.",
+      "zh": "找出访客不购买的原因，规划改动并设计 A/B 测试"
     },
     "crossing-the-chasm": {
       "name": "crossing-the-chasm",
-      "description": "Load before you pick the first market for a tech product, plan its go-to-market, win mainstream buyers or line up references, even if the user gives all the facts. Use for \"growth stalled after early adopters\" or \"which segment first\". Naming or framing a product: obviously-awesome."
+      "description": "Load before you pick the first market for a tech product, plan its go-to-market, win mainstream buyers or line up references, even if the user gives all the facts. Use for \"growth stalled after early adopters\" or \"which segment first\". Naming or framing a product: obviously-awesome.",
+      "zh": "为技术产品选择首个市场并规划进入主流市场"
     },
     "ddia-systems": {
       "name": "ddia-systems",
-      "description": "Load before you choose a database, split a huge table, sync data between systems, fix stale reads and double bookings or review a data design, even if the user gives all the facts. Use for \"which database should I use\" or \"SQL or NoSQL\". Sizing the whole architecture: system-design."
+      "description": "Load before you choose a database, split a huge table, sync data between systems, fix stale reads and double bookings or review a data design, even if the user gives all the facts. Use for \"which database should I use\" or \"SQL or NoSQL\". Sizing the whole architecture: system-design.",
+      "zh": "选择数据库、拆分大表、同步数据并审查数据设计"
     },
     "design-code-architecture": {
       "name": "design-code-architecture",
-      "description": "Load before you structure a new app, split it into modules, plan its data model or review its design before coding, even when the user supplies all the facts. Use for \"how should I structure this app\" or \"monolith or microservices\". Working but messy code: improve-code-quality."
+      "description": "Load before you structure a new app, split it into modules, plan its data model or review its design before coding, even when the user supplies all the facts. Use for \"how should I structure this app\" or \"monolith or microservices\". Working but messy code: improve-code-quality.",
+      "zh": "设计新应用结构，拆分模块、规划数据模型"
     },
     "design-everyday-things": {
       "name": "design-everyday-things",
-      "description": "Load before you explain why a button confuses people, redesign a form or device, make a feature easy to find or review a control, even when the user supplies all the facts. Use for \"this is unintuitive\" or \"they press the wrong button\". Scoring a whole interface: ux-heuristics."
+      "description": "Load before you explain why a button confuses people, redesign a form or device, make a feature easy to find or review a control, even when the user supplies all the facts. Use for \"this is unintuitive\" or \"they press the wrong button\". Scoring a whole interface: ux-heuristics.",
+      "zh": "解释按钮为何令人困惑，重新设计表单或控件"
     },
     "design-sprint": {
       "name": "design-sprint",
-      "description": "Load before you plan or review a one-week sprint, settle a disputed product decision, prototype an idea or test it with five customers, even if the user gives all the facts. Use for \"we keep debating\" or \"test this before we build it\". Testing a live first version: lean-startup."
+      "description": "Load before you plan or review a one-week sprint, settle a disputed product decision, prototype an idea or test it with five customers, even if the user gives all the facts. Use for \"we keep debating\" or \"test this before we build it\". Testing a live first version: lean-startup.",
+      "zh": "规划或审查一周设计冲刺，制作原型并找五位客户测试"
     },
     "domain-driven-design": {
       "name": "domain-driven-design",
-      "description": "Load before you model a business in code, split a big system into parts, name classes or review rules that must always hold, even if the user gives all the facts. Use for \"the same word means different things\" or \"one huge Customer class\". Layers and frameworks: clean-architecture."
+      "description": "Load before you model a business in code, split a big system into parts, name classes or review rules that must always hold, even if the user gives all the facts. Use for \"the same word means different things\" or \"one huge Customer class\". Layers and frameworks: clean-architecture.",
+      "zh": "用领域驱动设计建模业务、拆分系统和命名类"
     },
     "drive-motivation": {
       "name": "drive-motivation",
-      "description": "Load before you design or judge a bonus, commission or reward plan, revive a disengaged team, or fix failing points and badges, even with all the facts given. Use for \"the bonus backfired\" or \"motivate people without paying more\". For daily-habit product loops, see hooked-ux."
+      "description": "Load before you design or judge a bonus, commission or reward plan, revive a disengaged team, or fix failing points and badges, even with all the facts given. Use for \"the bonus backfired\" or \"motivate people without paying more\". For daily-habit product loops, see hooked-ux.",
+      "zh": "设计或评估奖金、提成和奖励方案，重振团队积极性"
     },
     "good-strategy-bad-strategy": {
       "name": "good-strategy-bad-strategy",
-      "description": "Load before you write or review a strategy or annual plan, turn a list of goals into one, or decide what to stop, even with all the facts given. Use for \"our strategy is just goals\", \"review our strategy doc\" or \"too many priorities\". For new market space: blue-ocean-strategy."
+      "description": "Load before you write or review a strategy or annual plan, turn a list of goals into one, or decide what to stop, even with all the facts given. Use for \"our strategy is just goals\", \"review our strategy doc\" or \"too many priorities\". For new market space: blue-ocean-strategy.",
+      "zh": "撰写或审查战略和年度计划，决定停止做什么"
     },
     "grow-app": {
       "name": "grow-app",
-      "description": "Load before you work out why app users do not return, judge if a change hurt retention, fix their first days or build habits, even with all the facts given. Use for \"users sign up then disappear\", \"low day-30 retention\" or \"daily use is flat\". App feels clumsy or confusing: improve-app."
+      "description": "Load before you work out why app users do not return, judge if a change hurt retention, fix their first days or build habits, even with all the facts given. Use for \"users sign up then disappear\", \"low day-30 retention\" or \"daily use is flat\". App feels clumsy or confusing: improve-app.",
+      "zh": "分析应用用户为何不回访，改善留存和使用习惯"
     },
     "grow-business": {
       "name": "grow-business",
-      "description": "Load before you plan steady sales and marketing for a business with customers, set up outreach, sharpen the offer or start a referral program, even with all the facts given. Use for \"revenue is lumpy\" or \"we depend on referrals\". Sales stalled, cause unknown: improve-business."
+      "description": "Load before you plan steady sales and marketing for a business with customers, set up outreach, sharpen the offer or start a referral program, even with all the facts given. Use for \"revenue is lumpy\" or \"we depend on referrals\". Sales stalled, cause unknown: improve-business.",
+      "zh": "为已有客户的企业规划持续的销售和营销"
     },
     "grow-website": {
       "name": "grow-website",
-      "description": "Load before you collect more leads, fix a weak offer, persuade buyers or add referrals on a site that has visitors, even with all the facts given. Use for \"my site gets traffic but nobody buys\" or \"they say it''s too expensive\". Page unclear, slow or hard to read: improve-website."
+      "description": "Load before you collect more leads, fix a weak offer, persuade buyers or add referrals on a site that has visitors, even with all the facts given. Use for \"my site gets traffic but nobody buys\" or \"they say it''s too expensive\". Page unclear, slow or hard to read: improve-website.",
+      "zh": "为有流量的网站获取更多线索、改进报价并增加推荐"
     },
     "harness-audit": {
       "name": "harness-audit",
-      "description": "Load before you write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, audit a repo for AI coding agents or let them run unattended, even with all the facts given. Use for \"my agent hangs or breaks tests\" or \"review our CLAUDE.md\". Code quality itself: improve-code-quality."
+      "description": "Load before you write or fix AGENTS.md, CLAUDE.md, hooks, MCP or permissions, audit a repo for AI coding agents or let them run unattended, even with all the facts given. Use for \"my agent hangs or breaks tests\" or \"review our CLAUDE.md\". Code quality itself: improve-code-quality.",
+      "zh": "编写或修复 AGENTS.md、CLAUDE.md、hooks、MCP 和权限"
     },
     "high-output-management": {
       "name": "high-output-management",
-      "description": "Load before you plan one-on-ones, write a performance review, delegate work or set team goals, OKRs and metrics, even with all the facts given. Use for \"I just became a manager\", \"I''m drowning in meetings\" or \"I can''t let go of work\". To run a whole company, see traction-eos."
+      "description": "Load before you plan one-on-ones, write a performance review, delegate work or set team goals, OKRs and metrics, even with all the facts given. Use for \"I just became a manager\", \"I''m drowning in meetings\" or \"I can''t let go of work\". To run a whole company, see traction-eos.",
+      "zh": "规划一对一、绩效评估、授权和团队 OKR 与指标"
     },
     "high-perf-browser": {
       "name": "high-perf-browser",
-      "description": "Load before you speed up a slow web page, fix a PageSpeed or Core Web Vitals score, set up browser or CDN caching or pick WebSockets or server-sent events, even with all the facts given. Use for \"my site is slow\" or \"clicks feel laggy\". Backend or database overload: system-design."
+      "description": "Load before you speed up a slow web page, fix a PageSpeed or Core Web Vitals score, set up browser or CDN caching or pick WebSockets or server-sent events, even with all the facts given. Use for \"my site is slow\" or \"clicks feel laggy\". Backend or database overload: system-design.",
+      "zh": "提速网页，改善 Core Web Vitals、缓存和实时通信选型"
     },
     "hillclimb": {
       "name": "hillclimb",
-      "description": "Load before you score a document, page, screen, deck or email, polish one to a quality bar, or decide if it is good enough to send or publish. Use for \"is this good enough?\", \"make this excellent\" or \"get it to 8/10\". Live signup or checkout flow: conversion-optimization."
+      "description": "Load before you score a document, page, screen, deck or email, polish one to a quality bar, or decide if it is good enough to send or publish. Use for \"is this good enough?\", \"make this excellent\" or \"get it to 8/10\". Live signup or checkout flow: conversion-optimization.",
+      "zh": "为文档、页面或邮件打分并打磨到发布质量"
     },
     "hooked-ux": {
       "name": "hooked-ux",
-      "description": "Load before you design a habit loop, plan notifications, streaks, feeds or rewards, or judge if they are manipulative, even with all the facts given. Use for \"they only come back if reminded\" or \"is this manipulative\". Users quit in signup or first days: improve-retention."
+      "description": "Load before you design a habit loop, plan notifications, streaks, feeds or rewards, or judge if they are manipulative, even with all the facts given. Use for \"they only come back if reminded\" or \"is this manipulative\". Users quit in signup or first days: improve-retention.",
+      "zh": "设计习惯循环、通知、连续打卡和奖励并判断是否操纵"
     },
     "hundred-million-offers": {
       "name": "hundred-million-offers",
-      "description": "Load before you build or review an offer, add bonuses or a guarantee, name a package, set a deadline, or work out why a good product is not selling, even with all the facts given. Use for \"it''s too expensive\" or \"nobody is buying\". What price to charge: monetizing-innovation."
+      "description": "Load before you build or review an offer, add bonuses or a guarantee, name a package, set a deadline, or work out why a good product is not selling, even with all the facts given. Use for \"it''s too expensive\" or \"nobody is buying\". What price to charge: monetizing-innovation.",
+      "zh": "构建或审查报价，添加赠品、保证和截止期限"
     },
     "improve-app": {
       "name": "improve-app",
-      "description": "Load before you fix a screen, button, message or flow in a live app, or decide what to cut from it, even for a single complaint. Use for \"the app is clunky\", confusing screens or text, or slow interactions. Users like it but do not come back: grow-app."
+      "description": "Load before you fix a screen, button, message or flow in a live app, or decide what to cut from it, even for a single complaint. Use for \"the app is clunky\", confusing screens or text, or slow interactions. Users like it but do not come back: grow-app.",
+      "zh": "修复线上应用的界面、按钮、文案或流程"
     },
     "improve-business": {
       "name": "improve-business",
-      "description": "Load before you find out why a business has stalled, plan a turnaround, or fix its strategy, team, metrics or prices, even with all the facts given. Use for \"revenue is flat and I don''t know why\" or \"my team has checked out\". Basics work, you want more customers: grow-business."
+      "description": "Load before you find out why a business has stalled, plan a turnaround, or fix its strategy, team, metrics or prices, even with all the facts given. Use for \"revenue is flat and I don''t know why\" or \"my team has checked out\". Basics work, you want more customers: grow-business.",
+      "zh": "分析企业停滞原因，规划扭转战略、团队和定价"
     },
     "improve-code-quality": {
       "name": "improve-code-quality",
-      "description": "Load before you judge if an AI-built app is safe to launch, add tests before changing it, or make a prototype production-ready, even with all the facts given. Use for \"I''m scared to change it\" or \"is it safe to launch\". Old, large codebase nobody dares touch: remove-technical-debt."
+      "description": "Load before you judge if an AI-built app is safe to launch, add tests before changing it, or make a prototype production-ready, even with all the facts given. Use for \"I''m scared to change it\" or \"is it safe to launch\". Old, large codebase nobody dares touch: remove-technical-debt.",
+      "zh": "判断 AI 构建的应用能否上线，补测试并达到生产可用"
     },
     "improve-retention": {
       "name": "improve-retention",
-      "description": "Load before you find out why users quit or churn, fix onboarding or a first session, or make a key step easier, even with all the facts given. Use for \"people sign up but don''t stick around\" or \"they ignore our notifications\". Streaks, rewards, engagement loops: hooked-ux."
+      "description": "Load before you find out why users quit or churn, fix onboarding or a first session, or make a key step easier, even with all the facts given. Use for \"people sign up but don''t stick around\" or \"they ignore our notifications\". Streaks, rewards, engagement loops: hooked-ux.",
+      "zh": "找出用户流失原因，改进新手引导和首次使用"
     },
     "improve-website": {
       "name": "improve-website",
-      "description": "Load before you find out why a live website underperforms or loads slowly, fix its message, layout, text or speed, or rank the fixes, even with all the facts given. Use for \"visitors leave\" or \"nobody understands what we do\". Clear page but weak offer or lead capture: grow-website."
+      "description": "Load before you find out why a live website underperforms or loads slowly, fix its message, layout, text or speed, or rank the fixes, even with all the facts given. Use for \"visitors leave\" or \"nobody understands what we do\". Clear page but weak offer or lead capture: grow-website.",
+      "zh": "找出线上网站表现差或加载慢的原因并排序修复"
     },
     "influence-psychology": {
       "name": "influence-psychology",
-      "description": "Load before you make copy, a page or a product flow more persuasive, add testimonials, trust signals or urgency, or judge if a sales tactic is fair, even with all the facts given. Use for \"why don''t users convert\" or \"get more people to say yes\". For a deal or a raise: negotiation."
+      "description": "Load before you make copy, a page or a product flow more persuasive, add testimonials, trust signals or urgency, or judge if a sales tactic is fair, even with all the facts given. Use for \"why don''t users convert\" or \"get more people to say yes\". For a deal or a raise: negotiation.",
+      "zh": "让文案、页面或流程更有说服力并判断销售手法是否公平"
     },
     "inspired-product": {
       "name": "inspired-product",
-      "description": "Load before you judge a product idea, plan a roadmap, staff product teams or write a product vision, even when the user supplies all the facts. Use for \"our roadmap is just a feature list\" or \"should we build this\". For a weekly customer research habit, see continuous-discovery."
+      "description": "Load before you judge a product idea, plan a roadmap, staff product teams or write a product vision, even when the user supplies all the facts. Use for \"our roadmap is just a feature list\" or \"should we build this\". For a weekly customer research habit, see continuous-discovery.",
+      "zh": "评估产品想法、规划路线图并撰写产品愿景"
     },
     "ios-hig-design": {
       "name": "ios-hig-design",
-      "description": "Load before you design or review a native iPhone or iPad screen, choose tabs, sheets or navigation, or plan widgets, icons, permission prompts or accessibility, even with all the facts given. Use for \"make my app feel native\" or \"review my SwiftUI screen\". For web: refactoring-ui."
+      "description": "Load before you design or review a native iPhone or iPad screen, choose tabs, sheets or navigation, or plan widgets, icons, permission prompts or accessibility, even with all the facts given. Use for \"make my app feel native\" or \"review my SwiftUI screen\". For web: refactoring-ui.",
+      "zh": "设计或审查原生 iPhone、iPad 界面、导航和小组件"
     },
     "jobs-to-be-done": {
       "name": "jobs-to-be-done",
-      "description": "Load before you explain why customers buy, switch or leave, work out what they use instead, or decide which need a product or feature serves, even with all the facts given. Use for \"why do people churn\" or \"why did they pick a competitor\". Wording interview questions: mom-test."
+      "description": "Load before you explain why customers buy, switch or leave, work out what they use instead, or decide which need a product or feature serves, even with all the facts given. Use for \"why do people churn\" or \"why did they pick a competitor\". Wording interview questions: mom-test.",
+      "zh": "解释客户为何购买、转换或离开，明确产品服务的需求"
     },
     "lean-analytics": {
       "name": "lean-analytics",
-      "description": "Load before you pick a startup''s key metric, set its target, judge if a number is good, or review a dashboard, even with all the numbers given. Use for \"which KPIs should we track\", \"is our churn good\", \"do we have product-market fit\". To fix weak retention: improve-retention."
+      "description": "Load before you pick a startup''s key metric, set its target, judge if a number is good, or review a dashboard, even with all the numbers given. Use for \"which KPIs should we track\", \"is our churn good\", \"do we have product-market fit\". To fix weak retention: improve-retention.",
+      "zh": "选定创业公司的关键指标和目标，审查数据看板"
     },
     "lean-startup": {
       "name": "lean-startup",
-      "description": "Load before you scope a first version, test a business idea cheaply, judge if early growth is real, or decide whether to change direction, even with all facts given. Use for \"what should the MVP include\", \"is this traction real\", \"should we pivot\". 5-day prototype test: design-sprint."
+      "description": "Load before you scope a first version, test a business idea cheaply, judge if early growth is real, or decide whether to change direction, even with all facts given. Use for \"what should the MVP include\", \"is this traction real\", \"should we pivot\". 5-day prototype test: design-sprint.",
+      "zh": "确定首个版本范围，低成本验证想法并决定是否转向"
     },
     "lean-ux": {
       "name": "lean-ux",
-      "description": "Load before you settle a design debate, turn a design idea into a quick test, run a group sketching session, or fit user research into sprints, even with all the facts given. Use for \"we keep arguing about designs\", \"nobody reads our specs\". Business idea or MVP: lean-startup."
+      "description": "Load before you settle a design debate, turn a design idea into a quick test, run a group sketching session, or fit user research into sprints, even with all the facts given. Use for \"we keep arguing about designs\", \"nobody reads our specs\". Business idea or MVP: lean-startup.",
+      "zh": "化解设计争论，把想法变成快速测试并组织草图会"
     },
     "made-to-stick": {
       "name": "made-to-stick",
-      "description": "Load before you write or review a pitch, talk, tagline or announcement, explain an idea to non-experts, or make a dull message memorable, even with all the facts given. Use for \"nobody remembers our pitch\", \"my presentation is boring\". Overall website message: storybrand-messaging."
+      "description": "Load before you write or review a pitch, talk, tagline or announcement, explain an idea to non-experts, or make a dull message memorable, even with all the facts given. Use for \"nobody remembers our pitch\", \"my presentation is boring\". Overall website message: storybrand-messaging.",
+      "zh": "撰写或审查演讲、标语和公告，让信息易懂好记"
     },
     "microinteractions": {
       "name": "microinteractions",
-      "description": "Load before you design a button, toggle or loading state, show errors as people type, add undo, vibration or pull-to-refresh, or review how a control responds, even just one. Use for \"the interface feels dead\", \"what to show while it loads\". Static visual polish: refactoring-ui."
+      "description": "Load before you design a button, toggle or loading state, show errors as people type, add undo, vibration or pull-to-refresh, or review how a control responds, even just one. Use for \"the interface feels dead\", \"what to show while it loads\". Static visual polish: refactoring-ui.",
+      "zh": "设计按钮、开关、加载状态、撤销等微交互"
     },
     "mom-test": {
       "name": "mom-test",
-      "description": "Load before you write or review customer interview questions, tell real interest from politeness, or find people to ask, even with full notes. Use for \"validate my idea\", \"are these questions leading\", \"they said they''d buy but didn''t\". Why people buy or leave: jobs-to-be-done."
+      "description": "Load before you write or review customer interview questions, tell real interest from politeness, or find people to ask, even with full notes. Use for \"validate my idea\", \"are these questions leading\", \"they said they''d buy but didn''t\". Why people buy or leave: jobs-to-be-done.",
+      "zh": "撰写或审查客户访谈问题，分辨真实兴趣与客套"
     },
     "monetizing-innovation": {
       "name": "monetizing-innovation",
-      "description": "Load before you set or review a price, sort features into plans, choose freemium or a free trial, or test what customers will pay, even with all facts given. Use for \"how much should we charge\", \"should we raise prices\". Guarantees, bonuses, offer wording: hundred-million-offers."
+      "description": "Load before you set or review a price, sort features into plans, choose freemium or a free trial, or test what customers will pay, even with all facts given. Use for \"how much should we charge\", \"should we raise prices\". Guarantees, bonuses, offer wording: hundred-million-offers.",
+      "zh": "设定或审查定价，划分套餐，选择免费增值或试用"
     },
     "negotiation": {
       "name": "negotiation",
-      "description": "Load before you ask for a raise, answer a job offer, negotiate a vendor or contract price, settle a pricing dispute, or plan a difficult conversation, even with all the facts given. Use for \"how do I ask for a raise\", \"they won''t budge\". Persuasive copy: influence-psychology."
+      "description": "Load before you ask for a raise, answer a job offer, negotiate a vendor or contract price, settle a pricing dispute, or plan a difficult conversation, even with all the facts given. Use for \"how do I ask for a raise\", \"they won''t budge\". Persuasive copy: influence-psychology.",
+      "zh": "准备加薪、工作 offer、供应商价格等谈判"
     },
     "obviously-awesome": {
       "name": "obviously-awesome",
-      "description": "Load before you decide what a product is, who it is for or what to compare it with, pick its market category, or review its positioning, even with all the facts given. Use for \"people don''t understand what we do\", \"how are we different\". Writing website copy: storybrand-messaging."
+      "description": "Load before you decide what a product is, who it is for or what to compare it with, pick its market category, or review its positioning, even with all the facts given. Use for \"people don''t understand what we do\", \"how are we different\". Writing website copy: storybrand-messaging.",
+      "zh": "确定产品定位、目标用户、对比对象和市场品类"
     },
     "one-page-marketing": {
       "name": "one-page-marketing",
-      "description": "Load before you write or review a small business marketing plan, pick a target customer, choose channels or fix follow-up and referrals, even when given all the facts. Use for \"we need a marketing plan\" or \"leads go cold\". For one page that doesn''t convert: cro-methodology."
+      "description": "Load before you write or review a small business marketing plan, pick a target customer, choose channels or fix follow-up and referrals, even when given all the facts. Use for \"we need a marketing plan\" or \"leads go cold\". For one page that doesn''t convert: cro-methodology.",
+      "zh": "撰写或审查小企业营销计划，选客户、渠道和跟进方式"
     },
     "pragmatic-programmer": {
       "name": "pragmatic-programmer",
-      "description": "Load before you estimate a software project, choose what to build first, judge whether a vendor or database choice locks you in, or review a technical plan, even when given all the facts. Use for \"how long will this take\" or \"are we locked in\". For code readability, see clean-code."
+      "description": "Load before you estimate a software project, choose what to build first, judge whether a vendor or database choice locks you in, or review a technical plan, even when given all the facts. Use for \"how long will this take\" or \"are we locked in\". For code readability, see clean-code.",
+      "zh": "估算软件项目、决定先做什么并评估技术锁定风险"
     },
     "predictable-revenue": {
       "name": "predictable-revenue",
-      "description": "Load before you build or review an outbound B2B sales team, split prospecting from closing, write cold emails, or work out how many reps and leads you need, even when given all the facts. Use for \"fill my pipeline\" or \"set up an SDR team\". For persuasion, see influence-psychology."
+      "description": "Load before you build or review an outbound B2B sales team, split prospecting from closing, write cold emails, or work out how many reps and leads you need, even when given all the facts. Use for \"fill my pipeline\" or \"set up an SDR team\". For persuasion, see influence-psychology.",
+      "zh": "组建或审查 B2B 外呼销售团队，撰写冷邮件"
     },
     "refactoring-patterns": {
       "name": "refactoring-patterns",
-      "description": "Load before you restructure, merge or split working code, or approve somebody''s cleanup, even when the user pastes all of it. Use for \"refactor this\", \"remove this duplication\" or \"is this tidy-up safe to merge\". Needs tests; if the code has none, see working-with-legacy-code."
+      "description": "Load before you restructure, merge or split working code, or approve somebody''s cleanup, even when the user pastes all of it. Use for \"refactor this\", \"remove this duplication\" or \"is this tidy-up safe to merge\". Needs tests; if the code has none, see working-with-legacy-code.",
+      "zh": "重构、合并或拆分可运行的代码，或审查他人的整理"
     },
     "refactoring-ui": {
       "name": "refactoring-ui",
-      "description": "Load before you restyle, build or review a web screen, fix its layout, spacing, contrast or clutter, choose or repair its colors, or add dark mode, even with all the facts given. Use for \"make this look better\", \"my UI looks off\" or \"tidy this dashboard\". People get lost: ux-heuristics."
+      "description": "Load before you restyle, build or review a web screen, fix its layout, spacing, contrast or clutter, choose or repair its colors, or add dark mode, even with all the facts given. Use for \"make this look better\", \"my UI looks off\" or \"tidy this dashboard\". People get lost: ux-heuristics.",
+      "zh": "重新设计 Web 界面的布局、间距、对比度和配色"
     },
     "release-it": {
       "name": "release-it",
-      "description": "Load before you set timeouts, retries, health checks or alerts, plan a deploy or migration without downtime, restart a crashed system, or prevent or review outages, even with all facts given. Use for \"one slow API took down our app\" or \"it crashes under load\". Sizing: system-design."
+      "description": "Load before you set timeouts, retries, health checks or alerts, plan a deploy or migration without downtime, restart a crashed system, or prevent or review outages, even with all facts given. Use for \"one slow API took down our app\" or \"it crashes under load\". Sizing: system-design.",
+      "zh": "设置超时、重试、健康检查，规划零停机部署"
     },
     "remove-technical-debt": {
       "name": "remove-technical-debt",
-      "description": "Load before you pay down technical debt in a big old codebase, judge a rewrite, switch from an old system to new code, or test code the team fears, even with all the facts given. Use for \"every change breaks something\" or \"should we rewrite it\". Young AI prototype: improve-code-quality."
+      "description": "Load before you pay down technical debt in a big old codebase, judge a rewrite, switch from an old system to new code, or test code the team fears, even with all the facts given. Use for \"every change breaks something\" or \"should we rewrite it\". Young AI prototype: improve-code-quality.",
+      "zh": "偿还大型旧代码库的技术债，评估重写和迁移"
     },
     "scorecard-marketing": {
       "name": "scorecard-marketing",
-      "description": "Load before you plan, write or review a quiz, assessment or calculator that wins leads, score its answers or word its result page, even when given all the facts. Use for \"build a quiz for my website\" or \"nobody downloads our PDF\". To fix a normal landing page, see cro-methodology."
+      "description": "Load before you plan, write or review a quiz, assessment or calculator that wins leads, score its answers or word its result page, even when given all the facts. Use for \"build a quiz for my website\" or \"nobody downloads our PDF\". To fix a normal landing page, see cro-methodology.",
+      "zh": "规划或审查获客用的测验、评估或计算器"
     },
     "software-design-philosophy": {
       "name": "software-design-philosophy",
-      "description": "Load before you design or review a module, class or API, split or merge classes, or judge if an abstraction or layer is worth it, even when given all the facts. Use for \"this API is too complex\", \"over-engineered\" or \"too many small classes\". Line-level readability: clean-code."
+      "description": "Load before you design or review a module, class or API, split or merge classes, or judge if an abstraction or layer is worth it, even when given all the facts. Use for \"this API is too complex\", \"over-engineered\" or \"too many small classes\". Line-level readability: clean-code.",
+      "zh": "设计或审查模块、类和 API，判断抽象是否值得"
     },
     "steve-jobs-design-review": {
       "name": "steve-jobs-design-review",
-      "description": "Load before you judge whether a product, design or roadmap is good enough, give a blunt design review or choose which features to cut, even when given all the facts. Use for \"is this good enough to ship?\" or \"what would Steve Jobs do?\". To list usability problems: ux-heuristics."
+      "description": "Load before you judge whether a product, design or roadmap is good enough, give a blunt design review or choose which features to cut, even when given all the facts. Use for \"is this good enough to ship?\" or \"what would Steve Jobs do?\". To list usability problems: ux-heuristics.",
+      "zh": "以 Steve Jobs 式标准直率评审产品设计并决定砍掉什么"
     },
     "storybrand-messaging": {
       "name": "storybrand-messaging",
-      "description": "Load before you write or review website copy, a one-liner, an elevator pitch or welcome emails, even when the user supplies all the facts. Use for \"people don''t understand what we do\", \"rewrite my homepage\" or \"our copy is all about us\". To pick a market category: obviously-awesome."
+      "description": "Load before you write or review website copy, a one-liner, an elevator pitch or welcome emails, even when the user supplies all the facts. Use for \"people don''t understand what we do\", \"rewrite my homepage\" or \"our copy is all about us\". To pick a market category: obviously-awesome.",
+      "zh": "撰写或审查网站文案、一句话介绍和欢迎邮件"
     },
     "system-design": {
       "name": "system-design",
-      "description": "Load before you plan servers, databases, caches or queues, size them for growth, or review a system design, even when the user supplies all the facts. Use for \"will this scale\", \"how many servers do we need\" or \"system design interview\". Database choice or data races: ddia-systems."
+      "description": "Load before you plan servers, databases, caches or queues, size them for growth, or review a system design, even when the user supplies all the facts. Use for \"will this scale\", \"how many servers do we need\" or \"system design interview\". Database choice or data races: ddia-systems.",
+      "zh": "规划服务器、数据库、缓存和队列并审查系统设计"
     }
   }
 }

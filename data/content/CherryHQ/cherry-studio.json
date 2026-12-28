@@ -2,7 +2,8 @@
   "skills": {
     ".agents/skills/agent-notes": {
       "name": "agent-notes",
-      "description": "Use when deciding whether a Cherry Studio change needs an Agent Note, authoring or reviewing a Spec, recording a durable bug-fix decision, moving a note between proposed/implemented/rejected/archived, or checking supersession and stacked Spec approval."
+      "description": "Use when deciding whether a Cherry Studio change needs an Agent Note, creating, revising, or reviewing a Spec, recording a durable bug-fix decision, moving a note between proposed/implemented/rejected/archived, or checking supersession and stacked Spec approval.",
+      "zh": "判断改动是否需要 Agent Note，并维护 Spec"
     },
     ".agents/skills/cherry-electron-dev": {
       "name": "cherry-electron-dev",
@@ -46,35 +47,43 @@
     },
     ".agents/skills/gh-create-pr": {
       "name": "gh-create-pr",
-      "description": "Create or update GitHub pull requests using the repository-required workflow and template compliance. Use when asked to create/open/update a PR so the assistant reads `.github/pull_request_template.md`, fills every template section, preserves markdown structure exactly, and marks missing data as…"
+      "description": "Create or update GitHub pull requests using the repository-required workflow and template compliance. Use when asked to create/open/update a PR so the assistant reads `.github/pull_request_template.md`, fills every template section, preserves markdown structure exactly, and marks missing data as…",
+      "zh": "按仓库规定的流程和模板创建或更新 GitHub PR"
     },
     ".agents/skills/gh-pr-review": {
       "name": "gh-pr-review",
-      "description": "Automated Cherry Studio review for local branches, PRs, commits, files, architecture docs, and repository skills. Use for code or documentation reviews that need project-specific naming, main/renderer/shared placement and dependency rules, IpcApi and DataApi boundaries, lifecycle/service ownership,…"
+      "description": "Automated Cherry Studio review for local branches, PRs, commits, files, architecture docs, and repository skills. Use for code or documentation reviews that need project-specific naming, main/renderer/shared placement and dependency rules, IpcApi and DataApi boundaries, lifecycle/service ownership,…",
+      "zh": "针对 Cherry Studio 项目规范自动审查代码和文档"
     },
     ".agents/skills/gh-stack": {
       "name": "gh-stack",
-      "description": "Manage Cherry Studio stacked branches and pull requests with the GitHub gh-stack extension. Use for planning, creating, inspecting, rebasing, syncing, linking, or recovering a stack of dependent PRs."
+      "description": "Manage Cherry Studio stacked branches and pull requests with the GitHub gh-stack extension. Use for planning, creating, inspecting, rebasing, syncing, linking, or recovering a stack of dependent PRs.",
+      "zh": "用 gh-stack 扩展管理 Cherry Studio 的堆叠分支和 PR"
     },
     ".agents/skills/prepare-release": {
       "name": "prepare-release",
-      "description": "Prepare a new release by collecting commits, generating bilingual release notes, updating version files, and creating a release branch. Use when asked to prepare/create a release, bump version, or run `/prepare-release`."
+      "description": "Prepare a new release by collecting commits, generating bilingual release notes, updating version files, and creating a release branch. Use when asked to prepare/create a release, bump version, or run `/prepare-release`.",
+      "zh": "准备发布：汇总提交、生成双语发布说明、更新版本号并建分支"
     },
     ".agents/skills/product-guide": {
       "name": "product-guide",
-      "description": "Design, build, or review a one-time in-app guide in Cherry Studio — a spotlight coachmark on a moved entry point, a changed default, or a capability users would not find, or a dialog that introduces newly unlocked content. Use when a change moves UI, changes a default users rely on, or ships…"
+      "description": "Design, build, or review a one-time in-app guide in Cherry Studio — a spotlight coachmark on a moved entry point, a changed default, or a capability users would not find, or a dialog that introduces newly unlocked content. Use when a change moves UI, changes a default users rely on, or ships…",
+      "zh": "设计、实现或审查 Cherry Studio 中的一次性应用内引导"
     },
     ".agents/skills/translate-docs": {
       "name": "translate-docs",
-      "description": "Use when explicitly asked to translate, backfill, reconcile, rename, or delete paired Cherry Studio repository documentation in English and Simplified Chinese, including Phase 3 domain-by-domain translation work."
+      "description": "Use when explicitly asked to translate, backfill, reconcile, rename, or delete paired Cherry Studio repository documentation in English and Simplified Chinese, including Phase 3 domain-by-domain translation work.",
+      "zh": "翻译和同步 Cherry Studio 中英双语仓库文档"
     },
     ".agents/skills/vercel-react-best-practices": {
       "name": "vercel-react-best-practices",
-      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle…"
+      "description": "React and Next.js performance optimization guidelines from Vercel Engineering. This skill should be used when writing, reviewing, or refactoring React/Next.js code to ensure optimal performance patterns. Triggers on tasks involving React components, Next.js pages, data fetching, bundle…",
+      "zh": "Vercel 团队的 React 与 Next.js 性能优化指南"
     },
     ".agents/skills/verification": {
       "name": "verification",
-      "description": "Verify a Cherry Studio change from a reproducible scenario through evidence a reviewer can rerun. Use when reproducing a bug, validating an implementation or PR claim, checking an affected contract, capturing a screenshot or recording, diagnosing a performance symptom, measuring a performance…"
+      "description": "Verify a Cherry Studio change from a reproducible scenario through evidence a reviewer can rerun. Use when reproducing a bug, validating an implementation or PR claim, checking an affected contract, capturing a screenshot or recording, diagnosing a performance symptom, measuring a performance…",
+      "zh": "从可复现场景出发验证 Cherry Studio 改动并留下可重跑证据"
     },
     "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-assistant-guide": {
       "name": "cherry-assistant-guide",
@@ -82,7 +91,8 @@
     },
     "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-doctor": {
       "name": "cherry-doctor",
-      "description": "Analyze a System Doctor report or a failed message in the dedicated Cherry Doctor session. Verify the failing stage before proposing a bounded fix."
+      "description": "Analyze a System Doctor report or a failed message in the dedicated Cherry Doctor session. Verify the failing stage before proposing a bounded fix.",
+      "zh": "分析 System Doctor 报告或失败消息，确认故障环节后提出修复"
     },
     "resources/builtin-agents/cherry-assistant/.claude/skills/cherry-skill-marketplace": {
       "name": "cherry-skill-marketplace",
@@ -94,7 +104,8 @@
     },
     "resources/builtin-agents/cherry-assistant/.claude/skills/claude-automation-recommender": {
       "name": "claude-automation-recommender",
-      "description": "Recommend Claude Code automations (hooks, subagents, skills, plugins, MCP) and review an existing setup."
+      "description": "Recommend Claude Code automations (hooks, subagents, skills, plugins, MCP) and review an existing setup.",
+      "zh": "推荐 Claude Code 自动化（hooks、MCP 等）并审查现有配置"
     },
     "resources/builtin-agents/cherry-assistant/.claude/skills/faq-collector": {
       "name": "faq-collector",
@@ -110,99 +121,123 @@
     },
     "resources/code-cli-skills/code-mate-antigravity": {
       "name": "code-mate-antigravity",
-      "description": "Run Antigravity CLI non-interactively for coding tasks. Use when the user asks to delegate work to Antigravity."
+      "description": "Run Antigravity CLI non-interactively for coding tasks. Use when the user asks to delegate work to Antigravity.",
+      "zh": "以非交互方式运行 Antigravity CLI 完成编码任务"
     },
     "resources/code-cli-skills/code-mate-deepseek-harness": {
       "name": "code-mate-deepseek-harness",
-      "description": "Run DeepSeek Harness non-interactively for coding tasks. Use when the user asks to delegate work to it."
+      "description": "Run DeepSeek Harness non-interactively for coding tasks. Use when the user asks to delegate work to it.",
+      "zh": "以非交互方式运行 DeepSeek Harness 完成编码任务"
     },
     "resources/code-cli-skills/code-mate-github-copilot": {
       "name": "code-mate-github-copilot",
-      "description": "Run GitHub Copilot CLI non-interactively for coding tasks. Use when the user asks to delegate work to Copilot."
+      "description": "Run GitHub Copilot CLI non-interactively for coding tasks. Use when the user asks to delegate work to Copilot.",
+      "zh": "以非交互方式运行 GitHub Copilot CLI 完成编码任务"
     },
     "resources/code-cli-skills/code-mate-hermes": {
       "name": "code-mate-hermes",
-      "description": "Run Hermes Agent non-interactively for local coding tasks. Use when the user asks to delegate work to Hermes."
+      "description": "Run Hermes Agent non-interactively for local coding tasks. Use when the user asks to delegate work to Hermes.",
+      "zh": "以非交互方式运行 Hermes Agent 完成本地编码任务"
     },
     "resources/code-cli-skills/code-mate-kimi-code": {
       "name": "code-mate-kimi-code",
-      "description": "Run Kimi Code non-interactively for coding tasks. Use when the user asks to delegate work to Kimi Code."
+      "description": "Run Kimi Code non-interactively for coding tasks. Use when the user asks to delegate work to Kimi Code.",
+      "zh": "以非交互方式运行 Kimi Code 完成编码任务"
     },
     "resources/code-cli-skills/code-mate-minimax-code": {
       "name": "code-mate-minimax-code",
-      "description": "Run MiniMax Code non-interactively for coding tasks. Use when the user asks to delegate work to MiniMax Code."
+      "description": "Run MiniMax Code non-interactively for coding tasks. Use when the user asks to delegate work to MiniMax Code.",
+      "zh": "以非交互方式运行 MiniMax Code 完成编码任务"
     },
     "resources/code-cli-skills/code-mate-omp": {
       "name": "code-mate-omp",
-      "description": "Run OMP non-interactively for repository tasks. Use when the user asks to delegate analysis or implementation to OMP."
+      "description": "Run OMP non-interactively for repository tasks. Use when the user asks to delegate analysis or implementation to OMP.",
+      "zh": "以非交互方式运行 OMP 完成仓库分析或实现任务"
     },
     "resources/code-cli-skills/code-mate-openclaw": {
       "name": "code-mate-openclaw",
-      "description": "Run the local OpenClaw agent non-interactively. Use when the user asks to delegate a bounded task to OpenClaw."
+      "description": "Run the local OpenClaw agent non-interactively. Use when the user asks to delegate a bounded task to OpenClaw.",
+      "zh": "以非交互方式运行本地 OpenClaw agent 完成任务"
     },
     "resources/code-cli-skills/code-mate-pi": {
       "name": "code-mate-pi",
-      "description": "Run Pi non-interactively for repository tasks. Use when the user asks to delegate analysis or implementation to Pi."
+      "description": "Run Pi non-interactively for repository tasks. Use when the user asks to delegate analysis or implementation to Pi.",
+      "zh": "以非交互方式运行 Pi 完成仓库分析或实现任务"
     },
     "resources/code-cli-skills/code-mate-qoder": {
       "name": "code-mate-qoder",
-      "description": "Run the Qoder CLI non-interactively with structured output. Use when the user asks to delegate a coding task to Qoder."
+      "description": "Run the Qoder CLI non-interactively with structured output. Use when the user asks to delegate a coding task to Qoder.",
+      "zh": "以非交互方式运行 Qoder CLI 并输出结构化结果"
     },
     "resources/code-cli-skills/code-mate-qwen-code": {
       "name": "code-mate-qwen-code",
-      "description": "Run Qwen Code non-interactively for coding tasks. Use when the user asks to delegate work to Qwen Code."
+      "description": "Run Qwen Code non-interactively for coding tasks. Use when the user asks to delegate work to Qwen Code.",
+      "zh": "以非交互方式运行 Qwen Code 完成编码任务"
     },
     "resources/skills/cherry-agent-collaboration": {
       "name": "cherry-agent-collaboration",
-      "description": "Find, read and rename sessions, contact other Agents and track delegated tasks."
+      "description": "Find, read and rename sessions, contact other Agents and track delegated tasks.",
+      "zh": "查找、读取和重命名会话，联系其他 Agent 并追踪委派任务"
     },
     "resources/skills/cherry-agent-management": {
       "name": "cherry-agent-management",
-      "description": "Configure Agents, create Assistants and connect or troubleshoot messaging channels."
+      "description": "Configure Agents, create Assistants and connect or troubleshoot messaging channels.",
+      "zh": "配置 Agent、创建助手，连接或排查消息渠道"
     },
     "resources/skills/cherry-browser": {
       "name": "cherry-browser",
-      "description": "Control the user''s visible Agent browser: navigate, click, type, screenshot, debug. Needs the Browser setting."
+      "description": "Control the user''s visible Agent browser: navigate, click, type, screenshot, debug. Needs the Browser setting.",
+      "zh": "控制用户可见的 Agent 浏览器：导航、点击、输入、截图、调试"
     },
     "resources/skills/cherry-cli-manager": {
       "name": "cherry-cli-manager",
-      "description": "Find, install or troubleshoot reusable command-line tools managed by Cherry."
+      "description": "Find, install or troubleshoot reusable command-line tools managed by Cherry.",
+      "zh": "查找、安装或排查由 Cherry 管理的命令行工具"
     },
     "resources/skills/cherry-computer": {
       "name": "cherry-computer",
-      "description": "Drive native apps via Computer Use: locate controls, inspect, type, click and verify. Requires OS permission."
+      "description": "Drive native apps via Computer Use: locate controls, inspect, type, click and verify. Requires OS permission.",
+      "zh": "通过 Computer Use 操作原生应用：定位控件、输入、点击并验证"
     },
     "resources/skills/cherry-knowledge-base": {
       "name": "cherry-knowledge-base",
-      "description": "Search, read and manage authorized Cherry knowledge bases and cite private documents."
+      "description": "Search, read and manage authorized Cherry knowledge bases and cite private documents.",
+      "zh": "搜索、读取和管理已授权的 Cherry 知识库并引用私有文档"
     },
     "resources/skills/cherry-notifications": {
       "name": "cherry-notifications",
-      "description": "Send a requested message or workspace file to the recipients authorized for this turn."
+      "description": "Send a requested message or workspace file to the recipients authorized for this turn.",
+      "zh": "把消息或工作区文件发送给本轮已授权的接收人"
     },
     "resources/skills/cherry-schedules": {
       "name": "cherry-schedules",
-      "description": "Create, change, pause, or troubleshoot Cherry scheduled jobs and their delivery using cron."
+      "description": "Create, change, pause, or troubleshoot Cherry scheduled jobs and their delivery using cron.",
+      "zh": "用 cron 创建、修改、暂停或排查 Cherry 定时任务"
     },
     "resources/skills/cherry-web-search": {
       "name": "cherry-web-search",
-      "description": "Research online facts and retrieve selected public pages with Cherry web tools."
+      "description": "Research online facts and retrieve selected public pages with Cherry web tools.",
+      "zh": "用 Cherry 网络工具查找在线资料并获取公开网页"
     },
     "resources/skills/find-skills": {
       "name": "find-skills",
-      "description": "Find and install agent skills when the user asks for a capability that may already exist as a skill."
+      "description": "Find and install agent skills when the user asks for a capability that may already exist as a skill.",
+      "zh": "查找并安装可能已有的 agent skill"
     },
     "resources/skills/office-transform": {
       "name": "office-transform",
-      "description": "Extract or edit a selection from xlsx, docx, pdf, or pptx into a new file; the source is never modified."
+      "description": "Extract or edit a selection from xlsx, docx, pdf, or pptx into a new file; the source is never modified.",
+      "zh": "从 xlsx、docx、pdf、pptx 中提取或编辑选区到新文件，不改原文件"
     },
     "resources/skills/skill-creator": {
       "name": "skill-creator",
-      "description": "Create, edit, evaluate, and optimize skills, including benchmarking and description tuning for better triggering."
+      "description": "Create, edit, evaluate, and optimize skills, including benchmarking and description tuning for better triggering.",
+      "zh": "创建、编辑、评测和优化 skill，含基准测试和描述调优"
     },
     "tests/e2e/regression/fixtures/skill-sample": {
       "name": "skill-sample",
-      "description": "A QA sample skill. Use when the user asks to use skill-sample."
+      "description": "A QA sample skill. Use when the user asks to use skill-sample.",
+      "zh": "供 QA 使用的示例 skill"
     }
   }
 }

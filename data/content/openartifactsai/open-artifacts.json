@@ -2,59 +2,93 @@
   "skills": {
     "artifact-types/data": {
       "name": "data",
-      "description": "Make and change a Data artifact: a dashboard, metrics page, KPI tracker, scorecard, data visualization or recurring report, as a page or scroll story of charts, numbers and tables that works itself out again each time someone opens it, from live queries on the person's MCP connectors, uploaded…"
+      "description": "Make and change a Data artifact: a dashboard, metrics page, KPI tracker, scorecard, data visualization or recurring report, as a page or scroll story of charts, numbers and tables that works itself out again each time someone opens it, from live queries on the person's MCP connectors, uploaded…",
+      "zh": "制作和修改 Data artifact：仪表盘、指标页、KPI 追踪或定期报告"
     },
     "artifact-types/design": {
       "name": "design",
-      "description": "Make and revise designs in the Design (canvas) format as local files: project/canvas.json places artboards on an infinite canvas, and each artboard is one live .dc.html Design Component file. A local page shows the artboards side by side and lets people move them, retype copy, adjust tweaks and…"
+      "description": "Make and revise designs in the Design (canvas) format as local files: project/canvas.json places artboards on an infinite canvas, and each artboard is one live .dc.html Design Component file. A local page shows the artboards side by side and lets people move them, retype copy, adjust tweaks and…",
+      "zh": "以本地文件制作和修改 Design 画布格式的设计"
     },
     "artifact-types/design-system": {
       "name": "design-system",
-      "description": "Create and revise design systems in the Design System artifact format (project/design-system.json, tokens.json, a README brand book, component previews, fonts and asset groups) as local files, then open them in a local design-system page where the user can browse and edit tokens, type, components…"
+      "description": "Create and revise design systems in the Design System artifact format (project/design-system.json, tokens.json, a README brand book, component previews, fonts and asset groups) as local files, then open them in a local design-system page where the user can browse and edit tokens, type, components…",
+      "zh": "以本地文件创建和修改 Design System 格式的设计系统"
     },
     "artifact-types/docs": {
       "name": "docs",
-      "description": "Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures, charts and diagrams) whose characters carry ids, with chips…"
+      "description": "Make and revise a living doc in the Docs format as a local folder: doc/doc.json names the doc, its tabs and its dropdown lists, and each tab is a tree of blocks (headings, paragraphs, lists and checklists, tables, code, quotes, pictures, charts and diagrams) whose characters carry ids, with chips…",
+      "zh": "以本地文件夹制作和修改 Docs 格式的文档"
     },
     "artifact-types/motion": {
       "name": "motion",
-      "description": "Create or edit a Motion artifact, a short animated film with editable scenes and sound. Use for an explainer, demo, launch, social video, title sequence, animated story, original illustrated characters, a cut from supplied footage, a script for a recording or a request from a film's page. Use when…"
+      "description": "Create or edit a Motion artifact, a short animated film with editable scenes and sound. Use for an explainer, demo, launch, social video, title sequence, animated story, original illustrated characters, a cut from supplied footage, a script for a recording or a request from a film's page. Use when…",
+      "zh": "创建或编辑 Motion artifact：带可编辑场景和声音的短动画"
     },
     "artifact-types/page": {
       "name": "page",
-      "description": "Make a free page: one complete HTML document you write yourself, kept as index.html in the artifact's folder with any files it needs beside it, opened as a live local page the person can use and comment on. The page can keep a small shared database, store files people add, hand the viewer a file to…"
+      "description": "Make a free page: one complete HTML document you write yourself, kept as index.html in the artifact's folder with any files it needs beside it, opened as a live local page the person can use and comment on. The page can keep a small shared database, store files people add, hand the viewer a file to…",
+      "zh": "自己写一份完整 HTML 作为自由页面，可本地打开使用和评论"
     },
     "artifact-types/sheets": {
       "name": "sheets",
-      "description": "Make, read and change a Sheet: a shared spreadsheet (cells, formulas, several sheets, formats, tables, dropdowns, conditional formats and charts) that people fill in by hand in its page and that you read and fill in too, through this type's read and update calls. Use when someone asks for a…"
+      "description": "Make, read and change a Sheet: a shared spreadsheet (cells, formulas, several sheets, formats, tables, dropdowns, conditional formats and charts) that people fill in by hand in its page and that you read and fill in too, through this type's read and update calls. Use when someone asks for a…",
+      "zh": "制作、读取和修改共享电子表格 Sheet"
     },
     "artifact-types/slides": {
       "name": "slides",
-      "description": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/<id>.html) on a 1920×1080 canvas by default, with portrait, print and custom sizes. Use classes sharing…"
+      "description": "Make and revise presentation decks in the Slides format as local files: project/deck.json holds the title, slide order, outline and typefaces, and each slide is one HTML file (project/slides/<id>.html) on a 1920×1080 canvas by default, with portrait, print and custom sizes. Use classes sharing…",
+      "zh": "以本地文件制作和修改 Slides 格式的演示文稿"
     },
     "artifact-types/whiteboard": {
       "name": "whiteboard",
-      "description": "Make and change a Whiteboard: a shared, infinite board where people and the agent lay out thinking together with sticky notes, shapes, sections, text, arrows, pen lines, pictures, tables, stickers, link cards and small working embeds. Its content is the board's own document store (small JSON…"
+      "description": "Make and change a Whiteboard: a shared, infinite board where people and the agent lay out thinking together with sticky notes, shapes, sections, text, arrows, pen lines, pictures, tables, stickers, link cards and small working embeds. Its content is the board's own document store (small JSON…",
+      "zh": "制作和修改共享无限白板 Whiteboard"
     },
     "e2e/fixtures/site-type/team-poll": {
       "name": "team-poll",
-      "description": "A synthetic poll type for the e2e tests; votes and the question live in its database."
+      "description": "A synthetic poll type for the e2e tests; votes and the question live in its database.",
+      "zh": "供 e2e 测试用的合成投票类型，问题和投票存在数据库里"
     },
     "e2e/fixtures/template-start/open-brief": {
       "name": "open-brief",
-      "description": "A brief as a doc or as a web page, whichever suits the material."
+      "description": "A brief as a doc or as a web page, whichever suits the material.",
+      "zh": "按材料做成文档或网页形式的简报"
     },
     "e2e/fixtures/template-start/talk-brief": {
       "name": "talk-brief",
-      "description": "A one-page brief for a tech talk, from the speaker's material."
+      "description": "A one-page brief for a tech talk, from the speaker's material.",
+      "zh": "根据演讲者材料生成一页技术分享简报"
+    },
+    "examples/host-app/templates/types/landing-page": {
+      "name": "landing-page",
+      "description": "A page that sells one thing.",
+      "zh": "推销单一产品的页面"
+    },
+    "examples/host-app/templates/types/meeting-brief": {
+      "name": "meeting-brief",
+      "description": "One page to read before a meeting: the goal, the questions, who decides.",
+      "zh": "会前阅读的一页纸：目标、问题、谁来决定"
+    },
+    "examples/host-app/templates/types/sprint-review": {
+      "name": "sprint-review",
+      "description": "What the sprint delivered, with numbers.",
+      "zh": "用数字展示本次迭代交付了什么"
+    },
+    "examples/host-app/templates/types/status-report": {
+      "name": "status-report",
+      "description": "What was done, what is next and what is stuck, in one page.",
+      "zh": "一页写清已完成、下一步和卡住的事项"
     },
     "plugins/omp/skills/open-artifacts": {
       "name": "open-artifacts",
-      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types…"
+      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with comments coming back to you. Use when the person types…",
+      "zh": "把幻灯片、白板、仪表盘等做成可本地打开的 Open Artifacts"
     },
     "skills/open-artifacts": {
       "name": "open-artifacts",
-      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with their comments coming back to you. Use when the person types…"
+      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with comments coming back to you. Use when the person types…",
+      "zh": "把幻灯片、白板、仪表盘等做成可本地打开的 Open Artifacts"
     }
   }
 }

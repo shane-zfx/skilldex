@@ -2,11 +2,13 @@
   "skills": {
     "skills/appllama-app-design-skill": {
       "name": "appllama-app-design-skill",
-      "description": "Build native-feeling, benchmark-quality mobile app screens (Expo / React Native). Use when designing or implementing any mobile UI — screens, flows, onboarding, paywalls, tab bars, sheets, settings, empty states — or when polishing motion, navigation, typography, dark mode, or perceived…"
+      "description": "Build native-feeling, benchmark-quality mobile app screens (Expo / React Native). Use when designing or implementing any mobile UI — screens, flows, onboarding, paywalls, tab bars, sheets, settings, empty states — or when polishing motion, navigation, typography, dark mode, or perceived…",
+      "zh": "用 Expo / React Native 构建原生感的移动应用界面"
     },
     "skills/appllama-usage": {
       "name": "appllama-usage",
-      "description": "Use the Appllama MCP (mcp.appllama.io) well — research real top-grossing mobile apps, their screens, flows, and UI elements, then build from what you learn. Load when the Appllama MCP is connected and the task involves building a mobile app or screen, researching app design patterns, studying…"
+      "description": "Use the Appllama MCP (mcp.appllama.io) well — research real top-grossing mobile apps, their screens, flows, and UI elements, then build from what you learn. Load when the Appllama MCP is connected and the task involves building a mobile app or screen, researching app design patterns, studying…",
+      "zh": "用 Appllama MCP 研究热门移动应用的页面和流程再动手构建"
     }
   }
 }

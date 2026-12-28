@@ -6,7 +6,8 @@
     },
     "skills/anti-defensive-writing-en": {
       "name": "anti-defensive-writing-en",
-      "description": "Stops defensive writing across the entire paper lifecycle — writing, revising, cutting, and organizing experiments. Treats the paper as a press conference, not a project summary, lab log, or self-audit: identify the single most publishable strength of the work and build the most favorable,…"
+      "description": "Stops defensive writing across the entire paper lifecycle — writing, revising, cutting, and organizing experiments. Treats the paper as a press conference, not a project summary, lab log, or self-audit: identify the single most publishable strength of the work and build the most favorable,…",
+      "zh": "在论文写作、修改和实验整理全程避免防御性写作"
     }
   }
 }

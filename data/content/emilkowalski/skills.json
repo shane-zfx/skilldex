@@ -1,19 +1,9 @@
 {
   "skills": {
-    "skills/animate": {
-      "name": "animate",
-      "description": "Build an animation from scratch, making the decisions in the order that determines whether it feels right — should it animate at all, what purpose, which tool, which properties, which curve and duration, how it interrupts, how it exits. Writes the implementation. Use when asked to animate…",
-      "zh": "从零做一个动画，按决定手感的顺序逐项决策"
-    },
     "skills/animate-expo": {
       "name": "animate-expo",
       "description": "Build animations in React Native and Expo, making the decisions in the order that determines whether they feel right — should it animate, which thread it runs on, which properties, spring or timing, how the gesture hands off, how it degrades. Writes the implementation with Reanimated, Gesture…",
       "zh": "在 React Native 和 Expo 里做动画"
-    },
-    "skills/animation-performance": {
-      "name": "animation-performance",
-      "description": "Keep web animations inside the frame budget — animate composite-only properties, keep motion off the main thread when the page is busy, and find the cause when an animation drops frames. Use when an animation is janky, choppy, stutters, or drops frames; when choosing which property to animate; when…",
-      "zh": "让网页动画不掉帧：只动合成属性、避开主线程"
     },
     "skills/animation-vocabulary": {
       "name": "animation-vocabulary",
@@ -47,18 +37,13 @@
     },
     "skills/emil-design-eng": {
       "name": "emil-design-eng",
-      "description": "Emil Kowalski's design-engineering philosophy for UI polish, component design, animation decisions, and the invisible details that make software feel great. Use when building or reviewing a UI component's interactions and polish (press and hover states, popover origin, tooltip timing, transitions…",
-      "zh": "Emil Kowalski 的设计工程理念：界面打磨和动画决策"
-    },
-    "skills/find-animation-opportunities": {
-      "name": "find-animation-opportunities",
-      "description": "Search a codebase or UI for places that don't animate but should, and reject everything that shouldn't. Read-only; it proposes motion with exact values, it does not implement it. Use when the user asks \"what could be animated here?\" or wants to \"make this feel more alive\". For fixing existing…",
-      "zh": "找出界面里该有动画却没有的地方（只读）"
+      "description": "Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when adding or changing an animation, transition, hover or press state, when polishing a…",
+      "zh": "打磨 UI 动效与细节，决定是否动画并选择缓动和时长"
     },
     "skills/fix-layout-shift": {
       "name": "fix-layout-shift",
-      "description": "Find and fix every layout shift in an app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that changes width when a number updates, and shifts that happen after interaction, not just on load. Loads every page on a slow connection with the…",
-      "zh": "找出并修复应用里所有的布局抖动"
+      "description": "Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that jitters when a number updates, a label change that pushes its neighbors. Use for any layout shift,…",
+      "zh": "修复字体、图片或数据加载时界面跳动的布局偏移问题"
     },
     "skills/gestures": {
       "name": "gestures",
@@ -67,13 +52,8 @@
     },
     "skills/improve-animations": {
       "name": "improve-animations",
-      "description": "Survey a codebase's animation and motion code as a senior motion advisor, then produce a prioritized audit and self-contained implementation plans for other agents (or cheaper models) to execute. Read-only on source code — it plans improvements, it does not apply them. Use when the user asks to…",
-      "zh": "审视代码库里的动效代码，给出按优先级排序的改进"
-    },
-    "skills/interrupt-ui": {
-      "name": "interrupt-ui",
-      "description": "Make every animation interruptible — interrupt each one halfway, find the ones that jump, restart, ignore clicks, or block the page, and fix the cause. Use when an animation jumps or restarts when triggered quickly, when a dialog, menu, or drawer can't be closed while it's opening, when clicks are…",
-      "zh": "让每个动画都能被中途打断"
+      "description": "Review, audit, and fix motion that already exists, in a diff, a component, or a whole app. Use when asked to review or improve animations, when one is janky, choppy, or drops frames, when asked why it's slow or whether `will-change` helps, when motion jumps, restarts, or ignores clicks if…",
+      "zh": "审查并修复已有动效，解决卡顿、掉帧等问题"
     },
     "skills/learn-taste": {
       "name": "learn-taste",
@@ -94,16 +74,6 @@
       "name": "prototype",
       "description": "Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and promote the one that feels right.",
       "zh": "做出同一块界面的多个不同版本，供切换比较"
-    },
-    "skills/remove-animations": {
-      "name": "remove-animations",
-      "description": "Find the animations an interface doesn't need and remove them — motion on keyboard actions, high-frequency surfaces, functional data, and decoration with no purpose — then clean up what they leave behind. Edits code, but only to subtract; it never adds or retunes motion. Use when the user says the…",
-      "zh": "找出界面不需要的动画并去掉"
-    },
-    "skills/review-animations": {
-      "name": "review-animations",
-      "description": "Reviews animation and motion code against a high craft bar derived from Emil Kowalski's design engineering philosophy. Default to flagging; approval is earned.",
-      "zh": "按高标准评审动画和动效代码"
     },
     "skills/ui-research": {
       "name": "ui-research",

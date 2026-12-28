@@ -77,8 +77,8 @@
     },
     "skills/variant": {
       "name": "variant",
-      "description": "Builds multiple variants of a component you're working on and helps you iterate and pick one.",
-      "zh": "为组件生成多个变体，帮你迭代并选定一个"
+      "description": "Builds variants of a component for you to compare and refine. Once you choose one, it removes the picker and the other variants.",
+      "zh": "生成组件的多个变体供比较，选定后移除其余变体"
     },
     "skills/viewport-audit": {
       "name": "viewport-audit",

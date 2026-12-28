@@ -2,7 +2,8 @@
   "skills": {
     ".claude/skills/claude-mem-core": {
       "name": "claude-mem-core",
-      "description": "How the claude-mem core works, for agents developing in this repo. Use when changing capture, the observer, storage, search, context injection, the viewer/My Work, integrations, install, cloud sync, TeamBrain, or skills, or when explaining how claude-mem works from source. Read AGENTS.md in the…"
+      "description": "How the claude-mem core works, for agents developing in this repo. Use when changing capture, the observer, storage, search, context injection, the viewer/My Work, integrations, install, cloud sync, TeamBrain, or skills, or when explaining how claude-mem works from source. Read AGENTS.md in the…",
+      "zh": "面向在本仓库开发的 agent，说明 claude-mem 核心如何工作"
     },
     ".claude/skills/community-sweep": {
       "name": "community-sweep",
@@ -66,7 +67,8 @@
     },
     "cowork/skills/mem-search": {
       "name": "mem-search",
-      "description": "Search Claude-Mem first for each new question before searching files, code, apps, the web or other memory. Use for prior decisions and ordinary lookups."
+      "description": "Search Claude-Mem first for each new question before searching files, code, apps, the web or other memory. Use for prior decisions and ordinary lookups.",
+      "zh": "回答新问题前先搜索 Claude-Mem 中的已有记录"
     },
     "cowork/skills/mem-setup": {
       "name": "mem-setup",
@@ -75,7 +77,8 @@
     },
     "cowork/skills/top-of-mind": {
       "name": "top-of-mind",
-      "description": "Keep the user's standing rules and the tools for their jobs in top of mind, the short list cmem.ai checks on every prompt. Use when the user repeats a rule, corrects a reach for the wrong tool or approach, or names the tool for a job; and before writing a helper's brief, to see which rules and…"
+      "description": "Keep the user's standing rules and the tools for their jobs in top of mind, the short list cmem.ai checks on every prompt. Use when the user repeats a rule, corrects a reach for the wrong tool or approach, or names the tool for a job; and before writing a helper's brief, to see which rules and…",
+      "zh": "维护用户的常设规则和常用工具清单"
     },
     "integrations/eve/template/.agents/skills/dashboard-chat-best-practices": {
       "name": "dashboard-chat-best-practices",
@@ -194,7 +197,8 @@
     },
     "plugin/skills/mem-search": {
       "name": "mem-search",
-      "description": "Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use before any other search, including files, code, apps, the web and other memory."
+      "description": "Smart search (default). Search claude-mem's persistent cross-session memory database in three steps — search, timeline, then selected get_observations. Use before any other search, including files, code, apps, the web and other memory.",
+      "zh": "分三步搜索 claude-mem 的跨会话持久记忆库"
     },
     "plugin/skills/mode-creator": {
       "name": "mode-creator",
@@ -223,7 +227,8 @@
     },
     "plugin/skills/repo-index-trace": {
       "name": "repo-index-trace",
-      "description": "Locate code, check blast radius (dependents and dependencies), read line-numbered snippets, and see current reviewed checkout decisions in one call using the opt-in `repo_index_trace` MCP tool in enrolled local repositories. Skip in unenrolled repos."
+      "description": "Locate code, check blast radius (dependents and dependencies), read line-numbered snippets, and see current reviewed checkout decisions in one call using the opt-in `repo_index_trace` MCP tool in enrolled local repositories. Skip in unenrolled repos.",
+      "zh": "用 repo_index_trace MCP 工具定位代码并查看影响范围"
     },
     "plugin/skills/request-progress": {
       "name": "request-progress",
@@ -257,7 +262,8 @@
     },
     "plugin/skills/top-of-mind": {
       "name": "top-of-mind",
-      "description": "Keep the user's standing rules and the tools for their jobs in top of mind, the short list Claude-Mem checks on every prompt. Use when the user repeats a rule, corrects a reach for the wrong tool or approach, or names the tool for a job; and before writing a helper's brief, to see which rules and…"
+      "description": "Keep the user's standing rules and the tools for their jobs in top of mind, the short list Claude-Mem checks on every prompt. Use when the user repeats a rule, corrects a reach for the wrong tool or approach, or names the tool for a job; and before writing a helper's brief, to see which rules and…",
+      "zh": "维护用户的常设规则和常用工具清单"
     },
     "plugin/skills/version-bump": {
       "name": "version-bump",

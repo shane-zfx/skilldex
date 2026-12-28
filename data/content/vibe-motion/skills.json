@@ -6,7 +6,8 @@
     },
     "brand-launch-video-star": {
       "name": "brand-launch-video-star",
-      "description": "Create fast, high-impact 15-30 second brand and product marketing videos from an official company website, verified brand sources, or user-uploaded product imagery. Use for launch films, website motion videos, AI/SaaS demos, product promos, and Vibe Motion/Remotion productions that require exact…"
+      "description": "Create fast, high-impact 15-30 second brand and product marketing videos from an official company website, verified brand sources, or user-uploaded product imagery. Use for launch films, website motion videos, AI/SaaS demos, product promos, and Vibe Motion/Remotion productions that require exact…",
+      "zh": "根据官网或产品图制作 15–30 秒的品牌与产品营销视频"
     },
     "claude-typer": {
       "name": "claude-typer",
@@ -18,7 +19,8 @@
     },
     "disney-animation-rule-skill": {
       "name": "disney-animation-rule-skill",
-      "description": "Apply Disney's 12 principles as practical design and engineering rules for procedural animation. Use when creating, improving, reviewing, or debugging code-driven motion in web, SVG, canvas, React, Remotion, game, UI, character, camera, or 3D scenes; especially when motion feels stiff, weightless,…"
+      "description": "Apply Disney's 12 principles as practical design and engineering rules for procedural animation. Use when creating, improving, reviewing, or debugging code-driven motion in web, SVG, canvas, React, Remotion, game, UI, character, camera, or 3D scenes; especially when motion feels stiff, weightless,…",
+      "zh": "把迪士尼 12 条动画原则用作代码驱动动效的设计与工程规则"
     },
     "fisheye-motion": {
       "name": "fisheye-motion",
@@ -30,11 +32,13 @@
     },
     "perspective-illusion": {
       "name": "perspective-illusion",
-      "description": "Make a looping illustrated 3D video in the Japanese perspective-illusion style (e.g. @garments__) of any place, such as a street, crossing, station, shop aisle, room, park or rooftop. A clean line-art scene squashed flat by a telephoto lens opens into deep perspective with dolly zooms, swings round…"
+      "description": "Make a looping illustrated 3D video in the Japanese perspective-illusion style (e.g. @garments__) of any place, such as a street, crossing, station, shop aisle, room, park or rooftop. A clean line-art scene squashed flat by a telephoto lens opens into deep perspective with dolly zooms, swings round…",
+      "zh": "制作日式透视错觉风格的循环插画 3D 视频"
     },
     "pixel2motion": {
       "name": "pixel2motion",
-      "description": "Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and IoU optimized as high as reasonably possible without a fixed global threshold, then into a choreographed logo animation delivered as standalone JS-rendered HTML, applying Disney's…"
+      "description": "Turn a raster logo (PNG/JPG/WebP/screenshot) into a clean minimal SVG with edge smoothness as the primary hard gate and IoU optimized as high as reasonably possible without a fixed global threshold, then into a choreographed logo animation delivered as standalone JS-rendered HTML, applying Disney's…",
+      "zh": "把位图 logo 转成边缘平滑、简洁的 SVG"
     },
     "printed-curtain-render": {
       "name": "printed-curtain-render",

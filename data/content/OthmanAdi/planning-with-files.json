@@ -2,67 +2,83 @@
   "skills": {
     ".agents/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".codebuddy/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".codex/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".continue/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; agent instructions read selected project planning context when invoked. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; agent instructions read selected project planning context when invoked. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".cursor/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".factory/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".gemini/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; Gemini lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; Gemini lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".hermes/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".kiro/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; Kiro skill instructions and steering state read selected project planning context. Recovery reads project planning files and their timestamps only, not agent transcript stores.…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; Kiro skill instructions and steering state read selected project planning context. Recovery reads project planning files and their timestamps only, not agent transcript stores.…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".mastracode/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".opencode/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     ".pi/skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     },
     "secure-planning/skill": {
       "name": "secure-planning-with-files",
-      "description": "Explicit Linux file-based planning for multi-step tasks. Maintains bounded untrusted Markdown notes under a selected plan ID without hooks, session-history replay, or automatic approval. Use only when explicitly enabled by the operator."
+      "description": "Explicit Linux file-based planning for multi-step tasks. Maintains bounded untrusted Markdown notes under a selected plan ID without hooks, session-history replay, or automatic approval. Use only when explicitly enabled by the operator.",
+      "zh": "Linux 上显式的文件规划，不用 hooks 也不自动批准"
     },
     "skills/i18n/planning-with-files-ar": {
       "name": "planning-with-files-ar",
-      "description": "تخطيط مستمر قائم على الملفات لعمل وكلاء الذكاء الاصطناعي متعدد الخطوات. يحتفظ بملفات task_plan.md و findings.md و progress.md على القرص، وتحقن خطافات دورة الحياة سياق التخطيط المحدد للمشروع. تقرأ الاستعادة التلقائية ملفات تخطيط المشروع فقط. يمكن للأمر الصريح session-catchup.py --metadata فحص بيانات…"
+      "description": "تخطيط مستمر قائم على الملفات لعمل وكلاء الذكاء الاصطناعي متعدد الخطوات. يحتفظ بملفات task_plan.md و findings.md و progress.md على القرص، وتحقن خطافات دورة الحياة سياق التخطيط المحدد للمشروع. تقرأ الاستعادة التلقائية ملفات تخطيط المشروع فقط. يمكن للأمر الصريح session-catchup.py --metadata فحص بيانات…",
+      "zh": "基于文件的持久化规划（阿拉伯语版），保存计划、发现和进度"
     },
     "skills/i18n/planning-with-files-de": {
       "name": "planning-with-files-de",
-      "description": "Persistente dateibasierte Planung für mehrstufige Arbeit mit KI-Agenten. Hält task_plan.md, findings.md und progress.md auf dem Datenträger; Lebenszyklus-Hooks speisen ausgewählten Planungskontext des Projekts ein. Die automatische Wiederherstellung liest nur die Planungsdateien des Projekts. Nur…"
+      "description": "Persistente dateibasierte Planung für mehrstufige Arbeit mit KI-Agenten. Hält task_plan.md, findings.md und progress.md auf dem Datenträger; Lebenszyklus-Hooks speisen ausgewählten Planungskontext des Projekts ein. Die automatische Wiederherstellung liest nur die Planungsdateien des Projekts. Nur…",
+      "zh": "基于文件的持久化规划（德语版），保存计划、发现和进度"
     },
     "skills/i18n/planning-with-files-es": {
       "name": "planning-with-files-es",
-      "description": "Planificación persistente basada en archivos para tareas multipaso de agentes de IA. Mantiene task_plan.md, findings.md y progress.md en disco; los hooks del ciclo de vida inyectan contexto seleccionado de planificación del proyecto. La recuperación automática solo lee los archivos de planificación…"
+      "description": "Planificación persistente basada en archivos para tareas multipaso de agentes de IA. Mantiene task_plan.md, findings.md y progress.md en disco; los hooks del ciclo de vida inyectan contexto seleccionado de planificación del proyecto. La recuperación automática solo lee los archivos de planificación…",
+      "zh": "基于文件的持久化规划（西班牙语版），保存计划、发现和进度"
     },
     "skills/i18n/planning-with-files-zh": {
       "name": "planning-with-files-zh",
@@ -74,7 +90,8 @@
     },
     "skills/planning-with-files": {
       "name": "planning-with-files",
-      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…"
+      "description": "Persistent file-based planning for multi-step AI-agent work. Keeps task_plan.md, findings.md, and progress.md on disk; lifecycle hooks inject selected project planning context. Automatic recovery reads project planning files only. Explicit local history modes inspect project identity and parse…",
+      "zh": "基于文件的持久化规划，在磁盘上保存计划、发现和进度"
     }
   }
 }

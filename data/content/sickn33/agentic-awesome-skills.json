@@ -15,6 +15,11 @@
       "description": "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR.",
       "zh": "创建或改进 Andru.ia 的 skill 并编写 SKILL.md"
     },
+    "skills/100-looks": {
+      "name": "100-looks",
+      "description": "Give an app or web page one of 100 finished looks, each a DESIGN.md drawn from an everyday object. Use when the user asks for a style, theme or DESIGN.md, or says a UI looks generic.",
+      "zh": "为应用或网页套用 100 种取自日常物件的成品外观 DESIGN.md"
+    },
     "skills/20-andruia-niche-intelligence": {
       "name": "20-andruia-niche-intelligence",
       "description": "Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis.",
@@ -42,7 +47,8 @@
     },
     "skills/3dstudio-ai-render": {
       "name": "3dstudio-ai-render",
-      "description": "Turn a SketchUp, Revit, Rhino, Archicad or 3ds Max view, a sketch, a floor plan or a photo into a photoreal architectural render via the 3Dstudio.co AI Render MCP server."
+      "description": "Turn a SketchUp, Revit, Rhino, Archicad or 3ds Max view, a sketch, a floor plan or a photo into a photoreal architectural render via the 3Dstudio.co AI Render MCP server.",
+      "zh": "经 3Dstudio.co MCP 把建模视图、草图或照片渲染成写实建筑效果图"
     },
     "skills/60fps-animation": {
       "name": "60fps-animation",
@@ -293,11 +299,6 @@
       "name": "agent-instructions",
       "description": "Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule it had: make each rule get met when it applies.",
       "zh": "编写或重构 AGENTS.md、CLAUDE.md，让每条规则真正被遵守"
-    },
-    "skills/agent-manager-skill": {
-      "name": "agent-manager-skill",
-      "description": "Coordinate authorized agent tasks using the host's available delegation and lifecycle controls.",
-      "zh": "利用宿主的委派和生命周期控制协调 agent 任务"
     }
   }
 }

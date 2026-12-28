@@ -2,23 +2,28 @@
   "skills": {
     "plugins/claude-code/skills/skillopt-sleep": {
       "name": "skillopt-sleep",
-      "description": "Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, memory/skill consolidation, or says things like 'make my agent better the more I use it', 'review my past sessions', 'learn my preferences', 'consolidate what you…"
+      "description": "Use when the user wants their Claude agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, memory/skill consolidation, or says things like 'make my agent better the more I use it', 'review my past sessions', 'learn my preferences', 'consolidate what you…",
+      "zh": "让 Claude agent 通过离线“睡眠”周期从过往使用中自我改进"
     },
     "plugins/codex/skills/skillopt-sleep": {
       "name": "skillopt-sleep",
-      "description": "Use when the user wants Codex to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, wants Codex to review past sessions, learn preferences, consolidate memory/skills, run dry-run/run/adopt/status for SkillOpt-Sleep, or schedule background self-optimization. Drives…"
+      "description": "Use when the user wants Codex to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, wants Codex to review past sessions, learn preferences, consolidate memory/skills, run dry-run/run/adopt/status for SkillOpt-Sleep, or schedule background self-optimization. Drives…",
+      "zh": "让 Codex 通过离线“睡眠”周期回顾会话、整合记忆和 skill"
     },
     "plugins/cursor/skills/skillopt-sleep": {
       "name": "skillopt-sleep",
-      "description": "Use when the user wants Cursor to learn from recent local sessions, asks for an offline sleep or dream cycle, wants to consolidate recurring work into a Cursor skill, or requests SkillOpt-Sleep status, harvest, dry-run, run, scheduling, review, or adoption. Drives the validation-gated…"
+      "description": "Use when the user wants Cursor to learn from recent local sessions, asks for an offline sleep or dream cycle, wants to consolidate recurring work into a Cursor skill, or requests SkillOpt-Sleep status, harvest, dry-run, run, scheduling, review, or adoption. Drives the validation-gated…",
+      "zh": "让 Cursor 从近期本地会话学习，把重复工作整合成 skill"
     },
     "plugins/dsh/skills/skillopt-sleep": {
       "name": "skillopt-sleep",
-      "description": "Use when the user wants the dsh agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, skill/memory consolidation, or says things like 'make my agent better the more I use it', 'review my past sessions', 'learn my preferences', 'consolidate what you learned',…"
+      "description": "Use when the user wants the dsh agent to self-improve from past usage, asks about a nightly/offline 'sleep' or 'dream' cycle, skill/memory consolidation, or says things like 'make my agent better the more I use it', 'review my past sessions', 'learn my preferences', 'consolidate what you learned',…",
+      "zh": "让 dsh agent 通过离线“睡眠”周期从过往使用中自我改进"
     },
     "plugins/openclaw": {
       "name": "skillopt-sleep",
-      "description": "Reference-only OpenClaw adaptation of SkillOpt-Sleep. Use it to study or port the contributed DeepSeek wrapper, not as a ready-to-run installation."
+      "description": "Reference-only OpenClaw adaptation of SkillOpt-Sleep. Use it to study or port the contributed DeepSeek wrapper, not as a ready-to-run installation.",
+      "zh": "SkillOpt-Sleep 的 OpenClaw 参考移植，仅供研究"
     }
   }
 }

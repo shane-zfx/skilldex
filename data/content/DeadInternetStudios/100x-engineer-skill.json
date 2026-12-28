@@ -2,7 +2,8 @@
   "skills": {
     "plugins/100x/skills/100x": {
       "name": "100x",
-      "description": "Use when the owner types 100x, with or without a brief: a bug to fix, a feature to add or an app to build. Also for a prototype worth keeping, or a fix with proof that it works. It sizes the job, does it, uses the result and shows proof. A message that starts with 100x is a brief to build, even…"
+      "description": "Use when the owner types 100x, with or without a brief: a bug to fix, a feature to add or an app to build. Also for a prototype worth keeping, or a fix with proof that it works. It sizes the job, does it, uses the result and shows proof. A message that starts with 100x is a brief to build, even…",
+      "zh": "输入 100x 后评估任务规模，修 bug、加功能或构建应用"
     },
     "plugins/100x/skills/100x-adhd": {
       "name": "100x-adhd",
@@ -21,7 +22,8 @@
     },
     "plugins/100x/skills/100x-cook": {
       "name": "100x-cook",
-      "description": "Use for /100x-cook, or when the owner gives one simple idea and wants the finished product back: 'let it cook', 'cook me a booking app', 'build the whole thing until it is ready to ship', 'one prompt to a finished product'. Works out everything a finished product of that kind needs, builds it, and…"
+      "description": "Use for /100x-cook, or when the owner gives one simple idea and wants the finished product back: 'let it cook', 'cook me a booking app', 'build the whole thing until it is ready to ship', 'one prompt to a finished product'. Works out everything a finished product of that kind needs, builds it, and…",
+      "zh": "从一个简单想法出发一直构建，直到产品可以发布"
     },
     "plugins/100x/skills/100x-grind": {
       "name": "100x-grind",
@@ -70,7 +72,8 @@
     },
     "skills/100x": {
       "name": "100x",
-      "description": "Use when the owner types 100x, with or without a brief: a bug to fix, a feature to add or an app to build. Also for a prototype worth keeping, or a fix with proof that it works. It sizes the job, does it, uses the result and shows proof. A message that starts with 100x is a brief to build, even…"
+      "description": "Use when the owner types 100x, with or without a brief: a bug to fix, a feature to add or an app to build. Also for a prototype worth keeping, or a fix with proof that it works. It sizes the job, does it, uses the result and shows proof. A message that starts with 100x is a brief to build, even…",
+      "zh": "输入 100x 后评估任务规模，修 bug、加功能或构建应用"
     },
     "skills/100x-adhd": {
       "name": "100x-adhd",
@@ -89,7 +92,8 @@
     },
     "skills/100x-cook": {
       "name": "100x-cook",
-      "description": "Use for /100x-cook, or when the owner gives one simple idea and wants the finished product back: 'let it cook', 'cook me a booking app', 'build the whole thing until it is ready to ship', 'one prompt to a finished product'. Works out everything a finished product of that kind needs, builds it, and…"
+      "description": "Use for /100x-cook, or when the owner gives one simple idea and wants the finished product back: 'let it cook', 'cook me a booking app', 'build the whole thing until it is ready to ship', 'one prompt to a finished product'. Works out everything a finished product of that kind needs, builds it, and…",
+      "zh": "从一个简单想法出发一直构建，直到产品可以发布"
     },
     "skills/100x-grind": {
       "name": "100x-grind",
@@ -138,7 +142,8 @@
     },
     "test/standalone/prove-it": {
       "name": "prove-it",
-      "description": "Use before claiming work is done, fixed, working or passing, and before committing or opening a PR. Runs the smallest real check that could prove the claim wrong, shows the evidence, and states exactly what was checked and what was not. Triggers: done, fixed, works, passing, ready, ship it, tests…"
+      "description": "Use before claiming work is done, fixed, working or passing, and before committing or opening a PR. Runs the smallest real check that could prove the claim wrong, shows the evidence, and states exactly what was checked and what was not. Triggers: done, fixed, works, passing, ready, ship it, tests…",
+      "zh": "宣称完成或提交前运行最小的真实检查并展示证据"
     },
     "vendor/unslop-text": {
       "name": "unslop-text",

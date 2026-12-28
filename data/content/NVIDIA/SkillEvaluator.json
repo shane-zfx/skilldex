@@ -2,43 +2,53 @@
   "skills": {
     "examples/receivables-aging": {
       "name": "receivables-aging",
-      "description": "Calculate overdue customer invoice balances by currency and days past due."
+      "description": "Calculate overdue customer invoice balances by currency and days past due.",
+      "zh": "按币种和逾期天数计算客户应收账款余额"
     },
     "skills/skillevaluator": {
       "name": "skillevaluator",
-      "description": "Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKILL.md, writing evals.json test cases or evals config, explaining benchmark reports, verdicts and exit codes, or gating skills in CI."
+      "description": "Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKILL.md, writing evals.json test cases or evals config, explaining benchmark reports, verdicts and exit codes, or gating skills in CI.",
+      "zh": "运行并解读 SkillEvaluator 对 skill 的评测"
     },
     "src/skillevaluator/tier3/reference_skills/api-caller": {
       "name": "api-caller",
-      "description": "Call any REST API dynamically. Make GET, POST, PUT, DELETE requests to any endpoint with custom headers and JSON body."
+      "description": "Call any REST API dynamically. Make GET, POST, PUT, DELETE requests to any endpoint with custom headers and JSON body.",
+      "zh": "动态调用任意 REST API"
     },
     "src/skillevaluator/tier3/reference_skills/calculator": {
       "name": "calculator",
-      "description": "Evaluate mathematical expressions and unit conversions. Handles arithmetic, percentages, exponents, and common unit conversions (temperature, distance, weight). No external dependencies."
+      "description": "Evaluate mathematical expressions and unit conversions. Handles arithmetic, percentages, exponents, and common unit conversions (temperature, distance, weight). No external dependencies.",
+      "zh": "计算数学表达式并进行常用单位换算"
     },
     "src/skillevaluator/tier3/reference_skills/create-custom-grader": {
       "name": "create-custom-grader",
-      "description": "Use when converting an existing benchmark, rubric, verifier, task YAML/JSON, or domain check into SkillEvaluator BYOG/BYOT custom evaluation."
+      "description": "Use when converting an existing benchmark, rubric, verifier, task YAML/JSON, or domain check into SkillEvaluator BYOG/BYOT custom evaluation.",
+      "zh": "把现有基准或评分规则转为 SkillEvaluator 自定义评测"
     },
     "src/skillevaluator/tier3/reference_skills/task-list": {
       "name": "task-list",
-      "description": "Required for 4+ step requests; add tasks at start and update status after each step."
+      "description": "Required for 4+ step requests; add tasks at start and update status after each step.",
+      "zh": "为四步以上的请求建立任务列表并更新状态"
     },
     "src/skillevaluator/tier3/reference_skills/text-analyzer": {
       "name": "text-analyzer",
-      "description": "Analyze text content and produce statistics including word count, line count, character count, sentence count, average word length, and most frequent words. Use when asked to analyze, count, or summarize a text or a text file (inline text or a file path such as input.txt), or when a request names…"
+      "description": "Analyze text content and produce statistics including word count, line count, character count, sentence count, average word length, and most frequent words. Use when asked to analyze, count, or summarize a text or a text file (inline text or a file path such as input.txt), or when a request names…",
+      "zh": "统计文本的字数、行数、句数和高频词"
     },
     "tests/fixtures/skills/lookup-code": {
       "name": "lookup-code",
-      "description": "Look up the private sample code for a color using the bundled lookup script. Use only for sample-code lookup requests, not arithmetic."
+      "description": "Look up the private sample code for a color using the bundled lookup script. Use only for sample-code lookup requests, not arithmetic.",
+      "zh": "用附带脚本查找某颜色的示例代码"
     },
     "tests/fixtures/skills/simple": {
       "name": "simple",
-      "description": "Summarize short user notes into clear action items."
+      "description": "Summarize short user notes into clear action items.",
+      "zh": "把简短笔记总结为待办事项"
     },
     "tests/fixtures/skillspector-2.13.3-reference-caveat": {
       "name": "reference-caveat-example",
-      "description": "Explain configuration examples without executing code."
+      "description": "Explain configuration examples without executing code.",
+      "zh": "解释配置示例而不执行代码"
     }
   }
 }

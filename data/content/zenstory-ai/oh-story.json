@@ -2,7 +2,8 @@
   "skills": {
     "skills/browser-cdp": {
       "name": "browser-cdp",
-      "description": "Use this skill when you need to control a Chrome browser via CDP (Chrome DevTools Protocol) to reuse existing login sessions. Covers: launching Chrome in debug mode, opening URLs, waiting for page load, evaluating JavaScript, taking snapshots, and extracting auth tokens. Trigger phrases: browser…"
+      "description": "Use this skill when you need to control a Chrome browser via CDP (Chrome DevTools Protocol) to reuse existing login sessions. Covers: launching Chrome in debug mode, opening URLs, waiting for page load, evaluating JavaScript, taking snapshots, and extracting auth tokens. Trigger phrases: browser…",
+      "zh": "通过 CDP 控制 Chrome 浏览器以复用已有登录会话"
     },
     "skills/story": {
       "name": "story",

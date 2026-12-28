@@ -18,5 +18,17 @@
   {
     "repo": "officecli/officedex",
     "reason": "Desktop AI Office app; skills are bundled extras of the app"
+  },
+  {
+    "repo": "HiveForensics-AI/knolo-core",
+    "reason": "Knowledge Image framework and npm libraries; its skills are only examples"
+  },
+  {
+    "repo": "bookleme/bookleme",
+    "reason": "CLI toolchain that compiles books into skills; the SKILL.md files are example outputs"
+  },
+  {
+    "repo": "openonion/connectonion",
+    "reason": "Agent CLI harness and Python framework; skills are bundled extras for using the CLI"
   }
 ]

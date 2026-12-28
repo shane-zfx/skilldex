@@ -1,9 +1,5 @@
 {
   "skills": {
-    ".claude/skills/authoring-godot-prompter-skills": {
-      "name": "authoring-godot-prompter-skills",
-      "description": "Use when writing or editing a SKILL.md, a skill's references/*.md, or an agent definition in this repo — required frontmatter, section ordering, the GDScript-then-C# example convention, and C# parity exemptions."
-    },
     "skills/2d-essentials": {
       "name": "2d-essentials",
       "description": "Use when working with 2D-specific systems — TileMaps, parallax scrolling, 2D lights and shadows, canvas layers, particles 2D, custom drawing, and 2D meshes in Godot 4.3+"
@@ -219,6 +215,10 @@
     "skills/state-machine": {
       "name": "state-machine",
       "description": "Use when building a state machine or refactoring logic into one — enum, node, and resource-based FSM patterns with trade-offs. Not for adding states to an existing one"
+    },
+    "skills/terrain3d": {
+      "name": "terrain3d",
+      "description": "Use when using the Terrain3D addon — sculpted clipmap terrain, height and texture queries, dynamic collision, code-generated or runtime-edited terrain, foliage instancing, and navigation baking"
     },
     "skills/tween-animation": {
       "name": "tween-animation",

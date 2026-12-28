@@ -2,243 +2,303 @@
   "skills": {
     "pm-ai-shipping/skills/code-review": {
       "name": "code-review",
-      "description": "Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy says where it went and how to install it. Use when asked to review changes, find bugs, audit a codebase, or check whether a fix is safe."
+      "description": "Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy says where it went and how to install it. Use when asked to review changes, find bugs, audit a codebase, or check whether a fix is safe.",
+      "zh": "已迁移到别的仓库，此处说明新位置和安装方法"
     },
     "pm-ai-shipping/skills/intended-vs-implemented": {
       "name": "intended-vs-implemented",
-      "description": "Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy says where it went and how to install it. Use when asked to find where the code does something other than its docs say."
+      "description": "Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy says where it went and how to install it. Use when asked to find where the code does something other than its docs say.",
+      "zh": "已迁移到别的仓库，此处说明新位置和安装方法"
     },
     "pm-ai-shipping/skills/shipping-artifacts": {
       "name": "shipping-artifacts",
-      "description": "Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy says where it went and how to install it. Use when asked to document an AI-built app so it can be reviewed before it ships."
+      "description": "Moved to phuryn/product-engineering, where it is maintained in the ai-shipping plugin; this copy says where it went and how to install it. Use when asked to document an AI-built app so it can be reviewed before it ships.",
+      "zh": "已迁移到别的仓库，此处说明新位置和安装方法"
     },
     "pm-data-analytics/skills/ab-test-analysis": {
       "name": "ab-test-analysis",
-      "description": "Analyze A/B test results with statistical significance, sample size validation, confidence intervals, and ship/extend/stop recommendations. Use when evaluating experiment results, checking if a test reached significance, interpreting split test data, or deciding whether to ship a variant."
+      "description": "Analyze A/B test results with statistical significance, sample size validation, confidence intervals, and ship/extend/stop recommendations. Use when evaluating experiment results, checking if a test reached significance, interpreting split test data, or deciding whether to ship a variant.",
+      "zh": "分析 A/B 测试结果的显著性、样本量和置信区间，给出决策建议"
     },
     "pm-data-analytics/skills/cohort-analysis": {
       "name": "cohort-analysis",
-      "description": "Perform cohort analysis on user engagement data — retention curves, feature adoption trends, and segment-level insights. Use when analyzing user retention by cohort, studying feature adoption over time, investigating churn patterns, or identifying engagement trends."
+      "description": "Perform cohort analysis on user engagement data — retention curves, feature adoption trends, and segment-level insights. Use when analyzing user retention by cohort, studying feature adoption over time, investigating churn patterns, or identifying engagement trends.",
+      "zh": "对用户参与数据做同期群分析：留存曲线、功能采用和分群洞察"
     },
     "pm-data-analytics/skills/sql-queries": {
       "name": "sql-queries",
-      "description": "Generate SQL queries from natural language descriptions. Supports BigQuery, PostgreSQL, MySQL, and other dialects. Reads database schemas from uploaded diagrams or documentation. Use when writing SQL, building data reports, exploring databases, or translating business questions into queries."
+      "description": "Generate SQL queries from natural language descriptions. Supports BigQuery, PostgreSQL, MySQL, and other dialects. Reads database schemas from uploaded diagrams or documentation. Use when writing SQL, building data reports, exploring databases, or translating business questions into queries.",
+      "zh": "根据自然语言描述生成多种方言的 SQL 查询"
     },
     "pm-execution/skills/brainstorm-okrs": {
       "name": "brainstorm-okrs",
-      "description": "Brainstorm team-level OKRs aligned with company objectives — qualitative objectives with measurable key results. Use when setting quarterly OKRs, aligning team goals with company strategy, drafting objectives, or learning how to write effective OKRs."
+      "description": "Brainstorm team-level OKRs aligned with company objectives — qualitative objectives with measurable key results. Use when setting quarterly OKRs, aligning team goals with company strategy, drafting objectives, or learning how to write effective OKRs.",
+      "zh": "为团队头脑风暴与公司目标对齐的 OKR"
     },
     "pm-execution/skills/create-prd": {
       "name": "create-prd",
-      "description": "Create a lean, decision-ready Product Requirements Document with an 8-section template: summary, contacts, background, objective, market segments, value propositions (6-part JTBD template), solution, and release. Lean by default (about one to two pages), with a fuller spec on request. Use when…"
+      "description": "Create a lean, decision-ready Product Requirements Document with an 8-section template: summary, contacts, background, objective, market segments, value propositions (6-part JTBD template), solution, and release. Lean by default (about one to two pages), with a fuller spec on request. Use when…",
+      "zh": "用 8 段模板写出精简、可供决策的产品需求文档（PRD）"
     },
     "pm-execution/skills/dummy-dataset": {
       "name": "dummy-dataset",
-      "description": "Generate realistic dummy datasets for testing with customizable columns, constraints, and output formats (CSV, JSON, SQL, Python script). Use when creating test data, building mock datasets, or generating sample data for development and demos."
+      "description": "Generate realistic dummy datasets for testing with customizable columns, constraints, and output formats (CSV, JSON, SQL, Python script). Use when creating test data, building mock datasets, or generating sample data for development and demos.",
+      "zh": "按自定义列和约束生成测试用虚拟数据集，可输出 CSV、JSON、SQL 等"
     },
     "pm-execution/skills/job-stories": {
       "name": "job-stories",
-      "description": "Create job stories using the 'When [situation], I want to [motivation], so I can [outcome]' format with detailed acceptance criteria. Use when writing job stories, creating JTBD-style backlog items, or expressing user situations and motivations."
+      "description": "Create job stories using the 'When [situation], I want to [motivation], so I can [outcome]' format with detailed acceptance criteria. Use when writing job stories, creating JTBD-style backlog items, or expressing user situations and motivations.",
+      "zh": "用“当……我想……以便……”格式写 job story 并附验收标准"
     },
     "pm-execution/skills/live-polls": {
       "name": "live-polls",
-      "description": "A poll or vote in a meeting, workshop or training: 'run a quick poll', dot-voting, a confidence vote, a word cloud, a quiz. Ask the room before the discussion and decide with the result. AskOne by default."
+      "description": "A poll or vote in a meeting, workshop or training: 'run a quick poll', dot-voting, a confidence vote, a word cloud, a quiz. Ask the room before the discussion and decide with the result. AskOne by default.",
+      "zh": "在会议、工作坊中发起投票、点投、信心投票、词云或测验"
     },
     "pm-execution/skills/live-qa": {
       "name": "live-qa",
-      "description": "Running audience Q&A at an all-hands, AMA, webinar, launch, sprint review or talk, or turning a session's questions into a FAQ: collect, moderate, answer and follow up every question. AskOne by default."
+      "description": "Running audience Q&A at an all-hands, AMA, webinar, launch, sprint review or talk, or turning a session's questions into a FAQ: collect, moderate, answer and follow up every question. AskOne by default.",
+      "zh": "在全员会、AMA、网络研讨会上收集、筛选和回答观众提问"
     },
     "pm-execution/skills/outcome-roadmap": {
       "name": "outcome-roadmap",
-      "description": "Transform an output-focused roadmap into an outcome-focused one that communicates strategic intent. Rewrites initiatives as outcome statements reflecting user and business impacts. Use when shifting to outcome roadmaps, making a roadmap more strategic, or rewriting feature lists as outcomes."
+      "description": "Transform an output-focused roadmap into an outcome-focused one that communicates strategic intent. Rewrites initiatives as outcome statements reflecting user and business impacts. Use when shifting to outcome roadmaps, making a roadmap more strategic, or rewriting feature lists as outcomes.",
+      "zh": "把以产出为导向的路线图改写为以成果为导向"
     },
     "pm-execution/skills/pre-mortem": {
       "name": "pre-mortem",
-      "description": "Run a pre-mortem risk analysis on a PRD or launch plan. Categorizes risks as Tigers (real problems), Paper Tigers (overblown concerns), and Elephants (unspoken worries), then classifies as launch-blocking, fast-follow, or track. Use when preparing for launch, stress-testing a product plan, or…"
+      "description": "Run a pre-mortem risk analysis on a PRD or launch plan. Categorizes risks as Tigers (real problems), Paper Tigers (overblown concerns), and Elephants (unspoken worries), then classifies as launch-blocking, fast-follow, or track. Use when preparing for launch, stress-testing a product plan, or…",
+      "zh": "对 PRD 或上线计划做事前验尸风险分析并分类"
     },
     "pm-execution/skills/prioritization-frameworks": {
       "name": "prioritization-frameworks",
-      "description": "Reference guide to 9 prioritization frameworks with formulas, when-to-use guidance, and templates — RICE, ICE, Kano, MoSCoW, Opportunity Score, and more. Use when selecting a prioritization method, comparing frameworks like RICE vs ICE, or learning how different prioritization approaches work."
+      "description": "Reference guide to 9 prioritization frameworks with formulas, when-to-use guidance, and templates — RICE, ICE, Kano, MoSCoW, Opportunity Score, and more. Use when selecting a prioritization method, comparing frameworks like RICE vs ICE, or learning how different prioritization approaches work.",
+      "zh": "9 种优先级框架参考，含 RICE、ICE、Kano、MoSCoW 等公式与模板"
     },
     "pm-execution/skills/release-notes": {
       "name": "release-notes",
-      "description": "Generate user-facing release notes from tickets, PRDs, or changelogs. Creates clear, engaging summaries organized by category (new features, improvements, fixes). Use when writing release notes, creating changelogs, announcing product updates, or summarizing what shipped."
+      "description": "Generate user-facing release notes from tickets, PRDs, or changelogs. Creates clear, engaging summaries organized by category (new features, improvements, fixes). Use when writing release notes, creating changelogs, announcing product updates, or summarizing what shipped.",
+      "zh": "从工单、PRD 或变更日志生成面向用户的发布说明"
     },
     "pm-execution/skills/retro": {
       "name": "retro",
-      "description": "Facilitate a structured sprint retrospective — what went well, what didn't, and prioritized action items with owners and deadlines. Use when running a retrospective, reflecting on a sprint, creating action items from team feedback, or learning how to run effective retros."
+      "description": "Facilitate a structured sprint retrospective — what went well, what didn't, and prioritized action items with owners and deadlines. Use when running a retrospective, reflecting on a sprint, creating action items from team feedback, or learning how to run effective retros.",
+      "zh": "主持冲刺回顾，整理做得好与不足之处及带负责人的行动项"
     },
     "pm-execution/skills/sprint-plan": {
       "name": "sprint-plan",
-      "description": "Plan a sprint with capacity estimation, story selection, dependency mapping, and risk identification. Use when preparing for sprint planning, estimating team capacity, selecting stories, or balancing sprint scope against velocity."
+      "description": "Plan a sprint with capacity estimation, story selection, dependency mapping, and risk identification. Use when preparing for sprint planning, estimating team capacity, selecting stories, or balancing sprint scope against velocity.",
+      "zh": "规划冲刺：估算产能、选择故事、梳理依赖并识别风险"
     },
     "pm-execution/skills/stakeholder-map": {
       "name": "stakeholder-map",
-      "description": "Build a stakeholder map using a power/interest grid, identify communication strategies per quadrant, and generate a communication plan. Use when managing stakeholders, preparing for a launch, aligning cross-functional teams, or planning stakeholder engagement."
+      "description": "Build a stakeholder map using a power/interest grid, identify communication strategies per quadrant, and generate a communication plan. Use when managing stakeholders, preparing for a launch, aligning cross-functional teams, or planning stakeholder engagement.",
+      "zh": "用权力/利益矩阵绘制干系人地图并制定沟通计划"
     },
     "pm-execution/skills/strategy-red-team": {
       "name": "strategy-red-team",
-      "description": "Red-team a PRD, roadmap, or strategy by attacking its load-bearing assumptions before reality does. Steelmans then attacks each claim, ranks failure modes by impact × likelihood × cheapness-to-test, and returns the cheapest test and kill criteria for each. Use when stress-testing a plan,…"
+      "description": "Red-team a PRD, roadmap, or strategy by attacking its load-bearing assumptions before reality does. Steelmans then attacks each claim, ranks failure modes by impact × likelihood × cheapness-to-test, and returns the cheapest test and kill criteria for each. Use when stress-testing a plan,…",
+      "zh": "对 PRD、路线图或策略做红队演练，攻击其关键假设"
     },
     "pm-execution/skills/summarize-meeting": {
       "name": "summarize-meeting",
-      "description": "Summarize a meeting transcript into structured notes with date, participants, topic, key decisions, summary points, and action items. Use when processing meeting recordings, creating meeting notes, writing meeting minutes, or recapping discussions."
+      "description": "Summarize a meeting transcript into structured notes with date, participants, topic, key decisions, summary points, and action items. Use when processing meeting recordings, creating meeting notes, writing meeting minutes, or recapping discussions.",
+      "zh": "把会议记录整理成含决策和行动项的结构化纪要"
     },
     "pm-execution/skills/test-scenarios": {
       "name": "test-scenarios",
-      "description": "Create comprehensive test scenarios from user stories with test objectives, starting conditions, user roles, step-by-step actions, and expected outcomes. Use when writing QA test cases, creating test plans, defining acceptance tests, or preparing for feature validation."
+      "description": "Create comprehensive test scenarios from user stories with test objectives, starting conditions, user roles, step-by-step actions, and expected outcomes. Use when writing QA test cases, creating test plans, defining acceptance tests, or preparing for feature validation.",
+      "zh": "从用户故事生成含前置条件、步骤和预期结果的测试场景"
     },
     "pm-execution/skills/user-stories": {
       "name": "user-stories",
-      "description": "Create user stories following the 3 C's (Card, Conversation, Confirmation) and INVEST criteria with descriptions, design links, and acceptance criteria. Use when writing user stories, breaking down features into backlog items, or defining acceptance criteria."
+      "description": "Create user stories following the 3 C's (Card, Conversation, Confirmation) and INVEST criteria with descriptions, design links, and acceptance criteria. Use when writing user stories, breaking down features into backlog items, or defining acceptance criteria.",
+      "zh": "按 3C 和 INVEST 原则写用户故事，附验收标准"
     },
     "pm-execution/skills/wwas": {
       "name": "wwas",
-      "description": "Create product backlog items in Why-What-Acceptance format — independent, valuable, testable items with strategic context. Use when writing structured backlog items, breaking features into work items, or using the WWA format."
+      "description": "Create product backlog items in Why-What-Acceptance format — independent, valuable, testable items with strategic context. Use when writing structured backlog items, breaking features into work items, or using the WWA format.",
+      "zh": "按 Why-What-Acceptance 格式编写产品待办项"
     },
     "pm-go-to-market/skills/beachhead-segment": {
       "name": "beachhead-segment",
-      "description": "Identify the first beachhead market segment for a product launch. Evaluates segments against burning pain, willingness to pay, winnable market share, and referral potential. Use when choosing a first market, targeting an initial customer segment, or planning market entry strategy."
+      "description": "Identify the first beachhead market segment for a product launch. Evaluates segments against burning pain, willingness to pay, winnable market share, and referral potential. Use when choosing a first market, targeting an initial customer segment, or planning market entry strategy.",
+      "zh": "为产品上线找出首个滩头市场细分"
     },
     "pm-go-to-market/skills/competitive-battlecard": {
       "name": "competitive-battlecard",
-      "description": "Create sales-ready competitive battlecards comparing your product against a specific competitor — positioning, feature comparison, objection handling, and win/loss patterns. Use when preparing sales teams, creating competitive materials, or responding to 'why not competitor X?'"
+      "description": "Create sales-ready competitive battlecards comparing your product against a specific competitor — positioning, feature comparison, objection handling, and win/loss patterns. Use when preparing sales teams, creating competitive materials, or responding to 'why not competitor X?'",
+      "zh": "制作与特定竞品对比的销售竞争卡，含定位、功能对比和异议处理"
     },
     "pm-go-to-market/skills/growth-loops": {
       "name": "growth-loops",
-      "description": "Identify growth loops (flywheels) for sustainable traction. Evaluates 5 loop types: Viral, Usage, Collaboration, User-Generated, and Referral. Use when designing growth mechanisms, building product-led traction, or understanding how growth loops work."
+      "description": "Identify growth loops (flywheels) for sustainable traction. Evaluates 5 loop types: Viral, Usage, Collaboration, User-Generated, and Referral. Use when designing growth mechanisms, building product-led traction, or understanding how growth loops work.",
+      "zh": "识别病毒、使用、协作等 5 类增长飞轮"
     },
     "pm-go-to-market/skills/gtm-motions": {
       "name": "gtm-motions",
-      "description": "Identify the best GTM motions and tools across 7 motion types: Inbound, Outbound, Paid Digital, Community, Partners, ABM, and PLG. Use when selecting marketing channels, choosing between inbound and outbound strategy, or planning cross-channel campaigns."
+      "description": "Identify the best GTM motions and tools across 7 motion types: Inbound, Outbound, Paid Digital, Community, Partners, ABM, and PLG. Use when selecting marketing channels, choosing between inbound and outbound strategy, or planning cross-channel campaigns.",
+      "zh": "从入站、出站、PLG 等 7 类 GTM 方式中选出最合适的方式和工具"
     },
     "pm-go-to-market/skills/gtm-strategy": {
       "name": "gtm-strategy",
-      "description": "Create a go-to-market strategy covering marketing channels, messaging, success metrics, and launch timeline. Use when planning a product launch, creating a GTM plan from scratch, or defining a launch strategy for a new market."
+      "description": "Create a go-to-market strategy covering marketing channels, messaging, success metrics, and launch timeline. Use when planning a product launch, creating a GTM plan from scratch, or defining a launch strategy for a new market.",
+      "zh": "制定上市策略，涵盖渠道、信息、成功指标和上线时间表"
     },
     "pm-go-to-market/skills/ideal-customer-profile": {
       "name": "ideal-customer-profile",
-      "description": "Identify the Ideal Customer Profile (ICP) from research data with demographics, behaviors, JTBD, and needs. Use when defining your ICP, analyzing PMF survey data, or understanding who your best customers are."
+      "description": "Identify the Ideal Customer Profile (ICP) from research data with demographics, behaviors, JTBD, and needs. Use when defining your ICP, analyzing PMF survey data, or understanding who your best customers are.",
+      "zh": "从研究数据中提炼理想客户画像（ICP）"
     },
     "pm-market-research/skills/competitor-analysis": {
       "name": "competitor-analysis",
-      "description": "Analyze competitors with strengths, weaknesses, and differentiation opportunities. Identifies direct competitors and maps the competitive landscape. Use when doing competitive research, preparing a competitive brief, or finding differentiation opportunities."
+      "description": "Analyze competitors with strengths, weaknesses, and differentiation opportunities. Identifies direct competitors and maps the competitive landscape. Use when doing competitive research, preparing a competitive brief, or finding differentiation opportunities.",
+      "zh": "分析竞品的优劣势和差异化机会，梳理竞争格局"
     },
     "pm-market-research/skills/customer-journey-map": {
       "name": "customer-journey-map",
-      "description": "Create an end-to-end customer journey map with stages, touchpoints, emotions, pain points, and opportunities. Use when mapping the customer experience, identifying friction points, improving onboarding, or visualizing the user journey."
+      "description": "Create an end-to-end customer journey map with stages, touchpoints, emotions, pain points, and opportunities. Use when mapping the customer experience, identifying friction points, improving onboarding, or visualizing the user journey.",
+      "zh": "绘制端到端客户旅程地图，含触点、情绪、痛点和机会"
     },
     "pm-market-research/skills/market-segments": {
       "name": "market-segments",
-      "description": "Identify 3-5 potential customer segments with demographics, JTBD, and product fit analysis. Use when exploring market segments, identifying target audiences, evaluating new markets, or learning how to segment a market."
+      "description": "Identify 3-5 potential customer segments with demographics, JTBD, and product fit analysis. Use when exploring market segments, identifying target audiences, evaluating new markets, or learning how to segment a market.",
+      "zh": "识别 3–5 个潜在客户细分，含人群特征、JTBD 和产品契合度"
     },
     "pm-market-research/skills/market-sizing": {
       "name": "market-sizing",
-      "description": "Estimate market size using TAM, SAM, and SOM with top-down and bottom-up approaches. Use when sizing a market opportunity, estimating addressable market, preparing for investor pitches, or evaluating market entry."
+      "description": "Estimate market size using TAM, SAM, and SOM with top-down and bottom-up approaches. Use when sizing a market opportunity, estimating addressable market, preparing for investor pitches, or evaluating market entry.",
+      "zh": "用 TAM、SAM、SOM 自上而下和自下而上估算市场规模"
     },
     "pm-market-research/skills/sentiment-analysis": {
       "name": "sentiment-analysis",
-      "description": "Analyze user feedback data to identify segments with sentiment scores, JTBD, and product satisfaction insights. Use when analyzing user feedback at scale, running sentiment analysis on reviews or surveys, or identifying satisfaction patterns."
+      "description": "Analyze user feedback data to identify segments with sentiment scores, JTBD, and product satisfaction insights. Use when analyzing user feedback at scale, running sentiment analysis on reviews or surveys, or identifying satisfaction patterns.",
+      "zh": "分析用户反馈，按细分给出情绪评分、JTBD 和满意度洞察"
     },
     "pm-market-research/skills/survey-design": {
       "name": "survey-design",
-      "description": "Writing or reviewing a survey or questionnaire: customer feedback, NPS, CSAT, CES, pricing, market research, an in-app survey. Starts from the decision, asks about facts, pilots it, and reports the sample honestly."
+      "description": "Writing or reviewing a survey or questionnaire: customer feedback, NPS, CSAT, CES, pricing, market research, an in-app survey. Starts from the decision, asks about facts, pilots it, and reports the sample honestly.",
+      "zh": "撰写或审阅调查问卷，如 NPS、CSAT、定价和市场调研"
     },
     "pm-market-research/skills/user-personas": {
       "name": "user-personas",
-      "description": "Create refined user personas from research data — 3 personas with JTBD, pains, gains, and unexpected insights. Use when building personas from survey data, creating user profiles from research, or segmenting users for product decisions."
+      "description": "Create refined user personas from research data — 3 personas with JTBD, pains, gains, and unexpected insights. Use when building personas from survey data, creating user profiles from research, or segmenting users for product decisions.",
+      "zh": "根据研究数据创建 3 个含 JTBD、痛点和收益的用户画像"
     },
     "pm-market-research/skills/user-segmentation": {
       "name": "user-segmentation",
-      "description": "Segment users from feedback data based on behavior, JTBD, and needs. Identifies at least 3 distinct user segments. Use when segmenting a user base, analyzing diverse user feedback, or building a segmentation model."
+      "description": "Segment users from feedback data based on behavior, JTBD, and needs. Identifies at least 3 distinct user segments. Use when segmenting a user base, analyzing diverse user feedback, or building a segmentation model.",
+      "zh": "根据反馈数据按行为、JTBD 和需求划分至少 3 个用户群"
     },
     "pm-marketing-growth/skills/marketing-ideas": {
       "name": "marketing-ideas",
-      "description": "Generate 5 creative, cost-effective marketing ideas with channels, messaging, and engagement rationale. Use when brainstorming marketing campaigns, planning product promotion, or looking for creative marketing tactics."
+      "description": "Generate 5 creative, cost-effective marketing ideas with channels, messaging, and engagement rationale. Use when brainstorming marketing campaigns, planning product promotion, or looking for creative marketing tactics.",
+      "zh": "生成 5 个低成本的创意营销点子，含渠道和信息"
     },
     "pm-marketing-growth/skills/north-star-metric": {
       "name": "north-star-metric",
-      "description": "Define a North Star Metric and 3-5 supporting input metrics that form a metrics constellation. Classify the business game (Attention, Transaction, Productivity) and validate against 7 criteria for an effective North Star. Use when choosing a North Star Metric, setting up a metrics framework,…"
+      "description": "Define a North Star Metric and 3-5 supporting input metrics that form a metrics constellation. Classify the business game (Attention, Transaction, Productivity) and validate against 7 criteria for an effective North Star. Use when choosing a North Star Metric, setting up a metrics framework,…",
+      "zh": "定义北极星指标及 3–5 个支撑输入指标"
     },
     "pm-marketing-growth/skills/positioning-ideas": {
       "name": "positioning-ideas",
-      "description": "Brainstorm product positioning ideas differentiated from competitors. Identifies top competitors and generates positioning statements with rationale. Use when developing product positioning, differentiating from competitors, or crafting brand positioning strategy."
+      "description": "Brainstorm product positioning ideas differentiated from competitors. Identifies top competitors and generates positioning statements with rationale. Use when developing product positioning, differentiating from competitors, or crafting brand positioning strategy.",
+      "zh": "头脑风暴与竞品区隔的产品定位，生成定位陈述"
     },
     "pm-marketing-growth/skills/product-name": {
       "name": "product-name",
-      "description": "Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience. Use when naming a new product, rebranding, or exploring product name ideas."
+      "description": "Brainstorm 5 unique, memorable product names with rationale aligned to brand values and target audience. Use when naming a new product, rebranding, or exploring product name ideas.",
+      "zh": "头脑风暴 5 个独特好记的产品名称并说明理由"
     },
     "pm-marketing-growth/skills/value-prop-statements": {
       "name": "value-prop-statements",
-      "description": "Generate value proposition statements for marketing, sales, and onboarding from existing value propositions. Use when writing marketing copy, creating sales messaging, or crafting onboarding messages."
+      "description": "Generate value proposition statements for marketing, sales, and onboarding from existing value propositions. Use when writing marketing copy, creating sales messaging, or crafting onboarding messages.",
+      "zh": "根据已有价值主张生成用于营销、销售和引导的价值陈述"
     },
     "pm-product-discovery/skills/analyze-feature-requests": {
       "name": "analyze-feature-requests",
-      "description": "Analyze and prioritize a list of feature requests by theme, strategic alignment, impact, effort, and risk. Use when reviewing customer feature requests, triaging a backlog, or making prioritization decisions."
+      "description": "Analyze and prioritize a list of feature requests by theme, strategic alignment, impact, effort, and risk. Use when reviewing customer feature requests, triaging a backlog, or making prioritization decisions.",
+      "zh": "按主题、战略契合度、影响、成本和风险分析并排序功能需求"
     },
     "pm-product-discovery/skills/brainstorm-experiments-existing": {
       "name": "brainstorm-experiments-existing",
-      "description": "Design experiments to test assumptions for an existing product — prototypes, A/B tests, spikes, and other low-effort validation methods. Use when validating assumptions, testing feature ideas cheaply, or planning product experiments."
+      "description": "Design experiments to test assumptions for an existing product — prototypes, A/B tests, spikes, and other low-effort validation methods. Use when validating assumptions, testing feature ideas cheaply, or planning product experiments.",
+      "zh": "为现有产品设计低成本实验来验证假设，如原型和 A/B 测试"
     },
     "pm-product-discovery/skills/brainstorm-experiments-new": {
       "name": "brainstorm-experiments-new",
-      "description": "Design lean startup experiments (pretotypes) for a new product. Creates XYZ hypotheses and suggests low-effort validation methods like landing pages, explainer videos, and pre-orders. Use when validating a new product idea, creating pretotypes, or testing market demand."
+      "description": "Design lean startup experiments (pretotypes) for a new product. Creates XYZ hypotheses and suggests low-effort validation methods like landing pages, explainer videos, and pre-orders. Use when validating a new product idea, creating pretotypes, or testing market demand.",
+      "zh": "为新产品设计精益创业实验，含 XYZ 假设和落地页等验证方式"
     },
     "pm-product-discovery/skills/brainstorm-ideas-existing": {
       "name": "brainstorm-ideas-existing",
-      "description": "Brainstorm product ideas for an existing product using multi-perspective ideation from PM, Designer, and Engineer viewpoints. Use when generating new feature ideas, brainstorming solutions for an identified opportunity, or ideating with a product trio."
+      "description": "Brainstorm product ideas for an existing product using multi-perspective ideation from PM, Designer, and Engineer viewpoints. Use when generating new feature ideas, brainstorming solutions for an identified opportunity, or ideating with a product trio.",
+      "zh": "从 PM、设计师和工程师视角为现有产品头脑风暴创意"
     },
     "pm-product-discovery/skills/brainstorm-ideas-new": {
       "name": "brainstorm-ideas-new",
-      "description": "Brainstorm feature ideas for a new product in initial discovery from PM, Designer, and Engineer perspectives. Use when starting product discovery for a new product, exploring features for a startup idea, or doing initial ideation."
+      "description": "Brainstorm feature ideas for a new product in initial discovery from PM, Designer, and Engineer perspectives. Use when starting product discovery for a new product, exploring features for a startup idea, or doing initial ideation.",
+      "zh": "从 PM、设计师和工程师视角为新产品头脑风暴功能创意"
     },
     "pm-product-discovery/skills/identify-assumptions-existing": {
       "name": "identify-assumptions-existing",
-      "description": "Identify risky assumptions for a feature idea in an existing product across Value, Usability, Viability, and Feasibility. Uses multi-perspective devil's advocate thinking. Use when stress-testing a feature idea, doing risk assessment, or preparing for assumption mapping."
+      "description": "Identify risky assumptions for a feature idea in an existing product across Value, Usability, Viability, and Feasibility. Uses multi-perspective devil's advocate thinking. Use when stress-testing a feature idea, doing risk assessment, or preparing for assumption mapping.",
+      "zh": "从价值、可用性、可行性等维度识别现有产品功能的风险假设"
     },
     "pm-product-discovery/skills/identify-assumptions-new": {
       "name": "identify-assumptions-new",
-      "description": "Identify risky assumptions for a new product idea across 8 risk categories including Go-to-Market, Strategy, and Team. Use when evaluating startup risks, assessing a new product concept, or mapping assumptions for a new venture."
+      "description": "Identify risky assumptions for a new product idea across 8 risk categories including Go-to-Market, Strategy, and Team. Use when evaluating startup risks, assessing a new product concept, or mapping assumptions for a new venture.",
+      "zh": "从 8 类风险维度识别新产品想法的风险假设"
     },
     "pm-product-discovery/skills/interview-script": {
       "name": "interview-script",
-      "description": "Create a structured customer interview script with JTBD probing questions, warm-up, core exploration, and wrap-up sections. Follows The Mom Test principles — no leading questions, no pitching, focus on past behavior. Use when preparing for user interviews, creating interview guides, or planning…"
+      "description": "Create a structured customer interview script with JTBD probing questions, warm-up, core exploration, and wrap-up sections. Follows The Mom Test principles — no leading questions, no pitching, focus on past behavior. Use when preparing for user interviews, creating interview guides, or planning…",
+      "zh": "按 Mom Test 原则编写含 JTBD 追问的客户访谈脚本"
     },
     "pm-product-discovery/skills/metrics-dashboard": {
       "name": "metrics-dashboard",
-      "description": "Define and design a product metrics dashboard with key metrics, data sources, visualization types, and alert thresholds. Use when creating a metrics dashboard, defining KPIs, setting up product analytics, or building a data monitoring plan."
+      "description": "Define and design a product metrics dashboard with key metrics, data sources, visualization types, and alert thresholds. Use when creating a metrics dashboard, defining KPIs, setting up product analytics, or building a data monitoring plan.",
+      "zh": "定义并设计产品指标看板，含指标、数据源、图表类型和告警阈值"
     },
     "pm-product-discovery/skills/opportunity-solution-tree": {
       "name": "opportunity-solution-tree",
-      "description": "Build an Opportunity Solution Tree (OST) to structure product discovery — map a desired outcome to opportunities, solutions, and experiments. Based on Teresa Torres' Continuous Discovery Habits. Use when structuring discovery work, mapping opportunities to solutions, or deciding what to build next."
+      "description": "Build an Opportunity Solution Tree (OST) to structure product discovery — map a desired outcome to opportunities, solutions, and experiments. Based on Teresa Torres' Continuous Discovery Habits. Use when structuring discovery work, mapping opportunities to solutions, or deciding what to build next.",
+      "zh": "构建机会解决方案树（OST），把目标映射到机会、方案和实验"
     },
     "pm-product-discovery/skills/prioritize-assumptions": {
       "name": "prioritize-assumptions",
-      "description": "Prioritize assumptions using an Impact × Risk matrix and suggest experiments for each. Use when triaging a list of assumptions, deciding what to test first, or applying the assumption prioritization canvas."
+      "description": "Prioritize assumptions using an Impact × Risk matrix and suggest experiments for each. Use when triaging a list of assumptions, deciding what to test first, or applying the assumption prioritization canvas.",
+      "zh": "用影响×风险矩阵排序假设并为每条建议实验"
     },
     "pm-product-discovery/skills/prioritize-features": {
       "name": "prioritize-features",
-      "description": "Prioritize a backlog of feature ideas based on impact, effort, risk, and strategic alignment with top 5 recommendations. Use when prioritizing a feature backlog, making scope decisions, or ranking product ideas."
+      "description": "Prioritize a backlog of feature ideas based on impact, effort, risk, and strategic alignment with top 5 recommendations. Use when prioritizing a feature backlog, making scope decisions, or ranking product ideas.",
+      "zh": "按影响、成本、风险和战略契合度排序功能待办并推荐前 5 项"
     },
     "pm-product-discovery/skills/summarize-interview": {
       "name": "summarize-interview",
-      "description": "Summarize a customer interview transcript into a structured template with JTBD, satisfaction signals, and action items. Use when processing interview recordings or transcripts, synthesizing discovery interviews, or creating interview summaries."
+      "description": "Summarize a customer interview transcript into a structured template with JTBD, satisfaction signals, and action items. Use when processing interview recordings or transcripts, synthesizing discovery interviews, or creating interview summaries.",
+      "zh": "把客户访谈记录整理成含 JTBD 和行动项的结构化摘要"
     },
     "pm-product-strategy/skills/ansoff-matrix": {
       "name": "ansoff-matrix",
-      "description": "Generate an Ansoff Matrix analysis mapping growth strategies across market penetration, market development, product development, and diversification. Use when considering growth options, planning market expansion, or evaluating strategic growth paths."
+      "description": "Generate an Ansoff Matrix analysis mapping growth strategies across market penetration, market development, product development, and diversification. Use when considering growth options, planning market expansion, or evaluating strategic growth paths.",
+      "zh": "生成 Ansoff 矩阵分析，梳理四类增长策略"
     },
     "pm-product-strategy/skills/business-model": {
       "name": "business-model",
-      "description": "Generate a Business Model Canvas with all 9 building blocks. Use when creating a business model, documenting how a business creates value, or analyzing an existing business model."
+      "description": "Generate a Business Model Canvas with all 9 building blocks. Use when creating a business model, documenting how a business creates value, or analyzing an existing business model.",
+      "zh": "生成包含全部 9 个模块的商业模式画布"
     },
     "pm-product-strategy/skills/lean-canvas": {
       "name": "lean-canvas",
-      "description": "Generate a Lean Canvas with problem, solution, metrics, cost structure, UVP, unfair advantage, channels, segments, and revenue. Use when exploring a lean startup canvas, testing a business hypothesis, or modeling a new venture."
+      "description": "Generate a Lean Canvas with problem, solution, metrics, cost structure, UVP, unfair advantage, channels, segments, and revenue. Use when exploring a lean startup canvas, testing a business hypothesis, or modeling a new venture.",
+      "zh": "生成包含问题、方案、指标、渠道和收入等的精益画布"
     },
     "pm-product-strategy/skills/monetization-strategy": {
       "name": "monetization-strategy",
-      "description": "Brainstorm 3-5 monetization strategies with audience fit, risks, and validation experiments. Use when exploring revenue models, evaluating pricing strategies, or deciding how to monetize a product."
+      "description": "Brainstorm 3-5 monetization strategies with audience fit, risks, and validation experiments. Use when exploring revenue models, evaluating pricing strategies, or deciding how to monetize a product.",
+      "zh": "头脑风暴 3–5 个变现策略，含受众契合、风险和验证实验"
     }
   }
 }

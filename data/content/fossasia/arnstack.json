@@ -1,8 +1,20 @@
 {
   "skills": {
+    "skills/agent-evals": {
+      "name": "agent-evals",
+      "description": "Turn recurring coding-agent failures from authorized session history into reproducible evaluation cases and compare changes to skills, prompts or tools."
+    },
+    "skills/agent-history": {
+      "name": "agent-history",
+      "description": "Audit how long coding agents retain local session history across specified machines and plan or verify a retention change. Use for retention settings and cleanup policies."
+    },
     "skills/agy-loop": {
       "name": "agy-loop",
       "description": "Review a code change with a Gemini model from Antigravity, fix confirmed findings, and re-review until the final diff is approved or the review budget ends. Use for \"agy loop\" or when full-send calls it."
+    },
+    "skills/app-costs": {
+      "name": "app-costs",
+      "description": "Audit application spending and user wait time across database access, caching, payloads, logs and background jobs. Verify proposed savings against workload and pricing evidence."
     },
     "skills/babysit-pr": {
       "name": "babysit-pr",
@@ -11,6 +23,14 @@
     "skills/build": {
       "name": "build",
       "description": "Implement a scoped change from an approved task or requirement. Use the existing project conventions."
+    },
+    "skills/ci-performance": {
+      "name": "ci-performance",
+      "description": "Measure CI critical paths and runner costs, evaluate parallelism and faster runners, and rank changes by verified wall-time improvement, 30-day savings and risk."
+    },
+    "skills/compute-audit": {
+      "name": "compute-audit",
+      "description": "Find CPU, RAM and compute capacity bottlenecks in a repository's agent sessions, builds and developer workflows. Rank measured reductions in resource use and explain tradeoffs."
     },
     "skills/debug": {
       "name": "debug",
@@ -72,6 +92,14 @@
       "name": "review",
       "description": "Review a plan, diff or pull request independently and report supported defects without editing or publishing."
     },
+    "skills/runtime-performance": {
+      "name": "runtime-performance",
+      "description": "Profile application startup, rendering, network, database, memory and background work to find and verify runtime speedups under normal and adverse conditions."
+    },
+    "skills/slop-audit": {
+      "name": "slop-audit",
+      "description": "Perform a read-only, file-by-file audit for redundant code, ineffective tests and unnecessary complexity. Challenge each finding and estimate removable lines without inferring who wrote them."
+    },
     "skills/takeover": {
       "name": "takeover",
       "description": "Take over existing work. Use when the user asks to take over a PR, branch, or agent thread, or requests a takeover."
@@ -87,6 +115,18 @@
     "skills/test": {
       "name": "test",
       "description": "Exercise acceptance criteria and regressions independently, or add focused tests when requested."
+    },
+    "skills/test-audit": {
+      "name": "test-audit",
+      "description": "Audit slow, flaky or redundant tests using repeated suite runs and recent regression evidence. Recommend what to keep, trim, repair or remove and verify the effect on CI."
+    },
+    "skills/tool-latency": {
+      "name": "tool-latency",
+      "description": "Analyze agent tool-call traces to quantify time spent waiting, locate delays on the critical path and test faster ways to get the same result."
+    },
+    "skills/triage-backlog": {
+      "name": "triage-backlog",
+      "description": "Review all open issues and pull requests in a repository, protect recent maintainer activity and prepare an evidence-based closure list for approval."
     },
     "skills/verify": {
       "name": "verify",

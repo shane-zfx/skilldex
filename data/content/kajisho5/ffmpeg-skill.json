@@ -2,7 +2,8 @@
   "skills": {
     "skills/ffmpeg-skill": {
       "name": "ffmpeg-skill",
-      "description": "Edits video and sound with one command that checks its own result - cut, join, crossfade, resize, vertical 9:16 that follows a face, captions and subtitle files (from a file or from the speech), text, music, noise and hum removal, loudness, speed, chapters, GIF, thumbnail, smaller files - and turns…"
+      "description": "Edits video and sound with one command that checks its own result - cut, join, crossfade, resize, vertical 9:16 that follows a face, captions and subtitle files (from a file or from the speech), text, music, noise and hum removal, loudness, speed, chapters, GIF, thumbnail, smaller files - and turns…",
+      "zh": "用一条命令剪辑音视频并自动检查结果"
     }
   }
 }

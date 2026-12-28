@@ -14,7 +14,7 @@
     },
     ".agents/skills/hyperplan": {
       "name": "hyperplan",
-      "description": "Adversarial multi-agent planning skill. Self-orchestrates 5 hostile category members (unspecified-low, unspecified-high, deep, unspecified-high, visual-engineering) via team-mode for ruthless cross-critique debate, distills only the defensible insights, then MANDATORILY hands the distilled insight…"
+      "description": "Adversarial multi-agent planning skill. Self-orchestrates 5 hostile category members (unspecified-low, unspecified-high, deep, deep, visual-engineering) via team-mode for ruthless cross-critique debate, distills only the defensible insights, then MANDATORILY hands the distilled insight bundle to…"
     },
     ".agents/skills/omomomo": {
       "name": "omomomo",

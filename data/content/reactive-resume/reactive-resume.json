@@ -2,11 +2,13 @@
   "skills": {
     ".agents/skills/fill-translations": {
       "name": "fill-translations",
-      "description": "Fill missing Reactive Resume translations across all configured web and mobile locales using parallel subagents, then prove catalog completeness. Use for “fill translations”, “complete translations”, missing locale strings, or a request to ensure translations are complete before release. Cover…"
+      "description": "Fill missing Reactive Resume translations across all configured web and mobile locales using parallel subagents, then prove catalog completeness. Use for “fill translations”, “complete translations”, missing locale strings, or a request to ensure translations are complete before release. Cover…",
+      "zh": "用并行子 agent 补齐 Reactive Resume 各语言缺失翻译"
     },
     ".agents/skills/release": {
       "name": "release",
-      "description": "Use when releasing a new version of Reactive Resume — bumping the version, writing the changelog entry, creating the GitHub release, or when asked to \"cut a release\" / \"release vX.Y.Z\"."
+      "description": "Use when releasing a new version of Reactive Resume — bumping the version, writing the changelog entry, creating the GitHub release, or when asked to \"cut a release\" / \"release vX.Y.Z\".",
+      "zh": "发布 Reactive Resume 新版本：升版本、写日志、建 Release"
     }
   }
 }

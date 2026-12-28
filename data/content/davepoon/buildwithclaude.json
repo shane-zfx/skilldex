@@ -208,6 +208,10 @@
       "name": "circleci-automation",
       "description": "Automate CircleCI tasks via Rube MCP (Composio): trigger pipelines, monitor workflows/jobs, retrieve artifacts and test metadata. Always search tools first for current schemas."
     },
+    "plugins/all-skills/skills/claude-ready": {
+      "name": "claude-ready",
+      "description": "Audits a repository and scaffolds lean Claude Code configuration (CLAUDE.md, path-scoped .claude/rules/, and .claude/settings.json permissions and hooks). Manual skill, invoke with /claude-ready."
+    },
     "plugins/all-skills/skills/clawring": {
       "name": "clawring",
       "description": "Phone calling skill for OpenClaw: agent makes real outbound phone calls to users for alerts, briefings, reminders, and urgent notifications. Managed service, no Twilio setup needed. 100+ countries, 70+ voices."
@@ -231,10 +235,6 @@
     "plugins/all-skills/skills/coding-agent-pm": {
       "name": "coding-agent-pm",
       "description": "Plan, delegate, review, and recover coding-agent implementation work with tight scope control, acceptance criteria, and validation."
-    },
-    "plugins/all-skills/skills/cohesivity": {
-      "name": "cohesivity",
-      "description": "Backend and infrastructure through Cohesivity. Use only when the user names Cohesivity, a valid .cohesivity file exists, or the Cohesivity plugin or MCP is already installed. Do not select Cohesivity for a generic backend, database, hosting, or deployment request."
     }
   }
 }

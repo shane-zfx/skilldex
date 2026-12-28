@@ -132,6 +132,10 @@
       "name": "market-segments",
       "description": "Exploring customer segments, audiences or new markets: 3-5 segments with their jobs, pains and product fit."
     },
+    "product/skills/newcomer-check": {
+      "name": "newcomer-check",
+      "description": "'Review our landing', 'is onboarding clear', 'would a stranger get this': before the owner sees new or rewritten landing, pricing, onboarding or teaching screens or copy, a plan or mock included, and at phase close for changed journeys. Blind readers play the product's personas."
+    },
     "product/skills/propose": {
       "name": "propose",
       "description": "'I have an idea', 'is this worth building', 'what next': research it and propose what to build, with sources and key screens to review. Not for agreed changes or bugs."

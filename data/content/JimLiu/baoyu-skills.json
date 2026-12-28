@@ -14,35 +14,43 @@
     },
     "skills/baoyu-compress-image": {
       "name": "baoyu-compress-image",
-      "description": "Compresses images to WebP (default) or PNG with automatic tool selection. Use when user asks to \"compress image\", \"optimize image\", \"convert to webp\", or reduce image file size."
+      "description": "Compresses images to WebP (default) or PNG with automatic tool selection. Use when user asks to \"compress image\", \"optimize image\", \"convert to webp\", or reduce image file size.",
+      "zh": "把图片压缩为 WebP 或 PNG，自动选择工具"
     },
     "skills/baoyu-cover-image": {
       "name": "baoyu-cover-image",
-      "description": "Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects. Use when user asks to \"generate cover image\", \"create article cover\", or \"make…"
+      "description": "Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects. Use when user asks to \"generate cover image\", \"create article cover\", or \"make…",
+      "zh": "按类型、配色、渲染等 5 个维度生成文章封面图"
     },
     "skills/baoyu-danger-gemini-web": {
       "name": "baoyu-danger-gemini-web",
-      "description": "Generates images and text via reverse-engineered Gemini Web API. Supports text generation, image generation from prompts, reference images for vision input, and multi-turn conversations. Use when other skills need image generation backend, or when user requests \"generate image with Gemini\", \"Gemini…"
+      "description": "Generates images and text via reverse-engineered Gemini Web API. Supports text generation, image generation from prompts, reference images for vision input, and multi-turn conversations. Use when other skills need image generation backend, or when user requests \"generate image with Gemini\", \"Gemini…",
+      "zh": "通过逆向的 Gemini Web API 生成图片和文本"
     },
     "skills/baoyu-danger-x-to-markdown": {
       "name": "baoyu-danger-x-to-markdown",
-      "description": "Converts X (Twitter) tweets and articles to markdown with YAML front matter. Uses reverse-engineered API requiring user consent. Use when user mentions \"X to markdown\", \"tweet to markdown\", \"save tweet\", or provides x.com/twitter.com URLs for conversion."
+      "description": "Converts X (Twitter) tweets and articles to markdown with YAML front matter. Uses reverse-engineered API requiring user consent. Use when user mentions \"X to markdown\", \"tweet to markdown\", \"save tweet\", or provides x.com/twitter.com URLs for conversion.",
+      "zh": "把 X（Twitter）推文和文章转成带 YAML 头的 markdown"
     },
     "skills/baoyu-diagram": {
       "name": "baoyu-diagram",
-      "description": "Create professional diagrams with configurable dark/light theme via CSS custom properties. Use this skill whenever the user asks for any kind of technical or conceptual diagram, visualization of a system, process flow, data flow, component relationship, network topology, decision tree, org chart,…"
+      "description": "Create professional diagrams with configurable dark/light theme via CSS custom properties. Use this skill whenever the user asks for any kind of technical or conceptual diagram, visualization of a system, process flow, data flow, component relationship, network topology, decision tree, org chart,…",
+      "zh": "用 CSS 变量生成可切换深浅主题的专业图表"
     },
     "skills/baoyu-electron-extract": {
       "name": "baoyu-electron-extract",
-      "description": "Extracts resources and JavaScript from any installed Electron app (`.asar` bundle), restoring original sources from `.js.map` files when available or formatting minified code with Prettier otherwise. Use when user wants to \"extract Electron app\", \"decompile Electron\", \"get the source code of…"
+      "description": "Extracts resources and JavaScript from any installed Electron app (`.asar` bundle), restoring original sources from `.js.map` files when available or formatting minified code with Prettier otherwise. Use when user wants to \"extract Electron app\", \"decompile Electron\", \"get the source code of…",
+      "zh": "从已安装的 Electron 应用中提取资源和 JavaScript 源码"
     },
     "skills/baoyu-format-markdown": {
       "name": "baoyu-format-markdown",
-      "description": "Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to \"format markdown\", \"beautify article\", \"add formatting\", or improve article layout. Outputs to {filename}-formatted.md."
+      "description": "Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to \"format markdown\", \"beautify article\", \"add formatting\", or improve article layout. Outputs to {filename}-formatted.md.",
+      "zh": "为纯文本或 markdown 添加 frontmatter、标题、摘要等格式"
     },
     "skills/baoyu-image-gen": {
       "name": "baoyu-image-gen",
-      "description": "AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google, OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and Agnes APIs. Supports text-to-image, reference images, aspect ratios, and batch generation from saved prompt files. Sequential by default; use batch…"
+      "description": "AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google, OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and Agnes APIs. Supports text-to-image, reference images, aspect ratios, and batch generation from saved prompt files. Sequential by default; use batch…",
+      "zh": "调用 OpenAI、Google 等多家 API 进行 AI 生图"
     },
     "skills/baoyu-infographic": {
       "name": "baoyu-infographic",
@@ -50,11 +58,13 @@
     },
     "skills/baoyu-markdown-to-html": {
       "name": "baoyu-markdown-to-html",
-      "description": "Converts Markdown to styled HTML with WeChat-compatible themes. Supports code highlighting, math, Mermaid (rendered to PNG via headless Chrome), PlantUML, footnotes, alerts, infographics, and optional bottom citations for external links. Use when user asks for \"markdown to html\", \"convert md to…"
+      "description": "Converts Markdown to styled HTML with WeChat-compatible themes. Supports code highlighting, math, Mermaid (rendered to PNG via headless Chrome), PlantUML, footnotes, alerts, infographics, and optional bottom citations for external links. Use when user asks for \"markdown to html\", \"convert md to…",
+      "zh": "把 Markdown 转成适配微信主题的带样式 HTML"
     },
     "skills/baoyu-podcast-summary": {
       "name": "baoyu-podcast-summary",
-      "description": "Summarizes podcasts, interviews, panels, and other conversation transcripts into an objective, reader-first summary written in the user's preferred language. Leads with the few takeaways worth keeping, retells them faithfully with clear speaker attribution, and adds no opinions of its own. Accepts…"
+      "description": "Summarizes podcasts, interviews, panels, and other conversation transcripts into an objective, reader-first summary written in the user's preferred language. Leads with the few takeaways worth keeping, retells them faithfully with clear speaker attribution, and adds no opinions of its own. Accepts…",
+      "zh": "把播客、访谈等对话文字稿总结成客观的读者向摘要"
     },
     "skills/baoyu-post-to-wechat": {
       "name": "baoyu-post-to-wechat",
@@ -66,11 +76,13 @@
     },
     "skills/baoyu-post-to-x": {
       "name": "baoyu-post-to-x",
-      "description": "Posts content and articles to X (Twitter). Supports regular posts with images/videos and X Articles (long-form Markdown). In Codex, honor explicit requests for the Codex Chrome plugin/@chrome by using the Chrome Extension workflow; otherwise use Chrome Computer Use when available and fall back to…"
+      "description": "Posts content and articles to X (Twitter). Supports regular posts with images/videos and X Articles (long-form Markdown). In Codex, honor explicit requests for the Codex Chrome plugin/@chrome by using the Chrome Extension workflow; otherwise use Chrome Computer Use when available and fall back to…",
+      "zh": "发布内容和长文到 X（Twitter），支持图片和视频"
     },
     "skills/baoyu-slide-deck": {
       "name": "baoyu-slide-deck",
-      "description": "Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to \"create slides\", \"make a presentation\", \"generate deck\", \"slide deck\", or \"PPT\"."
+      "description": "Generates professional slide deck images from content. Creates outlines with style instructions, then generates individual slide images. Use when user asks to \"create slides\", \"make a presentation\", \"generate deck\", \"slide deck\", or \"PPT\".",
+      "zh": "根据内容生成大纲并逐页生成幻灯片图片"
     },
     "skills/baoyu-translate": {
       "name": "baoyu-translate",
@@ -78,7 +90,8 @@
     },
     "skills/baoyu-url-to-markdown": {
       "name": "baoyu-url-to-markdown",
-      "description": "Fetch any URL and convert to markdown using baoyu-fetch CLI (Chrome CDP with site-specific adapters). Built-in adapters for X/Twitter, YouTube transcripts, Hacker News threads, and generic pages via Defuddle. Handles login/CAPTCHA via interaction wait modes. Use when user wants to save a webpage as…"
+      "description": "Fetch any URL and convert to markdown using baoyu-fetch CLI (Chrome CDP with site-specific adapters). Built-in adapters for X/Twitter, YouTube transcripts, Hacker News threads, and generic pages via Defuddle. Handles login/CAPTCHA via interaction wait modes. Use when user wants to save a webpage as…",
+      "zh": "用 baoyu-fetch CLI 抓取任意 URL 并转为 markdown"
     },
     "skills/baoyu-wechat-summary": {
       "name": "baoyu-wechat-summary",
@@ -90,7 +103,8 @@
     },
     "skills/baoyu-youtube-transcript": {
       "name": "baoyu-youtube-transcript",
-      "description": "Downloads YouTube video transcripts/subtitles and cover images by URL or video ID. Supports multiple languages, translation, chapters, and speaker identification. Caches raw data for fast re-formatting. Use when user asks to \"get YouTube transcript\", \"download subtitles\", \"get captions\",…"
+      "description": "Downloads YouTube video transcripts/subtitles and cover images by URL or video ID. Supports multiple languages, translation, chapters, and speaker identification. Caches raw data for fast re-formatting. Use when user asks to \"get YouTube transcript\", \"download subtitles\", \"get captions\",…",
+      "zh": "按 URL 或视频 ID 下载 YouTube 字幕和封面图"
     }
   }
 }

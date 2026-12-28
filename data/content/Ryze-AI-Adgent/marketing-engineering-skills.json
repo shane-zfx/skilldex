@@ -27,7 +27,8 @@
     },
     "skills/agent-storefront-builder": {
       "name": "agent-storefront-builder",
-      "description": "Makes an online store readable for AI shopping agents (ChatGPT, Claude, Meta Muse, Perplexity): checks what they can read without JavaScript, fixes the source, and adds a plain-HTML product copy served to agents recognised by signature or published IP. Use when asked to make a site readable for AI…"
+      "description": "Makes an online store readable for AI shopping agents (ChatGPT, Claude, Meta Muse, Perplexity): checks what they can read without JavaScript, fixes the source, and adds a plain-HTML product copy served to agents recognised by signature or published IP. Use when asked to make a site readable for AI…",
+      "zh": "让网店能被 AI 购物 agent 读取，修复源码并补充纯 HTML"
     },
     "skills/ai-visibility-audit": {
       "name": "ai-visibility-audit",
@@ -121,7 +122,8 @@
     },
     "skills/customer-message-tester": {
       "name": "customer-message-tester",
-      "description": "Tests an email, ad or landing page on an AI copy of the customer built only from real calls, reviews and tickets, after checking the copy against past results. Use when asked to test copy before sending, get objections from a synthetic customer, build an AI buyer, or predict which message works.…"
+      "description": "Tests an email, ad or landing page on an AI copy of the customer built only from real calls, reviews and tickets, after checking the copy against past results. Use when asked to test copy before sending, get objections from a synthetic customer, build an AI buyer, or predict which message works.…",
+      "zh": "用基于真实客户资料的 AI 客户副本测试邮件、广告或落地页"
     },
     "skills/day-hour-performance-breakdown": {
       "name": "day-hour-performance-breakdown",
@@ -135,7 +137,8 @@
     },
     "skills/e2e-seo-assistant": {
       "name": "e2e-seo-assistant",
-      "description": "\"Runs a full SEO pass on one site from Search Console, a crawl export"
+      "description": "\"Runs a full SEO pass on one site from Search Console, a crawl export",
+      "zh": "基于 Search Console 和爬取数据对网站做完整 SEO 检查"
     },
     "skills/email-sequence-writer": {
       "name": "email-sequence-writer",
@@ -179,7 +182,8 @@
     },
     "skills/linkedin-lead-magnet": {
       "name": "linkedin-lead-magnet",
-      "description": "Plans and writes a LinkedIn lead magnet post, the resource behind it, the delivery messages and the lead sheet, and picks keyword-comment or open-link by rule. Use when asked for a LinkedIn lead magnet, a \"comment X and I'll send it\" post, or why such a post got comments but no leads. Not for…"
+      "description": "Plans and writes a LinkedIn lead magnet post, the resource behind it, the delivery messages and the lead sheet, and picks keyword-comment or open-link by rule. Use when asked for a LinkedIn lead magnet, a \"comment X and I'll send it\" post, or why such a post got comments but no leads. Not for…",
+      "zh": "策划撰写 LinkedIn 引流帖、资料、发送消息和线索表"
     },
     "skills/meta-ads-audit": {
       "name": "meta-ads-audit",
@@ -238,7 +242,8 @@
     },
     "skills/small-creator-finder": {
       "name": "small-creator-finder",
-      "description": "Ranks small creators for a paid collaboration by typical views per post, consistency and price per 1,000 views, from exported post data on YouTube, TikTok or Instagram. Use when asked to find influencers, micro-creators or UGC partners, check whether a creator's price is fair, or shortlist creators…"
+      "description": "Ranks small creators for a paid collaboration by typical views per post, consistency and price per 1,000 views, from exported post data on YouTube, TikTok or Instagram. Use when asked to find influencers, micro-creators or UGC partners, check whether a creator's price is fair, or shortlist creators…",
+      "zh": "按播放量、稳定性和千次播放价格为付费合作筛选小创作者"
     },
     "skills/tiktok-ads-audit": {
       "name": "tiktok-ads-audit",
@@ -247,7 +252,8 @@
     },
     "skills/ugc-ad-producer": {
       "name": "ugc-ad-producer",
-      "description": "Produces a realistic AI-made UGC video ad from a script and product photos, in three passes (first frame, motion, voice) with a check after each and a running cost log. Use when asked to make UGC ads, AI UGC, a creator-style video ad, or to fix AI people that look plastic. Not for ad text (use…"
+      "description": "Produces a realistic AI-made UGC video ad from a script and product photos, in three passes (first frame, motion, voice) with a check after each and a running cost log. Use when asked to make UGC ads, AI UGC, a creator-style video ad, or to fix AI people that look plastic. Not for ad text (use…",
+      "zh": "用脚本和产品图分三步制作 AI UGC 视频广告并记录成本"
     },
     "skills/utm-tracking-generator": {
       "name": "utm-tracking-generator",
