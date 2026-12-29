@@ -8,8 +8,9 @@
 // Existing entries keep their hand-edited fields (name, description, installs,
 // kind, category); only the stats are refreshed.
 import path from 'node:path';
+import { mkdir, rename } from 'node:fs/promises';
 import {
-  ROOT, DATA, BLOCKLIST, REVIEW, SUBMISSIONS, headOf, queueReview, trend, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
+  ROOT, DATA, CONTENT, BLOCKLIST, REVIEW, SUBMISSIONS, headOf, queueReview, trend, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
   categoryFor, stats, today, sortEntries, pool, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
@@ -81,7 +82,9 @@ for (const key of missing) {
 const renamed = [];
 const moved = new Map(); // old id -> new id
 if (unresolved.length) {
-  const unlisted = [...found.values()].filter((item) => !byRepo.has(item.full_name.toLowerCase()) && !blocked.has(item.full_name.toLowerCase()));
+  // Candidates are whatever the searches turned up, and whatever the by-name lookup returned under another name
+  // (GitHub answers for the old name of a renamed repository with the repository as it is now).
+  const unlisted = [...found.values(), ...looked.values()].filter((item) => !byRepo.has(item.full_name.toLowerCase()) && !blocked.has(item.full_name.toLowerCase()));
   const heads = new Map();
   const head = (repo) => heads.get(repo) ?? heads.set(repo, headOf(repo)).get(repo);
   for (const key of [...unresolved]) {
@@ -195,6 +198,16 @@ if (!dryRun) {
     for (const file of [REVIEW, SUBMISSIONS]) {
       await writeJson(file, (await readJson(file, [])).map((r) => (moved.has(r.id) ? { ...r, id: moved.get(r.id) } : r)));
     }
+    // What a pack's skills say of themselves, and the Chinese lines written from it, move with it too.
+    const INDEX = path.join(CONTENT, 'index.json'), index = await readJson(INDEX, {});
+    for (const [from, to] of moved) {
+      if (!index[from]) continue;
+      index[to] = index[from];
+      delete index[from];
+      await mkdir(path.dirname(path.join(CONTENT, `${to}.json`)), { recursive: true });
+      await rename(path.join(CONTENT, `${from}.json`), path.join(CONTENT, `${to}.json`)).catch(() => {}); // a pack with nothing to show has no file
+    }
+    await writeJson(INDEX, index);
   }
   // New entries wait in the review queue until the weekly task has checked them.
   await queueReview(next, added.map((e) => ({ id: e.id, by: 'action' })));

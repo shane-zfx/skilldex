@@ -21,18 +21,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Collect
+      # If main moves while this runs (the other workflow, the weekly task or the owner pushed), the push is refused.
+      # Rebasing would have to merge two rewrites of the same data files, so it starts over from the new main instead.
+      - name: Collect, commit and push
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: node scripts/collect.mjs > "$RUNNER_TEMP/report.json"
-      - name: Check the data files
-        run: for f in data/*.json; do node -e "JSON.parse(require('fs').readFileSync('$f'))"; done
-      - name: Commit to main
+          BRANCH: ${{ github.event.repository.default_branch }}
         run: |
-          if [ -z "$(git status --porcelain data c zh sitemap.xml)" ]; then echo "Nothing changed"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data c zh sitemap.xml
-          git commit -m "Collector update $(date +%Y-%m-%d)"
-          git pull --rebase origin "${{ github.event.repository.default_branch }}"
-          git push origin "HEAD:${{ github.event.repository.default_branch }}"
+          for attempt in 1 2 3; do
+            node scripts/collect.mjs > "$RUNNER_TEMP/report.json"
+            for f in data/*.json; do node -e "JSON.parse(require('fs').readFileSync('$f'))"; done
+            if [ -z "$(git status --porcelain data c zh sitemap.xml)" ]; then echo "Nothing changed"; exit 0; fi
+            git add data c zh sitemap.xml
+            git commit -m "Collector update $(date +%Y-%m-%d)"
+            if git push origin "HEAD:$BRANCH"; then exit 0; fi
+            echo "main moved while this ran; starting over from it (attempt $attempt)"
+            git fetch origin "$BRANCH"
+            git reset --hard "origin/$BRANCH"
+          done
+          echo "could not push after three attempts"
+          exit 1

@@ -23,10 +23,19 @@
 7. 复核完把 `data/review.json` 写回 `[]`。
 8. 如果在采集器运行之后又改过 `data/`（移除条目、合并翻译），运行 `node scripts/pages.mjs` 重新生成给搜索引擎看的静态页。
 9. 用 `node -e "JSON.parse(require('fs').readFileSync('data/skills.json'))"` 确认 JSON 合法，然后把 `data/`、`c/`、`zh/` 和 `sitemap.xml` 一起提交并推送到 `main`，提交信息形如 `每周采集 2026-12-14：新增 N，移除 M`。
+10. 推送被拒绝说明 `main` 在你工作期间前进了（多半是 Actions 的自动提交，它们的实际运行时间不固定，可能正好撞上）。不要 rebase，也不要手工合并数据文件：两边都整份重写了 `data/skills.json` 这类文件，合并出来的结果可能有重复或丢失的条目。改用下面的办法，以你这边的数据为准、其余文件以远端为准：
+    ```bash
+    keep=$(mktemp -d) && cp -r data c zh sitemap.xml "$keep"/
+    git fetch origin main && git reset --hard origin/main
+    rm -rf data c zh && cp -r "$keep"/data "$keep"/c "$keep"/zh "$keep"/sitemap.xml .
+    node scripts/pages.mjs
+    git add -A data c zh sitemap.xml
+    ```
+    然后照常提交、推送。再被拒绝就再做一遍；三次都不成就不要推送，在总结里说明。这样做的代价是：如果这期间 Actions 恰好收进了新仓库，它们会被你的版本盖掉，等下一次自动采集（三天内）会重新收进来。
 
 `data/submissions.json` 是作者手动提交的条目的索引（谁提交的、来自哪个 issue、哪天收录、是否已翻译）。它在提交被处理时、每次采集时和每次 `translate.mjs apply` 之后自动重建，不要手工改；`translated` 为 `false` 的就是本周要翻译的手动提交。
 
-GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采集器并直接提交到 `main`，只刷新统计、收进新仓库，不复核也不翻译；它新增的条目记在 `data/review.json` 里，留给每周任务处理。个人通过 issue 提交的条目在处理提交时同样记进这个队列。一次新增超过 `LIMITS.maxAdded` 条时采集器直接报错退出，什么都不写。
+GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采集器并直接提交到 `main`，只刷新统计、收进新仓库，不复核也不翻译；推送被拒绝（它运行期间 `main` 前进了）时，它会丢掉自己的结果，从新的 `main` 重新跑一遍，最多三次；每天的涨幅统计也是这样。它新增的条目记在 `data/review.json` 里，留给每周任务处理。个人通过 issue 提交的条目在处理提交时同样记进这个队列。一次新增超过 `LIMITS.maxAdded` 条时采集器直接报错退出，什么都不写。
 
 另有一个每天运行的 Actions（`.github/workflows/rising.yml`，脚本是 `scripts/rising.mjs`）专门统计涨幅：只读每个已收录仓库当前的 star 数，重算 `gain`，重建分类页并提交到 `main`，提交信息是 `Star count 日期`。它不收新仓库、不读仓库内容、不动其他字段；超过 `LIMITS.maxUnreadShare` 的仓库读不到时直接退出、什么都不写。它和采集共用一个并发队列，不会同时推送。
 
