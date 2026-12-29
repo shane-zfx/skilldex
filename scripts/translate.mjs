@@ -15,7 +15,7 @@
 // data/submissions.json, the index of author-submitted skills, is brought up
 // to date on every apply.
 import path from 'node:path';
-import { DATA, DESCRIPTIONS, LIMITS, readJson, writeJson, hasChinese, syncSubmissions } from './lib.mjs';
+import { DATA, WATCH, DESCRIPTIONS, LIMITS, readJson, writeJson, hasChinese, syncSubmissions } from './lib.mjs';
 
 const [command, arg] = process.argv.slice(2);
 const entries = await readJson(DATA, []);
@@ -59,8 +59,10 @@ if (command === 'pending') {
     records[id] = { source, zh, en };
     applied += 1;
   }
-  // Drop records for entries that are no longer listed.
-  const next = Object.fromEntries(Object.entries(records).filter(([id]) => byId.has(id)).sort(([a], [b]) => a.localeCompare(b)));
+  // Drop records for entries that are neither listed nor watched any more.
+  // Records of watched repositories are kept: one that is listed again later has its translation ready.
+  const watched = new Set((await readJson(WATCH, [])).map((e) => e.id));
+  const next = Object.fromEntries(Object.entries(records).filter(([id]) => byId.has(id) || watched.has(id)).sort(([a], [b]) => a.localeCompare(b)));
   await writeJson(DESCRIPTIONS, next);
   const index = await syncSubmissions(entries, next);
   console.error(`applied ${applied}, rejected ${rejected.length}${rejected.length ? ': ' + rejected.join(', ') : ''}, records ${Object.keys(next).length}, submissions indexed ${index.length}`);

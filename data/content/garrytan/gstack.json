@@ -22,8 +22,7 @@
     },
     "build-check": {
       "name": "build-check",
-      "description": "Use when coding: run the checks and tests /gstack-ship picks until green. Use for: run the checks, make the tests pass, make it green. (gstack)",
-      "zh": "编码时反复运行检查和测试直到全部通过"
+      "description": "Use when coding: run every check CI runs on a pull request, here, until green. Use for: run the checks, make the tests pass, make it green. (gstack)"
     },
     "canary": {
       "name": "canary",
@@ -171,8 +170,7 @@
     },
     "land-and-deploy": {
       "name": "land-and-deploy",
-      "description": "Land and deploy workflow. Use for: merge and deploy, land the pr, ship to production. (gstack)",
-      "zh": "合并 PR 并部署到生产环境"
+      "description": "Merge a pull request once its checks pass, release it, and use what changed on the live site, now and ten minutes later. Use for: merge and deploy. (gstack)"
     },
     "landing-report": {
       "name": "landing-report",
@@ -231,8 +229,7 @@
     },
     "plan-eng-review": {
       "name": "plan-eng-review",
-      "description": "Use when planning a feature or reviewing a plan: locks in architecture, data flow, edge cases, tests. Use for: plan a feature, review architecture. (gstack)",
-      "zh": "评审计划的架构、数据流、边界情况和测试"
+      "description": "Makes a plan ready to build: checks it against the code, finds what it forgot (existing data, parallel runs, half-failed steps) and fixes the plan. (gstack)"
     },
     "plan-tune": {
       "name": "plan-tune",
@@ -281,8 +278,7 @@
     },
     "ship": {
       "name": "gstack-ship",
-      "description": "Ship it: merge the base, run the tests, write the VERSION and CHANGELOG entry if the project keeps them, push and create or update the PR. (gstack)",
-      "zh": "合并基线、跑测试、写 CHANGELOG、推送并创建或更新 PR"
+      "description": "Ship it: open or update the pull request and, when you asked for that, merge it, get it live and look at the live site again ten minutes later. (gstack)"
     },
     "skillify": {
       "name": "skillify",

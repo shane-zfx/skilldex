@@ -25,7 +25,7 @@ npx skills add shane-zfx/skilldex
 - 网站：GitHub Pages，纯静态，无构建步骤
 - 数据：[`data/skills.json`](data/skills.json)
 - 每周采集：定时任务运行 [`scripts/collect.mjs`](scripts/collect.mjs)，并逐条复核新条目
-- 辅助收录：[填写表单](../../issues/new?template=submit-skill.zh.yml)，自动检查后生成合并请求
+- 辅助收录：[填写表单](../../issues/new?template=submit-skill.zh.yml)，自动检查通过后直接收录
 
 ## 在 agent 里使用
 
@@ -50,11 +50,15 @@ npx skills add shane-zfx/skilldex
 
 自动收录的仓库要同时满足：
 
-1. star 数不低于 `config.json` 里的 `minStars`（默认 1000），不是 fork，没有归档；
+1. star 数不低于 `config.json` 里的 `minStars`（默认 5000）；或者还没到这个数，但涨得很快：大约一周内新增不少于 `rising.gain` 个 star（默认 300）。不是 fork，没有归档；
 2. 用话题（如 `agent-skills`、`claude-skills`）或名称、简介表明自己是 skill；
 3. 仓库里确实有 `SKILL.md` 或 `.claude-plugin/marketplace.json`，或者是一份 skill 清单。
 
-辅助收录是指作者自己提交 skill。这类条目不受 star 门槛限制（`submissionMinStars`，默认 0），在网站上标注“辅助收录”，由维护者合并前确认。
+star 数不低于 `watchStars`（默认 1000）、满足第 2、3 条但不满足第 1 条的仓库，记在 [`data/watch.json`](data/watch.json) 这份观察名单里。它们不在网站上显示，star 数每天统计一次，涨得够快就自动收录。
+
+已收录的仓库被归档时会移出；跌到门槛以下、也不再上涨的同样移出（回到观察名单）。为了不在门槛附近反复进出，条目要明确掉出去才移除：低于 `minStars` 的 95%，并且一周新增少于 `rising.keep` 个 star（默认 100）。
+
+辅助收录是指作者自己提交 skill。这类条目不受 star 规则限制（`submissionMinStars`，默认 0），通过自动检查后直接收录，在网站上标注“辅助收录”，一周内由维护者复核。
 
 不想收录的仓库写进 [`data/blocklist.json`](data/blocklist.json)：`[{ "repo": "owner/name", "reason": "原因" }]`。
 
@@ -62,7 +66,7 @@ npx skills add shane-zfx/skilldex
 
 1. 打开[提交表单](../../issues/new?template=submit-skill.zh.yml)，填仓库地址、说明和分类；
 2. 机器人检查仓库是否公开、是否有 `SKILL.md`，结果会回复在 issue 里；
-3. 检查通过后自动生成合并请求，维护者合并即上线。
+3. 检查通过后直接收录并关闭 issue。维护者每周复核一次新条目，确认不是 skill 的会移除。
 
 要修改已收录的条目，直接改 `data/skills.json` 提合并请求。
 
@@ -116,4 +120,3 @@ node scripts/collect.mjs --dry-run
 
 仓库 Settings → Pages → Source 选 “Deploy from a branch”，分支 `main`，目录 `/ (root)`。
 
-辅助收录流程还需要：Settings → Actions → General → Workflow permissions 里勾选 “Allow GitHub Actions to create and approve pull requests”。

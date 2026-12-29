@@ -1614,11 +1614,6 @@
     "zh": "给 agent 用的中文互联网研究 skill，检索 8 大平台最近 30 天的讨论，追踪跨平台热点，生成附原始来源的报告，并提供每日全网热榜，支持 Claude Code、Codex、OpenClaw。",
     "en": "A Chinese-internet research skill for AI agents: searches the last 30 days of discussion on 8 major platforms, tracks cross-platform trends, writes sourced reports and offers a daily hot list."
   },
-  "JetBrains/thinkrail": {
-    "source": "ThinkRail is the agentic IDE that gets better every time you use it",
-    "zh": "ThinkRail 是一款 agentic IDE，会随着使用不断变得更好用。",
-    "en": "ThinkRail is the agentic IDE that gets better every time you use it"
-  },
   "jezweb/claude-skills": {
     "source": "Skills for Claude Code CLI such as full stack dev Cloudflare, React, Tailwind v4, and AI integrations.",
     "zh": "给 Claude Code CLI 用的 skill，涉及全栈开发、Cloudflare、React、Tailwind v4 和 AI 集成等。",
@@ -2963,6 +2958,11 @@
     "source": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world",
     "zh": "DeepChat 是一款把 AI 能力接入个人数据和工具的智能助手。",
     "en": "🐬DeepChat - A smart assistant that connects powerful AI to your personal world"
+  },
+  "thinkrail/thinkrail": {
+    "source": "ThinkRail is the agentic IDE that gets better every time you use it",
+    "zh": "ThinkRail 是一款 agentic IDE，会随着使用不断变得更好用。",
+    "en": "ThinkRail is the agentic IDE that gets better every time you use it"
   },
   "threerocks/hand-drawn-styles": {
     "source": "Claude Code skill：把内容套进内置手绘画风配方,产出可直接复制的生图提示词。内置儿童涂色/极简线条/蜡笔童涂/吉卜力/小豆人涂鸦 5 种已验证画风。",

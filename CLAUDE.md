@@ -4,7 +4,7 @@
 
 ## 每周采集
 
-1. 运行 `NODE_USE_ENV_PROXY=1 node scripts/collect.mjs > /tmp/report.json`。它会刷新所有条目的 star 等统计，并把新发现的仓库加进 `data/skills.json`。报告里有 `added`、`skipped`、`notFound`。
+1. 运行 `NODE_USE_ENV_PROXY=1 node scripts/collect.mjs > /tmp/report.json`。它会刷新所有条目的 star 等统计，按收录规则决定哪些在列表里（见下面“收录规则”），把结果写进 `data/skills.json`（已收录）和 `data/watch.json`（观察名单）。报告里有 `added`（这次新进列表的，包括从观察名单升上来的）、`removed`（这次移出列表的及原因）、`watching`（观察名单的数量）、`skipped`、`notFound`。
 2. 逐条复核 `data/review.json` 里的每一条（它是待复核队列，所有辅助提交的条目都在里面，走同一套复核：`by` 是 `action` 的是采集器收进来的，包括本次运行的 `added` 和 GitHub Actions 每三天自动采集的；`by` 是 GitHub 用户名的是个人通过 issue 提交的，带 `issue` 编号）：读一下对方的 README（`https://raw.githubusercontent.com/<repo>/HEAD/README.md`），确认它真的是 skill、技能集或 skill 清单，而不是顺带放了一个 SKILL.md 的普通应用。不是的，从 `data/skills.json` 删掉，并写进 `data/blocklist.json`（带原因），以后不会再被采进来。
 3. 对留下的新条目：
    - 核对 `installs`：通用的 `npx skills add` 命令排第一；对方 README 写了别的安装方式就补上或改正，不适用的自动推断命令删掉；
@@ -35,9 +35,21 @@
 
 `data/submissions.json` 是作者手动提交的条目的索引（谁提交的、来自哪个 issue、哪天收录、是否已翻译）。它在提交被处理时、每次采集时和每次 `translate.mjs apply` 之后自动重建，不要手工改；`translated` 为 `false` 的就是本周要翻译的手动提交。
 
-GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采集器并直接提交到 `main`，只刷新统计、收进新仓库，不复核也不翻译；推送被拒绝（它运行期间 `main` 前进了）时，它会丢掉自己的结果，从新的 `main` 重新跑一遍，最多三次；每天的涨幅统计也是这样。它新增的条目记在 `data/review.json` 里，留给每周任务处理。个人通过 issue 提交的条目在处理提交时同样记进这个队列。一次新增超过 `LIMITS.maxAdded` 条时采集器直接报错退出，什么都不写。
+GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采集器并直接提交到 `main`，只刷新统计、收进新仓库，不复核也不翻译；推送被拒绝（它运行期间 `main` 前进了）时，它会丢掉自己的结果，从新的 `main` 重新跑一遍，最多三次；每天的涨幅统计也是这样。它新增的条目记在 `data/review.json` 里，留给每周任务处理。个人通过 issue 提交的条目（`.github/workflows/submission.yml`）通过自动检查后直接提交到 `main`、关闭 issue，同样记进这个队列，由每周任务复核，不再开合并请求。一次新增超过 `LIMITS.maxAdded` 条时采集器直接报错退出，什么都不写。
 
-另有一个每天运行的 Actions（`.github/workflows/rising.yml`，脚本是 `scripts/rising.mjs`）专门统计涨幅：只读每个已收录仓库当前的 star 数，重算 `gain`，重建分类页并提交到 `main`，提交信息是 `Star count 日期`。它不收新仓库、不读仓库内容、不动其他字段；超过 `LIMITS.maxUnreadShare` 的仓库读不到时直接退出、什么都不写。它和采集共用一个并发队列，不会同时推送。
+另有一个每天运行的 Actions（`.github/workflows/rising.yml`，脚本是 `scripts/rising.mjs`）专门统计涨幅：读每个已收录和观察名单里的仓库当前的 star 数，重算 `gain`，按收录规则把涨得够快的从观察名单升进列表（同时记进待复核队列）、把掉出去或被归档的移出，重建分类页并提交到 `main`，提交信息是 `Star count 日期`。它不发现新仓库、不读仓库内容；新升进来的技能集要等下一次采集才有“展开看里面的 skill”；超过 `LIMITS.maxUnreadShare` 的仓库读不到时直接退出、什么都不写。它和采集共用一个并发队列，不会同时推送。
+
+### 收录规则
+
+规则写在 `scripts/lib.mjs` 的 `settle()` 里，参数在 `config.json`，采集器和每天的涨幅统计都按它执行：
+
+- **收录**：star 不低于 `minStars`（5000）；或者没到这个数，但约一周内新增不少于 `rising.gain`（300）个 star。
+- **移出**：仓库被归档的直接移出。已收录的要明确掉出去才移出，避免在门槛附近反复进出：低于 `minStars` 的 95%（`LIMITS.keepShare`），并且一周新增少于 `rising.keep`（100）。
+- **观察名单** `data/watch.json`：通过了“是不是 skill”的检查、star 不低于 `watchStars`（1000）但还不够收录的仓库。它们不在网站上显示，只是每天记录 star 数，涨得够快就自动收录并进入待复核队列。字段和 `skills.json` 的条目相同。不要手工改。
+- **作者自己提交的条目**（`source` 为 `submitted`）不受 star 规则限制，只有仓库被归档才移出。
+- 一次运行里移出超过 `LIMITS.maxRemoved` 条，脚本会报错退出、什么都不写（多半是数据出了问题）。改了规则之后确实要大批移出时，手工运行 `node scripts/collect.mjs --allow-big-change --fresh-rules`：前一个参数放开数量限制，后一个让已收录的条目也按“新来的”标准重判，不享受上面那条宽限。
+
+被每周任务判定“不是 skill”而移除的条目写进 `data/blocklist.json`，那是另一回事：黑名单里的仓库不会再被收录，也不进观察名单。
 
 `data/history.json` 存最近三周每天的 star 数（每天最多一份快照，同一天内后一次覆盖前一次）。采集器用它算出每个条目的 `gain`（相对约一周前那次快照涨了多少 star；历史不足一周时相对最早的一次），并把起算日期写进 `data/meta.json` 的 `trendFrom`。刚开始记录的第一天没有更早的快照，这一天的第一次快照会被留作基准，当天之后的采集都相对它计算。网站目录的“上升最快”排序和 `/skilldex --sort rising` 都用这两个字段；`trendFrom` 为空时网站不显示这个排序。
 

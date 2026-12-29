@@ -1,22 +1,28 @@
 #!/usr/bin/env node
-// Weekly collector: finds public skill repositories above the star threshold
-// and merges them into data/skills.json.
+// The collector: finds public skill repositories, refreshes their stats and
+// decides which are listed (lib.mjs, settle): those with config.minStars stars
+// or more, and those below it that are rising fast. The listed ones go to
+// data/skills.json; the rest that are worth watching go to data/watch.json,
+// where their stars are followed so that a rise can be seen.
 //
 //   node scripts/collect.mjs            update data/skills.json
 //   node scripts/collect.mjs --dry-run  print what would change
+//   --allow-big-change                  let more than LIMITS.maxRemoved entries leave (after a change of rules)
+//   --fresh-rules                       judge every entry as if it were new, without the leeway a listed one gets
 //
 // Existing entries keep their hand-edited fields (name, description, installs,
 // kind, category); only the stats are refreshed.
 import path from 'node:path';
 import { mkdir, rename } from 'node:fs/promises';
 import {
-  ROOT, DATA, CONTENT, BLOCKLIST, REVIEW, SUBMISSIONS, headOf, queueReview, trend, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
+  ROOT, DATA, WATCH, CONTENT, BLOCKLIST, REVIEW, SUBMISSIONS, settle, headOf, queueReview, trend, readJson, writeJson, gh, probe, lookup, installsFor, kindFor,
   categoryFor, stats, today, sortEntries, pool, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
 const dryRun = process.argv.includes('--dry-run');
 const config = await readJson(path.join(ROOT, 'config.json'));
-const entries = await readJson(DATA, []);
+const before = await readJson(DATA, []), was = new Set(before.map((e) => e.id)); // what is listed now
+const entries = [...before, ...await readJson(WATCH, [])];                       // everything followed: listed and watched
 const blocked = new Set((await readJson(BLOCKLIST, [])).map((b) => b.repo.toLowerCase()));
 const byRepo = new Map();
 for (const e of entries) {
@@ -28,7 +34,7 @@ for (const e of entries) {
 // 1. Search.
 const found = new Map();
 for (const query of config.queries) {
-  const q = `${query} stars:>=${config.minStars} fork:false archived:false`;
+  const q = `${query} stars:>=${config.watchStars ?? config.minStars} fork:false archived:false`;
   for (let page = 1; page <= LIMITS.searchMaxPages; page++) {
     const res = await gh(`/search/repositories?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=${LIMITS.searchPageSize}&page=${page}`);
     for (const item of res.items) found.set(item.full_name.toLowerCase(), item);
@@ -69,7 +75,7 @@ for (const key of missing) {
   }
   for (const e of byRepo.get(key)) {
     refresh(e, item);
-    if (item.archived) e.archived = true;
+    if (item.archived) e.archived = true; else delete e.archived;
   }
   refreshed += byRepo.get(key).length;
 }
@@ -116,7 +122,7 @@ if (unresolved.length) {
 const candidates = [...found.values()].filter(
   (item) => !byRepo.has(item.full_name.toLowerCase()) && !blocked.has(item.full_name.toLowerCase()),
 );
-const added = [];
+const fresh = [];
 const skipped = [];
 const unreadable = [];
 await pool(candidates, LIMITS.pool, async (item) => {
@@ -139,7 +145,7 @@ await pool(candidates, LIMITS.pool, async (item) => {
     return;
   }
   const kind = kindFor(item, result);
-  added.push({
+  fresh.push({
     id: repo,
     name: item.name,
     repo,
@@ -156,7 +162,15 @@ await pool(candidates, LIMITS.pool, async (item) => {
   });
 });
 
-const next = sortEntries([...entries, ...added]);
+// Star gains for everything followed, then the listing rule.
+const followed = sortEntries([...entries, ...fresh]);
+const trendFrom = await trend(followed, moved, !dryRun);
+for (const [from, to] of moved) if (was.delete(from)) was.add(to);
+const { listed: next, watch, dropped } = settle(followed, process.argv.includes('--fresh-rules') ? new Set() : was, config);
+const now = new Set(next.map((e) => e.id));
+const added = next.filter((e) => !was.has(e.id));          // newly listed: just found, or promoted from the watch list
+const removed = followed.filter((e) => was.has(e.id) && !now.has(e.id))   // no longer listed
+  .map((e) => ({ id: e.id, stars: e.stars, gain: e.gain || 0, reason: dropped.get(e.id) || 'under the star threshold and not rising fast; still watched' }));
 
 // 4. For skill packs, list the skills inside so each can be installed on its
 // own. A pack is only read again when it has been pushed to since last time.
@@ -176,17 +190,23 @@ const listed = new Set(next.filter((e) => e.kind === 'collection').map((e) => e.
 const nextPacks = Object.fromEntries(Object.entries(packs).filter(([repo]) => listed.has(repo)).sort(([x], [y]) => x.localeCompare(y)));
 console.error(`skill packs read: ${stale.length}`);
 
-console.error(`\nrefreshed ${refreshed}, added ${added.length}, skipped ${skipped.length}, unreadable ${unreadable.length}, not found ${unresolved.length}`);
+console.error(`\nrefreshed ${refreshed}, listed ${next.length} (${added.length} new, ${removed.length} removed), watching ${watch.length} (${fresh.length} just found), skipped ${skipped.length}, unreadable ${unreadable.length}, not found ${unresolved.length}`);
 const report = {
-  added: added.map((e) => ({ id: e.id, stars: e.stars, kind: e.kind, description: e.description })),
+  added: added.map((e) => ({ id: e.id, stars: e.stars, gain: e.gain || 0, kind: e.kind, description: e.description })),
+  removed,
+  watching: watch.length,
   renamed,
   notFound: unresolved,
   unreadable: unreadable.sort(),
   skipped: skipped.sort(),
 };
 console.log(JSON.stringify(report, null, 2));
-if (added.length > LIMITS.maxAdded) {
-  console.error(`${added.length} new entries in one run is more than ${LIMITS.maxAdded}; nothing written`);
+if (fresh.length > LIMITS.maxAdded) {
+  console.error(`${fresh.length} newly found repositories in one run is more than ${LIMITS.maxAdded}; nothing written`);
+  process.exit(1);
+}
+if (removed.length > LIMITS.maxRemoved && !process.argv.includes('--allow-big-change')) {
+  console.error(`${removed.length} entries leaving the list in one run is more than ${LIMITS.maxRemoved}; nothing written`);
   process.exit(1);
 }
 if (!dryRun) {
@@ -211,8 +231,8 @@ if (!dryRun) {
   }
   // New entries wait in the review queue until the weekly task has checked them.
   await queueReview(next, added.map((e) => ({ id: e.id, by: 'action' })));
-  const trendFrom = await trend(next, moved);
   await writeJson(DATA, next);
+  await writeJson(WATCH, watch);
   await writeJson(PACKS, nextPacks);
   await syncSubmissions(next, descriptions); // index of author submissions, for the translation step
   await import('./content.mjs'); // what each skill's SKILL.md says, read again only for repositories pushed to since last time

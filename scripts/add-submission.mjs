@@ -10,7 +10,7 @@
 import { writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import {
-  ROOT, DATA, BLOCKLIST, queueReview, readJson, writeJson, probe, lookup, installsFor, kindFor,
+  ROOT, DATA, WATCH, BLOCKLIST, queueReview, readJson, writeJson, probe, lookup, installsFor, kindFor,
   stats, today, sortEntries, DESCRIPTIONS, syncSubmissions, LIMITS,
 } from './lib.mjs';
 
@@ -41,10 +41,10 @@ const TEXT = {
     noSkill: 'the repository has no SKILL.md and no .claude-plugin/marketplace.json.',
     badInstall: (n) => `the install command must be a single line of at most ${n} characters.`,
     installRepo: (repo) => `the install command must contain the repository name ${repo}.`,
-    passed: (id) => `Checks passed. A pull request for **${id}** is open; the entry goes live once a maintainer merges it.`,
+    passed: (id) => `Checks passed. **${id}** is now listed and will show on the site within a few minutes. A maintainer looks over new entries once a week.`,
     install: 'Install command: ',
     owner: (who) => `@${who} is the repository owner.`,
-    badge: 'Once this is merged you can show that the skill is listed by adding this badge to its README:',
+    badge: 'You can show that the skill is listed by adding this badge to its README:',
     notOwner: (who) => `@${who} is not the repository owner; a maintainer will confirm authorship.`,
   },
   zh: {
@@ -64,10 +64,10 @@ const TEXT = {
     noSkill: '仓库里没有找到 SKILL.md，也没有 .claude-plugin/marketplace.json。',
     badInstall: (n) => `安装命令须为单行，${n} 字符以内。`,
     installRepo: (repo) => `安装命令里需要包含仓库名 ${repo}。`,
-    passed: (id) => `检查通过，已为 **${id}** 生成合并请求，维护者合并后就会出现在网站上。`,
+    passed: (id) => `检查通过，**${id}** 已经收录，几分钟后会出现在网站上。新条目每周会有一次人工复核。`,
     install: '安装命令：',
     owner: (who) => `@${who} 是仓库所有者。`,
-    badge: '合并之后，可以把下面这个徽章加到 skill 的 README 里，表明它已被收录：',
+    badge: '可以把下面这个徽章加到 skill 的 README 里，表明它已被收录：',
     notOwner: (who) => `@${who} 不是仓库所有者，维护者会人工确认作者身份。`,
   },
 };
@@ -167,6 +167,9 @@ entries.push({
   ...stats(found),
 });
 await writeJson(DATA, sortEntries(entries));
+// A repository that was only being watched (too few stars for the automatic rule) is listed through its author's submission now.
+const watched = await readJson(WATCH, []);
+if (watched.some((e) => e.id === id)) await writeJson(WATCH, watched.filter((e) => e.id !== id));
 // Index the submission; its description is translated at the next weekly update.
 const issue = Number(process.env.ISSUE_NUMBER) || null;
 await syncSubmissions(entries, await readJson(DESCRIPTIONS, {}), { [id]: { issue } });

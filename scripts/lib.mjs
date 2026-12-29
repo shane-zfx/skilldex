@@ -31,6 +31,8 @@ export const LIMITS = {
   lineChars: 40,              // the line itself
   innerWordChars: 300,        // a pack's inner skill: its own description, cut to this
   maxUnreadShare: 0.2,        // the daily star count gives up when more than this share of repositories cannot be read
+  keepShare: 0.95,            // a listed entry stays until its stars fall below this share of the threshold, so one near the line does not flicker in and out
+  maxRemoved: 60,             // more listed entries than this leaving in one run is treated as a fault
   maxAdded: 150,             // more new entries than this in one run is treated as a fault
 };
 export const TIMING = {
@@ -43,6 +45,7 @@ const STATUS = { unauthorized: 401, forbidden: 403, tooMany: 429, unprocessable:
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 export const DATA = path.join(ROOT, 'data', 'skills.json');
+export const WATCH = path.join(ROOT, 'data', 'watch.json'); // vetted repositories below the star threshold, watched for a fast rise
 export const BLOCKLIST = path.join(ROOT, 'data', 'blocklist.json');
 export const DESCRIPTIONS = path.join(ROOT, 'data', 'descriptions.json');
 export const SUBMISSIONS = path.join(ROOT, 'data', 'submissions.json');
@@ -104,13 +107,37 @@ export async function queueReview(entries, items) {
 }
 
 /**
+ * The listing rule, applied to everything that is listed or watched. An entry is listed when it has at least
+ * config.minStars stars, or, short of that, when it gained at least config.rising.gain stars over the trend window
+ * (about a week). Once listed it stays until it is clearly out: below LIMITS.keepShare of the threshold and gaining
+ * less than config.rising.keep. An archived repository is dropped altogether. The rest are watched, as long as they
+ * have config.watchStars stars, so that a rise can be seen. An author's own submission is not held to the star rule:
+ * it stays listed unless its repository is archived.
+ * `was` holds the ids listed before this run. Returns { listed, watch, dropped }, where `dropped` maps the id of
+ * each entry that is no longer followed at all to the reason.
+ */
+export function settle(pool, was, config) {
+  const min = config.minStars || 0, rise = config.rising || {}, floor = config.watchStars ?? min;
+  const listed = [], watch = [], dropped = new Map();
+  for (const e of pool) {
+    const held = was.has(e.id), gain = e.gain || 0;
+    const enough = e.source === 'submitted' || e.stars >= min * (held ? LIMITS.keepShare : 1), climbing = rise.gain > 0 && gain >= (held ? rise.keep : rise.gain);
+    if (e.archived) dropped.set(e.id, 'archived');
+    else if (enough || climbing) listed.push(e);
+    else if (e.stars >= floor) watch.push(e);
+    else dropped.set(e.id, 'too few stars to keep watching');
+  }
+  return { listed, watch, dropped };
+}
+
+/**
  * Star gains. Each run stores the day's star counts in data/history.json and
  * sets every entry's `gain`: stars gained since the newest snapshot that is at
  * least LIMITS.trendDays old, or since the oldest one while the history is
  * still shorter than that. Returns the date the gains are counted from, or ''
  * when there is nothing to compare with yet. `moved` maps old ids to new ones.
  */
-export async function trend(entries, moved = new Map()) {
+export async function trend(entries, moved = new Map(), write = true) {
   const day = today(), ago = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
   const move = (snap) => ({ date: snap.date, stars: Object.fromEntries(Object.entries(snap.stars).map(([id, n]) => [moved.get(id) || id, n])) });
   const all = (await readJson(HISTORY, [])).map(move).sort((a, b) => a.date.localeCompare(b.date));
@@ -124,7 +151,7 @@ export async function trend(entries, moved = new Map()) {
     else delete e.gain;
   }
   const now = { date: day, stars: Object.fromEntries(entries.map((e) => [e.id, e.stars]).sort(([a], [b]) => a.localeCompare(b))) };
-  await writeJson(HISTORY, earlier.length || !sameDay.length ? [...earlier, now] : sameDay);
+  if (write) await writeJson(HISTORY, earlier.length || !sameDay.length ? [...earlier, now] : sameDay);
   return base ? base.date : '';
 }
 

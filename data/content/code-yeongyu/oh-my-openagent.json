@@ -88,13 +88,13 @@
       "name": "rules",
       "description": "Use when the user asks about Codex Rules behavior, injected project rules, supported rule file locations, matching, or environment configuration."
     },
-    "packages/omo-codex/plugin/components/teammode/skills/teammode": {
-      "name": "teammode",
-      "description": "Codex-only team orchestration: run a named team of cooperating Codex workers with durable, script-managed state. MUST USE when the user asks Codex to create, run, coordinate, inspect, archive, or delete a team of agents/threads/sessions, or to work on something as a team in parallel. FIRST inspects…"
+    "packages/omo-computer-prelude/skill": {
+      "name": "computer-use",
+      "description": "Use the apps on this desktop from eval cells through the `computer` global. Read it before the first cell that uses `computer`: app handles, reading a window, placement, busy windows, the foreground lease, what each result proves, and what to do when a cell stops."
     },
-    "packages/omo-codex/plugin/components/ultrawork/skills/ulw-plan": {
-      "name": "ulw-plan",
-      "description": "ACTIVATES ONLY on an explicit user request for the ulw-plan workflow: the user themselves saying ulw-plan, ulw plan, /skill:ulw-plan, or asking in their own words for a work plan before coding. NEVER self-activates: a bare ulw/ultrawork run, an agent-side routing decision, or reading this file is…"
+    "packages/omo-senpi/skills/computer-use": {
+      "name": "computer-use",
+      "description": "Use the apps on this desktop from eval cells through the `computer` global. Read it before the first cell that uses `computer`: app handles, reading a window, placement, busy windows, the foreground lease, what each result proves, and what to do when a cell stops."
     },
     "packages/omo-senpi/skills/give-me-tips": {
       "name": "give-me-tips",

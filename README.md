@@ -25,7 +25,7 @@ then type `/skilldex pdf`, or `/skilldex --top 5`. [More below](#use-it-from-you
 - Site: GitHub Pages, plain static files, no build step
 - Data: [`data/skills.json`](data/skills.json)
 - Weekly update: a scheduled task runs [`scripts/collect.mjs`](scripts/collect.mjs) and reviews every new entry
-- Assisted listing: [fill in the form](../../issues/new?template=submit-skill.yml); a pull request is opened once the automatic check passes
+- Assisted listing: [fill in the form](../../issues/new?template=submit-skill.yml); the entry is listed as soon as the automatic check passes
 
 ## Use it from your agent
 
@@ -50,11 +50,15 @@ The skill lives in [`skills/skilldex`](skills/skilldex). Its query script also r
 
 A repository is listed automatically when all of these hold:
 
-1. It has at least `minStars` stars (set in `config.json`, 1000 by default), is not a fork and is not archived.
+1. It has at least `minStars` stars (set in `config.json`, 5000 by default), or fewer but is rising fast: at least `rising.gain` stars gained over about a week (300 by default). It is not a fork and is not archived.
 2. It presents itself as a skill, through topics such as `agent-skills` or `claude-skills`, or through its name and description.
 3. It really contains a `SKILL.md` or a `.claude-plugin/marketplace.json`, or it is a list of skills.
 
-Assisted listing means an author submits their own skill. These entries are not held to the star minimum (`submissionMinStars`, 0 by default). They are marked "Assisted listing" on the site and a maintainer confirms them before merging.
+Repositories with at least `watchStars` stars (1000 by default) that pass rules 2 and 3 but not rule 1 are kept in [`data/watch.json`](data/watch.json). They are not shown on the site; their stars are counted every day, and one that rises fast enough is listed automatically.
+
+A listed repository is taken off when it is archived, or when it falls under the star line and is no longer rising (it then goes back to the watch list). To avoid flicker, an entry stays until it is clearly out: below 95% of `minStars` and gaining fewer than `rising.keep` stars a week (100 by default).
+
+Assisted listing means an author submits their own skill. These entries are not held to the star rule (`submissionMinStars`, 0 by default). Once the automatic check passes they are listed straight away, marked "Assisted listing" on the site, and looked over by a maintainer within the week.
 
 To keep a repository out, add it to [`data/blocklist.json`](data/blocklist.json): `[{ "repo": "owner/name", "reason": "why" }]`.
 
@@ -62,7 +66,7 @@ To keep a repository out, add it to [`data/blocklist.json`](data/blocklist.json)
 
 1. Open the [submission form](../../issues/new?template=submit-skill.yml) and enter the repository URL, a short description and a category.
 2. A bot checks that the repository is public and contains a `SKILL.md`, then replies on the issue with the result.
-3. When the check passes, a pull request is opened. The entry goes live once a maintainer merges it.
+3. When the check passes, the entry is listed straight away and the issue is closed. A maintainer looks over new entries once a week and removes any that turn out not to be a skill.
 
 To change an existing entry, edit `data/skills.json` in a pull request.
 
@@ -116,4 +120,3 @@ The collector needs Node 22 and git. Searches are faster with `GITHUB_TOKEN` set
 
 In the repository, go to Settings → Pages → Source, choose "Deploy from a branch", branch `main`, folder `/ (root)`.
 
-The assisted-listing flow also needs Settings → Actions → General → Workflow permissions → "Allow GitHub Actions to create and approve pull requests".

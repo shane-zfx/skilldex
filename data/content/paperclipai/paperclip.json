@@ -37,8 +37,7 @@
     },
     ".agents/skills/create-external-bot-integration": {
       "name": "create-external-bot-integration",
-      "description": "Build and qualify external bots such as Dot in Paperclip. Use for two-way work, invitation, identity, wakeup, Runner lifecycle, native tools, recovery, and Cloud delivery. CLI adapters and app-only connectors use their existing skills.",
-      "zh": "在 Paperclip 里接入并验证外部机器人"
+      "description": "Design, build and qualify personal agents such as Dot, Grok Bot and Muse in Paperclip. Use for direct MCP or native task access, two-way chat, pairing, wakeup, managed Runner work, recovery and Cloud delivery."
     },
     ".agents/skills/create-issue-interaction-ui": {
       "name": "create-issue-interaction-ui",

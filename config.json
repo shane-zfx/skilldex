@@ -1,6 +1,11 @@
 {
   "site": "https://shane-zfx.github.io/skilldex/",
-  "minStars": 1000,
+  "minStars": 5000,
+  "watchStars": 1000,
+  "rising": {
+    "gain": 300,
+    "keep": 100
+  },
   "submissionMinStars": 0,
   "queries": [
     "topic:claude-skills",

@@ -5,6 +5,10 @@
       "description": "Calculate overdue customer invoice balances by currency and days past due.",
       "zh": "按币种和逾期天数计算客户应收账款余额"
     },
+    "examples/shared-answer-key": {
+      "name": "shared-answer-key",
+      "description": "Audit two implementations scored against the same answer key before recommending which version to ship."
+    },
     "skills/skillevaluator": {
       "name": "skillevaluator",
       "description": "Run and interpret SkillEvaluator for agent skills. Use for any skill benchmark or eval - validating or scoring a SKILL.md, writing evals.json test cases or evals config, explaining benchmark reports, verdicts and exit codes, or gating skills in CI.",
