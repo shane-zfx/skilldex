@@ -32,16 +32,16 @@
     flatten: 0.55,                                       // clusters are a little flat toward the centre, like patches on a globe
     neighbours: 3,                                       // threads from each skill to its nearest neighbours
     dust: 0, dustSize: [1.6, 3.6], dustAlpha: 0.34, dustFaint: 0.4,
-    starSize: 7.4, starGain: 9, starMax: 34,
+    starSize: 5.4, starGain: 6.6, starMax: 25,
     line: { idle: 0.16, lit: 0.42, dim: 0.04 }, plainAlpha: 0.2, farAlpha: 0.35,
     spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
     camera: { fov: 42, distance: 265, lift: 0.35, min: 140, max: 640, squareAt: 0.55 },
     clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
-    orb: { core: 0.6, soft: 0.07, halo: 0.5 },          // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo around it   // how the dots are lit so they read as little balls: where the light is, how dark the far side gets, the highlight
+    orb: { core: 0.55, soft: 0.07, halo: 0.5 },          // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo around it   // how the dots are lit so they read as little balls: where the light is, how dark the far side gets, the highlight
     // The ring: the makers of the most starred skills circle the ball as a planet's ring does, small and in the same 3D space.
     ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
-      lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [2.2, 4.8], dustAlpha: 0.85 },
+      lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [1.8, 3.8], dustAlpha: 0.85 },
     // Light that leaves the Skilldex origin for the fastest rising skills, one after another in ranking order.
     pulse: { top: 24, count: 8, everyMs: 420, msPerUnit: 16, length: 0.6, widthPx: 4.2, originSize: 13, spoke: 0.1, dimmed: 0.12, flashGrow: 1.3, flashFall: 0.5, flashMs: 620, maxStepMs: 100 },
   };
