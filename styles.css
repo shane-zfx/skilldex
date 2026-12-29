@@ -8,7 +8,7 @@
 :root {
   /* colour */
   --paper: #F2EFEA; --ink: #241F21; --ink-soft: #4A4446; --muted: #6E686A; --white: #FFFFFF; --yellow: #E8E46E;
-  --line: rgba(36, 31, 33, 0.14); --shade: rgba(36, 31, 33, 0.4); --veil: rgba(255, 255, 255, 0.55); --sheen: rgba(255, 255, 255, 0.7); --opaque: #000; --mask-faint: rgba(0, 0, 0, 0.16);
+  --line: rgba(36, 31, 33, 0.14); --shade: rgba(36, 31, 33, 0.4); --veil: rgba(255, 255, 255, 0.55); --sheen: rgba(255, 255, 255, 0.7); --opaque: #000; --veil-paper: rgba(242, 239, 234, 0.84); --veil-none: rgba(242, 239, 234, 0);
   --c-dev: #A9C4F5; --c-design: #F3C6D0; --c-automation: #F2A07B; --c-data: #9DD6B0; --c-writing: #D9C7A3;
   --c-docs: #D6C8F0; --c-security: #CBD5C0; --c-collection: #E8E46E; --c-other: #D8D4CE;
 
@@ -126,7 +126,9 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 
 /* the ball of skills behind the hero's text: one cloud per category, thinned out around the sentence */
 .neb { position: absolute; inset: 0; overflow: hidden; -webkit-user-select: none; user-select: none; }
-.neb__sky { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; -webkit-mask-image: radial-gradient(ellipse var(--clear-w) var(--clear-h) at var(--clear-x) var(--clear-y), var(--mask-faint) 0, var(--mask-faint) var(--clear-core), var(--opaque) 100%); mask-image: radial-gradient(ellipse var(--clear-w) var(--clear-h) at var(--clear-x) var(--clear-y), var(--mask-faint) 0, var(--mask-faint) var(--clear-core), var(--opaque) 100%); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
+.neb__sky { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; }
+/* A veil of the page's own colour over the middle keeps the sentence readable; it lets the pointer through. */
+.neb::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse var(--clear-w) var(--clear-h) at var(--clear-x) var(--clear-y), var(--veil-paper) 0, var(--veil-paper) var(--clear-core), var(--veil-none) 100%); }
 .neb__sky:active { cursor: grabbing; }
 .neb.is-over .neb__sky { cursor: pointer; }
 .neb__tip { position: absolute; left: 0; top: 0; z-index: var(--z-float); max-width: var(--w-tip); padding: var(--sp-12) var(--sp-16); border-radius: var(--r-md); background: var(--white); box-shadow: var(--shadow-float); text-align: left; pointer-events: none; }
