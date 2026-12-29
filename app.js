@@ -12,12 +12,9 @@
   const TOAST_MS = 2200;                // how long the copy toast stays
   const FETCH_TIMEOUT_MS = 15000;       // give up on a data file after this long
   const IDLE_TIMEOUT_MS = 2000;         // latest start for work deferred until the page is idle
-  const FRAME_MS = 1000 / 30;           // the slow animations run at 30 frames a second
-  const MAX_FRAME_GAP_S = 0.1;          // a stalled tab resumes without a jump
   const MAX_PIXEL_RATIO = 2;            // canvases never render above 2x
-  const AVATAR_PX = { row: 144, tile: 240 };
+  const AVATAR_PX = { row: 144 };
   const HIT_PREVIEW = 6;                // matching inner skills named under a pack
-  const NARROW_HERO_PX = 700;           // below this the hero shows every other avatar
   const TOP_BUTTON_AFTER = 0.9;         // show "back to top" once this share of the hero is gone
   const DEFAULT_SORT = 'rising';        // the directory opens on the fastest risers
   const FALLBACK_SORT = 'stars';        // used until there are star gains to rank by
@@ -26,28 +23,7 @@
   const CONTENT_DIR = 'data/content/';  // one file per skill pack with what its skills say of themselves, fetched when its row is opened
   const TAU = Math.PI * 2;
 
-  // The hero: avatars orbit the search box on tilted circles.
-  const ORBIT = {
-    speed: 0.034,            // radians a second at radius 1; inner rings go faster (Kepler-ish)
-    minRadius: 0.7,          // keeps the innermost avatars clear of the sentence
-    tilt: 0.37,              // vertical radius as a share of the hero's height
-    rings: [0.62, 0.82, 1.04, 1.28],
-    ringAlpha: { far: 0.05, near: 0.1 },
-    dust: 260, dustSeed: 11, dustAlphaFar: 0.4, dustSizeFar: 0.5, dustSizeGain: 0.8,
-    sizeFar: 0.55,           // an avatar's scale at the far point (1 at the nearest)
-    alphaFar: 0.34,          // and its opacity there
-    alphaFullAt: 0.75,       // nearness at which it is fully opaque
-    blurFar: 1.6, blurGoneAt: 0.6, blurStep: 0.4,
-    behindText: 0.5,         // dimming where an avatar passes behind the sentence
-    textPad: { x: 24, top: 20, bottom: 12 }, clearPx: 40,
-    arrival: 0.9, arrivalDelay: 0.15, arrivalStagger: 0.045, arrivalFrom: 0.6,
-    minScale: 0.55, fullWidthPx: 1280,
-    clickableFrom: 0.15,
-    // x%, y%, size in px: where each avatar starts and how big it is up close
-    slots: [[6, 24, 112], [14, 60, 103], [26, 31, 93], [35, 25, 82], [46, 21, 82], [58, 15, 87], [63, 28, 82], [79, 36, 98], [84, 82, 106], [73, 72, 82], [58, 88, 89],
-      [50, 80, 82], [33, 90, 95], [41, 81, 82], [62, 77, 82], [44, 3, 100], [66, 5, 104], [93, 56, 92], [21, 84, 82], [3, 90, 89], [94, 25, 82], [19, 12, 82]],
-  };
-  // The categories: a slowly turning ball of skills, one cluster per category (drawn with three.js).
+  // The hero: a slowly turning ball of skills around the search box, one cluster per category (drawn with three.js).
   const SKY = {
     controls: './vendor/three/OrbitControls.js', preloadPx: 600, seed: 11, golden: Math.PI * (3 - Math.sqrt(5)),
     radius: 100, shell: [0.94, 1.06],                    // the outer shell of faint specks
@@ -59,8 +35,12 @@
     starSize: 4.2, starGain: 5.2, starMax: 20,
     line: { idle: 0.16, lit: 0.42, dim: 0.04 }, plainAlpha: 0.2, farAlpha: 0.35,
     spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
-    camera: { fov: 42, distance: 300, lift: 0.35, min: 140, max: 640, squareAt: 0.85 },
+    camera: { fov: 42, distance: 330, lift: 0.35, min: 140, max: 640, squareAt: 0.55 },
+    clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
+    // The ring: the makers of the most starred skills circle the ball as a planet's ring does, small and in the same 3D space.
+    ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
+      lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [1.2, 2.8], dustAlpha: 0.3 },
     // Light that leaves the Skilldex origin for the fastest rising skills, one after another in ranking order.
     pulse: { top: 24, count: 8, everyMs: 420, msPerUnit: 16, length: 0.6, widthPx: 4.2, originSize: 13, spoke: 0.1, dimmed: 0.12, flashGrow: 1.3, flashFall: 0.5, flashMs: 620, maxStepMs: 100 },
   };
@@ -70,7 +50,7 @@
       htmlLang: 'zh-CN', submitForm: 'submit-skill.zh.yml', title: 'Skilldex：agent skill 图鉴', switchTo: 'EN', switchLabel: 'Switch to English',
       heroTitle: 'agent skill 图鉴', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
       heroIdle: (n, min, d) => `收录 ${n} 个，全部 ★ ${min} 以上，最近更新 ${d}`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
-      navSearch: '搜索', navDirectory: '目录', navCategories: '分类', catsTitle: '分类', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
+      navSearch: '搜索', navDirectory: '目录', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
       searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', sortRising: '上升最快', gain: (n, since) => `+${n}`, gainTitle: (n, since) => `${since} 以来新增 ${n} 个 star`, more: (n) => `再显示 ${n} 个`,
       all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
       copy: '复制', copied: '已复制', toast: '已复制到剪贴板', copyAria: (name, cmd) => `复制 ${name} 的安装命令：${cmd}`,
@@ -95,7 +75,7 @@
       htmlLang: 'en', submitForm: 'submit-skill.yml', title: 'Skilldex: a field guide to agent skills', switchTo: '中文', switchLabel: '切换到中文',
       heroTitle: 'A field guide to agent skills', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
       heroIdle: (n, min, d) => `${n} skills, all with ★ ${min} or more, last updated ${d}`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
-      navSearch: 'Search', navDirectory: 'Directory', navCategories: 'Categories', catsTitle: 'Categories', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
+      navSearch: 'Search', navDirectory: 'Directory', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
       searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', sortRising: 'Fastest rising', gain: (n, since) => `+${n}`, gainTitle: (n, since) => `${n} stars gained since ${since}`, more: (n) => `Show ${n} more`,
       all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
       copy: 'Copy', copied: 'Copied', toast: 'Copied to clipboard', copyAria: (name, cmd) => `Copy the install command for ${name}: ${cmd}`,
@@ -120,8 +100,6 @@
   // ---- small helpers ----
   const $ = (id) => document.getElementById(id);
   const nf = new Intl.NumberFormat('en-US');
-  const clamp01 = (v) => Math.max(0, Math.min(1, v));
-  const ease = (v, from, to) => { const k = clamp01((v - from) / (to - from)); return k * k * (3 - 2 * k); };
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const cssVar = (name) => getComputedStyle(document.documentElement).getPropertyValue(name).trim();
   const fade = (hex, alpha) => `rgba(${[1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16)).join(', ')}, ${alpha})`;
@@ -151,46 +129,6 @@
     } finally {
       clearTimeout(timer);
     }
-  }
-
-  /** Run `draw(seconds)` about 30 times a second while `target` is on screen; once, if motion is unwelcome. */
-  function animate(target, draw) {
-    let on = false, id = 0, clock = 0, last = 0, due = 0;
-    const tick = (now) => {
-      id = requestAnimationFrame(tick);
-      if (now < due) return;
-      due = now + FRAME_MS - 1;
-      clock += Math.min(MAX_FRAME_GAP_S, (now - last) / 1000);
-      last = now;
-      draw(clock);
-    };
-    const set = (want) => {
-      if (want === on) return;
-      on = want;
-      cancelAnimationFrame(id);
-      if (on) { last = performance.now(); due = 0; id = requestAnimationFrame(tick); }
-    };
-    draw(0);
-    if (still) return;
-    let seen = false;
-    new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; set(seen && !document.hidden); }).observe(target);
-    document.addEventListener('visibilitychange', () => set(seen && !document.hidden));
-  }
-
-  /** A canvas kept at the size of its box; `onResize` runs whenever that size changes. */
-  function surface(canvas, onResize) {
-    const g = canvas.getContext('2d'), size = { w: 0, h: 0, dpr: 1 };
-    const measure = () => {
-      size.dpr = Math.min(devicePixelRatio || 1, MAX_PIXEL_RATIO);
-      size.w = canvas.clientWidth;
-      size.h = canvas.clientHeight;
-      canvas.width = Math.round(size.w * size.dpr);
-      canvas.height = Math.round(size.h * size.dpr);
-      onResize(size);
-    };
-    new ResizeObserver(measure).observe(canvas);
-    measure();
-    return { g, size, clear() { g.setTransform(size.dpr, 0, 0, size.dpr, 0, 0); g.clearRect(0, 0, size.w, size.h); } };
   }
 
   // ---- state ----
@@ -457,7 +395,6 @@
   }
   $('chips').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) update({ cat: b.dataset.cat }); });
   $('catlist').addEventListener('click', (ev) => { const b = ev.target.closest('button'); if (b) { update({ cat: b.dataset.cat }); toDirectory(); } });
-  $('scatter').addEventListener('click', (ev) => { const t = ev.target.closest('[data-q]'); if (t) { update({ q: t.dataset.q, cat: '' }); toDirectory(); } });
   $('sort').addEventListener('change', (ev) => update({ sort: ev.target.value }));
   $('more').addEventListener('click', showMore);
   // Hovering a nav item pulls its shape away from its neighbours.
@@ -505,10 +442,10 @@
   $('totop').addEventListener('click', () => { scrollTo({ top: 0, behavior: still ? 'auto' : 'smooth' }); $('q').focus({ preventScroll: true }); });
   new IntersectionObserver(([entry]) => { $('totop').hidden = entry.intersectionRatio > 1 - TOP_BUTTON_AFTER; }, { threshold: 1 - TOP_BUTTON_AFTER }).observe($('hero'));
 
-  // ---- the category nebula ----
+  // ---- the hero: the ball of skills ----
   let nebulaLabels = () => {};
   function categories() {
-    const N = SKY, box = $('neb'), labels = $('catlist'), canvas = $('nebula'), card = $('neb-tip');
+    const N = SKY, box = $('neb'), labels = $('catlist'), canvas = $('nebula'), card = $('neb-tip'), text = $('hero').querySelector('.hero__in'), sun = $('find');
     const groups = Object.keys(I18N.zh.cats).map((k) => ({ k, list: all.filter((e) => e.category === k) })).filter((g) => g.list.length);
     // The category names stay in the page as real buttons for the keyboard; they only show when focused.
     let light = () => {};
@@ -544,13 +481,13 @@
         fragmentShader: 'varying vec4 vTint; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); gl_FragColor = vec4(vTint.rgb * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
-      const points = (list) => {
+      const points = (list, parent = scene) => {
         const geo = new THREE.BufferGeometry();
         geo.setAttribute('position', new THREE.Float32BufferAttribute(list.flatMap((s) => [s.p.x, s.p.y, s.p.z]), 3));
         geo.setAttribute('size', new THREE.Float32BufferAttribute(list.map((s) => s.size), 1));
         geo.setAttribute('tint', new THREE.Float32BufferAttribute(new Float32Array(list.length * 4), 4));
         const mesh = new THREE.Points(geo, material());
-        scene.add(mesh);
+        parent.add(mesh);
         return mesh;
       };
       const dust = Array.from({ length: N.dust }, (_, i) => ({ p: onSphere(i, N.dust, N.radius * (N.shell[0] + rand() * (N.shell[1] - N.shell[0]))), size: N.dustSize[0] + rand() * (N.dustSize[1] - N.dustSize[0]), a: N.dustAlpha * (N.dustFaint + rand() * (1 - N.dustFaint)) }));
@@ -589,6 +526,53 @@
       light = (g) => { if (g !== lit) { lit = g; tint(); } };
       tint();
 
+      // The ring. It lies in a tilted plane through the ball's centre and turns about its own axis, so the avatars pass
+      // in front of the ball and round the back of it; the far ones are smaller (perspective) and fainter.
+      const R = N.ring, tilted = new THREE.Group(), ring = new THREE.Group(), owners = new Set(), makers = [];
+      tilted.rotation.set(R.tilt, 0, R.roll);
+      tilted.add(ring);
+      scene.add(tilted);
+      for (const st of [...stars].sort((a, b) => b.e.stars - a.e.stars)) {
+        if (!st.e.avatar || owners.has(st.e._owner)) continue;
+        owners.add(st.e._owner);
+        makers.push(st);
+        if (makers.length === R.count) break;
+      }
+      const loader = new THREE.TextureLoader();
+      loader.setCrossOrigin('anonymous');
+      const sprites = makers.map((st, i) => {
+        const a = (i / makers.length + (rand() - 0.5) * R.jitter) * TAU, r = N.radius * (R.at[0] + rand() * (R.at[1] - R.at[0]));
+        // Until its picture arrives (or if it never does) an avatar is a plain tile in its category's colour.
+        const look = new THREE.SpriteMaterial({ color: st.g.colour, transparent: true, depthTest: false });
+        loader.load(`${st.e.avatar}${st.e.avatar.includes('?') ? '&' : '?'}s=${R.px}`, (picture) => { look.map = picture; look.color.setScalar(1); look.needsUpdate = true; dirty = true; }, undefined, () => {});
+        const sprite = new THREE.Sprite(look);
+        sprite.position.set(Math.cos(a) * r, 0, Math.sin(a) * r);
+        sprite.scale.setScalar(R.size);
+        sprite.userData.star = st;
+        ring.add(sprite);
+        return sprite;
+      });
+      for (const at of R.lines) {
+        const circle = new THREE.BufferGeometry().setFromPoints(Array.from({ length: R.steps + 1 }, (_, k) => new THREE.Vector3(Math.cos((k / R.steps) * TAU) * N.radius * at, 0, Math.sin((k / R.steps) * TAU) * N.radius * at)));
+        ring.add(new THREE.Line(circle, new THREE.LineBasicMaterial({ color: ink, transparent: true, opacity: R.lineAlpha, depthWrite: false })));
+      }
+      const grit = Array.from({ length: R.dust }, () => {
+        const a = rand() * TAU, r = N.radius * (R.dustAt[0] + rand() * (R.dustAt[1] - R.dustAt[0]));
+        return { p: new THREE.Vector3(Math.cos(a) * r, (rand() - 0.5) * N.radius * R.dustLift, Math.sin(a) * r), size: R.dustSize[0] + rand() * (R.dustSize[1] - R.dustSize[0]), a: R.dustAlpha * (0.4 + 0.6 * rand()) };
+      });
+      const gritMesh = points(grit, ring);
+      grit.forEach((d, i) => gritMesh.geometry.attributes.tint.setXYZW(i, plain.r, plain.g, plain.b, d.a));
+      gritMesh.geometry.attributes.tint.needsUpdate = true;
+      const seenFrom = new THREE.Vector3();
+      const turnRing = (now) => {
+        ring.rotation.y = still ? 0 : -now * R.spin;
+        const mid = camera.position.length(), reach = N.radius * R.at[1];
+        for (const sprite of sprites) {
+          const nearness = Math.max(0, Math.min(1, (mid + reach - sprite.getWorldPosition(seenFrom).distanceTo(camera.position)) / (2 * reach)));
+          sprite.material.opacity = R.farAlpha + (1 - R.farAlpha) * nearness;
+        }
+      };
+
       // Drag to turn; it keeps turning slowly by itself and holds still while a skill is being read.
       const controls = new OrbitControls(camera, canvas);
       Object.assign(controls, { enableDamping: true, dampingFactor: N.damping, enablePan: false, enableZoom: false, minDistance: N.camera.min, maxDistance: N.camera.max, autoRotate: !still, autoRotateSpeed: N.spin });
@@ -602,22 +586,37 @@
       controls.addEventListener('end', () => { resume = setTimeout(() => { controls.autoRotate = !still && !over; }, N.spinResumeMs); });
       controls.addEventListener('change', () => { dirty = true; });
       camera.position.set(0, N.radius * N.camera.lift, N.camera.distance);
-      new ResizeObserver(() => {
+      // The ball turns about the search box: the Skilldex origin sits right behind it, and the dots thin out around the
+      // sentence so it stays readable. Both follow the layout, which is measured here and never inside a frame.
+      const title = $('title'), range = document.createRange();
+      const shaded = () => { const out = []; scene.traverse((o) => { if (o.material && o.material.uniforms && o.material.uniforms.scale && o !== starMesh && o !== dustMesh) out.push(o.material); }); return out; };
+      const fit = () => {
         const w = canvas.clientWidth, h = canvas.clientHeight;
         if (!w || !h) return;
+        const cr = canvas.getBoundingClientRect(), sr = sun.getBoundingClientRect(), tr = text.getBoundingClientRect();
+        const cx = sr.left - cr.left + sr.width / 2, cy = sr.top - cr.top + sr.height / 2;
+        camera.setViewOffset(w, h, w / 2 - cx, h / 2 - cy, w, h);
+        box.style.setProperty('--clear-x', `${cx.toFixed(0)}px`);
+        box.style.setProperty('--clear-y', `${(tr.top - cr.top + tr.height / 2).toFixed(0)}px`);
+        range.selectNodeContents(title); // the sentence itself, which is wider than the search in some languages
+        box.style.setProperty('--clear-w', `${(Math.max(sr.width, range.getBoundingClientRect().width) * N.clear.x).toFixed(0)}px`);
+        box.style.setProperty('--clear-h', `${(tr.height * N.clear.y).toFixed(0)}px`);
         renderer.setPixelRatio(Math.min(devicePixelRatio || 1, MAX_PIXEL_RATIO));
         renderer.setSize(w, h, false);
         camera.aspect = w / h;
         camera.position.setLength(N.camera.distance * Math.max(1, N.camera.squareAt / camera.aspect)); // step back when the box is narrow
         camera.updateProjectionMatrix();
-        for (const m of [starMesh.material, dustMesh.material, ...scene.children.filter((o) => o.material && o.material.uniforms && o.material.uniforms.scale && o !== starMesh && o !== dustMesh).map((o) => o.material)]) {
+        for (const m of [starMesh.material, dustMesh.material, ...shaded()]) {
           m.uniforms.scale.value = h * renderer.getPixelRatio() / 2;
           m.uniforms.near.value = camera.position.length() - N.radius;
           m.uniforms.far.value = camera.position.length() + N.radius;
           if (m.uniforms.res) { m.uniforms.res.value.set(w * renderer.getPixelRatio() / 2, h * renderer.getPixelRatio() / 2); m.uniforms.thick.value = N.pulse.widthPx * renderer.getPixelRatio() / 2; }
         }
         dirty = true;
-      }).observe(canvas);
+      };
+      const watch = new ResizeObserver(fit);
+      watch.observe(canvas);
+      watch.observe(text); // the sentence changes size with the language
 
       // Pointing at a skill.
       const ray = new THREE.Raycaster(), mouse = new THREE.Vector2();
@@ -626,6 +625,8 @@
         const r = canvas.getBoundingClientRect();
         mouse.set(((ev.clientX - r.left) / r.width) * 2 - 1, -((ev.clientY - r.top) / r.height) * 2 + 1);
         ray.setFromCamera(mouse, camera);
+        const maker = ray.intersectObjects(sprites)[0]; // an avatar on the ring stands for its skill
+        if (maker) return maker.object.userData.star;
         const hit = ray.intersectObject(starMesh)[0];
         return hit ? stars[hit.index] : null;
       };
@@ -709,108 +710,18 @@
         for (let i = 0; i < flash.length; i++) if (flash[i] > 0) { flash[i] = Math.max(0, flash[i] - dt / U.flashMs); size.setX(i, baseSize[i] * (1 + U.flashGrow * flash[i])); }
         tail.needsUpdate = head.needsUpdate = paint.needsUpdate = size.needsUpdate = true;
       };
-      const frame = (now) => { if (sparkMesh) { pulse(now); dirty = true; } if (controls.update() || dirty) { dirty = false; renderer.render(scene, camera); } };
+      const frame = (now) => { if (sparkMesh) { pulse(now); dirty = true; } if (controls.update() || dirty) { turnRing(now); dirty = false; renderer.render(scene, camera); } };
       let seen = false;
       const run = () => renderer.setAnimationLoop(seen && !document.hidden ? frame : null);
       new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; run(); }).observe(box);
       document.addEventListener('visibilitychange', run);
     }
-    // three.js is only fetched when the section is about to come into view; without it the categories are a plain list.
+    // three.js is fetched once the list is up; without it the categories are a plain list under the search.
     new IntersectionObserver(([entry], watch) => {
       if (!entry.isIntersecting) return;
       watch.disconnect();
       Promise.all([import('three'), import(N.controls)]).then(([THREE, { OrbitControls }]) => build(THREE, OrbitControls)).catch(() => box.classList.add('is-plain'));
     }, { rootMargin: `${N.preloadPx}px` }).observe(box);
-  }
-
-  // ---- the hero ----
-  /**
-   * The makers of the most starred skills revolve around the search box. The
-   * orbits are circles seen at a tilt: the lower half of each ellipse is the
-   * near side, the upper half the far side. An avatar coming round from the
-   * back is smaller, fainter and a little soft; it grows sharp and full-size as
-   * it passes in front, then recedes again. It never vanishes.
-   */
-  function scatter() {
-    const O = ORBIT, hero = $('hero'), box = $('scatter'), text = hero.querySelector('.hero__in'), sun = $('find');
-    const seen = new Set(), picks = [], rand = seeded(O.dustSeed), ink = cssVar('--ink');
-    for (const e of [...all].sort(ORDER.stars)) {
-      if (!e.avatar || seen.has(e._owner)) continue;
-      seen.add(e._owner);
-      picks.push(e);
-      if (picks.length === O.slots.length) break;
-    }
-    const tiles = picks.map((e, i) => {
-      const [x, y, size] = O.slots[i], dx = (x - 50) / 50, dy = (y - 50) / 50, r = Math.max(O.minRadius, Math.hypot(dx, dy));
-      const node = el('button', { type: 'button', class: 'tile', tabindex: '-1', title: e.repo, 'data-q': e.name, style: tint(e.category) }, face(e, AVATAR_PX.tile));
-      return { node, r, a: Math.atan2(dy, dx), w: O.speed / Math.pow(r, 1.5), size, born: O.arrivalDelay + i * O.arrivalStagger, last: {} };
-    });
-    box.append(...tiles.map((t) => t.node));
-    const palette = ['--c-dev', '--c-design', '--c-automation', '--c-data', '--c-docs', '--c-writing', '--ink'].map(cssVar);
-    const dust = Array.from({ length: O.dust }, (_, i) => {
-      const r = 0.2 + Math.pow(rand(), 0.8) * 1.15; // two loose spiral arms
-      return { r, a: (i % 2) * Math.PI + r * 2.6 + (rand() - 0.5) * 1.5, w: O.speed / Math.pow(Math.max(r, 0.35), 1.5), size: 0.6 + rand() * 1.9, colour: palette[Math.floor(rand() * palette.length)], o: 0.25 + rand() * 0.5 };
-    }).sort((a, b) => a.colour.localeCompare(b.colour)); // so the fill colour changes seven times a frame, not 260
-
-    // Layout is measured when it changes, never inside a frame.
-    const geo = { cx: 0, cy: 0, ry: 0, scale: 1, narrow: false, box: { l: 0, r: 0, t: 0, b: 0 } };
-    const { g, size, clear } = surface($('dust'), measure);
-    function measure() {
-      const hr = hero.getBoundingClientRect(), tr = text.getBoundingClientRect(), sr = sun.getBoundingClientRect();
-      geo.cx = sr.left - hr.left + sr.width / 2;   // everything revolves around the search box
-      geo.cy = sr.top - hr.top + sr.height / 2;
-      geo.ry = hr.height * O.tilt;
-      geo.scale = Math.max(O.minScale, Math.min(1, hr.width / O.fullWidthPx));
-      geo.narrow = hr.width < NARROW_HERO_PX;
-      geo.box = { l: tr.left - hr.left - O.textPad.x, r: tr.right - hr.left + O.textPad.x, t: tr.top - hr.top - O.textPad.top, b: tr.bottom - hr.top + O.textPad.bottom };
-      for (const tile of tiles) { const s = Math.round(tile.size * geo.scale); tile.px = s; tile.node.style.width = tile.node.style.height = `${s}px`; }
-    }
-    new ResizeObserver(measure).observe(text); // the sentence changes size with the language
-
-    const near = (ang) => (Math.sin(ang) + 1) / 2; // 0 at the far point, 1 at the nearest
-    // How far a point sits outside the sentence and search, 0 (inside) to 1.
-    const clearOf = (x, y, half) => clamp01((Math.max(geo.box.l - x, x - geo.box.r, geo.box.t - y, y - geo.box.b) - half) / O.clearPx + 1);
-    // Style writes are skipped when the value has not changed since the last frame.
-    const put = (tile, prop, value) => { if (tile.last[prop] !== value) { tile.last[prop] = value; tile.node.style[prop] = value; } };
-
-    animate(hero, (t) => {
-      const W = size.w, rx = W / 2, { cx, cy, ry } = geo;
-      clear();
-      g.strokeStyle = ink;
-      g.lineWidth = 1;
-      for (const r of O.rings) {
-        for (const [from, to, alpha] of [[Math.PI, TAU, O.ringAlpha.far], [0, Math.PI, O.ringAlpha.near]]) {
-          g.globalAlpha = alpha;
-          g.beginPath();
-          g.ellipse(cx, cy, r * rx, r * ry, 0, from, to);
-          g.stroke();
-        }
-      }
-      let colour = '';
-      for (const d of dust) {
-        const ang = d.a + t * d.w, x = cx + Math.cos(ang) * d.r * rx, y = cy + Math.sin(ang) * d.r * ry, z = near(ang);
-        if (d.colour !== colour) g.fillStyle = colour = d.colour;
-        g.globalAlpha = d.o * (O.dustAlphaFar + (1 - O.dustAlphaFar) * z) * (0.25 + 0.75 * clearOf(x, y, 0));
-        g.beginPath();
-        g.arc(x, y, d.size * (O.dustSizeFar + O.dustSizeGain * z), 0, TAU);
-        g.fill();
-      }
-      g.globalAlpha = 1;
-      tiles.forEach((tile, i) => {
-        if (geo.narrow && i % 2) { put(tile, 'opacity', '0'); put(tile, 'pointerEvents', 'none'); return; } // a narrow screen has room for half of them
-        const ang = tile.a + t * tile.w, z = near(ang), s = tile.px;
-        const x = cx + Math.cos(ang) * tile.r * rx, y = cy + Math.sin(ang) * tile.r * ry;
-        const grow = still ? 1 : 1 - Math.pow(1 - clamp01((t - tile.born) / O.arrival), 3); // arrival, once
-        const scale = O.sizeFar + (1 - O.sizeFar) * z;
-        const blur = Math.round(((1 - ease(z, 0, O.blurGoneAt)) * O.blurFar) / O.blurStep) * O.blurStep;
-        const opacity = grow * (O.alphaFar + (1 - O.alphaFar) * ease(z, 0, O.alphaFullAt)) * (O.behindText + (1 - O.behindText) * clearOf(x, y, s * scale * 0.5 + O.clearPx));
-        put(tile, 'opacity', opacity.toFixed(2));
-        put(tile, 'zIndex', String(Math.round(z * 100)));
-        put(tile, 'filter', blur ? `blur(${blur.toFixed(1)}px)` : '');
-        put(tile, 'pointerEvents', opacity < O.clickableFrom ? 'none' : '');
-        tile.node.style.transform = `translate(${(x - s / 2).toFixed(1)}px, ${(y - s / 2).toFixed(1)}px) scale(${((O.arrivalFrom + (1 - O.arrivalFrom) * grow) * scale).toFixed(3)})`;
-      });
-    });
   }
 
   // ---- start ----
@@ -838,7 +749,7 @@
       render();
       if (location.hash === '#directory' || state.q || state.cat) toDirectory();
       // The two animations and the skills inside each pack can wait until the list is up.
-      whenIdle(() => { scatter(); categories(); });
+      whenIdle(categories);
       whenIdle(async () => {
         const [packs, has] = await Promise.all([getJson(FILES.packs, {}), getJson(FILES.has, {})]);
         for (const e of all) e._has = has[e.id]?.has || '';

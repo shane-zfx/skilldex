@@ -8,7 +8,7 @@
 :root {
   /* colour */
   --paper: #F2EFEA; --ink: #241F21; --ink-soft: #4A4446; --muted: #6E686A; --white: #FFFFFF; --yellow: #E8E46E;
-  --line: rgba(36, 31, 33, 0.14); --shade: rgba(36, 31, 33, 0.4); --veil: rgba(255, 255, 255, 0.55); --sheen: rgba(255, 255, 255, 0.7); --opaque: #000;
+  --line: rgba(36, 31, 33, 0.14); --shade: rgba(36, 31, 33, 0.4); --veil: rgba(255, 255, 255, 0.55); --sheen: rgba(255, 255, 255, 0.7); --opaque: #000; --mask-faint: rgba(0, 0, 0, 0.16);
   --c-dev: #A9C4F5; --c-design: #F3C6D0; --c-automation: #F2A07B; --c-data: #9DD6B0; --c-writing: #D9C7A3;
   --c-docs: #D6C8F0; --c-security: #CBD5C0; --c-collection: #E8E46E; --c-other: #D8D4CE;
 
@@ -34,7 +34,7 @@
   --icon: 18px; --dot: 10px; --chevron: 7px; --avatar-lg: 72px; --avatar-md: 56px; --avatar-sm: 48px; --avatar: var(--avatar-lg);
   --w-page: 1240px; --w-hero: 780px; --w-search: 520px; --w-find: 320px; --w-get: 460px; --w-skill: 230px; --w-told: 420px;
   --w-text: 40em; --w-empty: 18em; --w-note: 36em; --w-tip: 22rem; --w-toast: min(92vw, 44rem);
-  --h-neb: 480px; --h-neb-narrow: 760px; --h-skel: 132px; --h-row: 170px; --fade-edge: 56px; --fade-none: 0px;
+  --clear-w: 480px; --clear-h: 240px; --clear-x: 50%; --clear-y: 50%; --clear-core: 50%; --h-skel: 132px; --h-row: 170px; --fade-edge: 56px; --fade-none: 0px;
 
   /* shape */
   --r-xs: 4px; --r-sm: 8px; --r-md: 10px; --r-lg: 14px; --r-xl: 18px; --r-round: 50%;
@@ -51,7 +51,7 @@
   --dim: 0.35; --quiet: 0.7;
 }
 @media (max-width: 980px) { :root { --avatar: var(--avatar-md); } }
-@media (max-width: 640px) { :root { --pad: var(--sp-16); --row-pad: var(--sp-20); --top-ctl: var(--ctl-lg); --avatar: var(--avatar-sm); --fs-logo: var(--fs-3xl); --fs-cat: var(--fs-2xl); --h-neb: var(--h-neb-narrow); } }
+@media (max-width: 640px) { :root { --pad: var(--sp-16); --row-pad: var(--sp-20); --top-ctl: var(--ctl-lg); --avatar: var(--avatar-sm); --fs-logo: var(--fs-3xl); --fs-cat: var(--fs-2xl); } }
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
@@ -102,14 +102,12 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 .meta__goo span:last-child.on, .meta__row a:last-child.on { margin-right: 0; }
 .lang { height: var(--top-ctl); padding: 0 var(--sp-2); border: 0; font-size: var(--fs-base); cursor: pointer; }
 
-/* hero: the makers' avatars orbit the one sentence and the search */
+/* hero: a slowly turning ball of skills around the one sentence and the search */
 .hero { position: relative; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: var(--sp-120) var(--pad) var(--sp-96); overflow: hidden; }
-.scatter { position: absolute; inset: 0; z-index: var(--z-base); isolation: isolate; contain: strict; }
-.scatter canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-.tile { position: absolute; left: 0; top: 0; border: 0; padding: 0; opacity: 0; background: var(--bg); cursor: pointer; will-change: transform, opacity; }
-.tile img, .av img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.tile span, .av span { display: grid; place-items: center; width: 100%; height: 100%; font-size: var(--fs-3xl); font-weight: var(--fw-medium); }
-.hero__in { position: relative; z-index: var(--z-raised); width: 100%; max-width: var(--w-hero); text-align: center; }
+.av img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.av span { display: grid; place-items: center; width: 100%; height: 100%; font-size: var(--fs-3xl); font-weight: var(--fw-medium); }
+.hero__in { position: relative; z-index: var(--z-raised); width: 100%; max-width: var(--w-hero); text-align: center; pointer-events: none; } /* the ball behind it stays draggable */
+.hero__in .search, .hero__in a { pointer-events: auto; }
 .hero h1 { white-space: pre-line; font-size: var(--fs-title); line-height: var(--lh-tight); letter-spacing: var(--ls-display); text-wrap: balance; }
 .search { display: flex; align-items: center; gap: var(--sp-10); height: var(--ctl-lg); padding: 0 var(--sp-6) 0 var(--sp-16); border-radius: var(--r-lg); background: var(--white); }
 .search input { flex: 1; min-width: 0; height: 100%; border: 0; outline: 0; background: none; }
@@ -126,10 +124,9 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 .hero__also { margin-top: var(--sp-6); }
 .hero__also .link { color: var(--muted); text-decoration: none; }
 
-/* categories: a slowly turning nebula, one cloud of skills per category */
-.cats { scroll-margin-top: var(--h-top); min-height: calc(100vh - var(--h-top)); min-height: calc(100svh - var(--h-top)); display: flex; flex-direction: column; padding: 0; text-align: center; border-top: var(--hair) solid var(--line); }
-.neb { position: relative; flex: 1; min-height: var(--h-neb); overflow: hidden; -webkit-user-select: none; user-select: none; }
-.neb__sky { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; }
+/* the ball of skills behind the hero's text: one cloud per category, thinned out around the sentence */
+.neb { position: absolute; inset: 0; overflow: hidden; -webkit-user-select: none; user-select: none; }
+.neb__sky { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; -webkit-mask-image: radial-gradient(ellipse var(--clear-w) var(--clear-h) at var(--clear-x) var(--clear-y), var(--mask-faint) 0, var(--mask-faint) var(--clear-core), var(--opaque) 100%); mask-image: radial-gradient(ellipse var(--clear-w) var(--clear-h) at var(--clear-x) var(--clear-y), var(--mask-faint) 0, var(--mask-faint) var(--clear-core), var(--opaque) 100%); -webkit-mask-size: 100% 100%; mask-size: 100% 100%; -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat; }
 .neb__sky:active { cursor: grabbing; }
 .neb.is-over .neb__sky { cursor: pointer; }
 .neb__tip { position: absolute; left: 0; top: 0; z-index: var(--z-float); max-width: var(--w-tip); padding: var(--sp-12) var(--sp-16); border-radius: var(--r-md); background: var(--white); box-shadow: var(--shadow-float); text-align: left; pointer-events: none; }

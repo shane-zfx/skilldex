@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Geist+Mono:wght@400&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=37">
+<link rel="stylesheet" href="styles.css?v=38">
 <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
 </head>
 <body>
@@ -34,7 +34,6 @@
       <div class="meta__goo" id="goo" aria-hidden="true"></div>
       <div class="meta__row">
         <a class="label" id="nav-search" href="#hero" data-i18n="navSearch">搜索</a>
-        <a class="label" href="#categories" data-i18n="navCategories">分类</a>
         <a class="label" href="#directory" data-i18n="navDirectory">目录</a>
         <a class="label" href="#agent">/skilldex</a>
         <a class="label" id="submit" href="#" rel="noopener" data-i18n="submit">提交 skill</a>
@@ -46,7 +45,7 @@
 </header>
 
 <section class="hero" id="hero">
-  <div class="scatter" id="scatter" aria-hidden="true"><canvas id="dust"></canvas></div>
+  <div class="neb" id="neb"><canvas class="neb__sky" id="nebula" aria-hidden="true"></canvas><div class="neb__names" id="catlist"></div><div class="neb__tip" id="neb-tip" hidden></div></div>
   <div class="hero__in">
     <h1 id="title" data-i18n="heroTitle">agent skill 图鉴</h1>
     <form class="search search--hero" id="find" role="search">
@@ -58,11 +57,6 @@
     <p class="hero__hint" id="hint" role="status" aria-live="polite"></p>
     <p class="hero__also"><a class="link" href="#agent" data-i18n="heroAgent">也可以在 agent 里输入 /skilldex 来查</a></p>
   </div>
-</section>
-
-<section class="cats" id="categories" aria-labelledby="cats-title">
-  <h2 class="visually-hidden" id="cats-title" data-i18n="catsTitle">分类</h2>
-  <div class="neb" id="neb"><canvas class="neb__sky" id="nebula" aria-hidden="true"></canvas><div class="neb__names" id="catlist"></div><div class="neb__tip" id="neb-tip" hidden></div></div>
 </section>
 
 <section class="dir" id="directory" aria-labelledby="dir-title">
@@ -137,6 +131,6 @@
 <button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
 <svg class="visually-hidden" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=37" defer></script>
+<script src="app.js?v=38" defer></script>
 </body>
 </html>
