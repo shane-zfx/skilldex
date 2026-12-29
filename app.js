@@ -38,6 +38,7 @@
     camera: { fov: 42, distance: 265, lift: 0.35, min: 140, max: 640, squareAt: 0.55 },
     clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
+    solid: { light: [-0.5, 0.6, 0.62], shade: 0.76, gloss: 0.75, shine: 14, edge: 0.9 },   // how the dots are lit so they read as little balls: where the light is, how dark the far side gets, the highlight
     // The ring: the makers of the most starred skills circle the ball as a planet's ring does, small and in the same 3D space.
     ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
       lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [1.4, 3.2], dustAlpha: 0.85 },
@@ -476,9 +477,10 @@
       const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(N.camera.fov, 1, 1, N.camera.max * 3);
       // Round dots with a soft edge; the ones on the far side of the ball are fainter, as in the hero.
       const material = () => new THREE.ShaderMaterial({
-        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha } },
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha }, sun: { value: new THREE.Vector3(...N.solid.light).normalize() }, shade: { value: N.solid.shade }, gloss: { value: N.solid.gloss }, shine: { value: N.solid.shine }, edge: { value: N.solid.edge } },
         vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
-        fragmentShader: 'varying vec4 vTint; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; float a = vTint.a * (1.0 - smoothstep(0.78, 1.0, d)); gl_FragColor = vec4(vTint.rgb * a, a); }',
+        // Each dot is shaded as a little ball: lit from the upper left, darker on the far side, with a small highlight.
+        fragmentShader: 'varying vec4 vTint; uniform vec3 sun; uniform float shade; uniform float gloss; uniform float shine; uniform float edge; void main() { vec2 p = vec2(gl_PointCoord.x, 1.0 - gl_PointCoord.y) * 2.0 - 1.0; float d = length(p); if (d > 1.0) discard; vec3 n = vec3(p, sqrt(1.0 - d * d)); float lit = max(dot(n, sun), 0.0); vec3 half_ = normalize(sun + vec3(0.0, 0.0, 1.0)); float spark = pow(max(dot(n, half_), 0.0), shine) * gloss; vec3 colour = mix(vTint.rgb * mix(shade, 1.0, smoothstep(0.0, 0.7, lit)), vec3(1.0), spark); float a = vTint.a * (1.0 - smoothstep(edge, 1.0, d)); gl_FragColor = vec4(colour * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
       const points = (list, parent = scene) => {
