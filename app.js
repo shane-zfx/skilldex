@@ -31,8 +31,6 @@
     clusterAt: 0.56,                                     // how far out the categories sit, as a share of the radius
     spreadBase: 4, spreadGain: 1.2, spreadClip: 1.9,     // a cluster's size: base + gain * sqrt(skills in it)
     flatten: 0.55,                                       // clusters are a little flat toward the centre, like patches on a globe
-    nudge: { collection: { at: 0.72, spread: 0.78 } },   // one category's cluster moved in or out (a share of clusterAt) and made tighter or looser (a share of its spread)
-    ballAt: 0.8, ballSkin: 0.06,                         // no skill sits farther out than this share of the radius; strays land within this much of it
     neighbours: 3,                                       // threads from each skill to its nearest neighbours
     dust: 0, dustSize: [1.6, 3.6], dustAlpha: 0.34, dustFaint: 0.4,
     starSize: 5.4, starGain: 6.6, starMax: 25,
@@ -469,17 +467,14 @@
       const ink = new THREE.Color(cssVar('--ink')), plain = new THREE.Color(cssVar('--muted'));
       // One cluster per category, spread over an inner sphere, inside a shell of faint specks.
       const stars = [];
-      // One cluster per category, spread over an inner sphere. A skill that strays past the ball's edge is brought back
-      // to it, so the clusters keep their loose shapes but the whole stays round.
+      // One cluster per category, spread over an inner sphere.
       groups.forEach((g, i) => {
         g.colour = new THREE.Color(cssVar(`--c-${g.k}`));
-        const own = N.nudge[g.k] || { at: 1, spread: 1 };
-        const centre = onSphere(i, groups.length, N.radius * N.clusterAt * own.at), out = centre.clone().normalize(), spread = (N.spreadBase + N.spreadGain * Math.sqrt(g.list.length)) * own.spread;
+        const centre = onSphere(i, groups.length, N.radius * N.clusterAt), out = centre.clone().normalize(), spread = N.spreadBase + N.spreadGain * Math.sqrt(g.list.length);
         g.from = stars.length;
         for (const e of g.list) {
           const p = new THREE.Vector3(gauss(), gauss(), gauss()).multiplyScalar(spread);
           p.addScaledVector(out, -p.dot(out) * (1 - N.flatten)).add(centre);
-          if (p.length() > N.radius * N.ballAt) p.setLength(N.radius * (N.ballAt - rand() * N.ballSkin));
           stars.push({ e, g, p, size: Math.min(N.starMax, N.starSize + Math.max(0, Math.log10(e.stars) - 3) * N.starGain) });
         }
         g.to = stars.length;
