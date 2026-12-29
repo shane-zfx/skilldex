@@ -126,7 +126,8 @@ mark { background: var(--yellow); color: inherit; border-radius: var(--r-xs); pa
 
 /* the ball of skills behind the hero's text: one cloud per category, thinned out around the sentence */
 .neb { position: absolute; inset: 0; overflow: hidden; -webkit-user-select: none; user-select: none; }
-.neb__sky { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; }
+.neb__sky { position: absolute; inset: 0; width: 100%; height: 100%; cursor: grab; opacity: 0; transition: opacity var(--t-slow) ease; }
+.neb.is-on .neb__sky { opacity: 1; }
 /* A veil of the page's own colour over the middle keeps the sentence readable; it lets the pointer through. */
 .neb::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(ellipse var(--clear-w) var(--clear-h) at var(--clear-x) var(--clear-y), var(--veil-paper) 0, var(--veil-paper) var(--clear-core), var(--veil-none) 100%); }
 .neb__sky:active { cursor: grabbing; }

@@ -26,11 +26,12 @@
 
   // The hero: a slowly turning ball of skills around the search box, one cluster per category (drawn with three.js).
   const SKY = {
-    controls: './vendor/three/OrbitControls.js', preloadPx: 600, seed: 11, golden: Math.PI * (3 - Math.sqrt(5)),
+    lib: './vendor/three/skilldex-three.min.js?v=1', preloadPx: 600, seed: 11, golden: Math.PI * (3 - Math.sqrt(5)),
     radius: 100, shell: [0.94, 1.06],                    // the outer shell of faint specks
     clusterAt: 0.56,                                     // how far out the categories sit, as a share of the radius
     spreadBase: 4, spreadGain: 1.2, spreadClip: 1.9,     // a cluster's size: base + gain * sqrt(skills in it)
     flatten: 0.55,                                       // clusters are a little flat toward the centre, like patches on a globe
+    ballAt: 0.8, ballSkin: 0.06,                         // no skill sits farther out than this share of the radius; strays land within this much of it
     neighbours: 3,                                       // threads from each skill to its nearest neighbours
     dust: 0, dustSize: [1.6, 3.6], dustAlpha: 0.34, dustFaint: 0.4,
     starSize: 5.4, starGain: 6.6, starMax: 25,
@@ -467,6 +468,8 @@
       const ink = new THREE.Color(cssVar('--ink')), plain = new THREE.Color(cssVar('--muted'));
       // One cluster per category, spread over an inner sphere, inside a shell of faint specks.
       const stars = [];
+      // One cluster per category, spread over an inner sphere. A skill that strays past the ball's edge is brought back
+      // to it, so the clusters keep their loose shapes but the whole stays round.
       groups.forEach((g, i) => {
         g.colour = new THREE.Color(cssVar(`--c-${g.k}`));
         const centre = onSphere(i, groups.length, N.radius * N.clusterAt), out = centre.clone().normalize(), spread = N.spreadBase + N.spreadGain * Math.sqrt(g.list.length);
@@ -474,6 +477,7 @@
         for (const e of g.list) {
           const p = new THREE.Vector3(gauss(), gauss(), gauss()).multiplyScalar(spread);
           p.addScaledVector(out, -p.dot(out) * (1 - N.flatten)).add(centre);
+          if (p.length() > N.radius * N.ballAt) p.setLength(N.radius * (N.ballAt - rand() * N.ballSkin));
           stars.push({ e, g, p, size: Math.min(N.starMax, N.starSize + Math.max(0, Math.log10(e.stars) - 3) * N.starGain) });
         }
         g.to = stars.length;
@@ -717,7 +721,7 @@
         for (let i = 0; i < flash.length; i++) if (flash[i] > 0) { flash[i] = Math.max(0, flash[i] - dt / U.flashMs); size.setX(i, baseSize[i] * (1 + U.flashGrow * flash[i])); }
         tail.needsUpdate = head.needsUpdate = paint.needsUpdate = size.needsUpdate = true;
       };
-      const frame = (now) => { if (sparkMesh) { pulse(now); dirty = true; } if (controls.update() || dirty) { turnRing(now); dirty = false; renderer.render(scene, camera); } };
+      const frame = (now) => { if (sparkMesh) { pulse(now); dirty = true; } if (controls.update() || dirty) { turnRing(now); dirty = false; renderer.render(scene, camera); box.classList.add('is-on'); } }; // is-on fades the canvas in once there is a picture
       let seen = false;
       const run = () => renderer.setAnimationLoop(seen && !document.hidden ? frame : null);
       new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; run(); }).observe(box);
@@ -727,7 +731,7 @@
     new IntersectionObserver(([entry], watch) => {
       if (!entry.isIntersecting) return;
       watch.disconnect();
-      Promise.all([import('three'), import(N.controls)]).then(([THREE, { OrbitControls }]) => build(THREE, OrbitControls)).catch(() => box.classList.add('is-plain'));
+      import(N.lib).then((THREE) => build(THREE, THREE.OrbitControls)).catch(() => box.classList.add('is-plain'));
     }, { rootMargin: `${N.preloadPx}px` }).observe(box);
   }
 
