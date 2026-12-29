@@ -1,0 +1,96 @@
+{
+  "skills": {
+    "plugins/agents-course/skills/context-audit": {
+      "name": "context-audit",
+      "description": "Audit an agent's context layout against the four places: system prompt, tools, history, tail. Use when the user asks to audit, review or fix their agent's context, prompt caching, token spend per turn, or CLAUDE.md / AGENTS.md layout. Read-only: reports findings and a fix list, changes nothing. Do…"
+    },
+    "plugins/agents-course/skills/evals-bootstrap": {
+      "name": "evals-bootstrap",
+      "description": "Scaffold a first eval suite for an agent: mine real failures into cases, write behavioural checks over traces, and generate the runner. Use when the user wants evals, regression tests for an agent, a golden set, or asks how to know a prompt/model change did not break things. Do NOT use for a single…"
+    },
+    "plugins/agents-course/skills/gate-check": {
+      "name": "gate-check",
+      "description": "Find the decisions in a pipeline that do not need the expensive model and propose the gate for each: a rule, a classic classifier, or a small model, with fail-closed routing. Use when the user asks to cut model costs or latency, says the big model handles everything, or wants a triage / routing /…"
+    },
+    "plugins/agents-course/skills/goal-test": {
+      "name": "goal-test",
+      "description": "Turn a vague task into a testable definition of done and generate an executable goal-test script for it, optionally with a bounded retry loop around a headless agent. Use when the user wants to run an agent in a loop, asks how to know when an agent task is finished, or says a goal like \"improve X\"…"
+    },
+    "plugins/agents-course/skills/harness-audit": {
+      "name": "harness-audit",
+      "description": "Audit an agent's harness against the four rings: containment, guides, sensors, permissions. Use when the user asks whether their agent setup is safe, wants a review of sandboxing / permissions / hooks / AGENTS.md guardrails, or asks what a bad session could break. Read-only: reports the blast…"
+    },
+    "skills/second-brain-backfill": {
+      "name": "second-brain-backfill",
+      "description": "Import a large archive into the vault in controlled batches: triage what is worth ingesting, process oldest first, checkpoint after every batch, and keep cost visible. Use this skill whenever the user wants to import years of bookmarks, an export from another notes app, a downloads folder, a chat…"
+    },
+    "skills/second-brain-changed-my-mind": {
+      "name": "second-brain-changed-my-mind",
+      "description": "Trace where the user's recorded position on something has shifted: superseded claims, contradictions between sources of different dates, and what evidence moved them. Use this skill when the user asks what they have changed their mind about, how their thinking on a topic developed, what they used…"
+    },
+    "skills/second-brain-chat-import": {
+      "name": "second-brain-chat-import",
+      "description": "Triage an exported chat history into what to ingest, what to archive and what to delete, with a privacy pass first. Use this skill when the user has exported their Claude or ChatGPT history, asks to import old conversations, or asks what in their chat archive is worth keeping. Do NOT use for…"
+    },
+    "skills/second-brain-graph": {
+      "name": "second-brain-graph",
+      "description": "Analyse the vault's link graph and report on its shape: orphan rate, average degree, components, hubs, bridges and clusters, with what each number means for retrieval. Use this skill when the user asks about the health or structure of their graph, wants metrics, asks which pages are most connected…"
+    },
+    "skills/second-brain-ingest": {
+      "name": "second-brain-ingest",
+      "description": "Turn raw source material in a second-brain vault into linked wiki pages: read the source, split it into concepts and entities, write or update pages, connect them to existing pages, and record the run in the log. Use this skill whenever the user drops a file into raw/, pastes an article, transcript…"
+    },
+    "skills/second-brain-lint": {
+      "name": "second-brain-lint",
+      "description": "Audit a second-brain vault for structural problems and repair them: broken wikilinks, orphan pages, empty stubs, frontmatter that violates the schema, near-duplicate pages, and stale index entries. Use this skill whenever the user asks to lint, clean, audit or check the health of their vault, says…"
+    },
+    "skills/second-brain-merge": {
+      "name": "second-brain-merge",
+      "description": "Merge two pages that describe the same thing, preserving every distinct claim, redirecting inbound links, and recording the merge. Use this skill when the user approves a duplicate merge, says \"these are the same page\", \"merge X into Y\", or asks to clean up near-duplicates that a lint run proposed.…"
+    },
+    "skills/second-brain-metrics": {
+      "name": "second-brain-metrics",
+      "description": "Record a dated snapshot of the vault's health numbers and compare against previous snapshots so trends are visible. Use this skill for a monthly or quarterly check, when the user asks whether the vault is improving, or asks to track its numbers over time. Do NOT use for a one-off graph analysis,…"
+    },
+    "skills/second-brain-privacy": {
+      "name": "second-brain-privacy",
+      "description": "Audit the vault for material that should not be in it: credentials, other people's private information, confidential work, and anything the user would not want synced or backed up. Use this skill when the user asks about privacy, is about to share or sync the vault, has just imported chat history…"
+    },
+    "skills/second-brain-project": {
+      "name": "second-brain-project",
+      "description": "Set up or update a project in the vault: the four-stage folder pipeline, a project-scoped CLAUDE.md with one goal, and links to the concept pages it depends on. Use this skill when the user starts something new they will work on over time, says \"create a project\", \"set up a folder for X\", or asks…"
+    },
+    "skills/second-brain-publish": {
+      "name": "second-brain-publish",
+      "description": "Prepare a subset of the vault for publishing: check opt-in flags, find private material, and report what would leak through links before anything is exported. Use this skill when the user wants to publish notes as a site or digital garden, asks what is safe to make public, or is setting up an…"
+    },
+    "skills/second-brain-query": {
+      "name": "second-brain-query",
+      "description": "Answer a question from a second-brain vault by reading its own pages, citing the pages used, and saying plainly when the vault does not contain the answer. Use this skill whenever the user asks what they know about a topic, what they have read on something, what connects two ideas, what they have…"
+    },
+    "skills/second-brain-quiz": {
+      "name": "second-brain-quiz",
+      "description": "Generate questions from the user's own concept pages so they can find out what they saved but never learned, and compare their answers against what the pages say. Use this skill when the user wants to test themselves, revise, make flashcards from their notes, or asks what they have forgotten. Do…"
+    },
+    "skills/second-brain-rename": {
+      "name": "second-brain-rename",
+      "description": "Rename a page safely: update the file, fix every inbound wikilink, add the old name as an alias, and log it. Use this skill whenever a page needs a different canonical title, the user says \"rename X to Y\", asks to fix an inconsistent title, or after a lint run flags naming problems. Do NOT use for…"
+    },
+    "skills/second-brain-report": {
+      "name": "second-brain-report",
+      "description": "Produce a research report from the vault: scope the question against existing pages, name the gaps, and write findings with citations, disagreements and limits. Use this skill when the user asks for a research report, a deep write-up on a topic, or wants to understand a subject thoroughly using…"
+    },
+    "skills/second-brain-review": {
+      "name": "second-brain-review",
+      "description": "Produce a periodic review of a second-brain vault: what was added, which topics are growing, what contradicts what, which questions are still open, and what is worth reading next. Use this skill whenever the user asks for a weekly or monthly review, asks what changed in their vault, what they have…"
+    },
+    "skills/second-brain-transcript": {
+      "name": "second-brain-transcript",
+      "description": "Clean a raw transcript before ingestion: punctuate, paragraph, label speakers, fix mistranscribed technical terms, and split long recordings by topic. Use this skill when the user drops an auto-generated transcript, subtitle file, podcast or lecture transcript, meeting recording text, or asks to…"
+    },
+    "skills/second-brain-write": {
+      "name": "second-brain-write",
+      "description": "Draft from the vault: outline from concept pages, keep citations to the user's own sources, and surface where their material disagrees. Use this skill when the user wants to write an article, post, essay or newsletter based on what they have collected, or asks what they could write about a topic.…"
+    }
+  }
+}

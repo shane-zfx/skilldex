@@ -1,0 +1,88 @@
+{
+  "skills": {
+    "skills/money": {
+      "name": "money",
+      "description": "Main entry point for the Show Me The Money business automation suite. Dual mode: pre-task routing (which skill fits your problem) + post-task navigation (a skill just finished — what's next). Use when the user wants to start a business, automate operations, generate revenue, find product ideas, set…"
+    },
+    "skills/money-ads": {
+      "name": "money-ads",
+      "description": "Paid advertising automation for Google Ads, Meta Ads, and other ad platforms. Creates campaigns, optimizes budgets, manages keywords, writes ad copy, and tracks ROAS. Leverages third-party ad management skills when available. Use when the user needs ad campaigns, PPC, SEM, paid traffic, or says…"
+    },
+    "skills/money-content": {
+      "name": "money-content",
+      "description": "Automated content creation pipeline for business growth. Creates blog posts, landing pages, email sequences, social media content, and video scripts with a supply-demand topic gate, 5-dimensional quality diagnosis, one-core resonance check, per-sentence information density scoring, 12-signal…"
+    },
+    "skills/money-decide": {
+      "name": "money-decide",
+      "description": "For one specific fork or stall: should I do this (take the contract, raise the price, hire, switch provider, open a second product), what is my actual question, or why does a task I know I should do never move. Untangles uncertainty vs risk vs opportunity cost, checks reversibility first, gives…"
+    },
+    "skills/money-diagnose": {
+      "name": "money-diagnose",
+      "description": "Deep business diagnosis for when things aren't working. Uses Socratic questioning, first-principles reasoning, and constraint analysis to find WHY a business is stuck — not just prescribe solutions. Use when the user says 'my business isn't working', 'I'm stuck', 'what's wrong', 'diagnose my…"
+    },
+    "skills/money-discover": {
+      "name": "money-discover",
+      "description": "Discover profitable business ideas from scratch. Analyzes market gaps, trending niches, user skills, and competitive landscapes with a competitive intelligence protocol including 4-filter benchmark stress test and Blue Ocean differentiation grid. Use when the user has no idea what to build, wants…"
+    },
+    "skills/money-finance": {
+      "name": "money-finance",
+      "description": "Financial tracking, revenue analytics, expense management, and pricing optimization. Integrates with Stripe for revenue data, tracks unit economics, and generates financial reports. Use when the user needs revenue tracking, financial reports, pricing optimization, expense management, or says…"
+    },
+    "skills/money-learn": {
+      "name": "money-learn",
+      "description": "Manage project learnings — small, atomic, validated patterns that the agent should remember across all skills and sessions. Different from /money-state save (which captures full session state); learnings are individual insights that get auto-loaded into every other money-* skill's context. Use when…"
+    },
+    "skills/money-ops": {
+      "name": "money-ops",
+      "description": "24/7 autonomous business operations orchestrator with business health scoring, canary monitoring, and safety guardrails. Schedules and runs all business functions automatically — content publishing, social media posting, outreach sequences, ad monitoring, financial reporting, health checks, and…"
+    },
+    "skills/money-outreach": {
+      "name": "money-outreach",
+      "description": "Automated outreach and sales pipeline — cold email sequences, partnership outreach, lead generation, and prospect management. Use when the user needs cold email campaigns, sales sequences, lead generation, partnership outreach, B2B sales, or says 'cold email', 'outreach', 'lead gen', 'find…"
+    },
+    "skills/money-panel": {
+      "name": "money-panel",
+      "description": "Run four review lenses (investor, customer, operator, skeptic) on a business plan in sequence — or one lens alone with --lens — then auto-decide where verdicts agree and surface only disagreements + taste decisions to the user. One command = full review gauntlet, intelligently filtered. Use when a…"
+    },
+    "skills/money-portfolio": {
+      "name": "money-portfolio",
+      "description": "Portfolio checkup for founders running more than one product, client or revenue line. Three modes: allocate (where the scarce resource — time, cash, capacity — should go, and which line to cap or cut, with every 'invest more' naming where the resource comes from), concentration (how much revenue…"
+    },
+    "skills/money-product": {
+      "name": "money-product",
+      "description": "Build the actual product — from landing page to deployed MVP with payment integration, QA testing, and post-deploy canary monitoring. Handles code generation, deployment, database setup, authentication, Stripe/payment integration, systematic QA protocol, and production health scoring. Use when the…"
+    },
+    "skills/money-quality": {
+      "name": "money-quality",
+      "description": "Code and product quality gates for shipping with confidence. Runs code review, QA testing, performance checks, and security audits. Use when the user says 'review my code', 'is this ready to ship', 'check quality', 'run QA', 'test this', 'security check', 'pre-launch review', or wants a quality…"
+    },
+    "skills/money-retro": {
+      "name": "money-retro",
+      "description": "Weekly business retrospective. Reads all snapshots, learnings, skill-usage telemetry, and (if provided) revenue data from the past week. Outputs: what got decided, what shipped, what's stalled, skill activity, suggested next focus. Surfaces unused skills as activation prompts. Not for: explaining…"
+    },
+    "skills/money-seo": {
+      "name": "money-seo",
+      "description": "SEO and GEO (Generative Engine Optimization) for organic traffic and AI search visibility. Three modes: select (pick the keyword a new site or page can actually win — SERP check before volume), audit (5–10 candidates, 1–3 recommendations, every reject explained, only real blockers jump the queue),…"
+    },
+    "skills/money-skillify": {
+      "name": "money-skillify",
+      "description": "Codify a successful workflow from the current conversation into a permanent project-local skill. After you discover (e.g.) a cold-email sequence that converts, an ad-creative format that beats baseline, or a content-pipeline cadence that compounds — /money-skillify writes it as a SKILL.md under the…"
+    },
+    "skills/money-social": {
+      "name": "money-social",
+      "description": "Social media management and community building automation. Creates content calendars, drafts posts, manages engagement, and builds audience across X/Twitter, LinkedIn, Reddit, Product Hunt, and other platforms. Use when the user needs social media strategy, content scheduling, community building,…"
+    },
+    "skills/money-state": {
+      "name": "money-state",
+      "description": "Keep business decisions across sessions. save: checkpoint the conclusions the user confirmed (and only those) to ~/.smtm/sessions/<project>/. restore: show the last saved state in a new session and stop — never runs anything by itself. report: merge all saved snapshots into one dated, shareable…"
+    },
+    "skills/money-strategy": {
+      "name": "money-strategy",
+      "description": "Create comprehensive business strategy with premise deconstruction, one-phrase positioning (problem moment → phrase → slogan → closing line, built only from real customer quotes), business model stress test, pricing, go-to-market plan, and competitive positioning. Runs a 4-layer premise audit…"
+    },
+    "skills/money-upgrade": {
+      "name": "money-upgrade",
+      "description": "Auto-update the show-me-the-money skill suite to the latest version. One command checks npm for a new version, downloads it, replaces the installed skills, and shows what changed. Use when the user wants to update skills, check for new versions, or says 'upgrade money', 'update skills', 'latest…"
+    }
+  }
+}

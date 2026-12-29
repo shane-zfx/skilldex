@@ -1,0 +1,120 @@
+{
+  "skills": {
+    ".agents/skills/executive-resume-writer": {
+      "name": "executive-resume-writer",
+      "description": "Create C-suite and VP level resumes emphasizing strategic leadership"
+    },
+    ".agents/skills/interview-prep-generator": {
+      "name": "interview-prep-generator",
+      "description": "Generate STAR stories, practice questions, and talking points from resume"
+    },
+    ".agents/skills/job-description-analyzer": {
+      "name": "job-description-analyzer",
+      "description": "Analyze job postings, calculate match scores, identify gaps, and create application strategy"
+    },
+    ".agents/skills/linkedin-profile-optimizer": {
+      "name": "linkedin-profile-optimizer",
+      "description": "Optimize LinkedIn profile for searchability, recruiter visibility, and engagement"
+    },
+    ".agents/skills/offer-comparison-analyzer": {
+      "name": "offer-comparison-analyzer",
+      "description": "Compare multiple job offers side-by-side with total compensation analysis"
+    },
+    ".agents/skills/portfolio-case-study-writer": {
+      "name": "portfolio-case-study-writer",
+      "description": "Transform resume bullets into detailed portfolio case studies"
+    },
+    ".agents/skills/reference-list-builder": {
+      "name": "reference-list-builder",
+      "description": "Format professional references properly and prepare reference materials"
+    },
+    "skills/academic-cv-builder": {
+      "name": "academic-cv-builder",
+      "description": "Format CVs for academic positions with publications, grants, and teaching"
+    },
+    "skills/application-form-filler": {
+      "name": "application-form-filler",
+      "description": "Fill out job application form fields with context-aware, tailored answers drawn from the candidate's CV and the job description"
+    },
+    "skills/career-changer-translator": {
+      "name": "career-changer-translator",
+      "description": "Translate skills from one industry to another, identify transferable skills"
+    },
+    "skills/cold-email-writer": {
+      "name": "cold-email-writer",
+      "description": "Write personalized cold outreach emails to hiring managers and founders — specific, human, not a pitch deck"
+    },
+    "skills/cover-letter-generator": {
+      "name": "cover-letter-generator",
+      "description": "Create personalized, compelling cover letters from resume and job description"
+    },
+    "skills/creative-portfolio-resume": {
+      "name": "creative-portfolio-resume",
+      "description": "Balance visual design with ATS compatibility for creative roles"
+    },
+    "skills/executive-resume-writer": {
+      "name": "executive-resume-writer",
+      "description": "Create C-suite and VP level resumes emphasizing strategic leadership"
+    },
+    "skills/interview-prep-generator": {
+      "name": "interview-prep-generator",
+      "description": "Generate STAR stories, practice questions, and talking points from resume"
+    },
+    "skills/job-description-analyzer": {
+      "name": "job-description-analyzer",
+      "description": "Analyze job postings, calculate match scores, identify gaps, and create application strategy"
+    },
+    "skills/linkedin-profile-optimizer": {
+      "name": "linkedin-profile-optimizer",
+      "description": "Optimize LinkedIn profile for searchability, recruiter visibility, and engagement"
+    },
+    "skills/offer-comparison-analyzer": {
+      "name": "offer-comparison-analyzer",
+      "description": "Compare multiple job offers side-by-side with total compensation analysis"
+    },
+    "skills/portfolio-case-study-writer": {
+      "name": "portfolio-case-study-writer",
+      "description": "Transform resume bullets into detailed portfolio case studies"
+    },
+    "skills/reference-list-builder": {
+      "name": "reference-list-builder",
+      "description": "Format professional references properly and prepare reference materials"
+    },
+    "skills/resume-ats-optimizer": {
+      "name": "resume-ats-optimizer",
+      "description": "Optimize resumes for Applicant Tracking Systems, check ATS compatibility, and analyze keyword match"
+    },
+    "skills/resume-bullet-writer": {
+      "name": "resume-bullet-writer",
+      "description": "Transform weak resume bullets into achievement-focused statements with metrics and impact"
+    },
+    "skills/resume-formatter": {
+      "name": "resume-formatter",
+      "description": "Ensure ATS-friendly formatting and create clean scannable layouts"
+    },
+    "skills/resume-quantifier": {
+      "name": "resume-quantifier",
+      "description": "Find opportunities to add metrics and estimate numbers when exact data unavailable"
+    },
+    "skills/resume-section-builder": {
+      "name": "resume-section-builder",
+      "description": "Create targeted resume sections optimized for different experience levels and roles"
+    },
+    "skills/resume-tailor": {
+      "name": "resume-tailor",
+      "description": "Customize resume for specific job postings while maintaining truthfulness"
+    },
+    "skills/resume-version-manager": {
+      "name": "resume-version-manager",
+      "description": "Track different resume versions, maintain master resume, manage tailored versions"
+    },
+    "skills/salary-negotiation-prep": {
+      "name": "salary-negotiation-prep",
+      "description": "Research market rates, build negotiation strategy, and create counter-offer scripts"
+    },
+    "skills/tech-resume-optimizer": {
+      "name": "tech-resume-optimizer",
+      "description": "Optimize resumes for software engineering, PM, and technical roles"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "assets/skills-maintainer/comet-bilingual-docs": {
+      "name": "comet-bilingual-docs",
+      "description": "在保留已确认语义、仓库结构、子模块边界和聚焦验证的前提下，同步 Comet 中英文文档、README、Skill、发布说明和网站页面。文档变更需要保持双语，或中文措辞需要英文对应版本时使用。"
+    },
+    "assets/skills-maintainer/comet-github": {
+      "name": "comet-github",
+      "description": "将 Comet GitHub 维护请求路由到基于证据的 PR 审阅、Issue 分诊、本地想法收集、CI 诊断或 Issue 实施流程。用户提到 Comet GitHub Issue/PR 但未指定流程，或询问下一步如何处理时使用。"
+    },
+    "assets/skills-maintainer/comet-github-ci-triage": {
+      "name": "comet-github-ci-triage",
+      "description": "使用 PR 当前准确 head、失败 job 日志、本地复现边界和可合并状态，诊断 Comet PR 的 GitHub Actions 与覆盖率检查。PR 出现 CI 报错、Codecov 问题、过期检查或无法解释的红色 job 时使用。"
+    },
+    "assets/skills-maintainer/comet-github-idea-to-issue": {
+      "name": "comet-github-idea-to-issue",
+      "description": "基于当前代码库，将本地 Comet 想法、观察到的回归或改进提案整理为聚焦的 GitHub Issue 草稿。用户要求把本地调查转换为 Issue、后续 Issue、Bug、Feature 或维护任务时使用。"
+    },
+    "assets/skills-maintainer/comet-github-issue-fix": {
+      "name": "comet-github-issue-fix",
+      "description": "在隔离范围内，通过所属 Native 或 Classic workflow、匹配风险的测试、生成 Runtime 检查和谨慎交付，实施已确认的 Comet GitHub Issue 或 review 阻塞项。用户明确要求修复已验证的 Issue 或 PR 问题时使用。"
+    },
+    "assets/skills-maintainer/comet-github-issue-triage": {
+      "name": "comet-github-issue-triage",
+      "description": "对照当前仓库契约、源码、Runtime、测试和安装行为，验证并分类 Comet GitHub Issue。用户询问 Issue 是否真实、可复现、重复、已实现、属于配置问题，或是否适合后续处理时使用。"
+    },
+    "assets/skills-maintainer/comet-github-pr-review": {
+      "name": "comet-github-pr-review",
+      "description": "以只读、证据优先的方式审阅 Comet 社区 PR，包括最新 diff、关联 Issue、review thread 状态、可合并性和 CI。用户要求审阅 PR、判断评论是否仍然有效，或准备简洁的合并阻塞评论时使用。"
+    },
+    "assets/skills-maintainer/comet-release": {
+      "name": "comet-release",
+      "description": "根据真实版本和分支范围准备 Comet 发布或发布说明更新，保持 Changelog 面向用户、双语网站文档一致、生成资产已验证，并明确 Git 交付边界。Beta、hotfix、版本检查、发布说明或发布就绪检查时使用。"
+    },
+    "assets/skills-maintainer/comet-runtime-diagnose": {
+      "name": "comet-runtime-diagnose",
+      "description": "通过区分过期配置与源码缺陷，并执行真实打包 Runtime 路径，诊断 Comet Hook、安装、路由、平台、生成 Runtime 或生命周期行为。Hook 或安装报告可能涉及配置、生成资产漂移、不支持的平台或跨项目归属问题时使用。"
+    },
+    "assets/skills-maintainer/comet-safe-delivery": {
+      "name": "comet-safe-delivery",
+      "description": "在保护无关脏改动、关联 worktree、子模块和用户明确边界的前提下，提交、推送、合并或完成范围明确的 Comet 变更。用户要求提交、推送、合并回目标分支、清理 worktree 或交付已准备好的改动时使用。"
+    },
+    "assets/skills-zh/comet": {
+      "name": "comet",
+      "description": "Comet 工作流入口。当用户明确调用 /comet，或明确要求使用 Comet 但未指定 Native/Classic 时使用；按项目配置加载 Native 或 Classic。"
+    },
+    "assets/skills-zh/comet-any": {
+      "name": "comet-any",
+      "description": "根据目标调查 Skills，创作 Native 扩展、Classic 编排或独立应用的完整入口 Skill 与业务 Rule；确认后由 SDK 装配 Runtime、接入 Hook 并预览安装。不用于一般 Skill 的整理或评审。"
+    },
+    "assets/skills-zh/comet-archive": {
+      "name": "comet-archive",
+      "description": "归档并交付 Classic change。在用户调用 /comet-archive，或 Classic Runtime 进入 Archive、恢复交付时使用。"
+    },
+    "assets/skills-zh/comet-build": {
+      "name": "comet-build",
+      "description": "制定计划、实施并验收 Classic 任务。在用户调用 /comet-build，或 Classic Runtime 进入 Build、返回 Build 修复时使用。"
+    },
+    "assets/skills-zh/comet-classic": {
+      "name": "comet-classic",
+      "description": "Comet Classic 工作流入口。当用户明确调用 /comet-classic、要求启动或恢复 Classic，或 resume-probe 返回 auto_resume、确认唯一可恢复的未归档 Classic change 时使用。"
+    },
+    "assets/skills-zh/comet-design": {
+      "name": "comet-design",
+      "description": "完成 Classic 技术设计并请用户确认。在用户调用 /comet-design，或 Classic Runtime 进入 Design 时使用。"
+    },
+    "assets/skills-zh/comet-hotfix": {
+      "name": "comet-hotfix",
+      "description": "使用 Classic 预设流程修复局部缺陷。在用户明确调用 /comet-hotfix、选择 hotfix，或恢复 workflow: hotfix 时使用。"
+    },
+    "assets/skills-zh/comet-native": {
+      "name": "comet-native",
+      "description": "Comet Native 工作流。当用户明确调用 /comet-native、要求启动或恢复 Native change，或入口路由到 Native 时使用。"
+    },
+    "assets/skills-zh/comet-open": {
+      "name": "comet-open",
+      "description": "创建 Classic change，整理需求并请用户确认。在用户调用 /comet-open，或 Classic 进入 Open、恢复初始化时使用。"
+    },
+    "assets/skills-zh/comet-review": {
+      "name": "comet-review",
+      "description": "手动审查当前 Comet change 的实现差异，只报告正确性、安全和边界问题，不推进工作流。"
+    },
+    "assets/skills-zh/comet-tweak": {
+      "name": "comet-tweak",
+      "description": "使用 Classic 预设流程完成单个 change 的轻量调整。在用户明确调用 /comet-tweak、选择 tweak，或恢复 workflow: tweak 时使用。"
+    },
+    "assets/skills-zh/comet-verify": {
+      "name": "comet-verify",
+      "description": "验证 Classic change 并记录结果。在用户调用 /comet-verify，或 Classic Runtime 进入 Verify 时使用。"
+    },
+    "assets/skills/comet": {
+      "name": "comet",
+      "description": "Comet workflow entry. Use when the user invokes /comet or asks to use Comet without choosing Native or Classic; load Native or Classic from project configuration."
+    },
+    "assets/skills/comet-any": {
+      "name": "comet-any",
+      "description": "Inspect Skills for a goal and author the complete entry Skill and business Rule for Native extensions, Classic compositions, or standalone applications; after confirmation, the SDK assembles Runtime, connects Hooks, and previews installation. Not for general Skill cleanup or review."
+    },
+    "assets/skills/comet-archive": {
+      "name": "comet-archive",
+      "description": "Archive and deliver a Classic change. Use when the user invokes /comet-archive or Classic Runtime enters Archive or resumes delivery."
+    },
+    "assets/skills/comet-build": {
+      "name": "comet-build",
+      "description": "Plan, implement, and accept Classic tasks. Use when the user invokes /comet-build or Classic Runtime enters Build or returns to Build for repairs."
+    },
+    "assets/skills/comet-classic": {
+      "name": "comet-classic",
+      "description": "Comet Classic workflow entry. Use when the user explicitly invokes /comet-classic, asks to start or resume Classic, or resume-probe returns auto_resume for one unambiguously recoverable active Classic change."
+    },
+    "assets/skills/comet-design": {
+      "name": "comet-design",
+      "description": "Complete the Classic technical design and obtain user confirmation. Use when the user invokes /comet-design or Classic Runtime enters Design."
+    },
+    "assets/skills/comet-hotfix": {
+      "name": "comet-hotfix",
+      "description": "Use the Classic preset to repair a localized defect. Use when the user explicitly invokes /comet-hotfix, selects hotfix, or resumes workflow: hotfix."
+    },
+    "assets/skills/comet-native": {
+      "name": "comet-native",
+      "description": "Comet Native workflow. Use when the user explicitly invokes /comet-native, asks to start or resume a Native change, or the entry routes to Native."
+    },
+    "assets/skills/comet-open": {
+      "name": "comet-open",
+      "description": "Create a Classic change, clarify its requirements, and obtain user confirmation. Use when the user invokes /comet-open or Classic enters Open or resumes initialization."
+    },
+    "assets/skills/comet-review": {
+      "name": "comet-review",
+      "description": "Manually review the implementation diff for the current Comet change. Report correctness, security, and edge-case issues without advancing the workflow."
+    },
+    "assets/skills/comet-tweak": {
+      "name": "comet-tweak",
+      "description": "Use the Classic preset for a lightweight adjustment within one change. Use when the user explicitly invokes /comet-tweak, selects tweak, or resumes workflow: tweak."
+    },
+    "assets/skills/comet-verify": {
+      "name": "comet-verify",
+      "description": "Verify a Classic change and record the results. Use when the user invokes /comet-verify or Classic Runtime enters Verify."
+    },
+    "eval/archives/grill-test-20261013/application": {
+      "name": "grill-test",
+      "description": "依次执行原始 grill、to-spec、to-tickets、implement Skill，通过真实会话、审批和实际测试完成代码任务。"
+    },
+    "eval/archives/grill-test-20261013/application/skills/code-review": {
+      "name": "code-review",
+      "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes — Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them…"
+    },
+    "eval/archives/grill-test-20261013/application/skills/grill-me": {
+      "name": "grill-me",
+      "description": "A relentless interview to sharpen a plan or design."
+    },
+    "eval/archives/grill-test-20261013/application/skills/grilling": {
+      "name": "grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases."
+    },
+    "eval/archives/grill-test-20261013/application/skills/implement": {
+      "name": "implement",
+      "description": "Implement a piece of work based on a spec or set of tickets."
+    },
+    "eval/archives/grill-test-20261013/application/skills/setup-matt-pocock-skills": {
+      "name": "setup-matt-pocock-skills",
+      "description": "Configure this repo for the engineering skills — set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills."
+    },
+    "eval/archives/grill-test-20261013/application/skills/tdd": {
+      "name": "tdd",
+      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests."
+    },
+    "eval/archives/grill-test-20261013/application/skills/to-spec": {
+      "name": "to-spec",
+      "description": "Turn the current conversation into a spec and publish it to the project issue tracker — no interview, just synthesis of what you've already discussed."
+    },
+    "eval/archives/grill-test-20261013/application/skills/to-tickets": {
+      "name": "to-tickets",
+      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker — edges as text in one file per ticket locally, or native blocking links on a real tracker."
+    },
+    "eval/local/skills/benchmarks/039-release/comet-classic-039": {
+      "name": "comet",
+      "description": "Comet — OpenSpec + Superpowers dual-star development workflow. Start with /comet for automatic phase detection and dispatch to subcommands. Five phases: open → design → build → verify → archive."
+    },
+    "eval/local/skills/benchmarks/039-release/comet-classic-039-archive": {
+      "name": "comet-archive",
+      "description": "Comet Phase 5: Archive. Invoke with /comet-archive. Merge delta specs into main specs with OpenSpec semantics, archive change."
+    },
+    "eval/local/skills/benchmarks/039-release/comet-classic-039-build": {
+      "name": "comet-build",
+      "description": "Comet Phase 3: Plan and Build. Invoke with /comet-build. Create plans and select execution method (subagent or direct) for implementation."
+    },
+    "eval/local/skills/benchmarks/039-release/comet-classic-039-design": {
+      "name": "comet-design",
+      "description": "Comet Phase 2: Deep Design. Invoke with /comet-design. Produce Design Doc and delta spec through brainstorming."
+    },
+    "eval/local/skills/benchmarks/039-release/comet-classic-039-hotfix": {
+      "name": "comet-hotfix",
+      "description": "Comet preset path: Bug fix / hotfix. Skip brainstorming, directly open → build → verify → archive. Applicable for behavior fixes, scenarios not involving new capability design."
+    },
+    "eval/local/skills/benchmarks/039-release/comet-classic-039-open": {
+      "name": "comet-open",
+      "description": "Comet Phase 1: Open. Invoke with /comet-open. Explore ideas through OpenSpec, confirm requirements clarification, then create change structure (proposal + design + tasks)."
+    },
+    "eval/local/skills/benchmarks/039-release/comet-classic-039-tweak": {
+      "name": "comet-tweak",
+      "description": "Comet preset path: Non-bug small changes (tweak). Skip brainstorming and full plan, directly open → lightweight build → light verify → archive. Applicable for copy, configuration, documentation or prompt local optimization."
+    },
+    "eval/local/skills/benchmarks/039-release/comet-classic-039-verify": {
+      "name": "comet-verify",
+      "description": "Comet Phase 4: Verify and Close. Invoke with /comet-verify. Verify implementation matches design, handle development branch."
+    },
+    "eval/local/skills/benchmarks/040-beta/comet": {
+      "name": "comet",
+      "description": "Use when 用户要启动或恢复 Comet 工作流，需要根据 active change、.comet.yaml、hotfix/tweak 意图路由到对应阶段 Skill。"
+    },
+    "eval/local/skills/benchmarks/040-beta/comet-archive": {
+      "name": "comet-archive",
+      "description": "Use when Comet change 验证已通过，需要用户确认归档、合并 delta spec，或恢复 archive 阶段。"
+    },
+    "eval/local/skills/benchmarks/040-beta/comet-build": {
+      "name": "comet-build",
+      "description": "Use when full Comet change 已完成 design 阶段，需要创建/恢复实施计划、选择执行方式或继续 build 阶段任务。"
+    },
+    "eval/local/skills/benchmarks/040-beta/comet-design": {
+      "name": "comet-design",
+      "description": "Use when full Comet change 已完成 open 阶段但缺少 Superpowers Design Doc，或 design 阶段需要从 OpenSpec 交接包恢复。"
+    },
+    "eval/local/skills/benchmarks/040-beta/comet-hotfix": {
+      "name": "comet-hotfix",
+      "description": "Use when 用户要修复已有行为 bug，且不新增 capability、不需要完整设计；也用于恢复 hotfix workflow。"
+    },
+    "eval/local/skills/benchmarks/040-beta/comet-open": {
+      "name": "comet-open",
+      "description": "Use when Comet 需要创建新的 OpenSpec change，或 active change 缺少 proposal/design/tasks/.comet.yaml 初始化产物。"
+    },
+    "eval/local/skills/benchmarks/040-beta/comet-tweak": {
+      "name": "comet-tweak",
+      "description": "Use when 用户要进行可收敛为单一 OpenSpec change 的轻量或中等变更，且不需要完整设计；也用于恢复 tweak workflow。"
+    },
+    "eval/local/skills/benchmarks/040-beta/comet-verify": {
+      "name": "comet-verify",
+      "description": "Use when Comet change 已完成 build 阶段，需要验证实现、处理验证失败决策或完成分支收尾。"
+    },
+    "eval/local/skills/benchmarks/dependency/openspec/openspec-apply-change": {
+      "name": "openspec-apply-change",
+      "description": "Implement tasks from an OpenSpec change. Use when the user wants to start implementing, continue implementation, or work through tasks."
+    }
+  }
+}

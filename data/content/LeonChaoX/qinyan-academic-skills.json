@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/01-论文检索与文献管理/bgpt-paper-search": {
+      "name": "bgpt-paper-search",
+      "description": "Search scientific papers and retrieve structured experimental data extracted from full-text studies via the BGPT MCP server. Returns 25+ fields per paper including methods, results, sample sizes, quality scores, and conclusions. Use for literature reviews, evidence synthesis, and finding…"
+    },
+    "skills/01-论文检索与文献管理/biorxiv-database": {
+      "name": "biorxiv-database",
+      "description": "Efficient database search tool for bioRxiv preprint server. Use this skill when searching for life sciences preprints by keywords, authors, date ranges, or categories, retrieving paper metadata, downloading PDFs, or conducting literature reviews."
+    },
+    "skills/01-论文检索与文献管理/citation-management": {
+      "name": "citation-management",
+      "description": "Comprehensive citation management for academic research. Search Google Scholar and PubMed for papers, extract accurate metadata, validate citations, and generate properly formatted BibTeX entries. This skill should be used when you need to find papers, verify citation information, convert DOIs to…"
+    },
+    "skills/01-论文检索与文献管理/literature-review": {
+      "name": "literature-review",
+      "description": "Conduct comprehensive, systematic literature reviews using multiple academic databases (PubMed, arXiv, bioRxiv, Semantic Scholar, etc.). This skill should be used when conducting systematic literature reviews, meta-analyses, research synthesis, or comprehensive literature searches across…"
+    },
+    "skills/01-论文检索与文献管理/openalex-database": {
+      "name": "openalex-database",
+      "description": "Query and analyze scholarly literature using the OpenAlex database. This skill should be used when searching for academic papers, analyzing research trends, finding works by authors or institutions, tracking citations, discovering open access publications, or conducting bibliometric analysis across…"
+    },
+    "skills/01-论文检索与文献管理/parallel-web": {
+      "name": "parallel-web",
+      "description": "Search the web, extract URL content, and run deep research using the Parallel Chat API and Extract API. Use for ALL web searches, research queries, and general information gathering. Provides synthesized summaries with citations."
+    },
+    "skills/01-论文检索与文献管理/perplexity-search": {
+      "name": "perplexity-search",
+      "description": "Perform AI-powered web searches with real-time information using Perplexity models via LiteLLM and OpenRouter. This skill should be used when conducting web searches for current information, finding recent scientific literature, getting grounded answers with source citations, or accessing…"
+    },
+    "skills/01-论文检索与文献管理/pubmed-database": {
+      "name": "pubmed-database",
+      "description": "Direct REST API access to PubMed. Advanced Boolean/MeSH queries, E-utilities API, batch processing, citation management. For Python workflows, prefer biopython (Bio.Entrez). Use this for direct HTTP/REST work or custom API implementations."
+    },
+    "skills/01-论文检索与文献管理/pyzotero": {
+      "name": "pyzotero",
+      "description": "Interact with Zotero reference management libraries using the pyzotero Python client. Retrieve, create, update, and delete items, collections, tags, and attachments via the Zotero Web API v3. Use this skill when working with Zotero libraries programmatically, managing bibliographic references,…"
+    },
+    "skills/01-论文检索与文献管理/research-lookup": {
+      "name": "research-lookup",
+      "description": "Look up current research information using the Parallel Chat API (primary) or Perplexity sonar-pro-search (academic paper searches). Automatically routes queries to the best backend. Use for finding papers, gathering research data, and verifying scientific information."
+    },
+    "skills/02-科学写作与学术交流/medical-imaging-review": {
+      "name": "medical-imaging-review",
+      "description": "Write comprehensive literature reviews for medical imaging AI research. Use when writing survey papers, systematic reviews, or literature analyses on topics like segmentation, detection, classification in CT, MRI, X-ray, ultrasound, or pathology imaging. Triggers on requests for \"review paper\",…"
+    },
+    "skills/02-科学写作与学术交流/paper-2-web": {
+      "name": "paper-2-web",
+      "description": "This skill should be used when converting academic papers into promotional and presentation formats including interactive websites (Paper2Web), presentation videos (Paper2Video), and conference posters (Paper2Poster). Use this skill for tasks involving paper dissemination, conference preparation,…"
+    },
+    "skills/02-科学写作与学术交流/peer-review": {
+      "name": "peer-review",
+      "description": "Structured manuscript/grant review with checklist-based evaluation. Use when writing formal peer reviews with specific criteria methodology assessment, statistical validity, reporting standards compliance (CONSORT/STROBE), and constructive feedback. Best for actual review writing, manuscript…"
+    },
+    "skills/02-科学写作与学术交流/research-proposal": {
+      "name": "research-proposal",
+      "description": "Generate academic research proposals for PhD applications. Use when user asks to \"write a research proposal\", \"create PhD proposal\", \"generate research plan\", \"撰写研究计划\", \"写博士申请\", \"doctoral proposal\", or mentions specific research topics for PhD application. Supports STEM, humanities, and social…"
+    },
+    "skills/02-科学写作与学术交流/scientific-writing": {
+      "name": "scientific-writing",
+      "description": "Core skill for the deep research and writing tool. Write scientific manuscripts in full paragraphs (never bullet points). Use two-stage process with (1) section outlines with key points using research-lookup then (2) convert to flowing prose. IMRAD structure, citations (APA/AMA/Vancouver),…"
+    },
+    "skills/02-科学写作与学术交流/venue-templates": {
+      "name": "venue-templates",
+      "description": "Access comprehensive LaTeX templates, formatting requirements, and submission guidelines for major scientific publication venues (Nature, Science, PLOS, IEEE, ACM), academic conferences (NeurIPS, ICML, CVPR, CHI), research posters, and grant proposals (NSF, NIH, DOE, DARPA). This skill should be…"
+    },
+    "skills/03-学术演示与可视化/generate-image": {
+      "name": "generate-image",
+      "description": "Generate or edit images using AI models (FLUX, Nano Banana 2). Use for general-purpose image generation including photos, illustrations, artwork, visual assets, concept art, and any image that is not a technical diagram or schematic. For flowcharts, circuits, pathways, and technical diagrams, use…"
+    },
+    "skills/03-学术演示与可视化/infographics": {
+      "name": "infographics",
+      "description": "Create professional infographics using Nano Banana Pro AI with smart iterative refinement. Uses Gemini 3 Pro for quality review. Integrates research-lookup and web search for accurate data. Supports 10 infographic types, 8 industry styles, and colorblind-safe palettes."
+    },
+    "skills/03-学术演示与可视化/latex-posters": {
+      "name": "latex-posters",
+      "description": "Create professional research posters in LaTeX using beamerposter, tikzposter, or baposter. Support for conference presentations, academic posters, and scientific communication. Includes layout design, color schemes, multi-column formats, figure integration, and poster-specific best practices for…"
+    },
+    "skills/03-学术演示与可视化/markdown-mermaid-writing": {
+      "name": "markdown-mermaid-writing",
+      "description": "Comprehensive markdown and Mermaid diagram writing skill. Use when creating any scientific document, report, analysis, or visualization. Establishes text-based diagrams as the default documentation standard with full style guides (markdown + mermaid), 24 diagram type references, and 9 document…"
+    },
+    "skills/03-学术演示与可视化/paper-slide-deck": {
+      "name": "paper-slide-deck",
+      "description": "Generate professional slide deck images from academic papers and content. Creates comprehensive outlines with style instructions, auto-detects figures from PDFs, then generates individual slide images. Use when user asks to \"create slides\", \"make a presentation\", \"generate deck\", or \"slide deck\"…"
+    },
+    "skills/03-学术演示与可视化/pptx-posters": {
+      "name": "pptx-posters",
+      "description": "Create research posters using HTML/CSS that can be exported to PDF or PPTX. Use this skill ONLY when the user explicitly requests PowerPoint/PPTX poster format. For standard research posters, use latex-posters instead. This skill provides modern web-based poster design with responsive layouts and…"
+    },
+    "skills/03-学术演示与可视化/scientific-schematics": {
+      "name": "scientific-schematics",
+      "description": "Create publication-quality scientific diagrams using Nano Banana 2 AI with smart iterative refinement. Uses Gemini 3.1 Pro Preview for quality review. Only regenerates if quality is below threshold for your document type. Specialized in neural network architectures, system diagrams, flowcharts,…"
+    },
+    "skills/03-学术演示与可视化/scientific-slides": {
+      "name": "scientific-slides",
+      "description": "Build slide decks and presentations for research talks. Use this for making PowerPoint slides, conference presentations, seminar talks, research presentations, thesis defense slides, or any scientific talk. Provides slide structure, design templates, timing guidance, and visual validation. Works…"
+    },
+    "skills/03-学术演示与可视化/scientific-visualization": {
+      "name": "scientific-visualization",
+      "description": "Meta-skill for publication-ready figures. Use when creating journal submission figures requiring multi-panel layouts, significance annotations, error bars, colorblind-safe palettes, and specific journal formatting (Nature, Science, Cell). Orchestrates matplotlib/seaborn/plotly with publication…"
+    },
+    "skills/04-研究方法与科学思维/consciousness-council": {
+      "name": "consciousness-council",
+      "description": "Run a multi-perspective Mind Council deliberation on any question, decision, or creative challenge. Use this skill whenever the user wants diverse viewpoints, needs help making a tough decision, asks for a council/panel/board discussion, wants to explore a problem from multiple angles, requests…"
+    },
+    "skills/04-研究方法与科学思维/dhdna-profiler": {
+      "name": "dhdna-profiler",
+      "description": "Extract cognitive patterns and thinking fingerprints from any text. Use this skill when the user wants to analyze how someone thinks, understand cognitive style, profile writing or speech patterns, compare thinking styles between people, asks \"what's my thinking style\", \"analyze how this person…"
+    },
+    "skills/04-研究方法与科学思维/hypothesis-generation": {
+      "name": "hypothesis-generation",
+      "description": "Structured hypothesis formulation from observations. Use when you have experimental observations or data and need to formulate testable hypotheses with predictions, propose mechanisms, and design experiments to test them. Follows scientific method framework. For open-ended ideation use…"
+    },
+    "skills/04-研究方法与科学思维/nsfc-proposal": {
+      "name": "nsfc-proposal",
+      "description": "撰写国家自然科学基金（NSFC）申请书，覆盖青年科学基金（C类）、优秀青年科学基金（B类）、国家杰出青年科学基金（A类）2026年度最新规范。提供分阶段写作工作流：基本信息、摘要、立项依据、研究内容、研究基础、个人简历、伦理与AI辅助声明等模块；内置文献检索策略与质量自查清单。工具中性，适配 Claude Code / Cursor / Codex / OpenClaw / Gemini CLI。触发词：国家自然科学基金、国自然、NSFC、青基、青年基金、优青、杰青、面上项目、natural science foundation of china、nsfc grant、青年科学基金申报"
+    },
+    "skills/04-研究方法与科学思维/nssfc-proposal": {
+      "name": "nssfc-proposal",
+      "description": "撰写国家社会科学基金（NSSFC）年度项目申请书，依据 2025 年全国哲学社会科学工作办公室官方模板，覆盖重点项目（A）、一般项目（B）、青年项目（C）、西部项目（X）四类。提供分阶段写作工作流：数据表、选题说明（300字）、选题依据、研究内容、创新之处、研究基础、经费概算、活页匿名化等模块；内置社科文献检索策略与质量自查清单。工具中性，适配 Claude Code / Cursor / Codex / OpenClaw / Gemini CLI。触发词：国家社会科学基金、国社科、社科基金、NSSFC、哲学社会科学、重点项目、一般项目、青年项目、西部项目、社科申报、活页"
+    },
+    "skills/04-研究方法与科学思维/research-grants": {
+      "name": "research-grants",
+      "description": "Write competitive research proposals for NSF, NIH, DOE, DARPA, and Taiwan NSTC. Agency-specific formatting, review criteria, budget preparation, broader impacts, significance statements, innovation narratives, and compliance with submission requirements."
+    },
+    "skills/04-研究方法与科学思维/scholar-evaluation": {
+      "name": "scholar-evaluation",
+      "description": "Systematically evaluate scholarly work using the ScholarEval framework, providing structured assessment across research quality dimensions including problem formulation, methodology, analysis, and writing with quantitative scoring and actionable feedback."
+    },
+    "skills/04-研究方法与科学思维/scientific-brainstorming": {
+      "name": "scientific-brainstorming",
+      "description": "Creative research ideation and exploration. Use for open-ended brainstorming sessions, exploring interdisciplinary connections, challenging assumptions, or identifying research gaps. Best for early-stage research planning when you do not have specific observations yet. For formulating testable…"
+    },
+    "skills/04-研究方法与科学思维/scientific-critical-thinking": {
+      "name": "scientific-critical-thinking",
+      "description": "Evaluate scientific claims and evidence quality. Use for assessing experimental design validity, identifying biases and confounders, applying evidence grading frameworks (GRADE, Cochrane Risk of Bias), or teaching critical analysis. Best for understanding evidence quality, identifying flaws. For…"
+    },
+    "skills/04-研究方法与科学思维/what-if-oracle": {
+      "name": "what-if-oracle",
+      "description": "Run structured What-If scenario analysis with multi-branch possibility exploration. Use this skill when the user asks speculative questions like \"what if...\", \"what would happen if...\", \"what are the possibilities\", \"explore scenarios\", \"scenario analysis\", \"possibility space\", \"what could go…"
+    },
+    "skills/05-生物信息与基因组学/anndata": {
+      "name": "anndata",
+      "description": "Data structure for annotated matrices in single-cell analysis. Use when working with .h5ad files or integrating with the scverse ecosystem. This is the data format skill—for analysis workflows use scanpy; for probabilistic models use scvi-tools; for population-scale queries use cellxgene-census."
+    },
+    "skills/05-生物信息与基因组学/arboreto": {
+      "name": "arboreto",
+      "description": "Infer gene regulatory networks (GRNs) from gene expression data using scalable algorithms (GRNBoost2, GENIE3). Use when analyzing transcriptomics data (bulk RNA-seq, single-cell RNA-seq) to identify transcription factor-target gene relationships and regulatory interactions. Supports distributed…"
+    },
+    "skills/05-生物信息与基因组学/biopython": {
+      "name": "biopython",
+      "description": "Comprehensive molecular biology toolkit. Use for sequence manipulation, file parsing (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.Entrez). Best for batch processing, custom bioinformatics pipelines, BLAST automation. For quick lookups use gget; for multi-service…"
+    },
+    "skills/05-生物信息与基因组学/bioservices": {
+      "name": "bioservices",
+      "description": "Unified Python interface to 40+ bioinformatics services. Use when querying multiple databases (UniProt, KEGG, ChEMBL, Reactome) in a single workflow with consistent API. Best for cross-database analysis, ID mapping across services. For quick single-database lookups use gget; for sequence/file…"
+    },
+    "skills/05-生物信息与基因组学/cellxgene-census": {
+      "name": "cellxgene-census",
+      "description": "Query the CELLxGENE Census (61M+ cells) programmatically. Use when you need expression data across tissues, diseases, or cell types from the largest curated single-cell atlas. Best for population-scale queries, reference atlas comparisons. For analyzing your own data use scanpy or scvi-tools."
+    },
+    "skills/05-生物信息与基因组学/deeptools": {
+      "name": "deeptools",
+      "description": "NGS analysis toolkit. BAM to bigWig conversion, QC (correlation, PCA, fingerprints), heatmaps/profiles (TSS, peaks), for ChIP-seq, RNA-seq, ATAC-seq visualization."
+    },
+    "skills/05-生物信息与基因组学/etetoolkit": {
+      "name": "etetoolkit",
+      "description": "Phylogenetic tree toolkit (ETE). Tree manipulation (Newick/NHX), evolutionary event detection, orthology/paralogy, NCBI taxonomy, visualization (PDF/SVG), for phylogenomics."
+    },
+    "skills/05-生物信息与基因组学/flowio": {
+      "name": "flowio",
+      "description": "Parse FCS (Flow Cytometry Standard) files v2.0-3.1. Extract events as NumPy arrays, read metadata/channels, convert to CSV/DataFrame, for flow cytometry data preprocessing."
+    },
+    "skills/05-生物信息与基因组学/geniml": {
+      "name": "geniml",
+      "description": "This skill should be used when working with genomic interval data (BED files) for machine learning tasks. Use for training region embeddings (Region2Vec, BEDspace), single-cell ATAC-seq analysis (scEmbed), building consensus peaks (universes), or any ML-based analysis of genomic regions. Applies to…"
+    },
+    "skills/05-生物信息与基因组学/gget": {
+      "name": "gget",
+      "description": "Fast CLI/Python queries to 20+ bioinformatics databases. Use for quick lookups: gene info, BLAST searches, AlphaFold structures, enrichment analysis. Best for interactive exploration, simple queries. For batch processing or advanced BLAST use biopython; for multi-database Python workflows use…"
+    },
+    "skills/05-生物信息与基因组学/gtars": {
+      "name": "gtars",
+      "description": "High-performance toolkit for genomic interval analysis in Rust with Python bindings. Use when working with genomic regions, BED files, coverage tracks, overlap detection, tokenization for ML models, or fragment analysis in computational genomics and machine learning applications."
+    },
+    "skills/05-生物信息与基因组学/lamindb": {
+      "name": "lamindb",
+      "description": "This skill should be used when working with LaminDB, an open-source data framework for biology that makes data queryable, traceable, reproducible, and FAIR. Use when managing biological datasets (scRNA-seq, spatial, flow cytometry, etc.), tracking computational workflows, curating and validating…"
+    },
+    "skills/05-生物信息与基因组学/phylogenetics": {
+      "name": "phylogenetics",
+      "description": "Build and analyze phylogenetic trees using MAFFT (multiple alignment), IQ-TREE 2 (maximum likelihood), and FastTree (fast NJ/ML). Visualize with ETE3 or FigTree. For evolutionary analysis, microbial genomics, viral phylodynamics, protein family analysis, and molecular clock studies."
+    },
+    "skills/05-生物信息与基因组学/pydeseq2": {
+      "name": "pydeseq2",
+      "description": "Differential gene expression analysis (Python DESeq2). Identify DE genes from bulk RNA-seq counts, Wald tests, FDR correction, volcano/MA plots, for RNA-seq analysis."
+    },
+    "skills/05-生物信息与基因组学/pysam": {
+      "name": "pysam",
+      "description": "Genomic file toolkit. Read/write SAM/BAM/CRAM alignments, VCF/BCF variants, FASTA/FASTQ sequences, extract regions, calculate coverage, for NGS data processing pipelines."
+    },
+    "skills/05-生物信息与基因组学/scanpy": {
+      "name": "scanpy",
+      "description": "Standard single-cell RNA-seq analysis pipeline. Use for QC, normalization, dimensionality reduction (PCA/UMAP/t-SNE), clustering, differential expression, and visualization. Best for exploratory scRNA-seq analysis with established workflows. For deep learning models use scvi-tools; for data format…"
+    },
+    "skills/05-生物信息与基因组学/scikit-bio": {
+      "name": "scikit-bio",
+      "description": "Biological data toolkit. Sequence analysis, alignments, phylogenetic trees, diversity metrics (alpha/beta, UniFrac), ordination (PCoA), PERMANOVA, FASTA/Newick I/O, for microbiome analysis."
+    },
+    "skills/05-生物信息与基因组学/scvelo": {
+      "name": "scvelo",
+      "description": "RNA velocity analysis with scVelo. Estimate cell state transitions from unspliced/spliced mRNA dynamics, infer trajectory directions, compute latent time, and identify driver genes in single-cell RNA-seq data. Complements Scanpy/scVI-tools for trajectory inference."
+    },
+    "skills/05-生物信息与基因组学/scvi-tools": {
+      "name": "scvi-tools",
+      "description": "Deep generative models for single-cell omics. Use when you need probabilistic batch correction (scVI), transfer learning, differential expression with uncertainty, or multi-modal integration (TOTALVI, MultiVI). Best for advanced modeling, batch effects, multimodal data. For standard analysis…"
+    },
+    "skills/05-生物信息与基因组学/tiledbvcf": {
+      "name": "tiledbvcf",
+      "description": "Efficient storage and retrieval of genomic variant data using TileDB. Scalable VCF/BCF ingestion, incremental sample addition, compressed storage, parallel queries, and export capabilities for population genomics."
+    },
+    "skills/05-生物信息与基因组学/zarr-python": {
+      "name": "zarr-python",
+      "description": "Chunked N-D arrays for cloud storage. Compressed arrays, parallel I/O, S3/GCS integration, NumPy/Dask/Xarray compatible, for large-scale scientific computing pipelines."
+    },
+    "skills/06-化学信息与药物发现/datamol": {
+      "name": "datamol",
+      "description": "Pythonic wrapper around RDKit with simplified interface and sensible defaults. Preferred for standard drug discovery including SMILES parsing, standardization, descriptors, fingerprints, clustering, 3D conformers, parallel processing. Returns native rdkit.Chem.Mol objects. For advanced control or…"
+    },
+    "skills/06-化学信息与药物发现/deepchem": {
+      "name": "deepchem",
+      "description": "Molecular ML with diverse featurizers and pre-built datasets. Use for property prediction (ADMET, toxicity) with traditional ML or GNNs when you want extensive featurization options and MoleculeNet benchmarks. Best for quick experiments with pre-trained models, diverse molecular representations.…"
+    },
+    "skills/06-化学信息与药物发现/diffdock": {
+      "name": "diffdock",
+      "description": "Diffusion-based molecular docking. Predict protein-ligand binding poses from PDB/SMILES, confidence scores, virtual screening, for structure-based drug design. Not for affinity prediction."
+    },
+    "skills/06-化学信息与药物发现/matchms": {
+      "name": "matchms",
+      "description": "Spectral similarity and compound identification for metabolomics. Use for comparing mass spectra, computing similarity scores (cosine, modified cosine), and identifying unknown compounds from spectral libraries. Best for metabolite identification, spectral matching, library searching. For full…"
+    }
+  }
+}

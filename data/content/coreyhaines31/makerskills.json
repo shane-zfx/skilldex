@@ -1,0 +1,108 @@
+{
+  "skills": {
+    "skills/business-brainstorm": {
+      "name": "business-brainstorm",
+      "description": "When you want to pressure-test a potential new business, product, or side project against the serial-founder filter. Not \\\"marketing ideas for a product\\\" (that's marketing-skills:marketing-ideas) — this is \\\"should this business exist + can you win it.\\\" Runs the idea through a structured…"
+    },
+    "skills/castmate": {
+      "name": "castmate",
+      "description": "When you want to pull in the right AI model for the right job: hand a task to another agent CLI (Codex, Claude, Gemini, Grok, Amp, OpenCode, Cursor, Kiro, Antigravity), or send one prompt to several at once for independent opinions, then synthesize. Delegate mode gives one castmate the job,…"
+    },
+    "skills/ci-audit": {
+      "name": "ci-audit",
+      "description": "When you want to cut GitHub Actions minutes and wait time across one repo or a whole portfolio. Measures queue, setup and run time per job, billed minutes with per-job minute rounding and the macOS 10× multiplier, and cron runs per month. Finds pipelines that have been failing quietly, ranks fixes…"
+    },
+    "skills/company-brain": {
+      "name": "company-brain",
+      "description": "Your team's shared, AI-ready knowledge base — people, companies, meetings, SOPs, and decisions structured so an agent can answer on your team's behalf. Team-scope sibling to second-brain — personal notes go there, not here. Modes — capture, compile (wiki pages + INDEX.md), query (trust-weighted,…"
+    },
+    "skills/company-cfo": {
+      "name": "company-cfo",
+      "description": "Monthly CFO workflow for a company or agency — pull raw data from bank + payment processor + payroll + expense management, categorize and reconcile, compute end-of-month cash via transaction-sum method, update a scenario projector for forward forecasting, write the monthly snapshot report, surface…"
+    },
+    "skills/decide": {
+      "name": "decide",
+      "description": "When you have a decision to make and want a structured workflow that picks the load-bearing questions, walks through them, reaches a call (or \"wait\"), and archives the rationale for future reference. Based on the 37signals Guide to Making Decisions (38 questions) plus house additions like Q39…"
+    },
+    "skills/deep-research": {
+      "name": "deep-research",
+      "description": "When you want multi-source, multi-step research on a topic — competitor research before a sales call, market research for a new business idea, positioning angles, due diligence on a partnership or podcast guest, tech decision research (which DB, which auth), or any \\\"I need to actually understand…"
+    },
+    "skills/dispute-evidence": {
+      "name": "dispute-evidence",
+      "description": "When you want to add dispute/chargeback/refund evidence logging to an app (sign-in logs, access/download events, checkout ToS consent, policy versioning, email delivery tracking, dispute webhook alerts, admin evidence export, log retention). Triggers on \\\"dispute evidence,\\\" \\\"chargeback…"
+    },
+    "skills/domain": {
+      "name": "domain",
+      "description": "When you want to brainstorm and check available .com domains for a new project — brand naming, aftermarket pricing (HugeDomains / Afternic / Sedo / Dan), USPTO trademark screening, and social handle availability. Built on Laura Roeder's \\\"work backwards from availability\\\" method. Combines Vercel…"
+    },
+    "skills/ingest": {
+      "name": "ingest",
+      "description": "When you paste raw human input — a call transcript (Grain, Zoom, Granola, Fathom), a text or email from a client/partner/friend, a voice-memo dump, or meeting notes — and want it converted into structured work. Extracts decisions, action items (yours vs theirs), bugs/feature requests, and facts…"
+    },
+    "skills/jab-hook": {
+      "name": "jab-hook",
+      "description": "Gary Vaynerchuk's jab-jab-jab-right-hook framework applied to a personal portfolio rotation on X and LinkedIn. Jabs = build-in-public + educational (value). Hooks = promo (the ask). Each property in the user's configured portfolio (see `~/.config/makerskills/jab-hook/properties.yaml`) gets a hook…"
+    },
+    "skills/loopify": {
+      "name": "loopify",
+      "description": "When you want to set up an agent loop, cron-scheduled task, or recurring workflow that runs autonomously. Judgment layer on top of Claude Code's ScheduleWakeup, CronCreate, and /loop — or, on other hosts, cron/GitHub Actions plus a headless agent CLI. Picks dynamic pacing, fixed cron, or a one-shot…"
+    },
+    "skills/maker-council": {
+      "name": "maker-council",
+      "description": "When you want multiple expert perspectives on a founder/operator question — a simulated board of advisors (Jason Fried, Elon Musk, Jeff Bezos, Jensen Huang, Bob Iger, Paul Graham, Naval Ravikant, Sara Blakely, Jason Cohen). Bring a real decision — \\\"should I raise prices?\\\", \\\"hire my first…"
+    },
+    "skills/paste": {
+      "name": "paste",
+      "description": "When you want to clean and reformat content (usually from your terminal) for pasting into Slack, Notion, Twitter/X, LinkedIn, email, GitHub, or plain text. Strips ANSI codes, box-drawing chars, terminal prompt artifacts, and applies destination-specific formatting. Default input is the system…"
+    },
+    "skills/personal-cfo": {
+      "name": "personal-cfo",
+      "description": "When you want to model personal financial scenarios — house purchase + rental income (ADU, bedroom rentals, house-hacking), renovation budgets, monthly cash flow, big-purchase decisions, savings/investment what-ifs for a household. Ships with a house scenario template; other scenarios (refi, car,…"
+    },
+    "skills/product-manager": {
+      "name": "product-manager",
+      "description": "When you want to plan, build, or check an app from idea through launch readiness — web, Apple, mobile, or extensions. Writes the brief, picks the stack (Next.js + TypeScript + Prisma by default, Swift on Apple), designs complete UX states, defines roles and agent access, measures before optimizing,…"
+    },
+    "skills/project-manager": {
+      "name": "project-manager",
+      "description": "When you want to manage projects across your businesses using a kanban + Eisenhower methodology. One kanban per business (whatever portfolio of businesses, projects, or initiatives you run). Tool-agnostic — connects via API/MCP to whatever PM tool each business uses (Notion, GitHub Projects, Plane,…"
+    },
+    "skills/radar": {
+      "name": "radar",
+      "description": "When you want to monitor known sources on a schedule and feed the good stuff into your second brain. Configure sources once (YouTube, RSS/newsletters, subreddits, Hacker News, Bluesky, Mastodon, X, LinkedIn, keyword searches); each run fetches only what's new, scores it against your stated focus,…"
+    },
+    "skills/read-book": {
+      "name": "read-book",
+      "description": "When you want to read and extract structured notes from a book — PDF, EPUB, MOBI, markdown, .txt, pasted text, or URL to a public-domain work. Reads in chunks (by chapter when a TOC exists, by 50-page blocks otherwise), extracts per-chapter TL;DR + key concepts + quotes + action items + frameworks,…"
+    },
+    "skills/second-brain": {
+      "name": "second-brain",
+      "description": "When you want to capture into, compile, query, lint, or connect your personal Second Brain. Wraps the Karpathy LLM Wiki schema (Obsidian or any markdown vault) — raw/ (unprocessed sources), wiki/ (AI-compiled interlinked topic pages), outputs/ (generated artifacts). Vault defaults to…"
+    },
+    "skills/skillify": {
+      "name": "skillify",
+      "description": "When you want to create, adapt, or update an Agent Skill (Claude Code, Codex, Cursor, and other hosts) in one of your repos (listed in ~/.config/makerskills/skillify/repos.yaml; defaults to makerskills). Modes — CREATE (from chat, video, dump, or scratch) turns a workflow into a new skill. ADAPT…"
+    },
+    "skills/slide-deck": {
+      "name": "slide-deck",
+      "description": "When you want to draft, update, convert, or export a slide deck for a React/Next.js slide system (${SLIDE_DECK_REPO:-$HOME/code/your-slide-deck-site}/src/app/slides/). Writes TypeScript Slide[] arrays using your primitives (Eyebrow, Heading, Accent, Body, BulletList, Divider, TwoCol, GradientText),…"
+    },
+    "skills/social-fetch": {
+      "name": "social-fetch",
+      "description": "When you or another skill needs to fetch the content of a social media post by URL — tweet, X thread, LinkedIn post, Instagram post, TikTok video, Bluesky post, Reddit thread, Mastodon status, Threads post, Hacker News thread. Returns normalized structured data (author, posted_at, text, engagement…"
+    },
+    "skills/toolify": {
+      "name": "toolify",
+      "description": "When you want to integrate an external tool, API, MCP server, or service into a project — the wizard walks you through auth, config, env vars, client wrapper code, example usage, and an optional smoke test. Scoped to Next.js and Rails projects. Interactive Q&A — starts with the tool name, asks…"
+    },
+    "skills/unstuck": {
+      "name": "unstuck",
+      "description": "When a solution seems impossible and the path forward is blocked. Refuses to take no for an answer: classifies what kind of \\\"no\\\" you hit, then runs lateral-thinking techniques (assumption autopsy, inversion, first principles, constraint toggling, analogical transfer, and more) until the wall…"
+    },
+    "skills/watch-video": {
+      "name": "watch-video",
+      "description": "When you want to extract content from a video — YouTube, Loom, Vimeo, Riverside, Zoom recording, local MP4, X/IG video, anything yt-dlp supports. Three depth modes user picks per invocation — transcript (just words, fast/free), visual (transcript + ffmpeg frame extraction + Claude vision pass on…"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "skills/flight-booking-ai": {
+      "name": "flight-booking-ai",
+      "description": "Use when a user wants to resolve airports, search live flight offers, verify a selected airfare, create a flight booking, query a flight order, or safely create or query a third-party payment through TourMind."
+    },
+    "skills/tourmind-booking": {
+      "name": "tourmind-booking",
+      "description": "MUST USE for any hotel or accommodation intent in any language, including hotel search, hotel recommendations, nearby accommodation, hostels, guesthouses, resorts, where-to-stay questions, room rates, room types, hotel or room photos, amenities, meals, cancellation policies, taxes, real-time…"
+    }
+  }
+}

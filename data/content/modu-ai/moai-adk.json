@@ -1,0 +1,100 @@
+{
+  "skills": {
+    "skills/moai": {
+      "name": "moai",
+      "description": "Sets up and updates a project, then plans requirements, implements, verifies, audits, and syncs docs and work cards through one shared workflow. Also takes every request for an artifact or an html report (아티팩트, html 보고서, HTML report) and renders it through one report reference."
+    },
+    "templates/bundle-packs/.claude/skills/moai-domain-backend": {
+      "name": "moai-domain-backend",
+      "description": "Backend development specialist covering API design, database integration, microservices architecture, and modern backend patterns. Use when designing APIs, implementing server logic, authentication, or authorization."
+    },
+    "templates/bundle-packs/.claude/skills/moai-domain-database": {
+      "name": "moai-domain-database",
+      "description": "Database specialist covering PostgreSQL, MongoDB, Redis, Oracle, and cloud database platforms (Neon, Supabase, Firestore). Use for schema design, query optimization, indexing strategies, data modeling, or cloud database selection. Cloud vendor guide absorbed from moai-platform-database-cloud."
+    },
+    "templates/bundle-packs/.claude/skills/moai-domain-design-dna": {
+      "name": "moai-domain-design-dna",
+      "description": "Reverse-engineer a reference design — a screenshot, an image set, or a live URL — into a portable Design DNA JSON across three dimensions (measurable tokens, qualitative style, special-rendering effects), then generate a new self-contained artifact from that JSON. Carries the extraction rules…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-domain-frontend": {
+      "name": "moai-domain-frontend",
+      "description": "Frontend development specialist covering React 19, Next.js 16, Vue 3.5, and modern UI/UX patterns with component architecture. Use when building web UIs, implementing components, optimizing frontend performance, or integrating state management."
+    },
+    "templates/bundle-packs/.claude/skills/moai-domain-humanize": {
+      "name": "moai-domain-humanize",
+      "description": "AI text humanization and 윤문 (post-editing) specialist that detects and removes AI tells while preserving meaning, facts, and figures. Covers Korean, English, Japanese, and Chinese with a shared severity model (S1/S2/S3), quality grades (A/B/C/D), and 30%/50% over-editing guardrails. Use to make…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-domain-svg-infographic": {
+      "name": "moai-domain-svg-infographic",
+      "description": "Author editable SVG technical infographics — architecture, flow, comparison, hierarchy — by computing the layout numerically before writing markup, then rendering a 2x PNG via headless Chromium. Carries a CJK-first font stack, a deterministic source lint, and mermaid-vs-SVG selection rules."
+    },
+    "templates/bundle-packs/.claude/skills/moai-foundation-cc": {
+      "name": "moai-foundation-cc",
+      "description": "Canonical Claude Code authoring kit covering Skills, sub-agents, plugins, slash commands, hooks, memory, settings, sandboxing, headless mode, and advanced agent patterns. Use when creating Claude Code extensions or configuring Claude Code features."
+    },
+    "templates/bundle-packs/.claude/skills/moai-harness-learner": {
+      "name": "moai-harness-learner",
+      "description": "Harness learning subsystem coordinator. Produces Tier 4 auto-update proposal payloads consumed by the orchestrator (which surfaces them via AskUserQuestion) and orchestrates Apply/Rollback flows. Triggers when harness learning proposals are pending or learning lifecycle management is needed."
+    },
+    "templates/bundle-packs/.claude/skills/moai-meta-harness": {
+      "name": "moai-meta-harness",
+      "description": "DEPRECATED — legacy 7-Phase meta-harness. Redirects to the v4 harness Builder (/moai:harness <natural-language request>) which replaces the static 7-Phase workflow with an orchestrator-direct 4-phase Builder (ANALYZE / PLAN / GENERATE / ACTIVATE) + a manifest-driven dynamic-workflow Runner.…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-api-patterns": {
+      "name": "moai-ref-api-patterns",
+      "description": "REST/GraphQL API design patterns, error handling conventions, and input validation reference for backend development. Agent-extending skill that amplifies backend domain work (spawned via Agent(general-purpose) with backend instructions) with production-grade API patterns. Use when designing APIs,…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-cross-model-audit": {
+      "name": "moai-ref-cross-model-audit",
+      "description": "Cross-model audit convergence reference for the plan-auditor and sync-auditor agents. Documents how to invoke the `audit_multi` MCP tool to fan a code review out across the Claude subscription and GLM (z.ai) backends, converge their independent verdicts, and fold the resulting per-backend verdicts…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-git-workflow": {
+      "name": "moai-ref-git-workflow",
+      "description": "Git workflow patterns, branch strategies, conventional commits, and PR templates reference for git operations. Agent-extending skill that amplifies manager-git expertise with production-grade git workflow patterns. NOT for: code implementation, testing, architecture design, documentation content."
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-llm-security": {
+      "name": "moai-ref-llm-security",
+      "description": "AI/LLM defensive security reference: prompt-injection defense, OWASP LLM Top 10 defensive mapping, MCP and agentic tool-call hardening, training-data poisoning detection, model-output validation and guardrails, MITRE ATLAS defensive correlation, and NIST AI RMF governance. Agent-extending skill…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-owasp-checklist": {
+      "name": "moai-ref-owasp-checklist",
+      "description": "OWASP Top 10 security checklist, authentication patterns, input validation, and HTTP security headers reference. Agent-extending skill that amplifies backend-implementation and security-audit workflows with production-grade security patterns. NOT for: frontend UI, DevOps deployment, performance…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-react-patterns": {
+      "name": "moai-ref-react-patterns",
+      "description": "React/Next.js component design patterns, state management strategies, and project structure reference for frontend development. Agent-extending skill that amplifies frontend domain work (spawned via Agent(general-purpose) with frontend instructions) with production-grade React patterns. NOT for:…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-secops": {
+      "name": "moai-ref-secops",
+      "description": "DevSecOps, container, and API operational defensive security reference: CI/CD pipeline hardening, secret scanning, IaC misconfiguration detection, SAST/DAST integration, container image scanning, Kubernetes RBAC hardening, container-escape defense, runtime threat detection, OWASP API Top 10…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-seo": {
+      "name": "moai-ref-seo",
+      "description": "Search-visibility and crawlability reference for web output: canonical URL discipline, per-page title and meta description uniqueness, robots.txt and sitemap.xml as host-derived artifacts, JSON-LD structured data with entity consistency, and the document-semantics rules that decide whether a…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-supply-chain": {
+      "name": "moai-ref-supply-chain",
+      "description": "Software supply-chain defensive security reference: SBOM generation and verification (SPDX / CycloneDX), dependency-confusion defense, malicious-package triage playbook, SLSA provenance levels, Sigstore / cosign signing and verification, package-registry hardening, typosquatting defense, and…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-ref-ui-polish": {
+      "name": "moai-ref-ui-polish",
+      "description": "UI polish and interface-completion reference: the small visual details — concentric border radius, optical alignment, shadow-vs-border, motion easing, typography smoothing, tabular numbers, icon stroke weight, hit areas — that separate polished interfaces from generic ones. Agent-extending skill…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-workflow-docs-claim-check": {
+      "name": "moai-workflow-docs-claim-check",
+      "description": "Read-only check of whether the claims a public-facing document makes (README, release notes, install and usage guides) are supported by user-supplied evidence. Runs Preflight, Claim Triage, and Validation, splits composite claims into atomic ones, and labels each. Runs no commands and writes no…"
+    },
+    "templates/bundle-packs/.claude/skills/moai-workflow-loop": {
+      "name": "moai-workflow-loop",
+      "description": "Ralph Engine - Automated feedback loop with LSP diagnostics and AST-grep integration for continuous code quality improvement. Use when implementing error-driven development, automated fixing, or continuous quality validation workflows."
+    },
+    "tests/fixtures/skills/no-license": {
+      "name": "unlicensed-skill",
+      "description": "A fixture skill without any license evidence for the 03-B license gate."
+    },
+    "tests/fixtures/skills/with-license": {
+      "name": "reviewed-skill",
+      "description": "A fixture skill with license evidence for the 03-B tests."
+    }
+  }
+}

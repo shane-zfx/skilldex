@@ -1,0 +1,12 @@
+{
+  "skills": {
+    ".claude/skills/launch-your-agent": {
+      "name": "launch-your-agent",
+      "description": "Help a technical founder build whatever they want on Claude Managed Agents — an internal worker, a piece of their product, a customer-facing agent. Find out what they want to build, scope a v0, launch it in their account, grade it, iterate, and (if it should run on a clock) put it on a scheduled…"
+    },
+    ".claude/skills/wrap-up": {
+      "name": "wrap-up",
+      "description": "Close out (or revisit) a Claude Managed Agent build — refresh the overview page, recap every primitive the founder now owns, show the run log and live status, suggest 1–2 tailored next upgrades, and sweep hygiene (sessions archived, key only in .env, no literal dates in deployment kickoffs). Use…"
+    }
+  }
+}

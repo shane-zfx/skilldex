@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "docs/design/fast-agent-system": {
+      "name": "fast-agent-design",
+      "description": "Use this skill to generate well-branded interfaces and assets for fast-agent, either for production or throwaway prototypes/mocks/etc. Contains essential design guidelines, colors, type, fonts, assets, and UI kit components for protoyping."
+    },
+    "examples/hf-toad-cards/skills/pr-writing-review": {
+      "name": "pr-writing-review",
+      "description": "Extract and analyze writing improvements from GitHub PR review comments. Use when asked to show review feedback, style changes, or editorial improvements from a GitHub pull request URL. Handles both explicit suggestions and plain text feedback. Produces structured output comparing original phrasing…"
+    },
+    "examples/hf-toad-cards/skills/session-investigator": {
+      "name": "session-investigator",
+      "description": "Investigate fast-agent session and history files to diagnose issues. Use when a session ended unexpectedly, when debugging tool loops, when correlating sub-agent traces with main sessions, or when analyzing conversation flow and timing. Covers session.json metadata, history JSON format, message…"
+    }
+  }
+}

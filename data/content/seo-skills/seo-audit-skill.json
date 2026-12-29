@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "skill": {
+      "name": "seo-audit",
+      "description": "Run the SEOmator CLI on a site and score it against 398 rules across 20 categories (SEO, technical, content, security, JS rendering, AI readiness), with reports an LLM can act on. It can also diff two audits to show what a deploy changed. Reach for it to find out why a site underperforms in search,…"
+    }
+  }
+}

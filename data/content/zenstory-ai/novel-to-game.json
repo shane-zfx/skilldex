@@ -1,0 +1,24 @@
+{
+  "skills": {
+    "skills/game-build": {
+      "name": "game-build",
+      "description": "Build an approved game spec into a complete, runnable game using the rendering libraries, mini-game or TapTap Maker toolchains, modeling tools, and media generators available locally. Turns GAME_DESIGN and ART_DIRECTION into a playable graybox first, then the finished build with rule regressions,…"
+    },
+    "skills/game-design": {
+      "name": "game-design",
+      "description": "Choose a playable gameplay concept, design world rules, systems, levels, and branching narrative, and set visual and audio direction. Turns SOURCE_BIBLE and PRODUCT_BRIEF into separate CONCEPT, GAME_DESIGN, and ART_DIRECTION specs stage by stage without writing code. Use when deciding what game a…"
+    },
+    "skills/game-qa": {
+      "name": "game-qa",
+      "description": "Blind-playtest and verify a game on its target runtime as a first-time player without reading source code. Runs an isolated cold-start playthrough to catch onboarding, interaction, pacing, and mobile viewport issues, checks findings against the design specs, and writes a complete-run verification…"
+    },
+    "skills/novel-game-analyze": {
+      "name": "novel-game-analyze",
+      "description": "Read and map a novel for game adaptation. Turn a raw novel, chapter breakdown, or writing project into a cited SOURCE_BIBLE covering main arcs, standout conflict scenes, character relationships and agendas, secrets and information gaps, world rules, signature spaces and props, and adaptation…"
+    },
+    "skills/novel-to-game": {
+      "name": "novel-to-game",
+      "description": "Turn a novel in any language into a playable game for web, desktop, mobile, WeChat/Douyin mini-games, or TapTap Maker. Coordinates scope intake, full-book analysis, gameplay and art specs, local-tool builds, and blind-playtest QA. Use for novel-to-game, story-to-game, book-to-game, RPG, interactive…"
+    }
+  }
+}

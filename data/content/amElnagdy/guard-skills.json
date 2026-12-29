@@ -1,0 +1,24 @@
+{
+  "skills": {
+    "skills/clean-code-guard": {
+      "name": "clean-code-guard",
+      "description": "Review generated or changed production code before it ships, using Clean Code, SOLID, DRY, KISS, YAGNI, and LLM-specific failure-mode checks in any programming language. Best used reactively after an agent writes, edits, refactors, or fixes code, before presenting, committing, or merging the…"
+    },
+    "skills/docs-guard": {
+      "name": "docs-guard",
+      "description": "Review generated or changed documentation before it ships — READMEs, API references, docstrings, PHPDoc/JSDoc, changelogs, tutorials, and doc sites. Best used reactively after an agent writes or edits docs, after code changes documented behavior, or before publishing docs. Use when the user says…"
+    },
+    "skills/test-guard": {
+      "name": "test-guard",
+      "description": "Review generated or changed test code against universal testing rules before it ships. Best used reactively after an agent writes, edits, generates, or refactors tests, before presenting, committing, or merging them. Use for pytest (test_*.py, *_test.py), PHPUnit/Pest (*Test.php), Jest/Vitest…"
+    },
+    "skills/woo-guard": {
+      "name": "woo-guard",
+      "description": "Review generated or changed WooCommerce code — extensions, payment and shipping integrations, checkout customizations, and order/product logic — before it ships. Best used reactively after an agent writes, edits, or reviews code touching WooCommerce APIs: wc_get_order, wc_get_orders,…"
+    },
+    "skills/wp-guard": {
+      "name": "wp-guard",
+      "description": "Review generated or changed WordPress code — plugins, themes, and blocks — before it ships. Best used reactively after an agent writes, edits, or reviews code touching WordPress APIs: add_action/add_filter, shortcodes, meta boxes, AJAX handlers, REST routes, WP_Query or $wpdb, widgets, or WP-CLI…"
+    }
+  }
+}

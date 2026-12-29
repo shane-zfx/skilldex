@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "skills/last30days": {
+      "name": "last30days-cn",
+      "description": "Research what Chinese internet users actually said in the last 30 days across Weibo, Xiaohongshu (RED), Bilibili, Zhihu, Douyin, WeChat public accounts, Baidu and Toutiao: engagement-weighted ranking, cross-platform clustering, cited Markdown/JSON/HTML reports. Also shows today's cross-platform…"
+    }
+  }
+}

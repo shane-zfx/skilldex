@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "skills/website-rebuild": {
+      "name": "website-rebuild",
+      "description": "1:1 rebuild of award-winning creative websites (WebGL / scroll-animation / portfolio sites). Evidence-driven pipeline - mirror-first forensics, line-number-traceable reverse engineering of minified bundles, verbatim porting, quantitative verification gates. Use when user asks to \"复刻网站\", \"重建网站\",…"
+    }
+  }
+}

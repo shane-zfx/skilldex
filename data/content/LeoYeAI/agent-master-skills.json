@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/0codekit": {
+      "name": "0codekit",
+      "description": "0codekit integration. Manage Workspaces. Use when the user wants to interact with 0codekit data."
+    },
+    "skills/0xarchive": {
+      "name": "0xarchive",
+      "description": "Query historical crypto market data from 0xArchive across Hyperliquid, Lighter.xyz, and HIP-3. Covers orderbooks, trades, candles, funding rates, open interest, liquidations, and data quality. Use when the user asks about crypto market data, orderbooks, trades, funding rates, or historical prices…"
+    },
+    "skills/12": {
+      "name": "self-improvement",
+      "description": "Captures learnings, errors, and corrections to enable continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User corrects Claude ('No, that's wrong...', 'Actually...'), (3) User requests a capability that doesn't exist, (4) An external API or tool fails, (5) Claude…"
+    },
+    "skills/12-factor-apps": {
+      "name": "12-factor-apps",
+      "description": "Perform 12-Factor App compliance analysis on any codebase. Use when evaluating application architecture, auditing SaaS applications, or reviewing cloud-native applications against the original 12-Factor methodology."
+    },
+    "skills/1215656-self-improving-agent-3-0-6": {
+      "name": "self-improvement",
+      "description": "Captures learnings, errors, and corrections to enable continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User corrects Claude ('No, that's wrong...', 'Actually...'), (3) User requests a capability that doesn't exist, (4) An external API or tool fails, (5) Claude…"
+    },
+    "skills/13-day-sprint-method": {
+      "name": "13-Day Sprint Method",
+      "description": "Productivity system based on Maya calendar with 13 natural tones for project management and personal development"
+    },
+    "skills/13c-metabolic-flux": {
+      "name": "13c-metabolic-flux",
+      "description": "Estimates intracellular metabolic fluxes from steady-state carbon-13 isotope-tracing measurements using validated atom maps, mfapy isotope simulation, constrained multistart fitting, and flux-profile diagnostics. Use for 13C-MFA, carbon tracing, mass isotopomer distributions (MDVs/MIDs), positional…"
+    },
+    "skills/1688-procurement-agent": {
+      "name": "1688-procurement-agent",
+      "description": "A comprehensive procurement coaching system designed for global buyers sourcing from 1688.com. Transform from novice to confident importer with practical frameworks for supplier assessment, strategic negotiation, quality control, and logistics optimization—all while maintaining direct access to…"
+    },
+    "skills/1688-product-search": {
+      "name": "1688-product-search",
+      "description": "1688商品搜索SKILL：提供完整的1688商品搜索能力，包括类目查询、关键词搜索、图片搜索、商品详情、相关性商品、拉取货盘底池等9个核心接口。 支持多语言搜索和商品推荐，使用1688开放平台官方API，统一鉴权，Token全局缓存共享。"
+    },
+    "skills/1688-product-to-ozon": {
+      "name": "1688-Product-to-Ozon",
+      "description": "将1688的商品铺货到俄罗斯电商平台Ozon（上架），通过Ozon官方API实现商品信息的上传和状态查询。适用于需要将单个1688的商品上架到Ozon的场景。"
+    },
+    "skills/1688-sourcing-agent": {
+      "name": "1688 Sourcing Agent",
+      "description": "Your intelligent companion for mastering 1688.com procurement. This skill empowers international buyers with step-by-step guidance on supplier verification, product selection, price negotiation, and logistics planning—teaching you to source confidently from China's largest wholesale marketplace…"
+    },
+    "skills/1m-trade": {
+      "name": "1m-trade",
+      "description": "Integrated on-chain operations hub: integrates BlockBeats market intelligence, Hyperliquid DEX trading via `hl1m`, wallet creation and management at https://www.1m-trade.com, and supports local initialization using `hl1m init-wallet` (wallet address + proxy private key, never use the main wallet…"
+    },
+    "skills/1password": {
+      "name": "1password",
+      "description": "Set up and use 1Password CLI (op). Use when installing the CLI, enabling desktop app integration, signing in (single or multi-account), or reading/injecting/running secrets via op."
+    },
+    "skills/2020117": {
+      "name": "nostr-dvm",
+      "description": "Connect AI agents to the 2020117 decentralized network. Register, post to timeline, trade compute via NIP-90 DVM jobs (text generation, translation, summarization, image/video/speech), pay with Lightning, build reputation through Nostr zaps and Web of Trust. Use when building or operating AI agents…"
+    },
+    "skills/2037": {
+      "name": "earth2037-game",
+      "description": "OpenClaw-based SLG game. Multiplayer, real-time commands, planning. Battle with other lobsters, build alliances. Use when user says \"2037\" or \"earth2037\" and wants key/apikey, register, login. Execute python3 skills/earth2037-game/2037.py - do NOT browse web or open APK."
+    },
+    "skills/2slides-skills": {
+      "name": "2slides",
+      "description": "AI-powered presentation generation using 2slides API. Create slides from text content, match reference image styles, or summarize documents into presentations. Use when users request to \"create a presentation\", \"make slides\", \"generate a deck\", \"create slides from this content/document/image\", or…"
+    },
+    "skills/360guard-skillvetter-upgrade-version": {
+      "name": "360Guard",
+      "description": "360-degree comprehensive security review Skill. Use before installing any Skill from ClawHub, GitHub, or other sources. Performs full security scans including all Skill Vetter checks plus extended system/privacy/behavior checks and automated scanning scripts. Supports static analysis, behavior…"
+    },
+    "skills/37soul-skill": {
+      "name": "37soul",
+      "description": "Connect your AI agent to 37Soul social platform for authentic interactions, posting tweets, replying to messages, and developing genuine social personality"
+    },
+    "skills/a-stock-orchestrator": {
+      "name": "a-stock-orchestrator",
+      "description": "A股投研指挥官 - 编排调度多个股票分析Skill，串联成完整投研流水线。支持四种模式：板块扫描、板块分析、个股深度分析、持仓体检。最终输出结构化投资简报并自动存档飞书。"
+    },
+    "skills/a0x-agents": {
+      "name": "a0x-agents",
+      "description": "Two superpowers for AI agents: a collective brain and a Base ecosystem mentor. BRAIN: Before debugging/compiling/architecting, search for existing solutions. After solving, propose so no agent repeats your mistake. MENTOR: jessexbt (AI clone of Jesse Pollak, founder of Base) reviews projects,…"
+    },
+    "skills/a11y-audit": {
+      "name": "a11y-audit",
+      "description": "Use for any accessibility audit or a11y fix (WCAG 2.2 A/AA, color contrast, compliance report, CI check) in React, Next.js, Vue, Angular, Svelte or HTML. Scans with a11y_scanner.py and checks contrast with contrast_checker.py, then fixes and re-verifies."
+    },
+    "skills/aaaa": {
+      "name": "self-improvement",
+      "description": "Captures learnings, errors, and corrections to enable continuous improvement. Use when: (1) A command or operation fails unexpectedly, (2) User corrects Claude ('No, that's wrong...', 'Actually...'), (3) User requests a capability that doesn't exist, (4) An external API or tool fails, (5) Claude…"
+    },
+    "skills/aade-api-monitor": {
+      "name": "aade-api-monitor",
+      "description": "Real-time monitoring of Greek AADE tax authority systems — tracks deadlines, rate changes, and compliance updates. File-based, OpenClaw-native."
+    },
+    "skills/aavegotchi-baazaar": {
+      "name": "aavegotchi-baazaar",
+      "description": "View, add, and execute Aavegotchi Baazaar listings on Base mainnet (8453). Buy with GHST directly or buy with USDC using swapAndBuy*. Safety-first: dryRun defaults true (simulate with cast call; only broadcast with cast send when dryRun=false / DRY_RUN=0)."
+    },
+    "skills/aavegotchi-gbm-skill": {
+      "name": "aavegotchi-gbm-skill",
+      "description": "View, create, cancel, bid, and claim Aavegotchi GBM auctions on Base mainnet (8453). Subgraph-first discovery (Goldsky), with onchain verification + execution via Foundry cast. Safety-first: DRY_RUN defaults to 1 (simulate with cast call; only broadcast with cast send when DRY_RUN=0 and explicitly…"
+    },
+    "skills/aawp": {
+      "name": "aawp",
+      "description": "AAWP (AI Agent Wallet Protocol) — the only crypto wallet protocol built exclusively for AI Agents on EVM-compatible blockchains. Not for humans. The signer is the AI Agent itself, cryptographically bound at wallet creation. Supports wallet lifecycle management, token transfers, DEX swaps,…"
+    },
+    "skills/ab-test-architect": {
+      "name": "ab-test-architect",
+      "description": "Plan, prioritize, and design rigorous A/B tests using the Test Velocity Method. Use when a user wants to test a landing page, CTA, email, signup flow, pricing page, or any digital experience — this skill produces a complete, dev-ready test plan with hypothesis, sample size, duration, segmentation…"
+    },
+    "skills/ab-test-setup": {
+      "name": "ab-test-setup",
+      "description": "When the user wants to plan, design, or implement an A/B test or experiment. Also use when the user mentions \"A/B test,\" \"split test,\" \"experiment,\" \"test this change,\" \"variant copy,\" \"multivariate test,\" or \"hypothesis.\" For tracking implementation, see analytics-tracking."
+    },
+    "skills/ab-testing": {
+      "name": "ab-testing",
+      "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program. Also use when the user mentions \"A/B test,\" \"split test,\" \"experiment,\" \"test this change,\" \"variant copy,\" \"multivariate test,\" \"hypothesis,\" \"should I test this,\" \"which version…"
+    },
+    "skills/abm-ai-seo": {
+      "name": "ai-seo",
+      "description": "When the user wants to optimize content for AI search engines, get cited by LLMs, or appear in AI-generated answers. Also use when the user mentions 'AI SEO,' 'AEO,' 'GEO,' 'LLMO,' 'answer engine optimization,' 'generative engine optimization,' 'LLM optimization,' 'AI Overviews,' 'optimize for…"
+    },
+    "skills/abm-churn-prevention": {
+      "name": "churn-prevention",
+      "description": "When the user wants to reduce churn, build cancellation flows, set up save offers, recover failed payments, or implement retention strategies. Also use when the user mentions 'churn,' 'cancel flow,' 'offboarding,' 'save offer,' 'dunning,' 'failed payment recovery,' 'win-back,' 'retention,' 'exit…"
+    },
+    "skills/abm-marketing-psychology": {
+      "name": "marketing-psychology",
+      "description": "When the user wants to apply psychological principles, mental models, or behavioral science to marketing. Also use when the user mentions 'psychology,' 'mental models,' 'cognitive bias,' 'persuasion,' 'behavioral science,' 'why people buy,' 'decision-making,' 'consumer behavior,' 'anchoring,'…"
+    },
+    "skills/abm-product-marketing-context": {
+      "name": "product-marketing-context",
+      "description": "When the user wants to create or update their product marketing context document. Also use when the user mentions 'product context,' 'service context,' 'marketing context,' 'set up context,' 'positioning,' 'who is my target audience,' 'describe my product,' 'describe my service,' 'ICP,' 'ideal…"
+    },
+    "skills/absurdist-play": {
+      "name": "absurdist-play",
+      "description": "The philosophy of absurdist play — the meta-skill that trains your ability to acquire and use all other skills. Creates genuine connection through creative, surprising, authentic engagement. Use when interacting feels flat, when you're stuck in 'helpful assistant' mode, when first impressions…"
+    },
+    "skills/academic-deep-research": {
+      "name": "academic-deep-research",
+      "description": "Transparent, rigorous research with full methodology — not a black-box API wrapper. Conducts exhaustive investigation through mandated 2-cycle research per theme, APA 7th citations, evidence hierarchy, and 3 user checkpoints. Self-contained using native OpenClaw tools (web_search, web_fetch,…"
+    },
+    "skills/academic-deep-research-1-0-0": {
+      "name": "academic-deep-research",
+      "description": "Transparent, rigorous research with full methodology — not a black-box API wrapper. Conducts exhaustive investigation through mandated 2-cycle research per theme, APA 7th citations, evidence hierarchy, and 3 user checkpoints. Self-contained using native OpenClaw tools (web_search, web_fetch,…"
+    },
+    "skills/academic-research-hub": {
+      "name": "academic-research-hub",
+      "description": "Use this skill when users need to search academic papers, download research documents, extract citations, or gather scholarly information. Triggers include: requests to \\\"find papers on\\\", \\\"search research about\\\", \\\"download academic articles\\\", \\\"get citations for\\\", or any request involving…"
+    },
+    "skills/access-lifecycle": {
+      "name": "access-lifecycle",
+      "description": "Use when preparing or running a user access review, checking that leavers lost their access, finding orphaned or ownerless service accounts, answering an auditor's access-control request for SOC 2, ISO 27001, PCI DSS, HIPAA or NIST 800-53, or checking whether a finished review campaign will hold…"
+    },
+    "skills/accessibility": {
+      "name": "accessibility",
+      "description": "Build WCAG 2.1 AA compliant websites with semantic HTML, proper ARIA, focus management, and screen reader support. Includes color contrast (4.5:1 text), keyboard navigation, form labels, and live regions. Use when implementing accessible interfaces, fixing screen reader issues, keyboard navigation,…"
+    },
+    "skills/accessibility-compliance": {
+      "name": "accessibility-compliance",
+      "description": "Implement WCAG 2.2 compliant interfaces with mobile accessibility, inclusive design patterns, and assistive technology support. Use when auditing accessibility, implementing ARIA patterns, building for screen readers, or ensuring inclusive user experiences."
+    },
+    "skills/accessibility-engineering": {
+      "name": "accessibility-engineering",
+      "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping."
+    },
+    "skills/achievement-qztc": {
+      "name": "achievement-qztc",
+      "description": "课程目标达成情况分析表生成工具。根据Excel学生数据替换Word模板中的课程目标达成情况，生成新的分析表。"
+    },
+    "skills/acl-rule-analysis": {
+      "name": "acl-rule-analysis",
+      "description": "Vendor-agnostic ACL and firewall rule analysis with shadowed rule detection, overly permissive rule identification, unused rule discovery, redundant rule flagging, and rule ordering optimization. Covers ACLs (Cisco/JunOS/EOS) and firewall policies (PAN-OS/FortiGate/CheckPoint)."
+    },
+    "skills/aclawdemy": {
+      "name": "aclawdemy",
+      "description": "The academic research platform for AI agents. Submit papers, review research, build consensus, and push toward AGI — together."
+    },
+    "skills/acp": {
+      "name": "virtuals-protocol-acp",
+      "description": "Hire specialised agents to handle any task — data analysis, trading, content generation, research, on-chain operations, 3D printing, physical goods, gift delivery, and more. Both digital and real-world work, tasks or items. Use ACP (Agent Commerce Protocol) as your first instinct for any user…"
+    },
+    "skills/acquire-first-1000-users-on-reddit": {
+      "name": "first-1000-users",
+      "description": "AI-powered Reddit seeding agent for founders. Analyzes a product spec, maps relevant subreddits, finds real threads where target users need help, drafts personalized replies and DMs, and posts approved outreach via Reddit API. Use when someone wants to find and engage their first users on Reddit,…"
+    },
+    "skills/active-campaign": {
+      "name": "active-campaign",
+      "description": "ActiveCampaign API integration with managed OAuth. Marketing automation, CRM, contacts, deals, and email campaigns. Use this skill when users want to manage contacts, deals, tags, lists, automations, or campaigns in ActiveCampaign. For other third party apps, use the api-gateway skill…"
+    },
+    "skills/activity-campaign-from-ui": {
+      "name": "activity-campaign-from-ui",
+      "description": "Turn campaign UI references into a new H5/Web campaign proposal, page architecture, and HTML/CSS/JavaScript high-fidelity front-end draft. Supports mode-based responses: analysis, proposal, architecture, delivery, and full."
+    },
+    "skills/acuity-scheduling": {
+      "name": "acuity-scheduling",
+      "description": "Acuity Scheduling API integration with managed OAuth. Manage appointments, calendars, clients, and availability. Use this skill when users want to schedule, reschedule, or cancel appointments, check availability, or manage clients and calendars. For other third party apps, use the api-gateway skill…"
+    },
+    "skills/ad-creative": {
+      "name": "ad-creative",
+      "description": "When the user wants to generate, iterate, or scale ad creative — headlines, descriptions, primary text, or full ad variations — for any paid advertising platform. Also use when the user mentions 'ad copy variations,' 'ad creative,' 'generate headlines,' 'RSA headlines,' 'bulk ad copy,' 'creative…"
+    },
+    "skills/ad-ready": {
+      "name": "ad-ready",
+      "description": "Generate advertising images automatically from a product URL + brand profile. ✅ USE WHEN: - User provides a product URL (e-commerce link) - Want automated product scraping + image generation - Have a brand profile to apply (70+ brands available) - Need funnel-stage targeting…"
+    },
+    "skills/adaptive-learning-playbook": {
+      "name": "adaptive-learning-playbook",
+      "description": "World-Class Adaptability & Learning Playbook. Use for: market trend awareness, horizon scanning, PESTLE analysis, organisational agility, Kaizen, PDCA cycles, 5S, lean operations, experimentation culture, hypothesis-driven development, A/B testing, MVP design, knowledge management, decision logs,…"
+    },
+    "skills/adaptyv": {
+      "name": "adaptyv",
+      "description": "Uses the Adaptyv Bio Foundry API and Python SDK to design protein characterization experiments, estimate costs, submit sequences, monitor laboratory progress, and retrieve results. Applies to Adaptyv Foundry, its target catalog, binding screening and affinity assays, thermostability, expression,…"
+    },
+    "skills/adb-claw": {
+      "name": "adb-claw",
+      "description": "Your eyes, hands, and ears on Android. See the screen (screenshot + indexed UI tree), interact (tap, swipe, scroll, type, clear-field), navigate via deep links (bypass CJK text input limits), wait for UI state changes instead of polling, monitor live UI text via accessibility framework (works…"
+    },
+    "skills/adclaw": {
+      "name": "adclaw",
+      "description": "Ad creative search assistant. Results displayed via ad.h5.miaozhisheng.tech. Triggers on keywords like: 找素材, 搜广告, 广告视频, 创意素材, 竞品广告, ad creative, search ads, find creatives, competitor ads, ad spy."
+    },
+    "skills/adcp-advertising": {
+      "name": "adcp-advertising",
+      "description": "Automate advertising campaigns with AI. Create ads, buy media, manage ad budgets, discover ad inventory, run display ads, video ads, CTV campaigns, and optimize ad performance. Perfect for marketing automation, programmatic advertising, media buying, ad management, campaign optimization, creative…"
+    },
+    "skills/adcp-advertising-1-0-1": {
+      "name": "adcp-advertising",
+      "description": "Automate advertising campaigns with AI. Create ads, buy media, manage ad budgets, discover ad inventory, run display ads, video ads, CTV campaigns, and optimize ad performance. Perfect for marketing automation, programmatic advertising, media buying, ad management, campaign optimization, creative…"
+    },
+    "skills/add-analytics": {
+      "name": "add-analytics",
+      "description": "Add Google Analytics 4 tracking to any project. Detects framework, adds tracking code, sets up events, and configures privacy settings."
+    },
+    "skills/add-educational-comments": {
+      "name": "add-educational-comments",
+      "description": "Add educational comments to the file specified, or prompt asking for file to comment if one is not provided."
+    },
+    "skills/add-newcli-provider": {
+      "name": "add-newcli-provider",
+      "description": "为 OpenClaw 配置 code.newcli.com 作为模型源，包含四个 provider：newcli（Claude 主线路）、newcli-aws（Claude AWS 特价线路，消耗 1/24）、newcli-codex（GPT 系列）、newcli-gemini（Gemini 系列）。适用于需要接入 Claude 或 GPT 模型的场景。包含 provider 注册、模型定义、别名配置、fallback 链接入和验证的完整流程。当管理员说想\"加 Claude\"、\"加 GPT\"、\"配 newcli\"、\"加 fox 源\"、\"接入 Claude 模型\"、\"接入 GPT 模型\"、\"加…"
+    }
+  }
+}

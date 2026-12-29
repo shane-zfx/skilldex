@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".agents/skills/cc-sdd-new-agent": {
+      "name": "cc-sdd-new-agent",
+      "description": "Add or extend coding-agent support in cc-sdd by executing the SOP in docs/cc-sdd/sop-new-agent.md end-to-end. Use when introducing a new agent, adding a subagent-capable variant, or evaluating migration of an existing supported agent to skills-based templates."
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-debug": {
+      "name": "kiro-debug",
+      "description": "Investigate implementation failures using root-cause-first debugging. Use when an implementer is blocked, verification fails, or repeated remediation does not converge."
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-discovery": {
+      "name": "kiro-discovery",
+      "description": "Entry point for new work. Determines the best action path or work decomposition (update existing spec, create new spec, mixed decomposition, or no spec needed) and refines ideas through structured dialogue."
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-impl": {
+      "name": "kiro-impl",
+      "description": "Implement approved tasks using TDD with subagent dispatch. Runs all pending tasks autonomously or selected tasks manually."
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-review": {
+      "name": "kiro-review",
+      "description": "Review a task implementation against approved specs, task boundaries, and verification evidence. Use after an implementer finishes a task, after remediation, or before accepting a task as complete."
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-batch": {
+      "name": "kiro-spec-batch",
+      "description": "Create complete specs (requirements, design, tasks) for all features in roadmap.md using parallel sub-agent dispatch by dependency wave."
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-design": {
+      "name": "kiro-spec-design",
+      "description": "Create comprehensive technical design for a specification"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-init": {
+      "name": "kiro-spec-init",
+      "description": "Initialize a new specification with detailed project description"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-quick": {
+      "name": "kiro-spec-quick",
+      "description": "Quick spec generation with interactive or automatic mode"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-requirements": {
+      "name": "kiro-spec-requirements",
+      "description": "Generate comprehensive requirements for a specification"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-status": {
+      "name": "kiro-spec-status",
+      "description": "Show specification status and progress"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-spec-tasks": {
+      "name": "kiro-spec-tasks",
+      "description": "Generate implementation tasks for a specification"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering": {
+      "name": "kiro-steering",
+      "description": "Manage {{KIRO_DIR}}/steering/ as persistent project knowledge"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-steering-custom": {
+      "name": "kiro-steering-custom",
+      "description": "Create custom steering documents for specialized project contexts"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-design": {
+      "name": "kiro-validate-design",
+      "description": "Interactive technical design quality review and validation"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-gap": {
+      "name": "kiro-validate-gap",
+      "description": "Analyze implementation gap between requirements and existing codebase"
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-validate-impl": {
+      "name": "kiro-validate-impl",
+      "description": "Validate feature-level integration after all tasks are implemented. Checks cross-task consistency, full test suite, and overall spec coverage."
+    },
+    "tools/cc-sdd/templates/agents/antigravity-skills/skills/kiro-verify-completion": {
+      "name": "kiro-verify-completion",
+      "description": "Verify completion and success claims with fresh evidence. Use before claiming a task is complete, a fix works, tests pass, or a feature is ready for GO."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-debug": {
+      "name": "kiro-debug",
+      "description": "Investigate implementation failures using root-cause-first debugging. Use when an implementer is blocked, verification fails, or repeated remediation does not converge."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-discovery": {
+      "name": "kiro-discovery",
+      "description": "Entry point for new work. Determines the best action path or work decomposition (update existing spec, create new spec, mixed decomposition, or no spec needed) and refines ideas through structured dialogue."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-impl": {
+      "name": "kiro-impl",
+      "description": "Implement approved tasks using TDD with native subagent dispatch. Runs all pending tasks autonomously or selected tasks manually."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-review": {
+      "name": "kiro-review",
+      "description": "Review a task implementation against approved specs, task boundaries, and verification evidence. Use after an implementer finishes a task, after remediation, or before accepting a task as complete."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-batch": {
+      "name": "kiro-spec-batch",
+      "description": "Create complete specs (requirements, design, tasks) for all features in roadmap.md using parallel subagent dispatch by dependency wave."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-design": {
+      "name": "kiro-spec-design",
+      "description": "Generate comprehensive technical design translating requirements (WHAT) into architecture (HOW) with discovery process. Use when creating architecture from requirements."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-init": {
+      "name": "kiro-spec-init",
+      "description": "Initialize a new specification with detailed project description"
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-quick": {
+      "name": "kiro-spec-quick",
+      "description": "Quick spec generation with interactive or automatic mode"
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-requirements": {
+      "name": "kiro-spec-requirements",
+      "description": "Generate EARS-format requirements based on project description and steering context. Use when generating requirements from project description."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-status": {
+      "name": "kiro-spec-status",
+      "description": "Show specification status and progress"
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-spec-tasks": {
+      "name": "kiro-spec-tasks",
+      "description": "Generate implementation tasks from requirements and design. Use when creating actionable task lists."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering": {
+      "name": "kiro-steering",
+      "description": "Maintain {{KIRO_DIR}}/steering/ as persistent project memory (bootstrap/sync). Use when initializing or updating steering documents."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-steering-custom": {
+      "name": "kiro-steering-custom",
+      "description": "Create custom steering documents for specialized project contexts. Use when creating domain-specific steering files."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-design": {
+      "name": "kiro-validate-design",
+      "description": "Interactive technical design quality review and validation. Use when reviewing design before implementation."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-gap": {
+      "name": "kiro-validate-gap",
+      "description": "Analyze implementation gap between requirements and existing codebase. Use when planning integration with existing systems."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-validate-impl": {
+      "name": "kiro-validate-impl",
+      "description": "Validate feature-level integration after all tasks are implemented. Checks cross-task consistency, full test suite, and overall spec coverage."
+    },
+    "tools/cc-sdd/templates/agents/claude-code-skills/skills/kiro-verify-completion": {
+      "name": "kiro-verify-completion",
+      "description": "Verify completion and success claims with fresh evidence. Use before claiming a task is complete, a fix works, tests pass, or a feature is ready for GO."
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-debug": {
+      "name": "kiro-debug",
+      "description": "Investigate implementation failures using root-cause-first debugging. Use when an implementer is blocked, verification fails, or repeated remediation does not converge."
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-discovery": {
+      "name": "kiro-discovery",
+      "description": "Entry point for new work. Determines the best action path or work decomposition (update existing spec, create new spec, mixed decomposition, or no spec needed) and refines ideas through structured dialogue."
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-impl": {
+      "name": "kiro-impl",
+      "description": "Implement approved tasks using TDD with subagent dispatch. Runs all pending tasks autonomously or selected tasks manually."
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-review": {
+      "name": "kiro-review",
+      "description": "Review a task implementation against approved specs, task boundaries, and verification evidence. Use after an implementer finishes a task, after remediation, or before accepting a task as complete."
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-batch": {
+      "name": "kiro-spec-batch",
+      "description": "Create complete specs (requirements, design, tasks) for all features in roadmap.md using parallel sub-agent dispatch by dependency wave."
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-design": {
+      "name": "kiro-spec-design",
+      "description": "Create comprehensive technical design for a specification"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-init": {
+      "name": "kiro-spec-init",
+      "description": "Initialize a new specification with detailed project description"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-quick": {
+      "name": "kiro-spec-quick",
+      "description": "Quick spec generation with interactive or automatic mode"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-requirements": {
+      "name": "kiro-spec-requirements",
+      "description": "Generate comprehensive requirements for a specification"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-status": {
+      "name": "kiro-spec-status",
+      "description": "Show specification status and progress"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-spec-tasks": {
+      "name": "kiro-spec-tasks",
+      "description": "Generate implementation tasks for a specification"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering": {
+      "name": "kiro-steering",
+      "description": "Manage {{KIRO_DIR}}/steering/ as persistent project knowledge"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-steering-custom": {
+      "name": "kiro-steering-custom",
+      "description": "Create custom steering documents for specialized project contexts"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-design": {
+      "name": "kiro-validate-design",
+      "description": "Interactive technical design quality review and validation"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-gap": {
+      "name": "kiro-validate-gap",
+      "description": "Analyze implementation gap between requirements and existing codebase"
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-validate-impl": {
+      "name": "kiro-validate-impl",
+      "description": "Validate feature-level integration after all tasks are implemented. Checks cross-task consistency, full test suite, and overall spec coverage."
+    },
+    "tools/cc-sdd/templates/agents/codex-skills/skills/kiro-verify-completion": {
+      "name": "kiro-verify-completion",
+      "description": "Verify completion and success claims with fresh evidence. Use before claiming a task is complete, a fix works, tests pass, or a feature is ready for GO."
+    },
+    "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-debug": {
+      "name": "kiro-debug",
+      "description": "Investigate implementation failures using root-cause-first debugging. Use when an implementer is blocked, verification fails, or repeated remediation does not converge."
+    },
+    "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-discovery": {
+      "name": "kiro-discovery",
+      "description": "Entry point for new work. Determines the best action path or work decomposition (update existing spec, create new spec, mixed decomposition, or no spec needed) and refines ideas through structured dialogue."
+    },
+    "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-impl": {
+      "name": "kiro-impl",
+      "description": "Implement approved tasks using TDD with subagent dispatch. Runs all pending tasks autonomously or selected tasks manually."
+    },
+    "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-review": {
+      "name": "kiro-review",
+      "description": "Review a task implementation against approved specs, task boundaries, and verification evidence. Use after an implementer finishes a task, after remediation, or before accepting a task as complete."
+    },
+    "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-batch": {
+      "name": "kiro-spec-batch",
+      "description": "Create complete specs (requirements, design, tasks) for all features in roadmap.md using parallel sub-agent dispatch by dependency wave."
+    },
+    "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-design": {
+      "name": "kiro-spec-design",
+      "description": "Create comprehensive technical design for a specification"
+    },
+    "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-init": {
+      "name": "kiro-spec-init",
+      "description": "Initialize a new specification with detailed project description"
+    },
+    "tools/cc-sdd/templates/agents/cursor-skills/skills/kiro-spec-quick": {
+      "name": "kiro-spec-quick",
+      "description": "Quick spec generation with interactive or automatic mode"
+    }
+  }
+}

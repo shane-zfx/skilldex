@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "skills/paper-analyzer": {
+      "name": "paper-analyzer",
+      "description": "将学术论文转化为深度HTML长文。6轮强制工作流、代码仓库搜索、公式渲染、Mermaid图表。 3种写作风格，输出可直接分享的精美HTML页面。"
+    },
+    "skills/paper-comic": {
+      "name": "paper-comic",
+      "description": "论文方法图解——用视觉图解彻底讲清楚一篇论文到底做了什么、怎么做的。 自动分析论文核心方法，先推荐封面/概述图/机制细节图的生成方案，必须由用户确认范围、张数、语言、风格后再生成。 支持温暖笔记风和论文框架图风。"
+    },
+    "skills/paper-deck": {
+      "name": "paper-deck",
+      "description": "将论文、技术文章或知识内容制作成高真实感的 AIGC 幻灯片。先做叙事结构和逐页视觉导演，再调用生图模型生成每一页 16:9 slide image，最后合成为 PPTX/PDF。适合论文汇报、组会、公开课、技术分享、商业化研究展示；当用户提到“论文PPT”“AI生成PPT”“不像AI的PPT”“高质感幻灯片”“逐页生图PPT”时使用。"
+    }
+  }
+}

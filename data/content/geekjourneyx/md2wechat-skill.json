@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "platforms/openclaw/md2wechat": {
+      "name": "md2wechat",
+      "description": "Convert Markdown to WeChat Official Account HTML, inspect supported providers/themes/prompts, generate article images, create drafts, write with creator styles, prepare title suggestions, and remove AI writing traces. Also use for unpublished Zhihu, CSDN, Toutiao, or Tencent Cloud Developer…"
+    },
+    "skills/md2wechat": {
+      "name": "md2wechat",
+      "description": "Convert Markdown to WeChat Official Account HTML. Use this whenever the user wants WeChat article formatting, article preview, WeChat draft upload, image generation for articles, cover or infographic generation, image-post creation, writer-style drafting, title suggestions, AI trace removal, or…"
+    }
+  }
+}

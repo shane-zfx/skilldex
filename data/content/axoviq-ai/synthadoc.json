@@ -1,0 +1,54 @@
+{
+  "skills": {
+    "synthadoc/skills/docx": {
+      "name": "docx",
+      "description": "Extract text from Microsoft Word documents",
+      "zh": "从 Word 文档中提取文本"
+    },
+    "synthadoc/skills/image": {
+      "name": "image",
+      "description": "Extract text from images using a vision LLM",
+      "zh": "用视觉 LLM 从图片中提取文本"
+    },
+    "synthadoc/skills/markdown": {
+      "name": "markdown",
+      "description": "Ingest Markdown and plain text files",
+      "zh": "导入 Markdown 和纯文本文件"
+    },
+    "synthadoc/skills/pdf": {
+      "name": "pdf",
+      "description": "Extract text from PDF documents",
+      "zh": "从 PDF 文档中提取文本"
+    },
+    "synthadoc/skills/pptx": {
+      "name": "pptx",
+      "description": "Extract text from Microsoft PowerPoint presentations",
+      "zh": "从 PowerPoint 演示文稿中提取文本"
+    },
+    "synthadoc/skills/session": {
+      "name": "session",
+      "description": "Extract conversation turns from AI session history files (.jsonl)",
+      "zh": "从 AI 会话历史文件（.jsonl）中提取对话轮次"
+    },
+    "synthadoc/skills/url": {
+      "name": "url",
+      "description": "Fetch and extract text from web URLs",
+      "zh": "抓取网页 URL 并提取文本"
+    },
+    "synthadoc/skills/web_search": {
+      "name": "web_search",
+      "description": "Search the web and return the top result links",
+      "zh": "搜索网络并返回排名靠前的结果链接"
+    },
+    "synthadoc/skills/xlsx": {
+      "name": "xlsx",
+      "description": "Extract data from Excel and CSV files",
+      "zh": "从 Excel 和 CSV 文件中提取数据"
+    },
+    "synthadoc/skills/youtube": {
+      "name": "youtube",
+      "description": "Extract transcripts from YouTube videos via the YouTube caption system",
+      "zh": "通过 YouTube 字幕系统提取视频文字稿"
+    }
+  }
+}

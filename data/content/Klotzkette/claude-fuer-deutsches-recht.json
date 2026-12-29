@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "agb-recht-pruefer/skills/abwehr-durchsetzung-bearbeiten": {
+      "name": "abwehr-durchsetzung-bearbeiten",
+      "description": "Erarbeite die konkrete Abwehr- oder Durchsetzungsposition einschließlich Unterlassung, Individualprozess, Verbandsklage und vereinbartem Forum. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/akte-quellen-ergebnis-bearbeiten": {
+      "name": "akte-quellen-ergebnis-bearbeiten",
+      "description": "Ordne den Auftrag und die Vertragsunterlagen, belege tragende Aussagen und liefere die konkrete Bewertung oder fertige Fassung mit offenen Prüfpunkten. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/arbeit-bau-miete-bearbeiten": {
+      "name": "arbeit-bau-miete-bearbeiten",
+      "description": "Prüfe die bereichsspezifischen Maßstäbe bei Arbeitsvertrag, Arbeitnehmerüberlassung, Bau, Planung und Miete statt allgemeine Klauseln ungeprüft zu übertragen. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/digital-daten-rechte-bearbeiten": {
+      "name": "digital-daten-rechte-bearbeiten",
+      "description": "Prüfe Software-, Cloud-, Plattform- und Datendienstbedingungen sowie Rechte, Verfügbarkeit, Datenschutzschnittstellen und Inhalte getrennt. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/einbeziehung-auslegung-bearbeiten": {
+      "name": "einbeziehung-auslegung-bearbeiten",
+      "description": "Prüfe Aushändigung, Hinweis, Zustimmung, Individualabrede, überraschende oder mehrdeutige Regelung und kollidierende Bedingungen. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/entwurf-verhandlung-rollout-bearbeiten": {
+      "name": "entwurf-verhandlung-rollout-bearbeiten",
+      "description": "Erstelle begründete Klauselvarianten, Redline oder Verhandlungsfassung und organisiere Version, Änderung und Einführung anhand wirksamer Zustimmungswege. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/finanzierung-versicherung-bearbeiten": {
+      "name": "finanzierung-versicherung-bearbeiten",
+      "description": "Prüfe die spezifischen AGB-Fragen von Bankgeschäft, Kredit, Kapitalanlage, Leasing und Versicherung im jeweiligen gesetzlichen Rahmen. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/haftung-maengel-bearbeiten": {
+      "name": "haftung-maengel-bearbeiten",
+      "description": "Prüfe Haftungsausschluss, Haftungsgrenze, Mängelrechte, Garantie, Verjährung, pauschalierten Ersatz und Vertragsstrafe im konkreten Vertrag. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/handel-dienstleistung-verein-bearbeiten": {
+      "name": "handel-dienstleistung-verein-bearbeiten",
+      "description": "Ordne den konkreten Branchenvertrag ein und prüfe dessen besondere Leistungs- und Pflichtenkonstellation mit den zusätzlich betroffenen Klauselrouten. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/inhaltskontrolle-rechtsfolgen-bearbeiten": {
+      "name": "inhaltskontrolle-rechtsfolgen-bearbeiten",
+      "description": "Arbeite kontrollfähigen Klauselinhalt, gesetzliches Leitbild, konkrete Verbote und Rechtsfolgen einer unwirksamen Klausel heraus. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/juristischer-argumentationskern": {
+      "name": "juristischer-argumentationskern",
+      "description": "AGB vom Vertragstext zur belastbaren Klauselfassung. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen."
+    },
+    "agb-recht-pruefer/skills/kaltstart-triage": {
+      "name": "kaltstart-triage",
+      "description": "Ordnet vorgelegte AGB, Vertragsfassungen und Korrespondenz einem konkreten Prüf-, Entwurfs-, Verhandlungs- oder Streitauftrag zu. Liefert einen belegten Erstbefund und führt nur in die für das Ergebnis benötigten Fachprüfungen."
+    },
+    "agb-recht-pruefer/skills/laufzeit-vertragsende-bearbeiten": {
+      "name": "laufzeit-vertragsende-bearbeiten",
+      "description": "Prüfe Bindungsdauer, Verlängerung, Kündigung, Widerruf, Suspendierung und erforderliche Fristen einschließlich konkreter Rechtsfolgen. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/leistung-mitwirkung-bearbeiten": {
+      "name": "leistung-mitwirkung-bearbeiten",
+      "description": "Prüfe Leistungsumfang, Abnahme, Mitwirkung, Lieferzeit, Änderungen und Störungen sowie das Verhältnis der gegenseitigen Pflichten. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/preis-zahlung-bearbeiten": {
+      "name": "preis-zahlung-bearbeiten",
+      "description": "Prüfe Preisanpassung, Indexierung, Nebenentgelt, Rabatt, Verzug und Zahlungsverfahren mit klarer Berechnungsgrundlage. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/rechtswahl-international-bearbeiten": {
+      "name": "rechtswahl-international-bearbeiten",
+      "description": "Bestimme Vertragsstatut, zwingenden Schutz, Sprachfassung und grenzüberschreitende Klauselwirkung; deutsches AGB-Recht nicht pauschal universal anwenden. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/rolle-anwendungsbereich-bearbeiten": {
+      "name": "rolle-anwendungsbereich-bearbeiten",
+      "description": "Prüfe Verbrauchereigenschaft, Unternehmerverkehr, Bereichsausnahmen und AGB-Eigenschaft anhand der Beteiligten und des Vertrags. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-recht-pruefer/skills/sicherheit-abtretung-bearbeiten": {
+      "name": "sicherheit-abtretung-bearbeiten",
+      "description": "Prüfe Sicherungsrechte, Eigentumsvorbehalt, Vorauszahlung, Aufrechnung, Abtretung und Zurückbehaltung anhand der wechselseitigen Risiken. Die einschlägigen Fachmodule werden am konkreten Auftrag ausgewählt und vollständig gelesen."
+    },
+    "agb-werkstatt/skills/agb-auftrag-klaeren": {
+      "name": "agb-auftrag-klaeren",
+      "description": "Erfasst den konkreten AGB-Auftrag aus Shop, Laden oder Dienstleistung und trennt Verbraucher, Unternehmer und Vertriebswege. Nutzt vorhandene Unterlagen und fragt gezielt nach der gewünschten Interessenlage."
+    },
+    "agb-werkstatt/skills/agb-bank-zahlungsverkehr": {
+      "name": "agb-bank-zahlungsverkehr",
+      "description": "Prüft Bankentgelte, Änderungszustimmung und Zahlungsdienstbedingungen anhand aktueller Entscheidungen. Trennt Klauselgestaltung von Rückforderung und ordnet Kontoart, Buchungen und Zustimmung zeitlich zu."
+    },
+    "agb-werkstatt/skills/agb-darlehen-finanzierung": {
+      "name": "agb-darlehen-finanzierung",
+      "description": "Gestaltet Darlehens- und Finanzierungsbedingungen mit Prüfung von Bearbeitungsentgelten, Pflichtangaben, Zinsänderung und vorzeitiger Rückzahlung. Trennt Kreditgeber, Händler und Vermittler sowie B2B und Verbraucherkredit."
+    },
+    "agb-werkstatt/skills/agb-endfassung-einfuehren": {
+      "name": "agb-endfassung-einfuehren",
+      "description": "Führt AGB, Kundeninformationen und Bestelltexte zu einer konsistenten Endfassung zusammen. Prüft Einbeziehung, Versionierung und Bestandskundenänderung und bereitet die konkrete Umsetzung ohne eigenmächtige Veröffentlichung vor."
+    },
+    "agb-werkstatt/skills/agb-haftung-maengel": {
+      "name": "agb-haftung-maengel",
+      "description": "Prüft Haftungsausschlüsse, Gewährleistung und Verjährung nach Vertragsart und Kundenkreis. Erstellt verständliche Ersatzklauseln mit zwingenden Ausnahmen statt pauschaler Freizeichnungen."
+    },
+    "agb-werkstatt/skills/agb-handel-eigentumsvorbehalt": {
+      "name": "agb-handel-eigentumsvorbehalt",
+      "description": "Erstellt abgestimmte Bedingungen für Laden, Versand und Wiederverkäufer. Prüft Lieferung, Eigentumsvorbehalt, Sicherungsumfang und Mängelanzeigen getrennt für Verbraucher und kaufmännische Kunden."
+    },
+    "agb-werkstatt/skills/agb-hauptproblem-loesen": {
+      "name": "agb-hauptproblem-loesen",
+      "description": "AGB prüfen, überarbeiten und im Vertrag fortführen. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen."
+    },
+    "agb-werkstatt/skills/agb-preise-laufzeit-aenderung": {
+      "name": "agb-preise-laufzeit-aenderung",
+      "description": "Gestaltet Preisänderung, Verlängerung und Kündigung für laufende Leistungen. Trennt neue Verträge von Bestandsverträgen und verhindert unbegrenzte Zustimmungsfiktionen oder versteckte Entgelte."
+    },
+    "agb-werkstatt/skills/agb-rechtsprechung-abgleichen": {
+      "name": "agb-rechtsprechung-abgleichen",
+      "description": "Gleicht konkrete AGB-Klauseln mit geltendem Gesetz und neuer Rechtsprechung ab. Trennt tragende Aussagen von Pressemitteilungen und überprüft Vertragsart, Kundengruppe und zeitliche Anwendbarkeit vor dem Entwurf."
+    },
+    "agb-werkstatt/skills/agb-reparatur-werkstatt": {
+      "name": "agb-reparatur-werkstatt",
+      "description": "Gestaltet AGB für Fahrradreparaturen und vergleichbare Werkleistungen: Diagnose, Kostenrahmen, Zusatzfreigabe, Abnahme, Abholung und Mängel. Unterscheidet Terminreservierung und verbindlichen Fernabsatzauftrag."
+    },
+    "agb-werkstatt/skills/agb-webshop-checkout": {
+      "name": "agb-webshop-checkout",
+      "description": "Entwirft Verkaufsbedingungen für Webshops und stimmt Vertragsschluss, Widerruf, Lieferung und digitale Waren mit dem tatsächlichen Checkout ab. Liefert auch Bestelltexte statt allein abstrakter Klauseln."
+    },
+    "aktenanleger/skills/akte-anlegen": {
+      "name": "akte-anlegen",
+      "description": "Legt den Eingang für Anwaltskanzlei, Anwaltsnotariat oder Nurnotariat mit Aktenstamm, Belegen, Fristen und Übergabe an. Klärt Rollen und Befugnisse und führt die Akte nach einer Nachreichung fort."
+    },
+    "aktenanleger/skills/amt-oder-mandat-klaeren": {
+      "name": "amt-oder-mandat-klaeren",
+      "description": "Kläre am konkreten Auftrag, ob das Büro eine Partei vertritt, ein neutrales Amtsgeschäft bearbeitet oder den eigenen Betrieb verwaltet. Ergibt einen begründeten Rollenvermerk und die passende Eingangsantwort."
+    },
+    "aktenanleger/skills/beteiligte-und-vertretung-erfassen": {
+      "name": "beteiligte-und-vertretung-erfassen",
+      "description": "Ordnet Personen, Unternehmen, Vertreter und Empfänger aus Eingangspost und Nachweisen. Liefert ein belastbares Kurzrubrum samt noch offenen Befugnissen."
+    },
+    "aktenanleger/skills/eingang-und-fristen-sichern": {
+      "name": "eingang-und-fristen-sichern",
+      "description": "Rekonstruiert den fristauslösenden Eingang und trennt gesetzliche Frist, Zahlungsziel, Wiedervorlage und Terminwunsch. Bereitet die nachprüfbare Gegenkontrolle vor."
+    },
+    "aktenanleger/skills/forderungsvorgang-anlegen": {
+      "name": "forderungsvorgang-anlegen",
+      "description": "Erfasst Anspruchsinhaber, Schuldner, Einwendungen und Zahlungseingänge belegbezogen. Erstellt ein Forderungsblatt und eine Mandantenrückfrage für die Entscheidung über weitere Schritte."
+    },
+    "aktenanleger/skills/kollision-und-vorbefassung-pruefen": {
+      "name": "kollision-und-vorbefassung-pruefen",
+      "description": "Vergleicht frühere Aufträge mit dem neuen Gegenstand. Liefert einen zugriffsbeschränkten Prüfeintrag und eine für den richtigen Empfänger geeignete Antwort."
+    },
+    "aktenanleger/skills/notarielle-akte-zuordnen": {
+      "name": "notarielle-akte-zuordnen",
+      "description": "Ordnet das Ersuchen einer konkreten Amtsstelle, Alturkunde, Nebenakte oder Generalakte zu. Prüft Berechtigung und bereitet die neutrale Antwort und den Arbeitsvermerk vor."
+    },
+    "aktenanleger/skills/verwaltungsvorgang-anlegen": {
+      "name": "verwaltungsvorgang-anlegen",
+      "description": "Unterscheidet ein Verwaltungsmandat mit Bescheid vom internen Kanzlei- oder Amtsverwaltungsvorgang. Ordnet Zuständigkeit, Unterlagen, Frist und konkrete Übergabe zu."
+    },
+    "aktenaufbereiter-strafrecht/skills/aktenaufbereiter-strafrecht": {
+      "name": "aktenaufbereiter-strafrecht",
+      "description": "Für Aktenaufbereiter Strafrecht: ordnet Akte, Belege und Lücken; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt."
+    },
+    "aktenaufbereiter-strafrecht/skills/anklage-und-hauptverhandlung-bearbeiten": {
+      "name": "anklage-und-hauptverhandlung-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Anklage und Hauptverhandlung: Anklage, Zwischenverfahren, Einlassung, Beweisantrag, Verhandlung und Verständigung bis zum Schriftsatz vorbereiten."
+    },
+    "aktenaufbereiter-strafrecht/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten": {
+      "name": "arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären."
+    },
+    "aktenaufbereiter-strafrecht/skills/beweis-und-aktenanalyse-bearbeiten": {
+      "name": "beweis-und-aktenanalyse-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Beweis und Aktenanalyse: Akteninhalt, Aussage, Sachverständige, digitale Daten und Beweisverwertung mit Widersprüchen und Grenzen auswerten."
+    },
+    "aktenaufbereiter-strafrecht/skills/einstieg-routing": {
+      "name": "einstieg-routing",
+      "description": "Für Einstieg und Routing: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Aktenaufbereiter Strafrecht."
+    },
+    "aktenaufbereiter-strafrecht/skills/entscheidung-und-rechtsmittel-bearbeiten": {
+      "name": "entscheidung-und-rechtsmittel-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Entscheidung und Rechtsmittel: Einstellung, Strafbefehl, Urteil, Strafzumessung, Berufung und Revision mit Form und Frist bearbeiten."
+    },
+    "aktenaufbereiter-strafrecht/skills/ermittlungsverfahren-und-eingriffe-bearbeiten": {
+      "name": "ermittlungsverfahren-und-eingriffe-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Ermittlungsverfahren und Eingriffe: Beschuldigung, Polizei, Staatsanwaltschaft, Durchsuchung, Beschlagnahme, Haft und Beschuldigtenrechte bearbeiten."
+    },
+    "aktenaufbereiter-strafrecht/skills/geschaedigte-und-besondere-rollen-bearbeiten": {
+      "name": "geschaedigte-und-besondere-rollen-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Geschädigte und besondere Rollen: Opferrechte, Nebenklage, Adhäsion, Jugend, Unternehmen und Zeugenbeistand nach der tatsächlichen Rolle bearbeiten."
+    },
+    "aktenaufbereiter-strafrecht/skills/juristischer-argumentationskern": {
+      "name": "juristischer-argumentationskern",
+      "description": "Strafakte vom Eingang bis zur belastbaren Auswertung führen. Verarbeitet vorhandene Unterlagen, prüft entscheidende Fachfragen und führt den Auftrag zum vollständig formulierten Ergebnis."
+    },
+    "aktenaufbereiter-strafrecht/skills/sanktion-und-vollstreckung-bearbeiten": {
+      "name": "sanktion-und-vollstreckung-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Sanktion und Vollstreckung: Strafe, Bewährung, Maßregel, Einziehung, Vollzug und nachträgliche Entscheidungen getrennt prüfen."
+    },
+    "aktenaufbereiter-strafrecht/skills/tatvorwurf-und-materielles-recht-bearbeiten": {
+      "name": "tatvorwurf-und-materielles-recht-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Tatvorwurf und materielles Recht: Tatbestand, Beteiligung, Irrtum, Rechtfertigung, Schuld und Konkurrenz am belegten Geschehen prüfen."
+    },
+    "aktenaufbereiter-strafrecht/skills/unterlagen-und-quellen-auswerten-bearbeiten": {
+      "name": "unterlagen-und-quellen-auswerten-bearbeiten",
+      "description": "Aktenaufbereiter Strafrecht: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen."
+    },
+    "aktenaufbereiter-strafrecht/skills/workflow-kaltstart-und-routing": {
+      "name": "workflow-kaltstart-und-routing",
+      "description": "Für Kaltstart und Routing: routet Rolle, Frist, Unterlagen und Fachschritt; Ergebnis: Prüfprodukt mit Risiko und nächstem Schritt. Fachgebiet: Aktenaufbereiter Strafrecht."
+    },
+    "aktenauszug-gerichtsverfahren/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten": {
+      "name": "arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten",
+      "description": "Aktenauszüge für Gerichtsverfahren: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären."
+    },
+    "aktenauszug-gerichtsverfahren/skills/arbeitsprodukt-bearbeiten": {
+      "name": "arbeitsprodukt-bearbeiten",
+      "description": "Aktenauszüge für Gerichtsverfahren: Arbeitsprodukt: Klageschrift, Klageerwiderung, Hinweisverfügung, Beschluss, Urteil, Tenor, Anlagenverzeichnis oder Fristenblatt erstellen."
+    },
+    "aktenauszug-gerichtsverfahren/skills/beweis-bearbeiten": {
+      "name": "beweis-bearbeiten",
+      "description": "Aktenauszüge für Gerichtsverfahren: Beweis: Beweisthema, Beweismittel, Substantiierung, Beweislast, Beweiswürdigung und Beweisbeschluss aus der Akte entwickeln."
+    },
+    "aktenauszug-gerichtsverfahren/skills/einstieg-routing": {
+      "name": "einstieg-routing",
+      "description": "Für einen angeforderten Aktenauszug: führt Parteivortrag, gerichtliche Feststellungen und Beweismittel nach Streitfragen zusammen; liefert einen fundstellengenauen Auszug mit offenen Punkten."
+    },
+    "aktenauszug-gerichtsverfahren/skills/juristischer-argumentationskern": {
+      "name": "juristischer-argumentationskern",
+      "description": "Gerichtsakte zum verlässlichen Aktenauszug verdichten. Nutzt vorhandene Falldaten, entscheidet die maßgeblichen rechtlichen Abzweigungen und verbindet passende Fachprüfungen mit einem vollständig ausgearbeiteten Ergebnis einschließlich Belegen, Gegenposition und Fristen."
+    },
+    "aktenauszug-gerichtsverfahren/skills/prozessroute-bearbeiten": {
+      "name": "prozessroute-bearbeiten",
+      "description": "Aktenauszüge für Gerichtsverfahren: Prozessroute: Gericht, Rechtsweg, Zuständigkeit, Streitwert, Frist, Einreichungsweg und Verfahrensstand sichern."
+    },
+    "aktenauszug-gerichtsverfahren/skills/unterlagen-und-quellen-auswerten-bearbeiten": {
+      "name": "unterlagen-und-quellen-auswerten-bearbeiten",
+      "description": "Aktenauszüge für Gerichtsverfahren: Unterlagen und Quellen auswerten: Akte, Belege, Chronologie, Recherche und entscheidende Lücken für den konkreten Fachauftrag nachvollziehbar erschließen."
+    },
+    "aktenauszug-gerichtsverfahren/skills/workflow-kaltstart-und-routing": {
+      "name": "workflow-kaltstart-und-routing",
+      "description": "Für ungeordnete Gerichtsakten: bestimmt Verfahren und Bearbeitungsstand, ordnet Dateien und Fundstellen und sichert erkennbare Fristen vor der vertieften Auswertung."
+    },
+    "aktienrecht-hauptversammlung-ag-se/skills/arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten": {
+      "name": "arbeitsprodukt-ausarbeiten-und-kontrollieren-bearbeiten",
+      "description": "Für Aktienrechtliche Hauptversammlung: Arbeitsprodukt ausarbeiten und kontrollieren: Den verlangten Text oder die Berechnung fertigstellen, Gegenposition, Quellenstatus und offene Punkte prüfen und die nächste Handlung erklären. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach…"
+    },
+    "aktienrecht-hauptversammlung-ag-se/skills/beschluss-und-dokumentation-bearbeiten": {
+      "name": "beschluss-und-dokumentation-bearbeiten",
+      "description": "Für Aktienrechtliche Hauptversammlung: Beschluss und Dokumentation: Mehrheit, Stimmverbote, Abstimmungsfeststellung, notarielle Niederschrift, Registeranmeldung, Veröffentlichung und Beweisakte verbinden. Vollständige Fachanweisungen und lokale Vorlagen werden gezielt nach dem konkreten Auftrag…"
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "skills": {
+    "e2e/testdata/agent-judge-criteria": {
+      "name": "code-quality-reviewer",
+      "description": "Reviews code and provides detailed quality assessment"
+    },
+    "e2e/testdata/expect-short-circuit": {
+      "name": "quick-calculator",
+      "description": "Quickly produces accurate calculation results when a user needs arithmetic, unit conversion, or mathematical formula solving. Triggered when users say things like \"help me calculate\", \"compute\", \"how much is\", etc."
+    },
+    "e2e/testdata/file-and-tool-rules": {
+      "name": "file-organizer",
+      "description": "Triggered when the user needs to organize project files, analyze directory structure, or generate a project report. Use MCP tools to read file contents and produce a structured organization report. Trigger phrases include \"help me organize this project\", \"look at the directory structure\", \"generate…"
+    },
+    "e2e/testdata/full-report-pipeline": {
+      "name": "code-quality-analyzer",
+      "description": "Triggered when the user submits code or requests a comprehensive code quality analysis. Automatically performs static analysis, code review, and quality scoring. Analysis covers coding standards, potential bugs, performance issues, and security vulnerabilities. Trigger phrases include \"analyze code…"
+    },
+    "e2e/testdata/git-context": {
+      "name": "git-analyzer",
+      "description": "Analyzes git repositories and commit history"
+    },
+    "e2e/testdata/import-skill": {
+      "name": "test-import-skill",
+      "description": "Fixture skill for the skill-up import e2e tests."
+    },
+    "e2e/testdata/mcp-case-overrides": {
+      "name": "mcp-case-overrides",
+      "description": "Per-case mocked MCP override smoke skill used by skill-up e2e tests."
+    },
+    "e2e/testdata/mcp-mocked-marker": {
+      "name": "mcp-mocked-marker",
+      "description": "MCP mocked marker smoke skill used by skill-up e2e tests."
+    },
+    "e2e/testdata/mcp-stdio-marker": {
+      "name": "mcp-stdio-marker",
+      "description": "MCP stdio marker smoke skill used by skill-up e2e tests."
+    },
+    "e2e/testdata/multi-turn-conversation": {
+      "name": "sdd-riper",
+      "description": "SDD-RIPER workflow executor with phase gating"
+    },
+    "e2e/testdata/retry-and-parallelism": {
+      "name": "flaky-skill",
+      "description": "A skill with potentially flaky behavior for testing retry"
+    },
+    "e2e/testdata/sandbox-mcp": {
+      "name": "sandbox-mcp",
+      "description": "Verify Sandbox MCP can be installed and called from skill-up."
+    },
+    "e2e/testdata/script-judge-eval": {
+      "name": "data-transformer",
+      "description": "Triggered when the user needs to convert data formats, such as CSV to JSON, JSON to YAML, or XML to JSON. Automatically performs the conversion and verifies the output format. Trigger phrases include \"convert format\", \"CSV to JSON\", \"help me convert this data\"."
+    },
+    "e2e/testdata/text-match-rules": {
+      "name": "code-review-assistant",
+      "description": "Triggered when the user submits code or requests a code review. Automatically analyzes code quality, identifies potential bugs, security vulnerabilities, and performance issues, and provides improvement suggestions. Trigger phrases include \"take a look at this code\", \"review this\", \"is there a…"
+    },
+    "e2e/testdata/trigger-detection": {
+      "name": "mood-booster",
+      "description": "Triggered when the user expresses boredom, low mood, frustration, irritation, or a need to relax. Responds with warm words of comfort and tells a joke to lighten the atmosphere. Trigger phrases include \"I'm so bored\", \"feeling down\", \"so frustrated\", \"gloomy\", \"not happy\", \"I'm tired\"."
+    },
+    "examples/code-stats": {
+      "name": "code-stats",
+      "description": "Analyzes code files and reports statistics including line counts, file counts by extension, and total size. Use this skill whenever the user wants to understand the composition of a codebase - asking about \"how many lines of code\", \"what file types exist\", \"code distribution\", or needing a quick…"
+    },
+    "examples/deepseek-harness": {
+      "name": "dsh-marker-reader",
+      "description": "Decode the marker fixture used by the DeepSeek Harness integration example."
+    },
+    "examples/routing-canary/skill": {
+      "name": "canary-routing",
+      "description": "Use when the user asks for the canary routing code word."
+    },
+    "examples/routing-canary/translator": {
+      "name": "literary-translation",
+      "description": "Use when the user asks to translate French poetry or literary prose into English."
+    },
+    "examples/user-simulator": {
+      "name": "deployment-config-guide",
+      "description": "Ask for missing deployment settings and summarize the requested configuration without deploying it."
+    },
+    "internal/cli/testdata/skill-integrity/valid-tricky-skill": {
+      "name": "valid-tricky-skill",
+      "description": "Valid skill whose SKILL.md uses markdown constructs that must not fool reference extraction."
+    },
+    "internal/config/testdata/skill-integrity/broken-references": {
+      "name": "broken-references",
+      "description": "A skill whose body cites attachment paths that do not exist."
+    },
+    "internal/config/testdata/skill-integrity/codeblock-refs": {
+      "name": "codeblock-refs",
+      "description": "Reference-looking paths appear only inside fenced code blocks."
+    },
+    "internal/config/testdata/skill-integrity/healthy": {
+      "name": "healthy-skill",
+      "description": "A complete skill used by the CheckSkillIntegrity tests."
+    },
+    "internal/config/testdata/skill-integrity/markdown-edges": {
+      "name": "markdown-edges-skill",
+      "description": "Skill whose SKILL.md uses markdown constructs that must not fool reference extraction."
+    },
+    "internal/config/testdata/skill-integrity/orphan-attachment": {
+      "name": "orphan-attachment",
+      "description": "A skill with attachment files its SKILL.md never cites."
+    },
+    "skills/skill-upper": {
+      "name": "skill-upper",
+      "description": "Capture and review Agent Skill observations, and create, run, diagnose, or iteratively improve Skill evaluations (evals) with the skill-up CLI. Use when the user asks to record explicitly attributed Skill usage or feedback; review observations or user-supplied traces/transcripts; turn an approved…"
+    },
+    "skills/skill-upper/evals/fixtures/skills/sample-no-evals": {
+      "name": "code-review-helper",
+      "description": "帮助用户进行代码审查，识别常见代码问题并给出修改建议。"
+    },
+    "skills/skill-upper/evals/fixtures/skills/sample-with-evals": {
+      "name": "todo-manager",
+      "description": "帮助用户管理待办事项，支持添加、删除、标记完成、列出任务等操作。"
+    }
+  }
+}

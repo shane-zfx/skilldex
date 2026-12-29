@@ -1,0 +1,116 @@
+{
+  "skills": {
+    "skills/threejs-atmosphere-aerial-perspective": {
+      "name": "threejs-atmosphere-aerial-perspective",
+      "description": "Implement physically motivated sky and aerial-perspective systems in Three.js. Use for planetary atmospheres, ground-to-space transitions, Rayleigh/Mie scattering, precomputed LUTs, depth-based transmittance and inscattering, sun/moon discs, and atmosphere-aware lighting."
+    },
+    "skills/threejs-bloom": {
+      "name": "threejs-bloom",
+      "description": "Implement production bloom in advanced Three.js scenes. Use for HDR signal ordering, physically grounded veiling glare, bloom-node controls, dual selective bloom with guaranteed material restoration, scene-relative emissive hierarchy, off-screen pop prevention, sprite depth ownership, and…"
+    },
+    "skills/threejs-camera-direction": {
+      "name": "threejs-camera-direction",
+      "description": "Direct advanced Three.js camera systems and solve reference-matched lenses. Use for pinhole camera solving (FOV, pitch, roll, eye height, back-projected landmarks, real-world scale cues), keeping worlds level and true-shaped, scale-aware chase rigs, thrust lag, side/orbit cameras, body-relative up…"
+    },
+    "skills/threejs-exposure-color-grading": {
+      "name": "threejs-exposure-color-grading",
+      "description": "Build a measured exposure, tone-mapping, and color-grading path in Three.js. Use for deliberate AgX, ACES, and Neutral tone-mapper selection, RenderPipeline outputColorTransform ownership, scene-referred contrast, TSL gamut-limited class-aware saturation, encoded 64x36 luminance metering,…"
+    },
+    "skills/threejs-image-pipeline": {
+      "name": "threejs-image-pipeline",
+      "description": "Build a deliberate final-image pipeline for advanced Three.js scenes. Use for depth, normal, albedo, and history ownership; RenderPipeline pass ordering and outputColorTransform contracts; MSAA versus TAA policy; 15-20% screen-space guard bands; veil auditing; GTAO or bent normals; bloom; eye…"
+    },
+    "skills/threejs-lighting-and-gi": {
+      "name": "threejs-lighting-and-gi",
+      "description": "Author physically coherent Three.js lighting, HDRI fill, global illumination, and real-time reflections. Use for single-sun direction alignment, clear-sky sun-to-sky irradiance ratios, removing the HDRI second-sun, practical and emissive fixtures lighting surroundings, character lighting, GPU-baked…"
+    },
+    "skills/threejs-parallax-occlusion-mapping": {
+      "name": "threejs-parallax-occlusion-mapping",
+      "description": "Build silhouette-aware parallax occlusion mapping in Three.js WebGPU and TSL. Use for height-field ray marching, relief UVs, clipped flat or curved silhouettes, inflated shells, self-shadowing, relief-aware shadow depth, and height-derived normals."
+    },
+    "skills/threejs-precipitation-surfaces": {
+      "name": "threejs-precipitation-surfaces",
+      "description": "Build coupled precipitation and affected surfaces in Three.js. Use for falling snow, snow accumulation, model snow caps, wet asphalt puddles, procedural ripple normals, splash flipbooks, rain streaks, shared weather envelopes, and surface wetness or coverage transitions."
+    },
+    "skills/threejs-procedural-animation": {
+      "name": "threejs-procedural-animation",
+      "description": "Build advanced procedural animation in Three.js. Use for launch kinematics, gravity turns, staging, spin docking, target-frame decomposition, spring-follow motion, rotating-frame alignment, peeling debris, analytic transform timelines, frame-rate-independent response, and quaternion control."
+    },
+    "skills/threejs-procedural-architecture": {
+      "name": "threejs-procedural-architecture",
+      "description": "Build authored procedural buildings, architectural kits, and composed architectural ornament and relief in Three.js. Use for massing grammars, exposed-edge analysis, façade bays, full-thickness walls with cut openings, curved-wall trims, classical orders, recessed portals, pier-buttresses, spandrel…"
+    },
+    "skills/threejs-procedural-fields": {
+      "name": "threejs-procedural-fields",
+      "description": "Build coherent procedural scalar and vector fields for Three.js materials and geometry. Use for terrain, planets, wear, biomes, clouds, water masks, displacement, roughness, normals, domain warping, and any visual where several channels must derive from shared causes."
+    },
+    "skills/threejs-procedural-geometry": {
+      "name": "threejs-procedural-geometry",
+      "description": "Build well-crafted production procedural meshes in Three.js. Use for complete hard-surface assemblies and humanoid robots, profile extrusion, parameter-curve and spine lofts, pillow panels, exact polygon cuts, inset, revolve, sweep, solidify, bevels and fillets, shell thickness, direct-topology…"
+    },
+    "skills/threejs-procedural-materials": {
+      "name": "threejs-procedural-materials",
+      "description": "Author production procedural materials in Three.js. Use for simulated paper burning with coupled sheet combustion and pyro fluids, luminescent jellyfish with simulated appendages and layered tissue optics, luminescent butterflies with articulated scale glints and finite wing emitters, hybrid…"
+    },
+    "skills/threejs-procedural-planets": {
+      "name": "threejs-procedural-planets",
+      "description": "Author procedural planetary bodies in Three.js. Use for spherical terrain, continents, ridges, craters, biome masks, coastlines, material variation, analytic normals, altitude LOD, and bodies that must hold up from orbit through close approach."
+    },
+    "skills/threejs-procedural-vegetation": {
+      "name": "threejs-procedural-vegetation",
+      "description": "Generate authored procedural trees, grass, ivy, flowers, and vegetation in Three.js or raw WebGPU. Use for surface-following vines, painted ivy paths, stylized or GPU grass, GPU-culled virtual flower fields, trunks, recursive branches, roots, canopies, leaf cards, species presets, deterministic…"
+    },
+    "skills/threejs-procedural-vfx": {
+      "name": "threejs-procedural-vfx",
+      "description": "Author production real-time VFX in Three.js. Use for filmic HDR lens-flare compositors, highlight-derived ghosts, field-angle pupil deformation, localized glare and bloom, raymarched aurora curtains, finite-footprint emissive slabs, uniform volume integration, equirectangular radiance probes,…"
+    },
+    "skills/threejs-raymarched-space-effects": {
+      "name": "threejs-raymarched-space-effects",
+      "description": "Build raymarched space phenomena in Three.js. Use for black-hole lensing, accretion disks, wormhole throat transits, curved-ray and null-geodesic integration, lensed celestial spheres, procedural star fields and galactic skies, relativistic-looking distortion, bounded volumetric structures, and GPU…"
+    },
+    "skills/threejs-reference-reading": {
+      "name": "threejs-reference-reading",
+      "description": "Decode a visual reference into a physically coherent Three.js 3D build plan. Use for translating photos, concept art, paintings, film stills, clips, or AI-generated images into physical element identities, construction methods, spatial connectivity, light direction, style-to-method rules,…"
+    },
+    "skills/threejs-screen-space-ambient-occlusion": {
+      "name": "threejs-screen-space-ambient-occlusion",
+      "description": "Implement a production GTAO path in Three.js. Use for native WebGPU/TSL GTAONode wired through builtinAOContext, half-resolution horizon sampling, reversed-depth reconstruction, bent-normal encoding, full-resolution bilateral reconstruction, masking sky and water to prevent horizon barcodes,…"
+    },
+    "skills/threejs-shadow-systems": {
+      "name": "threejs-shadow-systems",
+      "description": "Implement stable, scalable directional-shadow systems for Three.js. Use for large procedural worlds, city scenes, terrain, moving cameras, WebGPU/TSL shadow nodes, CSMShadowNode cascades, cached clipmaps, texel stabilization, tight depth-range bias and peter-panning fixes, static versus dynamic…"
+    },
+    "skills/threejs-skill-router": {
+      "name": "threejs-skill-router",
+      "description": "Route ambitious Three.js graphics work to the smallest expert skill set. Use for new visual experiences, graphics rewrites, reference matching, or requests spanning geometry, materials, atmosphere, shadows, temporal effects, and final image treatment."
+    },
+    "skills/threejs-spectral-ocean": {
+      "name": "threejs-spectral-ocean",
+      "description": "Build large procedural oceans and coast transitions in Three.js. Use for WebGPU/TSL FFT oceans, multi-cascade wavelength bands, coastal breakers, finite-volume shallow-water beach waves, signed-distance coastlines, shallow-water swash films, wet-sand transitions, rock-impact spray, stylized…"
+    },
+    "skills/threejs-temporal-stability": {
+      "name": "threejs-temporal-stability",
+      "description": "Keep Three.js scenes crisp and artifact-free in motion, not only in converged stills. Use for antialiasing strategy (MSAA and specular AA versus TAA smear), stochastic and amortised raymarching contracts, full-quality still paths, screen-space guard bands, update-rate parity for moving shadows and…"
+    },
+    "skills/threejs-temporal-surfaces": {
+      "name": "threejs-temporal-surfaces",
+      "description": "Build view-aligned and screen-space surface effects in Three.js. Use for touch-history frost and thaw, ping-pong accumulation, reduced-resolution blur, crystalline masks, two-scale refraction, and procedural rain droplets that refract and blur a background through wet glass."
+    },
+    "skills/threejs-terrain-and-landscapes": {
+      "name": "threejs-terrain-and-landscapes",
+      "description": "Build non-orbital Three.js terrain, geological rock and cliffs, dunes, snowfields, built-to-ground foundations, and continuous near-to-horizon world layers. Use for jointed rock strata, height-matched cliff displacement, scree and talus, sand dunes, slope-driven snow, terraces and retaining walls,…"
+    },
+    "skills/threejs-visual-validation": {
+      "name": "threejs-visual-validation",
+      "description": "Validate advanced Three.js graphics as authored systems rather than subjective screenshots. Use for fixed-view visual contracts, per-layer isolation and gap attribution, quantitative region/local-contrast/glow/horizon-barcode measurements (measure.py), 0.3 px visual flicker sweeps, single-sided…"
+    },
+    "skills/threejs-volumetric-clouds": {
+      "name": "threejs-volumetric-clouds",
+      "description": "Implement volumetric cloud systems in Three.js. Use for weather-driven density, bounded raymarching, shape/detail erosion, vertical profiles, lighting cones, silver lining, temporal reconstruction, cloud shadows, multiple layers, and scalable quality modes."
+    },
+    "skills/threejs-water-optics": {
+      "name": "threejs-water-optics",
+      "description": "Build production analytic and bounded water in Three.js. Use for luminescent shallow-water rivers with coupled flow, bioluminescent excitation, advected foam and RGB caustics, photoreal shallow water with gravity-capillary FFT waves, dispersive caustics and diffraction glare, shared multi-wave…"
+    }
+  }
+}

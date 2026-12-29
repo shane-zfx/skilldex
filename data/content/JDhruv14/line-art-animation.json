@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "skills/line-art-animation": {
+      "name": "line-art-animation",
+      "description": "Build animated line-art components in SVG and TypeScript — thin ink lines on paper, people and animals that walk, run, cycle and react, scenes with wind, lit windows and a day/night cycle, exported to video if needed. Use this whenever someone asks for a line art (or ink, pen, doodle, hand-drawn)…"
+    }
+  }
+}

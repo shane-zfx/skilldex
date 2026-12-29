@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/afcc-setup-coordinate": {
+      "name": "afcc-setup-coordinate",
+      "description": "Orchestrates end-to-end headless setup of Agentforce Contact Center (AFCC) on a Salesforce org. Scans the org first, presents a delta plan for approval, then sequentially provisions demo users, Omni-Channel base settings, a human queue with routing config and members, presence statuses, permission…"
+    },
+    "skills/agentforce-architecture-analyze": {
+      "name": "agentforce-architecture-analyze",
+      "description": "Declared architecture snapshot for one Agentforce agent: planner, topics, actions, flows, Apex, prompt templates, and NGA plugins. Renders a human-readable architecture document and Mermaid invocation graph from design-time metadata (not runtime audit rows). TRIGGER when user asks to describe,…"
+    },
+    "skills/agentforce-bot-upgrade": {
+      "name": "agentforce-bot-upgrade",
+      "description": "Use this skill to upgrade Einstein Bots into Agentforce agents end-to-end in a single pass, orchestrating per-bot Agent Spec generation, agentforce-generate authoring, and post-conversion .agent enhancements. TRIGGER when: user asks to migrate, upgrade, or convert one or more Einstein Bots…"
+    },
+    "skills/agentforce-d360-analyze": {
+      "name": "agentforce-d360-analyze",
+      "description": "Data Cloud 360° view of a single Agentforce session. TRIGGER when user asks to trace, inspect, summarize, or describe a specific Agentforce session by session id (Agent Session UUID `019d…` or MessagingSession id `0Mw…`). Also triggers on session discovery — find/list/search sessions by time,…"
+    },
+    "skills/agentforce-generate": {
+      "name": "agentforce-generate",
+      "description": "Author, review, audit, repair, optimize, debug, and deploy Agentforce Agent Script (.agent) source and AiAuthoringBundle metadata. TRIGGER for source-code reviews and health checks, including read-only audits with no requested edits; changes to actions, subagents, routing, state, source model…"
+    },
+    "skills/agentforce-hyperclassifier-configure": {
+      "name": "agentforce-hyperclassifier-configure",
+      "description": "Onboard a customer org and evaluate or improve Agentforce HyperClassifier routing descriptions against labeled utterances. TRIGGER for classifier evaluation, expected-versus-actual routing reports, repeated regressions, or description optimization with customer ECA authentication. DO NOT TRIGGER…"
+    },
+    "skills/agentforce-observe": {
+      "name": "agentforce-observe",
+      "description": "Analyze production Agentforce agent behavior using the Agentforce Analytics Foundations semantic model, session traces, and manage Agent Health Monitoring (AHM) alerts. TRIGGER when: user queries agent session data via the semantic model (SDM), STDM, or Data Cloud trace records; investigates…"
+    },
+    "skills/agentforce-offline-experimentation-run": {
+      "name": "agentforce-offline-experimentation-run",
+      "description": "Use this skill when users want to execute this workflow when a user wants to test how a different LLM model would handle existing Agentforce agent conversations. Trigger when users mention agentforce, offline, experimentation."
+    },
+    "skills/agentforce-persona-generate": {
+      "name": "agentforce-persona-generate",
+      "description": "Use to design an AI agent persona — identity, voice, tone, behavioral style, guardrails — and encode it into Agent Script (.agent files) or Agentforce Builder field values. Runs four sequenced phases (DRAFT, REFINE, SCORE, ENCODE) plus five spokes (NAME, FILL OUT, ADJUST, CHECKLIST, WORKSHOP).…"
+    },
+    "skills/agentforce-test": {
+      "name": "agentforce-test",
+      "description": "Write, run, and analyze structured test suites for Agentforce agents — functional AND security. TRIGGER when: user writes or modifies test spec YAML (AiEvaluationDefinition); runs sf agent test create, run, run-eval, or results commands; asks about test coverage strategy, metric selection, or…"
+    },
+    "skills/agentforce-voice-generate": {
+      "name": "agentforce-voice-generate",
+      "description": "Adapts Agentforce Agent Script for voice: migrates a chat agent, optimizes a voice agent, or drafts voice sample dialogs from requirements. Rewrites what the agent says and does and generates a voice-ready `.agent` from voice best practices, optionally published. Reads an optional Persona for the…"
+    },
+    "skills/agentforce-voice-readiness-analyze": {
+      "name": "agentforce-voice-readiness-analyze",
+      "description": "Audit a voice agent (Agentforce Agent Script, its Apex and Flows, permission sets, or a plain system prompt) for everything that goes wrong on a live phone call, then write a severity-ranked report with fixes, trade-offs and acceptance criteria. Input is the org and the agent name. Use when the…"
+    },
+    "skills/agentic-mobile-apps-create": {
+      "name": "agentic-mobile-apps-create",
+      "description": "Create an Agentic Mobile Apps (AMA) companion app: a mobile app whose only screen is a web view of a web app (usually a React site or UI bundle), either one the user already has or one being built in the same request. TRIGGER when the user says: \\\"make this web app a mobile app\\\", \\\"wrap my site in…"
+    },
+    "skills/automation-flow-generate": {
+      "name": "automation-flow-generate",
+      "description": "Generate Salesforce Flows (Screen, Autolaunched, Record-Triggered, Scheduled; flow XML/metadata). For every flow task, generation included, headless-360 is the first preference: if the `headless-360` MCP server is available (tools discover/describe/dispatch/dispatch_readonly), your first action…"
+    },
+    "skills/automation-sandbox-post-copy-config-generate": {
+      "name": "automation-sandbox-post-copy-config-generate",
+      "description": "Generates the JSON config file that the Salesforce sandbox post-copy automation tool consumes, from a customer SOP in any format (PDF, xlsx, csv, JSON, docx, Markdown, plain text, or a screenshot of an endpoint table). Use when the user asks to create, build, generate, produce, or convert a…"
+    },
+    "skills/automation-sandbox-post-copy-configure": {
+      "name": "automation-sandbox-post-copy-configure",
+      "description": "Apply a Salesforce sandbox post-copy automation JSON config against a target org. Use when the user asks to apply, run, execute, dry-run, or preview a post-copy or post-refresh config file (e.g. `post-copy-config.json`) against a sandbox — including activating/deactivating a Flow (PATCH…"
+    },
+    "skills/commerce-b2b-open-code-components-integrate": {
+      "name": "commerce-b2b-open-code-components-integrate",
+      "description": "Integrate Salesforce B2B Commerce open source components from GitHub into B2B Commerce stores. Use when users mention \\\"integrate open code components\\\", \\\"open source B2B commerce\\\", \\\"add open code components\\\", \\\"forcedotcom/b2b-commerce-open-source-components\\\", or want to add open source…"
+    },
+    "skills/commerce-b2b-open-code-components-replace": {
+      "name": "commerce-b2b-open-code-components-replace",
+      "description": "Replace OOTB (out-of-the-box) B2B Commerce components with open source equivalents in site metadata content.json files, or look up the equivalent open code `site:` component for OOTB definitions. Use when users mention \\\"replace OOTB components\\\", \\\"replace commerce components with open code\\\",…"
+    },
+    "skills/commerce-b2b-store-create": {
+      "name": "commerce-b2b-store-create",
+      "description": "Interactive workflow to create Commerce B2B Stores and retrieve storefront metadata. Use when users want to: create B2B Commerce stores, build Commerce storefronts, set up B2B stores from Vibes, retrieve Commerce metadata, deploy Commerce experiences, work with DigitalExperienceBundle for Commerce."
+    },
+    "skills/commerce-react-storefront-create": {
+      "name": "commerce-react-storefront-create",
+      "description": "Stand up the commerce-b2b-headless reference React storefront in a Salesforce B2B Commerce org, end to end — discover the org's WebStores, pick one, fill the four org-specific values (WebStore Id, BuyerGroup Id, buyer permission set group, Vite org alias), build + deploy the UI Bundle, assign the…"
+    },
+    "skills/consumer-goods-accruals-datakit-deploy": {
+      "name": "consumer-goods-accruals-datakit-deploy",
+      "description": "Use this skill to deploy the TPM Liability Accruals data kit end to end to a Salesforce org. Invoke when a customer or teammate wants to install the accrual engine, verify the Data Cloud connection, deploy the Data Kit components, and schedule the export and accrual calculation chain. Trigger…"
+    },
+    "skills/consumer-goods-promotion-bo-api-deploy": {
+      "name": "consumer-goods-promotion-bo-api-deploy",
+      "description": "Use to enable the Consumer Goods Cloud TPM Promotion Business Object (BO) API framework in a Salesforce org, interview the user for the custom Workflow Step they want to add, generate and deploy that Apex class, wire it into the create/update/copy workflows, and prove it end-to-end via headless…"
+    },
+    "skills/consumer-goods-rtr-datacloud-export-configure": {
+      "name": "consumer-goods-rtr-datacloud-export-configure",
+      "description": "Configure a Trade Promotion Management (TPM) org's RTR (Real Time Reporting) export pipeline to push promotion measures into Data Cloud (Data 360) for Trade Promotion Effectiveness (TPE) dashboards. Use when a customer or admin wants to set up the RTR export for Data Cloud measures, configure the…"
+    },
+    "skills/consumer-goods-sync-management-configure": {
+      "name": "consumer-goods-sync-management-configure",
+      "description": "Use this skill to set up Salesforce Consumer Goods (CG) Cloud Mobile Sync end-to-end for the Sync Management App managed package — it runs all three acts in order (Act 1 Setup Sync, Act 2 Assign Users, Act 3 Plan & Verify), not just installing the baseline, so a sales rep can see the day's planned…"
+    },
+    "skills/consumer-goods-tpe-dashboard-configure": {
+      "name": "consumer-goods-tpe-dashboard-configure",
+      "description": "End-to-end headless setup of Trade Promotion Effectiveness (TPE) dashboards for a Trade Promotion Management (TPM) Cloud org, covering tenant pairing checks, permission sets, SSOT and Tableau Next enablement, C360 SDM verification, the TPM Accruals data kit install, business-period export, RTR Data…"
+    },
+    "skills/consumer-goods-tpe-dashboard-custom-kpi-configure": {
+      "name": "consumer-goods-tpe-dashboard-custom-kpi-configure",
+      "description": "Customize the Trade Promotion Effectiveness (TPE) Analytics dashboards' generic KPI slots (Promotion Measure 1-3, Tactic Measure 1-2) with customer-chosen KPI measure codes and display names, without touching the shipped base model. Use when a customer/admin wants to \\\"customize TPE dashboards\\\",…"
+    },
+    "skills/consumer-goods-tpe-datakit-deploy": {
+      "name": "consumer-goods-tpe-datakit-deploy",
+      "description": "Deploy the TPM Accruals Data Kit components specifically required for Trade Promotion Effectiveness (TPE) dashboards. Use when a customer or admin wants to install or deploy the TPM data kit for TPE dashboards, or as a delegated step from consumer-goods-tpe-dashboard-configure. Do not use this…"
+    },
+    "skills/crm-analytics-wave-generate": {
+      "name": "crm-analytics-wave-generate",
+      "description": "Use to build a Wave Recipe, deploy a CRM Analytics dataset or dashboard, or author the full CRMA asset stack — apps, Wave Recipes (.wdpr), datasets, and dashboards — against a connected Salesforce org via REST and Metadata APIs, without CRM Analytics Studio or Dashboard Builder. TRIGGER when: user…"
+    },
+    "skills/data360-ace-agent-configure": {
+      "name": "data360-ace-agent-configure",
+      "description": "Register and manage Salesforce Data 360 ACE (Agentic Context Engine) agents end to end — create/register, list and view, edit, deregister, enable context and memory (with a readiness check), and attach business context packs — all through the Data 360 MCP server. Use when the user wants to…"
+    },
+    "skills/data360-ace-telemetry-observe": {
+      "name": "data360-ace-telemetry-observe",
+      "description": "Monitor Salesforce Data 360 ACE (Agentic Context Engine) from Data Cloud telemetry: last-24h rates for context retrieval, memory and errors versus the 7-day average, with metric definitions and plain-language error meanings. Read-only; answers observability questions, it does not build dashboards.…"
+    },
+    "skills/data360-code-extension-generate": {
+      "name": "data360-code-extension-generate",
+      "description": "Create, develop, test, and deploy Data 360 (Data Cloud) Code Extensions with the sf CLI data-code-extension plugin and the salesforce-data-customcode Python SDK. Use this skill when creating or writing a code extension script or function (for example one that reads a DLO and writes a DLO), creating…"
+    },
+    "skills/data360-context-pack-generate": {
+      "name": "data360-context-pack-generate",
+      "description": "Author, review, and test Salesforce ACE Context Pack Markdown (.md) from a use case and dataspace schema. Use for Context Pack generation, reusable pack templates, parameter design, or diagnosing Markdown compilation. Deliver the Markdown content by default (inline, not written to host user…"
+    },
+    "skills/design-systems-slds-apply": {
+      "name": "design-systems-slds-apply",
+      "description": "Apply SLDS-compliant UI using the correct blueprints, styling hooks, utility classes, and icons. Use when building any UI that needs SLDS, choosing between Lightning Base Components and SLDS Blueprints, applying styling hooks for theming, using utility classes for layout and spacing, or selecting…"
+    },
+    "skills/design-systems-slds-validate": {
+      "name": "design-systems-slds-validate",
+      "description": "Audit Lightning Web Components for SLDS design-system compliance and produce a scored quality report. Runs the SLDS linter and analyzes CSS for theming hook usage and pairing, scoring SLDS findings across categories into an overall grade. Use when asked to \\\"score my component's SLDS\\\", \\\"SLDS…"
+    },
+    "skills/design-systems-slds2-migrate": {
+      "name": "design-systems-slds2-migrate",
+      "description": "Migrate Lightning Web Components from SLDS 1 to SLDS 2 by running the SLDS linter and fixing violations. Use this skill whenever users mention SLDS 2, SLDS uplift, linter violations, LWC token migration, class overrides, hardcoded CSS values that need SLDS hook replacement, or styling hook…"
+    },
+    "skills/dx-apexguru-scan": {
+      "name": "dx-apexguru-scan",
+      "description": "Run an ApexGuru performance scan on a Salesforce Apex project via the ApexGuru SFAP Scan API. Zips the project's Apex (any layout), submits it, polls to completion, decodes the base64 report, and presents performance antipattern violations (SOQL in loop, DML in loop, Schema.getGlobalDescribe(),…"
+    },
+    "skills/dx-app-analytics-query": {
+      "name": "dx-app-analytics-query",
+      "description": "ISV App Analytics metadata types — AppAnalyticsQueryRequest and AppAnalyticsSettings. Use this skill when the user asks about retrieving managed package usage data, configuring App Analytics simulation mode, querying subscriber snapshots, or understanding the AppAnalyticsQueryRequest lifecycle (New…"
+    },
+    "skills/dx-code-analyzer-configure": {
+      "name": "dx-code-analyzer-configure",
+      "description": "Set up, configure, and troubleshoot Salesforce Code Analyzer for any project. Handles installation, prerequisite checks, diagnosing broken setups, creating and editing code-analyzer.yml overrides, engine-specific settings, ignore patterns, severity overrides, and CI/CD pipeline setup. TRIGGER when:…"
+    },
+    "skills/dx-code-analyzer-custom-rule-create": {
+      "name": "dx-code-analyzer-custom-rule-create",
+      "description": "Create custom Code Analyzer rules for Regex (pattern matching), PMD (XPath/AST for Apex and metadata XML), and ESLint (LWC/JavaScript/TypeScript). Use when users want to enforce coding standards, ban patterns, detect hardcoded values, govern metadata, or add rules not in the built-in set. TRIGGER…"
+    },
+    "skills/dx-code-analyzer-run": {
+      "name": "dx-code-analyzer-run",
+      "description": "Run Salesforce Code Analyzer to scan code for security, performance, best practice, and code style violations. Supports all engines (PMD, ESLint, CPD, RetireJS, Flow, SFGE, ApexGuru), targets (files, folders, git diff), categories, and severities. Also handles post-scan exploration: filtering…"
+    },
+    "skills/dx-devops-conflict-resolve": {
+      "name": "dx-devops-conflict-resolve",
+      "description": "Use this skill to diagnose and resolve what blocks a DevOps Center promotion of a work item's feature branch: Git merge conflicts and deployment failures. DevOps Center is Git-backed, so overlapping metadata changes surface as merge conflicts against the target stage branch, resolved with git…"
+    },
+    "skills/dx-devops-pipeline-manage": {
+      "name": "dx-devops-pipeline-manage",
+      "description": "Use this skill to manage the full lifecycle of a DevOps Center pipeline — list all pipelines, get a single pipeline's details, create a new pipeline linked to a Git repository, add or remove stages, rename a stage, add or remove Salesforce environments on stages, attach or detach projects, and…"
+    },
+    "skills/dx-devops-project-manage": {
+      "name": "dx-devops-project-manage",
+      "description": "Use to list, view, or manage DevOps Center projects in a Salesforce org — show all projects, create a project, or update an existing project's name, description, or active status. Invoke to run sf devops project list on any listing request, or to create a project, set up a new pipeline foundation,…"
+    },
+    "skills/dx-devops-promote": {
+      "name": "dx-devops-promote",
+      "description": "Use this skill to drive the full DevOps Center promotion workflow for work items and pipeline stages — validate preconditions, prepare work items, optionally combine work items that share metadata, promote one or more work items or an entire stage to a target pipeline stage, and complete the…"
+    },
+    "skills/dx-devops-request-status": {
+      "name": "dx-devops-request-status",
+      "description": "Use this skill to poll the status of an asynchronous DevOps Center request — a promotion or deploy operation. Provide the request token returned by dx-devops-promote (the promote response) to check completion, monitor progress, or verify success or failure via sf devops request status. TRIGGER when…"
+    },
+    "skills/dx-devops-test-failures-analyze": {
+      "name": "dx-devops-test-failures-analyze",
+      "description": "Analyzes DevOps Center test failures and Code Analyzer violations in plain language — failure category, offending file/class/method/line, rule violated, fix direction, and prioritized improvement suggestions (test-code vs production-code) — then optionally creates a tracked fix WorkItem on explicit…"
+    },
+    "skills/dx-devops-test-pipeline-configure": {
+      "name": "dx-devops-test-pipeline-configure",
+      "description": "Configures DevOps Center pipeline testing infrastructure: enables a test provider so its suites become available, re-syncs a configured provider to pull in new suites, or creates a quality gate with rules on a stage. Routes by intent across three modes after running shared prerequisite checks and…"
+    },
+    "skills/dx-devops-test-suite-assignments-configure": {
+      "name": "dx-devops-test-suite-assignments-configure",
+      "description": "Recommends and manages DevOps Center test suite assignments for pipeline stages. Mode A analyzes a commit diff against assigned suite metadata to recommend relevant existing suites and flag coverage gaps (pure reasoning). Modes B-D assign a single suite, bulk-map multiple suites with a mandatory…"
+    },
+    "skills/dx-devops-test-suite-run": {
+      "name": "dx-devops-test-suite-run",
+      "description": "Runs DevOps Center test suites on a pipeline stage (Pre-Promote, Post-Promote, or Review event) end to end: triggers async execution via the Connect API after an explicit confirmation gate, then polls by runId at provider-specific intervals until it completes, fails, or times out, and hands results…"
+    },
+    "skills/dx-devops-work-item-manage": {
+      "name": "dx-devops-work-item-manage",
+      "description": "Use this skill to manage the full lifecycle of DevOps Center work items — list, create, update, commit changes, perform status transitions, and create pull requests. Update fields like subject, description, and status. Commit changes to work item branches, through the DevOps Center commit API or…"
+    },
+    "skills/dx-lifecycle-center": {
+      "name": "dx-lifecycle-center",
+      "description": "Org connections and deploys for Builder Central. USE THIS SKILL FIRST for: connect a new org, add an org, connect a sandbox, production, or OrgFarm org, log in to another org, list connected orgs, and any deploy, even a bare deploy. Connects an org as a deploy target through a sign-in link, never…"
+    },
+    "skills/dx-org-analyze": {
+      "name": "dx-org-analyze",
+      "description": "Compare two Salesforce orgs side-by-side and produce a comparison report with drift score, or analyze a single org to produce an inventory covering metadata components, org permissions, system permissions, profiles, installed packages, licenses, and org limits. Use this skill when the user wants to…"
+    },
+    "skills/dx-org-devhub-configure": {
+      "name": "dx-org-devhub-configure",
+      "description": "Enable Dev Hub on a Salesforce org, view its status and scratch org allocation, or read its current DevHubSettings preferences, using the Salesforce CLI (sf). Use when someone wants to turn on or enable Dev Hub, set up an org for scratch orgs or 2GP/unlocked packages, check whether Dev Hub is…"
+    },
+    "skills/dx-org-manage": {
+      "name": "dx-org-manage",
+      "description": "Use to EXECUTE Salesforce org operations immediately via the sf CLI (this skill runs them, it does NOT generate scripts): create scratch orgs (from edition, definition file, snapshot, or org shape), list/display/resume/delete scratch orgs, open orgs in browser. Trigger: 'create scratch org',…"
+    },
+    "skills/dx-org-permission-set-assign": {
+      "name": "dx-org-permission-set-assign",
+      "description": "ALWAYS USE THIS SKILL to assign permission sets to org users. Assign one or more permission sets to org users using the sf org assign permset command. TRIGGER when the user asks to assign, grant, give, add, or apply permission sets to users, admins, specific orgs, or specific users. Supports…"
+    },
+    "skills/dx-org-shape-manage": {
+      "name": "dx-org-shape-manage",
+      "description": "ALWAYS USE THIS SKILL to create, list, or delete org shapes. An org shape is a captured baseline configuration (features, limits, edition, and Metadata API settings) of a source org, without its data or metadata. Use when the user asks to create/make/take an org shape, capture or replicate an org's…"
+    },
+    "skills/dx-org-snapshot-manage": {
+      "name": "dx-org-snapshot-manage",
+      "description": "ALWAYS USE THIS SKILL to create, check the status of, list, or delete scratch org snapshots. A snapshot is a point-in-time copy of a scratch org's metadata AND data, referenced by name in the `snapshot` field of a scratch org definition file. Use when the user asks to create/take a snapshot, check…"
+    },
+    "skills/dx-org-switch": {
+      "name": "dx-org-switch",
+      "description": "Switches the active Salesforce org (default target-org) using the Salesforce CLI. Use whenever someone wants to change which org CLI commands run against — whether they say \\\"switch org\\\", \\\"change default org\\\", \\\"set my org to\\\", \\\"use alias\\\", \\\"point to\\\", or describe wanting to work against a…"
+    },
+    "skills/dx-org-trial-expiration-check": {
+      "name": "dx-org-trial-expiration-check",
+      "description": "Check when Salesforce orgs expire (or already expired) and what to do about it, for one org, the default org, or across all authenticated orgs, using the Salesforce CLI (sf). Use when the user asks about org or trial expiration, \\\"when does my trial expire\\\", \\\"is my trial org still active\\\", \\\"how…"
+    },
+    "skills/dx-packaging-convert-1gp-to-2gp-create": {
+      "name": "dx-packaging-convert-1gp-to-2gp-create",
+      "description": "Use this skill when users want to convert a managed-released 1GP package to a 2GP package with `sf package convert`, verify the converted package version and its code coverage, and optionally promote it to released. TRIGGER when: the user asks to convert a 1GP managed package to 2GP, create a…"
+    }
+  }
+}

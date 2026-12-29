@@ -1,0 +1,64 @@
+{
+  "skills": {
+    "skills/animated-chart": {
+      "name": "animated-chart",
+      "description": "Make a looping animated chart for LinkedIn or a newsletter in code with Claude Code. Bars that become a line, a number that counts up, a before and after. Every value stays exactly as given. Use when someone says \"animate my chart\", \"animated graph\", \"make my results move\", \"stat animation\" or…"
+    },
+    "skills/apple-launch-film": {
+      "name": "apple-launch-film",
+      "description": "Rebuild an Apple-style Mac launch film entirely in code with Claude Code. A thin menu bar, the black notch growing into widgets one scene at a time, full-screen gradient wallpapers and one short caption per scene. No screen recording, no After Effects. Use when someone says \"Apple-style launch\",…"
+    },
+    "skills/brand-intake": {
+      "name": "brand-intake",
+      "description": "The setup step every other skill in this pack reads. A short interview plus 3 to 5 reference frames becomes two files in your project, brand.md (who you are, what you sell, your assets) and MOTION.md (your colours, type, timing and motion rules), plus a rule in CLAUDE.md so Claude reads them before…"
+    },
+    "skills/launch-video": {
+      "name": "launch-video",
+      "description": "Make a 30-45 second product launch video in code with Claude Code, the kind SaaS companies post on launch day. One sentence split across scenes, real product screens with slow camera moves, a typed prompt, a proof beat and a clear call to action. Use when someone says \"launch video\", \"promo video…"
+    },
+    "skills/loop-cover": {
+      "name": "loop-cover",
+      "description": "Turn a newsletter or blog cover into a seamless looping GIF at 896 x 640, 180 frames at 20fps. Only the one element you name moves, the loop is rotated so frame 1 shows the finished picture, and the seam is measured, not eyeballed. Use when someone says \"animated cover\", \"make my cover move\",…"
+    },
+    "skills/milestone-reveal": {
+      "name": "milestone-reveal",
+      "description": "Make a 12-second looping milestone clip in code with Claude Code. Thousands of tiny points drift like a night sky, pull together into your real number (followers, subscribers, revenue, customers), a line draws underneath and the label settles in. Premium, not a party. Use when someone says…"
+    },
+    "skills/model-showdown": {
+      "name": "model-showdown",
+      "description": "Give the same motion brief to three AI models, keep each first try, render all three the same way and stack them into one comparison video with model names and logos. Makes a 16:9 side-by-side for a newsletter and a 1080 x 1920 stacked reel for Instagram and TikTok. Use when someone says \"compare…"
+    },
+    "skills/motion-brief-writer": {
+      "name": "motion-brief-writer",
+      "description": "Turns a rough idea for an animated graphic into a precise build brief for Claude Code, in your own brand. Asks for anything essential first (exact numbers, size, length, brand), keeps real results apart from sample data, and never invents a figure. Use when someone says \"brief this animation\",…"
+    },
+    "skills/motion-effects": {
+      "name": "motion-effects",
+      "description": "Build any of 16 premium motion effects from scratch in your own brand, as one 8-second looping HTML file with window.seek(seconds) so it exports frame-exact to MP4 or GIF. Interfaces (button to player, search to results, card to workspace, tabs to panels), data (chart morph, dashboard zoom, spring…"
+    },
+    "skills/motion-prompt-writer": {
+      "name": "motion-prompt-writer",
+      "description": "Write a complete 8-part Claude Motion prompt (The bar, Format, The one rule, Look, Motion, Never, Before you finish, The scene) for one short looping motion graphic, in your own brand. Takes your brand (a website screenshot, a logo, hex codes, or nothing for the Apple-style default) and one moment…"
+    },
+    "skills/newsletter-promo": {
+      "name": "newsletter-promo",
+      "description": "Turn a newsletter edition into a 12-20 second promo clip for LinkedIn, Instagram or X that drives people to read and subscribe. Hook question, three proof frames from the edition, then the newsletter name and where to read it. Use when someone says \"promo for my newsletter\", \"trailer for this…"
+    },
+    "skills/reel-export": {
+      "name": "reel-export",
+      "description": "Turn any horizontal or square motion video into a 1080 x 1920 Instagram Reel or TikTok that uploads cleanly. Headline and logos inside the safe zone, H.264, yuv420p, limited colour range, bt709, a silent audio track when there is no sound, and an ffprobe check before upload. Use when someone says…"
+    },
+    "skills/reference-to-motion": {
+      "name": "reference-to-motion",
+      "description": "Turn references you admire into a scene-by-scene Claude Motion prompt for your own topic and brand. Takes a video for the moves (screenshots, frames or a contact sheet of a reel or ad) and, optionally, a look reference for the style (a website, a brand, a moodboard). Use when someone says \"make me…"
+    },
+    "skills/title-sequence-3d": {
+      "name": "title-sequence-3d",
+      "description": "Make a cinematic 3D title sequence (8-15 seconds) in code with Claude Code and Three.js. A camera moves through a lit scene, such as a rainy street at night with brand names as neon signs, then a big question or title lands. Use when someone wants a scroll-stopping opener, a film-style intro, \"3D…"
+    },
+    "skills/vox-explainer": {
+      "name": "vox-explainer",
+      "description": "Make a short Vox-style documentary explainer (30-60 seconds) entirely in code with Claude Code. Torn paper, halftone texture, bold condensed type, motion on twos. Use when someone says \"make a Vox-style video\", \"explainer video about...\", \"why does X happen\", or wants a documentary-style motion…"
+    }
+  }
+}

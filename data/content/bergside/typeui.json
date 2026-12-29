@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "plugins/grok/typeui/skills/typeui": {
+      "name": "typeui",
+      "description": "Use TypeUI with Grok to access project design skills, brand kits, UI prompts, and layout variations through the TypeUI MCP server when creating or refining user interfaces."
+    },
+    "plugins/hermes/typeui/typeui_hermes/skills/typeui": {
+      "name": "typeui",
+      "description": "Use TypeUI with Hermes Agent to access project design skills, brand kits, UI prompts, and layout variations through the TypeUI MCP server when creating or refining user interfaces."
+    },
+    "plugins/openclaw/typeui/skills/typeui": {
+      "name": "typeui",
+      "description": "Use TypeUI with OpenClaw to access project design skills, brand kits, UI prompts, and layout variations through the TypeUI MCP server when creating or refining user interfaces."
+    },
+    "skills/fundamentals": {
+      "name": "typeui-fundamentals",
+      "description": "Universal UI/UX design principles covering visual hierarchy, interaction laws, typography foundations, and WCAG accessibility requirements. Use when making design decisions not covered by a specific design system, validating principle compliance, or resolving conflicts between aesthetics and…"
+    }
+  }
+}

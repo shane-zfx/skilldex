@@ -1,0 +1,132 @@
+{
+  "skills": {
+    "skills/ads-incrementality-check": {
+      "name": "ads-incrementality-check",
+      "description": "Test whether an ad campaign makes the phone ring or only takes credit for calls that would come anyway, using a planned pause and the business's own phone log as the denominator. Plans the pause window, cleans the call log into four daily measures, controls for season and day of week, reads before…"
+    },
+    "skills/ai-search": {
+      "name": "ai-search",
+      "description": "Checks whether ChatGPT, Perplexity, Gemini and Google's AI answers name and cite a business for the questions its buyers ask, scores that over the answers actually observed, finds why the winners win, fixes what's fixable on existing pages and listings, and monitors the result. Works for online…"
+    },
+    "skills/audience-research": {
+      "name": "audience-research",
+      "description": "Mine where your audience actually talks (reviews, Reddit, YouTube comments, communities) and produce two brand files, audience.md (segments, awareness, jobs-to-be-done, watering holes) and voc.md (verbatim pain/desire/objection language with sources). Use it before positioning or copy work, when…"
+    },
+    "skills/brand-voice": {
+      "name": "brand-voice",
+      "description": "Extracts or builds a falsifiable brand voice profile, backed by verbatim evidence from the brand's real content, that every other content skill reads, so output sounds like the brand instead of a model. Use when starting a project, when copy sounds generic or AI-written, when output must match a…"
+    },
+    "skills/competitive-intel": {
+      "name": "competitive-intel",
+      "description": "Tear down 3-6 competitors with parallel research agents (homepage messaging, pricing, ads they pay to run, lead magnets, launches, AI-citation presence) and synthesize the exploitable gaps into ./brand/competitors.md. Use when you need to know what competitors actually say and sell before…"
+    },
+    "skills/content-atomizer": {
+      "name": "content-atomizer",
+      "description": "Turns one piece of finished content (blog post, newsletter, podcast, video) into platform-native social assets for the 2-3 platforms the brand actually operates, with depth on a few platforms instead of rephrased spray across eight. Use when source content exists and needs distribution, when a…"
+    },
+    "skills/creative": {
+      "name": "creative",
+      "description": "AI creative production engine for product photos, product video, social graphics, talking heads, ad creative, and video ads cut from real or generated footage in code and rendered to MP4 for free, through one tiered pipeline with a vision-QA loop that looks at every asset before you see it. Ad…"
+    },
+    "skills/direct-response-copy": {
+      "name": "direct-response-copy",
+      "description": "Write copy that converts (landing pages, sales pages, emails, ads, headlines, CTAs) in the customer's own words, matched to the ad or email that sends the traffic. A claim gate keeps every shipped line to verified facts (stronger ideas go on a To make this true list), and a private…"
+    },
+    "skills/email-sequences": {
+      "name": "email-sequences",
+      "description": "Build email (and text) sequences that turn leads into customers, including welcome, nurture, conversion, launch, re-engagement and post-purchase, plus local-service follow-ups (quote and treatment-plan follow-up, appointment reminders, review ask, seasonal reminder, win-back, missed-call text-back)…"
+    },
+    "skills/find-local-clients": {
+      "name": "find-local-clients",
+      "description": "For agencies and freelancers. Picks one trade and one town, gathers the businesses from free sources (search results, license lists, directories, the map pack checked by hand), and ranks who is losing the most customers, with a can-pay tier and the single biggest problem per business backed by…"
+    },
+    "skills/first-screen-check": {
+      "name": "first-screen-check",
+      "description": "Looks at a local business's site, or the page its ad opens, the way a customer sees it on a phone, and reports what the first screen is missing (the number with tap-to-call, the promise the ad made, the star rating and other proof, a way to book) plus the site faults that quietly break trust, as a…"
+    },
+    "skills/google-ads-tracking": {
+      "name": "google-ads-tracking",
+      "description": "Audit and repair the conversion signal in a local service business's Google Ads account so it counts the calls, phone taps, form fills and bookings that are real leads, and bids on them. Maps every path a lead takes, reads which conversion actions are primary and which goals actually bid, fixes the…"
+    },
+    "skills/google-business-profile": {
+      "name": "google-business-profile",
+      "description": "Audits a local business's Google Business Profile against the top 3 businesses in the map pack for its main service and city, ranks the gaps by what will bring in calls, and writes four weeks of Google posts from real jobs. Use when a business isn't showing up on Google Maps, wants its Google…"
+    },
+    "skills/keyword-research": {
+      "name": "keyword-research",
+      "description": "Maps what people search for and ask about a business as a topic map rather than a 5,000-row keyword list, using free autocomplete and Search Console first, covering both Google searches and the questions people put to AI assistants, going deep only on the topics worth acting on, and ending in…"
+    },
+    "skills/landing-page": {
+      "name": "landing-page",
+      "description": "Turn an offer into a shipped landing page with section architecture chosen by offer type and awareness level, a first screen that repeats the ad's promise word for word, a deployable build (single-file HTML or Next.js) with A/B variant routes, and an optional deploy; includes a teardown mode that…"
+    },
+    "skills/lead-magnet": {
+      "name": "lead-magnet",
+      "description": "Generate lead magnet concepts grounded in live competitor research, then BUILD the chosen one, including working interactive apps (quiz, calculator, instant quote, AI-graded audit) with a capture gate, as well as written guides and checklists. Covers info products, SaaS, agencies and local service…"
+    },
+    "skills/local-seo-plan": {
+      "name": "local-seo-plan",
+      "description": "Builds a decided 90-day local SEO plan. Weighs search demand against proof that the business does the work in each place, then delivers the one fix-first move, the complete ordered page list (URL, title tag, target week), a field-by-field Google profile checklist and a dated week-by-week calendar,…"
+    },
+    "skills/long-form-article": {
+      "name": "long-form-article",
+      "description": "Plans, researches and drafts one long guide (3,000 to 5,000 words) for an X Article, a LinkedIn article, a blog or a newsletter, with a point a reader could repeat, named and dated sources, a proven structure from the size of the gap to \"start this week\", copyable prompts or steps, an honest \"what…"
+    },
+    "skills/meta-ads": {
+      "name": "meta-ads",
+      "description": "Launch and verify Meta (Facebook and Instagram) ad campaigns end to end through the Marketing API. Covers the Business Manager permission chain, Special Ad Category rules, campaign creation that survives Meta's rejections, the steps that only exist in the browser, crop-safe creative, and pixel plus…"
+    },
+    "skills/newsletter": {
+      "name": "newsletter",
+      "description": "Write publication-ready newsletter editions, roundup, deep-dive, personal essay, curated links, news briefing, or hybrid, in the brand's voice, sourced from live pages, and informed by the list's own click data when an ESP key exists. Use it to draft an edition, pick a format, or answer newsletter…"
+    },
+    "skills/paid-ads": {
+      "name": "paid-ads",
+      "description": "Turn the ad-matrix into platform-ready paid campaigns (Meta, Google, LinkedIn, and TikTok ad copy plus creative briefs per matrix cell, campaign structure and budget judgment, UTM conventions, policy compliance, and results review with kill/scale/iterate math). Use when launching or managing paid…"
+    },
+    "skills/performance-review": {
+      "name": "performance-review",
+      "description": "Turn real performance data (pasted CSV exports, dashboard screenshots, or read-only API pulls from GSC, GA4, PostHog, Beehiiv and Kit) into an honest diagnosis, structured priors written to learnings.md, and 3-5 ranked next actions mapped to concrete skill invocations. Use after anything ships and…"
+    },
+    "skills/pitch-the-fix": {
+      "name": "pitch-the-fix",
+      "description": "For agencies and freelancers. Finds the owner of a local business, then writes a short cold email about ONE thing that's broken (with the evidence from their own phone screen or their own ad), offers one scoped fix with a way to show it worked, and plans two follow-ups. Includes a fix menu an…"
+    },
+    "skills/positioning-angles": {
+      "name": "positioning-angles",
+      "description": "Find the angle and the offer that make something sell. Researches what competitors say and pay to say, mines their bad reviews for the fears nobody answers, reads how jaded the market is, then writes 3-5 angles with one starred. Shipped lines use only verified facts, and a stronger idea the…"
+    },
+    "skills/programmatic-seo": {
+      "name": "programmatic-seo",
+      "description": "Validate, build, and ship a programmatic SEO library (one template × one dataset → 50-500 pages that each earn their existence with unique data). Use when a keyword pattern repeats across a modifier set (x for [industry], [city] x, x vs y, x alternatives, x integrations) and pages should be…"
+    },
+    "skills/reviews": {
+      "name": "reviews",
+      "description": "Finds where a local business's Google reviews stall against the top 3 in the map pack (new reviews in the last 90 days, unanswered reviews, a thin profile), drafts the owner replies in the business's voice, mines rivals' reviews for the complaints worth promising against, and sets up the ask after…"
+    },
+    "skills/seo-content": {
+      "name": "seo-content",
+      "description": "Write publication-ready articles that earn classic rankings AND AI-surface citations (AI Overviews, ChatGPT search, Perplexity) while reading like a human expert wrote them. Use when turning a keyword or content brief into an actual piece. It scrapes the live SERP with parallel agents, captures who…"
+    },
+    "skills/service-area-pages": {
+      "name": "service-area-pages",
+      "description": "Writes town and service-area pages for a local business that each say something true and specific about that town, folds the towns that can't into one honest areas-we-serve page, and checks the set for duplicates before anything ships. Use when a plumber, roofer, HVAC company or other service-area…"
+    },
+    "skills/site-audit": {
+      "name": "site-audit",
+      "description": "Crawls a website the way Google and the AI crawlers see it and returns a short, ranked fix list in plain words. It covers pages blocked from Google, noindex and canonical mistakes, AI crawlers blocked in robots.txt or at the CDN, sitemap health, broken links, duplicate and thin pages, Core Web…"
+    },
+    "skills/social-content": {
+      "name": "social-content",
+      "description": "Writes original X and LinkedIn posts from the user's own best posts and real numbers, not generic hooks. Builds a per-user pattern library (what wins in their niche plus their own canon), then writes every post finished from the facts in hand (at most one fact flagged to verify), scores it…"
+    },
+    "skills/speed-to-lead": {
+      "name": "speed-to-lead",
+      "description": "Find the calls, forms and messages a business misses or answers too slowly, then set up the fix, covering missed-call text-back, after-hours handling, a follow-up cadence for open quotes, and one named owner for every callback. Works from a call log export and a spreadsheet; the phone system's own…"
+    },
+    "skills/start-here": {
+      "name": "start-here",
+      "description": "The front door of Boring Marketing Skills. Reads any business (SaaS, online, creator, agency or local) from its site and what its customers say in about 3 minutes, writes the brand files every other skill uses, and routes any marketing request to the right skill or workflow, including the…"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "skills": {
+    "skills/datamodel-code-generator": {
+      "name": "datamodel-code-generator",
+      "description": "Use this skill when the user wants Python data models, Pydantic models, dataclasses, TypedDicts, msgspec structs, or type-safe Python classes generated from OpenAPI, AsyncAPI, JSON Schema, GraphQL, JSON/YAML/CSV sample data, MCP tool schemas, Protocol Buffers, XML Schema, Apache Avro, or existing…"
+    }
+  }
+}

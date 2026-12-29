@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".agents/skills/api-design": {
+      "name": "api-design",
+      "description": "生产级 API 的 REST API 设计模式，包括资源命名、状态码、分页、过滤、错误响应、版本控制和速率限制。"
+    },
+    ".agents/skills/article-writing": {
+      "name": "article-writing",
+      "description": "撰写文章、指南、博客、教程、时事通讯等长篇内容，并根据提供的示例或品牌指南呈现独特的语言风格。当用户需要篇幅超过一段的精炼文字，且重视风格一致性、结构和可信度时，请使用此技能。"
+    },
+    "skills/api-design": {
+      "name": "api-design",
+      "description": "生产级 API 的 REST API 设计模式，包括资源命名、状态码、分页、过滤、错误响应、版本控制和速率限制。"
+    },
+    "skills/article-writing": {
+      "name": "article-writing",
+      "description": "编写文章、指南、博客帖子、教程、新闻通讯（newsletter）以及其他长篇内容。这些内容具有从提供的示例或品牌指南中提取出的独特语气。当用户需要比段落更长的精美文案，且对语气一致性、结构和可信度有要求时，请使用此技能（Skill）。"
+    },
+    "skills/autonomous-loops": {
+      "name": "autonomous-loops",
+      "description": "自主运行 Claude Code 循环的模式与架构 —— 从简单的顺序流水线到 RFC 驱动的多智能体 DAG 系统。"
+    },
+    "skills/backend-patterns": {
+      "name": "backend-patterns",
+      "description": "后端架构模式、API 设计、数据库优化以及针对 Node.js、Express 和 Next.js API 路由的服务端最佳实践。"
+    },
+    "skills/clickhouse-io": {
+      "name": "clickhouse-io",
+      "description": "ClickHouse 数据库模式、查询优化、分析以及高性能分析负载的数据工程最佳实践。"
+    },
+    "skills/coding-standards": {
+      "name": "coding-standards",
+      "description": "适用于 TypeScript、JavaScript、React 和 Node.js 开发的通用编码标准、最佳实践和模式。"
+    },
+    "skills/configure-ecc": {
+      "name": "configure-ecc",
+      "description": "Everything Claude Code 的交互式安装程序 —— 引导用户选择并将技能（Skills）和规则（Rules）安装到用户级或项目级目录，验证路径，并可选地优化已安装的文件。"
+    },
+    "skills/content-engine": {
+      "name": "content-engine",
+      "description": "为 X、LinkedIn、TikTok、YouTube、时事通讯（Newsletters）以及跨平台重用活动创建平台原生（platform-native）的内容系统。当用户需要社交帖子、推文串（threads）、脚本、内容日历，或将单一资源资产清晰地适配到多个平台时使用。"
+    },
+    "skills/content-hash-cache-pattern": {
+      "name": "content-hash-cache-pattern",
+      "description": "使用 SHA-256 内容哈希缓存高昂的文件处理结果 —— 与路径无关、自动失效且服务层分离。"
+    },
+    "skills/continuous-learning": {
+      "name": "continuous-learning",
+      "description": "Automatically extract reusable patterns from Claude Code sessions and save them as learned skills for future use."
+    },
+    "skills/continuous-learning-v2": {
+      "name": "continuous-learning-v2",
+      "description": "基于本能（Instinct）的学习系统，通过钩子（hooks）观察会话，创建带有置信度评分的原子本能，并将其演化为技能（Skills）、命令（Commands）或智能体（Agents）。v2.1 版本增加了项目作用域（project-scoped）的本能，以防止跨项目污染。"
+    },
+    "skills/cost-aware-llm-pipeline": {
+      "name": "cost-aware-llm-pipeline",
+      "description": "LLM API 使用成本优化模式——基于任务复杂度的模型路由、预算跟踪、重试逻辑和提示词缓存。"
+    },
+    "skills/cpp-coding-standards": {
+      "name": "cpp-coding-standards",
+      "description": "基于 C++ 核心指南 (isocpp.github.io) 的 C++ 编码规范。在编写、评审或重构 C++ 代码时使用，以强制执行现代、安全且地道的实践。"
+    },
+    "skills/cpp-testing": {
+      "name": "cpp-testing",
+      "description": "仅在编写/更新/修复 C++ 测试、配置 GoogleTest/CTest、诊断失败或不稳定的测试、或添加覆盖率/检测器（Sanitizers）时使用。"
+    },
+    "skills/database-migrations": {
+      "name": "database-migrations",
+      "description": "跨 PostgreSQL、MySQL 及常用 ORM（Prisma、Drizzle、Django、TypeORM、golang-migrate）的模式变更（schema changes）、数据迁移、回滚及零停机部署（zero-downtime deployments）的数据库迁移最佳实践。"
+    },
+    "skills/deployment-patterns": {
+      "name": "deployment-patterns",
+      "description": "Deployment workflows, CI/CD pipeline patterns, Docker containerization, health checks, rollback strategies, and production readiness checklists for web applications."
+    },
+    "skills/django-patterns": {
+      "name": "django-patterns",
+      "description": "Django 架构模式、使用 DRF 的 REST API 设计、ORM 最佳实践、缓存、信号（Signals）、中间件（Middleware）以及生产级 Django 应用。"
+    },
+    "skills/django-security": {
+      "name": "django-security",
+      "description": "Django 安全最佳实践，涵盖身份验证、授权、CSRF 防护、SQL 注入预防、XSS 预防以及安全部署配置。"
+    },
+    "skills/django-tdd": {
+      "name": "django-tdd",
+      "description": "使用 pytest-django 进行 Django 测试的策略、TDD 方法论、factory_boy、Mock 模拟、测试覆盖率以及测试 Django REST Framework API。"
+    },
+    "skills/django-verification": {
+      "name": "django-verification",
+      "description": "针对 Django 项目的验证循环：包含数据库迁移、代码检查、带覆盖率的测试、安全扫描，以及在发布或 PR 前的部署就绪检查。"
+    },
+    "skills/docker-patterns": {
+      "name": "docker-patterns",
+      "description": "用于本地开发、容器安全、网络、卷策略和多服务编排的 Docker 与 Docker Compose 模式。"
+    },
+    "skills/e2e-testing": {
+      "name": "e2e-testing",
+      "description": "Playwright E2E 测试模式、页面对象模型 (Page Object Model)、配置、CI/CD 集成、产物管理以及不稳定测试 (Flaky Test) 策略。"
+    },
+    "skills/eval-harness": {
+      "name": "eval-harness",
+      "description": "为 Claude Code 会话提供的正式评测框架，实现了评测驱动开发（EDD）原则"
+    },
+    "skills/foundation-models-on-device": {
+      "name": "foundation-models-on-device",
+      "description": "Apple FoundationModels 框架，用于设备端大语言模型（LLM）—— iOS 26+ 中的文本生成、配合 @Generable 的引导式生成、工具调用以及快照流式传输。"
+    },
+    "skills/frontend-patterns": {
+      "name": "frontend-patterns",
+      "description": "针对 React、Next.js、状态管理、性能优化及 UI 最佳实践的前端开发模式。"
+    },
+    "skills/frontend-slides": {
+      "name": "frontend-slides",
+      "description": "从头开始创建令人惊叹、动画丰富的 HTML 演示文稿，或通过转换 PowerPoint 文件生成。当用户想要构建演示文稿、将 PPT/PPTX 转换为网页版，或为演讲/路演创建幻灯片时使用。帮助非设计师通过视觉探索而非抽象选择来发现他们的审美。"
+    },
+    "skills/golang-patterns": {
+      "name": "golang-patterns",
+      "description": "编写稳健、高效且易于维护的 Go 应用程序的惯用模式、最佳实践和约定。"
+    },
+    "skills/golang-testing": {
+      "name": "golang-testing",
+      "description": "Go 测试模式，包括表格驱动测试、子测试、基准测试、模糊测试和测试覆盖率。遵循具有惯用 Go 实践的 TDD 方法论。"
+    },
+    "skills/investor-materials": {
+      "name": "investor-materials",
+      "description": "创建并更新路演 PPT（Pitch Decks）、一页纸简介（One-pagers）、投资备忘录（Investor Memos）、加速器申请（Accelerator Applications）、财务模型（Financial Models）以及融资材料。当用户需要面向投资者的文档、预测、资金用途表（Use-of-funds tables）、里程碑计划，或需要在多个融资资产之间保持内部一致性时，请使用此功能。"
+    },
+    "skills/investor-outreach": {
+      "name": "investor-outreach",
+      "description": "Draft cold emails, warm intro blurbs, follow-ups, update emails, and investor communications for fundraising. Use when the user wants outreach to angels, VCs, strategic investors, or accelerators and needs concise, personalized, investor-facing messaging."
+    },
+    "skills/iterative-retrieval": {
+      "name": "iterative-retrieval",
+      "description": "逐步优化上下文检索以解决子智能体（subagent）上下文问题的模式。"
+    },
+    "skills/java-coding-standards": {
+      "name": "java-coding-standards",
+      "description": "Spring Boot 服务的 Java 编码规范：命名、不可变性、Optional 使用、流（streams）、异常、泛型以及项目布局。"
+    },
+    "skills/jpa-patterns": {
+      "name": "jpa-patterns",
+      "description": "JPA/Hibernate 模式，涵盖 Spring Boot 中的实体设计、关系、查询优化、事务、审计、索引、分页和连接池。"
+    },
+    "skills/liquid-glass-design": {
+      "name": "liquid-glass-design",
+      "description": "iOS 26 灵动玻璃（Liquid Glass）设计系统 — 适用于 SwiftUI、UIKit 和 WidgetKit 的具有模糊、反射和交互式变形效果的动态玻璃材质。"
+    },
+    "skills/market-research": {
+      "name": "market-research",
+      "description": "执行市场研究（market research）、竞争分析、投资者尽职调查和行业情报，提供来源引用及面向决策的摘要。当用户需要市场规模估算、竞品对比、基金研究、技术扫描或为业务决策提供支持的研究时，请使用此技能。"
+    },
+    "skills/nutrient-document-processing": {
+      "name": "nutrient-document-processing",
+      "description": "使用 Nutrient DWS API 处理、转换、OCR、提取、脱敏、签名和填充文档。支持 PDF、DOCX、XLSX、PPTX、HTML 和图像。"
+    },
+    "skills/plankton-code-quality": {
+      "name": "plankton-code-quality",
+      "description": "使用 Plankton 实现编写时代码质量强制执行 —— 通过钩子在每次文件编辑时进行自动格式化、代码检查，并由 Claude 驱动自动修复。"
+    },
+    "skills/postgres-patterns": {
+      "name": "postgres-patterns",
+      "description": "PostgreSQL 数据库模式，用于查询优化、架构设计、索引和安全性。基于 Supabase 最佳实践。"
+    },
+    "skills/project-guidelines-example": {
+      "name": "project-guidelines-example",
+      "description": "基于真实生产应用程序的项目特定技能（Skill）模板示例。"
+    },
+    "skills/python-patterns": {
+      "name": "python-patterns",
+      "description": "构建健壮、高效且易于维护的 Python 应用程序的 Python 惯用法（Pythonic idioms）、PEP 8 标准、类型提示（Type hints）以及最佳实践。"
+    },
+    "skills/python-testing": {
+      "name": "python-testing",
+      "description": "使用 pytest、TDD 方法论、测试夹具（Fixtures）、模拟（Mocking）、参数化（Parametrization）以及覆盖率要求的 Python 测试策略。"
+    },
+    "skills/regex-vs-llm-structured-text": {
+      "name": "regex-vs-llm-structured-text",
+      "description": "在解析结构化文本时，用于在正则表达式（Regex）和大型语言模型（LLM）之间进行选择的决策框架——优先使用正则表达式，仅针对低置信度的边界情况引入 LLM。"
+    },
+    "skills/search-first": {
+      "name": "search-first",
+      "description": "Research-before-coding workflow. Search for existing tools, libraries, and patterns before writing custom code. Invokes the researcher agent."
+    },
+    "skills/security-review": {
+      "name": "security-review",
+      "description": "在添加身份验证、处理用户输入、操作机密信息、创建 API 接口或实现支付/敏感功能时使用此技能。提供全面的安全自查清单和模式。"
+    },
+    "skills/security-scan": {
+      "name": "security-scan",
+      "description": "使用 AgentShield 扫描您的 Claude Code 配置（.claude/ 目录）是否存在安全漏洞、配置错误和注入风险。检查项包括 CLAUDE.md、settings.json、MCP 服务器、钩子（Hooks）以及智能体（Agent）定义。"
+    },
+    "skills/skill-stocktake": {
+      "name": "",
+      "description": "用于对 Claude 技能（Skills）和命令进行质量审计。支持快速扫描（Quick Scan，仅针对变更的技能）和全面盘点（Full Stocktake）模式，并通过子智能体（subagent）进行顺序批处理评估。"
+    },
+    "skills/springboot-patterns": {
+      "name": "springboot-patterns",
+      "description": "Spring Boot 架构模式、REST API 设计、分层服务、数据访问、缓存、异步处理和日志记录。适用于 Java Spring Boot 后端开发。"
+    },
+    "skills/springboot-security": {
+      "name": "springboot-security",
+      "description": "Spring Boot 服务的身份验证/授权、校验、CSRF、机密管理、响应头、速率限制及依赖安全的 Spring Security 最佳实践。"
+    },
+    "skills/springboot-tdd": {
+      "name": "springboot-tdd",
+      "description": "使用 JUnit 5、Mockito、MockMvc、Testcontainers 和 JaCoCo 进行 Spring Boot 的测试驱动开发 (TDD)。在添加功能、修复 Bug 或进行重构时使用。"
+    },
+    "skills/springboot-verification": {
+      "name": "springboot-verification",
+      "description": "Spring Boot 项目验证循环：包含构建、静态分析、带覆盖率的测试、安全扫描，以及发布或 PR 前的差异审查。"
+    },
+    "skills/strategic-compact": {
+      "name": "strategic-compact",
+      "description": "Suggests manual context compaction at logical intervals to preserve context through task phases rather than arbitrary auto-compaction."
+    },
+    "skills/swift-actor-persistence": {
+      "name": "swift-actor-persistence",
+      "description": "Swift 中使用 actor 实现的线程安全数据持久化 —— 结合内存缓存与文件存储，从设计上消除数据竞争。"
+    },
+    "skills/swift-concurrency-6-2": {
+      "name": "swift-concurrency-6-2",
+      "description": "Swift 6.2 易用的并发（Approachable Concurrency）—— 默认单线程，使用 @concurrent 进行显式后台卸载，针对主执行角色（Main Actor）类型的隔离一致性。"
+    },
+    "skills/swift-protocol-di-testing": {
+      "name": "swift-protocol-di-testing",
+      "description": "基于协议的依赖注入（Protocol-based Dependency Injection），通过精简的协议和 Swift 测试框架（Swift Testing）来模拟文件系统、网络和外部 API，编写可测试的 Swift 代码。"
+    },
+    "skills/swiftui-patterns": {
+      "name": "swiftui-patterns",
+      "description": "SwiftUI 架构模式，使用 @Observable 进行状态管理，视图组合、导航、性能优化以及现代 iOS/macOS UI 最佳实践。"
+    },
+    "skills/tdd-workflow": {
+      "name": "tdd-workflow",
+      "description": "在编写新功能、修复 Bug 或重构代码时使用此技能。强制执行测试驱动开发（TDD），包括单元测试、集成测试和 E2E 测试，且覆盖率需达到 80% 以上。"
+    },
+    "skills/verification-loop": {
+      "name": "verification-loop",
+      "description": "Claude Code 会话的全方位验证系统。"
+    },
+    "skills/visa-doc-translate": {
+      "name": "visa-doc-translate",
+      "description": "将签证申请文件（图像）翻译成英文，并创建包含原文和译文的双语 PDF。"
+    }
+  }
+}

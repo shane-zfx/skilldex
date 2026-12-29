@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "plugins/claude-code/skills/openqodex": {
+      "name": "openqodex",
+      "description": "Code review for the current change, before it is pushed. One command runs the security, secret, dependency and lint scanners that fit the changed files, a separate reviewer that checks every scanner finding and is given every changed line, and prints a short receipt with the path of the full…"
+    },
+    "plugins/codex/skills/openqodex": {
+      "name": "openqodex",
+      "description": "Code review for the current change, before it is pushed. One command runs the security, secret, dependency and lint scanners that fit the changed files, a separate reviewer that checks every scanner finding and is given every changed line, and prints a short receipt with the path of the full…"
+    },
+    "skills/openqodex": {
+      "name": "openqodex",
+      "description": "Code review for the current change, before it is pushed. One command runs the security, secret, dependency and lint scanners that fit the changed files, a separate reviewer that checks every scanner finding and is given every changed line, and prints a short receipt with the path of the full…"
+    }
+  }
+}

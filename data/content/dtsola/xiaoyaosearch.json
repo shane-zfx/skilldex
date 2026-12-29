@@ -1,0 +1,32 @@
+{
+  "skills": {
+    ".claude/skills/better-icons": {
+      "name": "better-icons",
+      "description": "Use when working with icons in any project. Provides CLI for searching 200+ icon libraries (Iconify) and retrieving SVGs. Commands: `better-icons search <query>` to find icons, `better-icons get <id>` to get SVG. Also available as MCP server for AI agents."
+    },
+    ".claude/skills/code-review-expert": {
+      "name": "code-review-expert",
+      "description": "Expert code review of current git changes with a senior engineer lens. Detects SOLID violations, security risks, and proposes actionable improvements."
+    },
+    ".claude/skills/excalidraw-skill": {
+      "name": "excalidraw",
+      "description": "Use when user requests diagrams, flowcharts, architecture charts, or visualizations. Also use proactively when explaining systems with 3+ components, complex data flows, or relationships that benefit from visual representation. Generates .excalidraw files and exports to PNG/SVG via Kroki API or…"
+    },
+    ".claude/skills/frontend-design": {
+      "name": "frontend-design",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, or applications. Generates creative, polished code that avoids generic AI aesthetics."
+    },
+    ".claude/skills/remotion-best-practices": {
+      "name": "remotion-best-practices",
+      "description": "Best practices for Remotion - Video creation in React"
+    },
+    ".claude/skills/video-podcast-maker": {
+      "name": "video-podcast-maker",
+      "description": "Use when the user gives a topic and wants an automated video podcast created, or asks to learn visual design patterns from a reference video/image. Produces 4K video via research → script → TTS → Remotion → MP4 + BGM."
+    },
+    "skills/xiaoyao-search": {
+      "name": "xiaoyao-search",
+      "description": "小遥搜索 MCP 工具 - 本地文件智能搜索（语义/全文/图像/语音/混合搜索）"
+    }
+  }
+}

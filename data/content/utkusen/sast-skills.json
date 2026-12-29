@@ -1,0 +1,132 @@
+{
+  "skills": {
+    "sast-files/.agents/skills/sast-analysis": {
+      "name": "sast-analysis",
+      "description": "Perform codebase analysis and architecture mapping as the first phase of a security assessment. Explores the tech stack, frameworks, entry points, data flows, and trust boundaries. Outputs sast/architecture.md. Run this before any vulnerability detection skill. Use when asked to analyze a codebase…"
+    },
+    "sast-files/.agents/skills/sast-businesslogic": {
+      "name": "sast-businesslogic",
+      "description": "Detect business logic vulnerabilities in a codebase using a three-phase approach: threat modeling (domain analysis and attack scenarios), batched verify (check exploitable gaps in parallel subagents, 3 scenarios each), and merge (consolidate batch results). Covers price manipulation, workflow…"
+    },
+    "sast-files/.agents/skills/sast-fileupload": {
+      "name": "sast-fileupload",
+      "description": "Detect insecure file upload vulnerabilities in a codebase using a three-phase approach: discovery (find all upload sites), batched verify (check extension bypass and related issues in parallel subagents, 3 sites each), and merge (consolidate batch results). Requires sast/architecture.md (run…"
+    },
+    "sast-files/.agents/skills/sast-graphql": {
+      "name": "sast-graphql",
+      "description": "Detect GraphQL injection vulnerabilities in a codebase using a three-phase approach: recon (confirm GraphQL usage and find unsafe operation document assembly sites), batched verify (trace user input to those sites in parallel subagents, up to 3 candidate sites each), and merge (consolidate batch…"
+    },
+    "sast-files/.agents/skills/sast-hardcodedsecrets": {
+      "name": "sast-hardcodedsecrets",
+      "description": "Detect hardcoded sensitive data (API keys, access tokens, private keys, passwords, etc.) in publicly accessible code — frontend JavaScript, mobile apps, client-side bundles, and HTML templates. Uses a three-phase approach: recon (find secret candidates), batched verify (confirm real secrets in…"
+    },
+    "sast-files/.agents/skills/sast-idor": {
+      "name": "sast-idor",
+      "description": "Detect Insecure Direct Object Reference (IDOR) vulnerabilities in a codebase using a three-phase approach: recon (find candidates), batched verify (check authorization in parallel subagents, 3 candidates each), and merge (consolidate batch results). Checks endpoints for missing ownership or…"
+    },
+    "sast-files/.agents/skills/sast-jwt": {
+      "name": "sast-jwt",
+      "description": "Detect insecure JWT (JSON Web Token) implementations in a codebase using a two-phase approach: first map all JWT issuance and verification sites to understand the token lifecycle and signing configuration, then check each verification site for exploitable weaknesses such as algorithm confusion,…"
+    },
+    "sast-files/.agents/skills/sast-missingauth": {
+      "name": "sast-missingauth",
+      "description": "Detect missing authentication and broken function-level authorization vulnerabilities in a codebase using a three-phase approach: recon (map endpoints and the role/permission system), batched verify (check auth/authz in parallel subagents, 3 endpoints each), and merge (consolidate batch results).…"
+    },
+    "sast-files/.agents/skills/sast-pathtraversal": {
+      "name": "sast-pathtraversal",
+      "description": "Detect path traversal vulnerabilities in a codebase using a three-phase approach: recon (find file-loading sinks with dynamic paths), batched verify (trace user input and mitigations in parallel subagents, 3 sinks each), and merge (consolidate batch results). Requires sast/architecture.md (run…"
+    },
+    "sast-files/.agents/skills/sast-rce": {
+      "name": "sast-rce",
+      "description": "Detect Remote Code Execution (RCE) vulnerabilities in a codebase using a three-phase approach: recon (find dangerous execution sinks), batched verify (trace user input to sinks in parallel subagents, 3 sinks each), and merge (consolidate batch results). Covers OS command injection, eval-like sinks,…"
+    },
+    "sast-files/.agents/skills/sast-report": {
+      "name": "sast-report",
+      "description": "Consolidate all SAST vulnerability results from the sast/ folder into a single final report ranked by severity and confidentiality impact. Reads all *-results.md files and produces sast/final-report.md. Run after all vulnerability detection skills complete. Use when asked to generate a final…"
+    },
+    "sast-files/.agents/skills/sast-sqli": {
+      "name": "sast-sqli",
+      "description": "Detect SQL injection vulnerabilities in a codebase using a three-phase approach: recon (find unsafe SQL construction sites), batched verify (trace user input to those sites in parallel subagents, 3 sites each), and merge (consolidate batch results). Covers string concat, f-strings, unsafe ORM…"
+    },
+    "sast-files/.agents/skills/sast-ssrf": {
+      "name": "sast-ssrf",
+      "description": "Detect Server-Side Request Forgery (SSRF) vulnerabilities in a codebase using a three-phase approach: recon (find outbound call sites), batched verify (trace user input to destinations in parallel subagents, 3 sites each), and merge (consolidate batch results). Requires sast/architecture.md (run…"
+    },
+    "sast-files/.agents/skills/sast-ssti": {
+      "name": "sast-ssti",
+      "description": "Detect Server-Side Template Injection (SSTI) vulnerabilities in a codebase using a three-phase approach: recon (find template rendering sites that use dynamic strings), batched verify (trace user input to those sites in parallel subagents, 3 candidates each), and merge (consolidate batch results).…"
+    },
+    "sast-files/.agents/skills/sast-xss": {
+      "name": "sast-xss",
+      "description": "Detect Cross-Site Scripting (XSS) vulnerabilities in a codebase using a three-phase approach: recon (find HTML/JS/DOM sink sites), batched verify (trace user input to sinks in parallel subagents, 3 sink sites each), and merge (consolidate batch results). Requires sast/architecture.md (run…"
+    },
+    "sast-files/.agents/skills/sast-xxe": {
+      "name": "sast-xxe",
+      "description": "Detect XML External Entity (XXE) vulnerabilities in a codebase using a three-phase approach: recon (find XML parsing sites without external-entity hardening), batched verify (trace user input to each site in parallel subagents, 3 sites each), and merge (consolidate batch results). Requires…"
+    },
+    "sast-files/.claude/skills/sast-analysis": {
+      "name": "sast-analysis",
+      "description": "Perform codebase analysis and architecture mapping as the first phase of a security assessment. Explores the tech stack, frameworks, entry points, data flows, and trust boundaries. Outputs sast/architecture.md. Run this before any vulnerability detection skill. Use when asked to analyze a codebase…"
+    },
+    "sast-files/.claude/skills/sast-businesslogic": {
+      "name": "sast-businesslogic",
+      "description": "Detect business logic vulnerabilities in a codebase using a three-phase approach: threat modeling (domain analysis and attack scenarios), batched verify (check exploitable gaps in parallel subagents, 3 scenarios each), and merge (consolidate batch results). Covers price manipulation, workflow…"
+    },
+    "sast-files/.claude/skills/sast-fileupload": {
+      "name": "sast-fileupload",
+      "description": "Detect insecure file upload vulnerabilities in a codebase using a three-phase approach: discovery (find all upload sites), batched verify (check extension bypass and related issues in parallel subagents, 3 sites each), and merge (consolidate batch results). Requires sast/architecture.md (run…"
+    },
+    "sast-files/.claude/skills/sast-graphql": {
+      "name": "sast-graphql",
+      "description": "Detect GraphQL injection vulnerabilities in a codebase using a three-phase approach: recon (confirm GraphQL usage and find unsafe operation document assembly sites), batched verify (trace user input to those sites in parallel subagents, up to 3 candidate sites each), and merge (consolidate batch…"
+    },
+    "sast-files/.claude/skills/sast-hardcodedsecrets": {
+      "name": "sast-hardcodedsecrets",
+      "description": "Detect hardcoded sensitive data (API keys, access tokens, private keys, passwords, etc.) in publicly accessible code — frontend JavaScript, mobile apps, client-side bundles, and HTML templates. Uses a three-phase approach: recon (find secret candidates), batched verify (confirm real secrets in…"
+    },
+    "sast-files/.claude/skills/sast-idor": {
+      "name": "sast-idor",
+      "description": "Detect Insecure Direct Object Reference (IDOR) vulnerabilities in a codebase using a three-phase approach: recon (find candidates), batched verify (check authorization in parallel subagents, 3 candidates each), and merge (consolidate batch results). Checks endpoints for missing ownership or…"
+    },
+    "sast-files/.claude/skills/sast-jwt": {
+      "name": "sast-jwt",
+      "description": "Detect insecure JWT (JSON Web Token) implementations in a codebase using a two-phase approach: first map all JWT issuance and verification sites to understand the token lifecycle and signing configuration, then check each verification site for exploitable weaknesses such as algorithm confusion,…"
+    },
+    "sast-files/.claude/skills/sast-missingauth": {
+      "name": "sast-missingauth",
+      "description": "Detect missing authentication and broken function-level authorization vulnerabilities in a codebase using a three-phase approach: recon (map endpoints and the role/permission system), batched verify (check auth/authz in parallel subagents, 3 endpoints each), and merge (consolidate batch results).…"
+    },
+    "sast-files/.claude/skills/sast-pathtraversal": {
+      "name": "sast-pathtraversal",
+      "description": "Detect path traversal vulnerabilities in a codebase using a three-phase approach: recon (find file-loading sinks with dynamic paths), batched verify (trace user input and mitigations in parallel subagents, 3 sinks each), and merge (consolidate batch results). Requires sast/architecture.md (run…"
+    },
+    "sast-files/.claude/skills/sast-rce": {
+      "name": "sast-rce",
+      "description": "Detect Remote Code Execution (RCE) vulnerabilities in a codebase using a three-phase approach: recon (find dangerous execution sinks), batched verify (trace user input to sinks in parallel subagents, 3 sinks each), and merge (consolidate batch results). Covers OS command injection, eval-like sinks,…"
+    },
+    "sast-files/.claude/skills/sast-report": {
+      "name": "sast-report",
+      "description": "Consolidate all SAST vulnerability results from the sast/ folder into a single final report ranked by severity and confidentiality impact. Reads all *-results.md files and produces sast/final-report.md. Run after all vulnerability detection skills complete. Use when asked to generate a final…"
+    },
+    "sast-files/.claude/skills/sast-sqli": {
+      "name": "sast-sqli",
+      "description": "Detect SQL injection vulnerabilities in a codebase using a three-phase approach: recon (find unsafe SQL construction sites), batched verify (trace user input to those sites in parallel subagents, 3 sites each), and merge (consolidate batch results). Covers string concat, f-strings, unsafe ORM…"
+    },
+    "sast-files/.claude/skills/sast-ssrf": {
+      "name": "sast-ssrf",
+      "description": "Detect Server-Side Request Forgery (SSRF) vulnerabilities in a codebase using a three-phase approach: recon (find outbound call sites), batched verify (trace user input to destinations in parallel subagents, 3 sites each), and merge (consolidate batch results). Requires sast/architecture.md (run…"
+    },
+    "sast-files/.claude/skills/sast-ssti": {
+      "name": "sast-ssti",
+      "description": "Detect Server-Side Template Injection (SSTI) vulnerabilities in a codebase using a three-phase approach: recon (find template rendering sites that use dynamic strings), batched verify (trace user input to those sites in parallel subagents, 3 candidates each), and merge (consolidate batch results).…"
+    },
+    "sast-files/.claude/skills/sast-xss": {
+      "name": "sast-xss",
+      "description": "Detect Cross-Site Scripting (XSS) vulnerabilities in a codebase using a three-phase approach: recon (find HTML/JS/DOM sink sites), batched verify (trace user input to sinks in parallel subagents, 3 sink sites each), and merge (consolidate batch results). Requires sast/architecture.md (run…"
+    },
+    "sast-files/.claude/skills/sast-xxe": {
+      "name": "sast-xxe",
+      "description": "Detect XML External Entity (XXE) vulnerabilities in a codebase using a three-phase approach: recon (find XML parsing sites without external-entity hardening), batched verify (trace user input to each site in parallel subagents, 3 sites each), and merge (consolidate batch results). Requires…"
+    }
+  }
+}

@@ -50,13 +50,13 @@ npx skills add shane-zfx/skilldex
 
 自动收录的仓库要同时满足：
 
-1. star 数不低于 `config.json` 里的 `minStars`（默认 5000）；或者还没到这个数，但涨得很快：大约一周内新增不少于 `rising.gain` 个 star（默认 300）。不是 fork，没有归档；
+1. star 数不低于 `config.json` 里的 `minStars`（默认 1000），不是 fork，没有归档；
 2. 用话题（如 `agent-skills`、`claude-skills`）或名称、简介表明自己是 skill；
 3. 仓库里确实有 `SKILL.md` 或 `.claude-plugin/marketplace.json`，或者是一份 skill 清单。
 
-star 数不低于 `watchStars`（默认 1000）、满足第 2、3 条但不满足第 1 条的仓库，记在 [`data/watch.json`](data/watch.json) 这份观察名单里。它们不在网站上显示，star 数每天统计一次，涨得够快就自动收录。
+规则还支持收录“没到门槛但涨得很快”的仓库，默认关闭（`watchStars` 等于 `minStars`）。把 `watchStars` 设得比 `minStars` 低，两者之间、满足第 2、3 条的仓库就会记在 [`data/watch.json`](data/watch.json) 这份观察名单里，不在网站上显示；star 数每天统计一次，大约一周内新增不少于 `rising.gain`（默认 300）就自动收录。
 
-已收录的仓库被归档时会移出；跌到门槛以下、也不再上涨的同样移出（回到观察名单）。为了不在门槛附近反复进出，条目要明确掉出去才移除：低于 `minStars` 的 95%，并且一周新增少于 `rising.keep` 个 star（默认 100）。
+已收录的仓库被归档时会移出；跌到门槛以下、也不再上涨的同样移出。为了不在门槛附近反复进出，条目要明确掉出去才移除：低于 `minStars` 的 95%，并且一周新增少于 `rising.keep` 个 star（默认 100）。
 
 辅助收录是指作者自己提交 skill。这类条目不受 star 规则限制（`submissionMinStars`，默认 0），通过自动检查后直接收录，在网站上标注“辅助收录”，一周内由维护者复核。
 

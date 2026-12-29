@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".github/plugins/aks-skills/skills/aks-cost-optimization": {
+      "name": "aks-cost-optimization",
+      "description": "Analyze advanced AKS cost efficiency. WHEN: \\\"AKS NAP readiness\\\", \\\"AKS bin packing\\\", \\\"AKS node scaling bottleneck\\\", \\\"AKS blocked scale-down\\\", \\\"AKS storage cost\\\". DO NOT USE AS DIRECT ENTRY FOR: overall AKS cost assessments or rightsizing/VPA/CAS/Spot (azure-kubernetes);…"
+    },
+    ".github/plugins/aks-skills/skills/aks-gpu-inference": {
+      "name": "aks-gpu-inference",
+      "description": "Diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence. WHEN: 'Insufficient nvidia.com/gpu', GPU pod Pending, model-load OOM, DCGM/VRAM, KAITO Workspace not ready, or GPU autoscaling. DO NOT USE FOR: setup (airunway-aks-setup), non-GPU incidents (aks-troubleshooting),…"
+    },
+    ".github/plugins/aks-skills/skills/aks-known-issues": {
+      "name": "aks-known-issues",
+      "description": "Lookup documented AKS fixes only when the prompt includes an exact catalog signature and all of its qualifiers: VMCannotFitEphemeralOSDisk; NodePoolMcVersionIncompatible; 'NodeImageVersion is not accepted'; AKS SkuNotAvailable with size, location, and zone; ZonalAllocationFailed with insufficient…"
+    },
+    ".github/plugins/aks-skills/skills/aks-network-capture": {
+      "name": "aks-network-capture",
+      "description": "Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: \\\"capture packets on an AKS node\\\", \\\"take a pcap\\\", \\\"run tcpdump on AKS\\\", \\\"prove where packets drop\\\". Use for explicit packet-capture intent after read-only diagnostics, not general…"
+    },
+    ".github/plugins/aks-skills/skills/aks-troubleshooting": {
+      "name": "aks-troubleshooting",
+      "description": "Debug live Azure Kubernetes Service (AKS) incidents with a read-only, evidence-first investigation. WHEN: pod crashes or Pending, CrashLoopBackOff, OOMKilled, ImagePullBackOff, node NotReady, DNS or ingress failure, connectivity timeout, network policy, SNAT exhaustion, node-pool scaling blocked by…"
+    },
+    ".github/plugins/aks-skills/skills/azure-search-nav": {
+      "name": "azure-search-nav",
+      "description": "Builds an Azure portal deep link to a specific blade/menu item for supported Microsoft.ContainerService, Microsoft.Kubernetes, and Microsoft.Compute resources using the aks-search-direct-mid semantic search API. WHEN: 'find where in the Azure portal to do something', 'search the portal for an…"
+    },
+    ".github/plugins/azure-advisor/skills/azure-advisor": {
+      "name": "azure-advisor",
+      "description": "Use Azure Advisor. WHEN: \\\"show recommendations\\\", \\\"top Advisor actions\\\", \\\"prioritize recommendations\\\", \\\"service retirements\\\", \\\"update status\\\". Unused-resource discovery and Cost/IdleResources requests use azure-advisor-cost-optimization; generic Cost and cross-category requests stay here.…"
+    },
+    ".github/plugins/azure-advisor/skills/azure-advisor-actionability": {
+      "name": "azure-advisor-actionability",
+      "description": "Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT USE FOR: unused-resource discovery, savings or deletion prevalidation (use azure-advisor-cost-optimization)."
+    },
+    ".github/plugins/azure-advisor/skills/azure-advisor-cost-optimization": {
+      "name": "azure-advisor-cost-optimization",
+      "description": "Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: \\\"find unused Azure resources\\\", \\\"what resources am I paying for but no longer using\\\", \\\"idle-resource savings\\\", \\\"historical idle-resource savings\\\", \\\"are these idle resources…"
+    },
+    ".github/plugins/azure-cost/skills/cost-analysis": {
+      "name": "cost-analysis",
+      "description": "Analyze actual Azure spend, bill changes, and AKS or AI costs. WHEN: \\\"Azure cost breakdown\\\", \\\"most expensive resources\\\", \\\"why did my bill increase\\\", \\\"cost spike\\\", \\\"unexpected charge\\\", \\\"Cosmos DB charges\\\", \\\"Foundry model costs\\\", \\\"AKS cluster cost\\\", \\\"namespace cost\\\", \\\"enable AKS…"
+    },
+    ".github/plugins/azure-cost/skills/cost-estimation": {
+      "name": "cost-estimation",
+      "description": "Forecast Azure spend and price planned resources or workloads. WHEN: \\\"forecast Azure spending\\\", \\\"project next month cost\\\", \\\"compare forecast to my planning target\\\", \\\"how much will Azure cost\\\", \\\"estimate VM cost\\\", \\\"compare storage tiers\\\", \\\"compare Azure regions\\\", \\\"retail price\\\", \\\"EA…"
+    },
+    ".github/plugins/azure-cost/skills/cost-governance": {
+      "name": "cost-governance",
+      "description": "Govern Azure costs with budgets, alerts, tags, and policy restrictions. WHEN: \\\"Azure budget health\\\", \\\"configured budget overrun\\\", \\\"list Azure budgets\\\", \\\"create Azure budget\\\", \\\"budget alerts\\\", \\\"budget coverage\\\", \\\"missing CostCenter tags\\\", \\\"allowed VM SKUs\\\", \\\"allowed Azure regions\\\",…"
+    },
+    ".github/plugins/azure-cost/skills/cost-optimization": {
+      "name": "cost-optimization",
+      "description": "Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: \\\"optimize Azure costs\\\", \\\"reduce cloud spending\\\", \\\"rightsize resources\\\", \\\"find idle resources\\\", \\\"orphaned disk\\\", \\\"deleted VM still charged\\\", \\\"public IP still charging\\\", \\\"reservation utilization\\\",…"
+    },
+    ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-graph": {
+      "name": "azure-kusto-graph",
+      "description": "Build and query Kusto graphs from natural language. Covers transient graphs (make-graph), persistent graph models/snapshots, pattern matching (graph-match), shortest paths, connected components, and graph-to-table export. Generates the edges-first thinking: define edges, define node lookups, union,…"
+    },
+    ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql": {
+      "name": "azure-kusto-irql",
+      "description": "Compose IRQL (Incident Response Query Language) queries for Kusto cybersecurity investigations. Translates natural language hunting questions into composable IRQL pipelines using Get_*, Extract_*, and Enrich_* functions. WHEN: IRQL query, security hunt, threat hunting KQL, incident response query,…"
+    },
+    ".github/plugins/azure-kusto-graph-skills/skills/azure-kusto-irql-graph": {
+      "name": "azure-kusto-irql-graph",
+      "description": "Apply IRQL graph functions to KQL or IRQL query results for Kusto Explorer visualization. Generates Lift_To_Graph mappings and composes Graph_Render_View, Graph_Fold_By_Property, Extract_Node_*, Enrich_Node_*, and Enrich_Graph_* calls. Accepts a supplied query or limited basic natural-language…"
+    },
+    ".github/plugins/azure-local-skills/skills/azure-local": {
+      "name": "azure-local",
+      "description": "Plan, deploy, operate, and troubleshoot Azure Local (formerly Azure Stack HCI): sizing and prerequisites, Arc registration, lifecycle updates, workloads (Azure Local VMs, AKS on Azure Local, images, disks, logical networks), SDN and network security, and failure triage — starting read-only and…"
+    },
+    ".github/plugins/azure-local-skills/skills/azure-local-multi-rack": {
+      "name": "azure-local-multi-rack",
+      "description": "Plan, deploy, operate, and troubleshoot multi-rack (rack scale) deployments of Azure Local — preintegrated racks scaling to hundreds of machines, built on Network Fabric Controller, Cluster Manager, SAN storage, and managed network fabric. Use for the Microsoft.NetworkCloud and…"
+    },
+    ".github/plugins/azure-observability/skills/assess-observability-health": {
+      "name": "assess-observability-health",
+      "description": "Assess operational Azure application/resource or Foundry-agent health from supplied evidence or authorized telemetry: failed requests, runtime/tool errors and application latency. Return ranked findings and gaps read-only. Not resource creation, general coding fixes or deployment readiness. Direct…"
+    },
+    ".github/plugins/azure-observability/skills/connect-observability": {
+      "name": "connect-observability",
+      "description": "Find or connect an Azure application's or Foundry agent's telemetry for an explicit observability, monitoring, alerting, health or operational diagnosis request. Confirm source scope and task-specific telemetry access; not generic app connection, resource creation or deployment readiness.…"
+    },
+    ".github/plugins/azure-observability/skills/troubleshoot-observability": {
+      "name": "troubleshoot-observability",
+      "description": "Coordinate Azure observability troubleshooting for application or agent health, runtime failures, operational latency, telemetry, monitoring, alerts, evidence-backed fixes and recovery. Use for an end-to-end observability investigation or explicit instrumentation, collection or alerting guidance.…"
+    },
+    ".github/plugins/azure-observability/skills/verify-observability-fix": {
+      "name": "verify-observability-fix",
+      "description": "Verify operational incident recovery for Azure web/API or Foundry agents after an actual approved change, using supplied original/post-change evidence and agreed symptom/guardrail thresholds. Not generic code-fix validation, deployment readiness or resource creation. Conceptual questions need no…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-ai-agents-persistent-dotnet": {
+      "name": "azure-ai-agents-persistent-dotnet",
+      "description": "Azure AI Agents Persistent SDK for .NET. Low-level SDK for creating and managing AI agents with threads, messages, runs, and tools. Use for agent CRUD, conversation threads, streaming responses, function calling, file search, and code interpreter. Triggers: \"PersistentAgentsClient\", \"persistent…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-ai-document-intelligence-dotnet": {
+      "name": "azure-ai-document-intelligence-dotnet",
+      "description": "Azure AI Document Intelligence SDK for .NET. Extract text, tables, and structured data from documents using prebuilt and custom models. Use for invoice processing, receipt extraction, ID document analysis, and custom document models. Triggers: \"Document Intelligence\", \"DocumentIntelligenceClient\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-ai-openai-dotnet": {
+      "name": "azure-ai-openai-dotnet",
+      "description": "Azure OpenAI SDK for .NET. Client library for Azure OpenAI and OpenAI services. Use for chat completions, embeddings, image generation, audio transcription, and assistants. Triggers: \"Azure OpenAI\", \"AzureOpenAIClient\", \"ChatClient\", \"chat completions .NET\", \"GPT-4\", \"embeddings\", \"DALL-E\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-ai-projects-dotnet": {
+      "name": "azure-ai-projects-dotnet",
+      "description": "Azure AI Projects SDK for .NET. High-level client for Azure AI Foundry projects including agents, connections, datasets, deployments, evaluations, and indexes. Use for AI Foundry project management, versioned agents, and orchestration. Triggers: \"AI Projects\", \"AIProjectClient\", \"Foundry project\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-ai-voicelive-dotnet": {
+      "name": "azure-ai-voicelive-dotnet",
+      "description": "Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket communication. Use for voice assistants, conversational AI, real-time speech-to-speech, and voice-enabled chatbots. Triggers: \"voice live\", \"real-time voice\", \"VoiceLiveClient\", \"VoiceLiveSession\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-eventgrid-dotnet": {
+      "name": "azure-eventgrid-dotnet",
+      "description": "Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event Grid. Use for event-driven architectures, pub/sub messaging, CloudEvents, and EventGridEvents. Triggers: \"Event Grid\", \"EventGridPublisherClient\", \"CloudEvent\", \"EventGridEvent\", \"publish events…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-eventhub-dotnet": {
+      "name": "azure-eventhub-dotnet",
+      "description": "Azure Event Hubs SDK for .NET. Use for high-throughput event streaming: sending events (EventHubProducerClient, EventHubBufferedProducerClient), receiving events (EventProcessorClient with checkpointing), partition management, and real-time data ingestion. Triggers: \"Event Hubs\", \"event streaming\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-identity-dotnet": {
+      "name": "azure-identity-dotnet",
+      "description": "Azure Identity library for .NET. Authentication library for Azure SDK clients using Microsoft Entra ID. Use for DefaultAzureCredential, managed identity, service principals, and developer credentials. Triggers: \"Azure Identity\", \"DefaultAzureCredential\", \"ManagedIdentityCredential\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-maps-search-dotnet": {
+      "name": "azure-maps-search-dotnet",
+      "description": "Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, and weather data. Triggers: \"Azure Maps\", \"MapsSearchClient\", \"MapsRoutingClient\", \"MapsRenderingClient\", \"geocoding…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apicenter-dotnet": {
+      "name": "azure-mgmt-apicenter-dotnet",
+      "description": "Azure API Center SDK for .NET. Centralized API inventory management with governance, versioning, and discovery. Use for creating API services, workspaces, APIs, versions, definitions, environments, deployments, and metadata schemas. Triggers: \"API Center\", \"ApiCenterService\", \"ApiCenterWorkspace\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-apimanagement-dotnet": {
+      "name": "azure-mgmt-apimanagement-dotnet",
+      "description": "Azure Resource Manager SDK for API Management in .NET. Use for MANAGEMENT PLANE operations: creating/managing APIM services, APIs, products, subscriptions, policies, users, groups, gateways, and backends via Azure Resource Manager. Triggers: \"API Management\", \"APIM service\", \"create APIM\", \"manage…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-applicationinsights-dotnet": {
+      "name": "azure-mgmt-applicationinsights-dotnet",
+      "description": "Azure Application Insights SDK for .NET. Application performance monitoring and observability resource management. Use for creating Application Insights components, web tests, workbooks, analytics items, and API keys. Triggers: \"Application Insights\", \"ApplicationInsights\", \"App Insights\", \"APM\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-arizeaiobservabilityeval-dotnet": {
+      "name": "azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "description": "Azure Resource Manager SDK for Arize AI Observability and Evaluation (.NET). Use when managing Arize AI organizations \\non Azure via Azure Marketplace, creating/updating/deleting Arize resources, or integrating Arize ML observability \\ninto .NET applications. Triggers: \\\"Arize AI\\\", \\\"ML…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-botservice-dotnet": {
+      "name": "azure-mgmt-botservice-dotnet",
+      "description": "Azure Resource Manager SDK for Bot Service in .NET. Management plane operations for creating and managing Azure Bot resources, channels (Teams, DirectLine, Slack), and connection settings. Triggers: \"Bot Service\", \"BotResource\", \"Azure Bot\", \"DirectLine channel\", \"Teams channel\", \"bot management…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-fabric-dotnet": {
+      "name": "azure-mgmt-fabric-dotnet",
+      "description": "Azure Resource Manager SDK for Fabric in .NET. Use for MANAGEMENT PLANE operations: provisioning, scaling, suspending/resuming Microsoft Fabric capacities, checking name availability, and listing SKUs via Azure Resource Manager. Triggers: \"Fabric capacity\", \"create capacity\", \"suspend capacity\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-mongodbatlas-dotnet": {
+      "name": "azure-mgmt-mongodbatlas-dotnet",
+      "description": "Manage MongoDB Atlas Organizations as Azure ARM resources using Azure.ResourceManager.MongoDBAtlas SDK. Use when creating, updating, listing, or deleting MongoDB Atlas organizations through Azure Marketplace integration. This SDK manages the Azure-side organization resource, not Atlas…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-mgmt-weightsandbiases-dotnet": {
+      "name": "azure-mgmt-weightsandbiases-dotnet",
+      "description": "Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketplace. Use for creating W&B instances, managing SSO, marketplace integration, and ML observability. Triggers: \"Weights and Biases\", \"W&B\", \"WeightsAndBiases\", \"ML experiment tracking\", \"model registry\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-cosmosdb-dotnet": {
+      "name": "azure-resource-manager-cosmosdb-dotnet",
+      "description": "Azure Resource Manager SDK for Cosmos DB in .NET. Use for MANAGEMENT PLANE operations: creating/managing Cosmos DB accounts, databases, containers, throughput settings, and RBAC via Azure Resource Manager. NOT for data plane operations (CRUD on documents) - use Microsoft.Azure.Cosmos for that.…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-durabletask-dotnet": {
+      "name": "azure-resource-manager-durabletask-dotnet",
+      "description": "Azure Resource Manager SDK for Durable Task Scheduler in .NET. Use for MANAGEMENT PLANE operations: creating/managing Durable Task Schedulers, Task Hubs, and retention policies via Azure Resource Manager. Triggers: \"Durable Task Scheduler\", \"create scheduler\", \"task hub\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-mysql-dotnet": {
+      "name": "azure-resource-manager-mysql-dotnet",
+      "description": "Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: \"MySQL\", \"MySqlFlexibleServer\", \"MySQL Flexible Server\", \"Azure Database for MySQL\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-playwright-dotnet": {
+      "name": "azure-resource-manager-playwright-dotnet",
+      "description": "Azure Resource Manager SDK for Microsoft Playwright Testing in .NET. Use for MANAGEMENT PLANE operations: creating/managing Playwright Testing workspaces, checking name availability, and managing workspace quotas via Azure Resource Manager. NOT for running Playwright tests - use…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-postgresql-dotnet": {
+      "name": "azure-resource-manager-postgresql-dotnet",
+      "description": "Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: \"PostgreSQL\", \"PostgreSqlFlexibleServer\", \"PostgreSQL Flexible Server\",…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-redis-dotnet": {
+      "name": "azure-resource-manager-redis-dotnet",
+      "description": "Azure Resource Manager SDK for Redis in .NET. Use for MANAGEMENT PLANE operations: creating/managing Azure Cache for Redis instances, firewall rules, access keys, patch schedules, linked servers (geo-replication), and private endpoints via Azure Resource Manager. NOT for data plane operations…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-sql-dotnet": {
+      "name": "azure-resource-manager-sql-dotnet",
+      "description": "Azure Resource Manager SDK for Azure SQL in .NET. Use for MANAGEMENT PLANE operations: creating/managing SQL servers, databases, elastic pools, firewall rules, and failover groups via Azure Resource Manager. NOT for data plane operations (executing queries) - use Microsoft.Data.SqlClient for that.…"
+    },
+    ".github/plugins/azure-sdk-dotnet/skills/azure-search-documents-dotnet": {
+      "name": "azure-search-documents-dotnet",
+      "description": "Azure AI Search SDK for .NET (Azure.Search.Documents). Use for building search applications with full-text, vector, semantic, and hybrid search. Covers SearchClient (queries, document CRUD), SearchIndexClient (index management), and SearchIndexerClient (indexers, skillsets). Triggers: \"Azure Search…"
+    },
+    ".github/skills/applicationinsights-web-ts": {
+      "name": "applicationinsights-web-ts",
+      "description": "Instrument browser/web apps with the Application Insights JavaScript SDK (@microsoft/applicationinsights-web). Use for Real User Monitoring (RUM) — page views, clicks, AJAX/fetch dependencies, exceptions, custom events, and browser-side GenAI agent traces correlated to backend OpenTelemetry traces.…"
+    },
+    ".github/skills/cloud-solution-architect": {
+      "name": "cloud-solution-architect",
+      "description": "Transform the agent into a Cloud Solution Architect following Azure Architecture Center best practices. Use when designing cloud architectures, reviewing system designs, selecting architecture styles, applying cloud design patterns, making technology choices, or conducting Well-Architected…"
+    },
+    ".github/skills/continual-learning": {
+      "name": "continual-learning",
+      "description": "Guide for implementing continual learning in AI coding agents — hooks, memory scoping, reflection patterns. Use when setting up learning infrastructure for agents."
+    },
+    ".github/skills/copilot-sdk": {
+      "name": "copilot-sdk",
+      "description": "Build applications powered by GitHub Copilot using the Copilot SDK. Use when creating programmatic integrations with Copilot across Node.js/TypeScript, Python, Go, or .NET. Covers session management, custom tools, streaming, hooks, MCP servers, BYOK providers, session persistence, custom agents,…"
+    },
+    ".github/skills/debugview": {
+      "name": "debugview",
+      "description": "Sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output from the command line. USE FOR: capturing OutputDebugString output, kernel DbgPrint/KdPrint capture, boot-time debug logging, remote debug monitoring, filtering debug output by PID or…"
+    },
+    ".github/skills/entra-agent-id": {
+      "name": "entra-agent-id",
+      "description": "Microsoft Entra Agent ID (preview) for creating OAuth2-capable AI agent identities via Microsoft Graph beta API. Covers Agent Identity Blueprints, BlueprintPrincipals, Agent Identities, required permissions, sponsors, and Workload Identity Federation. Includes Microsoft Entra SDK for AgentID…"
+    },
+    ".github/skills/frontend-design-review": {
+      "name": "frontend-design-review",
+      "description": "Review and create distinctive, production-grade frontend interfaces with high design quality and design system compliance. Evaluates using three pillars: frictionless insight-to-action, quality craft, and trustworthy building. USE FOR: PR reviews, design reviews, accessibility audits, design system…"
+    },
+    ".github/skills/github-issue-creator": {
+      "name": "github-issue-creator",
+      "description": "Convert raw notes, error logs, voice dictation, or screenshots into crisp GitHub-flavored markdown issue reports. Use when the user pastes bug info, error messages, or informal descriptions and wants a structured GitHub issue. Supports images/GIFs for visual evidence."
+    },
+    ".github/skills/kql": {
+      "name": "kql",
+      "description": "KQL language expertise for writing correct, efficient Kusto Query Language queries. Covers syntax gotchas, join patterns, dynamic types, datetime pitfalls, regex patterns, serialization, memory management, result-size discipline, and advanced functions (geo, vector, graph). USE THIS SKILL whenever…"
+    },
+    ".github/skills/mcp-builder": {
+      "name": "mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP), Node/TypeScript (MCP SDK), or C#/.NET (Microsoft…"
+    },
+    ".github/skills/microsoft-docs": {
+      "name": "microsoft-docs",
+      "description": "Understand Microsoft technologies by querying official documentation. Use whenever the user asks how something works, wants tutorials, needs configuration options, limits, quotas, or best practices for any Microsoft technology (Azure, .NET, M365, Windows, Power Platform, etc.)—even if they don't…"
+    },
+    ".github/skills/podcast-generation": {
+      "name": "podcast-generation",
+      "description": "Generate AI-powered podcast-style audio narratives using Azure OpenAI's GPT Realtime Mini model via WebSocket. Use when building text-to-speech features, audio narrative generation, podcast creation from content, or integrating with Azure OpenAI Realtime API for real audio output. Covers full-stack…"
+    },
+    ".github/skills/skill-creator": {
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills for AI coding agents working with Azure SDKs and Microsoft Foundry services. Use when creating new skills or updating existing skills."
+    }
+  }
+}

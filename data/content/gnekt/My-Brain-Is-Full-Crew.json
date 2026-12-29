@@ -1,0 +1,116 @@
+{
+  "skills": {
+    "skills/contact-sync": {
+      "name": "contact-sync",
+      "description": "Sync a person to Apple Contacts. Searches by name/email, creates if missing, updates if info is incomplete. Designed to be called by the dispatcher after email interactions (drafting replies, processing emails) or on demand. Triggers: EN: \"sync contact\", \"add to contacts\", \"save contact\", \"update…"
+    },
+    "skills/create-agent": {
+      "name": "create-agent",
+      "description": "Create a new custom agent from scratch. Runs a 6-phase interview to understand purpose, capabilities, triggers, output format, and coordination rules, then generates the agent file. Triggers: EN: \"create a new agent\", \"custom agent\", \"I need a new agent\", \"build an agent\", \"new crew member\". IT:…"
+    },
+    "skills/deadline-radar": {
+      "name": "deadline-radar",
+      "description": "Unified timeline of all deadlines from emails, calendar, and vault. Groups by urgency (overdue, critical 48h, upcoming 7d, distant) with alert levels. Triggers: EN: \"deadline radar\", \"what are my deadlines\", \"this week's deadlines\", \"upcoming deadlines\". IT: \"scadenze\", \"radar scadenze\", \"le mie…"
+    },
+    "skills/deep-clean": {
+      "name": "deep-clean",
+      "description": "Extended vault cleanup: full audit PLUS stale content scan, outdated references, content quality review, redundant tags, broken external links, and template compliance. Triggers: EN: \"deep clean\", \"deep cleanup\", \"thorough cleanup\", \"the vault is a mess\". IT: \"pulizia profonda\", \"pulizia completa\",…"
+    },
+    "skills/defrag": {
+      "name": "defrag",
+      "description": "Weekly vault defragmentation. Runs a 5-phase structural audit: inbox hygiene, area completeness, project archival, MOC refresh, tag consistency, structure evolution, and generates a report. Triggers: EN: \"defragment the vault\", \"reorganize the vault\", \"structural maintenance\", \"vault defrag\",…"
+    },
+    "skills/email-triage": {
+      "name": "email-triage",
+      "description": "Scan and process unread emails. Scores by priority (VIP, urgency, deadlines), classifies, saves relevant emails as vault notes, and generates a triage report. Triggers: EN: \"check my email\", \"what's in my inbox\", \"process emails\", \"email triage\", \"anything urgent in email?\", \"save important…"
+    },
+    "skills/inbox-triage": {
+      "name": "inbox-triage",
+      "description": "Process all notes in 00-Inbox/: scan, classify by content, route to correct vault location, update MOCs, extract action items, and generate a daily digest. Triggers: EN: \"triage the inbox\", \"clean up the inbox\", \"sort my notes\", \"empty inbox\", \"file my notes\", \"process the inbox\". IT: \"smista…"
+    },
+    "skills/manage-agent": {
+      "name": "manage-agent",
+      "description": "Edit, update, or remove an existing custom agent. Shows current config and asks what to change. Also handles listing all custom agents. Triggers: EN: \"edit my agent\", \"update agent\", \"remove agent\", \"delete agent\", \"list agents\", \"show my agents\". IT: \"modifica il mio agente\", \"aggiorna agente\",…"
+    },
+    "skills/meeting-prep": {
+      "name": "meeting-prep",
+      "description": "Prepare a comprehensive brief for an upcoming meeting. Gathers participant context, related emails, past meeting notes, and vault references into a structured prep document. Triggers: EN: \"prepare for meeting\", \"meeting prep\", \"brief me for the meeting\", \"get ready for the call\". IT: \"prepara la…"
+    },
+    "skills/onboarding": {
+      "name": "onboarding",
+      "description": "First-time vault setup and onboarding. Guides the user through a multi-phase conversation to collect preferences, life areas, integrations, and creates the full vault structure. Triggers: EN: \"initialize the vault\", \"set up the vault\", \"onboarding\", \"vault setup\". IT: \"inizializza il vault\",…"
+    },
+    "skills/tag-garden": {
+      "name": "tag-garden",
+      "description": "Analyze all vault tags: find unused, orphan, near-duplicate, over-used, and under-used tags. Suggest merges and cleanup actions. Triggers: EN: \"tag garden\", \"clean up tags\", \"tag cleanup\", \"tag audit\". IT: \"tag garden\", \"pulizia tag\", \"revisione tag\". FR: \"jardinage des tags\", \"nettoyer les tags\".…"
+    },
+    "skills/transcribe": {
+      "name": "transcribe",
+      "description": "Process audio recordings, meeting transcripts, podcasts, or lectures. Runs an intake interview (date, mode, speakers, language) then processes into structured notes with action items, decisions, and glossary. Triggers: EN: \"transcribe\", \"I have a recording\", \"process this audio\", \"meeting notes…"
+    },
+    "skills/vault-audit": {
+      "name": "vault-audit",
+      "description": "Full 7-phase vault audit: structural scan, duplicate detection, link integrity, frontmatter audit, MOC review, cross-agent integration check, and health report. Triggers: EN: \"weekly review\", \"check the vault\", \"vault audit\", \"full audit\", \"vault health\". IT: \"revisione settimanale\", \"controlla il…"
+    },
+    "skills/weekly-agenda": {
+      "name": "weekly-agenda",
+      "description": "Generate a day-by-day overview of the week combining calendar events, email deadlines, and vault tasks into a single structured agenda. Triggers: EN: \"weekly agenda\", \"what's this week\", \"week overview\", \"plan my week\". IT: \"agenda settimanale\", \"cosa c'è questa settimana\", \"panoramica della…"
+    },
+    "tests/regression/snapshot/.claude/skills/contact-sync": {
+      "name": "contact-sync",
+      "description": "Sync a person to Apple Contacts. Searches by name/email, creates if missing, updates if info is incomplete. Designed to be called by the dispatcher after email interactions (drafting replies, processing emails) or on demand. Triggers: EN: \"sync contact\", \"add to contacts\", \"save contact\", \"update…"
+    },
+    "tests/regression/snapshot/.claude/skills/create-agent": {
+      "name": "create-agent",
+      "description": "Create a new custom agent from scratch. Runs a 6-phase interview to understand purpose, capabilities, triggers, output format, and coordination rules, then generates the agent file. Triggers: EN: \"create a new agent\", \"custom agent\", \"I need a new agent\", \"build an agent\", \"new crew member\". IT:…"
+    },
+    "tests/regression/snapshot/.claude/skills/deadline-radar": {
+      "name": "deadline-radar",
+      "description": "Unified timeline of all deadlines from emails, calendar, and vault. Groups by urgency (overdue, critical 48h, upcoming 7d, distant) with alert levels. Triggers: EN: \"deadline radar\", \"what are my deadlines\", \"this week's deadlines\", \"upcoming deadlines\". IT: \"scadenze\", \"radar scadenze\", \"le mie…"
+    },
+    "tests/regression/snapshot/.claude/skills/deep-clean": {
+      "name": "deep-clean",
+      "description": "Extended vault cleanup: full audit PLUS stale content scan, outdated references, content quality review, redundant tags, broken external links, and template compliance. Triggers: EN: \"deep clean\", \"deep cleanup\", \"thorough cleanup\", \"the vault is a mess\". IT: \"pulizia profonda\", \"pulizia completa\",…"
+    },
+    "tests/regression/snapshot/.claude/skills/defrag": {
+      "name": "defrag",
+      "description": "Weekly vault defragmentation. Runs a 5-phase structural audit: inbox hygiene, area completeness, project archival, MOC refresh, tag consistency, structure evolution, and generates a report. Triggers: EN: \"defragment the vault\", \"reorganize the vault\", \"structural maintenance\", \"vault defrag\",…"
+    },
+    "tests/regression/snapshot/.claude/skills/email-triage": {
+      "name": "email-triage",
+      "description": "Scan and process unread emails. Scores by priority (VIP, urgency, deadlines), classifies, saves relevant emails as vault notes, and generates a triage report. Triggers: EN: \"check my email\", \"what's in my inbox\", \"process emails\", \"email triage\", \"anything urgent in email?\", \"save important…"
+    },
+    "tests/regression/snapshot/.claude/skills/inbox-triage": {
+      "name": "inbox-triage",
+      "description": "Process all notes in 00-Inbox/: scan, classify by content, route to correct vault location, update MOCs, extract action items, and generate a daily digest. Triggers: EN: \"triage the inbox\", \"clean up the inbox\", \"sort my notes\", \"empty inbox\", \"file my notes\", \"process the inbox\". IT: \"smista…"
+    },
+    "tests/regression/snapshot/.claude/skills/manage-agent": {
+      "name": "manage-agent",
+      "description": "Edit, update, or remove an existing custom agent. Shows current config and asks what to change. Also handles listing all custom agents. Triggers: EN: \"edit my agent\", \"update agent\", \"remove agent\", \"delete agent\", \"list agents\", \"show my agents\". IT: \"modifica il mio agente\", \"aggiorna agente\",…"
+    },
+    "tests/regression/snapshot/.claude/skills/meeting-prep": {
+      "name": "meeting-prep",
+      "description": "Prepare a comprehensive brief for an upcoming meeting. Gathers participant context, related emails, past meeting notes, and vault references into a structured prep document. Triggers: EN: \"prepare for meeting\", \"meeting prep\", \"brief me for the meeting\", \"get ready for the call\". IT: \"prepara la…"
+    },
+    "tests/regression/snapshot/.claude/skills/onboarding": {
+      "name": "onboarding",
+      "description": "First-time vault setup and onboarding. Guides the user through a multi-phase conversation to collect preferences, life areas, integrations, and creates the full vault structure. Triggers: EN: \"initialize the vault\", \"set up the vault\", \"onboarding\", \"vault setup\". IT: \"inizializza il vault\",…"
+    },
+    "tests/regression/snapshot/.claude/skills/tag-garden": {
+      "name": "tag-garden",
+      "description": "Analyze all vault tags: find unused, orphan, near-duplicate, over-used, and under-used tags. Suggest merges and cleanup actions. Triggers: EN: \"tag garden\", \"clean up tags\", \"tag cleanup\", \"tag audit\". IT: \"tag garden\", \"pulizia tag\", \"revisione tag\". FR: \"jardinage des tags\", \"nettoyer les tags\".…"
+    },
+    "tests/regression/snapshot/.claude/skills/transcribe": {
+      "name": "transcribe",
+      "description": "Process audio recordings, meeting transcripts, podcasts, or lectures. Runs an intake interview (date, mode, speakers, language) then processes into structured notes with action items, decisions, and glossary. Triggers: EN: \"transcribe\", \"I have a recording\", \"process this audio\", \"meeting notes…"
+    },
+    "tests/regression/snapshot/.claude/skills/vault-audit": {
+      "name": "vault-audit",
+      "description": "Full 7-phase vault audit: structural scan, duplicate detection, link integrity, frontmatter audit, MOC review, cross-agent integration check, and health report. Triggers: EN: \"weekly review\", \"check the vault\", \"vault audit\", \"full audit\", \"vault health\". IT: \"revisione settimanale\", \"controlla il…"
+    },
+    "tests/regression/snapshot/.claude/skills/weekly-agenda": {
+      "name": "weekly-agenda",
+      "description": "Generate a day-by-day overview of the week combining calendar events, email deadlines, and vault tasks into a single structured agenda. Triggers: EN: \"weekly agenda\", \"what's this week\", \"week overview\", \"plan my week\". IT: \"agenda settimanale\", \"cosa c'è questa settimana\", \"panoramica della…"
+    }
+  }
+}

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "compliance/auditing/audit-logging": {
+      "name": "audit-logging",
+      "description": "Implement centralized audit logging and SIEM integration. Configure log retention and security monitoring. Use when implementing audit trail requirements."
+    },
+    "compliance/auditing/aws-cloudtrail": {
+      "name": "aws-cloudtrail",
+      "description": "Configure AWS CloudTrail for audit logging. Set up organization trails and event analysis. Use when auditing AWS activity."
+    },
+    "compliance/auditing/azure-monitor-audit": {
+      "name": "azure-monitor-audit",
+      "description": "Configure Azure Monitor and Activity Log for auditing. Set up diagnostic settings and log analytics. Use when auditing Azure activity."
+    },
+    "compliance/auditing/gcp-audit-logs": {
+      "name": "gcp-audit-logs",
+      "description": "Configure GCP Cloud Audit Logs for compliance. Set up log routing and BigQuery analysis. Use when auditing GCP activity."
+    },
+    "compliance/continuity/business-continuity": {
+      "name": "business-continuity",
+      "description": "Develop business continuity plans and impact analysis. Implement BCP testing and communication procedures. Use when building organizational resilience."
+    },
+    "compliance/continuity/disaster-recovery": {
+      "name": "disaster-recovery",
+      "description": "Implement disaster recovery strategies and runbooks. Configure RPO/RTO targets and failover procedures. Use when planning for business continuity."
+    },
+    "compliance/continuity/incident-management": {
+      "name": "incident-management",
+      "description": "Implement incident management processes and escalation procedures. Configure on-call schedules and post-incident reviews. Use when managing production incidents."
+    },
+    "compliance/continuity/runbook-creation": {
+      "name": "runbook-creation",
+      "description": "Create operational runbooks and standard operating procedures. Document troubleshooting guides and recovery procedures. Use when documenting operational knowledge."
+    },
+    "compliance/frameworks/fedramp-compliance": {
+      "name": "fedramp-compliance",
+      "description": "Implement FedRAMP requirements for federal cloud services. Configure NIST 800-53 controls and continuous monitoring. Use when providing cloud services to US federal agencies."
+    },
+    "compliance/frameworks/gdpr-compliance": {
+      "name": "gdpr-compliance",
+      "description": "Implement GDPR data protection requirements. Configure consent management, data subject rights, and privacy by design. Use when processing EU personal data."
+    },
+    "compliance/frameworks/hipaa-compliance": {
+      "name": "hipaa-compliance",
+      "description": "Implement HIPAA security and privacy rules. Configure PHI protections and BAA requirements. Use when handling healthcare data."
+    },
+    "compliance/frameworks/iso27001-compliance": {
+      "name": "iso27001-compliance",
+      "description": "Implement ISO 27001 Information Security Management System. Configure ISMS controls and risk management. Use when implementing enterprise security frameworks."
+    },
+    "compliance/frameworks/pci-dss-compliance": {
+      "name": "pci-dss-compliance",
+      "description": "Implement PCI DSS requirements for payment card data. Configure cardholder data environment and security controls. Use when processing payment cards."
+    },
+    "compliance/frameworks/soc2-compliance": {
+      "name": "soc2-compliance",
+      "description": "Implement SOC 2 Trust Services Criteria. Configure security, availability, and processing integrity controls. Use when achieving SOC 2 certification."
+    },
+    "compliance/governance/access-review": {
+      "name": "access-review",
+      "description": "Conduct periodic access reviews and certifications. Implement access governance and recertification workflows. Use when managing access compliance."
+    },
+    "compliance/governance/asset-inventory": {
+      "name": "asset-inventory",
+      "description": "Maintain IT asset inventory and configuration management database. Track hardware, software, and cloud resources. Use when managing IT assets."
+    },
+    "compliance/governance/change-management": {
+      "name": "change-management",
+      "description": "Implement change management processes. Configure CAB reviews, change windows, and rollback procedures. Use when managing production changes."
+    },
+    "compliance/governance/policy-as-code": {
+      "name": "policy-as-code",
+      "description": "Implement policy as code with OPA, Sentinel, and Kyverno. Automate policy enforcement in CI/CD and infrastructure. Use when enforcing compliance through automation."
+    },
+    "compliance/governance/vendor-management": {
+      "name": "vendor-management",
+      "description": "Implement vendor risk management programs. Assess third-party security and maintain vendor inventory. Use when managing supplier security."
+    },
+    "devops/ai/agent-evals": {
+      "name": "agent-evals",
+      "description": "Build automated evaluation suites for AI agents using golden datasets, rubrics, and regression gates. Use when shipping agent features, validating prompt changes, or gating deployments on quality."
+    },
+    "devops/ai/agent-observability": {
+      "name": "agent-observability",
+      "description": "Instrument AI agents with tracing, token metrics, latency, and cost visibility. Use for reliability and debugging."
+    },
+    "devops/ai/ai-pipeline-orchestration": {
+      "name": "ai-pipeline-orchestration",
+      "description": "Orchestrate AI/ML pipelines for data ingestion, model training, batch inference, and RAG indexing using Prefect, Airflow, or Dagster. Build reliable, observable, and retriable workflows for production AI systems."
+    },
+    "devops/ai/ai-sre-incident-response": {
+      "name": "ai-sre-incident-response",
+      "description": "Build AI-focused SRE incident response practices for LLM outages, degraded quality, runaway cost events, and safety regressions."
+    },
+    "devops/ai/llm-caching": {
+      "name": "llm-caching",
+      "description": "Implement multi-layer LLM caching with exact match, semantic similarity, and provider-side prompt caching. Reduce API costs by 30–70%, cut latency, and improve throughput using Redis, GPTCache, and provider caching APIs."
+    },
+    "devops/ai/llm-cost-optimization": {
+      "name": "llm-cost-optimization",
+      "description": "Reduce LLM API and infrastructure costs through model selection, prompt caching, batching, caching, quantization, and self-hosting strategies. Track spend by team and model, set budgets, and implement cost-aware routing."
+    },
+    "devops/ai/llmops-platform-engineering": {
+      "name": "llmops-platform-engineering",
+      "description": "Build production LLMOps platforms with CI/CD, model promotion workflows, evaluation gates, rollback, and governance across cloud and self-hosted inference."
+    },
+    "devops/ai/model-registry-governance": {
+      "name": "model-registry-governance",
+      "description": "Establish model registry standards, governance controls, metadata schemas, approvals, and lifecycle policies for enterprise AI deployments."
+    },
+    "devops/ai/rag-observability-evals": {
+      "name": "rag-observability-evals",
+      "description": "Monitor and evaluate RAG systems with retrieval quality metrics, groundedness checks, hallucination detection, and continuous regression testing."
+    },
+    "devops/ci-cd/azure-devops": {
+      "name": "azure-devops",
+      "description": "Set up Azure Pipelines for CI/CD, configure build and release pipelines, manage Azure DevOps projects, and integrate with Azure services. Use when working with Azure DevOps Services or Server for enterprise DevOps workflows."
+    },
+    "devops/ci-cd/circleci": {
+      "name": "circleci",
+      "description": "Configure CircleCI workflows and orbs for continuous integration and deployment. Create config.yml pipelines, use orbs for reusable configurations, and optimize build performance. Use when working with CircleCI for CI/CD automation."
+    },
+    "devops/ci-cd/github-actions": {
+      "name": "github-actions",
+      "description": "Build, test, and deploy applications using GitHub Actions workflows. Create CI/CD pipelines, configure runners, manage secrets, and automate software delivery. Use when working with GitHub repositories, automating builds, running tests, or deploying applications."
+    },
+    "devops/ci-cd/gitlab-ci": {
+      "name": "gitlab-ci",
+      "description": "Configure GitLab CI/CD pipelines and runners for automated building, testing, and deployment. Create .gitlab-ci.yml configurations, manage runners, and implement DevOps workflows. Use when working with GitLab repositories or self-hosted GitLab instances."
+    },
+    "devops/ci-cd/jenkins": {
+      "name": "jenkins",
+      "description": "Create and manage Jenkins CI/CD pipelines, configure agents, manage plugins, and automate builds. Use when working with Jenkins servers, creating Jenkinsfiles, or setting up build automation for enterprise environments."
+    },
+    "devops/containers/container-registries": {
+      "name": "container-registries",
+      "description": "Manage container registries including ECR, ACR, GCR, and Docker Hub. Push and pull images, configure authentication, set up repository policies, and implement image lifecycle management. Use when working with container image storage and distribution."
+    },
+    "devops/containers/docker-compose": {
+      "name": "docker-compose",
+      "description": "Define and run multi-container Docker applications using Docker Compose. Create compose files, manage service dependencies, configure networks and volumes, and orchestrate local development environments. Use when setting up multi-service applications or development environments."
+    },
+    "devops/containers/docker-management": {
+      "name": "docker-management",
+      "description": "Build, optimize, and troubleshoot Docker containers and images. Create efficient Dockerfiles, manage container lifecycle, configure networking and volumes, and debug container issues. Use when working with Docker, containerization, or container troubleshooting."
+    },
+    "devops/containers/podman": {
+      "name": "podman",
+      "description": "Manage containers using Podman, the daemonless container engine. Run rootless containers, create pods, manage images, and use Docker-compatible commands. Use when working with Podman or requiring rootless container operations."
+    },
+    "devops/developer-experience/devcontainers-nix": {
+      "name": "devcontainers-nix",
+      "description": "Create reproducible development environments with Dev Containers, Nix flakes, and Devbox for consistent toolchains across teams. Use when onboarding developers, standardizing build environments, or eliminating \"works on my machine\" problems."
+    },
+    "devops/observability/alerting-oncall": {
+      "name": "alerting-oncall",
+      "description": "Set up alerting rules, configure on-call rotations, and manage incident response workflows. Integrate with PagerDuty, Opsgenie, or Grafana OnCall for alert routing and escalation. Use when implementing alerting strategies and on-call management for production systems."
+    },
+    "devops/observability/datadog": {
+      "name": "datadog",
+      "description": "Implement Datadog monitoring and APM for infrastructure and applications. Configure agents, create dashboards, set up alerts, and implement distributed tracing. Use when implementing enterprise monitoring, APM, or unified observability platforms."
+    },
+    "devops/observability/ebpf-observability": {
+      "name": "ebpf-observability",
+      "description": "Use eBPF for deep kernel-level observability — trace syscalls, network flows, and application behavior without code changes using Cilium, Tetragon, and bpftrace."
+    },
+    "devops/observability/elk-stack": {
+      "name": "elk-stack",
+      "description": "Deploy and manage the ELK Stack (Elasticsearch, Logstash, Kibana) for log aggregation and analysis. Configure log pipelines, create visualizations, and implement log-based monitoring. Use when centralizing logs, implementing search functionality, or building log analytics platforms."
+    },
+    "devops/observability/loki-logging": {
+      "name": "loki-logging",
+      "description": "Configure Grafana Loki for log aggregation and analysis. Set up Promtail for log collection, write LogQL queries, and integrate with Grafana for visualization. Use when implementing lightweight log aggregation, especially in Kubernetes environments."
+    },
+    "devops/observability/new-relic": {
+      "name": "new-relic",
+      "description": "Configure New Relic observability platform for infrastructure and application monitoring. Set up APM agents, create dashboards, configure alerts, and implement distributed tracing. Use when implementing full-stack observability with New Relic One."
+    },
+    "devops/observability/opentelemetry": {
+      "name": "opentelemetry",
+      "description": "Instrument applications and infrastructure with OpenTelemetry for unified traces, metrics, and logs. Use when implementing distributed tracing, service-level troubleshooting, or vendor-neutral observability."
+    },
+    "devops/observability/prometheus-grafana": {
+      "name": "prometheus-grafana",
+      "description": "Set up metrics collection and visualization with Prometheus and Grafana. Configure scrape targets, create PromQL queries, build dashboards, and implement alerting. Use when implementing monitoring, metrics collection, or visualization for applications and infrastructure."
+    },
+    "devops/observability/sre-dashboards": {
+      "name": "sre-dashboards",
+      "description": "Design and operationalize SRE dashboards that surface reliability, latency, error, saturation, and capacity signals across services. Use when building observability views for SLOs, incident response, and executive reliability reporting."
+    },
+    "devops/orchestration/argocd-gitops": {
+      "name": "argocd-gitops",
+      "description": "Implement GitOps with ArgoCD for declarative Kubernetes deployments. Configure applications, manage sync policies, implement progressive delivery, and automate deployments from Git repositories. Use when implementing GitOps workflows or continuous deployment to Kubernetes."
+    },
+    "devops/orchestration/helm-charts": {
+      "name": "helm-charts",
+      "description": "Create, manage, and deploy Helm charts for Kubernetes package management. Build reusable chart templates, manage releases, configure values, and use Helm repositories. Use when packaging Kubernetes applications or managing K8s deployments with Helm."
+    },
+    "devops/orchestration/kubernetes-ops": {
+      "name": "kubernetes-ops",
+      "description": "Deploy, scale, and manage Kubernetes workloads. Create deployments, services, and configurations, manage cluster resources, troubleshoot pods, and implement production-ready Kubernetes patterns. Use when working with Kubernetes clusters, K8s deployments, or container orchestration."
+    },
+    "devops/orchestration/kustomize": {
+      "name": "kustomize",
+      "description": "Customize Kubernetes manifests without templating using Kustomize. Create base configurations with environment overlays, manage configuration variants, and patch resources declaratively. Use when managing Kubernetes configurations across multiple environments without Helm."
+    },
+    "devops/orchestration/model-serving-kubernetes": {
+      "name": "model-serving-kubernetes",
+      "description": "Deploy ML models on Kubernetes with KServe (formerly KFServing) and NVIDIA Triton Inference Server. Includes canary deployments, autoscaling, model versioning, A/B testing, and GPU resource management for production model serving."
+    },
+    "devops/orchestration/openshift": {
+      "name": "openshift",
+      "description": "Manage Red Hat OpenShift clusters and deployments. Configure projects, routes, builds, and deploy applications using OpenShift-specific features. Use when working with OpenShift Container Platform or OKD for enterprise Kubernetes."
+    },
+    "devops/platforms/platform-engineering": {
+      "name": "platform-engineering",
+      "description": "Build internal developer platforms (IDPs) with self-service infrastructure, golden paths, and developer portals using Backstage, Crossplane, and score."
+    },
+    "devops/release/blue-green-deploy": {
+      "name": "blue-green-deploy",
+      "description": "Configure zero-downtime deployment strategies including blue-green, canary, and rolling deployments. Implement traffic shifting, health checks, and rollback procedures. Use when implementing production deployment strategies or zero-downtime releases."
+    },
+    "devops/release/feature-flags": {
+      "name": "feature-flags",
+      "description": "Implement feature flags for progressive feature rollout using LaunchDarkly, Unleash, or custom solutions. Control feature visibility, perform A/B testing, and enable trunk-based development. Use when implementing gradual rollouts, feature toggles, or experimentation platforms."
+    },
+    "devops/release/git-workflow": {
+      "name": "git-workflow",
+      "description": "Implement Git branching strategies, PR workflows, and release management patterns. Configure GitFlow, trunk-based development, or GitHub Flow for team collaboration. Use when establishing version control workflows or improving development team collaboration."
+    },
+    "devops/release/semantic-versioning": {
+      "name": "semantic-versioning",
+      "description": "Automate versioning and changelog generation using semantic versioning principles. Configure release automation, version bumping, and changelog tools. Use when implementing version management or automating release processes."
+    },
+    "infrastructure/cloud-aws/aws-cost-optimization": {
+      "name": "aws-cost-optimization",
+      "description": "Reduce AWS spend with rightsizing, autoscaling, commitment planning, and storage lifecycle policies. Use when running FinOps reviews, lowering cloud bills, or improving cost-per-request metrics."
+    },
+    "infrastructure/cloud-aws/aws-ec2": {
+      "name": "aws-ec2",
+      "description": "Manage EC2 instances, AMIs, and auto-scaling groups. Configure security groups, key pairs, and instance types. Use when deploying compute resources on AWS."
+    }
+  }
+}

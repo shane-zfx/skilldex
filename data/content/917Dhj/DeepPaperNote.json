@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "skills/deeppapernote": {
+      "name": "deeppapernote",
+      "description": "Generate a high-quality deep-reading note for a single paper and write it into an Obsidian-style vault. Use when the user gives a paper title, DOI, URL, arXiv ID, Zotero item, or local PDF and wants a polished Markdown note with strong structure, evidence-based analysis, and figure placeholders."
+    },
+    "skills/organize-wiki": {
+      "name": "organize-wiki",
+      "description": "Use when the user wants to organize their paper library (整理知识库): review or change its domain folders, write the domain convention DeepPaperNote follows, refile misplaced papers, fix papers/ tags, or undo the last reorganization."
+    },
+    "skills/paper-glossary": {
+      "name": "paper-glossary",
+      "description": "Use when building reusable Obsidian glossary notes from an existing paper source manifest, optionally with a raw-sections override, especially when a reader needs a reviewed shortlist before glossary notes and article links are changed."
+    },
+    "skills/research-memory": {
+      "name": "research-memory",
+      "description": "Use when the user wants to build, update, or review their research memory (研究记忆), the Obsidian note of their research directions that DeepPaperNote reads to tailor each paper's takeaways."
+    }
+  }
+}

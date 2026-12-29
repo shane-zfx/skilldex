@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "skills/360-feedback-template": {
+      "name": "360-feedback-template",
+      "description": "Design a 360-degree feedback survey or write a structured 360 feedback report. Use when asked to build a 360 feedback process, write 360 feedback for a colleague, design a feedback survey, or produce a feedback report. Produces either a complete survey instrument with rating scales and open-ended…"
+    },
+    "skills/401k-plan-decoder": {
+      "name": "401k-plan-decoder",
+      "description": "Decode a 401k or workplace retirement plan — the real cost of its funds, the match's fine print, vesting math, and the plan features worth using or avoiding. Use when someone asks 'is my 401k any good', 'decode my 401k plan', 'which funds should I look at', or 'what fees am I paying'. Produces a…"
+    },
+    "skills/ab-test-planner": {
+      "name": "ab-test-planner",
+      "description": "Design statistically rigorous A/B tests for product features, UI changes, onboarding flows, and pricing experiments. Use when asked to set up an experiment, design an A/B test, calculate sample size, or interpret test results. Produces a complete test plan with hypothesis, variant definitions,…"
+    },
+    "skills/ab-test-readout": {
+      "name": "ab-test-readout",
+      "description": "Analyse a finished A/B test and write the readout — the result, whether it's statistically and practically significant, what it means, and the ship/no-ship call. Use when asked to analyse experiment results, write an A/B test readout, interpret test data, or decide whether to ship a variant.…"
+    },
+    "skills/academic-cv": {
+      "name": "academic-cv",
+      "description": "Build or tailor an academic CV for faculty, postdoc, research or fellowship applications: publications, grants, teaching, supervision and service in the order the field expects, with consistent citations. Use when asked to write my academic CV, update my CV for a lectureship, tenure-track or…"
+    },
+    "skills/accessibility-audit": {
+      "name": "accessibility-audit",
+      "description": "Generate a WCAG 2.2 accessibility audit checklist and remediation suggestions for any UI or design. Use when asked to audit for accessibility, check WCAG compliance, review a design for a11y issues, or create an accessibility remediation plan. Produces a prioritised checklist with pass/fail…"
+    },
+    "skills/accessible-travel-planner": {
+      "name": "accessible-travel-planner",
+      "description": "Plan a trip that actually works with a disability or access need — confirm real accessibility (not just 'accessible' labels), book the assistance in advance, plan for equipment and medication, and build in the contingencies for when access breaks down. Use when someone says 'plan an accessible…"
+    },
+    "skills/accommodation-request": {
+      "name": "accommodation-request",
+      "description": "Request a reasonable accommodation at work or in education — frame it around the barrier and the adjustment (not your diagnosis), cite the right process, and navigate the back-and-forth constructively. Use when someone says 'I need a workplace accommodation', 'request reasonable adjustments',…"
+    },
+    "skills/account-plan": {
+      "name": "account-plan",
+      "description": "Build a structured account plan for any key customer or target account. Use when asked to create an account plan, key account strategy, strategic account review, or territory plan. Produces a complete account plan with relationship map, growth opportunities, risks, and 90-day action plan."
+    },
+    "skills/account-recovery-plan": {
+      "name": "account-recovery-plan",
+      "description": "Get back into a locked or hacked account the right way — the official recovery routes, what proof you'll need, and how to re-secure it so it doesn't happen again. Use when asked I'm locked out of my account, my account got hacked, help me recover my [email/social/bank] account, or I lost access to…"
+    },
+    "skills/acquirer-red-team": {
+      "name": "acquirer-red-team",
+      "description": "Simulate the acquirer's diligence team hunting for reasons to cut your price — their internal red-flags memo with a price-chip estimate per finding. Use when asked to red-team my company before a sale, how will an acquirer attack our valuation, pre-diligence audit, or what will DD find. Produces…"
+    },
+    "skills/acquisition-proposal": {
+      "name": "acquisition-proposal",
+      "description": "Write a proposal to acquire or to dispose of a collection item for a committee: what it is, how it fits the collecting policy, provenance and title as known, condition, costs of care, risks and a recommendation with the questions still open. Use when asked to write an acquisition proposal, make the…"
+    },
+    "skills/action-feature-launch-gate": {
+      "name": "action-feature-launch-gate",
+      "description": "The pre-ship gate for any feature where software takes a real-world action for a user: sends, pays, books, deletes, posts or calls. A checklist of evidence, not intentions, covering approval, limits, undo, logging, abuse, and a tested rollback. Use when asked are we ready to ship this agent…"
+    },
+    "skills/action-receipt": {
+      "name": "action-receipt",
+      "description": "Write the receipt an agent owes you after it acts: what was done, where, as whom, what it cost, what it changed, and exactly how to undo it. Use when asked what did my agent just do, give me a receipt for that action, log what the agent did, how do I undo what Muse did, or write an action log…"
+    },
+    "skills/action-runner": {
+      "name": "action-runner",
+      "description": "Turn a skill's recommendations into real, executed actions — open the tickets, file the issues, post the updates — safely: dry-run preview, risk-classified, approval-gated, then recorded back to the brain. Use when asked to act on a plan, file tickets from a checklist, create issues from a PRD,…"
+    },
+    "skills/ad-copy": {
+      "name": "ad-copy",
+      "description": "Write platform-native paid ad copy with multiple angles to test. Use when asked to write ad copy, Google/Facebook/LinkedIn/Instagram ads, PPC headlines, or paid social creative copy. Produces ready-to-ship variants per platform (headlines, primary text, descriptions, CTAs) across distinct angles,…"
+    },
+    "skills/aeo-optimizer": {
+      "name": "aeo-optimizer",
+      "description": "Optimize an article for Answer Engine Optimization (AEO) so AI engines like ChatGPT, Perplexity, and Claude can extract, quote, and cite it. Use when asked to AEO-optimize, make content AI-readable, improve AI citation chances, or adapt an article for answer engines. Produces an AEO-optimised…"
+    },
+    "skills/after-the-disaster": {
+      "name": "after-the-disaster",
+      "description": "Work through the first hours and days after a disaster — a fire, flood, storm, or evacuation — in the right order: safety and people first, then documenting for insurance and aid, then the immediate recovery steps, without missing the things that cost money or health later. Use when someone says…"
+    },
+    "skills/agenda-or-cancel": {
+      "name": "agenda-or-cancel",
+      "description": "Enforce the simplest meeting rule that works — no agenda, no meeting — with the three-line agenda format (purpose, decisions sought, pre-reads), the 24-hour rule, and the graceful cancel scripts. Use when asked write an agenda for this meeting, should this meeting happen, our meetings have no…"
+    },
+    "skills/agent-access-policy-writer": {
+      "name": "agent-access-policy-writer",
+      "description": "Draft the policy a business publishes for AI agents that visit its site or API on behalf of customers: what agents may read, what they may do, the checkout and account rules, rate limits, how an agent should identify itself, and where to ask. Use when asked to write our policy for AI agents, what…"
+    },
+    "skills/agent-ads-guardrails": {
+      "name": "agent-ads-guardrails",
+      "description": "Write the rules an AI agent must follow before it touches an advertising account: what it may read, what it may change within limits (bids, budgets, pausing) and what always needs a person (new campaigns, audiences, creative, billing), with daily caps, a change log and a rollback. Use when asked to…"
+    },
+    "skills/agent-checkout-readiness": {
+      "name": "agent-checkout-readiness",
+      "description": "Review whether an AI agent buying for a customer can complete a purchase in your shop and report it truthfully: total and fees readable before payment, stock and delivery in text, refund terms findable, no pre-ticked extras, and a confirmation it can quote. Use when asked can AI agents buy from our…"
+    },
+    "skills/agent-chooser": {
+      "name": "agent-chooser",
+      "description": "Choose which AI agent app to use for a set of jobs: list what you need done, score each agent on whether it can do the job, act or only read, where it runs, what it costs and what it can reach, and name the one to start with and what to leave to a second. Use when asked which agent should I use,…"
+    },
+    "skills/agent-design-review": {
+      "name": "agent-design-review",
+      "description": "Review an LLM agent design and find where it will be unreliable, expensive, or unsafe. Use when asked to review an agent architecture, critique a multi-step/tool-using agent, debug an agent that loops or goes off-task, or harden an agent before launch. Produces a structured review — task fit,…"
+    },
+    "skills/agent-era-pricing": {
+      "name": "agent-era-pricing",
+      "description": "Redesign seat-based pricing for the agent era — when one human runs ten agents, per-seat models collapse. Use when agents are eroding seat counts, when asked to migrate to usage- or outcome-based pricing, to price an agent/API tier, or to defend revenue as customers automate their own usage.…"
+    },
+    "skills/agent-fleet-cost-review": {
+      "name": "agent-fleet-cost-review",
+      "description": "Review what a company's AI agents cost and what they return, agent by agent: spend, runs, tasks completed, human time saved or added, failure and rework rate, and an owner for each, ending in keep, fix, merge or retire. Use when asked to review our agent costs, which agents are worth it, audit the…"
+    },
+    "skills/agent-hiring-panel": {
+      "name": "agent-hiring-panel",
+      "description": "Hire an AI agent the way you'd hire an employee — a role spec with success criteria, a structured work-sample interview run on your real tasks, reference checks (what do actual users report), probation KPIs, and termination criteria written before day one. Use when choosing between AI…"
+    },
+    "skills/agent-impersonation-check": {
+      "name": "agent-impersonation-check",
+      "description": "Check whether a message, call or approval request that claims to come from your AI agent, or from a business's agent, is real before you act on it: where it arrived, whether it matches something you asked for, what it wants, and how to confirm through a channel you already trust. Use when asked is…"
+    },
+    "skills/agent-inbox-rules": {
+      "name": "agent-inbox-rules",
+      "description": "Write the triage rules for an email address an AI agent reads and answers from: what it files, what it summarises, what it may reply to with a holding line, and what it must never agree to. Use when asked to set up rules for my agent's inbox, what should my assistant do with email sent to it, write…"
+    },
+    "skills/agent-incident-postmortem": {
+      "name": "agent-incident-postmortem",
+      "description": "Run a blameless postmortem for an incident caused by an AI agent or LLM feature — hallucinated facts shipped to users, runaway tool use, prompt injection, cost blowouts, or wrong actions taken autonomously. Use when asked to write up an AI incident, analyse why an agent did something wrong, or…"
+    },
+    "skills/agent-kill-switch-plan": {
+      "name": "agent-kill-switch-plan",
+      "description": "Prepare, before you need it, the runbook for stopping a proactive agent that is misbehaving: how to pause it in seconds, which connections to revoke in what order, how to check what it did, who to tell, and how to restart safely. Use when asked what to do if my agent goes wrong, make a kill switch…"
+    },
+    "skills/agent-memory-audit": {
+      "name": "agent-memory-audit",
+      "description": "Audit what a hosted AI agent has stored about you and about the people you mention: pull the memory, sort it into keep, correct, delete and never store, and write the exact requests that make the agent do it. Use when asked what does Muse remember about me, review my agent's memory, what has my…"
+    },
+    "skills/agent-metrics-verifier": {
+      "name": "agent-metrics-verifier",
+      "description": "Check the numbers an AI agent reports from a dashboard, such as web analytics, an ads account or a shop, against the source before anyone acts on them: same date range, same metric definition, same filters, same currency and time zone. Use when asked to verify these numbers from my agent, can I…"
+    },
+    "skills/agent-mistake-recovery": {
+      "name": "agent-mistake-recovery",
+      "description": "Recover when your AI agent has done the wrong thing in the world: booked the wrong date, bought the wrong item, sent a message to the wrong person, or cancelled something it should not have. Use when asked my agent booked the wrong thing, how do I undo what my assistant did, my agent emailed the…"
+    },
+    "skills/agent-negotiation-brief": {
+      "name": "agent-negotiation-brief",
+      "description": "Brief an AI agent that will negotiate for you with another party's agent or a person (a refund, a price, a meeting time, a contract term): your goal, your opening, your limits, your walk-away point, what it must never reveal, and when it must come back to you. Use when asked to let my agent…"
+    },
+    "skills/agent-observability-spec": {
+      "name": "agent-observability-spec",
+      "description": "Specify the tracing, metrics, and alerting for an AI agent or LLM feature in production. Use when asked what to log for an LLM app, design agent tracing or spans, define quality and cost monitors, or answer 'how do we know if the agent is misbehaving?'. Produces an observability spec with a trace…"
+    },
+    "skills/agent-output-review": {
+      "name": "agent-output-review",
+      "description": "Review work that another AI agent produced, the way a careful supervisor would: check it against the task, verify its claims instead of trusting its summary, and decide whether to accept, send back or escalate. Use when asked to review what the agent did, check this subagent's work, can I trust…"
+    },
+    "skills/agent-project-file": {
+      "name": "agent-project-file",
+      "description": "Set up the project file an AI agent keeps for work that runs over days or weeks: the goal, the definition of done, milestones, the current state, decisions made, open questions, and the exact point to resume from after an interruption. Use when asked to plan a long-running agent task, make my agent…"
+    },
+    "skills/agent-query-letter": {
+      "name": "agent-query-letter",
+      "description": "Write a query letter to a literary agent from the author's own book: the hook, a short pitch that shows character, stakes and voice, the book's category and length, and a brief biography with only true credentials. Use when asked to write my query letter, pitch my novel to agents, tighten this…"
+    },
+    "skills/agent-readiness-audit": {
+      "name": "agent-readiness-audit",
+      "description": "Audit whether AI agents can actually use your product — docs, APIs, onboarding, errors, and discoverability, evaluated from a non-human user's perspective. Use when asked if a product is agent-ready, to audit a site or API for AI usability, to prepare for agentic traffic, or when agents keep…"
+    },
+    "skills/agent-ready-business-page": {
+      "name": "agent-ready-business-page",
+      "description": "Write the facts page a small business publishes so AI agents and assistants give customers the right answers about it: opening hours with exceptions, prices, what is and is not offered, booking and cancellation terms, contact routes, and the date each fact was checked. Use when asked to make our…"
+    },
+    "skills/agent-scheduled-task-spec": {
+      "name": "agent-scheduled-task-spec",
+      "description": "Turn 'do this every week' into a written spec for a recurring task that an agent runs on its own schedule: the trigger, the one job, what counts as nothing to report, the budget, the stop condition and the review date. Use when asked to set up a scheduled task in Muse, make my agent check this…"
+    },
+    "skills/agent-severance": {
+      "name": "agent-severance",
+      "description": "Offboard an AI agent the way you'd offboard an employee — inventory what it knew and touched, export then purge its memory, revoke every credential and access grant, and write the handover for its successor (human or agent). Use when decommissioning an agent or bot, switching agent vendors, ending…"
+    },
+    "skills/agent-spec": {
+      "name": "agent-spec",
+      "description": "Specify an autonomous or tool-using AI agent before building it. Use when asked to design an AI agent, define an agent's tools and guardrails, scope what an agent is allowed to do, or write an agent spec/PRD. Produces an agent spec — goal & scope, tools with permissions, the control loop,…"
+    },
+    "skills/agent-spending-mandate": {
+      "name": "agent-spending-mandate",
+      "description": "Write a spending mandate that lets an AI agent buy things for you within strict limits: what it may buy, from whom, up to how much per purchase and in total, until when, and what needs your yes. Use when asked to let my agent make purchases, set a budget for an AI shopping agent, allow agentic…"
+    },
+    "skills/agent-store-listing": {
+      "name": "agent-store-listing",
+      "description": "Write the listing for an AI agent, connector or skill in an agent directory or app store: the one-line promise, what it does and does not do, every permission it asks for with the reason, what it costs, screenshots to take and the review notes. Use when asked to write a store listing for our agent,…"
+    },
+    "skills/agent-subscription-audit": {
+      "name": "agent-subscription-audit",
+      "description": "Audit the AI assistant and agent plans you pay for: list each with its price and what you used it for in the last month, find where two plans do the same job, and decide what to keep, downgrade or cancel. Use when asked which AI subscriptions should I keep, am I paying for too many assistants,…"
+    },
+    "skills/agent-switch-plan": {
+      "name": "agent-switch-plan",
+      "description": "Plan a move from one AI agent app to another without losing or doubling anything: what the old agent remembers, the scheduled tasks it runs, the accounts it can reach and the payment methods it holds, what to recreate, what to drop, and the order to switch off. Use when asked to switch agents, move…"
+    },
+    "skills/agent-to-agent-brief": {
+      "name": "agent-to-agent-brief",
+      "description": "Brief your AI agent for an exchange with another party's agent that is not a negotiation, such as booking, rescheduling or a support request: what it may share about you, what it must get in writing, how it checks who it is dealing with, and when it hands back to you. Use when asked to let my agent…"
+    },
+    "skills/agent-traffic-metrics": {
+      "name": "agent-traffic-metrics",
+      "description": "Write the measurement plan for AI agents that visit your product on behalf of customers: how to tell them from people and from crawlers, the funnel an agent goes through, the success and harm metrics, and what to log. Use when asked how do we measure agent traffic, are AI agents using our site, set…"
+    },
+    "skills/agent-usage-budgeter": {
+      "name": "agent-usage-budgeter",
+      "description": "Rank the recurring jobs you have given an AI agent by how much of your plan each one uses and what it gives back, then say what to cut, slow down or merge first. Use when asked why do I keep hitting my agent's usage limit, which scheduled tasks should I cut, budget my agent usage, or make my free…"
+    },
+    "skills/agent-wallet-setup": {
+      "name": "agent-wallet-setup",
+      "description": "Set up the payment method an AI agent may use before it buys anything: which card or token to give it, a cap per purchase and per month, which merchants and categories it covers, when it expires, the alerts to switch on at the bank, and what to do if it is misused. Use when asked to set up a wallet…"
+    },
+    "skills/aging-in-place-assessment": {
+      "name": "aging-in-place-assessment",
+      "description": "Assess whether and how someone can safely stay in their own home as they age — the home hazards, the support gaps, and the modifications and services that make it work. Use when asked can my parent stay in their home safely, aging in place assessment, is it safe for them to live alone, or what do…"
+    },
+    "skills/aging-parent-talks": {
+      "name": "aging-parent-talks",
+      "description": "Prepare the conversations with aging parents that everyone postpones — the driving talk, the money talk, the care-options talk, the moving talk — each with an opener that doesn't ambush, a dignity-first script, rehearsal against realistic resistance, and the fallback when it goes badly. Use when…"
+    },
+    "skills/agm-in-a-box": {
+      "name": "agm-in-a-box",
+      "description": "Run a club, PTA, or association AGM that finishes on time and holds up later — the notice and agenda done right, a quorum plan, minutes that capture decisions not conversations, elections without awkwardness, and the follow-up that makes decisions real. Use when a volunteer says 'I have to run the…"
+    },
+    "skills/ai-agent-reliability": {
+      "name": "ai-agent-reliability",
+      "description": "Make an AI agent or automation reliable enough to trust — the tests, checks, and guardrails that catch its failures before they reach anything real. Use when asked how do I test my AI agent, make my automation reliable, my agent works sometimes, or how do I trust an AI workflow in production.…"
+    },
+    "skills/ai-assistance-statement": {
+      "name": "ai-assistance-statement",
+      "description": "Write an honest statement of how AI was used in a piece of work, for a job application, a visa or grant application, a publication, a client deliverable or a portfolio. Use when asked to write an AI disclosure for my work, how do I say I used AI on this, state my own contribution, add an AI…"
+    },
+    "skills/ai-assisted-performance-review": {
+      "name": "ai-assisted-performance-review",
+      "description": "Evaluate performance fairly when output is AI-assisted — what still measures the human, what now measures the tooling, and how to run the review conversation. Use when reviewing someone whose work is heavily AI-assisted, when output volume stopped meaning anything, when calibrating a team with…"
+    },
+    "skills/ai-code-review": {
+      "name": "ai-code-review",
+      "description": "Review AI-authored code for its characteristic failure modes — plausible-but-wrong logic, hallucinated APIs, over-engineering, dead scaffolding, and silent security shortcuts. Use when reviewing an AI-generated or heavily AI-assisted PR, when AI-written code keeps shipping subtle bugs, or when…"
+    },
+    "skills/ai-content-audit": {
+      "name": "ai-content-audit",
+      "description": "Audit a content library, docs site, or blog for AI-generated filler that's eroding trust and search performance — and triage what to fix, rewrite, or delete. Use when asked to find slop in a content library, audit AI-written content quality, explain why content engagement or rankings dropped after…"
+    }
+  }
+}

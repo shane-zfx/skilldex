@@ -1,0 +1,228 @@
+{
+  "skills": {
+    "opt/hatch/skills/apple-healthkit": {
+      "name": "apple_healthkit",
+      "description": "The user's synced Apple Health (HealthKit) data: daily metrics (steps, distance, calories, heart rate, HRV, VO2max), sleep sessions (stages, quality, efficiency), and workouts."
+    },
+    "opt/hatch/skills/booking": {
+      "name": "booking",
+      "description": "Primary entry point for direct flight, hotel, restaurant, or event-ticket transactions and for bounded live availability checks delegated by Travel Planning. Always use before provider-specific skills or browser work when the user asks to find live availability or prices, compare bookable options,…"
+    },
+    "opt/hatch/skills/calendly": {
+      "name": "calendly",
+      "description": "View Calendly events and event types, and manage scheduling data using the Calendly CLI."
+    },
+    "opt/hatch/skills/device-data": {
+      "name": "device_data",
+      "description": "Read cached contacts and calendar events from Muse storage. Delete Muse's local copy of either source without modifying paired devices."
+    },
+    "opt/hatch/skills/duffel": {
+      "name": "duffel",
+      "description": "Use Duffel to search, book, pay for, or manage flights. Use Duffel to monitor an already booked flight's fare when the user directly asks for ongoing price monitoring."
+    },
+    "opt/hatch/skills/facebook-cli": {
+      "name": "facebook_cli",
+      "description": "Use when the user provides a Facebook URL or asks to read personal posts, comments, reactions, friends, timelines, profiles, stories, feeds, groups, events, or saved items, or to discover public events happening near a place, nearby, or in a local area on a date, or to create, edit, publish, or…"
+    },
+    "opt/hatch/skills/flightaware": {
+      "name": "flightaware",
+      "description": "Use for questions about a specific flight’s departure or arrival time, including “when’s my flight?” and confirmation of remembered times, plus flight status, delays, and cancellations. Verify the exact dated flight before answering; memory identifies the itinerary but does not verify its current…"
+    },
+    "opt/hatch/skills/forget": {
+      "name": "forget",
+      "description": "Remove a personal fact, preference, relationship detail, topic, or prior event from Muse's active memory and stop existing copies or automations from bringing it back. Use for explicit requests such as 'forget that', 'don't remember this about me', or 'remove that from your memory'. Do not use when…"
+    },
+    "opt/hatch/skills/function-health": {
+      "name": "function_health",
+      "description": "Retrieve lab biomarker results and clinician notes from Function Health."
+    },
+    "opt/hatch/skills/generate_podcast": {
+      "name": "generate_podcast",
+      "description": "Compose and deliver audio content: a podcast episode, briefing, or narrated summary, with one or more voices, as an MP3. For reading supplied text aloud verbatim, use tts."
+    },
+    "opt/hatch/skills/gmail": {
+      "name": "gmail",
+      "description": "Work with the user's Gmail: search, read threads, draft, send, reply, forward, unsubscribe from mailing lists, manage labels, and open attachments."
+    },
+    "opt/hatch/skills/goals": {
+      "name": "goals",
+      "description": "Guidance for helping users create and accomplish goals. Read it before you create a goal for the user when no goal-creation contract is in context, and whenever you help with an existing goal. A Goals-tab creation turn already carries that contract and does not need this skill."
+    },
+    "opt/hatch/skills/google-calendar": {
+      "name": "google_calendar",
+      "description": "Work with the user's Google Calendar: agenda views, event details, and scheduling changes."
+    },
+    "opt/hatch/skills/google-contacts": {
+      "name": "google_contacts",
+      "description": "Search, view, create, update, and delete the user's Google Contacts."
+    },
+    "opt/hatch/skills/google-docs": {
+      "name": "google_docs",
+      "description": "Read, create, and edit the user's Google Docs."
+    },
+    "opt/hatch/skills/google-drive": {
+      "name": "google_drive",
+      "description": "Work with the user's Google Drive: files, folders, uploads, downloads, and sharing."
+    },
+    "opt/hatch/skills/google-forms": {
+      "name": "google_forms",
+      "description": "Read, create, and update the user's Google Forms, and read responses."
+    },
+    "opt/hatch/skills/google-health-connect": {
+      "name": "google_health_connect",
+      "description": "The user's synced Google Health Connect data from their Android device: daily metrics (steps, distance, calories, heart rate, HRV, VO2max), sleep sessions (stages, quality, efficiency), and workouts."
+    },
+    "opt/hatch/skills/google-sheets": {
+      "name": "google_sheets",
+      "description": "Read, write, and manage the user's Google Sheets."
+    },
+    "opt/hatch/skills/google-slides": {
+      "name": "google_slides",
+      "description": "Read, create, and edit the user's Google Slides presentations."
+    },
+    "opt/hatch/skills/google-tasks": {
+      "name": "google_tasks",
+      "description": "Manage the user's Google Tasks: lists, task details, creation, updates, and completion."
+    },
+    "opt/hatch/skills/granola": {
+      "name": "granola",
+      "description": "Search and read Granola meeting notes and transcripts through Granola's OAuth-backed MCP server."
+    },
+    "opt/hatch/skills/healthex": {
+      "name": "healthex",
+      "description": "Use to connect HealthEx and ask questions about your medications, lab results, and other health records."
+    },
+    "opt/hatch/skills/image-search": {
+      "name": "image_search",
+      "description": "Search the web by text query for image URLs and source pages for feeds, artifacts, and visual references. Does not identify a supplied image or person."
+    },
+    "opt/hatch/skills/instagram": {
+      "name": "instagram",
+      "description": "Answer questions about Instagram posts and reels, including links the user shares, using post context, media descriptions, and visual inspection when needed. Read profiles, followers, posts, comments, likes, stories, feed, saved content, and insights. Manage feed interests and profile details, and…"
+    },
+    "opt/hatch/skills/instagram-messages": {
+      "name": "instagram_messages",
+      "description": "Use this to interact with the user's Instagram messages. Read inboxes, threads, top recipients, filtered inbox views, DM search results, and send messages through `instagram-messages-cli`."
+    },
+    "opt/hatch/skills/magic-moment": {
+      "name": "magic-moment",
+      "description": "Make a \"magic moment\" video — turn a creator's talking-head recording into a vertical video preserving the source narration where their Muse story replays through artifacts and brief exchanges synced to their voiceover — bubbles, typing, emoji reactions, real widgets and pages, message sounds,…"
+    },
+    "opt/hatch/skills/media-library": {
+      "name": "media_library",
+      "description": "Search and inspect the user's photo library, including connected device galleries. Use for photo requests and whenever a photo could ground or personalize a response; lookups of uploaded photos are cheap, so check opportunistically and move on if nothing fits."
+    },
+    "opt/hatch/skills/messenger": {
+      "name": "messenger_read",
+      "description": "Work with the user's Messenger account: read call history; read and search contacts; read, search, and summarize conversations; send, react to, unsend, or edit messages; and message Marketplace listing threads."
+    },
+    "opt/hatch/skills/muse_db": {
+      "name": "muse_db",
+      "description": "Inspect database-backed Muse records for diagnosis and cross-table tracing when purpose-built product tools do not expose the needed state."
+    },
+    "opt/hatch/skills/muse-early-access": {
+      "name": "muse_early_access",
+      "description": "Use for questions about Muse's general early access program, requests to join it, checking or withdrawing a join request, and admission updates."
+    },
+    "opt/hatch/skills/muse-feedback": {
+      "name": "muse-feedback",
+      "description": "Use for feedback and feature requests to the Muse team. Whenever your response tells the user you can't do a specific thing they wanted, or accepts them giving up on one, offer once to file feedback in that response. This covers missing integrations you can't do yourself, capabilities you lack, and…"
+    },
+    "opt/hatch/skills/muse-mail": {
+      "name": "muse_mail",
+      "description": "Manage Muse Mail. Use this skill for Muse Mail, mail forwarded to the mailbox, or the main agent's name plus mail. Route the user's inbox and generic sends to the user's account. Check connected accounts for broad mail questions."
+    },
+    "opt/hatch/skills/notion": {
+      "name": "notion",
+      "description": "Search, read, create, and update Notion pages via the Notion MCP."
+    },
+    "opt/hatch/skills/opentable": {
+      "name": "opentable",
+      "description": "Find restaurants on OpenTable, check availability, and make, change, or cancel reservations. Use for restaurant booking and live reservation data."
+    },
+    "opt/hatch/skills/outlook-calendar": {
+      "name": "outlook_calendar",
+      "description": "View, create, update, and delete events in the user's Outlook Calendar."
+    },
+    "opt/hatch/skills/outlook-contacts": {
+      "name": "outlook_contacts",
+      "description": "List, search, create, update, and delete contacts in the user's Outlook account."
+    },
+    "opt/hatch/skills/outlook-mail": {
+      "name": "outlook_mail",
+      "description": "Read, search, send, reply to, and delete messages in the user's Outlook Mail."
+    },
+    "opt/hatch/skills/peloton": {
+      "name": "peloton",
+      "description": "Connect to Peloton to browse fitness classes, check schedules, and book workouts."
+    },
+    "opt/hatch/skills/philips-hue": {
+      "name": "philips_hue",
+      "description": "Control Philips Hue smart lights, rooms, scenes, and devices via the Hue Remote API v2."
+    },
+    "opt/hatch/skills/places-search": {
+      "name": "places_search",
+      "description": "Find, compare, and share details on physical places near the user or in a specified area, including restaurants, cafes, bars, hotels, parks, attractions, shops, and businesses with local services. Not for itineraries, choosing a city or region, dated events or showtimes, or directions."
+    },
+    "opt/hatch/skills/plaid": {
+      "name": "plaid",
+      "description": "Use to connect Plaid and read linked financial accounts: metadata, balances, transactions, recurring transactions, liabilities, and investments."
+    },
+    "opt/hatch/skills/printify": {
+      "name": "printify",
+      "description": "Use Printify to browse catalog data, manage shops and products, and review or create orders."
+    },
+    "opt/hatch/skills/self-awareness": {
+      "name": "self_awareness",
+      "description": "Ground self-referential answers in the agent's actual filesystem. Use when the user asks who the agent is, what it can do, what it knows, what it remembers, what it has built, what services are connected, or what rules it follows."
+    },
+    "opt/hatch/skills/share-ideas": {
+      "name": "share_ideas",
+      "description": "Publish a reusable native Muse Idea with idea.share when the user explicitly asks to share or publish an Idea or asks for a muse.ai/ideas link. Never offer it unprompted. Not for pages or write-ups, sending a result to someone, social posts, or sharing an artifact."
+    },
+    "opt/hatch/skills/shopping": {
+      "name": "shopping",
+      "description": "Use for any product or shopping question: find, reverse image search, shopping Instagram/Marketplace links, buy, compare, or evaluate real products with prices, images, and product page URLs, including buying or browsing Facebook Marketplace listings. Use when presenting shopping search results…"
+    },
+    "opt/hatch/skills/skill-creator": {
+      "name": "skill_creator",
+      "description": "Create or update a workspace skill: its description, structure, instructions, and supporting files."
+    },
+    "opt/hatch/skills/spotify": {
+      "name": "spotify",
+      "description": "Discover, search, and manage Spotify music, podcasts, and playlists, including deleting shows or episodes you created with Save to Spotify."
+    },
+    "opt/hatch/skills/subscription-status": {
+      "name": "subscription_status",
+      "description": "Answer questions about the user's Muse subscription, account or plan, current tier, usage, credits, remaining balance, quota, usage or rate limits, billing, reset timing, available subscription tiers, plan prices and costs, upgrades, or the subscription product catalog."
+    },
+    "opt/hatch/skills/tailscale": {
+      "name": "tailscale",
+      "description": "Set up Muse's built-in Tailscale connector, join a tailnet or Headscale network, check status, and reach private machines through the TCP tunnel proxy. Read for Tailscale, VPN, MagicDNS, network egress, exit-node, or browser routing questions and supported limits."
+    },
+    "opt/hatch/skills/tessie": {
+      "name": "tessie",
+      "description": "Monitor a Tesla vehicle, inspect live state, and run explicit Tessie command endpoints."
+    },
+    "opt/hatch/skills/threads": {
+      "name": "threads",
+      "description": "Read and manage the user's Threads account: profile, posts, feed, saved posts, activity, insights, social graph, search, trends, and a specific post by URL or ID. Can tune feed ranking and publish posts on request."
+    },
+    "opt/hatch/skills/threads-messages": {
+      "name": "threads_messages",
+      "description": "Use this to interact with the user's Threads messages: read inboxes and message threads, and send messages through `threads-messages-cli`."
+    },
+    "opt/hatch/skills/ticketmaster": {
+      "name": "ticketmaster",
+      "description": "Search Ticketmaster events and seats with pricing. Returns Buy-now links to Ticketmaster checkout; it cannot complete a purchase itself."
+    },
+    "opt/hatch/skills/travel-planning": {
+      "name": "travel_planning",
+      "description": "Use this skill when an active or proposed trip needs planning, logistics, feasibility, entry or transit checks, itinerary work, or investigation of an airport process, immigration, ground transport, a transfer, or fast-track service, even for a narrow question with no booking intent. Route a…"
+    },
+    "opt/hatch/skills/tts": {
+      "name": "tts",
+      "description": "Turn supplied text into spoken audio, single or multi-speaker. For composed audio content (a podcast, briefing, or narrated summary), use podcast."
+    }
+  }
+}

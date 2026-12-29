@@ -1,0 +1,20 @@
+{
+  "skills": {
+    "skills/chisle": {
+      "name": "chisle",
+      "description": "Maximum-efficiency dev mode: terse zero-fluff prose + YAGNI/ladder-first code. Use when user says \"chisle mode\", \"activate chisle\", \"chislify\", \"be efficient\", \"be minimal\", \"no fluff\", \"yagni\", or invokes /chisle. Deactivate: \"stop chisle\" / \"normal mode\"."
+    },
+    "skills/chisle-audit": {
+      "name": "chisle-audit",
+      "description": "One-shot efficiency audit of a file, diff, or whole repo across BOTH axes at once: over-engineered code (reinvented stdlib, needless abstractions, speculative config) AND bloated prose (verbose comments, padded docstrings, redundant doc sections). Neither a pure code-minimizer nor a pure prose…"
+    },
+    "skills/chisle-help": {
+      "name": "chisle-help",
+      "description": "Quick-reference card for Chisle commands. One-shot display, not a persistent mode. Use when the user says \"chisle help\", \"how do I use chisle\", \"what chisle commands\", or invokes /chisle-help."
+    },
+    "skills/chisle-review": {
+      "name": "chisle-review",
+      "description": "Review a diff or file through the Chisle lens: flag over-engineering, speculative abstractions, reinvented stdlib, and verbose code that a lazier approach would shrink. One finding per line, no praise. Use when the user says \"chisle review\", \"review this for bloat\", or invokes /chisle-review."
+    }
+  }
+}

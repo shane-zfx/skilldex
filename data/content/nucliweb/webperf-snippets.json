@@ -1,0 +1,76 @@
+{
+  "skills": {
+    ".claude/skills/webperf": {
+      "name": "webperf",
+      "description": "Web performance measurement and debugging toolkit. Use when the user asks about web performance, wants to audit a page, or says \"analyze performance\", \"debug lcp\", \"check ttfb\", \"measure core web vitals\", \"audit images\", or similar."
+    },
+    ".claude/skills/webperf-core-web-vitals": {
+      "name": "webperf-core-web-vitals",
+      "description": "Intelligent Core Web Vitals analysis with automated workflows and decision trees. Measures LCP, CLS, INP with guided debugging that automatically determines follow-up analysis based on results. Includes workflows for LCP deep dive (5 phases), CLS investigation (loading vs interaction), INP…"
+    },
+    ".claude/skills/webperf-interaction": {
+      "name": "webperf-interaction",
+      "description": "Intelligent interaction performance analysis with automated workflows for INP debugging, scroll jank investigation, and main thread blocking. Includes decision trees that automatically run script attribution when long frames detected, break down input latency phases, and correlate layout shifts…"
+    },
+    ".claude/skills/webperf-loading": {
+      "name": "webperf-loading",
+      "description": "Intelligent loading performance analysis with automated workflows for TTFB investigation (DNS/connection/server breakdown), render-blocking detection, script performance deep dive (first vs third-party attribution), font optimization, and resource hints validation. Includes decision trees that…"
+    },
+    ".claude/skills/webperf-media": {
+      "name": "webperf-media",
+      "description": "Intelligent media optimization with automated workflows for images, videos, and SVGs. Includes decision trees that detect LCP images (triggers format/lazy-loading/priority analysis), identify layout shift risks (missing dimensions), and flag lazy loading issues (above-fold lazy or below-fold…"
+    },
+    ".claude/skills/webperf-resources": {
+      "name": "webperf-resources",
+      "description": "Intelligent network quality analysis with adaptive loading strategies. Detects connection type (2g/3g/4g), bandwidth, RTT, and save-data mode, then automatically triggers appropriate optimization workflows. Includes decision trees that recommend image compression for slow connections, critical CSS…"
+    },
+    "dist/antigravity/webperf": {
+      "name": "webperf",
+      "description": "Web performance measurement and debugging toolkit. Use when the user asks about web performance, wants to audit a page, or says \"analyze performance\", \"debug lcp\", \"check ttfb\", \"measure core web vitals\", \"audit images\", or similar."
+    },
+    "dist/antigravity/webperf-core-web-vitals": {
+      "name": "webperf-core-web-vitals",
+      "description": "Intelligent Core Web Vitals analysis with automated workflows and decision trees. Measures LCP, CLS, INP with guided debugging that automatically determines follow-up analysis based on results. Includes workflows for LCP deep dive (5 phases), CLS investigation (loading vs interaction), INP…"
+    },
+    "dist/antigravity/webperf-interaction": {
+      "name": "webperf-interaction",
+      "description": "Intelligent interaction performance analysis with automated workflows for INP debugging, scroll jank investigation, and main thread blocking. Includes decision trees that automatically run script attribution when long frames detected, break down input latency phases, and correlate layout shifts…"
+    },
+    "dist/antigravity/webperf-loading": {
+      "name": "webperf-loading",
+      "description": "Intelligent loading performance analysis with automated workflows for TTFB investigation (DNS/connection/server breakdown), render-blocking detection, script performance deep dive (first vs third-party attribution), font optimization, and resource hints validation. Includes decision trees that…"
+    },
+    "dist/antigravity/webperf-media": {
+      "name": "webperf-media",
+      "description": "Intelligent media optimization with automated workflows for images, videos, and SVGs. Includes decision trees that detect LCP images (triggers format/lazy-loading/priority analysis), identify layout shift risks (missing dimensions), and flag lazy loading issues (above-fold lazy or below-fold…"
+    },
+    "dist/antigravity/webperf-resources": {
+      "name": "webperf-resources",
+      "description": "Intelligent network quality analysis with adaptive loading strategies. Detects connection type (2g/3g/4g), bandwidth, RTT, and save-data mode, then automatically triggers appropriate optimization workflows. Includes decision trees that recommend image compression for slow connections, critical CSS…"
+    },
+    "skills/webperf": {
+      "name": "webperf",
+      "description": "Web performance measurement and debugging toolkit. Use when the user asks about web performance, wants to audit a page, or says \"analyze performance\", \"debug lcp\", \"check ttfb\", \"measure core web vitals\", \"audit images\", or similar."
+    },
+    "skills/webperf-core-web-vitals": {
+      "name": "webperf-core-web-vitals",
+      "description": "Intelligent Core Web Vitals analysis with automated workflows and decision trees. Measures LCP, CLS, INP with guided debugging that automatically determines follow-up analysis based on results. Includes workflows for LCP deep dive (5 phases), CLS investigation (loading vs interaction), INP…"
+    },
+    "skills/webperf-interaction": {
+      "name": "webperf-interaction",
+      "description": "Intelligent interaction performance analysis with automated workflows for INP debugging, scroll jank investigation, and main thread blocking. Includes decision trees that automatically run script attribution when long frames detected, break down input latency phases, and correlate layout shifts…"
+    },
+    "skills/webperf-loading": {
+      "name": "webperf-loading",
+      "description": "Intelligent loading performance analysis with automated workflows for TTFB investigation (DNS/connection/server breakdown), render-blocking detection, script performance deep dive (first vs third-party attribution), font optimization, and resource hints validation. Includes decision trees that…"
+    },
+    "skills/webperf-media": {
+      "name": "webperf-media",
+      "description": "Intelligent media optimization with automated workflows for images, videos, and SVGs. Includes decision trees that detect LCP images (triggers format/lazy-loading/priority analysis), identify layout shift risks (missing dimensions), and flag lazy loading issues (above-fold lazy or below-fold…"
+    },
+    "skills/webperf-resources": {
+      "name": "webperf-resources",
+      "description": "Intelligent network quality analysis with adaptive loading strategies. Detects connection type (2g/3g/4g), bandwidth, RTT, and save-data mode, then automatically triggers appropriate optimization workflows. Includes decision trees that recommend image compression for slow connections, critical CSS…"
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "skills": {
+    "skills/ab-test-design": {
+      "name": "ab-test-design",
+      "description": "Design an A/B test that can answer its question — hypothesis, one primary metric, guardrails, randomization unit, minimum detectable effect, sample size and duration with a bundled calculator — decide whether a test is worth running at all, and implement the variant behind the project's…"
+    },
+    "skills/accessibility-audit": {
+      "name": "accessibility-audit",
+      "description": "Audit and fix accessibility in the product's real UI code against WCAG 2.2 AA — contrast, semantics, keyboard and focus, screen-reader names and announcements, forms and errors, motion, target size — combining the automated checks the project supports (axe, lint rules) with a manual review of what…"
+    },
+    "skills/adoption-plan": {
+      "name": "adoption-plan",
+      "description": "Plan how users will discover, try, activate and keep using a feature — map entry points against the moments users need it, define the adoption funnel and the value moment, design empty states and onboarding, plan launch communication, and diagnose low adoption after launch. Use when launching or…"
+    },
+    "skills/design-system-adoption": {
+      "name": "design-system-adoption",
+      "description": "Measure how much of a codebase actually uses its design system — token coverage versus hardcoded colors, spacing and font sizes, design-system components versus local re-implementations and forks — find the hotspots and the repeated patterns that should become components, and plan a ratcheted…"
+    },
+    "skills/design-system-extract": {
+      "name": "design-system-extract",
+      "description": "Extract design tokens — color, typography, spacing, radii, shadows, motion, breakpoints — from a codebase, brand guide or screenshots into a tokens file in the project's own format (CSS variables, Tailwind theme, TypeScript or DTCG JSON), and report where the product disagrees with itself. Use when…"
+    },
+    "skills/experiment-readout": {
+      "name": "experiment-readout",
+      "description": "Analyze a finished A/B test and recommend a decision — validity checks first (sample ratio mismatch, duration, exposure), then lift, confidence intervals and p-values from a bundled script, guardrails and pre-registered segments, and a ship / iterate / roll back call with a stakeholder summary and…"
+    },
+    "skills/feature-brief": {
+      "name": "feature-brief",
+      "description": "Frame a feature before it is built — the user problem, a job story, one success metric with baseline and target, the adoption hypothesis, a click budget for the happy path, scope cuts, and kill criteria. Use when starting a new feature, epic or ticket, when someone says \"we should build X\", or when…"
+    },
+    "skills/flow-test": {
+      "name": "flow-test",
+      "description": "Turn a user flow into an end-to-end test with a UX budget — the test fails when the happy path needs more clicks, fields or page loads than allowed, so UX regressions break CI the way performance regressions do. Playwright by default, adapted to Cypress or the project's existing E2E setup. Use when…"
+    },
+    "skills/happy-path-audit": {
+      "name": "happy-path-audit",
+      "description": "Count what it costs a user to finish a task — clicks, fields, characters typed, screens, decisions, waits — by tracing the flow through the real code, estimate task time with the Keystroke-Level Model, and propose ranked reductions with their savings and a click budget. Use when asked \"how many…"
+    },
+    "skills/instrument-feature": {
+      "name": "instrument-feature",
+      "description": "Design and implement product analytics for a feature — a tracking plan with event names, properties and funnel definitions, wired into the analytics tool the project already uses (PostHog, Amplitude, Segment, Mixpanel, GA4, RudderStack, Snowplow or an in-house wrapper), then verified to fire once…"
+    },
+    "skills/launch-review": {
+      "name": "launch-review",
+      "description": "Check a shipped feature against what its brief promised — verify the data can be trusted, pull the real numbers for the primary metric, guardrails and adoption funnel, compare them with the targets and kill criteria, find the first broken funnel stage, and recommend keep, rework or remove, with…"
+    },
+    "skills/unhappy-paths": {
+      "name": "unhappy-paths",
+      "description": "Map and fix everything that can go wrong along a user flow — validation errors, server failures, empty, loading and slow states, permissions, expired sessions, double submits, refresh and back button mid-flow — and flag dead ends where the user has no way forward. Use when a flow is about to ship…"
+    },
+    "skills/usability-test-plan": {
+      "name": "usability-test-plan",
+      "description": "Plan and synthesize a small usability test — research questions tied to a decision, participant criteria, realistic task scenarios with success criteria, a moderator script with post-task questions, a note-taking grid, and a synthesis that ranks issues by severity and frequency and links each to a…"
+    },
+    "skills/user-interviews": {
+      "name": "user-interviews",
+      "description": "Prepare and synthesize discovery interviews — a research plan tied to a decision, a screener that checks real behavior, an interview guide built on past events rather than opinions, and a synthesis that turns notes or transcripts into evidence-backed jobs, pains and opportunities with counts and…"
+    },
+    "skills/ux-review": {
+      "name": "ux-review",
+      "description": "Review a pull request or branch for UX regressions before merge — flow cost before and after (clicks, fields, screens), missing error, empty and loading states, accessibility of the changed UI, design-system drift, missing analytics or feature flag, and unclear UI copy — and report blockers with…"
+    }
+  }
+}

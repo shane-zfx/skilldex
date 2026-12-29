@@ -43,9 +43,9 @@ GitHub Actions（`.github/workflows/collect.yml`）每三天自动跑一次采�
 
 规则写在 `scripts/lib.mjs` 的 `settle()` 里，参数在 `config.json`，采集器和每天的涨幅统计都按它执行：
 
-- **收录**：star 不低于 `minStars`（5000）；或者没到这个数，但约一周内新增不少于 `rising.gain`（300）个 star。
+- **收录**：star 不低于 `minStars`（1000）。规则还支持“没到门槛但约一周内新增不少于 `rising.gain`（300）个 star 的也收”，目前关着：`watchStars` 和 `minStars` 相等，观察名单是空的。（曾把门槛提到 5000 并打开这一条，列表缩到 242 个，首屏星图因为点太少变了形，所有者要求退回。）
 - **移出**：仓库被归档的直接移出。已收录的要明确掉出去才移出，避免在门槛附近反复进出：低于 `minStars` 的 95%（`LIMITS.keepShare`），并且一周新增少于 `rising.keep`（100）。
-- **观察名单** `data/watch.json`：通过了“是不是 skill”的检查、star 不低于 `watchStars`（1000）但还不够收录的仓库。它们不在网站上显示，只是每天记录 star 数，涨得够快就自动收录并进入待复核队列。字段和 `skills.json` 的条目相同。不要手工改。
+- **观察名单** `data/watch.json`：通过了“是不是 skill”的检查、star 不低于 `watchStars` 但还不够收录的仓库（`watchStars` 低于 `minStars` 时才会有）。它们不在网站上显示，只是每天记录 star 数，涨得够快就自动收录并进入待复核队列。字段和 `skills.json` 的条目相同。不要手工改。
 - **作者自己提交的条目**（`source` 为 `submitted`）不受 star 规则限制，只有仓库被归档才移出。
 - 一次运行里移出超过 `LIMITS.maxRemoved` 条，脚本会报错退出、什么都不写（多半是数据出了问题）。改了规则之后确实要大批移出时，手工运行 `node scripts/collect.mjs --allow-big-change --fresh-rules`：前一个参数放开数量限制，后一个让已收录的条目也按“新来的”标准重判，不享受上面那条宽限。
 

@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "archive/plugins/cloudflare/skills/cloudflare-api": {
+      "name": "cloudflare-api",
+      "description": "Hit the Cloudflare REST API directly for operations that wrangler and MCP can't handle well. Bulk DNS, custom hostnames, email routing, cache purge, WAF rules, redirect rules, zone settings, Worker routes, D1 cross-database queries, R2 bulk operations, KV bulk read/write, Vectorize queries, Queues,…"
+    },
+    "archive/plugins/cloudflare/skills/cloudflare-worker-builder": {
+      "name": "cloudflare-worker-builder",
+      "description": "Scaffold and deploy Cloudflare Workers with Hono routing, Vite plugin, and Static Assets. Describe project, scaffold structure, configure bindings, deploy. Use whenever the user wants to create a Worker project, set up Hono on Cloudflare, configure D1 / R2 / KV / Queues bindings, or troubleshoot…"
+    },
+    "archive/plugins/cloudflare/skills/d1-drizzle-schema": {
+      "name": "d1-drizzle-schema",
+      "description": "Generate Drizzle ORM schemas for Cloudflare D1 databases with correct D1-specific patterns. Produces schema files, migration commands, type exports, and DATABASE_SCHEMA.md documentation. Handles D1 quirks: foreign keys always enforced, no native BOOLEAN/DATETIME types, 100 bound parameter limit,…"
+    },
+    "archive/plugins/cloudflare/skills/d1-migration": {
+      "name": "d1-migration",
+      "description": "Cloudflare D1 migration workflow: generate with Drizzle, inspect SQL for gotchas, apply to local and remote, fix stuck migrations, handle partial failures. Use when running migrations, fixing migration errors, or setting up D1 schemas."
+    },
+    "plugins/cloudflare/skills/vite-flare-starter": {
+      "name": "vite-flare-starter",
+      "description": "Scaffold a full-stack Cloudflare app from the vite-flare-starter template — React 19 + Hono + D1+Drizzle + better-auth + Tailwind v4+shadcn/ui + TanStack Query + R2 + Workers AI. Run setup.sh to clone, configure, and deploy. Use whenever the user wants a batteries-included Cloudflare full-stack…"
+    },
+    "plugins/design-assets/skills/ai-image-generator": {
+      "name": "ai-image-generator",
+      "description": "Generate AI images using Gemini or GPT APIs directly. Covers model selection (Gemini for scenes; GPT Image 2 for text rendering, batch variations, multi-reference compositing; GPT Image 1.5 for transparent icons), the 5-part prompting framework, API calling patterns, multi-turn editing, and quality…"
+    },
+    "plugins/design-assets/skills/color-palette": {
+      "name": "color-palette",
+      "description": "Generate complete, accessible colour palettes from a single brand hex. Produces 11-shade scale (50-950), semantic tokens, dark mode variants, Tailwind v4 CSS output, WCAG contrast checks. Use whenever the user supplies a brand hex and asks for a palette, mentions setting up a design system, wants…"
+    },
+    "plugins/design-assets/skills/favicon-gen": {
+      "name": "favicon-gen",
+      "description": "Generate custom favicons from logos, text, or brand colours. Produces favicon.svg, favicon.ico, apple-touch-icon.png, icon-192/512.png, and web manifest. Use whenever the user wants a favicon, mentions replacing a CMS default favicon, converting a logo into a favicon, creating branded initials…"
+    },
+    "plugins/design-assets/skills/icon-set-generator": {
+      "name": "icon-set-generator",
+      "description": "Generate cohesive, project-specific SVG icon sets for websites and applications. Use this skill whenever the user needs custom icons, an icon set for a website or app, icons for a client project, or mentions needing SVG icons that look consistent together. Also trigger when the user describes a…"
+    },
+    "plugins/design-assets/skills/image-processing": {
+      "name": "image-processing",
+      "description": "Process images for web development — resize, crop, trim whitespace, convert formats (PNG/WebP/JPG), optimise file size, generate thumbnails, create OG card images. Uses Pillow (Python) — no ImageMagick needed. Trigger with 'resize image', 'convert to webp', 'trim logo', 'optimise images', 'make…"
+    },
+    "plugins/dev-tools/skills/app-docs": {
+      "name": "app-docs",
+      "description": "Generate complete user documentation for a web app with screenshots. Browses the app via browser automation, screenshots every screen, and produces a structured user guide with step-by-step instructions, annotated screenshots, workflow diagrams, and reference tables. Supports quick (key screens),…"
+    },
+    "plugins/dev-tools/skills/codex-review": {
+      "name": "codex-review",
+      "description": "Run an independent code review using the OpenAI Codex CLI in headless mode. Gets a second opinion from a different model family (the current Codex models) on recent changes, a PR, a commit, or the whole app — covering bugs, regressions, security, data consistency, UX/state bugs, performance risks,…"
+    },
+    "plugins/dev-tools/skills/deep-research": {
+      "name": "deep-research",
+      "description": "Deep research and discovery before building something new. Explores local projects for reusable code, researches competitors, reads forums and reviews, analyses plugin ecosystems, investigates technical options, and produces a comprehensive research brief. Three depths: focused (30 min), wide (1-2…"
+    },
+    "plugins/dev-tools/skills/fork-discipline": {
+      "name": "fork-discipline",
+      "description": "Audit and enforce the core/client boundary in multi-client projects. Detects where shared platform code is tangled with client-specific code, finds hardcoded client checks, config files that replace instead of merge, scattered client code, migration conflicts, and missing extension points. Produces…"
+    },
+    "plugins/dev-tools/skills/git-workflow": {
+      "name": "git-workflow",
+      "description": "Guided git workflows: prepare PRs, clean up branches, resolve merge conflicts, handle monorepo tags, squash-and-merge patterns. Use when asked to prepare a PR, clean branches, resolve conflicts, or tag a release."
+    },
+    "plugins/dev-tools/skills/github-release": {
+      "name": "github-release",
+      "description": "Prepare and publish GitHub releases. Sanitizes code for public release (secrets scan, personal artifacts, LICENSE/README validation), creates version tags, and publishes via gh CLI. Trigger with 'release', 'publish', 'open source', 'prepare for release', 'create release', or 'github release'."
+    },
+    "plugins/dev-tools/skills/onboarding-ux": {
+      "name": "onboarding-ux",
+      "description": "Audit and generate in-app user guidance — onboarding flows, empty states, tooltips, feature tours, contextual help, defaults, and inline hints. Browses the app to find where new users would get stuck, then produces the actual content and code to fix it. Pairs with ux-audit: audit finds problems,…"
+    },
+    "plugins/dev-tools/skills/project-docs": {
+      "name": "project-docs",
+      "description": "Generate project documentation from codebase analysis — ARCHITECTURE.md, API_ENDPOINTS.md, DATABASE_SCHEMA.md. Reads source code, schema files, routes, and config to produce accurate, structured docs. Use when starting a project, onboarding contributors, or when docs are missing or stale. Triggers:…"
+    },
+    "plugins/dev-tools/skills/project-health": {
+      "name": "project-health",
+      "description": "All-in-one project configuration and health management. Sets up new projects (settings.local.json, CLAUDE.md, .gitignore), audits existing projects (permissions, context quality, MCP coverage, leaked secrets, stale docs), tidies accumulated cruft, captures session learnings, and adds permission…"
+    },
+    "plugins/dev-tools/skills/responsiveness-check": {
+      "name": "responsiveness-check",
+      "description": "Test website responsiveness across viewport widths using browser automation. Resizes a single session through breakpoints, screenshots each width, and detects layout transitions (column changes, nav switches, overflow). Produces comparison reports showing exactly where layouts break. Trigger with…"
+    },
+    "plugins/dev-tools/skills/roadmap": {
+      "name": "roadmap",
+      "description": "Plan and execute entire application builds. Generates phased delivery roadmaps, then executes them autonomously — phase by phase, committing at milestones, deploying, testing, and continuing until done or stuck. Modes: plan (generate roadmap), start (begin executing), resume (continue from where…"
+    },
+    "plugins/dev-tools/skills/team-update": {
+      "name": "team-update",
+      "description": "Post project updates to team chat, gather feedback, triage responses, and plan next steps. Adapts to available tools (chat, git, issues, tasks). First run discovers tools and saves a playbook; subsequent runs execute from the playbook. Trigger with 'team update', 'post update', 'sync with team',…"
+    },
+    "plugins/dev-tools/skills/ux-audit": {
+      "name": "ux-audit",
+      "description": "Walk through a live web app AS a real user to find usability + behavioural bugs that static reviews miss. REQUIRES proof of interaction (typing, clicking, sending, observing) before any verdict — a sweep that didn't interact terminates with verdict 'Incomplete'. Walks threads, exercises every…"
+    },
+    "plugins/dev-tools/skills/ux-compare": {
+      "name": "ux-compare",
+      "description": "Compare UX patterns across multiple reference apps using pattern libraries produced by ux-extract. Reads 2+ pattern-library.md files, walks them category by category, identifies where apps converge (strong signal), where they diverge (genuine design choice), what's unique to one app, and what's…"
+    },
+    "plugins/dev-tools/skills/ux-extract": {
+      "name": "ux-extract",
+      "description": "Exhaustively extract UX patterns from a reference web app. Walks every screen, captures screenshots of every state, records interaction patterns, copy verbatim, keyboard shortcuts, responsive treatments, motion, and empty/error/loading states. Produces a reusable pattern library that other audits…"
+    },
+    "plugins/dev-tools/skills/vitest": {
+      "name": "vitest",
+      "description": "Set up Vitest testing in any project — detects type (Cloudflare Workers, React, Node, library), generates vitest.config.ts, test setup, utilities, and a sample test. Covers mocking patterns, coverage config, workspace setup, Jest migration. Use whenever the user mentions adding tests, setting up…"
+    },
+    "plugins/frontend/skills/design-loop": {
+      "name": "design-loop",
+      "description": "Autonomous multi-page site builder using a baton-passing loop. Each iteration reads a task from .design/next-prompt.md, generates a page in HTML/Tailwind, integrates it into the site, verifies visually, then writes the next task to keep the loop alive. Use whenever the user asks to build an entire…"
+    },
+    "plugins/frontend/skills/design-review": {
+      "name": "design-review",
+      "description": "Review a web app or page for visual design quality — layout, typography, spacing, colour, hierarchy, consistency, interaction patterns, and responsive behaviour. Not a UX audit (that checks usability) — this checks whether it looks professional and polished. Produces a design findings report with…"
+    },
+    "plugins/frontend/skills/design-system": {
+      "name": "design-system",
+      "description": "Extract a complete design system from an existing website or screenshot into a DESIGN.md file. Analyses colours, typography, component styles, spacing, and atmosphere through browser automation and HTML inspection. Produces a semantic design system document optimised for consistent page generation.…"
+    },
+    "plugins/frontend/skills/landing-page": {
+      "name": "landing-page",
+      "description": "Generate a complete, deployable landing page from a brief. Produces a single self-contained HTML file with Tailwind CSS (via CDN), responsive design, dark mode, semantic HTML, and OG meta tags. Sections: hero with CTA, features, social proof, pricing (optional), FAQ, footer. Use when building a…"
+    },
+    "plugins/frontend/skills/product-showcase": {
+      "name": "product-showcase",
+      "description": "Generate a comprehensive marketing website for a web app — multi-page with real screenshots, animated GIF walkthroughs, feature deep-dives, and workflow demonstrations. Browses the running app, captures screens and sequences, and produces a deployable site that actually teaches people what the…"
+    },
+    "plugins/frontend/skills/react-native": {
+      "name": "react-native",
+      "description": "React Native and Expo patterns for building performant mobile apps. Covers list performance, animations with Reanimated, navigation, UI patterns, state management, platform-specific code, and Expo workflows. Use when building or reviewing React Native code. Triggers: 'react native', 'expo', 'mobile…"
+    },
+    "plugins/frontend/skills/react-patterns": {
+      "name": "react-patterns",
+      "description": "React 19 performance patterns and composition architecture for Vite + Cloudflare projects. 50+ rules ranked by impact — eliminating waterfalls, bundle optimisation, re-render prevention, composition over boolean props, server/client boundaries, and React 19 APIs. Use when writing, reviewing, or…"
+    },
+    "plugins/frontend/skills/shadcn-ui": {
+      "name": "shadcn-ui",
+      "description": "Install and configure shadcn/ui components for React projects. Guides component selection, installation order, dependency management, customisation with semantic tokens, and common UI recipes (forms, data tables, navigation, modals). Use after tailwind-theme-builder has set up the theme…"
+    },
+    "plugins/frontend/skills/tailwind-theme-builder": {
+      "name": "tailwind-theme-builder",
+      "description": "Set up Tailwind v4 + shadcn/ui themed UI with dark mode. Install deps, configure CSS variables via @theme inline, wire dark mode toggle, verify. Use whenever the user mentions Tailwind v4, setting up Tailwind theming, shadcn/ui colours, dark mode, or troubleshooting colours not working,…"
+    },
+    "plugins/integrations/skills/elevenlabs-agents": {
+      "name": "elevenlabs-agents",
+      "description": "Build conversational AI voice agents on the ElevenLabs platform. Configure agent + tools + knowledge base, integrate SDK (React / React Native / Swift / JS / server-side), test, deploy. Use whenever the user mentions ElevenLabs, building a voice agent, an AI phone system, an AI receptionist,…"
+    },
+    "plugins/integrations/skills/google-apps-script": {
+      "name": "google-apps-script",
+      "description": "Build Google Apps Script automation for Sheets and Workspace. Custom menus, triggers (onEdit / time-driven / form submit), dialogs, sidebars, email batches, PDF export, external API. Use whenever the user wants to automate a Google Sheet, build a Sheets menu / sidebar / dialog, hit a Sheets row…"
+    },
+    "plugins/integrations/skills/google-chat-messages": {
+      "name": "google-chat-messages",
+      "description": "Send Google Chat messages via incoming webhooks — text, rich cards (cardsV2), threaded replies. TypeScript types, card builder utility, widget reference inline. Use whenever the user wants to post to Google Chat from a script, build a chatbot reply, send a notification card, build a Google Chat…"
+    },
+    "plugins/integrations/skills/gws-install": {
+      "name": "gws-install",
+      "description": "Quick install of the Google Workspace CLI (gws) on an additional machine using existing OAuth credentials. Requires client_secret.json from a previous gws-setup. Use whenever the user wants to install gws on a new computer, reinstall after a fresh OS, configure a second workstation, or says…"
+    },
+    "plugins/integrations/skills/gws-setup": {
+      "name": "gws-setup",
+      "description": "Set up the Google Workspace CLI (gws) from scratch. Guides through GCP project creation, OAuth credentials, authentication, and installing 90+ agent skills for Claude Code. Use whenever the user wants to set up gws for the first time, configure Google Workspace API access, install the Google…"
+    },
+    "plugins/integrations/skills/mcp-builder": {
+      "name": "mcp-builder",
+      "description": "Build MCP servers in Python with FastMCP. Define tools / resources / prompts, build the server, test locally, deploy to FastMCP Cloud or Docker. Use whenever the user mentions building an MCP server, exposing tools to LLMs, FastMCP, building a Claude integration, or troubleshooting FastMCP…"
+    },
+    "plugins/integrations/skills/nemoclaw-setup": {
+      "name": "nemoclaw-setup",
+      "description": "Install and configure NVIDIA NemoClaw (sandboxed OpenClaw agent platform) on Linux. Handles cloudflared tunnels, Docker cgroup fixes, OpenShell, sandbox creation, remote access via Cloudflare Tunnel, and known bug workarounds. Use whenever the user mentions installing NemoClaw, setting up OpenClaw,…"
+    },
+    "plugins/integrations/skills/parcel-tracking": {
+      "name": "parcel-tracking",
+      "description": "Track parcels and check delivery status for Australian and international couriers. Searches Gmail for dispatch/shipping emails and provides tracking links for all major Australian couriers including AusPost, StarTrack, Aramex, CouriersPlease, Sendle, Toll, Team Global Express, DHL, FedEx, TNT,…"
+    },
+    "plugins/integrations/skills/stripe-payments": {
+      "name": "stripe-payments",
+      "description": "Add Stripe payments to a web app — Checkout Sessions, Payment Intents, subscriptions, webhooks, customer portal, and pricing pages. Covers the decision of which Stripe API to use, produces working integration code, and handles webhook verification. No MCP server needed — uses Stripe npm package…"
+    },
+    "plugins/shopify/skills/shopify-content": {
+      "name": "shopify-content",
+      "description": "Create and manage Shopify pages, blog posts, navigation menus, redirects, and SEO metadata via the Admin API or browser automation. Use whenever the user wants to add a page to a Shopify store, write a Shopify blog post, update the storefront navigation, manage redirects, or tune SEO metadata on a…"
+    },
+    "plugins/shopify/skills/shopify-products": {
+      "name": "shopify-products",
+      "description": "Create and manage Shopify products via the Admin GraphQL API or CSV import. Workflow: gather data, choose method, execute, verify. Use whenever the user wants to add products to Shopify, bulk-import a catalog from CSV/spreadsheet/URL, update variants or prices, manage inventory quantities, upload…"
+    },
+    "plugins/shopify/skills/shopify-setup": {
+      "name": "shopify-setup",
+      "description": "Set up Shopify CLI auth and Admin API access for a store. Install CLI, authenticate, create custom app, store access token, verify. Use whenever the user wants to connect to a Shopify store, set up Shopify API access, install Shopify CLI, or troubleshoot Shopify auth / Admin API token issues."
+    },
+    "plugins/social-media/skills/social-media-posts": {
+      "name": "social-media-posts",
+      "description": "Create platform-specific social media posts for LinkedIn, Facebook, Instagram, and Reddit. Handles character limits, hashtag strategies, hook placement, and image specs per platform. Works from scratch, from existing content (blog, newsletter, announcement), or as a multi-platform campaign.…"
+    },
+    "plugins/web-design/skills/seo-local-business": {
+      "name": "seo-local-business",
+      "description": "Generate complete SEO setup for local business websites — HTML head tags, JSON-LD LocalBusiness schema, robots.txt, sitemap.xml. Australian-optimised with +61 phone, ABN, suburb patterns. Use whenever the user wants SEO for a local business (tradesman, café, clinic, agency, retailer), needs JSON-LD…"
+    },
+    "plugins/wordpress/skills/wordpress-content": {
+      "name": "wordpress-content",
+      "description": "Create and manage WordPress posts, pages, media, categories, tags, and menus via WP-CLI or the REST API. Use whenever the user wants to publish a blog post on WordPress, update a page, upload media, manage categories or tags, update navigation menus, schedule posts, or do bulk content operations on…"
+    },
+    "plugins/wordpress/skills/wordpress-elementor": {
+      "name": "wordpress-elementor",
+      "description": "Edit Elementor pages and manage templates on WordPress sites via browser automation (for visual / structural changes) or WP-CLI (for safe text replacements). Use whenever the user wants to edit an Elementor page, update text in Elementor widgets, apply or manage Elementor templates, or make content…"
+    },
+    "plugins/wordpress/skills/wordpress-setup": {
+      "name": "wordpress-setup",
+      "description": "Connect to a WordPress site via WP-CLI over SSH or the REST API. Check CLI, test SSH, set up auth, verify access, save config. Use whenever the user wants to connect to a WordPress site, set up WP-CLI access, create an Application Password, or troubleshoot WordPress connection / auth issues."
+    },
+    "plugins/writing/skills/aussie-business-english": {
+      "name": "aussie-business-english",
+      "description": "Australian business English for professional writing — warm, direct, EN-AU spelling (colour, organise, centre), no filler words. Use whenever the user is writing for an Australian audience: emails, chat messages, proposals, client communications, blog posts, web copy, or any business writing. Apply…"
+    },
+    "plugins/writing/skills/award-application": {
+      "name": "award-application",
+      "description": "Write compelling award submissions, grant applications, and competition entries. Maps achievements to selection criteria using evidence-based narratives. Use whenever the user is applying for a business award (Telstra, chamber of commerce, industry awards), a grant, a competition, or any submission…"
+    },
+    "plugins/writing/skills/nz-business-english": {
+      "name": "nz-business-english",
+      "description": "New Zealand business English writing style for professional communications — warm, inclusive, EN-NZ spelling (colour, organise, centre). Use whenever the user is writing for a New Zealand audience: emails, chat messages, proposals, client communications, blog posts, web copy, or any business…"
+    },
+    "plugins/writing/skills/proposal-writer": {
+      "name": "proposal-writer",
+      "description": "Write a client proposal, quote, scope of work, or engagement letter for a service business. Covers project understanding, scope, timeline, pricing presentation, and terms. Use whenever the user asks for a proposal, quote, project proposal, client proposal, SOW, statement of work, engagement letter,…"
+    },
+    "plugins/writing/skills/resume-cover-letter": {
+      "name": "resume-cover-letter",
+      "description": "Write a resume / CV or cover letter tailored to a specific role. Handles regional format differences (AU/NZ, US, UK), ATS-friendly formatting, achievement-focused bullets, and cover letter structure. Use whenever the user mentions a job application, resume, CV, cover letter, career document,…"
+    },
+    "plugins/writing/skills/strategy-document": {
+      "name": "strategy-document",
+      "description": "Write structured strategic documents for small and medium businesses: SWOT analyses, lean business plans, OKRs, competitive analyses. Each mode has a defined structure and quality bar. Use whenever a business asks to articulate strategy, set goals, analyse competition, plan for growth, do a SWOT,…"
+    },
+    "plugins/writing/skills/uk-business-english": {
+      "name": "uk-business-english",
+      "description": "British business English writing style for professional communications — polished, understated, EN-GB spelling (colour, organise, centre). Use whenever the user is writing for a British audience: emails, chat messages, proposals, client communications, blog posts, web copy, or any business writing.…"
+    },
+    "plugins/writing/skills/us-business-english": {
+      "name": "us-business-english",
+      "description": "American business English writing style for professional communications — direct, action-oriented, EN-US spelling (color, organize, center). Use whenever the user is writing for an American audience: emails, chat messages, proposals, client communications, blog posts, web copy, or any business…"
+    }
+  }
+}

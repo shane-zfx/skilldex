@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "docs/skill-template": {
+      "name": "<slug>",
+      "description": "<What it does and when to use it, in one or two sentences. This is what an agent matches on. At most 1,024 characters.>"
+    },
+    "drafts/marketing/learn-my-brand": {
+      "name": "learn-my-brand",
+      "description": "Learn my brand once and stop asking me every time. Use when someone says learn my brand, set up my brand, here's our brand book, remember how we talk, what can we claim, can we say this, approve our claims, sign off our voice, our price or product changed, the client approved the claims, pick up…"
+    },
+    "drafts/marketing/make-product-photos": {
+      "name": "make-product-photos",
+      "description": "Use when the marketer says: studio photos of my product without a shoot, product photos for my store page, packshots on white, lifestyle or on-model shots, photos for the new colourway, fresh product imagery for ads, photos for our launch page, our packaging changed — redo the photos, I have no…"
+    },
+    "drafts/marketing/make-video-ads": {
+      "name": "make-video-ads",
+      "description": "Use when the marketer says: make me a video ad, a 30-second ad for paid social, a Reel / TikTok / Shorts ad, a UGC-style video made with AI (no real creator), a product demo video, remake this ad I like for my brand, cut our best organic video into an ad, more like my winning video with new hooks,…"
+    },
+    "skills/entry/goose-ads": {
+      "name": "goose-ads",
+      "description": "Edit, resize, animate and study image ads with GooseWorks in this chat. New static or image ads go to the make-static-ads skill when it is installed or catalog_fetch opens it. Read the brand and follow the active playbook, preserving factual prerequisites and approvals."
+    },
+    "skills/entry/goose-product-photos": {
+      "name": "goose-product-photos",
+      "description": "Make product photos (studio, lifestyle or on a model) of a brand's real products with GooseWorks in this chat. Start brand work with brand_knowledge_browse and follow the next_step in every answer."
+    },
+    "skills/entry/goose-video": {
+      "name": "goose-video",
+      "description": "Make a video ad in this chat from a real reference ad, found or theirs; styles are the fallback. Follow every answer's next_step."
+    },
+    "skills/entry/goose-video-local": {
+      "name": "goose-video-local",
+      "description": "Make an approved GooseWorks video when an answer's next_step gives its command."
+    },
+    "skills/entry/gooseworks": {
+      "name": "gooseworks",
+      "description": "GooseWorks growth coworker and router for markets, competitors, audiences, creators, campaigns, ads, photos, graphics, video, content, email, SEO, social, leads and contacts. Use for brand facts or copy too, so offers, prices, rules, audience and bestsellers reach the brand's Marketing Brain."
+    },
+    "skills/entry/make-custom-video": {
+      "name": "make-custom-video",
+      "description": "Create a custom video with sourced product accuracy, explicit sound routing and exact-final audiovisual review."
+    },
+    "skills/marketing/ad-policy-check": {
+      "name": "ad-policy-check",
+      "description": "Checks paid ads against the ad platform's rules (Meta, TikTok, Google, LinkedIn and others) and the brand's category rules: the copy, on-image or on-screen text, pictures and people. Rewrites what can be fixed honestly, adds the disclosures that are needed, and flags anything that needs a human or…"
+    },
+    "skills/marketing/analyze-performance": {
+      "name": "analyze-performance",
+      "description": "Weekly performance read across every channel we run: what worked, why, and what to make next, judged on the business's real number (store revenue, qualified pipeline, retained users), not platform claims. Use when: write my Monday report; how are my ads doing — which ad won?; are my ads actually…"
+    },
+    "skills/marketing/analyze-performance-call-and-learn": {
+      "name": "analyze-performance-call-and-learn",
+      "description": "Step of the analyze-performance playbook: calls ended tests, scores last week's calls, writes this week's kill/scale/hold calls and drafts learnings for the brand brain. Run analyze-performance instead; not for direct use."
+    },
+    "skills/marketing/analyze-performance-diagnose": {
+      "name": "analyze-performance-diagnose",
+      "description": "Step of the analyze-performance playbook: flags tracking breaks with fixes and explains each big metric move with evidence, confidence and ruled-out causes. Run analyze-performance instead; not for direct use."
+    },
+    "skills/marketing/analyze-performance-intake": {
+      "name": "analyze-performance-intake",
+      "description": "Step of the analyze-performance playbook: gathers the week's numbers from tools, exports and pastes, cleans them, and writes the coverage line or switches to claims-only mode. Run analyze-performance instead; not for direct use."
+    },
+    "skills/marketing/analyze-performance-rank-and-read": {
+      "name": "analyze-performance-rank-and-read",
+      "description": "Step of the analyze-performance playbook: ranks creative by angle, hook and format with spend gates, writes short per-channel reads and drafts what to make next. Run analyze-performance instead; not for direct use."
+    },
+    "skills/marketing/analyze-performance-revenue-join": {
+      "name": "analyze-performance-revenue-join",
+      "description": "Step of the analyze-performance playbook: joins cleaned store or CRM numbers with ad spend to build the business-truth table, MER, new-customer cost and the overclaim ratio. Run analyze-performance instead; not for direct use."
+    },
+    "skills/marketing/claims-gate": {
+      "name": "claims-gate",
+      "description": "Checks every claim in a piece of copy (ads, emails, posts, pages, scripts, briefs) against the claims the brand has approved. Keeps, rewrites or cuts each line, and lists the proof that would bring a cut line back. When a line the copy needs has no approval, it asks for a short sign-off on the 3 or…"
+    },
+    "skills/marketing/email-lifecycle": {
+      "name": "email-lifecycle",
+      "description": "Lifecycle email, SMS and push: audits the list and deliverability, then writes the flows this kind of business needs first, loadable as-is in your own tool, plus segments, cadence and this week's broadcasts. Never sends anything. Use when: set up my welcome and abandoned-cart emails; trial…"
+    },
+    "skills/marketing/email-lifecycle-broadcast-planner": {
+      "name": "email-lifecycle-broadcast-planner",
+      "description": "Step of the email-lifecycle playbook: builds the month's send calendar and writes this week's email and SMS broadcasts against the approved cadence and segments. Run email-lifecycle instead; not for direct use."
+    },
+    "skills/marketing/email-lifecycle-flow-writer": {
+      "name": "email-lifecycle-flow-writer",
+      "description": "Step of the email-lifecycle playbook: writes one lifecycle flow as a build sheet for the brand's email tool, every message finished in the brand voice. Run email-lifecycle instead; not for direct use."
+    },
+    "skills/marketing/email-lifecycle-lifecycle-audit": {
+      "name": "email-lifecycle-lifecycle-audit",
+      "description": "Step of the email-lifecycle playbook: audits list, consent, live flows, recent sends and sending setup, marking every item verified, from-you or unknown. Run email-lifecycle instead; not for direct use."
+    },
+    "skills/marketing/email-lifecycle-offer-math": {
+      "name": "email-lifecycle-offer-math",
+      "description": "Prices one discount, free-shipping threshold or referral reward against contribution margin: cost per order, share of margin used, break-even lift, code leakage risks, and one recommended offer in two plain sentences. Use alone when you already have the offer, average order value and margin per…"
+    },
+    "skills/marketing/email-lifecycle-send-check": {
+      "name": "email-lifecycle-send-check",
+      "description": "Checks a drafted email flow or broadcast before it is loaded: flow logic and exits, overlaps, offer depth and codes, stock, claims, consent and legal footer, SMS rules, rendering, voice and AI-copy tells, and the goal metric. Returns a pass / fixed / open-question table. Use alone when you already…"
+    },
+    "skills/marketing/honest-review": {
+      "name": "honest-review",
+      "description": "Shared step of the marketing playbooks (make-static-ads, run-organic-social): how to review generated images and video honestly. Covers what was seen by eye versus read automatically, findings framed as things for the human to confirm, remakes only after a yes to the price, and at most two tries…"
+    },
+    "skills/marketing/improve-search-visibility": {
+      "name": "improve-search-visibility",
+      "description": "SEO and AI-answer visibility. Use for a site SEO or technical audit with ranked fixes, competitor keyword and topic gaps, a topic cluster, SEO metrics for domains, a programmatic SEO page-set plan, or checking where ChatGPT and Google name the brand. Delivers the requested audit, comparison, map or…"
+    },
+    "skills/marketing/improve-search-visibility-citation-check": {
+      "name": "improve-search-visibility-citation-check",
+      "description": "Step of the improve-search-visibility playbook: runs the agreed buyer questions on AI and Google surfaces, records every run and scores how often the brand is named. Run improve-search-visibility instead; not for direct use."
+    },
+    "skills/marketing/improve-search-visibility-entity-footprint": {
+      "name": "improve-search-visibility-entity-footprint",
+      "description": "Step of the improve-search-visibility playbook: checks the profiles answer engines read, plus local listings and reviews, against the brand's facts and writes corrections. Run improve-search-visibility instead; not for direct use."
+    },
+    "skills/marketing/improve-search-visibility-fix-writer": {
+      "name": "improve-search-visibility-fix-writer",
+      "description": "Step of the improve-search-visibility playbook: turns one ranked fix into paste-ready site copy or code with owner, risk and undo, and writes page briefs. Run improve-search-visibility instead; not for direct use."
+    },
+    "skills/marketing/improve-search-visibility-page-and-foundation-check": {
+      "name": "improve-search-visibility-page-and-foundation-check",
+      "description": "Step of the improve-search-visibility playbook: audits site indexing, crawling, technical and page issues at the requested scope, or checks pages behind lost visibility questions. Run improve-search-visibility instead; not for direct use."
+    },
+    "skills/marketing/improve-search-visibility-question-set": {
+      "name": "improve-search-visibility-question-set",
+      "description": "Step of the improve-search-visibility playbook: drafts and scores the buyer-question set in AI and Google forms and groups it into page clusters. Run improve-search-visibility instead; not for direct use."
+    },
+    "skills/marketing/improve-search-visibility-store-listing-audit": {
+      "name": "improve-search-visibility-store-listing-audit",
+      "description": "Audits an app's App Store and Google Play listing against three competitors (title, subtitle, description opening, first screenshots and captions, rating, review themes) and writes a field-by-field rewrite with character counts, or a launch-day listing before release. Use alone when you already…"
+    },
+    "skills/marketing/make-content": {
+      "name": "make-content",
+      "description": "Writes marketing content: articles, single posts, newsletters, scripts and repurposed cuts, each with an edit note and a claims check. Use when a marketer says \"write a blog post / case study\", \"write a LinkedIn or X post / thread / X article\", \"carousel copy\", \"draft this week's newsletter\", \"turn…"
+    },
+    "skills/marketing/make-content-content-brief": {
+      "name": "make-content-content-brief",
+      "description": "Writes a one-page content brief before any draft: audience, intent, the one arguable point, what top results already say and what this piece adds, an outline, a proof inventory with gaps marked, voice, CTA and banned words, checked against six gates. Use alone when you already have the topic,…"
+    },
+    "skills/marketing/make-content-source-to-units": {
+      "name": "make-content-source-to-units",
+      "description": "Step of the make-content playbook: mines one finished asset into scored quotable units and maps a different lead unit to each platform. Run make-content instead; not for direct use."
+    },
+    "skills/marketing/make-content-two-pass-edit": {
+      "name": "make-content-two-pass-edit",
+      "description": "Edits an existing draft in order: a substance pass (arguable thesis, swap test, fakes removed, CTA fit), a claims and fact check that cuts or softens unproven lines, a readability and voice-match pass, then an AI-tell sweep, with an edit note listing open gaps. Use alone when you already have a…"
+    },
+    "skills/marketing/make-static-ads": {
+      "name": "make-static-ads",
+      "description": "Make new static image ads, a fresh batch, more ads, a winner's variations, copy variants or a rejected ad fix. Reads the brand, its customers and the ads it already runs, turns real product facts and customer situations into distinct visual ideas, shows a concept board, writes each render prompt,…"
+    },
+    "skills/marketing/make-static-ads-ad-copy": {
+      "name": "make-static-ads-ad-copy",
+      "description": "Step of make-static-ads: writes the text for each slot the ad's template sets, then the primary texts, headline, description and CTA around the image, from usable facts and customer words. Run make-static-ads instead; not for direct use."
+    },
+    "skills/marketing/make-static-ads-claims-extract": {
+      "name": "make-static-ads-claims-extract",
+      "description": "Step of the make-static-ads playbook: pulls every claim-bearing span out of an ad — the copy around the image, the on-image words in the prompt, badges, and what the picture implies — and keeps or cuts each by the brand-brain rule. Runs before spend on the finished prompt (Pass A) and on every…"
+    },
+    "skills/marketing/make-static-ads-compose": {
+      "name": "make-static-ads-compose",
+      "description": "Step of make-static-ads: writes each ad's render prompt and ordered image list from its concept-board row, one per ad and ratio, ready for a quoted render. Run make-static-ads instead; not for direct use."
+    },
+    "skills/marketing/make-static-ads-concept-grid": {
+      "name": "make-static-ads-concept-grid",
+      "description": "Step of make-static-ads: turns the chosen angles into messages, visual ideas and a template per ad, checks each against the brand profile and recent ads, writes the concept board and has a fresh critic attack it before any copy, prompt or spend. Run make-static-ads instead; not for direct use."
+    },
+    "skills/marketing/make-static-ads-copy-variants": {
+      "name": "make-static-ads-copy-variants",
+      "description": "Step of the make-static-ads playbook: after an image is approved, makes more versions of the same picture with different hooks, headlines or fonts by a quoted re-render with the approved render attached as the brand's own image, so copy can be tested without new visuals. Offered, never default. Run…"
+    },
+    "skills/marketing/make-static-ads-find-references": {
+      "name": "make-static-ads-find-references",
+      "description": "Step of make-static-ads: picks a template for every ad in its chosen style, after its visual idea and style are set, from the brand's own ads, the GooseWorks library or category leaders, and records what the chosen creativity level keeps from it. Run make-static-ads instead; not for direct use."
+    },
+    "skills/marketing/make-static-ads-fix-rejected": {
+      "name": "make-static-ads-fix-rejected",
+      "description": "Step of the make-static-ads playbook: fixes a static image ad the platform rejected — finds the ad, maps the platform's reason to the line or element at fault, fixes copy for free or re-composes the image text on a quote, re-runs the claims and policy checks, and answers the request. A rejected…"
+    },
+    "skills/marketing/make-static-ads-graphic-request": {
+      "name": "make-static-ads-graphic-request",
+      "description": "Makes one simple non-ad brand graphic, such as an email header, social feed or story image, or a blog or link-preview image, in the brand's style with at most a short line of text, after claim and rights checks and a yes to the quote; returns the link and alt text. Not for carousels, decks or…"
+    },
+    "skills/marketing/make-static-ads-render-review": {
+      "name": "make-static-ads-render-review",
+      "description": "Step of make-static-ads: a fresh judge checks every render against its concept-board row and the official product photos, one retry inside the marketer's approval, then the claims and set checks; records each verdict in tags and the batch file. Run make-static-ads instead; not for direct use."
+    },
+    "skills/marketing/marketing-data-access": {
+      "name": "marketing-data-access",
+      "description": "How to get live public data (ads libraries, social posts and comments, search results, creator profiles), business identity/work-contact reads, domain SEO metrics and paid media generation through GooseWorks, with no vendor key. Load before any playbook step that reads public data or calls an…"
+    },
+    "skills/marketing/marketing-guide": {
+      "name": "marketing-guide",
+      "description": "How every GooseWorks marketing playbook runs: connecting, picking the brand, where files go, the shared claims, money, research and schedule rules, and the index of what each playbook saves and who reads it. Load at the start of any playbook run. Not a marketer ask: for \"what should I do first?\"…"
+    },
+    "skills/marketing/outcomes-ledger": {
+      "name": "outcomes-ledger",
+      "description": "Shared step of the marketing playbooks (research-audience, write-outreach, work-with-creators): keeps the brand's record of the prospects or creators that were handed over. Tracks a status for each person, permanent opt-outs, re-check dates and dated lessons, which the next run reads. Loaded by…"
+    },
+    "skills/marketing/plan-campaign": {
+      "name": "plan-campaign",
+      "description": "Campaign planner: turns a product, offer, goal, budget and date into a plan the marketer can approve and a designer can start from today, with every channel kept or dropped for a reason. Zero paid is a valid answer; it never spends. Use when the ask names a campaign, a launch, drop or season push,…"
+    },
+    "skills/marketing/plan-campaign-brief-and-assets": {
+      "name": "plan-campaign-brief-and-assets",
+      "description": "Step of the plan-campaign playbook: writes angles per channel, the asset list, measurement plan, hand-offs and replan triggers, then assembles the plan. Run plan-campaign instead; not for direct use."
+    },
+    "skills/marketing/plan-campaign-budget-and-tests": {
+      "name": "plan-campaign-budget-and-tests",
+      "description": "Step of the plan-campaign playbook: splits the budget across chosen channels, checks per-channel minimums, and writes the test plan and paid structure. Run plan-campaign instead; not for direct use."
+    },
+    "skills/marketing/plan-campaign-channel-decision": {
+      "name": "plan-campaign-channel-decision",
+      "description": "Step of the plan-campaign playbook: marks each candidate channel Run, Test, Later or No with a brand-fact reason and founder hours. Run plan-campaign instead; not for direct use."
+    },
+    "skills/marketing/plan-campaign-goal-chain": {
+      "name": "plan-campaign-goal-chain",
+      "description": "Checks whether a stated goal is reachable on a given budget: fills an economics box with a source on every number, subtracts the baseline, works out the implied cost per customer against history or labelled base rates, and flags when the goal needs renegotiating. Use alone when you already have the…"
+    },
+    "skills/marketing/research-audience": {
+      "name": "research-audience",
+      "description": "Audience research: who the buyers are, in their own words, where they gather and how to reach them — plus named prospect lists when asked. Use when the marketer says \"research our audience\", \"who should we target\", \"mine our reviews\", \"why do people buy us or leave\", \"where does our audience hang…"
+    },
+    "skills/marketing/research-audience-account-sourcing": {
+      "name": "research-audience-account-sourcing",
+      "description": "Step of the research-audience playbook: finds candidate accounts matching the fit definition, confirms gates, applies exclusions and dedupes. Run research-audience instead; not for direct use."
+    },
+    "skills/marketing/research-audience-fit-definition": {
+      "name": "research-audience-fit-definition",
+      "description": "Step of the research-audience playbook: drafts the searchable fit definition, exclusions and list size that the list run then searches on. Run research-audience instead; not for direct use."
+    },
+    "skills/marketing/research-audience-people-and-contacts": {
+      "name": "research-audience-people-and-contacts",
+      "description": "For a list of companies, picks 1-3 current people per company in different buying roles, confirms each title with a dated source, finds a public contact route, labels email status honestly and flags regions with contact rules. Never contacts anyone. Use alone when you already have a vetted company…"
+    },
+    "skills/marketing/research-audience-score-segment-qa": {
+      "name": "research-audience-score-segment-qa",
+      "description": "Step of the research-audience playbook: scores and tiers list rows, groups them into segments with an angle each, runs the pre-handover checks and writes the list files. Run research-audience instead; not for direct use."
+    },
+    "skills/marketing/research-audience-segment-pass": {
+      "name": "research-audience-segment-pass",
+      "description": "Step of the research-audience playbook: the worker brief for researching one buyer group, returning notes in a fixed shape. Run research-audience instead; not for direct use."
+    }
+  }
+}

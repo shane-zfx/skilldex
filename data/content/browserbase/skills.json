@@ -1,0 +1,80 @@
+{
+  "skills": {
+    "skills/add-webmcp": {
+      "name": "add-webmcp",
+      "description": "Analyze an existing web application, identify safe user-visible capabilities across routes, forms, server actions, handlers, and schemas, then implement first-party WebMCP tools and validate discovery and invocation with Stagehand. Use when the user asks to make a codebase agent-ready, expose…"
+    },
+    "skills/agent-experience": {
+      "name": "agent-experience",
+      "description": "Audit the developer experience of a product, SDK, docs site, or SKILL.md by dropping multiple Claude subagents at it with only a tiny task prompt and real tools (WebFetch, Bash, Write). Agents must discover the docs themselves, install deps, ask for credentials if needed, and attempt real…"
+    },
+    "skills/autobrowse": {
+      "name": "autobrowse",
+      "description": "Self-improving browser automation via the auto-research loop. Iteratively runs a browsing task, reads the trace, and improves the navigation skill (strategy.md) until it reliably passes. Supports parallel runs across multiple tasks using sub-agents. Use when you want to build or improve browser…"
+    },
+    "skills/browser": {
+      "name": "browser",
+      "description": "Automate web browser interactions using natural language via CLI commands. Use when the user asks to browse websites, navigate web pages, extract data from websites, take screenshots, fill forms, click buttons, or interact with web applications. Supports remote Browserbase sessions with Browserbase…"
+    },
+    "skills/browser-to-api": {
+      "name": "browser-to-api",
+      "description": "Turn a website's observable HTTP traffic into a best-effort OpenAPI 3.1 spec by analyzing a `browser-trace` capture. Use when the user wants to discover/extract API endpoints from a browser session, build an OpenAPI doc from network traffic, or document a third-party site's XHR/fetch surface for…"
+    },
+    "skills/browser-trace": {
+      "name": "browser-trace",
+      "description": "Capture a full DevTools-protocol trace of any browser automation — CDP firehose, screenshots, and DOM dumps — then bisect the stream into per-page searchable buckets. Use when the user wants to debug a failed run, audit network/console/DOM activity, attach a trace to an in-progress session, or feed…"
+    },
+    "skills/browser-use-to-stagehand": {
+      "name": "browser-use-to-stagehand",
+      "description": "Migrate browser-use (Python) browser-automation scripts to Stagehand v3 (TypeScript) on Browserbase. Use when the user wants to convert, port, rewrite, or migrate a browser-use Agent script to Stagehand, map browser-use features/APIs to Stagehand primitives (act/extract/observe/agent), or move…"
+    },
+    "skills/company-research": {
+      "name": "company-research",
+      "description": "Company discovery and deep research skill. Researches a company's product and ICP, discovers target companies to sell to using Browserbase Search API, deeply researches each using a Plan→Research→Synthesize pattern, and scores ICP fit — compiled into a scored research report and CSV. Supports depth…"
+    },
+    "skills/competitor-analysis": {
+      "name": "competitor-analysis",
+      "description": "Competitor research and intelligence skill. Takes a user's company (with optional seed competitor URLs), auto-discovers additional competitors via Browserbase Search API, deeply researches each using a 4-lane pattern (marketing surface, external signal, public benchmarks, strategic diff vs the…"
+    },
+    "skills/cookie-sync": {
+      "name": "cookie-sync",
+      "description": "Sync cookies from local Chrome to a Browserbase persistent context so the browse CLI can access authenticated sites. Use when the user wants to browse as themselves, sync cookies, or log into sites via Browserbase."
+    },
+    "skills/event-prospecting": {
+      "name": "event-prospecting",
+      "description": "Event prospecting skill. Takes a conference / event speakers URL, extracts the people, filters their companies against the user's ICP, then deep-researches only the speakers at ICP-fit companies. Outputs a person-first HTML report where each card answers \"why should the AE talk to this person?\"…"
+    },
+    "skills/fetch": {
+      "name": "fetch",
+      "description": "Use this skill when the user wants to retrieve a URL without a full browser session: fetch HTML or JSON from static pages, inspect status codes or headers, follow redirects, or get page source for simple scraping. Prefer it over a browser when JavaScript rendering and page interaction are not…"
+    },
+    "skills/functions": {
+      "name": "functions",
+      "description": "Deploy serverless browser automation as cloud functions using Browserbase. Use when the user wants to deploy browser automation to run on a schedule or cron, create a webhook endpoint for browser tasks, run automation in the cloud instead of locally, or asks about Browserbase Functions."
+    },
+    "skills/optimize-agent-prompt": {
+      "name": "optimize-agent-prompt",
+      "description": "Builds and improves Browserbase Agent API demos through an Autobrowse-style outer loop: run a fixed task, collect Agent messages and session logs, score the result, revise one system-prompt heuristic, and confirm convergence. Use when creating a Browserbase Agents demo or POC, optimizing an Agent…"
+    },
+    "skills/safe-browser": {
+      "name": "safe-browser",
+      "description": "Build local constrained-browser agents with a safe_browser tool that owns CDP, enforces a domain allowlist with Fetch interception, and lets a runtime Claude Agent SDK agent complete browsing tasks without raw browser, shell, or CDP access. Use when the user wants an agent to browse or scrape while…"
+    },
+    "skills/search": {
+      "name": "search",
+      "description": "Use this skill when the user wants to search the web without a full browser session: find URLs, titles, and metadata for a query. Prefer it over a browser when you just need search results, not page content. Returns structured results with titles, URLs, authors, and dates."
+    },
+    "skills/ui-test": {
+      "name": "ui-test",
+      "description": "AI-powered adversarial UI testing via the browse CLI. Analyzes git diffs to test only what changed, or explores the full app to find bugs. Tests functional correctness, accessibility, responsive layout, and UX heuristics. Use when the user asks to test UI changes, QA a pull request, audit…"
+    },
+    "skills/verified-eval": {
+      "name": "verified-eval",
+      "description": "Compare standard and Verified Browserbase sessions on user-selected website flows. Use the user's existing agent flow or a small Stagehand v4 Code Mode agent for task scores. Continue useful tests and save task results, timing, and session evidence. This skill does not compare browser providers."
+    },
+    "skills/webmcp-gen": {
+      "name": "webmcp-gen",
+      "description": "Create, compile, and validate site-specific WebMCP init scripts from a target URL and desired tool capability. Use when the user wants to author WebMCP tools for a website, produce a webmcp.init.js artifact, or test WebMCP registration and invocation through Stagehand."
+    }
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "skills": {
+    "skills/research-codex-en/research": {
+      "name": "research",
+      "description": "Conduct preliminary research on a topic and generate research outline. For academic research, benchmark research, technology selection, etc."
+    },
+    "skills/research-codex-en/research-add-fields": {
+      "name": "research-add-fields",
+      "description": "Add field definitions to existing research outline."
+    },
+    "skills/research-codex-en/research-add-items": {
+      "name": "research-add-items",
+      "description": "Add items (research objects) to existing research outline."
+    },
+    "skills/research-codex-en/research-deep": {
+      "name": "research-deep",
+      "description": "Read research outline, launch independent agent for each item for deep research. Disable task output."
+    },
+    "skills/research-codex-en/research-report": {
+      "name": "research-report",
+      "description": "Summarize deep research results into markdown report, cover all fields, skip uncertain values."
+    },
+    "skills/research-codex-zh/research": {
+      "name": "research",
+      "description": "Conduct preliminary research on a topic and generate research outline. For academic research, benchmark research, technology selection, etc."
+    },
+    "skills/research-codex-zh/research-add-fields": {
+      "name": "research-add-fields",
+      "description": "Add field definitions to existing research outline."
+    },
+    "skills/research-codex-zh/research-add-items": {
+      "name": "research-add-items",
+      "description": "Add items (research objects) to existing research outline."
+    },
+    "skills/research-codex-zh/research-deep": {
+      "name": "research-deep",
+      "description": "Read research outline, launch independent agent for each item for deep research. Disable task output."
+    },
+    "skills/research-codex-zh/research-report": {
+      "name": "research-report",
+      "description": "Summarize deep research results into markdown report, cover all fields, skip uncertain values."
+    },
+    "skills/research-en/research": {
+      "name": "research",
+      "description": "Conduct preliminary research on a topic and generate research outline. For academic research, benchmark research, technology selection, etc."
+    },
+    "skills/research-en/research-add-fields": {
+      "name": "research-add-fields",
+      "description": "Add field definitions to existing research outline."
+    },
+    "skills/research-en/research-add-items": {
+      "name": "research-add-items",
+      "description": "Add items (research objects) to existing research outline."
+    },
+    "skills/research-en/research-deep": {
+      "name": "research-deep",
+      "description": "Read research outline, launch independent agent for each item for deep research. Disable task output."
+    },
+    "skills/research-en/research-report": {
+      "name": "research-report",
+      "description": "Summarize deep research results into markdown report, cover all fields, skip uncertain values."
+    },
+    "skills/research-zh/research": {
+      "name": "research",
+      "description": "对目标话题进行初步调研，生成调研outline。用于学术调研、benchmark调研、技术选型等场景。"
+    },
+    "skills/research-zh/research-add-fields": {
+      "name": "research-add-fields",
+      "description": "向现有调研outline补充字段定义。"
+    },
+    "skills/research-zh/research-add-items": {
+      "name": "research-add-items",
+      "description": "向现有调研outline补充items（调研对象）。"
+    },
+    "skills/research-zh/research-deep": {
+      "name": "research-deep",
+      "description": "读取调研outline，为每个item启动独立agent进行深度调研。禁用task output。"
+    },
+    "skills/research-zh/research-report": {
+      "name": "research-report",
+      "description": "将deep调研结果汇总为markdown报告，覆盖所有字段，跳过不确定值。"
+    }
+  }
+}

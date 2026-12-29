@@ -1,0 +1,236 @@
+{
+  "skills": {
+    "skills/1password": {
+      "name": "1password",
+      "description": "Set up and use 1Password CLI (op). Use when installing the CLI, enabling desktop app integration, signing in (single or multi-account), or reading/injecting/running secrets via op."
+    },
+    "skills/academic-deep-research": {
+      "name": "academic-deep-research",
+      "description": "Transparent, rigorous research with full methodology — not a black-box API wrapper. Conducts exhaustive investigation through mandated 2-cycle research per theme, APA 7th citations, evidence hierarchy, and 3 user checkpoints. Self-contained using native OpenClaw tools (web_search, web_fetch,…"
+    },
+    "skills/academic-literature-search": {
+      "name": "academic-literature-search",
+      "description": "# Academic Literature Search — 学术文献检索与引用管理"
+    },
+    "skills/apple-notes": {
+      "name": "apple-notes",
+      "description": "Manage Apple Notes via the `memo` CLI on macOS (create, view, edit, delete, search, move, and export notes). Use when a user asks OpenClaw to add a note, list notes, search notes, or manage note folders."
+    },
+    "skills/apple-reminders": {
+      "name": "apple-reminders",
+      "description": "Manage Apple Reminders via remindctl CLI (list, add, edit, complete, delete). Supports lists, date filters, and JSON/plain output."
+    },
+    "skills/article-writing": {
+      "name": "article-writing",
+      "description": "Write articles, guides, blog posts, tutorials, newsletter issues, and other long-form content in a distinctive voice derived from supplied examples or brand guidance. Use when the user wants polished written content longer than a paragraph, especially when voice consistency, structure, and…"
+    },
+    "skills/arxiv-database": {
+      "name": "arxiv-database",
+      "description": "Search and retrieve preprints from arXiv via the Atom API. Use this skill when searching for papers in physics, mathematics, computer science, quantitative biology, quantitative finance, statistics, electrical engineering, or economics by keywords, authors, arXiv IDs, date ranges, or categories."
+    },
+    "skills/arxiv-search": {
+      "name": "arxiv-search",
+      "description": "Search arXiv for preprints in physics, math, CS, quantitative biology, quantitative finance, statistics, electrical engineering, economics. Use when: (1) finding preprints by topic, (2) searching by author, (3) browsing arXiv categories, (4) getting paper metadata/abstracts. NOT for: published…"
+    },
+    "skills/asreview-screening": {
+      "name": "asreview-screening",
+      "description": "Screen papers for systematic reviews using ASReview active learning. Use when: user has a large set of papers to screen for inclusion/exclusion, wants to prioritize relevant papers, or needs to reduce manual screening workload. NOT for: searching papers (use literature-search) or meta-analysis (use…"
+    },
+    "skills/astronomy-cosmology": {
+      "name": "astronomy-cosmology",
+      "description": "Analyzes astronomical observations and cosmological models including telescope data processing, celestial mechanics calculations, stellar evolution, galaxy classification, and cosmological parameter estimation; trigger when users discuss stars, galaxies, exoplanets, dark matter, or the universe's…"
+    },
+    "skills/astropy-astronomy": {
+      "name": "astropy-astronomy",
+      "description": "Astronomical computations via Astropy. Use when: user asks about celestial coordinates, FITS files, or cosmological calculations. NOT for: telescope control or real-time observation planning."
+    },
+    "skills/bear-notes": {
+      "name": "bear-notes",
+      "description": "Create, search, and manage Bear notes via grizzly CLI."
+    },
+    "skills/bioinformatics": {
+      "name": "bioinformatics",
+      "description": "Performs bioinformatics analyses including pathway enrichment, gene ontology analysis, protein-protein interaction networks, multi-omics integration, and biological sequence database querying; trigger when users discuss gene sets, biological pathways, functional annotation, or omics data…"
+    },
+    "skills/biopython": {
+      "name": "biopython",
+      "description": "Comprehensive molecular biology toolkit. Use for sequence manipulation, file parsing (FASTA/GenBank/PDB), phylogenetics, and programmatic NCBI/PubMed access (Bio.Entrez). Best for batch processing, custom bioinformatics pipelines, BLAST automation. For quick lookups use gget; for multi-service…"
+    },
+    "skills/biopython-bio": {
+      "name": "biopython-bio",
+      "description": "Bioinformatics operations via Biopython. Use when: user asks about DNA/protein sequences, BLAST, or PDB structures. NOT for: clinical genomics or variant calling pipelines."
+    },
+    "skills/biorxiv-search": {
+      "name": "biorxiv-search",
+      "description": "Search bioRxiv biology preprints with natural language queries. Semantic search powered by Valyu."
+    },
+    "skills/biostatistics": {
+      "name": "biostatistics",
+      "description": "Performs biostatistical analyses specialized for clinical and biomedical research including survival analysis, Kaplan-Meier estimation, Cox proportional hazards regression, longitudinal data modeling, and diagnostic test evaluation; trigger when users discuss clinical outcomes, survival curves, or…"
+    },
+    "skills/blogwatcher": {
+      "name": "blogwatcher",
+      "description": "Monitor blogs and RSS/Atom feeds for updates using the blogwatcher CLI."
+    },
+    "skills/blucli": {
+      "name": "blucli",
+      "description": "BluOS CLI (blu) for discovery, playback, grouping, and volume."
+    },
+    "skills/bluebubbles": {
+      "name": "bluebubbles",
+      "description": "Use when you need to send or manage iMessages via BlueBubbles (recommended iMessage integration). Calls go through the generic message tool with channel=\"bluebubbles\"."
+    },
+    "skills/brainstorming": {
+      "name": "brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation."
+    },
+    "skills/camsnap": {
+      "name": "camsnap",
+      "description": "Capture frames or clips from RTSP/ONVIF cameras."
+    },
+    "skills/census-data": {
+      "name": "census-data",
+      "description": "US Census Bureau data via API. Use when: user asks about US demographics, population, housing, or economic data by geography. NOT for: non-US data or real-time statistics."
+    },
+    "skills/chembl-database": {
+      "name": "chembl-database",
+      "description": "Query ChEMBL bioactive molecules and drug discovery data. Search compounds by structure/properties, retrieve bioactivity data (IC50, Ki), find inhibitors, perform SAR studies, for medicinal chemistry."
+    },
+    "skills/chembl-drug": {
+      "name": "chembl-drug",
+      "description": "Query the ChEMBL REST API for drug-target interactions, bioactivity data, ADMET properties, and approved drug information. Use when the user needs drug mechanism of action, binding affinity data, target information, or pharmacokinetic properties. NOT for basic compound lookup (use…"
+    },
+    "skills/chemistry": {
+      "name": "chemistry",
+      "description": "# Chemistry & Drug Discovery"
+    },
+    "skills/chemistry-tools": {
+      "name": "chemistry-tools",
+      "description": "Computational chemistry tools including molecular structure, chemical reactions, thermodynamics, spectroscopy analysis, and cheminformatics. Use when user works with chemical formulas, molecular structures, reaction balancing, thermodynamic calculations, or chemical databases (PubChem, ChemSpider).…"
+    },
+    "skills/citation-analysis": {
+      "name": "citation-analysis",
+      "description": "Analyze citation networks, compute bibliometric indicators, and identify research fronts. Use when: user asks about citation patterns, h-index, co-authorship networks, research trends, or bibliometric analysis. NOT for: literature searching (use literature-search) or writing papers (use…"
+    },
+    "skills/citation-management": {
+      "name": "citation-management",
+      "description": "Comprehensive citation management for academic research. Search Google Scholar and PubMed for papers, extract accurate metadata, validate citations, and generate properly formatted BibTeX entries. This skill should be used when you need to find papers, verify citation information, convert DOIs to…"
+    },
+    "skills/clawhub": {
+      "name": "clawhub",
+      "description": "Use the ClawHub CLI to search, install, update, and publish agent skills from clawhub.com. Use when you need to fetch new skills on the fly, sync installed skills to latest or a specific version, or publish new/updated skill folders with the npm-installed clawhub CLI."
+    },
+    "skills/clinical": {
+      "name": "clinical",
+      "description": "# Clinical Research"
+    },
+    "skills/clinical-trial": {
+      "name": "clinical-trial",
+      "description": "Designs and analyzes clinical trials including sample size calculation, randomization schemes, endpoint selection, CONSORT reporting, and interim analysis planning; trigger when users ask about RCTs, Phase I-IV trials, or clinical study design."
+    },
+    "skills/clinical-trials-search": {
+      "name": "clinical-trials-search",
+      "description": "Search ClinicalTrials.gov with natural language queries. Find clinical trials, enrollment, and outcomes using Valyu semantic search."
+    },
+    "skills/clinicaltrials-database": {
+      "name": "clinicaltrials-database",
+      "description": "Query ClinicalTrials.gov via API v2. Search trials by condition, drug, location, status, or phase. Retrieve trial details by NCT ID, export data, for clinical research and patient matching."
+    },
+    "skills/clinvar-database": {
+      "name": "clinvar-database",
+      "description": "Query NCBI ClinVar for variant clinical significance. Search by gene/position, interpret pathogenicity classifications, access via E-utilities API or FTP, annotate VCFs, for genomic medicine."
+    },
+    "skills/code-execution": {
+      "name": "code-execution",
+      "description": "Execute scientific Python code for computation, data analysis, simulation, and verification. Use when: (1) running statistical analyses, (2) numerical computation, (3) data processing pipelines, (4) verifying calculations, (5) running simulations. NOT for: literature search (use literature-search),…"
+    },
+    "skills/code-science": {
+      "name": "code-science",
+      "description": "Scientific programming best practices including reproducible research, computational notebooks, version control for research, data management, HPC/parallel computing, and research software engineering. Use when user needs help with research code organization, reproducibility, scientific Python/R…"
+    },
+    "skills/coding-agent": {
+      "name": "coding-agent",
+      "description": "Delegate coding tasks to Codex, Claude Code, or Pi agents via background process. Use when: (1) building/creating new features or apps, (2) reviewing PRs (spawn in temp dir), (3) refactoring large codebases, (4) iterative coding that needs file exploration. NOT for: simple one-liner fixes (just…"
+    },
+    "skills/computational-pathology-agent": {
+      "name": "computational-pathology-agent",
+      "description": "COPYRIGHT NOTICE"
+    },
+    "skills/convergence-study": {
+      "name": "convergence-study",
+      "description": "Spatial and temporal convergence analysis with Richardson extrapolation and Grid Convergence Index (GCI) for solution verification"
+    },
+    "skills/copernicus-climate": {
+      "name": "copernicus-climate",
+      "description": "Access Copernicus Climate Data Store (CDS) for ERA5 reanalysis, climate projections, and satellite observations. Use when: (1) retrieving historical weather/climate data, (2) downloading ERA5 reanalysis fields, (3) querying climate projections (CMIP), (4) getting satellite-derived climate…"
+    },
+    "skills/creative-thinking-for-research": {
+      "name": "creative-thinking-for-research",
+      "description": "Applies cognitive science frameworks for creative thinking to CS and AI research ideation. Use when seeking genuinely novel research directions by leveraging combinatorial creativity, analogical reasoning, constraint manipulation, and other empirically grounded creative strategies."
+    },
+    "skills/crossref-search": {
+      "name": "crossref-search",
+      "description": "Academic metadata search via CrossRef API. Use when: user needs DOI resolution, citation counts, journal metadata, or publisher info. NOT for: full-text access or downloading papers."
+    },
+    "skills/data-analysis": {
+      "name": "data-analysis",
+      "description": "Scientific data analysis including data cleaning, exploratory data analysis (EDA), statistical testing, regression, and reporting. Uses Python with pandas, scipy, statsmodels, scikit-learn. Use when user asks to analyze data, clean a dataset, run statistics, do EDA, fit a model, or process…"
+    },
+    "skills/data-extractor": {
+      "name": "data-extractor",
+      "description": "Extract numerical data from scientific figure images using Claude vision + OpenCV calibration. Supports 26+ plot types including bar charts, scatter plots, forest plots, Kaplan-Meier curves, box plots, and more."
+    },
+    "skills/data-stats-analysis": {
+      "name": "data-stats-analysis",
+      "description": "Perform statistical tests, hypothesis testing, correlation analysis, and multiple testing corrections using scipy and statsmodels. Works with ANY LLM provider (GPT, Gemini, Claude, etc.)."
+    },
+    "skills/data-transform": {
+      "name": "data-transform",
+      "description": "Transform, clean, reshape, and preprocess data using pandas and numpy. Works with ANY LLM provider (GPT, Gemini, Claude, etc.)."
+    },
+    "skills/data-visualization-biomedical": {
+      "name": "data-visualization-biomedical",
+      "description": "COPYRIGHT NOTICE"
+    },
+    "skills/data-visualization-expert": {
+      "name": "data-visualization-expert",
+      "description": "COPYRIGHT NOTICE"
+    },
+    "skills/data-viz-plots": {
+      "name": "data-viz-plots",
+      "description": "Create publication-quality plots and visualizations using matplotlib and seaborn. Works with ANY LLM provider (GPT, Gemini, Claude, etc.)."
+    },
+    "skills/dblp-search": {
+      "name": "dblp-search",
+      "description": "Computer science bibliography via DBLP API. Use when: user asks about CS publications, author publication lists, or venue (conference/journal) metadata. NOT for: non-CS publications or citation counts."
+    },
+    "skills/deep-research": {
+      "name": "deep-research",
+      "description": "Execute autonomous multi-step deep research on any topic. Use when the user asks for comprehensive research, literature reviews, competitive analysis, topic deep-dives, or wants to understand a complex subject from multiple angles. Triggers on \"deep research\", \"research on\", \"investigate\",…"
+    },
+    "skills/deep-research-swarm": {
+      "name": "deep-research-swarm",
+      "description": "COPYRIGHT NOTICE"
+    },
+    "skills/discord": {
+      "name": "discord",
+      "description": "Discord ops via the message tool (channel=discord)."
+    },
+    "skills/docx": {
+      "name": "docx",
+      "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or…"
+    },
+    "skills/docx-official": {
+      "name": "docx",
+      "description": "Comprehensive document creation, editing, and analysis with support for tracked changes, comments, formatting preservation, and text extraction. When Claude needs to work with professional documents (.docx files) for: (1) Creating new documents, (2) Modifying or editing content, (3) Working with…"
+    },
+    "skills/drug-discovery": {
+      "name": "drug-discovery",
+      "description": "Supports drug discovery workflows including target identification, virtual screening, ADMET prediction, lead optimization, pharmacokinetics modeling, and drug repurposing analyses; trigger when users discuss drug targets, compound libraries, medicinal chemistry, or pharmaceutical development."
+    },
+    "skills/drug-discovery-pipeline": {
+      "name": "drug-discovery-pipeline",
+      "description": "Orchestrates a full drug discovery workflow from target identification through lead optimization. Use when searching for drug candidates against a biological target, evaluating compound libraries, or optimizing hits for drug-likeness. NOT for pure protein structure analysis or single-compound…"
+    }
+  }
+}

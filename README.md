@@ -50,13 +50,13 @@ The skill lives in [`skills/skilldex`](skills/skilldex). Its query script also r
 
 A repository is listed automatically when all of these hold:
 
-1. It has at least `minStars` stars (set in `config.json`, 5000 by default), or fewer but is rising fast: at least `rising.gain` stars gained over about a week (300 by default). It is not a fork and is not archived.
+1. It has at least `minStars` stars (set in `config.json`, 1000 by default), is not a fork and is not archived.
 2. It presents itself as a skill, through topics such as `agent-skills` or `claude-skills`, or through its name and description.
 3. It really contains a `SKILL.md` or a `.claude-plugin/marketplace.json`, or it is a list of skills.
 
-Repositories with at least `watchStars` stars (1000 by default) that pass rules 2 and 3 but not rule 1 are kept in [`data/watch.json`](data/watch.json). They are not shown on the site; their stars are counted every day, and one that rises fast enough is listed automatically.
+The rule can also admit repositories that are under the line but rising fast. It is off by default (`watchStars` equals `minStars`). Set `watchStars` lower than `minStars` and repositories in between that pass rules 2 and 3 are kept in [`data/watch.json`](data/watch.json), not shown on the site; their stars are counted every day, and one that gains at least `rising.gain` stars in about a week (300 by default) is listed automatically.
 
-A listed repository is taken off when it is archived, or when it falls under the star line and is no longer rising (it then goes back to the watch list). To avoid flicker, an entry stays until it is clearly out: below 95% of `minStars` and gaining fewer than `rising.keep` stars a week (100 by default).
+A listed repository is taken off when it is archived, or when it falls under the star line and is no longer rising. To avoid flicker, an entry stays until it is clearly out: below 95% of `minStars` and gaining fewer than `rising.keep` stars a week (100 by default).
 
 Assisted listing means an author submits their own skill. These entries are not held to the star rule (`submissionMinStars`, 0 by default). Once the automatic check passes they are listed straight away, marked "Assisted listing" on the site, and looked over by a maintainer within the week.
 

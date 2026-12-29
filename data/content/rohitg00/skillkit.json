@@ -1,0 +1,68 @@
+{
+  "skills": {
+    "packages/core/src/eval/__tests__/fixtures/eval-injection-skill": {
+      "name": "eval-injection-test",
+      "description": "Skill with injected eval patterns for security testing"
+    },
+    "packages/core/src/eval/__tests__/fixtures/good-skill": {
+      "name": "typescript-best-practices",
+      "description": "Enforces TypeScript best practices and modern patterns"
+    },
+    "packages/core/src/methodology/packs/collaboration/handoff-protocols": {
+      "name": "handoff-protocols",
+      "description": "Manages work transitions between team members or agents by creating structured handoff documents, summarizing project status, documenting key decisions, blockers, and open questions, and generating onboarding briefs. Use when someone needs to hand off, hand over, or transition a project; pass work…"
+    },
+    "packages/core/src/methodology/packs/collaboration/parallel-investigation": {
+      "name": "parallel-investigation",
+      "description": "Coordinates parallel investigation threads to simultaneously explore multiple hypotheses or root causes across different system areas. Use when debugging production incidents, slow API performance, multi-system integration failures, or complex bugs where the root cause is unclear and multiple…"
+    },
+    "packages/core/src/methodology/packs/collaboration/structured-review": {
+      "name": "structured-code-review",
+      "description": "Performs a structured five-stage code review covering requirements compliance, correctness, code quality, testing, and security/performance. Each stage uses targeted checklists and categorized feedback (Blocker/Major/Minor/Nit) with actionable suggestions and rationale. Use when the user asks for…"
+    },
+    "packages/core/src/methodology/packs/debugging/hypothesis-testing": {
+      "name": "hypothesis-testing",
+      "description": "Applies the scientific method to debugging by helping users form specific, testable hypotheses, design targeted experiments, and systematically confirm or reject theories to find root causes. Use when a user says their code isn't working, they're getting an error, something broke, they want to…"
+    },
+    "packages/core/src/methodology/packs/debugging/root-cause-analysis": {
+      "name": "root-cause-analysis",
+      "description": "Performs systematic root cause analysis to identify the true source of bugs, errors, and unexpected behavior through structured investigation phases — not just treating symptoms. Use when a user reports a bug, crash, error, or broken behavior and needs to debug, troubleshoot, or investigate why…"
+    },
+    "packages/core/src/methodology/packs/debugging/trace-and-isolate": {
+      "name": "trace-and-isolate",
+      "description": "Applies systematic tracing and isolation techniques to pinpoint exactly where a bug originates in code. Use when a bug is hard to locate, code is not working as expected, an error or crash appears with unclear cause, a regression was introduced between recent commits, or you need to narrow down…"
+    },
+    "packages/core/src/methodology/packs/meta/skill-authoring": {
+      "name": "skill-authoring",
+      "description": "Creates and structures SKILL.md files for AI coding agents, including YAML frontmatter, trigger phrases, directive instructions, decision trees, code examples, and verification checklists. Use when the user asks to write a new skill, create a skill file, author agent capabilities, generate skill…"
+    },
+    "packages/core/src/methodology/packs/planning/design-first": {
+      "name": "design-first",
+      "description": "Guides the creation of technical design documents before writing code, producing architecture diagrams, data models, API interface definitions, implementation plans, and multi-option trade-off analyses. Use when the user asks to plan a feature, architect a system, design an API, explore…"
+    },
+    "packages/core/src/methodology/packs/planning/task-decomposition": {
+      "name": "task-decomposition",
+      "description": "Breaks down complex software, writing, or research tasks into small, atomic, independently completable units with dependency graphs and milestone breakdowns. Use when the user asks to plan a project, decompose a feature, create subtasks, split up work, or needs help organizing a large piece of work…"
+    },
+    "packages/core/src/methodology/packs/planning/verification-gates": {
+      "name": "verification-gates",
+      "description": "Creates explicit validation checkpoints (verification gates) between project phases to catch errors early and ensure quality before proceeding. Use when the user asks about quality gates, milestone checks, phase transitions, approval steps, go/no-go decision points, or preventing cascading errors…"
+    },
+    "packages/core/src/methodology/packs/testing/anti-patterns": {
+      "name": "testing-anti-patterns",
+      "description": "Reviews test code to identify and fix common testing anti-patterns including flaky tests, over-mocking, brittle assertions, test interdependency, and hidden test logic. Flags bad patterns, explains the specific defect, and provides corrected implementations. Use when reviewing test code, debugging…"
+    },
+    "packages/core/src/methodology/packs/testing/red-green-refactor": {
+      "name": "red-green-refactor",
+      "description": "Guides the red-green-refactor TDD workflow: write a failing test first, implement the minimum code to make it pass, then refactor while keeping tests green. Use when a user asks to practice TDD, write tests first, follow red-green-refactor, do test-driven development, write failing tests before…"
+    },
+    "packages/core/src/methodology/packs/testing/test-patterns": {
+      "name": "test-patterns",
+      "description": "Applies proven testing patterns — Arrange-Act-Assert (AAA), Given-When-Then, Test Data Builders, Object Mother, parameterized tests, fixtures, spies, and test doubles — to help write maintainable, reliable, and readable test suites. Use when the user asks about writing unit tests, integration…"
+    },
+    "skills/find-skills": {
+      "name": "find-skills",
+      "description": "Discovers, searches, and installs skills from multiple AI agent skill marketplaces (400K+ skills) using the SkillKit CLI. Supports browsing official partner collections (Anthropic, Vercel, Supabase, Stripe, and more) and community repositories, searching by domain or technology, and installing…"
+    }
+  }
+}

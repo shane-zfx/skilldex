@@ -1,0 +1,244 @@
+{
+  "skills": {
+    ".claude/skills/aframe-webxr": {
+      "name": "aframe-webxr",
+      "description": "Declarative web framework for building browser-based 3D, VR, and AR experiences using HTML and entity-component architecture. Use this skill when creating WebXR applications, VR experiences, AR experiences, 360-degree media viewers, or immersive web content with minimal JavaScript. Triggers on…"
+    },
+    ".claude/skills/animated-component-libraries": {
+      "name": "animated-component-libraries",
+      "description": "Pre-built animated React component collections combining Magic UI (150+ TypeScript/Tailwind/Motion components) and React Bits (90+ minimal-dependency animated components). Use this skill when building landing pages, marketing sites, dashboards, or interactive UIs requiring pre-made animated…"
+    },
+    ".claude/skills/animejs": {
+      "name": "animejs",
+      "description": "Versatile JavaScript animation engine for DOM, CSS, SVG, and JavaScript objects. Use when creating timeline-based animations, stagger effects, SVG morphing, keyframe sequences, or complex choreographed animations. Triggers on tasks involving Anime.js, timeline animations, staggered sequences, SVG…"
+    },
+    ".claude/skills/babylonjs-engine": {
+      "name": "babylonjs-engine",
+      "description": "Comprehensive skill for Babylon.js 3D web rendering engine. Use this skill when building real-time 3D experiences, browser-based games, interactive visualizations, or immersive web applications. Triggers on tasks involving Babylon.js, 3D scenes, WebGL/WebGPU rendering, entity-component systems,…"
+    },
+    ".claude/skills/barba-js": {
+      "name": "barba-js",
+      "description": "Page transitions library for creating fluid, smooth transitions between website pages. Use this skill when implementing page transitions, creating SPA-like experiences, adding animated route changes, or building websites with smooth navigation. Triggers on tasks involving Barba.js, page…"
+    },
+    ".claude/skills/blender-web-pipeline": {
+      "name": "blender-web-pipeline",
+      "description": "Blender to web export workflows for 3D models and animations. Use this skill when exporting Blender models to glTF for web, optimizing 3D assets for Three.js or Babylon.js, batch processing models with Python scripts, automating Blender workflows, or creating web-ready 3D pipelines. Triggers on…"
+    },
+    ".claude/skills/gsap-scrolltrigger": {
+      "name": "gsap-scrolltrigger",
+      "description": "Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web animations, scroll-driven experiences, timelines, tweens, scroll-triggered animations, pinning, scrubbing, parallax effects, or animating DOM elements, SVG, Canvas, WebGL, or…"
+    },
+    ".claude/skills/lightweight-3d-effects": {
+      "name": "lightweight-3d-effects",
+      "description": "Lightweight 3D effects for decorative elements and micro-interactions using Zdog, Vanta.js, and Vanilla-Tilt.js. Use this skill when adding pseudo-3D illustrations, animated backgrounds, parallax tilt effects, decorative 3D elements, or subtle depth effects without heavy frameworks. Triggers on…"
+    },
+    ".claude/skills/locomotive-scroll": {
+      "name": "locomotive-scroll",
+      "description": "Comprehensive skill for Locomotive Scroll smooth scrolling library with parallax effects, viewport detection, and scroll-driven animations. Use this skill when implementing smooth scrolling experiences, creating parallax effects, building scroll-triggered animations, or developing immersive…"
+    },
+    ".claude/skills/lottie-animations": {
+      "name": "lottie-animations",
+      "description": "After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations, JSON vector animations, interactive animated icons, micro-interactions, or loading animations. Triggers on tasks involving Lottie, lottie-web, lottie-react, dotLottie, After Effects…"
+    },
+    ".claude/skills/modern-web-design": {
+      "name": "modern-web-design",
+      "description": "Modern web design trends, principles, and implementation patterns for 2024-2025. Use this skill when designing websites, creating interactive experiences, implementing design systems, ensuring accessibility, or building performance-first interfaces. Triggers on tasks involving modern design trends,…"
+    },
+    ".claude/skills/motion-framer": {
+      "name": "motion-framer",
+      "description": "Modern animation library for React and JavaScript. Create smooth, production-ready animations with motion components, variants, gestures (hover/tap/drag), layout animations, AnimatePresence exit animations, spring physics, and scroll-based effects. Use when building interactive UI components,…"
+    },
+    ".claude/skills/pixijs-2d": {
+      "name": "pixijs-2d",
+      "description": "Fast, lightweight 2D rendering engine for creating interactive graphics, particle effects, and canvas-based applications using WebGL/WebGPU. Use this skill when building 2D games, particle systems, interactive canvases, sprite animations, or UI overlays on 3D scenes. Triggers on tasks involving…"
+    },
+    ".claude/skills/playcanvas-engine": {
+      "name": "playcanvas-engine",
+      "description": "Lightweight WebGL/WebGPU game engine with entity-component architecture and visual editor integration. Use this skill when building browser-based games, interactive 3D applications, or performance-critical web experiences. Triggers on tasks involving PlayCanvas, entity-component systems, game…"
+    },
+    ".claude/skills/react-spring-physics": {
+      "name": "react-spring-physics",
+      "description": "Physics-based animation library combining React Spring (spring dynamics, gesture integration, 60fps animations) and Popmotion (low-level composable animation utilities, reactive streams). Use when building fluid, natural-feeling UI animations, gesture-driven interfaces, physics simulations, or…"
+    },
+    ".claude/skills/react-three-fiber": {
+      "name": "react-three-fiber",
+      "description": "Build declarative 3D scenes with React Three Fiber (R3F) - a React renderer for Three.js. Use when building interactive 3D experiences in React applications with component-based architecture, state management, and reusable abstractions. Ideal for product configurators, portfolios, games, data…"
+    },
+    ".claude/skills/rive-interactive": {
+      "name": "rive-interactive",
+      "description": "State machine-based vector animation with runtime interactivity and web integration. Use this skill when creating interactive animations, state-driven UI, animated components with logic, or designer-created animations with runtime control. Triggers on tasks involving Rive, state machines,…"
+    },
+    ".claude/skills/scroll-reveal-libraries": {
+      "name": "scroll-reveal-libraries",
+      "description": "Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages, landing pages, or content-heavy sites requiring basic fade/slide effects without complex animation orchestration. Triggers on tasks involving scroll animations, scroll-triggered…"
+    },
+    ".claude/skills/skill-creator": {
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations."
+    },
+    ".claude/skills/spline-interactive": {
+      "name": "spline-interactive",
+      "description": "Browser-based 3D design tool with visual editor, animation, and web export. Use this skill when creating 3D scenes without code, designing interactive web experiences, prototyping 3D UI, exporting to React/web, or building designer-friendly 3D content. Triggers on tasks involving Spline, no-code…"
+    },
+    ".claude/skills/substance-3d-texturing": {
+      "name": "substance-3d-texturing",
+      "description": "Comprehensive skill for Adobe Substance 3D Painter texturing and material creation workflow. Use this skill when creating PBR materials, exporting textures for web/game engines, optimizing 3D assets for real-time rendering, or automating texture workflows. Triggers on tasks involving Substance 3D…"
+    },
+    ".claude/skills/threejs-webgl": {
+      "name": "threejs-webgl",
+      "description": "Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU applications, product configurators, 3D visualizations, or immersive web experiences. Triggers on tasks involving Three.js, 3D rendering, scenes, cameras, meshes, materials, lights,…"
+    },
+    ".claude/skills/web3d-integration-patterns": {
+      "name": "web3d-integration-patterns",
+      "description": "Meta-skill for combining Three.js, GSAP ScrollTrigger, React Three Fiber, Motion, and React Spring for complex 3D web experiences. Use when building applications that integrate multiple 3D and animation libraries, requiring architecture patterns, state management, and performance optimization…"
+    },
+    ".factory/skills/aframe-webxr": {
+      "name": "aframe-webxr",
+      "description": "Declarative web framework for building browser-based 3D, VR, and AR experiences using HTML and entity-component architecture. Use this skill when creating WebXR applications, VR experiences, AR experiences, 360-degree media viewers, or immersive web content with minimal JavaScript. Triggers on…"
+    },
+    ".factory/skills/animated-component-libraries": {
+      "name": "animated-component-libraries",
+      "description": "Pre-built animated React component collections combining Magic UI (150+ TypeScript/Tailwind/Motion components) and React Bits (90+ minimal-dependency animated components). Use this skill when building landing pages, marketing sites, dashboards, or interactive UIs requiring pre-made animated…"
+    },
+    ".factory/skills/animejs": {
+      "name": "animejs",
+      "description": "Versatile JavaScript animation engine for DOM, CSS, SVG, and JavaScript objects. Use when creating timeline-based animations, stagger effects, SVG morphing, keyframe sequences, or complex choreographed animations. Triggers on tasks involving Anime.js, timeline animations, staggered sequences, SVG…"
+    },
+    ".factory/skills/babylonjs-engine": {
+      "name": "babylonjs-engine",
+      "description": "Comprehensive skill for Babylon.js 3D web rendering engine. Use this skill when building real-time 3D experiences, browser-based games, interactive visualizations, or immersive web applications. Triggers on tasks involving Babylon.js, 3D scenes, WebGL/WebGPU rendering, entity-component systems,…"
+    },
+    ".factory/skills/barba-js": {
+      "name": "barba-js",
+      "description": "Page transitions library for creating fluid, smooth transitions between website pages. Use this skill when implementing page transitions, creating SPA-like experiences, adding animated route changes, or building websites with smooth navigation. Triggers on tasks involving Barba.js, page…"
+    },
+    ".factory/skills/blender-web-pipeline": {
+      "name": "blender-web-pipeline",
+      "description": "Blender to web export workflows for 3D models and animations. Use this skill when exporting Blender models to glTF for web, optimizing 3D assets for Three.js or Babylon.js, batch processing models with Python scripts, automating Blender workflows, or creating web-ready 3D pipelines. Triggers on…"
+    },
+    ".factory/skills/gsap-scrolltrigger": {
+      "name": "gsap-scrolltrigger",
+      "description": "Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web animations, scroll-driven experiences, timelines, tweens, scroll-triggered animations, pinning, scrubbing, parallax effects, or animating DOM elements, SVG, Canvas, WebGL, or…"
+    },
+    ".factory/skills/lightweight-3d-effects": {
+      "name": "lightweight-3d-effects",
+      "description": "Lightweight 3D effects for decorative elements and micro-interactions using Zdog, Vanta.js, and Vanilla-Tilt.js. Use this skill when adding pseudo-3D illustrations, animated backgrounds, parallax tilt effects, decorative 3D elements, or subtle depth effects without heavy frameworks. Triggers on…"
+    },
+    ".factory/skills/locomotive-scroll": {
+      "name": "locomotive-scroll",
+      "description": "Comprehensive skill for Locomotive Scroll smooth scrolling library with parallax effects, viewport detection, and scroll-driven animations. Use this skill when implementing smooth scrolling experiences, creating parallax effects, building scroll-triggered animations, or developing immersive…"
+    },
+    ".factory/skills/lottie-animations": {
+      "name": "lottie-animations",
+      "description": "After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations, JSON vector animations, interactive animated icons, micro-interactions, or loading animations. Triggers on tasks involving Lottie, lottie-web, lottie-react, dotLottie, After Effects…"
+    },
+    ".factory/skills/modern-web-design": {
+      "name": "modern-web-design",
+      "description": "Modern web design trends, principles, and implementation patterns for 2024-2025. Use this skill when designing websites, creating interactive experiences, implementing design systems, ensuring accessibility, or building performance-first interfaces. Triggers on tasks involving modern design trends,…"
+    },
+    ".factory/skills/motion-framer": {
+      "name": "motion-framer",
+      "description": "Modern animation library for React and JavaScript. Create smooth, production-ready animations with motion components, variants, gestures (hover/tap/drag), layout animations, AnimatePresence exit animations, spring physics, and scroll-based effects. Use when building interactive UI components,…"
+    },
+    ".factory/skills/pixijs-2d": {
+      "name": "pixijs-2d",
+      "description": "Fast, lightweight 2D rendering engine for creating interactive graphics, particle effects, and canvas-based applications using WebGL/WebGPU. Use this skill when building 2D games, particle systems, interactive canvases, sprite animations, or UI overlays on 3D scenes. Triggers on tasks involving…"
+    },
+    ".factory/skills/playcanvas-engine": {
+      "name": "playcanvas-engine",
+      "description": "Lightweight WebGL/WebGPU game engine with entity-component architecture and visual editor integration. Use this skill when building browser-based games, interactive 3D applications, or performance-critical web experiences. Triggers on tasks involving PlayCanvas, entity-component systems, game…"
+    },
+    ".factory/skills/react-spring-physics": {
+      "name": "react-spring-physics",
+      "description": "Physics-based animation library combining React Spring (spring dynamics, gesture integration, 60fps animations) and Popmotion (low-level composable animation utilities, reactive streams). Use when building fluid, natural-feeling UI animations, gesture-driven interfaces, physics simulations, or…"
+    },
+    ".factory/skills/react-three-fiber": {
+      "name": "react-three-fiber",
+      "description": "Build declarative 3D scenes with React Three Fiber (R3F) - a React renderer for Three.js. Use when building interactive 3D experiences in React applications with component-based architecture, state management, and reusable abstractions. Ideal for product configurators, portfolios, games, data…"
+    },
+    ".factory/skills/rive-interactive": {
+      "name": "rive-interactive",
+      "description": "State machine-based vector animation with runtime interactivity and web integration. Use this skill when creating interactive animations, state-driven UI, animated components with logic, or designer-created animations with runtime control. Triggers on tasks involving Rive, state machines,…"
+    },
+    ".factory/skills/scroll-reveal-libraries": {
+      "name": "scroll-reveal-libraries",
+      "description": "Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages, landing pages, or content-heavy sites requiring basic fade/slide effects without complex animation orchestration. Triggers on tasks involving scroll animations, scroll-triggered…"
+    },
+    ".factory/skills/skill-creator": {
+      "name": "skill-creator",
+      "description": "Guide for creating effective skills. This skill should be used when users want to create a new skill (or update an existing skill) that extends Claude's capabilities with specialized knowledge, workflows, or tool integrations."
+    },
+    ".factory/skills/spline-interactive": {
+      "name": "spline-interactive",
+      "description": "Browser-based 3D design tool with visual editor, animation, and web export. Use this skill when creating 3D scenes without code, designing interactive web experiences, prototyping 3D UI, exporting to React/web, or building designer-friendly 3D content. Triggers on tasks involving Spline, no-code…"
+    },
+    ".factory/skills/substance-3d-texturing": {
+      "name": "substance-3d-texturing",
+      "description": "Comprehensive skill for Adobe Substance 3D Painter texturing and material creation workflow. Use this skill when creating PBR materials, exporting textures for web/game engines, optimizing 3D assets for real-time rendering, or automating texture workflows. Triggers on tasks involving Substance 3D…"
+    },
+    ".factory/skills/threejs-webgl": {
+      "name": "threejs-webgl",
+      "description": "Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU applications, product configurators, 3D visualizations, or immersive web experiences. Triggers on tasks involving Three.js, 3D rendering, scenes, cameras, meshes, materials, lights,…"
+    },
+    ".factory/skills/web3d-integration-patterns": {
+      "name": "web3d-integration-patterns",
+      "description": "Meta-skill for combining Three.js, GSAP ScrollTrigger, React Three Fiber, Motion, and React Spring for complex 3D web experiences. Use when building applications that integrate multiple 3D and animation libraries, requiring architecture patterns, state management, and performance optimization…"
+    },
+    "plugins/bundles/animation-components/skills/animated-component-libraries": {
+      "name": "animated-component-libraries",
+      "description": "Pre-built animated React component collections combining Magic UI (150+ TypeScript/Tailwind/Motion components) and React Bits (90+ minimal-dependency animated components). Use this skill when building landing pages, marketing sites, dashboards, or interactive UIs requiring pre-made animated…"
+    },
+    "plugins/bundles/animation-components/skills/animejs": {
+      "name": "animejs",
+      "description": "Versatile JavaScript animation engine for DOM, CSS, SVG, and JavaScript objects. Use when creating timeline-based animations, stagger effects, SVG morphing, keyframe sequences, or complex choreographed animations. Triggers on tasks involving Anime.js, timeline animations, staggered sequences, SVG…"
+    },
+    "plugins/bundles/animation-components/skills/lottie-animations": {
+      "name": "lottie-animations",
+      "description": "After Effects animation rendering for web and React applications. Use this skill when implementing Lottie animations, JSON vector animations, interactive animated icons, micro-interactions, or loading animations. Triggers on tasks involving Lottie, lottie-web, lottie-react, dotLottie, After Effects…"
+    },
+    "plugins/bundles/animation-components/skills/react-spring-physics": {
+      "name": "react-spring-physics",
+      "description": "Physics-based animation library combining React Spring (spring dynamics, gesture integration, 60fps animations) and Popmotion (low-level composable animation utilities, reactive streams). Use when building fluid, natural-feeling UI animations, gesture-driven interfaces, physics simulations, or…"
+    },
+    "plugins/bundles/animation-components/skills/scroll-reveal-libraries": {
+      "name": "scroll-reveal-libraries",
+      "description": "Simple scroll-triggered reveal animations using AOS (Animate On Scroll). Use this skill when building marketing pages, landing pages, or content-heavy sites requiring basic fade/slide effects without complex animation orchestration. Triggers on tasks involving scroll animations, scroll-triggered…"
+    },
+    "plugins/bundles/authoring-motion/skills/blender-web-pipeline": {
+      "name": "blender-web-pipeline",
+      "description": "Blender to web export workflows for 3D models and animations. Use this skill when exporting Blender models to glTF for web, optimizing 3D assets for Three.js or Babylon.js, batch processing models with Python scripts, automating Blender workflows, or creating web-ready 3D pipelines. Triggers on…"
+    },
+    "plugins/bundles/authoring-motion/skills/rive-interactive": {
+      "name": "rive-interactive",
+      "description": "State machine-based vector animation with runtime interactivity and web integration. Use this skill when creating interactive animations, state-driven UI, animated components with logic, or designer-created animations with runtime control. Triggers on tasks involving Rive, state machines,…"
+    },
+    "plugins/bundles/authoring-motion/skills/spline-interactive": {
+      "name": "spline-interactive",
+      "description": "Browser-based 3D design tool with visual editor, animation, and web export. Use this skill when creating 3D scenes without code, designing interactive web experiences, prototyping 3D UI, exporting to React/web, or building designer-friendly 3D content. Triggers on tasks involving Spline, no-code…"
+    },
+    "plugins/bundles/authoring-motion/skills/substance-3d-texturing": {
+      "name": "substance-3d-texturing",
+      "description": "Comprehensive skill for Adobe Substance 3D Painter texturing and material creation workflow. Use this skill when creating PBR materials, exporting textures for web/game engines, optimizing 3D assets for real-time rendering, or automating texture workflows. Triggers on tasks involving Substance 3D…"
+    },
+    "plugins/bundles/core-3d-animation/skills/babylonjs-engine": {
+      "name": "babylonjs-engine",
+      "description": "Comprehensive skill for Babylon.js 3D web rendering engine. Use this skill when building real-time 3D experiences, browser-based games, interactive visualizations, or immersive web applications. Triggers on tasks involving Babylon.js, 3D scenes, WebGL/WebGPU rendering, entity-component systems,…"
+    },
+    "plugins/bundles/core-3d-animation/skills/gsap-scrolltrigger": {
+      "name": "gsap-scrolltrigger",
+      "description": "Comprehensive skill for GSAP (GreenSock Animation Platform) and ScrollTrigger plugin. Use this skill when creating web animations, scroll-driven experiences, timelines, tweens, scroll-triggered animations, pinning, scrubbing, parallax effects, or animating DOM elements, SVG, Canvas, WebGL, or…"
+    },
+    "plugins/bundles/core-3d-animation/skills/motion-framer": {
+      "name": "motion-framer",
+      "description": "Modern animation library for React and JavaScript. Create smooth, production-ready animations with motion components, variants, gestures (hover/tap/drag), layout animations, AnimatePresence exit animations, spring physics, and scroll-based effects. Use when building interactive UI components,…"
+    },
+    "plugins/bundles/core-3d-animation/skills/react-three-fiber": {
+      "name": "react-three-fiber",
+      "description": "Build declarative 3D scenes with React Three Fiber (R3F) - a React renderer for Three.js. Use when building interactive 3D experiences in React applications with component-based architecture, state management, and reusable abstractions. Ideal for product configurators, portfolios, games, data…"
+    },
+    "plugins/bundles/core-3d-animation/skills/threejs-webgl": {
+      "name": "threejs-webgl",
+      "description": "Comprehensive skill for Three.js 3D web development. Use this skill when building interactive 3D scenes, WebGL/WebGPU applications, product configurators, 3D visualizations, or immersive web experiences. Triggers on tasks involving Three.js, 3D rendering, scenes, cameras, meshes, materials, lights,…"
+    }
+  }
+}
