@@ -6,11 +6,11 @@
 
 **[打开网站 →](https://shane-zfx.github.io/skilldex/)**
 
-[![Skilldex 首页：搜索框，周围是 skill 作者的头像在公转](assets/preview-hero.jpg)](https://shane-zfx.github.io/skilldex/)
+[![Skilldex 首页：搜索框位于一个转动的 skill 星球中心，作者头像排成星环绕着它转](assets/preview-hero.jpg)](https://shane-zfx.github.io/skilldex/)
 
-| 所有 skill 在一张转动的星图上 | 可搜索、可筛选的目录 |
+| 指向星图上任意一个 skill | 可搜索、可筛选的目录 |
 | --- | --- |
-| ![由圆点组成的球，每个点是一个 skill，按分类聚集并着色](assets/preview-sky.jpg) | ![目录：每行有说明、star 数和可复制的安装命令](assets/preview-dir.jpg) |
+| ![悬停在球上的某个点，显示这个 skill 的名称、star、分类和说明](assets/preview-sky.jpg) | ![目录：每行有说明、star 数和可复制的安装命令](assets/preview-dir.jpg) |
 
 不打开网站，也可以在 agent 里直接查：
 

@@ -6,11 +6,11 @@ English | [中文](README.zh-CN.md)
 
 **[Open the site →](https://shane-zfx.github.io/skilldex/)**
 
-[![The Skilldex home page: a search box with the avatars of skill authors orbiting it](assets/preview-hero.jpg)](https://shane-zfx.github.io/skilldex/)
+[![The Skilldex home page: a search box at the centre of a turning ball of skills, ringed by the avatars of their authors](assets/preview-hero.jpg)](https://shane-zfx.github.io/skilldex/)
 
-| Every skill on one turning map | A directory you can search and filter |
+| Point at any skill on the map | A directory you can search and filter |
 | --- | --- |
-| ![A ball of dots, one per skill, clustered and coloured by category](assets/preview-sky.jpg) | ![The directory: each row has a summary, star count and a copyable install command](assets/preview-dir.jpg) |
+| ![Hovering a dot on the ball shows that skill's name, stars, category and summary](assets/preview-sky.jpg) | ![The directory: each row has a summary, star count and a copyable install command](assets/preview-dir.jpg) |
 
 Or ask from inside your agent, without opening the site:
 

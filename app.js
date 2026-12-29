@@ -35,7 +35,7 @@
     starSize: 5.4, starGain: 6.6, starMax: 25,
     line: { idle: 0.16, lit: 0.42, dim: 0.04 }, plainAlpha: 0.2, farAlpha: 0.35,
     spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
-    camera: { fov: 42, distance: 265, lift: 0.35, min: 140, max: 640, squareAt: 0.55 },
+    camera: { fov: 42, distance: 265, lift: 0.35, min: 140, max: 640, fitAt: 1.9, maxBack: 1.25 },  // below fitAt (width over height) it steps back so the ring still fits, but never by more than maxBack
     clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
     orb: { core: 0.55, soft: 0.07, halo: 0.5 },          // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo around it   // how the dots are lit so they read as little balls: where the light is, how dark the far side gets, the highlight
@@ -606,7 +606,7 @@
         renderer.setPixelRatio(Math.min(devicePixelRatio || 1, MAX_PIXEL_RATIO));
         renderer.setSize(w, h, false);
         camera.aspect = w / h;
-        camera.position.setLength(N.camera.distance * Math.max(1, N.camera.squareAt / camera.aspect)); // step back when the box is narrow
+        camera.position.setLength(N.camera.distance * Math.min(N.camera.maxBack, Math.max(1, N.camera.fitAt / camera.aspect))); // step back when the box is narrow
         camera.updateProjectionMatrix();
         for (const m of [starMesh.material, dustMesh.material, ...shaded()]) {
           m.uniforms.scale.value = h * renderer.getPixelRatio() / 2;
