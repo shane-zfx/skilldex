@@ -112,4 +112,17 @@ await writeFile(path.join(ROOT, 'sitemap.xml'), `<?xml version="1.0" encoding="U
 ${urls.map((u) => `  <url><loc>${u}</loc><lastmod>${date}</lastmod></url>`).join('\n')}
 </urlset>
 `);
-console.error(`pages written: ${urls.length - 1} category pages and sitemap.xml`);
+
+// data/first.json: just what the site needs to draw its first screen (the first page of the directory in its opening
+// order, and the totals), so that it does not have to wait for the whole index. The site swaps in the full data when
+// that arrives. Keep the order in step with ORDER.rising and FIRST_PAGE in app.js.
+const FIRST_ROWS = 12;
+const meta = await readJson(path.join(ROOT, 'data', 'meta.json'), {});
+const opening = [...skills].sort(meta.trendFrom ? (a, b) => (b.gain || 0) - (a.gain || 0) || b.stars - a.stars : (a, b) => b.stars - a.stars);
+const perCategory = {};
+for (const e of skills) perCategory[e.category] = (perCategory[e.category] || 0) + 1;
+await writeFile(path.join(ROOT, 'data', 'first.json'), `${JSON.stringify({
+  updatedAt: meta.updatedAt || '', trendFrom: meta.trendFrom || '', minStars: config.minStars || 0, total: skills.length, counts: perCategory,
+  rows: opening.slice(0, FIRST_ROWS).map((e) => ({ ...e, zh: words[e.id]?.zh || '', en: words[e.id]?.en || '' })),
+})}\n`);
+console.error(`pages written: ${urls.length - 1} category pages, sitemap.xml and data/first.json`);

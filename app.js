@@ -19,7 +19,8 @@
   const DEFAULT_SORT = 'rising';        // the directory opens on the fastest risers
   const FALLBACK_SORT = 'stars';        // used until there are star gains to rank by
   const LANG_KEY = 'skilldex-lang';
-  const FILES = { skills: 'data/skills.json', config: 'config.json', words: 'data/descriptions.json', meta: 'data/meta.json', packs: 'data/packs.json', has: 'data/content/index.json', inner: 'data/content/search.json' };
+  const FILES = { skills: 'data/skills.json', config: 'config.json', words: 'data/descriptions.json', meta: 'data/meta.json', packs: 'data/packs.json', has: 'data/content/index.json', inner: 'data/content/search.json', first: 'data/first.json' };
+  const WORKER = 'sw.js';               // keeps a copy of the site so a return visit opens without waiting for the network
   const CONTENT_DIR = 'data/content/';  // one file per skill pack with what its skills say of themselves, fetched when its row is opened
   const TAU = Math.PI * 2;
 
@@ -121,7 +122,10 @@
   async function getJson(url, fallback) {
     const stop = new AbortController(), timer = setTimeout(() => stop.abort(), FETCH_TIMEOUT_MS);
     try {
-      const res = await fetch(url, { cache: 'no-cache', signal: stop.signal });
+      // The page's head has already asked for the files the first screen needs; that request is used once if it is there.
+      const early = window.skilldexEarly && window.skilldexEarly[url];
+      if (early) delete window.skilldexEarly[url];
+      const res = await (early || fetch(url, { cache: 'no-cache', signal: stop.signal }));
       if (!res.ok) throw new Error(`${url}: ${res.status}`);
       return await res.json();
     } catch (err) {
@@ -135,6 +139,7 @@
   // ---- state ----
   const rows = $('rows'), inputs = [$('q'), $('q2')];
   let all = [], failed = false, minStars = 0, updatedAt = '', trendFrom = '';
+  let preview = null;                                                 // the first-page file, while the full index is still on its way: its totals stand in for the real ones
   let view = { list: [], words: [], mark: null, shown: 0 };          // what is on screen now
   const openPacks = new Set(), openWays = new Set();
   const said = new Map();                                             // pack id -> what its skills say of themselves, once fetched (null while on its way)                  // rows the reader has expanded
@@ -273,17 +278,17 @@
     const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
     const base = all.filter((e) => words.every((w) => e._text.includes(w))).sort(ORDER[state.sort]);
     const list = state.cat ? base.filter((e) => e.category === state.cat) : base;
-    const count = {};
-    for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
+    const count = preview ? preview.counts : {}, total = preview ? preview.total : all.length, found = preview ? preview.total : base.length;
+    if (!preview) for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
     view = {
       list, words, shown: Math.min(keepPages ? Math.max(FIRST_PAGE, view.shown) : FIRST_PAGE, list.length), // a redraw for new data or language keeps the pages already opened
       mark: words.length ? new RegExp(`(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'ig') : null,
     };
     for (const i of inputs) if (document.activeElement !== i) i.value = state.q;
-    $('hint').textContent = state.q ? T.heroHint(list.length) : T.heroIdle(nf.format(all.length), nf.format(minStars), updatedAt);
-    $('count').textContent = state.q || state.cat ? T.matched(list.length, all.length) : T.total(all.length);
+    $('hint').textContent = state.q ? T.heroHint(list.length) : T.heroIdle(nf.format(total), nf.format(minStars), updatedAt);
+    $('count').textContent = state.q || state.cat ? T.matched(list.length, total) : T.total(total);
     $('clear').hidden = !state.q;
-    $('chips').replaceChildren(...[['', T.all, base.length], ...Object.entries(T.cats).map(([k, v]) => [k, v, count[k] || 0])]
+    $('chips').replaceChildren(...[['', T.all, found], ...Object.entries(T.cats).map(([k, v]) => [k, v, count[k] || 0])]
       .map(([k, v, c]) => el('button', { type: 'button', class: 'chip', 'aria-pressed': String(state.cat === k), 'data-cat': k, style: k ? tint(k) : null, disabled: !c && state.cat !== k }, v, el('sup', { text: c }))));
     if (chipFor !== `${lang}:${state.cat}`) { chipFor = `${lang}:${state.cat}`; revealChip(); }
     chipEnds();
@@ -726,29 +731,42 @@
     }, { rootMargin: `${N.preloadPx}px` }).observe(box);
   }
 
+  // A return visit is served from the copy the service worker keeps, and refreshed behind the scenes.
+  if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) addEventListener('load', () => { navigator.serviceWorker.register(WORKER).catch(() => {}); });
+
   // ---- start ----
   async function load() {
     chrome();
     rows.replaceChildren(...Array.from({ length: 4 }, () => el('li', { class: 'skel' })));
+    // One entry as the page keeps it: both descriptions, and a lower-case text to search, in either language.
+    const shape = (e, record) => ({
+      ...e, _zh: record.zh || '', _en: record.en || '', _owner: e.repo.split('/')[0], _installs: e.installs || [],
+      _text: [e.repo, e.name, e.path, e.description, record.zh, record.en, I18N.zh.cats[e.category], I18N.en.cats[e.category], I18N.zh.kinds[e.kind], I18N.en.kinds[e.kind],
+        e.language, (e.installs || []).map((i) => i.cmd).join(' '), (e.topics || []).join(' ')].filter(Boolean).join(' ').toLowerCase(),
+    });
     try {
-      const [skills, config, words, meta] = await Promise.all([getJson(FILES.skills), getJson(FILES.config, {}), getJson(FILES.words, {}), getJson(FILES.meta, {})]);
+      const full = Promise.all([getJson(FILES.skills), getJson(FILES.config, {}), getJson(FILES.words, {}), getJson(FILES.meta, {})]);
+      full.catch(() => {}); // it is awaited below; this only keeps a failure from being reported twice
+      // An untouched opening view is drawn at once from the small first-page file, and again when the whole index is in.
+      const first = !state.q && !state.cat && state.sort === DEFAULT_SORT ? await Promise.race([getJson(FILES.first, null), full.then(() => null, () => null)]) : null;
+      if (first && first.rows && first.rows.length && (first.trendFrom || DEFAULT_SORT !== 'rising')) {
+        preview = first;
+        ({ minStars, trendFrom, updatedAt } = first);
+        all = first.rows.map((e) => shape(e, e));
+        chrome();
+        render();
+      }
+      const [skills, config, words, meta] = await full;
+      preview = null;
       minStars = config.minStars || 0;
       // when the collector last ran; older data falls back to the newest entry's date
       trendFrom = meta.trendFrom || '';
       $('sort-rising').hidden = !trendFrom; // nothing to rank by until the collector has two snapshots
       if (!trendFrom && state.sort === 'rising') $('sort').value = state.sort = FALLBACK_SORT;
       updatedAt = meta.updatedAt || skills.reduce((d, e) => ((e.addedAt || '') > d ? e.addedAt : d), '');
-      all = skills.map((e) => {
-        const record = words[e.id] || {};
-        return {
-          ...e, _zh: record.zh || '', _en: record.en || '', _owner: e.repo.split('/')[0], _installs: e.installs || [],
-          // Searchable in either language, whichever one is on screen.
-          _text: [e.repo, e.name, e.path, e.description, record.zh, record.en, I18N.zh.cats[e.category], I18N.en.cats[e.category], I18N.zh.kinds[e.kind], I18N.en.kinds[e.kind],
-            e.language, (e.installs || []).map((i) => i.cmd).join(' '), (e.topics || []).join(' ')].filter(Boolean).join(' ').toLowerCase(),
-        };
-      });
+      all = skills.map((e) => shape(e, words[e.id] || {}));
       chrome();
-      render();
+      render(true);
       if (location.hash === '#directory' || state.q || state.cat) toDirectory();
       // The two animations and the skills inside each pack can wait until the list is up.
       whenIdle(categories);

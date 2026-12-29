@@ -13,7 +13,7 @@
   --c-docs: #D6C8F0; --c-security: #CBD5C0; --c-collection: #E8E46E; --c-other: #D8D4CE;
 
   /* type */
-  --sans: "Figtree", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+  --sans: "Figtree", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
   --mono: "Geist Mono", ui-monospace, Menlo, monospace;
   --fs-2xs: 0.6875rem; --fs-xs: 0.75rem; --fs-sm: 0.8125rem; --fs-md: 0.875rem; --fs-base: 0.9375rem; --fs-body: 1rem;
   --fs-lg: 1.125rem; --fs-xl: 1.25rem; --fs-2xl: 1.375rem; --fs-3xl: 1.875rem; --fs-logo: 2.125rem;
