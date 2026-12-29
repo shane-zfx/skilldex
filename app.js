@@ -31,16 +31,16 @@
     spreadBase: 4, spreadGain: 1.2, spreadClip: 1.9,     // a cluster's size: base + gain * sqrt(skills in it)
     flatten: 0.55,                                       // clusters are a little flat toward the centre, like patches on a globe
     neighbours: 3,                                       // threads from each skill to its nearest neighbours
-    dust: 1800, dustSize: [1.6, 3.6], dustAlpha: 0.34, dustFaint: 0.4,
+    dust: 0, dustSize: [1.6, 3.6], dustAlpha: 0.34, dustFaint: 0.4,
     starSize: 4.2, starGain: 5.2, starMax: 20,
     line: { idle: 0.16, lit: 0.42, dim: 0.04 }, plainAlpha: 0.2, farAlpha: 0.35,
     spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
-    camera: { fov: 42, distance: 330, lift: 0.35, min: 140, max: 640, squareAt: 0.55 },
+    camera: { fov: 42, distance: 265, lift: 0.35, min: 140, max: 640, squareAt: 0.55 },
     clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
     // The ring: the makers of the most starred skills circle the ball as a planet's ring does, small and in the same 3D space.
     ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
-      lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [1.2, 2.8], dustAlpha: 0.3 },
+      lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [1.4, 3.2], dustAlpha: 0.85 },
     // Light that leaves the Skilldex origin for the fastest rising skills, one after another in ranking order.
     pulse: { top: 24, count: 8, everyMs: 420, msPerUnit: 16, length: 0.6, widthPx: 4.2, originSize: 13, spoke: 0.1, dimmed: 0.12, flashGrow: 1.3, flashFall: 0.5, flashMs: 620, maxStepMs: 100 },
   };
@@ -558,10 +558,10 @@
       }
       const grit = Array.from({ length: R.dust }, () => {
         const a = rand() * TAU, r = N.radius * (R.dustAt[0] + rand() * (R.dustAt[1] - R.dustAt[0]));
-        return { p: new THREE.Vector3(Math.cos(a) * r, (rand() - 0.5) * N.radius * R.dustLift, Math.sin(a) * r), size: R.dustSize[0] + rand() * (R.dustSize[1] - R.dustSize[0]), a: R.dustAlpha * (0.4 + 0.6 * rand()) };
+        return { p: new THREE.Vector3(Math.cos(a) * r, (rand() - 0.5) * N.radius * R.dustLift, Math.sin(a) * r), size: R.dustSize[0] + rand() * (R.dustSize[1] - R.dustSize[0]), a: R.dustAlpha * (0.4 + 0.6 * rand()), colour: groups[Math.floor(rand() * groups.length)].colour };
       });
       const gritMesh = points(grit, ring);
-      grit.forEach((d, i) => gritMesh.geometry.attributes.tint.setXYZW(i, plain.r, plain.g, plain.b, d.a));
+      grit.forEach((d, i) => gritMesh.geometry.attributes.tint.setXYZW(i, d.colour.r, d.colour.g, d.colour.b, d.a)); // the ring's dust takes the categories' colours, like the ball it circles
       gritMesh.geometry.attributes.tint.needsUpdate = true;
       const seenFrom = new THREE.Vector3();
       const turnRing = (now) => {
