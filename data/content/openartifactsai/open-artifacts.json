@@ -82,13 +82,11 @@
     },
     "plugins/omp/skills/open-artifacts": {
       "name": "open-artifacts",
-      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with comments coming back to you. Use when the person types…",
-      "zh": "把幻灯片、白板、仪表盘等做成可本地打开的 Open Artifacts"
+      "description": "Use Open Artifacts to create and edit local pages (slides, design canvases, whiteboards, dashboards, docs and motion), respond to comments or send an existing doc to WeChat Official Account drafts (微信公众号草稿箱), Feishu (飞书) or Google Docs. Use when the person types `/open-artifacts <type or template>…"
     },
     "skills/open-artifacts": {
       "name": "open-artifacts",
-      "description": "Make an Open Artifacts (a slide deck, a design canvas, a whiteboard, a data dashboard, a doc, a short animated motion piece, …) as a folder of files that opens as a live local page where the person views, edits, comments and exports, with comments coming back to you. Use when the person types…",
-      "zh": "把幻灯片、白板、仪表盘等做成可本地打开的 Open Artifacts"
+      "description": "Use Open Artifacts to create and edit local pages (slides, design canvases, whiteboards, dashboards, docs and motion), respond to comments or send an existing doc to WeChat Official Account drafts (微信公众号草稿箱), Feishu (飞书) or Google Docs. Use when the person types `/open-artifacts <type or template>…"
     }
   }
 }

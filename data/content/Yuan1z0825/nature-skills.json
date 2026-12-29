@@ -60,7 +60,7 @@
     },
     "skills/nature-paper2word": {
       "name": "nature-paper2word",
-      "description": "Compile an academic Markdown manuscript into a journal- or school-compliant Word (.docx): declared typography, native OMML equations, three-line tables, cross-references, per-section page numbers, CSL bibliographies (GB/T 7714, APA, Nature, IEEE), and pre/post-export quality gates. 把学术论文的 Markdown…"
+      "description": "Compile an academic Markdown manuscript into a journal- or school-compliant Word (.docx): declared typography, native OMML equations, three-line tables, cross-references, per-section page numbers, CSL bibliographies, and pre/post-export quality gates. 把学术论文的 Markdown 稿件导出为符合期刊或学位论文规范的…"
     },
     "skills/nature-polishing": {
       "name": "nature-polishing",

@@ -255,6 +255,10 @@
       "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states.",
       "zh": "为 React agent 界面挑选 AffectUI 组件并映射运行时状态"
     },
+    "skills/affiliate-program-launch": {
+      "name": "affiliate-program-launch",
+      "description": "Set an affiliate program's commission, cookie window and payout rules from what comparable programs publish, draft its public terms page, and shortlist publishers to ask first."
+    },
     "skills/after-effects": {
       "name": "after-effects",
       "description": "Use for after effects requests such as “write an After Effects expression”, “make a wiggle / loopOut / inertial bounce”.",
@@ -294,11 +298,6 @@
       "name": "agent-harness-fault-injection",
       "description": "Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures.",
       "zh": "为 agent 工作流注入故障，取得可复现的恢复证据"
-    },
-    "skills/agent-instructions": {
-      "name": "agent-instructions",
-      "description": "Writing or restructuring AGENTS.md or CLAUDE.md, adding a rule (''remember this''), or after an agent ignored a rule it had: make each rule get met when it applies.",
-      "zh": "编写或重构 AGENTS.md、CLAUDE.md，让每条规则真正被遵守"
     }
   }
 }

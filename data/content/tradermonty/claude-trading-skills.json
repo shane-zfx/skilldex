@@ -159,6 +159,10 @@
       "description": "Build and open FinViz screener URLs from natural language requests. Use when user wants to screen stocks or ETFs, find stocks matching criteria, filter by fundamentals or technicals, or asks to open FinViz with specific conditions. Supports both Japanese and English input (e.g.,…",
       "zh": "把自然语言需求转为 FinViz 选股链接并打开"
     },
+    "skills/forward-test-designer": {
+      "name": "forward-test-designer",
+      "description": "Plan a forward test before it starts. Estimate how many independent trades and how much calendar time are needed to detect a worthwhile effect, check false alarms and power with a seeded simulation, fix the looks and stop rules, and write a hashed plan. Review recorded signals against that plan.…"
+    },
     "skills/ftd-detector": {
       "name": "ftd-detector",
       "description": "Detects Follow-Through Day (FTD) signals for market bottom confirmation using William O'Neil's methodology. Dual-index tracking (S&P 500 + NASDAQ) with state machine for rally attempt, FTD qualification, and post-FTD health monitoring. Use when user asks about market bottom signals, follow-through…",
@@ -290,10 +294,6 @@
       "name": "rebound-episode-analyzer",
       "description": "Group repeated rebound signals into selloff episodes. Compare the first entry and add-ons under one capital limit, inspect matched controls and recovery times, and export episodes for strategy audits. Use for offline research with dated closes, declared execution and reset rules and optional as-of…",
       "zh": "把反弹信号归并为抛售事件段，比较首次入场与加仓并导出供策略审计"
-    },
-    "skills/relative-strength-ranker": {
-      "name": "relative-strength-ranker",
-      "description": "Rank an explicitly defined US-stock universe by multi-period Relative Strength using actual cross-sectional percentiles and common dated, adjusted prices. Use when the user asks for RS leaders, RS上位銘柄, 対象銘柄全体をRSで順位付け, outperformers versus SPY/QQQ/IWM, a full-universe momentum ranking, or a reusable…"
     }
   }
 }

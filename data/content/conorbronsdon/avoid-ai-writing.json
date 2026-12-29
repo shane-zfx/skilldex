@@ -1,0 +1,40 @@
+{
+  "skills": {
+    "plugins/avoid-ai-writing-directory/skills/avoid-ai-writing": {
+      "name": "avoid-ai-writing",
+      "description": "Audit and rewrite content to remove AI writing patterns (\"AI-isms\"). Use this skill when asked to \"remove AI-isms,\" \"clean up AI writing,\" \"edit writing for AI patterns,\" \"audit writing for AI tells,\" or \"make this sound less like AI.\" Supports a detect-only mode, an edit-in-place mode for files, a…"
+    },
+    "plugins/avoid-ai-writing/skills/avoid-ai-writing": {
+      "name": "avoid-ai-writing",
+      "description": "Audit and rewrite content to remove AI writing patterns (\"AI-isms\"). Use this skill when asked to \"remove AI-isms,\" \"clean up AI writing,\" \"edit writing for AI patterns,\" \"audit writing for AI tells,\" or \"make this sound less like AI.\" Supports a detect-only mode, an edit-in-place mode for files, a…"
+    },
+    "skills/ai-writing-detector": {
+      "name": "ai-writing-detector",
+      "description": "Use when the user asks to detect, scan, audit, score, or flag AI-writing patterns without rewriting the text, including requests for a deterministic local detector result when the host can execute Node."
+    },
+    "skills/avoid-ai-writing": {
+      "name": "avoid-ai-writing",
+      "description": "Audit and rewrite content to remove AI writing patterns (\"AI-isms\"). Use this skill when asked to \"remove AI-isms,\" \"clean up AI writing,\" \"edit writing for AI patterns,\" \"audit writing for AI tells,\" or \"make this sound less like AI.\" Supports a detect-only mode, an edit-in-place mode for files, a…"
+    },
+    "skills/avoid-ai-writing-router": {
+      "name": "avoid-ai-writing-router",
+      "description": "Use when a request combines AI-writing audit, structure audit, rewrite, file editing, voice preservation, false-positive interpretation, verification, or when the user invokes Avoid AI Writing without naming a mode."
+    },
+    "skills/false-positive-reviewer": {
+      "name": "false-positive-reviewer",
+      "description": "Use when a user asks what AI-writing flags mean, whether detector output proves AI authorship, or wants a careful interpretation of possible false positives, especially for academic, hiring, publication, disciplinary, or other consequential decisions."
+    },
+    "skills/file-edit-in-place": {
+      "name": "file-edit-in-place",
+      "description": "Use when the user names a local file and explicitly asks to clean, rewrite, humanize, or remove AI-writing patterns in that file itself, with minimal targeted edits and post-edit verification."
+    },
+    "skills/preservation-verifier": {
+      "name": "preservation-verifier",
+      "description": "Use when the user provides an original and rewritten version, asks whether a rewrite preserved protected content, or wants a deterministic check for code, frontmatter, quotes, tables, links, paths, numbers, headings, and residual AI-pattern regressions."
+    },
+    "skills/voice-preserving-rewriter": {
+      "name": "voice-preserving-rewriter",
+      "description": "Use when the user asks to rewrite, humanize, clean up, or remove AI-isms from text while preserving the writer's voice, facts, intent, structure, register, and protected material."
+    }
+  }
+}

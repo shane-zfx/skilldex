@@ -15,6 +15,10 @@
       "description": "Prepare a user-visible feature or changes to entry points, routes, navigation, tracking events, or environment variables in an OpenDesign repository. Use before editing and record the decisions in the PR's Feature intake section.",
       "zh": "在 OpenDesign 仓库中为用户可见功能做改动前准备"
     },
+    ".agents/skills/od-monetization-ui": {
+      "name": "od-monetization-ui",
+      "description": "Design, reuse, extend, or review Cloud Studio monetization touchpoints across OpenGame and OpenDesign (global chrome, model/resolution pickers, Super Agent & OpenTV in-turn cards, blocking gate modals, non-blocking nudges, and settings/MCP recovery). Use whenever adding, modifying, retiring, or…"
+    },
     ".agents/skills/od-pre-pr-review": {
       "name": "od-pre-pr-review",
       "description": "Review an OpenDesign change before opening a pull request. Run local gates, fix findings, check the diff for issues the gates cannot detect, and draft an English PR body with verification evidence.",
@@ -219,11 +223,6 @@
       "name": "openmotion-editorial-poster",
       "description": "OpenMotion — Make a calm magazine-style poster with generous white space, one object, a large serif word and small grid type, then animate it as a short series. Use for product drops, issue announcements and quiet brand campaigns.",
       "zh": "OpenMotion：做留白充足的杂志风海报并做成动画系列"
-    },
-    "library/skills/openmotion-editorial-webinar": {
-      "name": "openmotion-editorial-webinar",
-      "description": "OpenMotion — Build calm paper-textured course slides with typewriter type, staged timelines, comparisons and checklists, plus a round presenter bubble. Use for lessons, webinars and framework explainers.",
-      "zh": "OpenMotion：做纸质纹理的课程幻灯片和讲者气泡"
     },
     "skills-v2/brand": {
       "name": "brand",

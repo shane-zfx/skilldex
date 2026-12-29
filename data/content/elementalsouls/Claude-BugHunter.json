@@ -147,8 +147,7 @@
     },
     "skills/hunt-file-upload": {
       "name": "hunt-file-upload",
-      "description": "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (shell.php.jpg if server checks last ext only), magic bytes spoofing (PNG header on PHP), null byte (shell.php\\0.jpg), case (PHP, .Php,…",
-      "zh": "排查文件上传漏洞"
+      "description": "Hunt file upload bugs — RCE via webshell, XSS via SVG/HTML, SSRF via XXE in DOCX, path traversal via filename. Bypass tables (10 techniques): double extension (shell.php.jpg if server checks last ext only), magic bytes spoofing (PNG header on PHP), null byte (shell.php\\\\0.jpg), case (PHP, .Php,…"
     },
     "skills/hunt-fintech-graphql": {
       "name": "hunt-fintech-graphql",

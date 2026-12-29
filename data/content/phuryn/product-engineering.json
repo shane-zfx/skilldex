@@ -110,7 +110,7 @@
     },
     "app-stack/skills/ui-design": {
       "name": "ui-design",
-      "description": "Mandatory for any product's screens, a builder's too, and any mock, prototype or artifact that shows them: its design system, colour, type, components; judging the look."
+      "description": "Mandatory for any product's screens, a builder's too, any mock, prototype or artifact that shows them, and any change to a product's copy (a screen, landing, pricing or guide page), even one sentence: its design system, colour, type, components, wording; judging the look."
     },
     "app-stack/skills/uptime-monitoring": {
       "name": "uptime-monitoring",

@@ -117,8 +117,7 @@
     },
     "document-release": {
       "name": "document-release",
-      "description": "Release documentation audit. Use for: update docs after ship, document what changed. (gstack)",
-      "zh": "发布后核对并更新文档"
+      "description": "Makes a project's docs true again after a change or a whole release: goes commit by commit, finds each sentence the code made false, and corrects it. (gstack)"
     },
     "eval-plan": {
       "name": "eval-plan",

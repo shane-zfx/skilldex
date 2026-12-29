@@ -85,11 +85,6 @@
       "description": "Apply dashboard-grade chat UX patterns in the Eve chat template. Use when changing Next.js Cache Components/PPR behavior, static shell layout, Suspense bootstrap boundaries, theme hydration, auth display hydration, signed-in/signed-out static shell behavior, optimistic messages, streaming row…",
       "zh": "在 Eve 聊天模板里应用仪表盘级的聊天交互做法"
     },
-    "integrations/eve/template/.agents/skills/eve-chat-template-eve": {
-      "name": "eve-chat-template-eve",
-      "description": "Work safely on Eve-specific internals in the Eve chat template. Use when changing the Eve agent, withEve routes, eveChannel auth, useEveAgent, ClientSession/SessionState, persisted event logs, stream/resume behavior, connection authorization, Vercel Connect MCP connections, local Eve tools, or…",
-      "zh": "安全地修改 Eve 聊天模板里 Eve 专属的内部实现"
-    },
     "integrations/goose-plugin/skills/memory": {
       "name": "memory",
       "description": "Search and save Claude-Mem observations from a goose session.",
@@ -194,6 +189,10 @@
       "name": "make-plan",
       "description": "Create a detailed, phased implementation plan with documentation discovery. Use when asked to plan a feature, task, or multi-step implementation — especially before executing with do.",
       "zh": "先查文档，再写出详细的分阶段实施计划"
+    },
+    "plugin/skills/me": {
+      "name": "me",
+      "description": "Build and use the owner's long-term memory of what they like, how they like things done, and the life it came from. Use when they type /me, ask to follow a thread through old email or files, want one of their stories found or told, say to remember a personal preference, ask \"do I like this\" or…"
     },
     "plugin/skills/mem-search": {
       "name": "mem-search",

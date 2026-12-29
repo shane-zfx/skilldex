@@ -28,6 +28,10 @@
       "name": "earn-your-tokens",
       "description": "Audit agent-facing prose in a repo, replace enforceable rules with code, lints, and tests, and run a blinded ablation eval to prune whatever fails to earn its context window."
     },
+    "empirical-research": {
+      "name": "empirical-research",
+      "description": "Decide whether a proposal fits the project's principles and goals using observable evidence. Use for new feature asks, architecture choices, dependency or tool adoption, and \"should we do X?\" questions. Skip trivial edits and questions a single direct lookup can answer."
+    },
     "explain-this": {
       "name": "explain-this",
       "description": "Explain any digital artifact (paper, PDF, article, diff, or codebase) so you truly understand it, shaped by a persistent learner profile, comprehension quizzes, and spaced-repetition review. USE WHEN: explain this, explain this paper/PDF/article/diff/repo, help me understand, break this down, quiz…"

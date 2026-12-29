@@ -18,7 +18,7 @@
     },
     "skills/asc-aso-audit": {
       "name": "asc-aso-audit",
-      "description": "Run an offline ASO audit on canonical App Store metadata under `./metadata` and surface keyword gaps using Astro MCP. Use after pulling metadata with `asc metadata pull`."
+      "description": "Run an offline ASO audit on canonical App Store metadata under `./metadata` and surface keyword gaps with any connected keyword research tool. Use after pulling metadata with `asc metadata pull`."
     },
     "skills/asc-build-lifecycle": {
       "name": "asc-build-lifecycle",

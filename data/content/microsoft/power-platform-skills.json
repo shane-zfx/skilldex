@@ -104,6 +104,10 @@
       "name": "add-native",
       "description": "Public entry point for native device capabilities and native controls — camera, image picker, barcode/QR scanner, document picker, file picker, secure storage, file system, sharing, haptic feedback, PDF generation/viewing, pen/signature capture, background GPS/geolocation tracking, push…"
     },
+    "plugins/mobile-apps/skills/add-native-library": {
+      "name": "add-native-library",
+      "description": "Add a third-party native library to an existing Power Apps mobile app with explicit consent to custom builds. Integrate a React Native or Expo package, or bridge an Android or iOS SDK with a local Expo module and CNG config plugin. For built-in capabilities use add-native instead."
+    },
     "plugins/mobile-apps/skills/add-sample-data": {
       "name": "add-sample-data",
       "description": "Use when the user wants to seed Dataverse tables with realistic sample records so a freshly-scaffolded code app shows real-looking data on first launch. Generates contextually appropriate rows from each table's schema and inserts them in dependency order. Mirrors…"
@@ -235,10 +239,6 @@
     "plugins/power-apps-mobile-extension/skills/build-ios-binary": {
       "name": "build-ios-binary",
       "description": "Compile a PAM control's iOS Obj-C/Swift module into the FLAT device-slice `.framework` for a `.ppmplugin` bundle (never an `.xcframework` — the wrap CI won't descend into one). Mac-only (Xcode). Builds from a throwaway staged copy so canonical `ios/` and the podspec stay untouched, references…"
-    },
-    "plugins/power-apps-mobile-extension/skills/debug-extension": {
-      "name": "debug-extension",
-      "description": "Diagnose and fix failures in a built third-party `.ppmplugin` control: crashes, silent no-ops, PCF error outputs, or incorrect behavior. Uses the reported symptom, `shared/error-codes.md`, and file-level evidence to trace the manifest, Android/iOS modules, PCF dispatch, and build configuration.…"
     }
   }
 }

@@ -200,6 +200,10 @@
       "name": "interface-craft",
       "description": "Use when a visible product interface needs design judgment, including UI mockups during brainstorming, landing and marketing pages, visual direction exploration, reviewing an existing screen, or refining a prototype that feels generic or inconsistent."
     },
+    "skills/product-structure": {
+      "name": "product-structure",
+      "description": "Use when what is open is which pages a product or feature has, what each page is for and carries, and how people move between pages and states (empty, failed, offline, read-only, over a limit) — before the screens are laid out or styled; also when auditing an existing app's pages, flows and missing…"
+    },
     "skills/route": {
       "name": "route",
       "description": "Use when starting any conversation, and again whenever your human partner brings a new task mid-conversation — before reading project files, writing code, debugging, or producing a design, document, mockup or report for it"
