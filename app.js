@@ -32,16 +32,16 @@
     flatten: 0.55,                                       // clusters are a little flat toward the centre, like patches on a globe
     neighbours: 3,                                       // threads from each skill to its nearest neighbours
     dust: 0, dustSize: [1.6, 3.6], dustAlpha: 0.34, dustFaint: 0.4,
-    starSize: 4.2, starGain: 5.2, starMax: 20,
+    starSize: 7.4, starGain: 9, starMax: 34,
     line: { idle: 0.16, lit: 0.42, dim: 0.04 }, plainAlpha: 0.2, farAlpha: 0.35,
     spin: 0.55, spinResumeMs: 1800, damping: 0.14,       // auto-rotation speed, and how long after a drag it picks up again
     camera: { fov: 42, distance: 265, lift: 0.35, min: 140, max: 640, squareAt: 0.55 },
     clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
-    solid: { light: [-0.5, 0.6, 0.62], look: 1 },   // how the dots are lit so they read as little balls: where the light is, how dark the far side gets, the highlight
+    orb: { core: 0.6, soft: 0.07, halo: 0.5 },          // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo around it   // how the dots are lit so they read as little balls: where the light is, how dark the far side gets, the highlight
     // The ring: the makers of the most starred skills circle the ball as a planet's ring does, small and in the same 3D space.
     ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
-      lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [1.4, 3.2], dustAlpha: 0.85 },
+      lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [2.2, 4.8], dustAlpha: 0.85 },
     // Light that leaves the Skilldex origin for the fastest rising skills, one after another in ranking order.
     pulse: { top: 24, count: 8, everyMs: 420, msPerUnit: 16, length: 0.6, widthPx: 4.2, originSize: 13, spoke: 0.1, dimmed: 0.12, flashGrow: 1.3, flashFall: 0.5, flashMs: 620, maxStepMs: 100 },
   };
@@ -477,26 +477,10 @@
       const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(N.camera.fov, 1, 1, N.camera.max * 3);
       // Round dots with a soft edge; the ones on the far side of the ball are fainter, as in the hero.
       const material = () => new THREE.ShaderMaterial({
-        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha }, sun: { value: new THREE.Vector3(...N.solid.light).normalize() }, ink: { value: ink }, look: { value: N.solid.look } },
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha }, core: { value: N.orb.core }, soft: { value: N.orb.soft }, halo: { value: N.orb.halo } },
         vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
-        // How a dot is drawn. look 1: matte clay, a soft turn from light to shade and no shine. 2: a glass bead, clear in
-        // the middle with a denser rim and a faint glint. 3: a paper disc lifted off the page, flat with a soft shadow.
-        // 4: an orb, a solid core in a soft halo.
-        fragmentShader: 'varying vec4 vTint; uniform vec3 sun; uniform vec3 ink; uniform float look; void main() { vec2 p = vec2(gl_PointCoord.x, 1.0 - gl_PointCoord.y) * 2.0 - 1.0; float d = length(p); if (d > 1.0) discard; vec3 colour = vTint.rgb; float a = 1.0 - smoothstep(0.9, 1.0, d);'
-          + ' if (look < 1.5) { vec3 n = vec3(p, sqrt(1.0 - d * d)); float w = dot(n, sun) * 0.5 + 0.5; colour = vTint.rgb * mix(0.84, 1.0, smoothstep(0.15, 0.85, w)); colour = mix(colour, vec3(1.0), 0.16 * smoothstep(0.7, 1.0, w)); }'
-          + ' else if (look < 2.5) { float rim = smoothstep(0.55, 0.98, d); colour = mix(mix(vTint.rgb, vec3(1.0), 0.42), vTint.rgb * 0.92, rim); a *= mix(0.5, 1.0, rim); float glint = exp(-dot(p - vec2(-0.36, 0.4), p - vec2(-0.36, 0.4)) * 16.0); colour = mix(colour, vec3(1.0), 0.55 * glint); a = max(a, 0.6 * glint * (1.0 - smoothstep(0.9, 1.0, d))); }'
-          + ' else if (look < 3.5) { float r = 0.78; float disc = 1.0 - smoothstep(r - 0.06, r, d); float sh = (1.0 - smoothstep(0.35, 1.0, length(p - vec2(0.1, -0.16)) / r)) * 0.3; colour = mix(ink, vTint.rgb, disc); a = max(disc, sh * (1.0 - disc)); }'
-          + ' else if (look < 4.5) { float core = 1.0 - smoothstep(0.42, 0.5, d); float halo = pow(1.0 - smoothstep(0.3, 1.0, d), 2.0) * 0.5; a = max(core, halo); }'
-          + ' else { vec3 n = vec3(p, sqrt(1.0 - d * d)); float w = dot(n, sun) * 0.5 + 0.5; float f = pow(1.0 - n.z, 2.0); vec2 hp = p - vec2(-0.38, 0.42); vec2 cp = p - vec2(0.3, -0.34);'
-          // 5: frosted glass, a solid body that goes from pale where the light lands to full colour in the shade
-          + ' if (look < 5.5) { colour = mix(vTint.rgb * 0.9, mix(vTint.rgb, vec3(1.0), 0.38), smoothstep(0.2, 0.9, w)); a *= 0.9; }'
-          // 6: a marble, deep colour with the light gathering on the far side and one small crisp glint
-          + ' else if (look < 6.5) { colour = mix(vTint.rgb * 0.84, mix(vTint.rgb, vec3(1.0), 0.5), 0.75 * exp(-dot(cp, cp) * 5.0)); colour *= mix(1.0, 0.9, smoothstep(0.8, 1.0, d)); colour = mix(colour, vec3(1.0), 0.85 * (1.0 - smoothstep(0.07, 0.15, length(hp)))); }'
-          // 7: jelly, a little clearer in the middle and denser toward the edge, with a soft glint
-          + ' else if (look < 7.5) { colour = mix(mix(vTint.rgb, vec3(1.0), 0.22 * smoothstep(0.3, 0.9, w)), vTint.rgb * 0.84, 0.8 * f); colour = mix(colour, vec3(1.0), 0.45 * exp(-dot(hp, hp) * 10.0)); a *= mix(0.8, 1.0, f); }'
-          // 8: a pearl, pale and opaque, lighter at the rim and where the light falls, no glint
-          + ' else { colour = mix(vTint.rgb, vec3(1.0), min(0.6, 0.3 * f + 0.38 * smoothstep(0.45, 1.0, w))); colour *= mix(0.93, 1.0, smoothstep(0.1, 0.6, w)); } }'
-          + ' a *= vTint.a; gl_FragColor = vec4(colour * a, a); }',
+        // Each dot is an orb: a solid core in a soft halo of its own colour.
+        fragmentShader: 'varying vec4 vTint; uniform float core; uniform float soft; uniform float halo; void main() { float d = length(gl_PointCoord - 0.5) * 2.0; if (d > 1.0) discard; float body = 1.0 - smoothstep(core - soft, core, d); float glow = pow(1.0 - smoothstep(core * 0.5, 1.0, d), 2.0) * halo; float a = max(body, glow) * vTint.a; gl_FragColor = vec4(vTint.rgb * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
       const points = (list, parent = scene) => {
