@@ -486,7 +486,16 @@
           + ' if (look < 1.5) { vec3 n = vec3(p, sqrt(1.0 - d * d)); float w = dot(n, sun) * 0.5 + 0.5; colour = vTint.rgb * mix(0.84, 1.0, smoothstep(0.15, 0.85, w)); colour = mix(colour, vec3(1.0), 0.16 * smoothstep(0.7, 1.0, w)); }'
           + ' else if (look < 2.5) { float rim = smoothstep(0.55, 0.98, d); colour = mix(mix(vTint.rgb, vec3(1.0), 0.42), vTint.rgb * 0.92, rim); a *= mix(0.5, 1.0, rim); float glint = exp(-dot(p - vec2(-0.36, 0.4), p - vec2(-0.36, 0.4)) * 16.0); colour = mix(colour, vec3(1.0), 0.55 * glint); a = max(a, 0.6 * glint * (1.0 - smoothstep(0.9, 1.0, d))); }'
           + ' else if (look < 3.5) { float r = 0.78; float disc = 1.0 - smoothstep(r - 0.06, r, d); float sh = (1.0 - smoothstep(0.35, 1.0, length(p - vec2(0.1, -0.16)) / r)) * 0.3; colour = mix(ink, vTint.rgb, disc); a = max(disc, sh * (1.0 - disc)); }'
-          + ' else { float core = 1.0 - smoothstep(0.42, 0.5, d); float halo = pow(1.0 - smoothstep(0.3, 1.0, d), 2.0) * 0.5; a = max(core, halo); }'
+          + ' else if (look < 4.5) { float core = 1.0 - smoothstep(0.42, 0.5, d); float halo = pow(1.0 - smoothstep(0.3, 1.0, d), 2.0) * 0.5; a = max(core, halo); }'
+          + ' else { vec3 n = vec3(p, sqrt(1.0 - d * d)); float w = dot(n, sun) * 0.5 + 0.5; float f = pow(1.0 - n.z, 2.0); vec2 hp = p - vec2(-0.38, 0.42); vec2 cp = p - vec2(0.3, -0.34);'
+          // 5: frosted glass, a solid body that goes from pale where the light lands to full colour in the shade
+          + ' if (look < 5.5) { colour = mix(vTint.rgb * 0.9, mix(vTint.rgb, vec3(1.0), 0.38), smoothstep(0.2, 0.9, w)); a *= 0.9; }'
+          // 6: a marble, deep colour with the light gathering on the far side and one small crisp glint
+          + ' else if (look < 6.5) { colour = mix(vTint.rgb * 0.84, mix(vTint.rgb, vec3(1.0), 0.5), 0.75 * exp(-dot(cp, cp) * 5.0)); colour *= mix(1.0, 0.9, smoothstep(0.8, 1.0, d)); colour = mix(colour, vec3(1.0), 0.85 * (1.0 - smoothstep(0.07, 0.15, length(hp)))); }'
+          // 7: jelly, a little clearer in the middle and denser toward the edge, with a soft glint
+          + ' else if (look < 7.5) { colour = mix(mix(vTint.rgb, vec3(1.0), 0.22 * smoothstep(0.3, 0.9, w)), vTint.rgb * 0.84, 0.8 * f); colour = mix(colour, vec3(1.0), 0.45 * exp(-dot(hp, hp) * 10.0)); a *= mix(0.8, 1.0, f); }'
+          // 8: a pearl, pale and opaque, lighter at the rim and where the light falls, no glint
+          + ' else { colour = mix(vTint.rgb, vec3(1.0), min(0.6, 0.3 * f + 0.38 * smoothstep(0.45, 1.0, w))); colour *= mix(0.93, 1.0, smoothstep(0.1, 0.6, w)); } }'
           + ' a *= vTint.a; gl_FragColor = vec4(colour * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
