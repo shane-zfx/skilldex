@@ -39,7 +39,7 @@
     camera: { fov: 42, distance: 265, lift: 0.35, min: 140, max: 640, fitAt: 1.9, maxBack: 1.25 },  // below fitAt (width over height) it steps back so the ring still fits, but never by more than maxBack
     clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
-    orb: { core: 0.55, soft: 0.07, halo: 0.5, nightLook: 0, grow: [1, 1.25, 2.1, 1.35, 1.7, 1.7] },   // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo; which look the night sky uses, and how much bigger each look's dot must be to read the same size
+    orb: { core: 0.55, soft: 0.07, halo: 0.5, nightLook: 0, grow: [1, 1.25, 2.1, 1.7] },   // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo; which look the night sky uses, and how much bigger each look's dot must be to read the same size
     night: { stars: 900, at: [5, 9], size: [9, 26], alpha: [0.25, 0.95] },   // the night sky: far stars all round, as shares of the radius
     // The ring: the makers of the most starred skills circle the ball as a planet's ring does, small and in the same 3D space.
     ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
@@ -490,18 +490,14 @@
         uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha }, core: { value: N.orb.core }, soft: { value: N.orb.soft }, halo: { value: N.orb.halo }, look: { value: look }, deep: { value: night ? 0 : 1 } },
         vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
         // Each dot is an orb: a solid core in a soft halo of its own colour.
-        // look 0 is the orb used by day: a solid core in a soft halo. The rest are candidates for the night sky.
-        // 1: a hot star, white at the heart and its own colour at the rim. 2: a star with four thin rays. 3: a small core
-        // inside a fine ring. 4: a puff of light with no edge at all. 5: a four-pointed sparkle. The heart of a dot is white
-        // on the night sky and a more vivid version of its own colour on the pale page (`deep`), where white would not show
-        // and a darker shade reads as a black dot.
+        // look 0 is the orb in use: a solid core in a soft halo. The rest are candidates. 1: a star with a heart, white on the
+        // night sky and a more vivid shade of its own colour on the pale page (`deep`), where white would not show. 2: a star
+        // with four thin rays. 3: a puff of light with no edge at all.
         fragmentShader: 'varying vec4 vTint; uniform float core; uniform float soft; uniform float halo; uniform float look; uniform float deep; void main() { float grey = dot(vTint.rgb, vec3(0.299, 0.587, 0.114)); vec3 vivid = clamp(mix(vec3(grey), vTint.rgb, 2.6) * 0.94, 0.0, 1.0); vec3 heart = mix(vec3(1.0), vivid, deep); vec2 p = gl_PointCoord * 2.0 - 1.0; float d = length(p); if (d > 1.0) discard; vec3 colour = vTint.rgb; float a;'
           + ' if (look < 0.5) { float body = 1.0 - smoothstep(core - soft, core, d); float glow = pow(1.0 - smoothstep(core * 0.5, 1.0, d), 2.0) * halo; a = max(body, glow); }'
           + ' else if (look < 1.5) { float body = 1.0 - smoothstep(0.34, 0.46, d); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.4, d)); a = max(body, pow(1.0 - smoothstep(0.2, 1.0, d), 2.2) * 0.75); }'
           + ' else if (look < 2.5) { float body = 1.0 - smoothstep(0.16, 0.24, d); float rays = exp(-abs(p.x) * 22.0) * exp(-abs(p.y) * 2.6) + exp(-abs(p.y) * 22.0) * exp(-abs(p.x) * 2.6); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.3, d)); a = max(body, min(1.0, pow(1.0 - smoothstep(0.1, 0.7, d), 2.0) * 0.55 + rays * 0.9)) * (1.0 - smoothstep(0.85, 1.0, d)); }'
-          + ' else if (look < 3.5) { float body = 1.0 - smoothstep(0.3, 0.36, d); float ring = (1.0 - smoothstep(0.03, 0.06, abs(d - 0.72))) * 0.8; a = max(max(body, ring), pow(1.0 - smoothstep(0.2, 0.9, d), 2.0) * 0.3); }'
-          + ' else if (look < 4.5) { a = exp(-d * d * 5.0) * (1.0 - smoothstep(0.8, 1.0, d)); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.45, d) * 0.85 + 0.15); }'
-          + ' else { float r = pow(abs(p.x), 0.55) + pow(abs(p.y), 0.55); float body = 1.0 - smoothstep(0.86, 1.0, r); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.35, d)); a = max(body, pow(1.0 - smoothstep(0.1, 0.8, d), 2.0) * 0.4); }'
+          + ' else { a = exp(-d * d * 5.0) * (1.0 - smoothstep(0.8, 1.0, d)); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.45, d) * 0.85 + 0.15); }'
           + ' a *= vTint.a; gl_FragColor = vec4(colour * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
       });
