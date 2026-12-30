@@ -7,6 +7,7 @@
   const LAND_FALLBACK_MS = 1500;        // where the browser cannot say that scrolling has ended
   const CHIP_PAGE = 0.7;                // share of the category row an arrow click scrolls
   const CHIP_EDGE_PX = 2;               // closer than this to an end counts as being at it
+  const MS = 1000;                      // milliseconds in a second
   const SEARCH_DEBOUNCE_MS = 100;       // wait after the last keystroke before filtering
   const COPIED_LABEL_MS = 1600;         // how long a button reads "copied"
   const TOAST_MS = 2200;                // how long the copy toast stays
@@ -46,6 +47,10 @@
     ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
       lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [1.8, 3.8], dustAlpha: 0.85 },
     // Light that leaves the Skilldex origin for the fastest rising skills, one after another in ranking order.
+    // The dots are alive: each one's light wavers at its own pace (twinkle, the share of its light it loses at the dimmest,
+    // by day and by night, and the range of paces in radians a second), and the fastest risers swell and settle (breathe,
+    // the share they grow by, and how long one breath takes).
+    live: { twinkle: [0.22, 0.6], pace: [0.7, 2.6], breathe: 0.32, breathMs: 3400, turn: 6.2832, golden: 2.39996, phi: 0.61803 },
     pulse: { top: 24, count: 8, everyMs: 420, msPerUnit: 16, length: 0.6, widthPx: 4.2, originSize: 13, spoke: 0.1, dimmed: 0.12, flashGrow: 1.3, flashFall: 0.5, flashMs: 620, maxStepMs: 100 },
   };
 
@@ -506,8 +511,8 @@
       const scene = new THREE.Scene(), camera = new THREE.PerspectiveCamera(N.camera.fov, 1, 1, N.camera.max * 3);
       // Round dots with a soft edge; the ones on the far side of the ball are fainter, as in the hero.
       const material = () => new THREE.ShaderMaterial({
-        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha }, core: { value: N.orb.core }, soft: { value: N.orb.soft }, halo: { value: N.orb.halo }, look: { value: look }, deep: { value: night ? 0 : 1 } },
-        vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
+        uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha }, core: { value: N.orb.core }, soft: { value: N.orb.soft }, halo: { value: N.orb.halo }, look: { value: look }, deep: { value: night ? 0 : 1 }, time: { value: 0 }, twinkle: { value: still ? 0 : N.live.twinkle[night ? 1 : 0] }, breathe: { value: still ? 0 : N.live.breathe }, breath: { value: N.live.turn / (N.live.breathMs / MS) } },
+        vertexShader: 'attribute float size; attribute vec4 tint; attribute vec3 beat; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; uniform float time; uniform float twinkle; uniform float breathe; uniform float breath; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); float dim = 1.0 - twinkle * step(0.001, beat.y) * (0.5 + 0.5 * sin(time * beat.y + beat.x)); float swell = 1.0 + breathe * beat.z * (0.5 + 0.5 * sin(time * breath + beat.x)); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth) * dim); gl_PointSize = size * swell * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
         // Each dot is an orb: a solid core in a soft halo of its own colour.
         // The pale page uses look 1 and the night sky look 2; 0 and 3 are kept for comparison (?orb=). 0: a solid core in a
         // soft halo. 1: a star with a heart, white on the
@@ -526,6 +531,8 @@
         geo.setAttribute('position', new THREE.Float32BufferAttribute(list.flatMap((s) => [s.p.x, s.p.y, s.p.z]), 3));
         geo.setAttribute('size', new THREE.Float32BufferAttribute(list.map((s) => s.size), 1));
         geo.setAttribute('tint', new THREE.Float32BufferAttribute(new Float32Array(list.length * 4), 4));
+        // beat: where in its cycle a dot starts, how fast it twinkles (0 for one that holds steady), and whether it breathes
+        geo.setAttribute('beat', new THREE.Float32BufferAttribute(list.flatMap((d, i) => [(i * N.live.golden) % N.live.turn, d.calm ? 0 : N.live.pace[0] + ((i * N.live.phi) % 1) * (N.live.pace[1] - N.live.pace[0]), 0]), 3));
         const mesh = new THREE.Points(geo, material());
         mats.push(mesh.material);
         parent.add(mesh);
@@ -715,7 +722,9 @@
       const U = N.pulse, origin = new THREE.Vector3(0, 0, 0);
       const byGain = trendFrom ? stars.map((st, i) => i).filter((i) => stars[i].e.gain > 0).sort((x, y) => stars[y].e.gain - stars[x].e.gain) : [];
       const ranked = (byGain.length ? byGain : stars.map((st, i) => i).sort((x, y) => stars[y].e.stars - stars[x].e.stars)).slice(0, U.top); // by stars until there are gains to rank by
-      const hub = points([{ p: origin, size: U.originSize }]);
+      const hub = points([{ p: origin, size: U.originSize, calm: true }]);
+      for (const i of ranked) starMesh.geometry.attributes.beat.setZ(i, 1); // the fastest risers breathe
+      starMesh.geometry.attributes.beat.needsUpdate = true;
       const accent = new THREE.Color(cssVar('--origin'));
       const paintHub = () => { hub.geometry.attributes.tint.setXYZW(0, accent.r, accent.g, accent.b, 1); hub.geometry.attributes.tint.needsUpdate = true; };
       paintHub();
@@ -771,7 +780,7 @@
         ink.set(cssVar('--ink')); plain.set(cssVar('--muted')); accent.set(cssVar('--origin'));
         for (const g of groups) g.colour.set(cssVar(`--c-${g.k}`));
         look = lookNow();
-        for (const m of mats) { m.uniforms.look.value = look; m.uniforms.deep.value = night ? 0 : 1; }
+        for (const m of mats) { m.uniforms.look.value = look; m.uniforms.deep.value = night ? 0 : 1; m.uniforms.twinkle.value = still ? 0 : N.live.twinkle[night ? 1 : 0]; }
         const size = starMesh.geometry.attributes.size;
         stars.forEach((st, i) => { st.size = baseSize[i] = st.base * N.orb.grow[look]; size.setX(i, st.size); });
         size.needsUpdate = true;
@@ -779,7 +788,7 @@
         paintSky(); paintGrit(); paintHub();
         tint();
       };
-      const frame = (now) => { if (sparkMesh) { pulse(now); dirty = true; } if (controls.update() || dirty) { turnRing(now); dirty = false; renderer.render(scene, camera); box.classList.add('is-on'); } }; // is-on fades the canvas in once there is a picture
+      const frame = (now) => { if (sparkMesh) { pulse(now); for (const m of mats) m.uniforms.time.value = now / MS; dirty = true; } if (controls.update() || dirty) { turnRing(now); dirty = false; renderer.render(scene, camera); box.classList.add('is-on'); } }; // is-on fades the canvas in once there is a picture
       let seen = false;
       const run = () => renderer.setAnimationLoop(seen && !document.hidden ? frame : null);
       new IntersectionObserver(([entry]) => { seen = entry.isIntersecting; run(); }).observe(box);
