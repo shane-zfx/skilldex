@@ -39,7 +39,7 @@
     camera: { fov: 42, distance: 265, lift: 0.35, min: 140, max: 640, fitAt: 1.9, maxBack: 1.25 },  // below fitAt (width over height) it steps back so the ring still fits, but never by more than maxBack
     clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
-    orb: { core: 0.55, soft: 0.07, halo: 0.5, nightLook: 0, grow: [1, 1.25, 2.1, 1.7] },   // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo; which look the night sky uses, and how much bigger each look's dot must be to read the same size
+    orb: { core: 0.55, soft: 0.07, halo: 0.5, dayLook: 1, nightLook: 2, grow: [1, 1.25, 2.1, 1.7] },   // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo; which look the pale page and the night sky use, and how much bigger each look's dot must be to read the same size
     night: { stars: 900, at: [5, 9], size: [9, 26], alpha: [0.25, 0.95] },   // the night sky: far stars all round, as shares of the radius
     // The ring: the makers of the most starred skills circle the ball as a planet's ring does, small and in the same 3D space.
     ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
@@ -468,7 +468,7 @@
       const rand = seeded(N.seed), gauss = () => Math.max(-N.spreadClip, Math.min(N.spreadClip, Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(TAU * rand())));
       const onSphere = (i, n, r) => { const y = 1 - (2 * (i + 0.5)) / n, s = Math.sqrt(1 - y * y), a = i * N.golden; return new THREE.Vector3(Math.cos(a) * s * r, y * r, Math.sin(a) * s * r); };
       const ink = new THREE.Color(cssVar('--ink')), plain = new THREE.Color(cssVar('--muted'));
-      const look = Number(params.get('orb') ?? (night ? N.orb.nightLook : 0)) || 0; // which way the dots are drawn; ?orb= tries one of the candidates
+      const look = Number(params.get('orb') ?? (night ? N.orb.nightLook : N.orb.dayLook)) || 0; // which way the dots are drawn; ?orb= tries one of the candidates
       // One cluster per category, spread over an inner sphere, inside a shell of faint specks.
       const stars = [];
       // One cluster per category, spread over an inner sphere.
@@ -490,7 +490,8 @@
         uniforms: { scale: { value: 1 }, near: { value: 1 }, far: { value: 2 }, farAlpha: { value: N.farAlpha }, core: { value: N.orb.core }, soft: { value: N.orb.soft }, halo: { value: N.orb.halo }, look: { value: look }, deep: { value: night ? 0 : 1 } },
         vertexShader: 'attribute float size; attribute vec4 tint; varying vec4 vTint; uniform float scale; uniform float near; uniform float far; uniform float farAlpha; void main() { vec4 mv = modelViewMatrix * vec4(position, 1.0); float depth = clamp((-mv.z - near) / (far - near), 0.0, 1.0); vTint = vec4(tint.rgb, tint.a * mix(1.0, farAlpha, depth)); gl_PointSize = size * scale / -mv.z; gl_Position = projectionMatrix * mv; }',
         // Each dot is an orb: a solid core in a soft halo of its own colour.
-        // look 0 is the orb in use: a solid core in a soft halo. The rest are candidates. 1: a star with a heart, white on the
+        // The pale page uses look 1 and the night sky look 2; 0 and 3 are kept for comparison (?orb=). 0: a solid core in a
+        // soft halo. 1: a star with a heart, white on the
         // night sky and a more vivid shade of its own colour on the pale page (`deep`), where white would not show. 2: a star
         // with four thin rays. 3: a puff of light with no edge at all.
         fragmentShader: 'varying vec4 vTint; uniform float core; uniform float soft; uniform float halo; uniform float look; uniform float deep; void main() { float grey = dot(vTint.rgb, vec3(0.299, 0.587, 0.114)); vec3 vivid = clamp(mix(vec3(grey), vTint.rgb, 2.6) * 0.94, 0.0, 1.0); vec3 heart = mix(vec3(1.0), vivid, deep); vec2 p = gl_PointCoord * 2.0 - 1.0; float d = length(p); if (d > 1.0) discard; vec3 colour = vTint.rgb; float a;'
