@@ -493,8 +493,9 @@
         // look 0 is the orb used by day: a solid core in a soft halo. The rest are candidates for the night sky.
         // 1: a hot star, white at the heart and its own colour at the rim. 2: a star with four thin rays. 3: a small core
         // inside a fine ring. 4: a puff of light with no edge at all. 5: a four-pointed sparkle. The heart of a dot is white
-        // on the night sky and a deeper shade of its own colour on the pale page (`deep`), where white would not show.
-        fragmentShader: 'varying vec4 vTint; uniform float core; uniform float soft; uniform float halo; uniform float look; uniform float deep; void main() { vec3 heart = mix(vec3(1.0), vTint.rgb * 0.62, deep); vec2 p = gl_PointCoord * 2.0 - 1.0; float d = length(p); if (d > 1.0) discard; vec3 colour = vTint.rgb; float a;'
+        // on the night sky and a more vivid version of its own colour on the pale page (`deep`), where white would not show
+        // and a darker shade reads as a black dot.
+        fragmentShader: 'varying vec4 vTint; uniform float core; uniform float soft; uniform float halo; uniform float look; uniform float deep; void main() { float grey = dot(vTint.rgb, vec3(0.299, 0.587, 0.114)); vec3 vivid = clamp(mix(vec3(grey), vTint.rgb, 2.6) * 0.94, 0.0, 1.0); vec3 heart = mix(vec3(1.0), vivid, deep); vec2 p = gl_PointCoord * 2.0 - 1.0; float d = length(p); if (d > 1.0) discard; vec3 colour = vTint.rgb; float a;'
           + ' if (look < 0.5) { float body = 1.0 - smoothstep(core - soft, core, d); float glow = pow(1.0 - smoothstep(core * 0.5, 1.0, d), 2.0) * halo; a = max(body, glow); }'
           + ' else if (look < 1.5) { float body = 1.0 - smoothstep(0.34, 0.46, d); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.4, d)); a = max(body, pow(1.0 - smoothstep(0.2, 1.0, d), 2.2) * 0.75); }'
           + ' else if (look < 2.5) { float body = 1.0 - smoothstep(0.16, 0.24, d); float rays = exp(-abs(p.x) * 22.0) * exp(-abs(p.y) * 2.6) + exp(-abs(p.y) * 22.0) * exp(-abs(p.x) * 2.6); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.3, d)); a = max(body, min(1.0, pow(1.0 - smoothstep(0.1, 0.7, d), 2.0) * 0.55 + rays * 0.9)) * (1.0 - smoothstep(0.85, 1.0, d)); }'
