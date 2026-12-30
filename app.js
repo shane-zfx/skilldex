@@ -40,6 +40,7 @@
     clear: { x: 0.9, y: 0.85 },                         // the calm patch around the sentence and search, as a share of the search's width and the text's height
     pick: 2.4, cardGap: 14, tapPx: 5,
     orb: { core: 0.55, soft: 0.07, halo: 0.5 },          // how a dot is drawn: the solid core as a share of the dot, how soft its edge is, how strong the halo around it   // how the dots are lit so they read as little balls: where the light is, how dark the far side gets, the highlight
+    night: { stars: 900, at: [5, 9], size: [9, 26], alpha: [0.25, 0.95] },   // the night sky: far stars all round, as shares of the radius
     // The ring: the makers of the most starred skills circle the ball as a planet's ring does, small and in the same 3D space.
     ring: { count: 26, at: [1.22, 1.4], size: 7.5, px: 96, tilt: 0.2, roll: 0.12, spin: 0.00005, jitter: 0.1, farAlpha: 0.4,
       lines: [1.16, 1.31, 1.46], lineAlpha: 0.09, steps: 180, dust: 520, dustAt: [1.12, 1.5], dustLift: 0.018, dustSize: [1.8, 3.8], dustAlpha: 0.85 },
@@ -150,6 +151,8 @@
 
   // Search, category, sort and language live in the URL so a view can be shared.
   const params = new URLSearchParams(location.search);
+  const night = params.get('theme') === 'night';                      // a preview for now: the night sky is only shown when the address asks for it
+  if (night) document.documentElement.dataset.theme = 'night';
   const state = { q: params.get('q') || '', cat: params.get('cat') || '', sort: params.get('sort') || DEFAULT_SORT };
   const stored = (() => { try { return localStorage.getItem(LANG_KEY); } catch { return null; } })();
   const auto = /^zh\b/i.test(navigator.language || '') ? 'zh' : 'en';
@@ -534,6 +537,18 @@
       light = (g) => { if (g !== lit) { lit = g; tint(); } };
       tint();
 
+      // At night the ball hangs in a sky of far stars, which turn with it as the view does.
+      if (night) {
+        const sky = Array.from({ length: N.night.stars }, (_, i) => ({
+          p: onSphere(i, N.night.stars, N.radius * (N.night.at[0] + rand() * (N.night.at[1] - N.night.at[0]))),
+          size: N.night.size[0] + Math.pow(rand(), 3) * (N.night.size[1] - N.night.size[0]), a: N.night.alpha[0] + rand() * (N.night.alpha[1] - N.night.alpha[0]),
+        }));
+        const skyMesh = points(sky);
+        sky.forEach((d, i) => skyMesh.geometry.attributes.tint.setXYZW(i, ink.r, ink.g, ink.b, d.a));
+        skyMesh.geometry.attributes.tint.needsUpdate = true;
+        skyMesh.frustumCulled = false;
+      }
+
       // The ring. It lies in a tilted plane through the ball's centre and turns about its own axis, so the avatars pass
       // in front of the ball and round the back of it; the far ones are smaller (perspective) and fainter.
       const R = N.ring, tilted = new THREE.Group(), ring = new THREE.Group(), owners = new Set(), makers = [];
@@ -670,7 +685,7 @@
       const byGain = trendFrom ? stars.map((st, i) => i).filter((i) => stars[i].e.gain > 0).sort((x, y) => stars[y].e.gain - stars[x].e.gain) : [];
       const ranked = (byGain.length ? byGain : stars.map((st, i) => i).sort((x, y) => stars[y].e.stars - stars[x].e.stars)).slice(0, U.top); // by stars until there are gains to rank by
       const hub = points([{ p: origin, size: U.originSize }]);
-      const accent = new THREE.Color(cssVar('--white'));      // white on the warm page, like every button on the site
+      const accent = new THREE.Color(cssVar('--origin'));
       hub.geometry.attributes.tint.setXYZW(0, accent.r, accent.g, accent.b, 1);
       const spokes = new THREE.BufferGeometry();
       spokes.setAttribute('position', new THREE.Float32BufferAttribute(ranked.flatMap((i) => [0, 0, 0, ...stars[i].p.toArray()]), 3));

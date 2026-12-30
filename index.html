@@ -27,7 +27,7 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Geist+Mono:wght@400&display=swap"></noscript>
 <!-- The files the first screen needs are asked for now, before the script that uses them has even arrived. -->
 <script>window.skilldexEarly = {}; for (const file of ['data/first.json', 'data/skills.json', 'data/descriptions.json', 'data/meta.json', 'config.json']) { const asked = fetch(file, { cache: 'no-cache' }); asked.catch(() => {}); window.skilldexEarly[file] = asked; }</script>
-<link rel="stylesheet" href="styles.css?v=40">
+<link rel="stylesheet" href="styles.css?v=41">
 <!-- The star map's library is fetched alongside everything else, at low priority, so the map is ready soon after the list. -->
 <link rel="modulepreload" href="vendor/three/skilldex-three.min.js?v=1" fetchpriority="low">
 </head>
@@ -136,6 +136,6 @@
 <button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
 <svg class="visually-hidden" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=45" defer></script>
+<script src="app.js?v=46" defer></script>
 </body>
 </html>
