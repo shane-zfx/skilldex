@@ -142,7 +142,7 @@
   const rows = $('rows'), inputs = [$('q'), $('q2')];
   let all = [], failed = false, minStars = 0, updatedAt = '', trendFrom = '';
   let preview = null;                                                 // the first-page file, while the full index is still on its way: its totals stand in for the real ones
-  let view = { list: [], words: [], mark: null, shown: 0 };          // what is on screen now
+  let view = { list: [], words: [], place: new Map(), mark: null, shown: 0 };          // what is on screen now
   const openPacks = new Set(), openWays = new Set();
   const said = new Map();                                             // pack id -> what its skills say of themselves, once fetched (null while on its way)                  // rows the reader has expanded
 
@@ -228,7 +228,7 @@
             : e.skillCount > 1 && el('li', { text: T.skills(nf.format(e.skillCount)) }),
           e.source === 'submitted' && el('li', { text: T.submitted }),
           e.language && el('li', { text: e.language }), e.license && el('li', { text: e.license }))),
-      el('div', { class: 'get' }, el('p', { class: 's' }, '★ ' + nf.format(e.stars), trendFrom && e.gain > 0 ? el('em', { class: 'gain', title: T.gainTitle(nf.format(e.gain), trendFrom), text: T.gain(nf.format(e.gain), trendFrom) }) : null, el('small', { text: `#${i + 1}` })), get),
+      el('div', { class: 'get' }, el('p', { class: 's' }, '★ ' + nf.format(e.stars), trendFrom && e.gain > 0 ? el('em', { class: 'gain', title: T.gainTitle(nf.format(e.gain), trendFrom), text: T.gain(nf.format(e.gain), trendFrom) }) : null, el('small', { text: `#${view.place.get(e) ?? i + 1}` })), get),
       pack);
   }
 
@@ -285,12 +285,14 @@
   function render(keepPages) {
     if (failed) return showError();
     const words = state.q.toLowerCase().split(/\s+/).filter(Boolean);
-    const base = all.filter((e) => words.every((w) => e._text.includes(w))).sort(ORDER[state.sort]);
+    const ranked = [...all].sort(ORDER[state.sort]);                    // the whole index in this order: a row's number is its place here, whatever is searched or filtered
+    const place = new Map(ranked.map((e, i) => [e, i + 1]));
+    const base = ranked.filter((e) => words.every((w) => e._text.includes(w)));
     const list = state.cat ? base.filter((e) => e.category === state.cat) : base;
     const count = preview ? preview.counts : {}, total = preview ? preview.total : all.length, found = preview ? preview.total : base.length;
     if (!preview) for (const e of base) count[e.category] = (count[e.category] || 0) + 1;
     view = {
-      list, words, shown: Math.min(keepPages ? Math.max(FIRST_PAGE, view.shown) : FIRST_PAGE, list.length), // a redraw for new data or language keeps the pages already opened
+      list, words, place, shown: Math.min(keepPages ? Math.max(FIRST_PAGE, view.shown) : FIRST_PAGE, list.length), // a redraw for new data or language keeps the pages already opened
       mark: words.length ? new RegExp(`(${words.map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})`, 'ig') : null,
     };
     for (const i of inputs) if (document.activeElement !== i) i.value = state.q;
