@@ -26,8 +26,10 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Geist+Mono:wght@400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500&family=Geist+Mono:wght@400&display=swap"></noscript>
 <!-- The files the first screen needs are asked for now, before the script that uses them has even arrived. -->
+<!-- The night sky, if it was chosen before or the address asks for it, is set before anything is painted. -->
+<script>try { if ((new URLSearchParams(location.search).get('theme') || localStorage.getItem('skilldex-theme')) === 'night') document.documentElement.dataset.theme = 'night'; } catch (e) {}</script>
 <script>window.skilldexEarly = {}; for (const file of ['data/first.json', 'data/skills.json', 'data/descriptions.json', 'data/meta.json', 'config.json']) { const asked = fetch(file, { cache: 'no-cache' }); asked.catch(() => {}); window.skilldexEarly[file] = asked; }</script>
-<link rel="stylesheet" href="styles.css?v=41">
+<link rel="stylesheet" href="styles.css?v=42">
 <!-- The star map's library is fetched alongside everything else, at low priority, so the map is ready soon after the list. -->
 <link rel="modulepreload" href="vendor/three/skilldex-three.min.js?v=1" fetchpriority="low">
 </head>
@@ -45,6 +47,10 @@
         <a class="label" id="repo" href="#" rel="noopener">GitHub</a>
       </div>
     </div>
+    <button type="button" class="lang theme" id="theme" aria-label="Switch to the night sky">
+      <svg class="icon theme__moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16.5 12.2A7 7 0 0 1 7.8 3.5a7 7 0 1 0 8.7 8.7Z"/></svg>
+      <svg class="icon theme__sun" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="3.6"/><path d="M10 1.8v2.4M10 15.8v2.4M1.8 10h2.4M15.8 10h2.4M4.2 4.2l1.7 1.7M14.1 14.1l1.7 1.7M4.2 15.8l1.7-1.7M14.1 5.9l1.7-1.7"/></svg>
+    </button>
     <button type="button" class="lang label" id="lang" aria-label="Switch to English">EN</button>
   </nav>
 </header>
@@ -136,6 +142,6 @@
 <button type="button" class="totop" id="totop" hidden aria-label="回到顶部"><svg class="icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></button>
 <svg class="visually-hidden" aria-hidden="true"><filter id="gooey"><feGaussianBlur in="SourceGraphic" stdDeviation="6"/><feColorMatrix values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 22 -9"/></filter></svg>
 <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
-<script src="app.js?v=51" defer></script>
+<script src="app.js?v=52" defer></script>
 </body>
 </html>

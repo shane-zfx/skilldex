@@ -11,11 +11,11 @@
   --line: rgba(36, 31, 33, 0.14); --shade: rgba(36, 31, 33, 0.4); --veil: rgba(255, 255, 255, 0.55); --sheen: rgba(255, 255, 255, 0.7); --opaque: #000; --veil-paper: rgba(242, 239, 234, 0.84); --veil-none: rgba(242, 239, 234, 0);
   --c-dev: #A9C4F5; --c-design: #F3C6D0; --c-automation: #F2A07B; --c-data: #9DD6B0; --c-writing: #D9C7A3;
   --c-docs: #D6C8F0; --c-security: #CBD5C0; --c-collection: #E8E46E; --c-other: #D8D4CE;
-  --on-accent: #241F21; --origin: #FFFFFF; --logo-filter: none; /* text on yellow and on category tints; the Skilldex point in the star map */
+  --on-accent: #241F21; --origin: #FFFFFF; --logo-filter: none; --show-moon: 1; --show-sun: 0; /* text on yellow and on category tints; the Skilldex point in the star map */
   /* night: a deep-blue sky, warm starlight for text, and surfaces a shade lighter than the sky */
   --night-paper: #0B1024; --night-ink: #EFEBE4; --night-ink-soft: #C3C0CC; --night-muted: #8F90A8; --night-surface: #1A2244; --night-origin: #FFF6DC;
   --night-line: rgba(239, 235, 228, 0.16); --night-shade: rgba(0, 0, 0, 0.6); --night-veil: rgba(255, 255, 255, 0.05); --night-sheen: rgba(255, 255, 255, 0.08);
-  --night-veil-paper: rgba(11, 16, 36, 0.8); --night-veil-none: rgba(11, 16, 36, 0); --night-logo: invert(1) hue-rotate(180deg);
+  --night-veil-paper: rgba(11, 16, 36, 0.8); --night-veil-none: rgba(11, 16, 36, 0); --night-logo: invert(1) hue-rotate(180deg); --on: 1; --off: 0;
 
   /* type */
   --sans: "Figtree", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif;
@@ -55,7 +55,7 @@
   --grow-sm: 1.04; --grow-md: 1.08; --press: 0.98; --nudge: -2px; --part: 11px;
   --dim: 0.35; --quiet: 0.7;
 }
-:root[data-theme="night"] { --paper: var(--night-paper); --ink: var(--night-ink); --ink-soft: var(--night-ink-soft); --muted: var(--night-muted); --white: var(--night-surface); --origin: var(--night-origin); --line: var(--night-line); --shade: var(--night-shade); --veil: var(--night-veil); --sheen: var(--night-sheen); --veil-paper: var(--night-veil-paper); --veil-none: var(--night-veil-none); --logo-filter: var(--night-logo); }
+:root[data-theme="night"] { --paper: var(--night-paper); --ink: var(--night-ink); --ink-soft: var(--night-ink-soft); --muted: var(--night-muted); --white: var(--night-surface); --origin: var(--night-origin); --line: var(--night-line); --shade: var(--night-shade); --veil: var(--night-veil); --sheen: var(--night-sheen); --veil-paper: var(--night-veil-paper); --veil-none: var(--night-veil-none); --logo-filter: var(--night-logo); --show-moon: var(--off); --show-sun: var(--on); }
 @media (max-width: 980px) { :root { --avatar: var(--avatar-md); } }
 @media (max-width: 640px) { :root { --pad: var(--sp-16); --row-pad: var(--sp-20); --top-ctl: var(--ctl-lg); --avatar: var(--avatar-sm); --fs-logo: var(--fs-3xl); --fs-cat: var(--fs-2xl); } }
 
@@ -108,6 +108,10 @@ mark { background: var(--yellow); color: var(--on-accent); border-radius: var(--
 .meta__goo span:first-child.on, .meta__row a:first-child.on { margin-left: 0; }
 .meta__goo span:last-child.on, .meta__row a:last-child.on { margin-right: 0; }
 .lang { height: var(--top-ctl); padding: 0 var(--sp-2); border: 0; font-size: var(--fs-base); cursor: pointer; }
+.theme { display: inline-grid; place-items: center; width: var(--ctl-md); background: none; color: inherit; }
+.theme .icon { grid-area: 1 / 1; transition: opacity var(--t-quick) ease, transform var(--t-quick) var(--spring); }
+.theme__sun { opacity: var(--show-sun); transform: scale(var(--show-sun)); }
+.theme__moon { opacity: var(--show-moon); transform: scale(var(--show-moon)); }
 
 /* hero: a slowly turning ball of skills around the one sentence and the search */
 .hero { position: relative; min-height: 100vh; min-height: 100svh; display: grid; place-items: center; padding: var(--sp-120) var(--pad) var(--sp-96); overflow: hidden; }

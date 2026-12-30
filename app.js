@@ -19,6 +19,7 @@
   const DEFAULT_SORT = 'rising';        // the directory opens on the fastest risers
   const FALLBACK_SORT = 'stars';        // used until there are star gains to rank by
   const LANG_KEY = 'skilldex-lang';
+  const THEME_KEY = 'skilldex-theme';   // 'night' once the reader has chosen the night sky
   const FILES = { skills: 'data/skills.json', config: 'config.json', words: 'data/descriptions.json', meta: 'data/meta.json', packs: 'data/packs.json', has: 'data/content/index.json', inner: 'data/content/search.json', first: 'data/first.json' };
   const WORKER = 'sw.js';               // keeps a copy of the site so a return visit opens without waiting for the network
   const CONTENT_DIR = 'data/content/';  // one file per skill pack with what its skills say of themselves, fetched when its row is opened
@@ -53,7 +54,7 @@
       htmlLang: 'zh-CN', submitForm: 'submit-skill.zh.yml', title: 'Skilldex：agent skill 图鉴', switchTo: 'EN', switchLabel: 'Switch to English',
       heroTitle: 'agent skill 图鉴', heroGo: '查看', placeholder: '搜索 skill，比如 pdf、设计、测试',
       heroIdle: (n, min, d) => `收录 ${n} 个，全部 ★ ${min} 以上，最近更新 ${d}`, heroHint: (n) => (n ? `找到 ${n} 个，按回车查看` : '没有找到，换个关键词试试'),
-      navSearch: '搜索', navDirectory: '目录', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
+      navSearch: '搜索', toNight: '切换到夜空', toDay: '切换到日间', navDirectory: '目录', submit: '提交 skill', source: '源码与数据', rawData: '原始数据 JSON',
       searchLabel: '关键词搜索', clear: '清除', sort: '排序', sortStars: 'star 最多', sortActive: '最近活跃', sortNew: '最新收录', sortRising: '上升最快', gain: (n, since) => `+${n}`, gainTitle: (n, since) => `${since} 以来新增 ${n} 个 star`, more: (n) => `再显示 ${n} 个`,
       all: '全部', total: (n) => `全部 ${n} 个`, matched: (n, all) => `${all} 个里匹配 ${n} 个`,
       copy: '复制', copied: '已复制', toast: '已复制到剪贴板', copyAria: (name, cmd) => `复制 ${name} 的安装命令：${cmd}`,
@@ -78,7 +79,7 @@
       htmlLang: 'en', submitForm: 'submit-skill.yml', title: 'Skilldex: a field guide to agent skills', switchTo: '中文', switchLabel: '切换到中文',
       heroTitle: 'A field guide to agent skills', heroGo: 'Show', placeholder: 'Search skills: pdf, design, testing',
       heroIdle: (n, min, d) => `${n} skills, all with ★ ${min} or more, last updated ${d}`, heroHint: (n) => (n ? `${n} found. Press Enter to see them` : 'Nothing found. Try another keyword'),
-      navSearch: 'Search', navDirectory: 'Directory', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
+      navSearch: 'Search', toNight: 'Switch to the night sky', toDay: 'Switch to day', navDirectory: 'Directory', submit: 'Submit a skill', source: 'Source and data', rawData: 'Raw data (JSON)',
       searchLabel: 'Keyword search', clear: 'Clear', sort: 'Sort', sortStars: 'Most stars', sortActive: 'Recently active', sortNew: 'Newly added', sortRising: 'Fastest rising', gain: (n, since) => `+${n}`, gainTitle: (n, since) => `${n} stars gained since ${since}`, more: (n) => `Show ${n} more`,
       all: 'All', total: (n) => `All ${n}`, matched: (n, all) => `${n} of ${all} match`,
       copy: 'Copy', copied: 'Copied', toast: 'Copied to clipboard', copyAria: (name, cmd) => `Copy the install command for ${name}: ${cmd}`,
@@ -151,8 +152,11 @@
 
   // Search, category, sort and language live in the URL so a view can be shared.
   const params = new URLSearchParams(location.search);
-  const night = params.get('theme') === 'night';                      // a preview for now: the night sky is only shown when the address asks for it
-  if (night) document.documentElement.dataset.theme = 'night';
+  // Day or night sky: what the address asks for (?theme=night or ?theme=day), else what the reader chose last, else day.
+  let night = (params.get('theme') || (() => { try { return localStorage.getItem(THEME_KEY); } catch { return null; } })()) === 'night';
+  let rethemeSky = () => {};                                          // set by the star map once it is built: repaints it for the other sky
+  const applyTheme = () => { if (night) document.documentElement.dataset.theme = 'night'; else delete document.documentElement.dataset.theme; };
+  applyTheme();
   const state = { q: params.get('q') || '', cat: params.get('cat') || '', sort: params.get('sort') || DEFAULT_SORT };
   const stored = (() => { try { return localStorage.getItem(LANG_KEY); } catch { return null; } })();
   const auto = /^zh\b/i.test(navigator.language || '') ? 'zh' : 'en';
@@ -246,6 +250,8 @@
     $('egs').replaceChildren(...T.examples.map(([cmd, what]) => el('li', {}, el('code', { text: cmd }), el('span', { text: what }))));
     $('lang').textContent = T.switchTo;
     $('lang').setAttribute('aria-label', T.switchLabel);
+    $('theme').setAttribute('aria-label', night ? T.toDay : T.toNight);
+    $('theme').title = night ? T.toDay : T.toNight;
     $('rules').textContent = T.rules(nf.format(minStars));
     $('updated').textContent = updatedAt ? T.updated(updatedAt) : '';
     $('totop').setAttribute('aria-label', T.toTop);
@@ -413,6 +419,14 @@
     links.forEach((l, i) => { l.classList.toggle('on', on && i === at); $('goo').children[i]?.classList.toggle('on', on && i === at); });
   };
   for (const type of ['pointerover', 'pointerout', 'focusin', 'focusout']) $('meta').addEventListener(type, lift);
+  $('theme').addEventListener('click', () => {
+    night = !night;
+    applyTheme();
+    try { localStorage.setItem(THEME_KEY, night ? 'night' : 'day'); } catch { /* private mode */ }
+    $('theme').setAttribute('aria-label', night ? T.toDay : T.toNight);
+    $('theme').title = night ? T.toDay : T.toNight;
+    rethemeSky();
+  });
   $('lang').addEventListener('click', () => {
     lang = lang === 'zh' ? 'en' : 'zh';
     T = I18N[lang];
@@ -468,7 +482,9 @@
       const rand = seeded(N.seed), gauss = () => Math.max(-N.spreadClip, Math.min(N.spreadClip, Math.sqrt(-2 * Math.log(1 - rand())) * Math.cos(TAU * rand())));
       const onSphere = (i, n, r) => { const y = 1 - (2 * (i + 0.5)) / n, s = Math.sqrt(1 - y * y), a = i * N.golden; return new THREE.Vector3(Math.cos(a) * s * r, y * r, Math.sin(a) * s * r); };
       const ink = new THREE.Color(cssVar('--ink')), plain = new THREE.Color(cssVar('--muted'));
-      const look = Number(params.get('orb') ?? (night ? N.orb.nightLook : N.orb.dayLook)) || 0; // which way the dots are drawn; ?orb= tries one of the candidates
+      const lookNow = () => Number(params.get('orb') ?? (night ? N.orb.nightLook : N.orb.dayLook)) || 0; // which way the dots are drawn; ?orb= tries another
+      let look = lookNow();
+      const mats = [];
       // One cluster per category, spread over an inner sphere, inside a shell of faint specks.
       const stars = [];
       // One cluster per category, spread over an inner sphere.
@@ -479,7 +495,8 @@
         for (const e of g.list) {
           const p = new THREE.Vector3(gauss(), gauss(), gauss()).multiplyScalar(spread);
           p.addScaledVector(out, -p.dot(out) * (1 - N.flatten)).add(centre);
-          stars.push({ e, g, p, size: Math.min(N.starMax, N.starSize + Math.max(0, Math.log10(e.stars) - 3) * N.starGain) * N.orb.grow[look] });
+          const base = Math.min(N.starMax, N.starSize + Math.max(0, Math.log10(e.stars) - 3) * N.starGain);
+          stars.push({ e, g, p, base, size: base * N.orb.grow[look] });
         }
         g.to = stars.length;
       });
@@ -497,7 +514,7 @@
         fragmentShader: 'varying vec4 vTint; uniform float core; uniform float soft; uniform float halo; uniform float look; uniform float deep; void main() { float grey = dot(vTint.rgb, vec3(0.299, 0.587, 0.114)); vec3 vivid = clamp(mix(vec3(grey), vTint.rgb, 2.6) * 0.94, 0.0, 1.0); vec3 heart = mix(vec3(1.0), vivid, deep); vec2 p = gl_PointCoord * 2.0 - 1.0; float d = length(p); if (d > 1.0) discard; vec3 colour = vTint.rgb; float a;'
           + ' if (look < 0.5) { float body = 1.0 - smoothstep(core - soft, core, d); float glow = pow(1.0 - smoothstep(core * 0.5, 1.0, d), 2.0) * halo; a = max(body, glow); }'
           + ' else if (look < 1.5) { float body = 1.0 - smoothstep(0.34, 0.46, d); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.4, d)); a = max(body, pow(1.0 - smoothstep(0.2, 1.0, d), 2.2) * 0.75); }'
-          + ' else if (look < 2.5) { float body = 1.0 - smoothstep(0.16, 0.24, d); float rays = exp(-abs(p.x) * 22.0) * exp(-abs(p.y) * 2.6) + exp(-abs(p.y) * 22.0) * exp(-abs(p.x) * 2.6); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.3, d)); a = max(body, min(1.0, pow(1.0 - smoothstep(0.1, 0.7, d), 2.0) * 0.55 + rays * 0.9)) * (1.0 - smoothstep(0.85, 1.0, d)); }'
+          + ' else if (look < 2.5) { float body = 1.0 - smoothstep(0.16, 0.24, d); float rays = exp(-abs(p.x) * 22.0) * exp(-abs(p.y) * 4.8) + exp(-abs(p.y) * 22.0) * exp(-abs(p.x) * 4.8); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.3, d)); a = max(body, min(1.0, pow(1.0 - smoothstep(0.1, 0.7, d), 2.0) * 0.55 + rays * 0.9)) * (1.0 - smoothstep(0.85, 1.0, d)); }'
           + ' else { a = exp(-d * d * 5.0) * (1.0 - smoothstep(0.8, 1.0, d)); colour = mix(heart, vTint.rgb, smoothstep(0.0, 0.45, d) * 0.85 + 0.15); }'
           + ' a *= vTint.a; gl_FragColor = vec4(colour * a, a); }',
         depthWrite: false, transparent: true, premultipliedAlpha: true,
@@ -508,6 +525,7 @@
         geo.setAttribute('size', new THREE.Float32BufferAttribute(list.map((s) => s.size), 1));
         geo.setAttribute('tint', new THREE.Float32BufferAttribute(new Float32Array(list.length * 4), 4));
         const mesh = new THREE.Points(geo, material());
+        mats.push(mesh.material);
         parent.add(mesh);
         return mesh;
       };
@@ -547,17 +565,15 @@
       light = (g) => { if (g !== lit) { lit = g; tint(); } };
       tint();
 
-      // At night the ball hangs in a sky of far stars, which turn with it as the view does.
-      if (night) {
-        const sky = Array.from({ length: N.night.stars }, (_, i) => ({
-          p: onSphere(i, N.night.stars, N.radius * (N.night.at[0] + rand() * (N.night.at[1] - N.night.at[0]))),
-          size: N.night.size[0] + Math.pow(rand(), 3) * (N.night.size[1] - N.night.size[0]), a: N.night.alpha[0] + rand() * (N.night.alpha[1] - N.night.alpha[0]),
-        }));
-        const skyMesh = points(sky);
-        sky.forEach((d, i) => skyMesh.geometry.attributes.tint.setXYZW(i, ink.r, ink.g, ink.b, d.a));
-        skyMesh.geometry.attributes.tint.needsUpdate = true;
-        skyMesh.frustumCulled = false;
-      }
+      // At night the ball hangs in a sky of far stars, which turn with it as the view does. By day they are there but hidden.
+      const sky = Array.from({ length: N.night.stars }, (_, i) => ({
+        p: onSphere(i, N.night.stars, N.radius * (N.night.at[0] + rand() * (N.night.at[1] - N.night.at[0]))),
+        size: N.night.size[0] + Math.pow(rand(), 3) * (N.night.size[1] - N.night.size[0]), a: N.night.alpha[0] + rand() * (N.night.alpha[1] - N.night.alpha[0]),
+      }));
+      const skyMesh = points(sky);
+      skyMesh.frustumCulled = false;
+      const paintSky = () => { sky.forEach((d, i) => skyMesh.geometry.attributes.tint.setXYZW(i, ink.r, ink.g, ink.b, d.a)); skyMesh.geometry.attributes.tint.needsUpdate = true; skyMesh.visible = night; };
+      paintSky();
 
       // The ring. It lies in a tilted plane through the ball's centre and turns about its own axis, so the avatars pass
       // in front of the ball and round the back of it; the far ones are smaller (perspective) and fainter.
@@ -585,17 +601,20 @@
         ring.add(sprite);
         return sprite;
       });
+      const rims = [];
       for (const at of R.lines) {
         const circle = new THREE.BufferGeometry().setFromPoints(Array.from({ length: R.steps + 1 }, (_, k) => new THREE.Vector3(Math.cos((k / R.steps) * TAU) * N.radius * at, 0, Math.sin((k / R.steps) * TAU) * N.radius * at)));
-        ring.add(new THREE.Line(circle, new THREE.LineBasicMaterial({ color: ink, transparent: true, opacity: R.lineAlpha, depthWrite: false })));
+        const rim = new THREE.LineBasicMaterial({ color: ink, transparent: true, opacity: R.lineAlpha, depthWrite: false });
+        rims.push(rim);
+        ring.add(new THREE.Line(circle, rim));
       }
       const grit = Array.from({ length: R.dust }, () => {
         const a = rand() * TAU, r = N.radius * (R.dustAt[0] + rand() * (R.dustAt[1] - R.dustAt[0]));
         return { p: new THREE.Vector3(Math.cos(a) * r, (rand() - 0.5) * N.radius * R.dustLift, Math.sin(a) * r), size: R.dustSize[0] + rand() * (R.dustSize[1] - R.dustSize[0]), a: R.dustAlpha * (0.4 + 0.6 * rand()), colour: groups[Math.floor(rand() * groups.length)].colour };
       });
       const gritMesh = points(grit, ring);
-      grit.forEach((d, i) => gritMesh.geometry.attributes.tint.setXYZW(i, d.colour.r, d.colour.g, d.colour.b, d.a)); // the ring's dust takes the categories' colours, like the ball it circles
-      gritMesh.geometry.attributes.tint.needsUpdate = true;
+      const paintGrit = () => { grit.forEach((d, i) => gritMesh.geometry.attributes.tint.setXYZW(i, d.colour.r, d.colour.g, d.colour.b, d.a)); gritMesh.geometry.attributes.tint.needsUpdate = true; }; // the ring's dust takes the categories' colours, like the ball it circles
+      paintGrit();
       const seenFrom = new THREE.Vector3();
       const turnRing = (now) => {
         ring.rotation.y = still ? 0 : -now * R.spin;
@@ -696,7 +715,8 @@
       const ranked = (byGain.length ? byGain : stars.map((st, i) => i).sort((x, y) => stars[y].e.stars - stars[x].e.stars)).slice(0, U.top); // by stars until there are gains to rank by
       const hub = points([{ p: origin, size: U.originSize }]);
       const accent = new THREE.Color(cssVar('--origin'));
-      hub.geometry.attributes.tint.setXYZW(0, accent.r, accent.g, accent.b, 1);
+      const paintHub = () => { hub.geometry.attributes.tint.setXYZW(0, accent.r, accent.g, accent.b, 1); hub.geometry.attributes.tint.needsUpdate = true; };
+      paintHub();
       const spokes = new THREE.BufferGeometry();
       spokes.setAttribute('position', new THREE.Float32BufferAttribute(ranked.flatMap((i) => [0, 0, 0, ...stars[i].p.toArray()]), 3));
       spokes.setAttribute('color', new THREE.Float32BufferAttribute(new Float32Array(ranked.length * 2 * 4), 4));
@@ -742,6 +762,20 @@
         });
         for (let i = 0; i < flash.length; i++) if (flash[i] > 0) { flash[i] = Math.max(0, flash[i] - dt / U.flashMs); size.setX(i, baseSize[i] * (1 + U.flashGrow * flash[i])); }
         tail.needsUpdate = head.needsUpdate = paint.needsUpdate = size.needsUpdate = true;
+      };
+      // Switching between day and night repaints what is already there: the colours are read again, the dots change
+      // their look and size, and the far stars come out or go in. Nothing is rebuilt.
+      rethemeSky = () => {
+        ink.set(cssVar('--ink')); plain.set(cssVar('--muted')); accent.set(cssVar('--origin'));
+        for (const g of groups) g.colour.set(cssVar(`--c-${g.k}`));
+        look = lookNow();
+        for (const m of mats) { m.uniforms.look.value = look; m.uniforms.deep.value = night ? 0 : 1; }
+        const size = starMesh.geometry.attributes.size;
+        stars.forEach((st, i) => { st.size = baseSize[i] = st.base * N.orb.grow[look]; size.setX(i, st.size); });
+        size.needsUpdate = true;
+        for (const rim of rims) rim.color.copy(ink);
+        paintSky(); paintGrit(); paintHub();
+        tint();
       };
       const frame = (now) => { if (sparkMesh) { pulse(now); dirty = true; } if (controls.update() || dirty) { turnRing(now); dirty = false; renderer.render(scene, camera); box.classList.add('is-on'); } }; // is-on fades the canvas in once there is a picture
       let seen = false;
