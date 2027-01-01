@@ -78,7 +78,7 @@
     },
     "packages/melonjs/skills/melonjs-platforms": {
       "name": "melonjs-platforms",
-      "description": "Use this skill when a melonJS game runs somewhere other than a plain browser tab: a game portal (YouTube Playables, Facebook Instant Games, Poki, CrazyGames), a mini-game runtime (WeChat Mini Games), a native app wrapper (Capacitor, Cordova), or a runtime with no DOM (nx.js on the Nintendo Switch,…"
+      "description": "Use this skill when a melonJS game runs somewhere other than a plain browser tab: a game portal (YouTube Playables, Facebook Instant Games, Snapchat Web Lenses, Poki, CrazyGames), a mini-game runtime (WeChat Mini Games), a native app wrapper (Capacitor, Cordova), or a runtime with no DOM (nx.js on…"
     },
     "packages/melonjs/skills/melonjs-plugins": {
       "name": "melonjs-plugins",

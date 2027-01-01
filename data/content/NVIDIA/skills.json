@@ -8,6 +8,10 @@
       "name": "accelerated-computing-cugraph",
       "description": "Accelerate existing graph analytics workflows with NVIDIA cuGraph and pylibcugraph, preserving graph semantics and validating GPU results. Use for PageRank, traversal, community detection, centrality, similarity, and single- or multi-node GPU graph analytics; route GNN training requests to the…"
     },
+    "skills/aerial-sdk-troubleshooting": {
+      "name": "aerial-sdk-troubleshooting",
+      "description": "Diagnose and fix Aerial SDK (cuBB) build, deploy, and run failures. Use when the user reports build errors such as nvcc out of memory or \"could not find preset\", runtime errors such as pyaerial ImportError (libcuphy.so), nvIPC attach failures, cell configuration errors, YAML version mismatch,…"
+    },
     "skills/ai4m-afx-sdk-dev": {
       "name": "ai4m-afx-sdk-dev",
       "description": "Use for NVIDIA Audio Effects (AFX) C/C++ integration, code review or fixes: NvAFX_* lifecycle, buffers, streams and sample I/O."
@@ -235,10 +239,6 @@
     "skills/bionemo-openfold3-nim": {
       "name": "openfold3-nim",
       "description": "Use this skill for OpenFold3, NVIDIA's BioNeMo NIM microservice for biomolecular structure prediction. Invoke whenever the user mentions OpenFold3 or needs protein, protein-ligand, protein-DNA/RNA, or multi-chain complex prediction with the hosted NVIDIA API or local Docker NIM. Covers endpoint…"
-    },
-    "skills/bionemo-parabricks": {
-      "name": "parabricks",
-      "description": "Plan NVIDIA Parabricks pbrun commands, translate CPU options and check runtime readiness. Use for individual tools, including planning-only questions."
     }
   }
 }

@@ -1,76 +1,244 @@
 {
   "skills": {
-    "skills/ask-questions-if-underspecified": {
-      "name": "ask-questions-if-underspecified",
-      "description": "Clarify requirements before implementing. Do not use automatically, only when invoked explicitly."
+    "skills/architect": {
+      "name": "architect",
+      "description": "Sketch types, signatures, and module structure before code, then stay in the loop while implementation fills in. Use for /architect, 'architect this', 'design this', or non-trivial work where jumping to code would lock in the wrong shape."
     },
-    "skills/audit-library-health": {
-      "name": "audit-library-health",
-      "description": "Use when checking the overall health of a skills library. Run doctor, validate, check for stale skills, and verify generated docs are in sync."
+    "skills/arena": {
+      "name": "arena",
+      "description": "Spawn N parallel candidates at the same task, pick a base, graft the strongest parts of the losers into it. Use for /arena, 'arena this', 'throw it in the arena', or when one attempt at a non-trivial artifact would lock in the wrong shape."
     },
-    "skills/backend-development": {
-      "name": "backend-development",
-      "description": "Backend API design, database architecture, microservices patterns, and test-driven development. Use for designing APIs, database schemas, or backend system architecture."
+    "skills/ask": {
+      "name": "ask",
+      "description": "Picks the right skill for a task, among the installed ones and the whole library. Use when the user asks which skill to use, or when several skills could fit and it is unclear which one does."
     },
-    "skills/best-practices": {
-      "name": "best-practices",
-      "description": "Transforms vague prompts into optimized Claude Code prompts. Adds verification, specific context, constraints, and proper phasing. Invoke with /best-practices."
+    "skills/benchmark-checklist": {
+      "name": "benchmark-checklist",
+      "description": "Vet a perf measurement (limiter, tuning, limits, errors, repeatability, relevance, and whether the work happened) before you report or act on it. Use when you run a benchmark or report a speedup or regression you measured."
     },
-    "skills/browse-and-evaluate": {
-      "name": "browse-and-evaluate",
-      "description": "Use when exploring the ai-agent-skills catalog to find, compare, and evaluate skills before installing. Always use --fields to limit output size and --dry-run before committing to an install."
+    "skills/better-accessibility": {
+      "name": "better-accessibility",
+      "description": "Reviews and fixes keyboard and focus behavior, ARIA, accessible names, forms, screen-reader announcements, motion and zoom against WCAG 2.2."
     },
-    "skills/build-workspace-docs": {
-      "name": "build-workspace-docs",
-      "description": "Use when regenerating README.md and WORK_AREAS.md in a managed library workspace. Always dry-run first to preview changes."
+    "skills/better-colors": {
+      "name": "better-colors",
+      "description": "Builds and checks color systems by generating palettes, naming semantic tokens, converting between formats and measuring contrast."
     },
-    "skills/changelog-generator": {
-      "name": "changelog-generator",
-      "description": "Automatically creates user-facing changelogs from git commits by analyzing commit history, categorizing changes, and transforming technical commits into clear, customer-friendly release notes. Turns hours of manual changelog writing into minutes of automated generation."
+    "skills/better-interface": {
+      "name": "better-interface",
+      "description": "Reviews a screen, flow or whole interface across accessibility, layout, writing, typography, color, UI polish and motion, and returns one ranked report."
     },
-    "skills/code-documentation": {
-      "name": "code-documentation",
-      "description": "Writing effective code documentation - API docs, README files, inline comments, and technical guides. Use for documenting codebases, APIs, or writing developer guides."
+    "skills/better-layout": {
+      "name": "better-layout",
+      "description": "Sets grouping, alignment, reading order, responsive structure and room for translated text, so a layout holds up when it is resized, translated or mirrored."
     },
-    "skills/content-research-writer": {
-      "name": "content-research-writer",
-      "description": "Assists in writing high-quality content by conducting research, adding citations, improving hooks, iterating on outlines, and providing real-time feedback on each section. Transforms your writing process from solo effort to collaborative partnership."
+    "skills/better-motion": {
+      "name": "better-motion",
+      "description": "Decides what should animate and builds it, with exact values for duration, easing, scale and distance and recipes for enters, exits, icon swaps, shared layout animation and drag."
     },
-    "skills/curate-a-team-library": {
-      "name": "curate-a-team-library",
-      "description": "Use when building a managed team skills library for a real stack. Map work to shelves, browse before curating, write meaningful `whyHere` notes, and create a starter pack once the first pass is solid."
+    "skills/better-typography": {
+      "name": "better-typography",
+      "description": "Sets and reviews how text renders, from the type scale and spacing to font features, wrapping, truncation and punctuation."
     },
-    "skills/database-design": {
-      "name": "database-design",
-      "description": "Database schema design, optimization, and migration patterns for PostgreSQL, MySQL, and NoSQL databases. Use for designing schemas, writing migrations, or optimizing queries."
+    "skills/better-ui": {
+      "name": "better-ui",
+      "description": "Polishes surfaces and icons with exact values for border radius, optical alignment, shadows and icon states."
     },
-    "skills/install-from-remote-library": {
-      "name": "install-from-remote-library",
-      "description": "Use when installing skills from a shared ai-agent-skills library repo. Inspect with `--list` first, prefer `--collection`, and preview with `--dry-run` before installing."
+    "skills/better-writing": {
+      "name": "better-writing",
+      "description": "Writes and reviews interface copy, from labels and errors to empty states and confirmations, so it matches the product's voice and tells people what to do next."
     },
-    "skills/llm-application-dev": {
-      "name": "llm-application-dev",
-      "description": "Building applications with Large Language Models - prompt engineering, RAG patterns, and LLM integration. Use for AI-powered features, chatbots, or LLM-based automation."
+    "skills/blast-radius": {
+      "name": "blast-radius",
+      "description": "Find what a change could break somewhere else before it ships, beyond the diff, and prove the one fact it's safe because of by running real code instead of writing it up. Use for 'blast radius of X', 'what could this break', or reviewing a small diff you don't trust."
     },
-    "skills/migrate-skills-between-libraries": {
-      "name": "migrate-skills-between-libraries",
-      "description": "Use when moving skills between library workspaces or upgrading from a personal library to a team library. Export from one workspace, import into another."
+    "skills/bro": {
+      "name": "bro",
+      "description": "Restate the last message in plain human language, with no jargon."
     },
-    "skills/review-a-skill": {
-      "name": "review-a-skill",
-      "description": "Use when evaluating whether a skill belongs in a library. Preview content, check frontmatter, validate structure, and decide whether to keep, curate, or remove."
+    "skills/build-design": {
+      "name": "build-design",
+      "description": "Builds UI from a Figma file or a design image so it matches the design, using the project's existing tokens and components."
     },
-    "skills/share-a-library": {
-      "name": "share-a-library",
-      "description": "Use when a managed library is ready to publish to GitHub and hand to teammates as an install command. Run the GitHub publishing steps, then return the exact shareable install command."
+    "skills/code-review": {
+      "name": "code-review",
+      "description": "Review a branch, PR or work-in-progress changes since a fixed point (commit, tag, merge-base) on two axes: Standards (does it follow this repo's documented coding standards?) and Spec (does it match the originating issue or spec?). Also for \\\"review since X\\\". Not a general bug hunt; use the host's…"
     },
-    "skills/update-installed-skills": {
-      "name": "update-installed-skills",
-      "description": "Use when syncing or updating previously installed skills to their latest version. Always dry-run updates before applying, and check for breaking changes."
+    "skills/codebase-design": {
+      "name": "codebase-design",
+      "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary."
     },
-    "skills/verification-agent": {
-      "name": "verification-agent",
-      "description": "Verify claims, quotations, citations and references against live primary sources, and produce a reproducible audit record instead of an assertion. Use when asked to: check whether a quotation, verse, statistic, date, attribution or citation is accurate; verify references before publishing a report,…"
+    "skills/correct": {
+      "name": "correct",
+      "description": "Find the mistakes agents keep repeating in this repo and make each one impossible. Try architecture first, then types, then a lint whose error names the fix, then a test, and write docs last. Prove each check fails on a real past mistake. Repeat this each time the operator corrects you. Use for…"
+    },
+    "skills/create-formal-verification-skill": {
+      "name": "create-formal-verification-skill",
+      "description": "Generate a project-local skill that formally verifies the code where a bug costs the most and tests reach the least, in any language, with whichever verification tool fits. Use for /create-formal-verification-skill, \\\"model-check this race\\\", \\\"prove this invariant\\\", or when concurrency, retries,…"
+    },
+    "skills/create-verification-skill": {
+      "name": "create-verification-skill",
+      "description": "Generate a project-local verification skill that drives your app the way a user does — any language, framework, or platform. Use for /create-verification-skill, \\\"make a control skill for this repo\\\", or when a project has no scripted way to prove UI/CLI/service behavior."
+    },
+    "skills/deep-research": {
+      "name": "deep-research",
+      "description": "Research a complex topic broadly with parallel subagents that search, analyze and synthesize independently. Use for broad surveys, multi-angle investigations or exhaustive comparisons. Not for simple factual lookups, or for one question that a single reader can settle from primary sources (use…"
+    },
+    "skills/diagnosing-bugs": {
+      "name": "diagnosing-bugs",
+      "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow."
+    },
+    "skills/domain-modeling": {
+      "name": "domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR."
+    },
+    "skills/empirical-research": {
+      "name": "empirical-research",
+      "description": "Vet whether a new ask, feature, tool or architectural idea is worth doing in an existing project, using primary sources and a falsifying prototype. Checks it against project principles and goals, then returns adopt, reshape, defer or reject with evidence. For doc lookup alone use `research`; for…"
+    },
+    "skills/explain-interface": {
+      "name": "explain-interface",
+      "description": "Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot."
+    },
+    "skills/extract-taste": {
+      "name": "extract-taste",
+      "description": "Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, for an agent to build from. Use when asked to extract, capture or study a style, to build \"in the style of\" something, or when building…"
+    },
+    "skills/figure-it-out": {
+      "name": "figure-it-out",
+      "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'."
+    },
+    "skills/find-references": {
+      "name": "find-references",
+      "description": "Find visual references for anything someone shares (an image, a site, a quote, a song, a logo, an object, a place, an idea), each linked to its source, on a canvas. Use when asked to find references, inspiration, a moodboard or \"more like this\", including references for a quote or a song, unless…"
+    },
+    "skills/frontend-design": {
+      "name": "frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated defaults."
+    },
+    "skills/gh-pr-artifact": {
+      "name": "gh-pr-artifact",
+      "description": "Publish, edit, restore, view, list, or delete generic Markdown and embedded HTML pull request artifacts using the gh-pr-artifact GitHub CLI extension, optionally uploading local screenshots, images, or videos for Markdown artifacts. Use for managing PR reports, visual comparisons, or recordings,…"
+    },
+    "skills/grilling": {
+      "name": "grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases."
+    },
+    "skills/handoff": {
+      "name": "handoff",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up."
+    },
+    "skills/how": {
+      "name": "how",
+      "description": "Use for \\\"how does X work\\\", code walkthroughs before changing something, and placement / ownership / layering questions (\\\"where should this live\\\", \\\"which package owns this\\\", \\\"is this the right layer\\\"). Explains subsystem architecture, runtime flow, onboarding mental models. Use why for…"
+    },
+    "skills/improve-codebase-architecture": {
+      "name": "improve-codebase-architecture",
+      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick."
+    },
+    "skills/in-your-own-words": {
+      "name": "in-your-own-words",
+      "description": "Restate in your own words what you think the user's goals are and what problem they're trying to solve. Use for /in-your-own-words."
+    },
+    "skills/interface-review": {
+      "name": "interface-review",
+      "description": "Reviews a branch, pull request or uncommitted change for the interface problems it introduced or regressed, across accessibility, layout, writing, typography, color, UI and motion."
+    },
+    "skills/interrogate": {
+      "name": "interrogate",
+      "description": "Use for \\\"interrogate\\\", \\\"adversarial review\\\", \\\"multi-model review\\\", \\\"challenge this\\\", \\\"stress test this code\\\", \\\"find blind spots\\\", or \\\"tear this apart\\\". Adversaries try to break a change or design, and only findings proven by a run survive."
+    },
+    "skills/ketchup": {
+      "name": "ketchup",
+      "description": "Catch the user up on what changed in this chat since their last message, in plain words and small visuals. List every item waiting on them with what they need to decide it from the reply alone. Use for /ketchup."
+    },
+    "skills/ketchup-video": {
+      "name": "ketchup-video",
+      "description": "Catch the user up like /ketchup, with a short subtitled video of slides for what happened and the waiting calls as text under it. Use for /ketchup-video."
+    },
+    "skills/maintain-verification-skill": {
+      "name": "maintain-verification-skill",
+      "description": "Periodic pass that keeps a project's verification skill and feature map honest: parallel source readers per feature, one live session driving every feature, at most one PR of proven corrections. Use for /maintain-verification-skill or \\\"audit the verify skill\\\"."
+    },
+    "skills/meta": {
+      "name": "meta",
+      "description": "Write or revise an agent prompt, reprompt this session, or scaffold a project for a future agent. Use for /meta, a self-contained handoff, the next message after a first version, moving a prompt or CLAUDE.md to a newer model such as Claude Opus 5.6 or GPT-6.3 Astra, or a workspace for comparing…"
+    },
+    "skills/no-comments": {
+      "name": "no-comments",
+      "description": "Spawn Comment Sicko, fix accepted findings, and offer encodings for claimed constraints."
+    },
+    "skills/no-prose": {
+      "name": "no-prose",
+      "description": "Audit unstructured agent-facing prose, replace enforceable rules with code, types, lints, and tests, and prune remaining text by blinded ablation. Use for /no-prose."
+    },
+    "skills/pr": {
+      "name": "pr",
+      "description": "Write a concise PR body and publish supporting evidence (demos, screenshots, verification reports, and review summaries) to the PR's Artifacts tab with gh pr-artifact. Use when opening, updating, or documenting a pull request."
+    },
+    "skills/prototype": {
+      "name": "prototype",
+      "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like."
+    },
+    "skills/prune-tests": {
+      "name": "prune-tests",
+      "description": "Prune tests that guard no behavior."
+    },
+    "skills/readme": {
+      "name": "readme",
+      "description": "Write or rewrite a project's README.md so it is absurdly thorough: local setup from a fresh machine, how the system works, and how it is deployed and operated. Use when the user asks for a README, project documentation, setup or onboarding docs, or says the README is missing, thin or out of date."
+    },
+    "skills/recall": {
+      "name": "recall",
+      "description": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before…"
+    },
+    "skills/recap": {
+      "name": "recap",
+      "description": "Recap in plain language what a piece of work got us and what still needs doing: a branch or worktree, this session, the subagents, or what landed in this repo. Use for \\\"recap\\\", \\\"what did we do\\\", \\\"what were we working on\\\", \\\"what did the agents do\\\", \\\"what changed\\\", \\\"what landed\\\", \\\"what…"
+    },
+    "skills/reflect": {
+      "name": "reflect",
+      "description": "Mine the active transcript for durable learnings and route each to a concrete edit on an existing skill. Use when the user says reflect."
+    },
+    "skills/reframe": {
+      "name": "reframe",
+      "description": "Teach the expert words for what the operator is building, borrow words from neighboring fields that solved the same problem, then rewrite their description with them. Use for /reframe."
+    },
+    "skills/research": {
+      "name": "research",
+      "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent."
+    },
+    "skills/retro": {
+      "name": "retro",
+      "description": "Conduct a retrospective on a coding session."
+    },
+    "skills/sharpen": {
+      "name": "sharpen",
+      "description": "Make a task deeper, not bigger, then rewrite the prompt. Use for /sharpen."
+    },
+    "skills/show-me-your-work": {
+      "name": "show-me-your-work",
+      "description": "Keep a reviewable decision trail for long-running or unattended work: a TSV log with one row per decision (what, why, evidence, result). Local by default; commit it when a reviewer needs the trail to trust the result. Use for /show-me-your-work, autonomous or multi-phase runs, or work a human…"
+    },
+    "skills/skill-library": {
+      "name": "skill-library",
+      "description": "Find, install, update and remove agent skills with the ai-agent-skills program, and build, check and share a skills library of your own. Use when the user wants to look for skills, install or sync them, or keep a library for a team. Not for writing what a skill says."
+    },
+    "skills/socratic-tutor": {
+      "name": "socratic-tutor",
+      "description": "Structured Socratic tutoring when the user explicitly asks to be taught, quizzed, or drilled to mastery on a topic: diagnostic placement, a skill map with levels 0-5, spaced review, and a final assessment. Trigger phrases: 'teach me', 'tutor me', 'quiz me', 'drill me', 'help me master'. Not for…"
+    },
+    "skills/state-machine": {
+      "name": "state-machine",
+      "description": "Renders every state of a component you choose on a throwaway page, with mock data and a switcher, so you can work on each state."
+    },
+    "skills/statechart": {
+      "name": "statechart",
+      "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart."
+    },
+    "skills/tdd": {
+      "name": "tdd",
+      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests."
     }
   }
 }

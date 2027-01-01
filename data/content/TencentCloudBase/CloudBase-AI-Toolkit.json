@@ -78,7 +78,7 @@
     },
     "config/source/skills/cloudbase-migration": {
       "name": "cloudbase-migration",
-      "description": "把已有应用迁移到 CloudBase PG 环境；当前仅实现 Supabase provider。当用户明确要求 Supabase 迁移、迁入 CloudBase、迁移 Edge Functions/Realtime/pg_cron、migration.yaml、cloudbase-migrate、迁移校验或 DTS 数据迁移时使用。结合单文件迁移工具、Stage 0 探测、Cloud API 控制面及 CP1–CP4 验收。"
+      "description": "把已有应用迁移到 CloudBase PG 环境；cloudbase-migrate 当前仅实现 Supabase provider。Vercel 是多平面托管栈，只做薄路由与 Stage 0 预检，不新增 provider。当用户明确要求 Supabase 迁移、Vercel / Next.js 迁移、Vercel Blob / KV、迁入 CloudBase、迁移 Edge Functions/Realtime/pg_cron、migration.yaml、cloudbase-migrate、迁移校验或 DTS 数据迁移时使用。结合单文件迁移工具、Stage 0 探测、Cloud API…"
     },
     "config/source/skills/cloudbase-platform": {
       "name": "cloudbase-platform",

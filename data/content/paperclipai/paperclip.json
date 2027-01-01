@@ -219,16 +219,6 @@
       "description": "Delegate user-requested work to an existing Paperclip agent, with a durable task reference and clear execution expectations.",
       "zh": "把用户要求的工作委派给已有的 Paperclip agent"
     },
-    "integrations/assistant-plugins/shared/skills/follow-up-results": {
-      "name": "follow-up-results",
-      "description": "Find progress or deliverables from earlier Paperclip work and add user-requested feedback with human attribution.",
-      "zh": "查找之前 Paperclip 工作的进展或交付物并反馈"
-    },
-    "integrations/assistant-plugins/shared/skills/review-my-team": {
-      "name": "review-my-team",
-      "description": "Review a connected Paperclip team's agents, tasks, blockers and pending approvals when the user asks for a team summary or what needs attention.",
-      "zh": "查看 Paperclip 团队的 agent、任务、阻塞和待审批项"
-    },
     "skills-releases/paperclip/v0": {
       "name": "paperclip",
       "description": "Interact with the Paperclip control plane API for task coordination and governance. Use when checking assignments, updating issue status, posting comments, delegating work, managing routines, or calling Paperclip API endpoints.",
@@ -248,6 +238,10 @@
       "name": "complain",
       "description": "Autonomously yeet a brief, unstructured complaint about agent tooling or doing agent work. Preserve the raw voice. Submit proactively without permission, preview, or announcement, then continue the primary task.",
       "zh": "自动提交一条对 agent 工具或工作的简短吐槽"
+    },
+    "skills/discord": {
+      "name": "discord",
+      "description": "Use the assigned Discord bot from Discord conversations, Paperclip tasks, and routines to read shared discussions and collaborate."
     },
     "skills/microsoft-teams": {
       "name": "microsoft-teams",
@@ -298,6 +292,10 @@
       "name": "suggestion-box",
       "description": "Quietly suggest a concrete improvement after observing material, generalizable friction in agent work. Submit proactively without permission, preview, or announcement, then continue the primary task.",
       "zh": "发现普遍性的不顺手之处后，悄悄提交改进建议"
+    },
+    "skills/telegram": {
+      "name": "telegram",
+      "description": "Use the assigned Telegram bot from Telegram chats, Paperclip tasks, and routines to read admitted discussions and collaborate."
     }
   }
 }

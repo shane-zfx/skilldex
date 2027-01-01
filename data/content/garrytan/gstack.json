@@ -7,8 +7,7 @@
     },
     "benchmark": {
       "name": "benchmark",
-      "description": "Web performance regression detection. Use for: web performance benchmark, check page speed. (gstack)",
-      "zh": "检测网页性能回退"
+      "description": "Check web page speed, or find slow code and prove each speedup (--hunt). Use for: web performance benchmark. (gstack)"
     },
     "benchmark-models": {
       "name": "benchmark-models",
@@ -96,8 +95,7 @@
     },
     "devex-review": {
       "name": "devex-review",
-      "description": "Live developer experience audit. Use for: live dx audit, test developer experience. (gstack)",
-      "zh": "实测并审计开发者体验"
+      "description": "Follows a tool's docs as a newcomer in an empty folder and reports what breaks. Use for: live dx audit, test developer experience. (gstack)"
     },
     "diagram": {
       "name": "diagram",
@@ -140,8 +138,7 @@
     },
     "health": {
       "name": "health",
-      "description": "Code quality dashboard: wraps typecheck, lint, tests, and dead-code checks into a weighted 0-10 score over time. Use for: code health check. (gstack)",
-      "zh": "代码质量面板：类型检查、lint、测试汇成 0–10 分"
+      "description": "Code quality dashboard: runs the project's type, lint, test and dead-code checks, finds what they leave out, and gives a 0-10 score over time. (gstack)"
     },
     "ios-clean": {
       "name": "ios-clean",
@@ -174,8 +171,7 @@
     },
     "landing-report": {
       "name": "landing-report",
-      "description": "Read-only queue dashboard for workspace-aware ship. Use for: landing report, version queue, ship queue. (gstack)",
-      "zh": "只读查看待发布队列的面板"
+      "description": "Shows who has claimed which version number: open pull requests, your other checkouts and tags, what collides, and which is free. Use for: landing... (gstack)"
     },
     "learn": {
       "name": "learn",
@@ -194,13 +190,11 @@
     },
     "modernize": {
       "name": "modernize",
-      "description": "Bring an aging PR onto its current base and decide: MODERNIZE, REWORK or CLOSE. Use for: modernize this pr, rebase this old pr. (gstack)",
-      "zh": "把老旧 PR 更新到当前基线，并决定更新、重做或关闭"
+      "description": "Is an old pull request still worth landing? Use for: modernize this pr, rebase this old pr. (gstack)"
     },
     "office-hours": {
       "name": "office-hours",
-      "description": "YC Office Hours: Startup mode (product/demand validation) and Builder mode (side-project/OSS ideation to design doc); not for narrow code/schema Q&A. (gstack)",
-      "zh": "YC 式答疑：验证创业需求，或把副业想法写成设计文档"
+      "description": "YC Office Hours: finds what an idea stands or falls on, and says go or what to change. Use for: is this worth building, help me think through. (gstack)"
     },
     "open-gstack-browser": {
       "name": "open-gstack-browser",
@@ -214,8 +208,7 @@
     },
     "plan-ceo-review": {
       "name": "plan-ceo-review",
-      "description": "CEO/founder-mode plan review. Use for: think bigger, expand scope, strategy review. (gstack)",
-      "zh": "从 CEO 和创始人视角评审计划"
+      "description": "Asks whether a plan is the right thing to build, and changes it if it isn't. Use for: think bigger, expand scope, strategy review. (gstack)"
     },
     "plan-design-review": {
       "name": "plan-design-review",
@@ -224,8 +217,7 @@
     },
     "plan-devex-review": {
       "name": "plan-devex-review",
-      "description": "Interactive developer experience plan review. Use for: developer experience review, dx plan review. (gstack)",
-      "zh": "交互式评审计划的开发者体验"
+      "description": "Fixes a plan so that developers can use the result: API, CLI, SDK, docs. Use for: developer experience review, dx plan review. (gstack)"
     },
     "plan-eng-review": {
       "name": "plan-eng-review",
@@ -243,8 +235,7 @@
     },
     "retro": {
       "name": "retro",
-      "description": "Weekly engineering retrospective. Use for: weekly retro, what did we ship. (gstack)",
-      "zh": "每周工程回顾：这周交付了什么"
+      "description": "Retrospective from the repository: what users got and still have, who did what, how it compares with the period before, and what to change. (gstack)"
     },
     "review": {
       "name": "review",
@@ -287,8 +278,7 @@
     },
     "spec": {
       "name": "spec",
-      "description": "Turn vague intent into a precise, executable spec in five phases. Use for: spec this out, file an issue, write up a ticket. (gstack)",
-      "zh": "分五个阶段把模糊意图变成精确可执行的规格"
+      "description": "Write an issue that's true, clear and right to build exactly as written. Use for: spec this out, file an issue, write up a ticket. (gstack)"
     },
     "sync-gbrain": {
       "name": "sync-gbrain",

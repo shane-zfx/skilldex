@@ -204,10 +204,6 @@
       "name": "fable-advisor",
       "description": "This skill should be used when the user asks for a \"Fable second opinion\", wants to \"check a plan before committing\", needs another view after repeated failures, or explicitly invokes \"fable-advisor\"."
     },
-    "plugins/frontend-design-skills/skills/anthropic-frontend-design": {
-      "name": "anthropic-frontend-design",
-      "description": "This skill should be used when the user asks for \"art direction\", \"a distinctive visual identity\", or \"a visual redesign\". Develop typography and composition for a new direction. Use product-ui-design for everyday product screens and controls."
-    },
     "plugins/frontend-design-skills/skills/frontend-testing-debugging": {
       "name": "frontend-testing-debugging",
       "description": "This skill should be used when user asks to \"debug this UI\", \"verify a rendered frontend change\", or \"check responsive layouts\". Diagnose visual and interaction problems, compare reference screenshots, and reuse project QA journeys when available."
@@ -224,13 +220,9 @@
       "name": "json-render-react-native",
       "description": "React Native renderer for json-render that turns JSON specs into native mobile UIs. Use when working with @json-render/react-native, building React Native UIs from JSON, creating mobile component catalogs, or rendering AI-generated specs on mobile."
     },
-    "plugins/frontend-design-skills/skills/openai-frontend-design": {
-      "name": "openai-frontend-design",
-      "description": "This skill should be used when the user asks for \"visual concepts\", \"image-led website design\", or \"concept fidelity\". Create visual concepts and implement accepted art direction. Use product-ui-design for everyday product screens and controls."
-    },
     "plugins/frontend-design-skills/skills/product-ui-design": {
       "name": "product-ui-design",
-      "description": "This skill should be used when the user asks to \"polish the UI\", \"improve product UX\", \"design app controls\", \"reduce friction\", \"review my UI\", \"check accessibility\", \"audit design\", or \"create design rules\". Design and review usable, distinctive product interfaces for new or existing apps."
+      "description": "This skill should be used when the user asks to \"polish the UI\", \"improve product UX\", \"design app controls\", \"reduce friction\", \"review my UI\", \"check accessibility\", \"audit design\", \"create design rules\", \"art direction\", or \"a visual redesign\". Design and review usable, lively product interfaces…"
     },
     "plugins/frontend-design-skills/skills/writing-guidelines": {
       "name": "writing-guidelines",
@@ -239,6 +231,14 @@
     "plugins/gcloud-tools/skills/gcloud-usage": {
       "name": "gcloud-usage",
       "description": "This skill should be used when user asks about \"GCloud logs\", \"Cloud Logging queries\", \"Google Cloud metrics\", \"GCP observability\", \"trace analysis\", or \"debugging production issues on GCP\"."
+    },
+    "plugins/gcloud-tools/skills/setup": {
+      "name": "setup",
+      "description": "This skill should be used when user encounters \"ADC not found\", \"gcloud auth error\", \"GCloud MCP error\", \"Application Default Credentials\", \"project not set\", or needs help configuring GCloud integration."
+    },
+    "plugins/github-dev/skills/babysit-pr": {
+      "name": "babysit-pr",
+      "description": "This skill should be used when the user asks to \"babysit a PR\", \"watch this PR\", \"monitor PR checks\", \"keep CI green on PR\", \"shepherd a PR to merge\", or explicitly invokes \"babysit-pr\"."
     }
   }
 }

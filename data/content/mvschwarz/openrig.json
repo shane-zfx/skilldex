@@ -52,6 +52,10 @@
       "name": "mission-slice-sop",
       "description": "Use when starting, building, handing off, restoring, or closing a mission or slice under the default lightweight SDLC."
     },
+    "packages/daemon/assets/plugins/openrig-core/skills/needs-notes": {
+      "name": "needs-notes",
+      "description": "Use when your daily reminder says to update people's Needs you notes, or when asked to distill what a person's cards taught you. It gathers what each person did with their cards since their notes last changed (answers, Later, Declined, Already done, \"more like this\", \"fewer like this\", cards left…"
+    },
     "packages/daemon/assets/plugins/openrig-core/skills/openrig-operating-model": {
       "name": "openrig-operating-model",
       "description": "Use when you do not know WHERE something belongs: you learned a lesson and are unsure which file takes it; you are about to create a new doc, folder, or convention; you are asking \"should this be a skill, a note, or a chain file?\"; you inherited a seat and want to know what SHOULD exist; or you are…"
@@ -79,10 +83,6 @@
     "packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat": {
       "name": "retiring-and-inheriting-a-seat",
       "description": "Use when you are a sitting agent near your context threshold (~85%) and a PLANNED seat transition is due — retire deliberately and hand your seat to a fresh successor primed from a packet, rather than let compaction degrade you. Covers the handover packet, the append-only lineage ledger (one row…"
-    },
-    "packages/daemon/assets/plugins/openrig-core/skills/running-a-service": {
-      "name": "running-a-service",
-      "description": "Use when a person asks for standing or recurring work rather than a project that ends (a daily digest, a weekly report, keeping something tidy, answering a kind of request as it comes), when setting one up so it shows under its project in Work, or when a queue row belongs to one. The ongoing…"
     },
     "packages/daemon/assets/skills/rigs": {
       "name": "rigs",

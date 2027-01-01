@@ -34,11 +34,6 @@
       "description": "Autonomous research review loop using any OpenAI-compatible LLM API. Configure via llm-chat MCP server or environment variables. Trigger with \"auto review loop llm\" or \"llm review\".",
       "zh": "用任意 OpenAI 兼容 LLM API 运行自主研究评审循环"
     },
-    "skills/auto-review-loop-minimax": {
-      "name": "auto-review-loop-minimax",
-      "description": "Autonomous multi-round research review loop using MiniMax API. Use when you want to use MiniMax instead of Codex MCP for external review. Trigger with \"auto review loop minimax\" or \"minimax review\".",
-      "zh": "用 MiniMax API 运行自主多轮研究评审循环"
-    },
     "skills/citation-audit": {
       "name": "citation-audit",
       "description": "Zero-context verification that every bibliographic entry in the paper is real, correctly attributed, and used in a context the cited paper actually supports — catching hallucinated authors, wrong years, fabricated venues, version mismatches, and wrong-context citations. Use when user says \\\"审查引用\\\",…"
@@ -113,11 +108,6 @@
     "skills/formula-derivation": {
       "name": "formula-derivation",
       "description": "Structures and derives research formulas when the user wants to 推导公式, build a theory line, organize assumptions, turn scattered equations into a coherent derivation, or rewrite theory notes into a paper-ready formula document. Use when the derivation target is not yet fully fixed, the main object…"
-    },
-    "skills/gemini-search": {
-      "name": "gemini-search",
-      "description": "Search research papers via Gemini for broad literature discovery. Use when user says \"gemini search\", \"gemini papers\", \"search with gemini\", or wants AI-powered literature discovery beyond arXiv/Semantic Scholar indexes.",
-      "zh": "用 Gemini 搜索研究论文"
     },
     "skills/grant-proposal": {
       "name": "grant-proposal",
@@ -224,11 +214,6 @@
       "name": "paper-plan",
       "description": "Generate a structured paper outline from review conclusions and experiment results. Use when user says \\\"写大纲\\\", \\\"paper outline\\\", \\\"plan the paper\\\", \\\"论文规划\\\", or wants to create a paper plan before writing."
     },
-    "skills/paper-poster": {
-      "name": "paper-poster",
-      "description": "DEPRECATED — superseded by /paper-poster-html. Kept only as a redirect for muscle memory; do not use for new posters.",
-      "zh": "已弃用，转向 /paper-poster-html"
-    },
     "skills/paper-poster-html": {
       "name": "paper-poster-html",
       "description": "DEFAULT poster pipeline — build an academic conference poster (ICML/NeurIPS/ICLR/CVPR/...) as a single HTML/CSS file with measurement-driven hard gates, real paper figures, a two-hue design-token system, and print-ready PDF via headless Chromium. Use when the user says \\\"做海报\\\", \\\"poster\\\",…"
@@ -264,6 +249,18 @@
     "skills/pixel-art": {
       "name": "pixel-art",
       "description": "Generate pixel art SVG illustrations for READMEs, docs, or slides. Use when user says \"画像素图\", \"pixel art\", \"make an SVG illustration\", \"README hero image\", or wants a cute visual."
+    },
+    "skills/prior-art-search": {
+      "name": "prior-art-search",
+      "description": "Search patent databases and academic literature for prior art relevant to an invention. Use when user says \\\"现有技术检索\\\", \\\"prior art search\\\", \\\"专利检索\\\", \\\"check patents\\\", or wants to find relevant prior art."
+    },
+    "skills/proof-checker": {
+      "name": "proof-checker",
+      "description": "Rigorous mathematical proof verification and fixing workflow. Reads a LaTeX proof, identifies gaps via cross-model review (external reviewer backend, ultra reasoning), fixes each gap with full derivations, re-reviews, and generates an audit report. Use when user says \"检查证明\", \"verify proof\", \"proof…"
+    },
+    "skills/proof-orchestrator": {
+      "name": "proof-orchestrator",
+      "description": "Manage a stateful, run-directory-based proof project: continuation across runs, run-local source bookkeeping, manual GPT Pro handoff packages when a local attempt stalls, and an optional DeepSeek second opinion as additional evidence only. Use when the user asks for proof-run orchestration, a GPT…"
     }
   }
 }

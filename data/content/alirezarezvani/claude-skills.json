@@ -20,6 +20,10 @@
       "description": "Write the least code: no over-engineering, fewer dependencies. Use whenever the user wants it simpler; applies a ladder first: YAGNI, reuse, stdlib, native platform, existing deps.",
       "zh": "写最少的代码：不过度设计、少用依赖"
     },
+    "engineering/rds-pg14-audit": {
+      "name": "rds-pg14-audit",
+      "description": "Use when the user asks what Amazon RDS or Aurora PostgreSQL 14 will cost after standard support ends on 28 February 2027, which databases will be charged for RDS Extended Support, or whether to pay or upgrade. Covers a read-only inventory from Terraform, CDK, CloudFormation or describe-db-instances…"
+    },
     "engineering/readme-polish": {
       "name": "readme-polish",
       "description": "Use when an existing README must be upgraded, audited, or made scannable: polish/美化/升级/优化/打磨 README, add badges, mermaid, callouts, or collapsible sections, compare against top repos in the same ecosystem, or fix a plain/ugly first screen. Calibrates to the repo's own category, rewrites the hero…"

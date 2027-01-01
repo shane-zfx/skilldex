@@ -178,7 +178,7 @@
     },
     "skills/opus-review": {
       "name": "opus-review",
-      "description": "Launch an independent Opus code review and return it verbatim. Use for /opus-review, or when the user or another agent asks for an Opus review."
+      "description": "Launch an independent Opus 5.6 code review at Max reasoning through Claude Code and return it verbatim. Use for /opus-review, or when the user or another agent asks for an Opus review."
     },
     "skills/persistent-localhost": {
       "name": "persistent-localhost",

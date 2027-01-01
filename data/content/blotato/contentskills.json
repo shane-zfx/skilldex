@@ -40,6 +40,10 @@
       "name": "edit-first-draft",
       "description": "First-draft cut of a talking-head / screen-recording video in Borumi. Cuts mistakes, false starts, repeated words, filler, coughs, breaths and pauses using an audio scan (not the transcript alone), then sets canvas, layouts and screen crops/zooms/speed-ups/blurs. Step 1 of the long-form edit…"
     },
+    "skills/find-broll": {
+      "name": "find-broll",
+      "description": "Find the real footage behind a research-based talking-head script, and put it on the video. For a raw take that cites facts - a study, a lab's result, a company's announcement, a piece of history - it plans one shot per thing named, traces each fact to who made it, and sources the b-roll from there…"
+    },
     "skills/generate": {
       "name": "generate",
       "description": "AI-generated footage (image-to-video through kie.ai, a paid service). Runs on the user's own machine with their own kie.ai key and at their own cost; the hosted service does not run it and only takes the finished still or clip as an upload. For a narrated or edited video made by the service use…"

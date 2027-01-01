@@ -1,0 +1,16 @@
+{
+  "skills": {
+    "skills/folkbench-compare": {
+      "name": "folkbench-compare",
+      "description": "Compare AI API relay stations and measured groups for the same model using Folkbench data. Use for 中转站对比, availability and stability tradeoffs, probe agreement or token price estimates."
+    },
+    "skills/folkbench-daily": {
+      "name": "folkbench-daily",
+      "description": "Read a Folkbench daily AI relay report for a model or date, find which models have measured coverage, or explain what changed since the previous published archive. Use for Folkbench 日报 and daily benchmark requests."
+    },
+    "skills/folkbench-research": {
+      "name": "folkbench-research",
+      "description": "Find and cite Folkbench blog posts, research papers and news briefs. Use for the latest summaries, a topic roundup or the original publication behind a claim."
+    }
+  }
+}

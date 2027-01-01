@@ -1,5 +1,13 @@
 {
   "skills": {
+    "skills/ai-judgment-backtester": {
+      "name": "ai-judgment-backtester",
+      "description": "Compare recorded AI judgments with the original rules and a feature-only ranking after costs. Use for paired intraday replay, five-slot selection, delayed entries, order flow comparisons or estimating the incremental contribution of Jev."
+    },
+    "skills/ai-trade-opportunity-ranker": {
+      "name": "ai-trade-opportunity-ranker",
+      "description": "Prioritize intraday charts for human review by strategy from a Trade Radar snapshot or pre-screened shortlist. Compare VCP breakouts, rebounds, momentum and pullbacks. Replay recorded judgments offline or explicitly opt in to TypeSafe Jev."
+    },
     "skills/backtest-expert": {
       "name": "backtest-expert",
       "description": "Expert guidance for systematic backtesting of trading strategies. Use when developing, testing, stress-testing, or validating quantitative trading strategies. Covers \"beating ideas to death\" methodology, parameter robustness testing, slippage modeling, bias prevention, and interpreting backtest…",
@@ -178,6 +186,10 @@
       "description": "Fetch official FXMacroData macro release-calendar events for trade planning, macro regime checks, and event-risk filters. Use before CPI, NFP, GDP, PCE, retail sales, PMI, and central-bank decision windows.",
       "zh": "获取 FXMacroData 官方宏观数据发布日历"
     },
+    "skills/genetic-strategy-search": {
+      "name": "genetic-strategy-search",
+      "description": "Compare genetic and random searches over a bounded family of daily long-or-flat rules. Use to test a declared hypothesis with an equal trial budget, reproduce generations, inspect costs and rank frozen candidates on development folds. Offline research only."
+    },
     "skills/ibd-distribution-day-monitor": {
       "name": "ibd-distribution-day-monitor",
       "description": "Detect IBD-style Distribution Days for QQQ/SPY (close down at least 0.2% on higher volume), track 25-session expiration and 5% invalidation, count d5/d15/d25 clusters, classify market risk (NORMAL/CAUTION/HIGH/SEVERE), and emit TQQQ/QQQ exposure recommendations. Use after market close, before TQQQ…",
@@ -187,6 +199,10 @@
       "name": "institutional-flow-tracker",
       "description": "Use this skill to track institutional investor ownership changes and portfolio flows using 13F filings data. Analyzes hedge funds, mutual funds, and other institutional holders to identify stocks with significant smart money accumulation or distribution. Helps discover stocks before major moves by…",
       "zh": "用 13F 数据追踪机构投资者持仓变化"
+    },
+    "skills/intraday-market-state-builder": {
+      "name": "intraday-market-state-builder",
+      "description": "Build ordered, point-in-time intraday watchlist snapshots from timestamped bars and optional trades and quotes. Use for multi-symbol monitoring, late-data replay, VCP context or rebound research before ranking candidates. Offline, caller-supplied inputs only."
     },
     "skills/japan-trader-tax-guide": {
       "name": "japan-trader-tax-guide",
@@ -270,30 +286,9 @@
       "description": "Screen post-earnings gap-up stocks for PEAD (Post-Earnings Announcement Drift) patterns. Analyzes weekly candle formation to detect red candle pullbacks and breakout signals. Supports two input modes - FMP earnings calendar (Mode A) or earnings-trade-analyzer JSON output (Mode B). Use when user…",
       "zh": "筛选财报跳空高开股票中的 PEAD 形态"
     },
-    "skills/portfolio-manager": {
-      "name": "portfolio-manager",
-      "description": "Comprehensive portfolio analysis using Alpaca MCP Server integration to fetch holdings and positions, then analyze asset allocation, risk metrics, individual stock positions, diversification, and generate rebalancing recommendations. Use when user requests portfolio review, position analysis, risk…",
-      "zh": "通过 Alpaca MCP 获取持仓并分析配置、风险和分散度"
-    },
-    "skills/position-sizer": {
-      "name": "position-sizer",
-      "description": "Calculate risk-based position sizes for long stock trades. Use when user asks about position sizing, how many shares to buy, risk per trade, Kelly criterion, ATR-based sizing, fractional-share sizing, or portfolio risk allocation. Supports stop-loss distance calculation, volatility scaling, and…",
-      "zh": "按风险计算多头股票交易的仓位大小"
-    },
-    "skills/pre-trade-discipline-gate": {
-      "name": "pre-trade-discipline-gate",
-      "description": "Evaluate a local pre-trade checklist before manual order entry, blocking planless, oversized, revenge-risk, market-regime-blocked, or circuit-breaker-blocked entries while journaling the decision for trader-memory-core review.",
-      "zh": "下单前检查交易清单，拦截无计划或超仓等入场并记录"
-    },
-    "skills/quant-method-selector": {
-      "name": "quant-method-selector",
-      "description": "Choose and combine statistical analysis, feature diagnostics, machine learning, and validation methods for trading edge discovery and backtest research. Use for which statistical test or ML method to use, whether ML is warranted, feature selection or importance, choosing a stock-ranking model or IC…",
-      "zh": "为交易边际发现和回测研究选择统计、机器学习和验证方法"
-    },
-    "skills/rebound-episode-analyzer": {
-      "name": "rebound-episode-analyzer",
-      "description": "Group repeated rebound signals into selloff episodes. Compare the first entry and add-ons under one capital limit, inspect matched controls and recovery times, and export episodes for strategy audits. Use for offline research with dated closes, declared execution and reset rules and optional as-of…",
-      "zh": "把反弹信号归并为抛售事件段，比较首次入场与加仓并导出供策略审计"
+    "skills/portfolio-complement-search": {
+      "name": "portfolio-complement-search",
+      "description": "Screen a bounded pool of strategies for additions to an existing portfolio. Compare funded weights against the unchanged mix, cash and a passive alternative after costs. Use when choosing which candidate merits separate testing, checking overlap or explaining an empty shortlist. Requires dated net…"
     }
   }
 }

@@ -18,7 +18,7 @@
     },
     "services/reachai-control-service/src/main/resources/ai-assist/skills/reachai-onboarding": {
       "name": "reachai-onboarding",
-      "description": "Integrate Java Spring Boot, C# ASP.NET Core, Python FastAPI, Node.js Express, Go net/http or PHP (native, Laravel, ThinkPHP) business systems with ReachAI SDK registration, instance heartbeat, gateway/embed access, and business capability source sync. Use when asked to connect a business system to…"
+      "description": "Connect a Java, C#, Python, Node.js, Go or PHP business system to ReachAI. Set up SDK registration and heartbeat, optionally add the identity bridge and embedded chat, or handle a separately requested business resource batch."
     },
     "services/reachai-control-service/src/main/resources/ai-assist/skills/workflow-ai-coding": {
       "name": "workflow-ai-coding",

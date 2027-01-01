@@ -160,6 +160,10 @@
       "description": "Manage and query Agent Platform RAG Engine Corpora and retrieve grounded contexts using the Google GenAI SDK. Use when listing RAG corpora or files, inspecting a corpus, retrieving contexts, or generating content grounded in a RAG corpus. Do not use for standard database queries (use SQL/Spanner…",
       "zh": "管理和查询 Agent Platform RAG Engine 语料库"
     },
+    "skills/cloud/agent-platform-semantic-governance": {
+      "name": "agent-platform-semantic-governance",
+      "description": "Provisions, inspects, and manages Semantic Governance (SGP) on Agent Gateway in Gemini Enterprise Agent Platform through the agents-cli sgp extension: the policy engine and its networking, natural-language governance policies, MCP server registration, dry-run enforcement, policy verdicts, and usage…"
+    },
     "skills/cloud/agent-platform-skill-registry": {
       "name": "agent-platform-skill-registry",
       "description": "Interact with the Gemini Enterprise Agent Platform Skill Registry to create and search for available skills. Use this skill to enable agents to register functionality or discover new capabilities.",
@@ -294,11 +298,6 @@
       "name": "bigquery-migration-metadata-extractor",
       "description": "Extracts database catalog metadata and query logs from data warehouses by running the DWH migration extractor locally or on a temporary Google Cloud VM through the BigQuery Migration Cloud Extractor (credentials held in Secret Manager), and inspects extracted `.zip` archives to report object and…",
       "zh": "运行 DWH 迁移提取器导出数仓的目录元数据和查询日志"
-    },
-    "skills/cloud/bigquery-migration-sql-translator": {
-      "name": "bigquery-migration-sql-translator",
-      "description": "Translates SQL queries, DDL schemas, and stored procedures from legacy database dialects (Teradata, Oracle, Redshift, Snowflake, SparkSQL, HiveQL) to BigQuery GoogleSQL using the BigQuery Migration Service MCP server. Use when translating legacy SQL queries, migrating schemas or metadata zip…",
-      "zh": "把旧数据库方言的 SQL、DDL 和存储过程转换为 BigQuery SQL"
     }
   }
 }

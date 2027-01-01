@@ -52,9 +52,17 @@
       "name": "ad-angle-research",
       "description": "Pull the ads a competitor is running right now on Meta (Facebook/Instagram) and Google, then extract the hooks, offers, CTAs and landing pages worth modelling. Use when writing ad copy, planning creative tests, choosing a landing page angle, or when the user asks \"what is X advertising\", \"what ads…"
     },
+    "plugins/all-skills/skills/advertised-pay-research": {
+      "name": "advertised-pay-research",
+      "description": "Compare advertised salary ranges in job postings by role and location. Use when researching a pay band, comparing hourly offers or explaining how missing pay data affects a result."
+    },
     "plugins/all-skills/skills/agent-analytics": {
       "name": "agent-analytics",
       "description": "Analytics your AI agent can actually use. Track, analyze, run A/B experiments, and optimize across all your projects via CLI. Includes a growth playbook so your agent knows HOW to grow, not just what to track."
+    },
+    "plugins/all-skills/skills/agent-delivery-quality": {
+      "name": "agent-delivery-quality",
+      "description": "Agent交付质量验收：任何AI任务交付前用证据包、原样传递、视觉核对三关验收，杜绝“声称完成但没做”。当用户要求交付报告、文件、图片、发布内容或需要验收AI产出时使用。"
     },
     "plugins/all-skills/skills/agent-memory-discipline": {
       "name": "agent-memory-discipline",
@@ -227,14 +235,6 @@
     "plugins/all-skills/skills/close-automation": {
       "name": "close-automation",
       "description": "Automate Close CRM tasks via Rube MCP (Composio): create leads, manage calls/SMS, handle tasks, and track notes. Always search tools first for current schemas."
-    },
-    "plugins/all-skills/skills/coda-automation": {
-      "name": "coda-automation",
-      "description": "Automate Coda tasks via Rube MCP (Composio): manage docs, pages, tables, rows, formulas, permissions, and publishing. Always search tools first for current schemas."
-    },
-    "plugins/all-skills/skills/coding-agent-pm": {
-      "name": "coding-agent-pm",
-      "description": "Plan, delegate, review, and recover coding-agent implementation work with tight scope control, acceptance criteria, and validation."
     }
   }
 }

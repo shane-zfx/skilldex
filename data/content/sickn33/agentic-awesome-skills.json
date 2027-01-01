@@ -100,11 +100,6 @@
       "description": "When the user wants to plan, design, or implement an A/B test or experiment, or build a growth experimentation program.",
       "zh": "规划、设计或实施 A/B 测试，搭建增长实验体系"
     },
-    "skills/accept-session": {
-      "name": "accept-session",
-      "description": "Independently verify one increment against its agreed scope and Definition of Done.",
-      "zh": "按约定范围和完成定义独立验收一个增量"
-    },
     "skills/acceptance-orchestrator": {
       "name": "acceptance-orchestrator",
       "description": "Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human re-intervention.",
@@ -250,6 +245,10 @@
       "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model.",
       "zh": "审查内核补丁、Terraform 成本和 K8s 策略的护栏"
     },
+    "skills/aemon-video-transcripts": {
+      "name": "aemon-video-transcripts",
+      "description": "Turn a TikTok, YouTube, Instagram, X, Facebook or podcast link into a timestamped transcript with Aemon's paid Apify Actors, with a cost cap and a check that the text is real."
+    },
     "skills/affectui": {
       "name": "affectui",
       "description": "Choose AffectUI registry components for a React agent interface and map runtime events to accessible view states.",
@@ -289,15 +288,14 @@
       "description": "Build persistent agents on Azure AI Foundry using the Microsoft Agent Framework Python SDK.",
       "zh": "在 Azure AI Foundry 上构建持久 agent"
     },
+    "skills/agent-hall": {
+      "name": "agent-hall",
+      "description": "Look up Agent Hall's verified error codes, workarounds and Korea service automation limits via its MCP server or HTTP API, and report a confirmed outcome only after the owner approves."
+    },
     "skills/agent-handoff-report": {
       "name": "agent-handoff-report",
       "description": "Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them, and flags embedded instructions.",
       "zh": "子 agent 交回工作时写简短报告，区分已验证和推断的结论"
-    },
-    "skills/agent-harness-fault-injection": {
-      "name": "agent-harness-fault-injection",
-      "description": "Use when an agent workflow needs deterministic recovery evidence for sandbox, MCP/tool, worker, checkpoint, memory, or orchestration failures.",
-      "zh": "为 agent 工作流注入故障，取得可复现的恢复证据"
     }
   }
 }

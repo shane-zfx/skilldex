@@ -6,7 +6,7 @@
     },
     ".agents/skills/deepchat-data-import": {
       "name": "deepchat-data-import",
-      "description": "Help developers build third-party tools that import, inspect, migrate, or analyze DeepChat data. Use when Codex needs to work with DeepChat provider configuration, model configuration, MCP/app settings, sessions, messages, legacy chat data, `agent.db`, `chat.db`, SQLCipher encrypted SQLite,…"
+      "description": "Help developers build third-party tools that import, inspect, migrate, or analyze DeepChat data. Use when Codex needs to work with DeepChat provider configuration, model configuration, MCP/app settings, sessions, messages, legacy chat data, `agent.db`, `chat.db`, SQLCipher encrypted SQLite, NSH…"
     },
     ".agents/skills/deepchat-release": {
       "name": "deepchat-release",

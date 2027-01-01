@@ -1,28 +1,32 @@
 {
   "skills": {
-    "skills/akka-aspire-configuration": {
-      "name": "akka-net-aspire-configuration",
-      "description": "Configure Akka.NET with .NET Aspire for local development and production deployments. Covers actor system setup, clustering, persistence, Akka.Management integration, and Aspire orchestration patterns."
-    },
-    "skills/akka-best-practices": {
-      "name": "akka-net-best-practices",
-      "description": "Critical Akka.NET best practices including message protocol design with C# 15 closed hierarchies and unions, EventStream vs DistributedPubSub, supervision strategies, error handling, Props vs DependencyResolver, work distribution patterns, and cluster/local mode abstractions for testability."
-    },
     "skills/akka-hosting-actor-patterns": {
       "name": "akka-hosting-actor-patterns",
       "description": "Patterns for building entity actors with Akka.Hosting - GenericChildPerEntityParent, message extractors, cluster sharding abstraction, akka-reminders, and ITimeProvider. Supports both local testing and clustered production modes."
     },
-    "skills/akka-management": {
+    "skills/akka-net-aspire-configuration": {
+      "name": "akka-net-aspire-configuration",
+      "description": "Configure Akka.NET with .NET Aspire for local development and production deployments. Covers actor system setup, clustering, persistence, Akka.Management integration, and Aspire orchestration patterns."
+    },
+    "skills/akka-net-best-practices": {
+      "name": "akka-net-best-practices",
+      "description": "Critical Akka.NET best practices including message protocol design with C# 15 closed hierarchies and unions, EventStream vs DistributedPubSub, supervision strategies, error handling, Props vs DependencyResolver, work distribution patterns, and cluster/local mode abstractions for testability."
+    },
+    "skills/akka-net-management": {
       "name": "akka-net-management",
       "description": "Akka.Management for cluster bootstrapping, service discovery (Kubernetes, Azure, Config), health checks, and dynamic cluster formation without static seed nodes."
     },
-    "skills/akka-testing-patterns": {
+    "skills/akka-net-testing-patterns": {
       "name": "akka-net-testing-patterns",
       "description": "Write unit and integration tests for Akka.NET actors using modern Akka.Hosting.TestKit patterns. Covers dependency injection, TestProbes, persistence testing, and actor interaction verification. Includes guidance on when to use traditional TestKit."
     },
     "skills/aot-trimming": {
       "name": "aot-trimming",
       "description": "Guidelines for making .NET libraries and applications trimming-safe and Native AOT compatible. Covers the trimming/AOT model, the MSBuild properties that enable analysis (IsTrimmable, IsAotCompatible, PublishTrimmed, PublishAot), the trimming attributes (RequiresUnreferencedCode,…"
+    },
+    "skills/api-design": {
+      "name": "api-design",
+      "description": "Design stable, compatible public APIs using extend-only design principles. Manage API compatibility, wire compatibility, and versioning for NuGet packages and distributed systems."
     },
     "skills/aspire-configuration": {
       "name": "aspire-configuration",
@@ -31,10 +35,6 @@
     "skills/aspire-integration-testing": {
       "name": "aspire-integration-testing",
       "description": "Write integration tests using .NET Aspire's testing facilities with xUnit. Covers test fixtures, distributed application setup, endpoint discovery, and patterns for testing ASP.NET Core apps with real dependencies."
-    },
-    "skills/aspire-mailpit-integration": {
-      "name": "mailpit-integration",
-      "description": "Test email sending locally using Mailpit with .NET Aspire. Captures all outgoing emails without sending them. View rendered HTML, inspect headers, and verify delivery in integration tests."
     },
     "skills/aspire-service-defaults": {
       "name": "aspire-service-defaults",
@@ -48,14 +48,6 @@
       "name": "cscheck",
       "description": "Write and simplify C# property-based, model-based, and executable specification tests with CsCheck. Use for generators, shrinking, stateful command sequences, Spec guards and rules, implementation conformance, or replaying generated failures."
     },
-    "skills/csharp-api-design": {
-      "name": "api-design",
-      "description": "Design stable, compatible public APIs using extend-only design principles. Manage API compatibility, wire compatibility, and versioning for NuGet packages and distributed systems."
-    },
-    "skills/csharp-coding-standards": {
-      "name": "modern-csharp-coding-standards",
-      "description": "Write modern, high-performance C# code using records, pattern matching, value objects, async/await, Span<T>/Memory<T>, and best-practice API design patterns. Emphasizes functional-style programming with C# 12+ features."
-    },
     "skills/csharp-concurrency-patterns": {
       "name": "csharp-concurrency-patterns",
       "description": "Choosing the right concurrency abstraction in .NET - from async/await for I/O to Channels for producer/consumer to Akka.NET for stateful entity management. Avoid locks and manual synchronization unless absolutely necessary."
@@ -63,10 +55,6 @@
     "skills/csharp-nullable-reference-types": {
       "name": "csharp-nullable-reference-types",
       "description": "Guidelines for introducing and using nullable reference types (NRT) and System.Diagnostics.CodeAnalysis nullable attributes in C# / .NET codebases. Covers the nullability model, flow analysis, the null-forgiving operator, API design rules, the full attribute catalog (AllowNull, DisallowNull,…"
-    },
-    "skills/csharp-type-design-performance": {
-      "name": "type-design-performance",
-      "description": "Design .NET types for performance. Seal classes, use readonly structs, prefer static pure functions, avoid premature enumeration, and choose the right collection types."
     },
     "skills/csharp-unions-closed-hierarchies": {
       "name": "csharp-unions-closed-hierarchies",
@@ -80,9 +68,25 @@
       "name": "database-performance",
       "description": "Database access patterns for performance. Separate read/write models, avoid N+1 queries, use AsNoTracking, apply row limits, and never do application-side joins. Works with EF Core and Dapper."
     },
+    "skills/dependency-injection-patterns": {
+      "name": "dependency-injection-patterns",
+      "description": "Organize DI registrations using IServiceCollection extension methods. Group related services into composable Add* methods for clean Program.cs and reusable configuration in tests."
+    },
     "skills/dotnet-devcert-trust": {
       "name": "dotnet-devcert-trust",
       "description": "Diagnose and fix .NET HTTPS dev certificate trust issues on Linux. Covers the full certificate lifecycle from generation to system CA bundle inclusion, with distro-specific guidance for Ubuntu, Fedora, Arch, and WSL2."
+    },
+    "skills/dotnet-local-tools": {
+      "name": "dotnet-local-tools",
+      "description": "Managing local .NET tools with dotnet-tools.json for consistent tooling across development environments and CI/CD pipelines."
+    },
+    "skills/dotnet-project-structure": {
+      "name": "dotnet-project-structure",
+      "description": "Modern .NET project structure including .slnx solution format, Directory.Build.props, central package management, SourceLink, version management with RELEASE_NOTES.md, and SDK pinning with global.json."
+    },
+    "skills/dotnet-slopwatch": {
+      "name": "dotnet-slopwatch",
+      "description": "Use Slopwatch to detect LLM reward hacking in .NET code changes. Run after every code modification to catch disabled tests, suppressed warnings, empty catch blocks, and other shortcuts that mask real problems."
     },
     "skills/efcore-patterns": {
       "name": "efcore-patterns",
@@ -92,9 +96,9 @@
       "name": "ilspy-decompile",
       "description": "Understand implementation details of .NET code by decompiling assemblies. Use when you want to see how a .NET API works internally, inspect NuGet package source, view framework implementation, or understand compiled .NET binaries."
     },
-    "skills/local-tools": {
-      "name": "dotnet-local-tools",
-      "description": "Managing local .NET tools with dotnet-tools.json for consistent tooling across development environments and CI/CD pipelines."
+    "skills/mailpit-integration": {
+      "name": "mailpit-integration",
+      "description": "Test email sending locally using Mailpit with .NET Aspire. Captures all outgoing emails without sending them. View rendered HTML, inspect headers, and verify delivery in integration tests."
     },
     "skills/marketplace-publishing": {
       "name": "marketplace-publishing",
@@ -104,15 +108,15 @@
       "name": "microsoft-extensions-configuration",
       "description": "Microsoft.Extensions.Options patterns including IValidateOptions, strongly-typed settings, validation on startup, and the Options pattern for clean configuration management."
     },
-    "skills/microsoft-extensions-dependency-injection": {
-      "name": "dependency-injection-patterns",
-      "description": "Organize DI registrations using IServiceCollection extension methods. Group related services into composable Add* methods for clean Program.cs and reusable configuration in tests."
-    },
     "skills/mjml-email-templates": {
       "name": "mjml-email-templates",
       "description": "Build responsive email templates using MJML markup language. Compiles to cross-client HTML that works in Outlook, Gmail, and Apple Mail. Includes template renderer, layout patterns, and variable substitution."
     },
-    "skills/opentelementry-dotnet-instrumentation": {
+    "skills/modern-csharp-coding-standards": {
+      "name": "modern-csharp-coding-standards",
+      "description": "Write modern, high-performance C# code using records, pattern matching, value objects, async/await, Span<T>/Memory<T>, and best-practice API design patterns. Emphasizes functional-style programming with C# 12+ features."
+    },
+    "skills/opentelemetry-net-instrumentation": {
       "name": "opentelemetry-net-instrumentation",
       "description": "Provides guidance for implementing OpenTelemetry instrumentation in .NET codebases, covering tracing (Activities/Spans), metrics, logs, naming conventions, error handling, performance, SDK setup, resources, context propagation, and API design best practices."
     },
@@ -120,17 +124,13 @@
       "name": "package-management",
       "description": "Manage NuGet packages using Central Package Management (CPM) and dotnet CLI commands. Never edit XML directly - use dotnet add/remove/list commands. Use shared version variables for related packages."
     },
-    "skills/playwright-blazor": {
+    "skills/playwright-blazor-testing": {
       "name": "playwright-blazor-testing",
       "description": "Write UI tests for Blazor applications (Server or WebAssembly) using Playwright. Covers navigation, interaction, authentication, selectors, and common Blazor-specific patterns."
     },
     "skills/playwright-ci-caching": {
       "name": "playwright-ci-caching",
       "description": "Cache Playwright browser binaries in CI/CD pipelines (GitHub Actions, Azure DevOps) to avoid 1-2 minute download overhead on every build."
-    },
-    "skills/project-structure": {
-      "name": "dotnet-project-structure",
-      "description": "Modern .NET project structure including .slnx solution format, Directory.Build.props, central package management, SourceLink, version management with RELEASE_NOTES.md, and SDK pinning with global.json."
     },
     "skills/r3-reactive-extensions": {
       "name": "r3-reactive-extensions",
@@ -148,17 +148,17 @@
       "name": "skills-index-snippets",
       "description": "Create and maintain AGENTS.md / CLAUDE.md snippet indexes that route tasks to the correct dotnet-skills skills and agents (including compressed Vercel-style indexes)."
     },
-    "skills/slopwatch": {
-      "name": "dotnet-slopwatch",
-      "description": "Use Slopwatch to detect LLM reward hacking in .NET code changes. Run after every code modification to catch disabled tests, suppressed warnings, empty catch blocks, and other shortcuts that mask real problems."
-    },
     "skills/snapshot-testing": {
       "name": "snapshot-testing",
       "description": "Use Verify for snapshot testing in .NET. Approve API surfaces, HTTP responses, rendered emails, and serialized outputs. Detect unintended changes through human-reviewed baseline files."
     },
-    "skills/testcontainers": {
+    "skills/testcontainers-integration-tests": {
       "name": "testcontainers-integration-tests",
       "description": "Write integration tests using TestContainers for .NET with xUnit. Covers infrastructure testing with real databases, message queues, and caches in Docker containers instead of mocks."
+    },
+    "skills/type-design-performance": {
+      "name": "type-design-performance",
+      "description": "Design .NET types for performance. Seal classes, use readonly structs, prefer static pure functions, avoid premature enumeration, and choose the right collection types."
     },
     "skills/verify-email-snapshots": {
       "name": "verify-email-snapshots",

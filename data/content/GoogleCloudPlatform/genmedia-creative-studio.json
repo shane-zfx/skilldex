@@ -1,0 +1,72 @@
+{
+  "skills": {
+    "agent-tools/plugins/genmedia/skills/genmedia-audio-engineer": {
+      "name": "genmedia-audio-engineer",
+      "description": "Expert in audio synthesis, music generation, and mixing. Use when creating podcasts, background scores, or multi-track audio layering using mcp-chirp3-go, mcp-lyria-go, mcp-gemini-go, mcp-nanobanana-go, and mcp-avtool-go."
+    },
+    "agent-tools/plugins/genmedia/skills/genmedia-image": {
+      "name": "genmedia-image",
+      "description": "Generate images from a text prompt (optionally guided by reference images) using the genmedia Nanobanana MCP server's nanobanana_image_generation tool. Use when a task needs a still image produced from a description, with control over aspect ratio, resolution, and local vs GCS output, and verified…"
+    },
+    "agent-tools/plugins/genmedia/skills/genmedia-image-artist": {
+      "name": "genmedia-image-artist",
+      "description": "Expert in AI image generation and editing with Nano Banana 3 (gemini-nano-banana-3). Use when the user needs photorealistic visuals, transparent cutouts, layered SVGs, binary mask edits, high-resolution 4K/8K upscaling, multi-turn refinement, or grounded graphics using mcp-nanobanana-go."
+    },
+    "agent-tools/plugins/genmedia/skills/genmedia-producer": {
+      "name": "genmedia-producer",
+      "description": "Expert media production assistant. Use when requested to help with storyboarding, podcast creation, audio assembly, or complex multi-step media workflows using the GenMedia MCP servers (Gemini Omni, Veo, Lyria, Gemini TTS, NanoBanana)."
+    },
+    "agent-tools/plugins/genmedia/skills/genmedia-video-editor": {
+      "name": "genmedia-video-editor",
+      "description": "Expert in video composition, editing, and format conversion. Use when the user wants to generate high-quality video, overlay images on video, concatenate clips, create GIFs, or sync audio to video using mcp-avtool-go, mcp-omni-go and mcp-veo-go."
+    },
+    "agent-tools/plugins/genmedia/skills/genmedia-voice-director": {
+      "name": "genmedia-voice-director",
+      "description": "Expert in casting, directing, and generating expressive text-to-speech using Gemini TTS (Gemini 3.8 Flash / Flash-Lite TTS and earlier 3.1 / 2.5 models). Use this when the user needs virtual voice actor personas, expressive speech generation, two-speaker dialogue, or multiple variations of a…"
+    },
+    "experiments/mcp-genmedia/sample-agents/antigravity/.agents/skills/producer": {
+      "name": "genmedia-producer",
+      "description": "Expert media production assistant. Use when requested to help with storyboarding, podcast creation, audio assembly, or using the GenMedia MCP tools (Omni, Veo, Lyria, Gemini TTS, NanoBanana)."
+    },
+    "experiments/mcp-genmedia/skills/agent-aware-cli": {
+      "name": "agent-aware-cli",
+      "description": "Guide for designing and implementing command-line interfaces (CLIs) that are equally usable by human developers and automated coding agents. Use when the user wants to build a CLI, apply CLI best practices, or use Go with Cobra and Viper."
+    },
+    "experiments/mcp-genmedia/skills/build-mcp-genmedia": {
+      "name": "build-mcp-genmedia",
+      "description": "Builds the mcp-genmedia Go MCP servers (nanobanana, veo, omni, lyria, gemini-multimodal, chirp3-hd, avtool) from source and wires them into settings.json. Use this skill whenever the MCP tools are missing or broken — typically at the start of a new session, after a container restart, or when /tmp…"
+    },
+    "experiments/mcp-genmedia/skills/genmedia-audio-engineer": {
+      "name": "genmedia-audio-engineer",
+      "description": "Expert in audio synthesis, music generation, and mixing. Use when creating podcasts, background scores, or multi-track audio layering using mcp-chirp3-go, mcp-lyria-go, mcp-gemini-go, mcp-nanobanana-go, and mcp-avtool-go."
+    },
+    "experiments/mcp-genmedia/skills/genmedia-image-artist": {
+      "name": "genmedia-image-artist",
+      "description": "Expert in AI image generation and editing with Nano Banana 3 (gemini-nano-banana-3). Use when the user needs photorealistic visuals, transparent cutouts, layered SVGs, binary mask edits, high-resolution 4K/8K upscaling, multi-turn refinement, or grounded graphics using mcp-nanobanana-go."
+    },
+    "experiments/mcp-genmedia/skills/genmedia-producer": {
+      "name": "genmedia-producer",
+      "description": "Expert media production assistant. Use when requested to help with storyboarding, podcast creation, audio assembly, or complex multi-step media workflows using the GenMedia MCP servers (Gemini Omni, Veo, Lyria, Gemini TTS, NanoBanana)."
+    },
+    "experiments/mcp-genmedia/skills/genmedia-video-editor": {
+      "name": "genmedia-video-editor",
+      "description": "Expert in video composition, editing, and format conversion. Use when the user wants to generate high-quality video, overlay images on video, concatenate clips, create GIFs, or sync audio to video using mcp-avtool-go, mcp-omni-go and mcp-veo-go."
+    },
+    "experiments/mcp-genmedia/skills/genmedia-voice-director": {
+      "name": "genmedia-voice-director",
+      "description": "Expert in casting, directing, and generating expressive text-to-speech using Gemini TTS (Gemini 3.8 Flash / Flash-Lite TTS and earlier 3.1 / 2.5 models). Use this when the user needs virtual voice actor personas, expressive speech generation, two-speaker dialogue, or multiple variations of a…"
+    },
+    "experiments/mcp-genmedia/skills/install-mcp-genmedia": {
+      "name": "install-mcp-genmedia",
+      "description": "Installs Google Cloud AI GenMedia MCP servers (Nano Banana, Gemini Omni, Veo, Lyria, Gemini, Gemini Transcribe, Chirp 3 HD, AVTool) via pre-compiled release binaries or Official MCP Registry Docker OCI images, and generates client config for 9 agent harnesses. Use when required media synthesis…"
+    },
+    "experiments/mcp-genmedia/skills/story-generator": {
+      "name": "story-generator",
+      "description": "Expert in generating full multi-scene multimedia storybooks (image, video, voice, and music) with dynamic duration probing, conversational tempo guardrails, a dedicated self-correcting Editor's QC Room, and pipeline flowcharts embedded in interactive reports."
+    },
+    "experiments/mesop-to-lit-skill/skill/mesop-to-lit": {
+      "name": "mesop-to-lit",
+      "description": "Assess and convert/port a Mesop (Python) app to a FastAPI backend + Lit web components + Web Awesome (default) or Material 3 (Material Web, opt-in) + Vite build. Use when asked to assess, plan, port, migrate, or convert a Mesop app (or a single Mesop page/feature) off Mesop to Lit/FastAPI —…"
+    }
+  }
+}

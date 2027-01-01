@@ -140,31 +140,31 @@
       "name": "voice",
       "description": "Text-to-Speech (TTS), voice cloning, voiceover, narration placement/sync, and custom sound effects (SFX) generator. Use when the user wants generated speech from text, wants to clone a consented voice from uploaded reference audio, wants to correct a misspoken word or short phrase in recorded…"
     },
-    "codex/skills/asset-import": {
+    "codex-web/skills/asset-import": {
       "name": "asset-import",
       "description": "Import local or downloaded media, or relink missing media to an existing ChatCut asset, through the hosted Codex plugin. Use the editor loopback bridge when the editor and files are on the same machine; use the upload helper for imports otherwise. Desktop MCP sessions use their own built-in import…"
     },
-    "codex/skills/chatcut-plugin-basics": {
+    "codex-web/skills/chatcut-plugin-basics": {
       "name": "chatcut-plugin-basics",
       "description": "Use for installing ChatCut (安装 ChatCut), recreating a viral or reference video with the user's own footage (recreate, clone, remake, 复刻爆款, 复刻视频, 做同款), and MANDATORY before hosted ChatCut video editing in Codex. Also use whenever video editing should stay editable in ChatCut, even if the user does…"
     },
-    "codex/skills/create-motion-graphics": {
+    "codex-web/skills/create-motion-graphics": {
       "name": "create-motion-graphics",
       "description": "Use when Codex uses the ChatCut plugin (chatcut MCP server) to add, create, hand-author, patch, or place Motion Graphic JSX assets. Covers reference browsing, direct inline JSX authoring, editable properties, asset binding, timeline placement, and composed verification."
     },
-    "codex/skills/digital-human": {
+    "codex-web/skills/digital-human": {
       "name": "digital-human",
       "description": "Create script- or audio-driven talking-head videos with a user's saved character, portrait, or a representative still from video. Use for 数字人、角色口播、数字分身、 照片开口说话、人像口播, AI avatar, talking photo, AI presenter, or digital twin. Choose between direct-to-camera speech and short character performances by…"
     },
-    "codex/skills/export": {
+    "codex-web/skills/export": {
       "name": "export",
       "description": "Hosted ChatCut plugin sessions only (the `chatcut` MCP server). If the conversation is driving ChatCut Desktop (a `chatcut_desktop*` MCP server), load this skill only when the user explicitly chooses the plugin/web surface — desktop sessions otherwise ship their own instructions and tools. Export…"
     },
-    "codex/skills/get-started": {
+    "codex-web/skills/get-started": {
       "name": "get-started",
       "description": "Welcome a new ChatCut user in one short message: what ChatCut does, three starter tasks to pick from, and a request for their video. Use when the user chooses Set up for ChatCut, or asks how to get started with ChatCut or what to try first. Feature, plan and troubleshooting questions use…"
     },
-    "codex/skills/known-errors": {
+    "codex-web/skills/known-errors": {
       "name": "known-errors",
       "description": "Diagnose ChatCut plugin tool failures, rejected mutations, unexpected response shapes, and blocked import, generation, or render operations."
     },

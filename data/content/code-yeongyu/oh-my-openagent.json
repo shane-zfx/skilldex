@@ -150,7 +150,7 @@
     },
     "packages/shared-skills/skills/browser": {
       "name": "browser",
-      "description": "Drives a real browser through the omowright library from the js eval kernel: sites the user is already signed into, forms and clicks, JS-rendered pages, screenshots, web QA, extension popups, a human handoff for login, CAPTCHA or OTP, and a browser you own for scraping, bot-scored targets, network…"
+      "description": "Drives a real browser through the omowright library from the js eval kernel: sites the user is already signed into, forms and clicks, JS-rendered pages, screenshots, web QA, extension popups, solving CAPTCHAs, a human handoff as the last resort, and a browser you own for scraping, bot-scored…"
     },
     "packages/shared-skills/skills/coding-agent-sessions": {
       "name": "coding-agent-sessions",
@@ -206,7 +206,7 @@
     },
     "packages/shared-skills/skills/ultimate-browsing": {
       "name": "ultimate-browsing",
-      "description": "Reaches web pages the user's browser cannot open: WAF-blocked and bot-scored hosts, platform-native readers (Chinese and social platforms), archive snapshots with provenance, and a browser you own for stealth or throwaway profiles. Not for plain search, an unblocked static fetch, or a page the…"
+      "description": "Reads pages a plain fetch cannot: an error, a login or JavaScript shell, a video transcript, a social or Chinese platform post, a dead or changed page. Not for plain search, a page that already fetched, or the user's signed-in pages (`browser` skill)."
     },
     "packages/shared-skills/skills/ulw-execute": {
       "name": "ulw-execute",

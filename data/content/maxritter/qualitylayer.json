@@ -14,7 +14,7 @@
     },
     "qualitylayer/src/skills/ql-artifact": {
       "name": "ql-artifact",
-      "description": "Create, open, edit, review, rename, copy, archive, or delete QualityLayer artifacts and address artifact feedback (standalone or workflow drafts). Does not start a coding workflow."
+      "description": "Create, open, edit, review, rename, copy, archive, or delete QualityLayer artifacts (a page, design or mockup to look at) and address artifact feedback (standalone or workflow drafts). Does not start a coding workflow."
     },
     "qualitylayer/src/skills/ql-chat": {
       "name": "ql-chat",

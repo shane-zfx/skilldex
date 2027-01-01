@@ -18,7 +18,7 @@
     },
     "skills/threejs-image-pipeline": {
       "name": "threejs-image-pipeline",
-      "description": "Build a deliberate final-image pipeline for advanced Three.js scenes. Use for depth, normal, albedo, and history ownership; RenderPipeline pass ordering and outputColorTransform contracts; MSAA versus TAA policy; 15-20% screen-space guard bands; veil auditing; GTAO or bent normals; bloom; eye…"
+      "description": "Build a deliberate final-image pipeline for advanced Three.js scenes. Use for depth, normal, albedo, and history ownership; RenderPipeline pass ordering and outputColorTransform contracts; MSAA versus TAA policy; screen-space guard bands; veil auditing; GTAO or bent normals; bloom; eye adaptation;…"
     },
     "skills/threejs-lighting-and-gi": {
       "name": "threejs-lighting-and-gi",
@@ -30,11 +30,11 @@
     },
     "skills/threejs-precipitation-surfaces": {
       "name": "threejs-precipitation-surfaces",
-      "description": "Build coupled precipitation and affected surfaces in Three.js. Use for falling snow, snow accumulation, model snow caps, wet asphalt puddles, procedural ripple normals, splash flipbooks, rain streaks, shared weather envelopes, and surface wetness or coverage transitions."
+      "description": "Build coupled precipitation and affected surfaces in Three.js. Use for falling snow, snow accumulation, model snow caps, wet asphalt puddles, procedural ripple normals, splash flipbooks, scheduled rain impacts, rain streaks, shared weather envelopes, and surface wetness or coverage transitions."
     },
     "skills/threejs-procedural-animation": {
       "name": "threejs-procedural-animation",
-      "description": "Build advanced procedural animation in Three.js. Use for launch kinematics, gravity turns, staging, spin docking, target-frame decomposition, spring-follow motion, rotating-frame alignment, peeling debris, analytic transform timelines, frame-rate-independent response, and quaternion control."
+      "description": "Build advanced procedural animation in Three.js. Use for planted gait, foot contacts, articulated mechanisms, launch kinematics, gravity turns, staging, spin docking, target-frame decomposition, spring-follow motion, rotating-frame alignment, peeling debris, analytic transform timelines,…"
     },
     "skills/threejs-procedural-architecture": {
       "name": "threejs-procedural-architecture",
@@ -50,7 +50,7 @@
     },
     "skills/threejs-procedural-materials": {
       "name": "threejs-procedural-materials",
-      "description": "Author production procedural materials in Three.js. Use for simulated paper burning with coupled sheet combustion and pyro fluids, luminescent jellyfish with simulated appendages and layered tissue optics, luminescent butterflies with articulated scale glints and finite wing emitters, hybrid…"
+      "description": "Author production procedural materials in Three.js. Use for calibrated PBR ranges, scan projection, triplanar normals, atlas filtering, specular AA, per-instance variation, layered weathering, soil, moss, lava, wetness, derivative normals, thin-film bubbles, diffraction gratings, transmissive…"
     },
     "skills/threejs-procedural-planets": {
       "name": "threejs-procedural-planets",
@@ -62,7 +62,7 @@
     },
     "skills/threejs-procedural-vfx": {
       "name": "threejs-procedural-vfx",
-      "description": "Author production real-time VFX in Three.js. Use for filmic HDR lens-flare compositors, highlight-derived ghosts, field-angle pupil deformation, localized glare and bloom, raymarched aurora curtains, finite-footprint emissive slabs, uniform volume integration, equirectangular radiance probes,…"
+      "description": "Author production real-time VFX in Three.js. Use for causal surface impacts, filmic HDR lens-flare compositors, highlight-derived ghosts, field-angle pupil deformation, localized glare and bloom, raymarched aurora curtains, finite-footprint emissive slabs, uniform volume integration,…"
     },
     "skills/threejs-raymarched-space-effects": {
       "name": "threejs-raymarched-space-effects",
@@ -71,6 +71,18 @@
     "skills/threejs-reference-reading": {
       "name": "threejs-reference-reading",
       "description": "Decode a visual reference into a physically coherent Three.js 3D build plan. Use for translating photos, concept art, paintings, film stills, clips, or AI-generated images into physical element identities, construction methods, spatial connectivity, light direction, style-to-method rules,…"
+    },
+    "skills/threejs-rendering-audit": {
+      "name": "threejs-rendering-audit",
+      "description": "Audit Three.js WebGPU and TSL codebases for strict rendering bugs, shader undefined behavior, pass-ordering defects, bake integrity, and runtime resource hygiene without altering intended design. Use for pre-ship or post-commit rendering audits, WGSL NaN and bloom black-flash hunting, cyclic…"
+    },
+    "skills/threejs-rendering-performance": {
+      "name": "threejs-rendering-performance",
+      "description": "Measure and improve Three.js WebGPU rendering performance without degrading visuals or behavior. Use for free-win loading and FPS optimization sweeps, GPU pass timing, GPU frame pacing, shader and pipeline compilation deduplication, zero-cold-compile warm-up, uniformArray and writeBuffer storms,…"
+    },
+    "skills/threejs-scene-composition": {
+      "name": "threejs-scene-composition",
+      "description": "Compose readable Three.js spaces and sequences of views. Use for walkable rooms, entrance and first-turn framing, focal hierarchy, daylight reach, circulation, negative space, environmental storytelling, set dressing or layouts that only work from a showcase camera."
     },
     "skills/threejs-screen-space-ambient-occlusion": {
       "name": "threejs-screen-space-ambient-occlusion",
@@ -94,7 +106,7 @@
     },
     "skills/threejs-temporal-surfaces": {
       "name": "threejs-temporal-surfaces",
-      "description": "Build view-aligned and screen-space surface effects in Three.js. Use for touch-history frost and thaw, ping-pong accumulation, reduced-resolution blur, crystalline masks, two-scale refraction, and procedural rain droplets that refract and blur a background through wet glass."
+      "description": "Build persistent screen effects and analytic wet glass in Three.js. Use for refractive window rain, touch-history frost and thaw, ping-pong accumulation, reduced-resolution blur, two-scale refraction, pane-local rain and wet-window droplets that stay attached through camera motion."
     },
     "skills/threejs-terrain-and-landscapes": {
       "name": "threejs-terrain-and-landscapes",

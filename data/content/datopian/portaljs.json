@@ -1,5 +1,9 @@
 {
   "skills": {
+    "cloud/worker/.claude/skills/verify": {
+      "name": "verify",
+      "description": "Run the Arc router worker locally against local R2 and drive it with curl."
+    },
     "skills/arcgis-to-portaljs": {
       "name": "arcgis-to-portaljs",
       "description": "Migrate a whole ArcGIS Hub site into a PortalJS Arc portal end-to-end. Harvests the Hub /data.json (DCAT-US) inventory, exports every FeatureService layer through the ArcGIS REST query API with resultOffset paging, converts each to the serverless dual tier (PMTiles render + GeoParquet query) with…"
