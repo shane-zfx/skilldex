@@ -40,6 +40,10 @@
       "description": "Build and polish UI motion and the invisible details that make an interface feel great. Decides whether something should animate, then picks the tool, properties, easing, duration, and exit, and writes it. Use when adding or changing an animation, transition, hover or press state, when polishing a…",
       "zh": "打磨 UI 动效与细节，决定是否动画并选择缓动和时长"
     },
+    "skills/find-me-a-prompt": {
+      "name": "find-me-a-prompt",
+      "description": "Look at a project and find which prompts from aiforui.dev/prompts are worth running on it, then run the one you pick."
+    },
     "skills/fix-layout-shift": {
       "name": "fix-layout-shift",
       "description": "Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive, buttons that move right before you click them, text that jitters when a number updates, a label change that pushes its neighbors. Use for any layout shift,…",
@@ -62,8 +66,7 @@
     },
     "skills/mobile-native": {
       "name": "mobile-native",
-      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, laggy taps, pull-to-refresh hijacking scroll, content…",
-      "zh": "让 Web 应用在手机上有原生应用的感觉"
+      "description": "Make a web app feel native on a phone — the small CSS and meta-tag fixes that separate \"a website in a browser\" from something that feels installed. Covers sticky hover states, tap highlight flashes, the 100vh bug, inputs that zoom the page, the keyboard covering a submit button, laggy taps,…"
     },
     "skills/pick-ui-library": {
       "name": "pick-ui-library",

@@ -145,6 +145,10 @@
       "description": "Remove the DebugBridge SPM package and all #if DEBUG wiring from an iOS app. Use for: clean the ios debug bridge, remove debugbridge. (gstack)",
       "zh": "从 iOS 应用里移除 DebugBridge 调试桥接"
     },
+    "ios-design-guidelines": {
+      "name": "ios-design-guidelines",
+      "description": "Design or build iPhone and iPad screens to Apple's guidelines and patterns from shipping apps. (gstack)"
+    },
     "ios-design-review": {
       "name": "ios-design-review",
       "description": "Visual design audit for iOS apps on real hardware. Use for: review the ios design, audit the iphone app visuals. (gstack)",
@@ -279,11 +283,6 @@
     "spec": {
       "name": "spec",
       "description": "Write an issue that's true, clear and right to build exactly as written. Use for: spec this out, file an issue, write up a ticket. (gstack)"
-    },
-    "sync-gbrain": {
-      "name": "sync-gbrain",
-      "description": "Keep gbrain current with this repo and refresh agent search guidance in CLAUDE.md and AGENTS.md. Use for: sync gbrain, refresh gbrain, reindex repo. (gstack)",
-      "zh": "让 gbrain 与仓库同步，并刷新 CLAUDE.md 和 AGENTS.md"
     }
   }
 }

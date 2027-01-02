@@ -84,6 +84,14 @@
       "name": "deep-research",
       "description": "Research a complex topic broadly with parallel subagents that search, analyze and synthesize independently. Use for broad surveys, multi-angle investigations or exhaustive comparisons. Not for simple factual lookups, or for one question that a single reader can settle from primary sources (use…"
     },
+    "skills/define-goal": {
+      "name": "define-goal",
+      "description": "Turn a requested task into a measurable outcome, evidence of completion, boundaries, and a stop condition. Use when the user explicitly asks to define a goal."
+    },
+    "skills/design-principles": {
+      "name": "design-principles",
+      "description": "Record or revisit a project's decision principles, tradeoffs, defaults and hard invariants. Use when the user explicitly wants to clarify how engineers should make recurring choices."
+    },
     "skills/diagnosing-bugs": {
       "name": "diagnosing-bugs",
       "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow."
@@ -96,6 +104,10 @@
       "name": "empirical-research",
       "description": "Vet whether a new ask, feature, tool or architectural idea is worth doing in an existing project, using primary sources and a falsifying prototype. Checks it against project principles and goals, then returns adopt, reshape, defer or reject with evidence. For doc lookup alone use `research`; for…"
     },
+    "skills/engineering-principles": {
+      "name": "engineering-principles",
+      "description": "Apply a compact set of engineering judgment principles to an explicit review, architecture decision, or stubborn implementation problem. Use when asked to evaluate the approach against engineering principles."
+    },
     "skills/explain-interface": {
       "name": "explain-interface",
       "description": "Explains how a website, a visual effect or an animation was built, from a live URL or a screenshot."
@@ -103,10 +115,6 @@
     "skills/extract-taste": {
       "name": "extract-taste",
       "description": "Turn any visual reference (a website, image, video or app) into a canvas of its taste in real code: palette, fonts, type scale, signature moment and key elements, for an agent to build from. Use when asked to extract, capture or study a style, to build \"in the style of\" something, or when building…"
-    },
-    "skills/figure-it-out": {
-      "name": "figure-it-out",
-      "description": "Design an auditable playbook when no narrower one fits: a large migration, an ambitious multi-part change, or work a human reviews after stepping away. Scales rigor to the task, runs a hypothesis loop, and logs decisions. Use for /figure-it-out or 'figure it out'."
     },
     "skills/find-references": {
       "name": "find-references",
@@ -176,6 +184,10 @@
       "name": "pr",
       "description": "Write a concise PR body and publish supporting evidence (demos, screenshots, verification reports, and review summaries) to the PR's Artifacts tab with gh pr-artifact. Use when opening, updating, or documenting a pull request."
     },
+    "skills/project-goals": {
+      "name": "project-goals",
+      "description": "Maintain a project's durable priorities, measurable outcomes, baselines and release gates. Use for cross-release progress or revisiting an existing goal, not defining a single task."
+    },
     "skills/prototype": {
       "name": "prototype",
       "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like."
@@ -187,10 +199,6 @@
     "skills/readme": {
       "name": "readme",
       "description": "Write or rewrite a project's README.md so it is absurdly thorough: local setup from a fresh machine, how the system works, and how it is deployed and operated. Use when the user asks for a README, project documentation, setup or onboarding docs, or says the README is missing, thin or out of date."
-    },
-    "skills/recall": {
-      "name": "recall",
-      "description": "Reconstruct your recent working context from your own chat history, live state, and the shared record (user reports, prior fixes, incidents), then hand back a tight current-state brief. Use for 'recall my work on X', 'catch me up', 'what have I been working on', 'where did I leave off', before…"
     },
     "skills/recap": {
       "name": "recap",
@@ -207,10 +215,6 @@
     "skills/research": {
       "name": "research",
       "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent."
-    },
-    "skills/retro": {
-      "name": "retro",
-      "description": "Conduct a retrospective on a coding session."
     },
     "skills/sharpen": {
       "name": "sharpen",
@@ -235,10 +239,6 @@
     "skills/statechart": {
       "name": "statechart",
       "description": "Check a TLA+ model with TLC or a Lean 4 proof and draw it as Mermaid. Report shortest bug paths for TLA+, and plain-English lemma graphs, proof trees, gaps, failing steps, native code, and custom axioms for Lean 4. Use for /statechart."
-    },
-    "skills/tdd": {
-      "name": "tdd",
-      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests."
     }
   }
 }

@@ -4,6 +4,10 @@
       "name": "mariadb-operator-comment",
       "description": "Post a comment (or a formal PR review) to a GitHub issue or pull request in mariadb-operator/mariadb-operator. Use whenever the user wants to publish something to GitHub for this repo — \"comment on issue #123\", \"post this as a PR comment\", \"leave a note on #456\", \"reply on the PR\" — and especially…"
     },
+    ".agents/skills/mariadb-operator-pr-ranking": {
+      "name": "mariadb-operator-pr-ranking",
+      "description": "Rank open pull requests by merge priority for a target — a release PR, a branch, a milestone, or the open queue in general. Enumerate the open PR pool, exclude what is already merged, superseded, draft, bot-driven or out of scope, triage the rest on size, risk, test coverage and maintainability,…"
+    },
     ".agents/skills/mariadb-operator-pr-review": {
       "name": "mariadb-operator-pr-review",
       "description": "Perform a structured maintainer-style PR review for the mariadb-operator repository. Gathers PR context, triages the change, and evaluates correctness, safety, pitfalls, backwards compatibility and code quality against the project conventions documented in AGENTS.md. Use whenever the user mentions…"

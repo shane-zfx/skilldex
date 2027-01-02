@@ -238,7 +238,7 @@
     },
     "skills/seo/programmatic-seo": {
       "name": "programmatic-seo",
-      "description": "Audits, designs, and scales programmatic SEO page systems from structured data. Use for data-tier evaluation, Scaled Content Abuse and Doorway compliance, anti-templating gates, pilot rollouts, and GSC pruning. For page construction use Pagina."
+      "description": "Evaluates and improves programmatic SEO (pSEO) page families built from structured data. Use for scaled landing pages, URL eligibility, data quality, anti-templating, launch pilots, indexation and pruning. Use a page builder for UI implementation."
     }
   }
 }

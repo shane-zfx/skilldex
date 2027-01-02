@@ -80,10 +80,6 @@
       "name": "refocusing",
       "description": "Use when a long-running agent may have lost the product outcome, when context was compacted, when work has crossed a major boundary, or when a fresh path-based trace is needed before the next consequential action. Not for fresh-session orientation, waking an idle seat, or checkpoints."
     },
-    "packages/daemon/assets/plugins/openrig-core/skills/retiring-and-inheriting-a-seat": {
-      "name": "retiring-and-inheriting-a-seat",
-      "description": "Use when you are a sitting agent near your context threshold (~85%) and a PLANNED seat transition is due — retire deliberately and hand your seat to a fresh successor primed from a packet, rather than let compaction degrade you. Covers the handover packet, the append-only lineage ledger (one row…"
-    },
     "packages/daemon/assets/skills/rigs": {
       "name": "rigs",
       "description": "Use when a person in their own Claude Code, Codex or OMP (Oh My Pi) session mentions OpenRig, rigs or the rig command, or wants a team of coding agents (Claude Code, Codex, OMP) on their project. That includes installing, setting up, starting or updating OpenRig, seeing, getting back to or…"
@@ -147,6 +143,10 @@
     "skills/_canonical/core/session-source-fork": {
       "name": "session-source-fork",
       "description": "Use when authoring a rig spec member or `rig expand` payload that needs to start a new managed seat from a prior runtime conversation source — `session_source: { mode: fork, ref: { kind, value } }`. v1 supports `mode: fork` with `ref.kind: native_id` for Claude and Codex. The new seat persists a…"
+    },
+    "skills/_canonical/core/setting-up-urgent-texts": {
+      "name": "setting-up-urgent-texts",
+      "description": "Use when a person wants their team's urgent questions to reach their phone by text message (SMS) beside Slack, when you are setting up, pausing or removing that text route, or when their texts or replies aren't arriving."
     },
     "skills/_canonical/core/specification-system": {
       "name": "specification-system",

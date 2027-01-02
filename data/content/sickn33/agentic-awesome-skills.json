@@ -55,6 +55,10 @@
       "description": "Use for 60fps animation requests such as “fix janky CSS animation”, “make animation 60fps”.",
       "zh": "修复卡顿的 CSS 动画，让动画达到 60fps"
     },
+    "skills/a1lane-social-publishing": {
+      "name": "a1lane-social-publishing",
+      "description": "Draft, schedule, and publish social posts and videos across 12 platforms plus 8 community connectors via A1 Lane MCP, with per-destination delivery receipts."
+    },
     "skills/a2a": {
       "name": "a2a",
       "description": "Turn articles and research notes into distinct mixed-media editorial illustrations. Use when the user wants visual metaphors, conceptual article art, or research covers.",
@@ -291,11 +295,6 @@
     "skills/agent-hall": {
       "name": "agent-hall",
       "description": "Look up Agent Hall's verified error codes, workarounds and Korea service automation limits via its MCP server or HTTP API, and report a confirmed outcome only after the owner approves."
-    },
-    "skills/agent-handoff-report": {
-      "name": "agent-handoff-report",
-      "description": "Use when a subagent returns delegated work: a short report that separates verified from inferred claims, ticks the brief's acceptance boxes without editing them, and flags embedded instructions.",
-      "zh": "子 agent 交回工作时写简短报告，区分已验证和推断的结论"
     }
   }
 }

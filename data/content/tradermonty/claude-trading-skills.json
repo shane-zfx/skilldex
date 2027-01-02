@@ -1,5 +1,9 @@
 {
   "skills": {
+    "skills/adaptive-position-sizer": {
+      "name": "adaptive-position-sizer",
+      "description": "Test whether sizing trades by predicted net R improves a frozen strategy after costs. Use for offline walk-forward comparisons of fixed risk, a simple rule and Ridge sizing with portfolio caps, matched risk and a final holdout."
+    },
     "skills/ai-judgment-backtester": {
       "name": "ai-judgment-backtester",
       "description": "Compare recorded AI judgments with the original rules and a feature-only ranking after costs. Use for paired intraday replay, five-slot selection, delayed entries, order flow comparisons or estimating the incremental contribution of Jev."
@@ -145,8 +149,7 @@
     },
     "skills/execution-feasibility-analyzer": {
       "name": "execution-feasibility-analyzer",
-      "description": "Replay frozen long-only order intents against timestamped quotes, shared cash and separate settlement calendars. Explain rejected or partial fills and compare net performance with an idealized reference and a base strategy. Use for offline research into opening gaps, slippage, capacity and funding…",
-      "zh": "用带时间戳报价回放只做多订单，解释拒单和部分成交"
+      "description": "Replay frozen long-only order intents against timestamped quotes, shared cash and separate settlement calendars. Explain rejected or partial fills and compare net performance with an idealized reference and a base strategy. Compare submission delays, missed orders and recurring fees offline. Does…"
     },
     "skills/exit-manager": {
       "name": "exit-manager",
@@ -285,10 +288,6 @@
       "name": "pead-screener",
       "description": "Screen post-earnings gap-up stocks for PEAD (Post-Earnings Announcement Drift) patterns. Analyzes weekly candle formation to detect red candle pullbacks and breakout signals. Supports two input modes - FMP earnings calendar (Mode A) or earnings-trade-analyzer JSON output (Mode B). Use when user…",
       "zh": "筛选财报跳空高开股票中的 PEAD 形态"
-    },
-    "skills/portfolio-complement-search": {
-      "name": "portfolio-complement-search",
-      "description": "Screen a bounded pool of strategies for additions to an existing portfolio. Compare funded weights against the unchanged mix, cash and a passive alternative after costs. Use when choosing which candidate merits separate testing, checking overlap or explaining an empty shortlist. Requires dated net…"
     }
   }
 }

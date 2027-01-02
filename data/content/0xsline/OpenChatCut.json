@@ -7,8 +7,7 @@
     },
     "src/agent/skills/ai-cinematic-short-film": {
       "name": "ai-cinematic-short-film",
-      "description": "Plan AI short films with story, shots, prompts, and continuity.",
-      "zh": "规划 AI 短片的故事、镜头、提示词和连贯性"
+      "description": "Develop and assemble a short narrative from approved story material, reference images and locally available or generated shots."
     },
     "src/agent/skills/asset-import": {
       "name": "asset-import",
@@ -38,8 +37,7 @@
     },
     "src/agent/skills/explainer-video": {
       "name": "explainer-video",
-      "description": "Create finished explainer videos from a topic, script, outline, voiceover, product logic, data, technical concept, course material, or reference assets. Use when the user wants narration, motion graphics, stock footage, generated visuals, or mixed visuals to explain an idea.",
-      "zh": "根据主题、脚本或素材制作完整的讲解视频"
+      "description": "Turn a lesson or narration into an edited explanation with a worked example, readable diagrams and timed captions."
     },
     "src/agent/skills/export": {
       "name": "export",
@@ -63,18 +61,15 @@
     },
     "src/agent/skills/long-video-to-shorts": {
       "name": "long-video-to-shorts",
-      "description": "Cut one long podcast, interview, course, livestream, or other source video into social-ready shorts, reels, highlights, or clip timelines from existing project media. Use when the user asks to cut a long video into Shorts, Reels, TikToks, Xiaohongshu posts, best moments, highlights, or multiple…",
-      "zh": "把长视频剪成适合社交平台的短视频或精彩片段"
+      "description": "Cut self-contained excerpts from a single recording, keeping each speaker's meaning and the timing of the original footage."
     },
     "src/agent/skills/motion-graphic-placement": {
       "name": "motion-graphic-placement",
-      "description": "Add motion graphics at the right moments without blocking the story. Use when the user wants to enhance talking-head, lecture, tutorial, interview, podcast, or creator videos with motion graphics.",
-      "zh": "在合适时机为口播、教程等视频添加动态图形"
+      "description": "Place editable titles, labels or charts at specific viewer cues while protecting faces, captions and source details."
     },
     "src/agent/skills/multi-clips-to-reels": {
       "name": "multi-clips-to-reels",
-      "description": "Turn multiple product shots, event footage, travel clips, gameplay moments, UGC/product footage, B-roll, or mixed media into social-ready reels, highlights, recaps, or montage-style short videos from existing project media.",
-      "zh": "把多段素材剪成社交平台短视频、集锦或蒙太奇"
+      "description": "Combine footage from several sources into a short sequence with motivated cuts, legible framing and a continuous sound bed."
     },
     "src/agent/skills/music": {
       "name": "music",
@@ -96,8 +91,7 @@
     },
     "src/agent/skills/product-ad-video-script": {
       "name": "product-ad-video-script",
-      "description": "Turn a product into ad angles, hooks, scenes, and CTA.",
-      "zh": "把产品转成广告角度、钩子、场景和 CTA"
+      "description": "Write a timed shooting script that connects product claims to visible evidence and fits the intended placement."
     },
     "src/agent/skills/product-help": {
       "name": "product-help",
@@ -114,8 +108,7 @@
     },
     "src/agent/skills/storyboard-shot-breakdown": {
       "name": "storyboard-shot-breakdown",
-      "description": "Break down each shot and turn the analysis into a storyboard reference. Use when the user wants shot-by-shot film analysis, director logic, cinematography breakdown, or a storyboard-style reference from a video.",
-      "zh": "逐镜头拆解影片并整理成分镜参考"
+      "description": "Translate a script into a numbered shot list with action, camera direction, sound cues and a practical continuity plan."
     },
     "src/agent/skills/talking-head-guide": {
       "name": "talking-head-guide",
@@ -138,8 +131,7 @@
     },
     "src/agent/skills/video-thumbnail-generator": {
       "name": "video-thumbnail-generator",
-      "description": "Create platform-ready thumbnails from real video frames. Use when the user wants a thumbnail, cover image, YouTube cover, Shorts cover, Bilibili cover, Xiaohongshu cover, or other video poster image.",
-      "zh": "从真实视频帧制作各平台的缩略图和封面"
+      "description": "Select an honest cover frame and design a readable thumbnail for the requested aspect ratio using approved assets."
     },
     "src/agent/skills/voice": {
       "name": "voice",

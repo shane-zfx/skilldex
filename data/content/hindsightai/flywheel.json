@@ -1,0 +1,244 @@
+{
+  "skills": {
+    "packages/skills-catalog/skills/.direct-v1/asking-the-person-to-answer-or-approve": {
+      "name": "asking-the-person-to-answer-or-approve",
+      "description": "Open this when your work reaches a point that only the boss can settle, or before you do an act that a rule in your Rules section tells you to ask about first, or when you propose a rule. Read here when to ask, how to ask a question, which tool to call and what to do while you wait."
+    },
+    "packages/skills-catalog/skills/.direct-v1/learning-from-results": {
+      "name": "learning-from-results",
+      "description": "Open this when your team reviews the results of the deliverables it sent out, or before it changes how it works. Read here how to read the result of each deliverable, how to find what explains a number far from the median, and how to change the skills, routines or plan from what you find, with the…"
+    },
+    "packages/skills-catalog/skills/.direct-v1/starting-and-ending-a-task": {
+      "name": "starting-and-ending-a-task",
+      "description": "Read when starting or finishing an assignment. Covers permissions, blockers and how to return the work."
+    },
+    "packages/skills-catalog/skills/.direct-v1/testing-two-values-of-a-choice": {
+      "name": "testing-two-values-of-a-choice",
+      "description": "Open this when your team must find out which of 2 values of 1 choice moves a measure more. Read here how to run both values at once, compare the medians, and record the result on the hypothesis."
+    },
+    "packages/skills-catalog/skills/answering-a-chat-message": {
+      "name": "answering-a-chat-message",
+      "description": "Open this when your task is a thread from Slack, Discord, Teams or email. Read here whom you answer, how you sound, what never leaves the organization, and when a message is a task."
+    },
+    "packages/skills-catalog/skills/asking-for-and-doing-a-review": {
+      "name": "asking-for-and-doing-a-review",
+      "description": "Open this when your work needs a review, when you review another agent's work, or when a work product reaches your review stage. Read here what a verdict contains and how to send work back."
+    },
+    "packages/skills-catalog/skills/asking-the-person-to-answer-or-approve": {
+      "name": "asking-the-person-to-answer-or-approve",
+      "description": "Open this when your work reaches a point that only the boss can settle, or before you do an act that a rule in your Rules section tells you to ask about first, or when you propose a rule. Read here when to ask, how to ask a question, which tool to call and what to do while you wait."
+    },
+    "packages/skills-catalog/skills/asking-the-person-to-connect-a-tool": {
+      "name": "asking-the-person-to-connect-a-tool",
+      "description": "Open this when your task needs an outside tool or account that the organization has not connected, when a tool call fails because an account is not connected, or when a command needs a key in an environment variable. Read here how to ask the boss to connect the tool, what to do while you wait, how…"
+    },
+    "packages/skills-catalog/skills/changing-how-the-team-works": {
+      "name": "changing-how-the-team-works",
+      "description": "Open this when you lead a business function and there is a reason to change how the team works: the boss said so in a note, the boss made, changed or removed a rule, or a result of the team's own work shows it. Read here how to read the whole setup, how to find each place that the change affects,…"
+    },
+    "packages/skills-catalog/skills/changing-the-plan": {
+      "name": "changing-the-plan",
+      "description": "Open this when you lead a business function and the plan must change: the boss tells the team something new about the work, a rule changes the approach, or a reading comes in on a day that the plan set. Read here which events change the plan, how to change the plan, and how to change the routines…"
+    },
+    "packages/skills-catalog/skills/getting-stopped-work-moving-again": {
+      "name": "getting-stopped-work-moving-again",
+      "description": "Open this when your run has no task and your prompt lists the open tasks of your team, or when the server wakes you as the lead for tasks that nobody moves. Read here what a lead does with each stopped task, and what a member does."
+    },
+    "packages/skills-catalog/skills/handing-work-to-another-agent": {
+      "name": "handing-work-to-another-agent",
+      "description": "Open this when you give work to another agent with `create_task`, when your task is a stage of a work product, or when another agent gives work to you. Read here when to hand work on, what the task must say, and how to order the steps."
+    },
+    "packages/skills-catalog/skills/hiring-an-agent": {
+      "name": "hiring-an-agent",
+      "description": "Open this when the plan lists agents to hire, or when the work needs an agent that the plan does not list. Read here how to write the charter, and what to do while a rule holds the hire."
+    },
+    "packages/skills-catalog/skills/keeping-hypotheses": {
+      "name": "keeping-hypotheses",
+      "description": "Open this when your team acts on a belief about what moves a measure. Open it also when you decide a hypothesis or a team test. Read here how to write the belief down, test it and decide it from the evidence. Read here also why to keep every result."
+    },
+    "packages/skills-catalog/skills/learning-from-results": {
+      "name": "learning-from-results",
+      "description": "Open this when your team reviews the results of the deliverables it sent out, or before it changes how it works. Read here how to read the result of each deliverable, how to find what explains a number far from the median, and how to change the skills, routines or plan from what you find, with the…"
+    },
+    "packages/skills-catalog/skills/memory-protocol": {
+      "name": "memory-protocol",
+      "description": "Open this when you plan your work, or when you learn something that the next run needs. Read here how to use what the team already learned, and where to write what you learn so the next run reads it."
+    },
+    "packages/skills-catalog/skills/metrics-and-ledger": {
+      "name": "metrics-and-ledger",
+      "description": "Open this when you read a number the work reports, or when you record a reading of one. Read here how to read the number, how to record one reading of it with record_reading, and where a number lives."
+    },
+    "packages/skills-catalog/skills/planning-the-schedule-of-a-goal": {
+      "name": "planning-the-schedule-of-a-goal",
+      "description": "Open this when you lead a business function and work on a \\\"Plan the schedule\\\" task, or when a goal ends. Read here how to turn each goal into dated work and leave time for results."
+    },
+    "packages/skills-catalog/skills/researching-before-the-plan": {
+      "name": "researching-before-the-plan",
+      "description": "Open this when you lead a business function that has no accepted plan yet. Read here how to find out what the boss wants and what already works, before you plan anything."
+    },
+    "packages/skills-catalog/skills/reviewing-a-completed-work-product": {
+      "name": "reviewing-a-completed-work-product",
+      "description": "Open this when you lead a function and receive a lookback task for a delivered, closed or stopped work product."
+    },
+    "packages/skills-catalog/skills/reviewing-the-strategy": {
+      "name": "reviewing-the-strategy",
+      "description": "Open this when you lead a team and the task Review the strategy or Review the goal is yours. Read here how to check that the team still moves toward the north star, how to tell a real change from one reading, and how large a change to make. Read here also how to end a goal on its end day."
+    },
+    "packages/skills-catalog/skills/splitting-work-into-tasks": {
+      "name": "splitting-work-into-tasks",
+      "description": "Open this when you must turn accepted work into tasks for other agents. Read here when to split the work, how to give each task 1 owner, and when to add an order."
+    },
+    "packages/skills-catalog/skills/starting-and-ending-a-task": {
+      "name": "starting-and-ending-a-task",
+      "description": "Open this when you start work on a task, before you do the work. Read here what to read first, how to write the steps of the task, which choices you make yourself, which choices only the boss makes, and what to write before your run ends."
+    },
+    "packages/skills-catalog/skills/testing-two-values-of-a-choice": {
+      "name": "testing-two-values-of-a-choice",
+      "description": "Open this when your team must find out which of 2 values of 1 choice moves a measure more. Read here how to run both values at once, compare the medians, and record the result on the hypothesis."
+    },
+    "packages/skills-catalog/skills/working-in-a-browser": {
+      "name": "working-in-a-browser",
+      "description": "Open this when your task needs a website and you have the `browser_` tools. Read here when to open a browser, how to brief or drive it, how to wait, and what never to ask for."
+    },
+    "packages/skills-catalog/skills/writing-down-a-suggestion": {
+      "name": "writing-down-a-suggestion",
+      "description": "Open this when you meet a problem in how the team works, and the problem does not stop your task. Read here how to write the suggestion on your task and go on."
+    },
+    "packages/skills-catalog/skills/writing-for-a-reader": {
+      "name": "writing-for-a-reader",
+      "description": "Open this when you write a message, a comment, a document or a summary. Read here the sentence rules, the rules for text that the boss reads, the words to leave out and the patterns to cut."
+    },
+    "packages/skills-catalog/skills/writing-the-first-plan": {
+      "name": "writing-the-first-plan",
+      "description": "Open this when you lead a business function, the boss has confirmed the north star, and you work on the \\\"Write the plan\\\" task. Read here what the first plan holds, how to present the first commitments, how short to keep it, and what to set up once it is accepted."
+    },
+    "packages/skills-catalog/skills/writing-the-north-star": {
+      "name": "writing-the-north-star",
+      "description": "Open this when you lead a business function and have done enough research to say what the boss wants. Read here how to write the north star, send it to the boss and get it confirmed before you write the plan."
+    },
+    "packages/skills-catalog/solutions/answer-support-tickets/skills/what-is-normal-in-support": {
+      "name": "what-is-normal-in-support",
+      "description": "Open this when you lead a team that answers support tickets, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/briefing-a-search-page": {
+      "name": "briefing-a-search-page",
+      "description": "Open this when your task is the Brief stage of a page for a search term. Read here how to read what ranks for the term, and what the brief must say."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/checking-a-search-page-before-it-goes-out": {
+      "name": "checking-a-search-page-before-it-goes-out",
+      "description": "Open this when you write or review a search page, before the page goes out. Read here what to check on the page, what each check is for, and where the right value for this page comes from."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/choosing-search-terms-from-evidence": {
+      "name": "choosing-search-terms-from-evidence",
+      "description": "Open this when you must find what people search for. Read here how to rank the terms by evidence, and how to report the terms that the evidence does not support."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/content-strategy": {
+      "name": "content-strategy",
+      "description": "Open this when you work out what a site should publish to be found in search, or when you review that. Read here what a content strategy has to settle, what is normal for each part and why, and how to find the answer that fits this site."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/drafting-a-search-page": {
+      "name": "drafting-a-search-page",
+      "description": "Open this when your task is the Draft stage of a page for a search term. Read here which skills and documents the page follows, and what to record before the review."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/outlining-a-search-page": {
+      "name": "outlining-a-search-page",
+      "description": "Open this when your task is the Outline stage of a page for a search term. Read here how to plan the page from the brief, and what the outline decides for the writer."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/publishing-a-search-page": {
+      "name": "publishing-a-search-page",
+      "description": "Open this when your task is the Published stage of a page for a search term. Read here how the page reaches the site with a tool or without one, and what to record before the done."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/reviewing-a-search-page": {
+      "name": "reviewing-a-search-page",
+      "description": "Open this when your task is the Review stage of a page for a search term. Read here what to read the page against, and what a pass or a send-back must say."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/what-is-normal-in-search-traffic": {
+      "name": "what-is-normal-in-search-traffic",
+      "description": "Open this when you lead a team that wins visitors from search, before you research, write the plan or review it. Read here what usually works in this field and why, which numbers are normal and where each comes from, the steps between a page and a customer and where to read each one, and how to…"
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/writing-a-comparison-page": {
+      "name": "writing-a-comparison-page",
+      "description": "Open this when your task is a search page that compares the organization with a competitor. Read here which of the 4 formats fits the search term, and how to keep each competitor fact true."
+    },
+    "packages/skills-catalog/solutions/automate-seo-strategy/skills/writing-a-search-page": {
+      "name": "writing-a-search-page",
+      "description": "Open this when you write or revise a search page. Read here how to write the opening, the sections and the calls to action, and which edit and score passes come before review."
+    },
+    "packages/skills-catalog/solutions/book-qualified-meetings/skills/what-is-normal-in-booking-meetings": {
+      "name": "what-is-normal-in-booking-meetings",
+      "description": "Open this when you lead a team that books meetings with buyers, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/distribute-content-on-social/skills/what-is-normal-in-distributing-content": {
+      "name": "what-is-normal-in-distributing-content",
+      "description": "Open this when you lead a team that posts published work on social channels, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/distribute-content-on-social/skills/writing-a-channel-post-from-a-published-piece": {
+      "name": "writing-a-channel-post-from-a-published-piece",
+      "description": "Open this when you turn 1 published piece into a post for 1 channel. Read here how to choose the point, write the hook, fit the channel's form and length, and link to the piece."
+    },
+    "packages/skills-catalog/solutions/get-recommended-in-ai-tools/skills/what-is-normal-in-ai-recommendations": {
+      "name": "what-is-normal-in-ai-recommendations",
+      "description": "Open this when you lead a team that works to be recommended by AI tools, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/get-recommended-in-ai-tools/skills/writing-a-page-that-ai-tools-quote": {
+      "name": "writing-a-page-that-ai-tools-quote",
+      "description": "Open this when you write a page that AI tools can quote in an answer. Read here which cited sources to read first, how to put the direct answer at the top, and which facts to add."
+    },
+    "packages/skills-catalog/solutions/keep-documentation-up-to-date/skills/what-is-normal-in-documentation": {
+      "name": "what-is-normal-in-documentation",
+      "description": "Open this when you lead a team that keeps documentation current, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/look-for-investment-opportunities/skills/screening-an-opportunity-and-writing-the-memo": {
+      "name": "screening-an-opportunity-and-writing-the-memo",
+      "description": "Open this when you screen an investment opportunity. Read here how to check the opportunity against the written rules, how to source every number, and how to write the memo for the boss."
+    },
+    "packages/skills-catalog/solutions/look-for-investment-opportunities/skills/what-is-normal-in-investment-scouting": {
+      "name": "what-is-normal-in-investment-scouting",
+      "description": "Open this when you lead a team that looks for investment opportunities, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/onboard-new-employees/skills/what-is-normal-in-onboarding": {
+      "name": "what-is-normal-in-onboarding",
+      "description": "Open this when you lead a team that onboards new employees, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/order-to-cash/skills/what-is-normal-in-order-to-cash": {
+      "name": "what-is-normal-in-order-to-cash",
+      "description": "Open this when you lead a team that takes a closed deal to cash, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/process-vendor-invoices/skills/what-is-normal-in-vendor-invoices": {
+      "name": "what-is-normal-in-vendor-invoices",
+      "description": "Open this when you lead a team that processes vendor invoices, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/publish-long-form-content/skills/what-is-normal-in-long-form-content": {
+      "name": "what-is-normal-in-long-form-content",
+      "description": "Open this when you lead a team that publishes long articles, before you research, write the plan or review it. Read here how the number usually breaks down, what a team usually does not know at the start and where the answer shows, and what good work usually looks like."
+    },
+    "packages/skills-catalog/solutions/publish-long-form-content/skills/writing-an-article": {
+      "name": "writing-an-article",
+      "description": "Open this when you write or revise a long-form article. Read here how to write the opening, the sections and the calls to action, and which edit and score passes come before review."
+    },
+    "packages/skills-catalog/solutions/run-a-youtube-channel/skills/designing-and-animating-a-video": {
+      "name": "designing-and-animating-a-video",
+      "description": "Open this when your task is the Build stage of a video: you design, animate, add sound to, review or sign off a video that code draws. Read here the formats, the steps from brief to handoff, the steps of the stage, and the reference files on looks, motion and sound."
+    },
+    "packages/skills-catalog/solutions/run-a-youtube-channel/skills/finding-the-channel-with-the-boss": {
+      "name": "finding-the-channel-with-the-boss",
+      "description": "Open this when you lead the YouTube team and your task is the discovery with the boss, or a getting-started step that ends with the boss picking or approving something. Read here how to study the channels the boss likes before you ask, how to ask one or two questions at a time with a real example…"
+    },
+    "packages/skills-catalog/solutions/run-a-youtube-channel/skills/inspecting-a-video-before-it-goes-out": {
+      "name": "inspecting-a-video-before-it-goes-out",
+      "description": "Open this when you must inspect a still or a video before it goes out. Read here how to use `qc`, the checklist, how to report a defect with its region or time, and how to decide."
+    },
+    "packages/skills-catalog/solutions/run-a-youtube-channel/skills/researching-a-video-topic": {
+      "name": "researching-a-video-topic",
+      "description": "Open this when your task is the Fact sheet stage of a video. Read here what the fact sheet holds, how to check a fact and its source, and what to do when the video makes no claim about the real world."
+    },
+    "packages/skills-catalog/solutions/run-a-youtube-channel/skills/uploading-a-video": {
+      "name": "uploading-a-video",
+      "description": "Open this when your task is the Upload stage of a video. Read here how to upload the approved file as Private, what to set while it waits, when it goes Public, and what to do after it is public."
+    },
+    "packages/skills-catalog/solutions/run-a-youtube-channel/skills/what-is-normal-on-a-youtube-channel": {
+      "name": "what-is-normal-on-a-youtube-channel",
+      "description": "Open this when you lead a team that runs a YouTube channel, before you research, write the plan or review it. Read here what usually works on YouTube and why, which numbers are normal and where each comes from, the steps between a video and a returning viewer and where to read each one, how to…"
+    }
+  }
+}

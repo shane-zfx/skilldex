@@ -94,7 +94,7 @@
     },
     "app-stack/skills/product-analytics": {
       "name": "product-analytics",
-      "description": "Adding analytics, session recordings, heatmaps, 'what did users do', Clarity or PostHog: behaviour analytics without analytics cookies, read back by the agent."
+      "description": "Adding analytics, session recordings, heatmaps, 'what did users do', Clarity or PostHog: behavior analytics without analytics cookies, read back by the agent."
     },
     "app-stack/skills/saas-authorization": {
       "name": "saas-authorization",
@@ -110,7 +110,7 @@
     },
     "app-stack/skills/ui-design": {
       "name": "ui-design",
-      "description": "Mandatory for any product's screens, a builder's too, any mock, prototype or artifact that shows them, and any change to a product's copy (a screen, landing, pricing or guide page), even one sentence: its design system, colour, type, components, wording; judging the look."
+      "description": "Mandatory for any product's screens, a builder's too, any mock, prototype or artifact that shows them, and any change to a product's copy (a screen, landing, pricing or guide page), even one sentence: its design system, color, type, components, wording; judging the look."
     },
     "app-stack/skills/uptime-monitoring": {
       "name": "uptime-monitoring",
@@ -134,7 +134,7 @@
     },
     "product/skills/newcomer-check": {
       "name": "newcomer-check",
-      "description": "'Review our landing', 'is onboarding clear', 'would a stranger get this': before the owner sees new or rewritten landing, pricing, onboarding or teaching screens or copy, a plan or mock included, and at phase close for changed journeys. Blind readers play the product's personas."
+      "description": "'Review our landing', 'is onboarding clear', 'would a stranger get this': before the owner sees new or rewritten public pages, onboarding or teaching screens or copy, a plan or mock included, and at phase close for changed journeys. Blind readers play the product's personas."
     },
     "product/skills/propose": {
       "name": "propose",

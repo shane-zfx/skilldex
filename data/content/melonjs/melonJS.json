@@ -18,7 +18,7 @@
     },
     "packages/melonjs/skills/melonjs-audio": {
       "name": "melonjs-audio",
-      "description": "Use this skill for sound and music in melonJS — loading audio, playing effects, background tracks, audio sprites, volume and muting, spatial audio, procedural tone/noise generation, and effects such as reverb or a compressor on the whole mix. Covers the mandatory audio.init format list, the…"
+      "description": "Use this skill for sound and music in melonJS — loading audio, playing effects, background tracks, audio sprites, volume, music and effects sliders, muting, spatial audio, procedural tone/noise generation, and effects such as reverb or a compressor on the whole mix. Covers the mandatory audio.init…"
     },
     "packages/melonjs/skills/melonjs-camera-and-drawing": {
       "name": "melonjs-camera-and-drawing",

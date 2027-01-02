@@ -50,6 +50,10 @@
       "description": "A synthetic poll type for the e2e tests; votes and the question live in its database.",
       "zh": "供 e2e 测试用的合成投票类型，问题和投票存在数据库里"
     },
+    "e2e/fixtures/story-desk": {
+      "name": "story-desk",
+      "description": "Make a story desk, a synthetic type for the e2e tests. A desk shows one doc of the person's, to write in."
+    },
     "e2e/fixtures/template-start/open-brief": {
       "name": "open-brief",
       "description": "A brief as a doc or as a web page, whichever suits the material.",
